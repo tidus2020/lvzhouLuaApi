@@ -1,0 +1,8 @@
+---@class FDSAIDropItem
+---@field uid uint64
+---@field time int32
+---@field hlv int8
+---@field num int32
+---@field flowid int32
+---@field ismidsuperai int8
+---@field waveid int32

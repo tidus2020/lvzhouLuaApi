@@ -1,0 +1,6 @@
+---@class UMaterialExpressionSpeedTree:UMaterialExpression
+---@field GeometryType ESpeedTreeGeometryType
+---@field WindType ESpeedTreeWindType
+---@field LODType ESpeedTreeLODType
+---@field BillboardThreshold float
+---@field bAccurateWindVelocities bool

@@ -1,0 +1,4 @@
+---@class FWS_TimelineEffectFunc
+---@field ScreenAppearancePaths ULuaArrayHelper
+---@field bEnableLowQualityScreenAppearancePaths bool
+---@field LowQualityScreenAppearancePaths ULuaArrayHelper

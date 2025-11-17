@@ -1,0 +1,9 @@
+---@class FDelayRecordInfo
+---@field OtherPlayerUIDs ULuaArrayHelper
+---@field DelayTime float
+---@field NeedTime float
+---@field RecordTime int64
+---@field RecordLocation FVector
+---@field RecordType int32
+---@field DescribeText FString
+---@field RecordID int32

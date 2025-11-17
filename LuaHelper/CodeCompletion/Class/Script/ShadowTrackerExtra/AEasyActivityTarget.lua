@@ -1,0 +1,12 @@
+---@class AEasyActivityTarget:AActivityBaseActor
+---@field BPOnRep_BisAlive:fun()
+---@field OnRep_BisAlive:fun()
+---@field ConfirmDied:fun()
+---@field BP_BisTakeDamage:fun():bool
+---@field DoInHealthZero:fun()
+---@field Reset:fun()
+---@field ChangeHealth:fun(Damage:float)
+---@field MaxHealth float
+---@field CurHealth float
+---@field BisAlive bool
+---@field BisInvincible bool

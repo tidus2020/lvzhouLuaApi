@@ -1,0 +1,7 @@
+---@class ULuaAsset:UObject
+---@field GetDependentResourcePath:fun(InPropertyName:FString):FString
+---@field GetRequiredLuaPath:fun(InPropertyName:FString):FString
+---@field LuaFilePath FString
+---@field BindingLuaAsset ULuaAsset
+---@field RequireLuaPaths ULuaMapHelper
+---@field DependentResources ULuaMapHelper

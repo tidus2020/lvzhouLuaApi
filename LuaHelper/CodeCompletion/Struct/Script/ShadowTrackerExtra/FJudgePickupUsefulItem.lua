@@ -1,0 +1,4 @@
+---@class FJudgePickupUsefulItem
+---@field MainItemData FPickUpItemData
+---@field NetGUIDOffsetValue int32
+---@field DropedByPlayer bool

@@ -1,0 +1,3 @@
+---@class FTLog_ActivityEventType
+---@field ActivityEventID uint8
+---@field ActivityEventLoc FVector

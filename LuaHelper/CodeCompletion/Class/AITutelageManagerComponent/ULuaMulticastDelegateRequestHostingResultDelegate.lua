@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateRequestHostingResultDelegate
+---@field Add:fun(Callback:fun(PlayerKey:int64,Reason:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:int64,Reason:int32),DelegateWrapper:UObject)

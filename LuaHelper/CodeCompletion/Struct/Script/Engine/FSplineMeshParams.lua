@@ -1,0 +1,11 @@
+---@class FSplineMeshParams
+---@field StartPos FVector
+---@field StartTangent FVector
+---@field StartScale FVector2D
+---@field StartRoll float
+---@field StartOffset FVector2D
+---@field EndPos FVector
+---@field EndTangent FVector
+---@field EndScale FVector2D
+---@field EndRoll float
+---@field EndOffset FVector2D

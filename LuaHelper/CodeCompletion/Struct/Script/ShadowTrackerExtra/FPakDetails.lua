@@ -1,0 +1,5 @@
+---@class FPakDetails
+---@field PakName FString
+---@field PakDate FString
+---@field PakSize FString
+---@field bExist bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRequestAsyncSequenceDelegate
+---@field Add:fun(Callback:fun(InIndex:int32,InRequester:UTheNewYearActivityComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InIndex:int32,InRequester:UTheNewYearActivityComponent),DelegateWrapper:UObject)

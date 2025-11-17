@@ -1,0 +1,3 @@
+---@class FCurveTableRowHandle
+---@field CurveTable UCurveTable
+---@field RowName FName

@@ -1,0 +1,8 @@
+---@class UAnimationSharingManager:UObject
+---@field UnregisterActor:fun(InActor:AActor)
+---@field AnimationSharingEnabled fun():bool
+---@field RegisterActorWithSkeletonBP:fun(InActor:AActor,SharingSkeleton:USkeleton)
+---@field CreateAnimationSharingManager fun(WorldContextObject:UObject,Setup:UAnimationSharingSetup):bool
+---@field GetAnimationSharingManager fun(WorldContextObject:UObject):UAnimationSharingManager
+---@field Skeletons ULuaArrayHelper
+---@field PerSkeletonData ULuaArrayHelper

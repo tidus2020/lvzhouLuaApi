@@ -1,0 +1,2 @@
+---@class FPlayerDoneData
+---@field DoneCount ULuaMapHelper

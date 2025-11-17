@@ -1,0 +1,4 @@
+---@class UVehicleAvatarDisplayPoseComponent:UAvatarDisplayPoseComponent
+---@field SpawnVehicleAvatarByResId:fun(ResId:int32,FlowLightIndex:int32)
+---@field VehicleActor ASTExtraDisplayVehicle
+---@field VehicleAvatar UDisplayVehicleAvatarComponent

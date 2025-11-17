@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTouchSelectActorEvent
+---@field Add:fun(Callback:fun(SelectActor:AActor,TouchLoc:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelectActor:AActor,TouchLoc:FVector2D),DelegateWrapper:UObject)

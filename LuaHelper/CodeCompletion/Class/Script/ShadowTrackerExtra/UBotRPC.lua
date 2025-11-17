@@ -1,0 +1,9 @@
+---@class UBotRPC:UObject
+---@field GetLuaModule:fun():FString
+---@field SetResponse:fun(RequestID:uint32):uint32
+---@field Request:fun(bReliable:bool):uint32
+---@field SetSocketInit:fun()
+---@field Tick:fun(DeltaTime:float)
+---@field MaxRetryTimes int32
+---@field RequestTimeout float
+---@field bSocketInit bool

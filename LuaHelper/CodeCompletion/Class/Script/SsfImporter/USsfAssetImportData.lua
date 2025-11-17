@@ -1,0 +1,7 @@
+---@class USsfAssetImportData:UAssetImportData
+---@field ImportTranslation FVector
+---@field ImportRotation FRotator
+---@field ImportUniformScale float
+---@field bImportAsScene bool
+---@field bImportMaterials bool
+---@field SsfSceneImportDataReference USsfSceneImportData

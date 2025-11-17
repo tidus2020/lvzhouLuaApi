@@ -1,0 +1,7 @@
+---@class UReplayWidgetLive:UReplayWidgetBase
+---@field RefreshUIRecDisplay:fun()
+---@field OnViewCharaterChangedVechileSeat:fun()
+---@field OnViewCharacterDetachedFromVehicle:fun(Vehicle:ASTExtraVehicleBase)
+---@field OnViewCharacterAttachedToVehicle:fun(Vehicle:ASTExtraVehicleBase)
+---@field OnSpectatorChanged:fun(isEnemy:bool)
+---@field bIsEnableUIRecDisplay bool

@@ -1,0 +1,3 @@
+---@class FActorLocationMarker
+---@field LocationMarkerClass UClass
+---@field MarkerTex UTexture2D

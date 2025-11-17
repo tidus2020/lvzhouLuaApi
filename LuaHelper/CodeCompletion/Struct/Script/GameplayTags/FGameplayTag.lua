@@ -1,0 +1,3 @@
+---@class FGameplayTag
+---@field TagName FName @GameplayTag的"x.y.z"格式的分层名称
+---@field bUseSlowReplication bool

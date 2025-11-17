@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateGizmoDomainChanged
+---@field Add:fun(Callback:fun(Gizmo:AActor,Domain:ETransformationDomain),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Gizmo:AActor,Domain:ETransformationDomain),DelegateWrapper:UObject)

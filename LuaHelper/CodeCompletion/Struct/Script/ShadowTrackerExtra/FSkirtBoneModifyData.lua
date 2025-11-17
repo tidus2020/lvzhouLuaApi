@@ -1,0 +1,5 @@
+---@class FSkirtBoneModifyData
+---@field TranslationMode EBoneModificationMode
+---@field RotationMode EBoneModificationMode
+---@field Translation FVector
+---@field Rotation FRotator

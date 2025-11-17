@@ -1,0 +1,8 @@
+---@class UMaterialExpressionPanner:UMaterialExpression
+---@field Coordinate FExpressionInput
+---@field Time FExpressionInput
+---@field Speed FExpressionInput
+---@field SpeedX float
+---@field SpeedY float
+---@field ConstCoordinate uint32
+---@field bFractionalPart bool

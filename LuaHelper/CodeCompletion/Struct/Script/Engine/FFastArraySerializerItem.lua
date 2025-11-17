@@ -1,0 +1,4 @@
+---@class FFastArraySerializerItem
+---@field ReplicationID int32
+---@field ReplicationKey int32
+---@field MostRecentArrayReplicationKey int32

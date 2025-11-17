@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnConstructionModify
+---@field Add:fun(Callback:fun(ConstructionActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ConstructionActor:AActor),DelegateWrapper:UObject)

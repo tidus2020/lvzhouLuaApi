@@ -1,0 +1,4 @@
+---@class UNavModifierComponent:UNavRelevantComponent
+---@field SetAreaClass:fun(NewAreaClass:UClass)
+---@field AreaClass UClass
+---@field FailsafeExtent FVector

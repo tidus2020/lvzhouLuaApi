@@ -1,0 +1,20 @@
+---@class FPlayerInfoInOB
+---@field PlayerName FString
+---@field PlayerRemarkName FString
+---@field PlayerOpenID FString
+---@field PlayerUID FString
+---@field PicUrl FString
+---@field ShowPicUrl bool
+---@field TeamID int32
+---@field Character APawn
+---@field IsFiring bool
+---@field ShootPos FVector
+---@field BeHit bool
+---@field bMale bool
+---@field bHasDied bool
+---@field StrPlayerKey FString
+---@field IdxInTeam uint8
+---@field HaveEmergencyCaller bool
+---@field IsEvacuated bool
+---@field OnLineState bool
+---@field KillByObGMDamage bool

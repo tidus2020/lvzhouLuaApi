@@ -1,0 +1,3 @@
+---@class ETableAssetCookRule
+---@field AlwaysCook int32
+---@field NeverCook int32

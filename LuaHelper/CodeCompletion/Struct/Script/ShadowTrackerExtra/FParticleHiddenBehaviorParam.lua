@@ -1,0 +1,5 @@
+---@class FParticleHiddenBehaviorParam
+---@field TickInterval int32
+---@field bMeltToShareBuffCheckResult bool
+---@field bHideParticleWhenAttachBoneNotUpdate bool
+---@field ParticleHiddenPlayerStateSelectorList ULuaArrayHelper

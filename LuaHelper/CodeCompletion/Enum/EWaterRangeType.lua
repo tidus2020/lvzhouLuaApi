@@ -1,0 +1,5 @@
+---@class EWaterRangeType
+---@field Box int32
+---@field Cylinder int32
+---@field Mesh int32
+---@field PhysicsVolume int32

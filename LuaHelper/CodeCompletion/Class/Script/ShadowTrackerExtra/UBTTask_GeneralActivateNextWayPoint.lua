@@ -1,0 +1,2 @@
+---@class UBTTask_GeneralActivateNextWayPoint:UBTTaskNode
+---@field CurrentEventWayPointActor FBlackboardKeySelector

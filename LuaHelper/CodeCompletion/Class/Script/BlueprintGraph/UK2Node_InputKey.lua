@@ -1,0 +1,9 @@
+---@class UK2Node_InputKey:UK2Node
+---@field InputKey FKey
+---@field bConsumeInput uint8
+---@field bExecuteWhenPaused uint8
+---@field bOverrideParentBinding uint8
+---@field bControl uint8
+---@field bAlt uint8
+---@field bShift uint8
+---@field bCommand uint8

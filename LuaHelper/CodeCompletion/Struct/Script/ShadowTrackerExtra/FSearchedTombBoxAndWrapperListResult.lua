@@ -1,0 +1,4 @@
+---@class FSearchedTombBoxAndWrapperListResult
+---@field Box APlayerTombBox
+---@field SearchedPickUpItemResultList ULuaArrayHelper
+---@field bIsDirty bool

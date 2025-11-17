@@ -1,0 +1,6 @@
+---@class FUGCMobileCVarDefaults_TabRes
+---@field ID int32
+---@field Name FString
+---@field Value FString
+---@field Type int32
+---@field Epsilon int32

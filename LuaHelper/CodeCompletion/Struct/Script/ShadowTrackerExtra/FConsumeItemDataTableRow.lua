@@ -1,0 +1,8 @@
+---@class FConsumeItemDataTableRow
+---@field ConsumeItemID int32
+---@field Type EConsumeItemType
+---@field Category EConsumeItemCategory
+---@field ConsumeCD float
+---@field RecoverHealthPercentage float
+---@field MaxRecoverHealthPercentage float
+---@field RecoverEnegy float

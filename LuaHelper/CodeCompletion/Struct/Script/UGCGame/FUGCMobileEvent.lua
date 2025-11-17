@@ -1,0 +1,9 @@
+---@class FUGCMobileEvent
+---@field UUID uint32
+---@field bIsGlobalEvent uint8
+---@field bIsEnable uint8
+---@field EventCategory FName
+---@field WrapperClassPath FString
+---@field Wrapper UUGCMobileEventWrapper
+---@field OuterObject UObject
+---@field bOwnTheWrapper uint8

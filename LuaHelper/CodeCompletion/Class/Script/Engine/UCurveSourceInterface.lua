@@ -1,0 +1,4 @@
+---@class UCurveSourceInterface:UInterface
+---@field GetCurves:fun(OutValues:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCurveValue:fun(CurveName:FName):float
+---@field GetBindingName:fun():FName

@@ -1,0 +1,11 @@
+---@class UMovieSceneSkeletalAnimationSection:UMovieSceneSection
+---@field Params FMovieSceneSkeletalAnimationParams
+---@field AnimSequence_DEPRECATED UAnimSequence
+---@field Animation_DEPRECATED UAnimSequenceBase
+---@field StartOffset_DEPRECATED float
+---@field EndOffset_DEPRECATED float
+---@field PlayRate_DEPRECATED float
+---@field bReverse_DEPRECATED uint8
+---@field bClearPose_DEPRECATED uint8
+---@field bSetSequenceEvalReinitStartPosition_DEPRECATED uint8
+---@field SlotName_DEPRECATED FName

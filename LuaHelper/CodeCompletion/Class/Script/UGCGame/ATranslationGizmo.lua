@@ -1,0 +1,13 @@
+---@class ATranslationGizmo:ABaseGizmo
+---@field GetTransformDomainVector:fun(Domain:ETransformationDomain,LookingVector:FVector):FVector
+---@field MoveAABB:fun(DeltaTransform:FTransform)
+---@field SetAABB:fun(InAABB:FBox)
+---@field TranslationGizmoGetDeltaTransform:fun(LookingVector:FVector,RayStartPoint:FVector,RayEndPoint:FVector,Domain:ETransformationDomain,DragDomain:ETransformationDomain,Offset:FVector):FTransform
+---@field TranslationGizmoGetSnappedTransform:fun(outFinalDeltaBetweenTarAndSnapDelta:FTransform,DeltaTransform:FTransform,Domain:ETransformationDomain,SnappingValue:float,LookingVector:FVector):FTransform,FTransform
+---@field XY_PlaneBox UBoxComponent
+---@field YZ_PlaneBox UBoxComponent
+---@field XZ_PlaneBox UBoxComponent
+---@field XYZ_Sphere USphereComponent
+---@field GizmoLength int32
+---@field MaxDisToCamera float
+---@field MaxDeltaPerMove float

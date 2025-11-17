@@ -1,0 +1,6 @@
+---@class UBlockyPresetItemWidget:UUAEUserWidget
+---@field SetPresetDesc_BP:fun(presetDesc:UPresetDesc)
+---@field SetImageShowIcon:fun(Image:UImage)
+---@field Desc UPresetDesc
+---@field Host UBlockyPresetWidget
+---@field SubScrollBox UScrollBox

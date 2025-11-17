@@ -1,0 +1,2 @@
+---@class UUAEBuildSkillUIDMapLogic:UObject
+---@field CheckPath ULuaArrayHelper

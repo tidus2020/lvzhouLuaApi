@@ -1,0 +1,17 @@
+---@class FGrassVariety
+---@field GrassMesh UStaticMesh
+---@field GrassDensity float
+---@field bUseGrid bool
+---@field PlacementJitter float
+---@field StartCullDistance int32
+---@field EndCullDistance int32
+---@field MinLOD int32
+---@field Scaling EGrassScaling
+---@field ScaleX FFloatInterval
+---@field ScaleY FFloatInterval
+---@field ScaleZ FFloatInterval
+---@field RandomRotation bool
+---@field AlignToSurface bool
+---@field bUseLandscapeLightmap bool
+---@field LightingChannels FLightingChannels
+---@field bReceivesDecals bool

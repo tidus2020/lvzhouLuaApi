@@ -1,0 +1,120 @@
+---@class USTExtraSnowLeopardVehMovementCom:USTExtraMyriapodVehMovementCom
+---@field ClimbEnd:fun(deltaTime:float,CurClimbResult:EClimbResult,waklType:int32)
+---@field GetRotationAdjustNormal:fun(InRot:FRotator,InNormal:FVector):FRotator
+---@field AllClimb:fun(ClimbTargetLoc:FVector,ClimbTargetRot:FRotator,ClimbStartLoc:FVector,ClimbStartRot:FRotator,wallNormal:FVector)
+---@field ServerClimb:fun(ClimbTargetLoc:FVector,ClimbTargetRot:FRotator,ClimbStartLoc:FVector,ClimbStartRot:FRotator,wallNormal:FVector)
+---@field ClientAdjustCustomMovement123:fun(TimeStamp:float,NewLoc:FVector,NewRot:FRotator,ClimbTargetLoc:FVector,ClimbTargetRot:FRotator,ServerMovementMode:uint8,SetverEClimbState:uint8,climbResult:uint8,fServerClimbEndTime:float,fServerClimbOutTime:float)
+---@field ClientAdjustCustomMovement:fun(TimeStamp:float,NewLoc:FVector,NewRot:FRotator,ServerMovementMode:uint8)
+---@field GetPredictVelocity:fun(PredictTime:float):FVector
+---@field GetMaxAcceleration:fun():float
+---@field GetDesireAcceleration:fun():float
+---@field CalculateVelocityWithResistance:fun(DeltaTime:float,bFluid:bool)
+---@field OnRep_ReplicatedClimbMovement:fun()
+---@field MaxRunAcceleration float
+---@field MaxSwimAcceleration float
+---@field MaxRunSpeed float
+---@field fBrakeToStopTime float
+---@field fBrakeMinSpeedToCleanSpeed float
+---@field fAllowStandByJumpSpeed float
+---@field FallAngularSpeedFactor float
+---@field FallSpeedAccFactor float
+---@field TurnSpeedAttenuateFactor float
+---@field bHandJumpUseCurve bool
+---@field bCalcVelocityUseActorForward bool
+---@field bPhysRotationSucceed bool
+---@field BeforeRotationActorForward FVector
+---@field bOpenSlideAlongSurface bool
+---@field fAccWhenFalling float
+---@field ReplicatedClimbMovement FClimbMovementInfo
+---@field SnowLeopardVehicle ASTExtraSnowLeopardVehicle
+---@field fSerioueInjurySpeed float
+---@field fTurnStartLerpSpeed float
+---@field fTurnEndLerpSpeed float
+---@field PhysicsRotationUseActorPitch bool
+---@field JumpRotBoneName FName
+---@field bJumpRotUpdateComponent bool
+---@field fMaxVelocityAndForwardAngle float
+---@field bUseNewRotator bool
+---@field bDrawDebugPhysicsRotation bool
+---@field bClimbRotateActorEnable bool
+---@field bDrawDebug bool
+---@field bTryClimbDrawDebug bool
+---@field fEnterClimbDis float
+---@field fObstacleJumpSquared2DDis float
+---@field fEnterClimbWallHeight float
+---@field fClimbWallNormalAndUpAngle float
+---@field fClimbAngle float
+---@field fAllowClimbObsHeight float
+---@field fMaxClimbHeight float
+---@field fClimbTopCheckHeight float
+---@field fMinClimbHeight float
+---@field fCheckTopTraceHeight float
+---@field bCheckWallHeightUseOld bool
+---@field fCheckWallHeightSweepLength float
+---@field fCheckWallHeightBoxXReduce float
+---@field fCheckTopOffsetAlongWallNormal float
+---@field fClimbMoveZDisToWall float
+---@field bCheckWallUseBox bool
+---@field fMaxDisSquToClimbTarget2D float
+---@field fTryClimbTraceDownCapsuleRadius float
+---@field fTryClimbTraceDownCapsuleLength float
+---@field ChooseClimbSpeedLinearVelocity float
+---@field ClimbOutSpeed float
+---@field ClimbHighSpeed float
+---@field ClimbLowSpeed float
+---@field StartClimbLocSpeed float
+---@field StartClimbRotSpeed float
+---@field bUseLineTraceNormal bool
+---@field ChangeRotSpeed float
+---@field RecoverRotSpeed float
+---@field ClimbLocToTarLocDisSeq2D float
+---@field ClimbThreshold float
+---@field ClimbSucceedCheckOffset float
+---@field fClimbFailedBoxCheckOffset float
+---@field fClimbEndUpMoveTime float
+---@field fClimbEndForwardMoveTime float
+---@field fClimbOutMoveTime float
+---@field fClimbOutUseSpeed bool
+---@field fDsClimbEndTimeTolerance float
+---@field ClimbSucceedMoveSpeed float
+---@field CannotClimbTag FName
+---@field ClimbEndMoveCurve UCurveVector
+---@field ClimbBoxOffset FVector
+---@field ClimbBoxOffsetInBoxComponent FVector
+---@field ClimbBox FVector
+---@field bClimbUseBoxSweep bool
+---@field fTryClimbSweepZOffset float
+---@field fEnterCacheTopCheckOffset float
+---@field bLimitCacheTopHight bool
+---@field fLimitCacheTopHightOffset float
+---@field TryClimbCalcWallHeightUseBP bool
+---@field bAdjustLowWall bool
+---@field fLowWallHeight float
+---@field bLowWall bool
+---@field fLowWallCatchTopPlayRate float
+---@field fCatchTopPlayRate float
+---@field AdjustFloorSpeed float
+---@field AdjustFloorAngularSpeed float
+---@field climbState EClimbState
+---@field climbResult EClimbResult
+---@field bCloseServerPrecentPenetratingClimb bool
+---@field CurrentWall FFindFloorResult
+---@field bPhysicsRotationSetActorRotation bool
+---@field AdjustRotatorNormalChangeMinValue float
+---@field AdjustActorRotMinValueWithTargetRot float
+---@field bUseActorUp bool
+---@field CurFloornormal FVector
+---@field bAdjustRotUseBoxSweep bool
+---@field AdjustRotatorBoxExtent FVector
+---@field AdjustRotatorCapsuleRadius float
+---@field AdjustRotatorCapsuleLength float
+---@field AdjustRotatorOffset FVector
+---@field DrawDebugAjustRotatorCheck bool
+---@field fAdjustRotatorPitchMax float
+---@field fAdjustRotatorNormalAngleCheck float
+---@field fMinAdjustRotatoSpeedInFalling float
+---@field bAjustRotatorDoubleCheck bool
+---@field bOpenForceNoCombineWhenCatchTop bool
+---@field bClimbTopUseBodyBoxCheck bool
+---@field fClimbTopUseBodyBoxCheckZReduce float
+---@field fClimbOutSweepStartOffset float

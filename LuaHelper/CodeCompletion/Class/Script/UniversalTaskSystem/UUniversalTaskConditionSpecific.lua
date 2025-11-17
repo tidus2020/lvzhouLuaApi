@@ -1,0 +1,2 @@
+---@class UUniversalTaskConditionSpecific:UUniversalTaskConditionNode
+---@field FuncNameKey FTaskFuncNameSelector

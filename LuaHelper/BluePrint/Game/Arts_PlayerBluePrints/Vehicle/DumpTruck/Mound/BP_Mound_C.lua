@@ -1,0 +1,19 @@
+---@class BP_Mound_C:AUAERegionActor
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field VehicleStaticMeshComp UStaticMeshComponent
+---@field ParticleSystem UParticleSystemComponent
+---@field StaticMeshComp UStaticMeshComponent
+---@field DefaultSceneRoot USceneComponent
+---@field StaticMeshArrArr ULuaArrayHelper
+---@field OverlapDestroyActorPathArr ULuaArrayHelper
+---@field OverlapDestroyObjectTypes ULuaArrayHelper
+---@field OverlapBoxScale float
+---@field HandleOnActorWhenDestroyPathArr ULuaArrayHelper
+---@field VehicleStaticMeshScaleArr ULuaArrayHelper
+---@field DustCreateSoundPath FSoftObjectPath
+---@field DustImpactSoundPath FSoftObjectPath
+---@field DustDisappearSoundPath FSoftObjectPath
+---@field MoundMgrLuaPath FString
+---@field CameraShakeDist float
+---@field CameraShakeScale float

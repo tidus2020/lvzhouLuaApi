@@ -1,0 +1,9 @@
+---@class FExtendToolsTabConfig
+---@field KeyName FString
+---@field Priority int32
+---@field TabUIText FString
+---@field TabUIImage FSoftObjectPath
+---@field DisplayGameModeTypeList ULuaArrayHelper
+---@field DisplayGameModeIDList ULuaArrayHelper
+---@field DisplayMenuKeyList ULuaArrayHelper
+---@field DisplayConditionList ULuaArrayHelper

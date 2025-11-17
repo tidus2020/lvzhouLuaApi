@@ -1,0 +1,55 @@
+---@class UReportStringMsgToTLogComponent:UGameModeBaseComponent
+---@field LuaGetMapID:fun():FString
+---@field LuaGetSubModeID:fun():FString
+---@field CalcuCellTreasureBoxCount:fun()
+---@field PrintCellTreasureBoxCount:fun()
+---@field UpdateTreasureBox:fun(TreasureBoxLoc:FVector,Add:bool)
+---@field CalcuCellPickupItemCount:fun()
+---@field PrintCellPickupItemCount:fun()
+---@field UpdatePickupItem:fun(PickupLoc:FVector,Add:bool)
+---@field LuaHeartBeat:fun(InPlayerNum:int32,InAiNum:int32,PawnCountList:ULuaArrayHelper):ULuaArrayHelper
+---@field HeartBeat:fun()
+---@field CalcuMLAI:fun(bAdd:bool)
+---@field CalcuPawn:fun(BPName:FString,Ai:bool,Add:bool)
+---@field LuaReportStringMsg:fun(ReportType:FString,Msg:FString,bDsAgent:bool)
+---@field LuaBeginPlay:fun()
+---@field ReportStringMsg:fun(bToDsAgent:bool)
+---@field PreReportStringMsg:fun()
+---@field AddStringMsg:fun(ReportType:FString,ReportSubType:FString,ReportKeyWords:FString,ReportKeyWordsCount:int32,bReplace:bool,StatType:int32)
+---@field AddExcludeReportSubType:fun(Key:FString)
+---@field AddReportType:fun(Key:FString)
+---@field GetLuaModule:fun():FString
+---@field PlayerLogout:fun(PC:ASTExtraPlayerController)
+---@field PlayerLogin:fun(PC:ASTExtraPlayerController)
+---@field ReportedOnce bool
+---@field ConfigReportType ULuaArrayHelper
+---@field ConfigExcludeReportType ULuaArrayHelper
+---@field MsgMaxLen int32
+---@field HeartBeatFrequence float
+---@field CurHeartBeatFrequence float
+---@field HeartBeatReported bool
+---@field TLogReportTypeInfoMap ULuaMapHelper
+---@field PawnCountMap ULuaMapHelper
+---@field PlayerNum int32
+---@field AiNum int32
+---@field PickupCount int32
+---@field PickupTotal int32
+---@field TreasureBoxCount int32
+---@field TreasureBoxTotal int32
+---@field bAiNumNegative bool
+---@field PickupItemCellSize int32
+---@field PickupItemCellMax int32
+---@field StatPickupItemCellMax int32
+---@field CurPickupItemCellMax int32
+---@field HitPickupItemCellMaxCount int32
+---@field CellPickupItemCountMap ULuaMapHelper
+---@field TreasureBoxCellSize int32
+---@field TreasureBoxCellMax int32
+---@field StatTreasureBoxMax int32
+---@field CurTreasureBoxCellMax int32
+---@field HitTreasureBoxCellMaxCount int32
+---@field CellTreasureBoxCountMap ULuaMapHelper
+---@field SubModeID FString
+---@field MapID FString
+---@field GameMinute int32
+---@field TeamIDList ULuaArrayHelper

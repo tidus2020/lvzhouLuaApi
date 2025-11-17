@@ -1,0 +1,2 @@
+---@class FConnectEMechanicalArmType
+---@field ConnectEMechanicalArmTypeList ULuaArrayHelper

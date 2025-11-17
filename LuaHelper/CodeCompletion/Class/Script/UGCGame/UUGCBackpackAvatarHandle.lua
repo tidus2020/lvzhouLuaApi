@@ -1,0 +1,55 @@
+---@class UUGCBackpackAvatarHandle:UBackpackAvatarHandle
+---@field SetCustomData_Duability:fun(NewDuability:float):bool
+---@field GetCustomData_Duability:fun():float
+---@field OnDurabilityChanged:fun(OriginDurability:float,ChangedDurability:float) @当物品耐久度变化时执行; 可重载并自定义; DS 被调用;; @param OriginDurability原始耐久度; @param ChangedDurability 改变后的耐久度
+---@field OnCharacterAttrChangedWithDetailEvent:fun(owner:AActor,attrName:FString,deltaVal:float,resultVal:float)
+---@field GetOverrideSocketName:fun():FName
+---@field GetMeshAttachTransform:fun():FStructureTransform
+---@field HandleDisuse_UBattleItemHandleBase:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse_UBattleItemHandleBase:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field GetBodyDurabilityIndexName:fun():FString
+---@field ItemID int32
+---@field ItemName FString
+---@field BackpackSimple FString
+---@field IconTexture FSoftObjectPath
+---@field CanUse bool
+---@field CanDrop bool
+---@field CanRemove bool
+---@field ItemDetail FString
+---@field PickupDetail FString
+---@field Tags ULuaArrayHelper
+---@field ItemQuality int32
+---@field CustomizedType FString
+---@field PickupWrapperMesh FSoftObjectPath
+---@field TransformOffset FTransform
+---@field ShouldPersist bool
+---@field UnitWeightConfig float
+---@field WeightforOrder int32
+---@field ClassesTags ULuaMapHelper
+---@field bAutoTryEquip bool
+---@field Slots ULuaArrayHelper
+---@field PickUpSound FString
+---@field PickUpBank FString
+---@field DropSound FString
+---@field DropBank FString
+---@field EquipSound FString
+---@field EquipBank FString
+---@field UnEquipSound FString
+---@field UnEquipBank FString
+---@field DeadDropItemType EDeadDropItemType
+---@field EquipPESkillList ULuaArrayHelper
+---@field AttrModifyItemSimpleList ULuaArrayHelper
+---@field EquipingPESkillList ULuaArrayHelper
+---@field EquipingAttrModifyItemIDList ULuaArrayHelper
+---@field ReloadID int32
+---@field bOverrideCustomMesh bool
+---@field CustomStMesh UStaticMesh
+---@field MeshAttachTransform FStructureTransform
+---@field ForceShowAvatar bool
+---@field HeadDamageReduceAttr float
+---@field BodyDamageReduceAttr float
+---@field BackpackCellAttr int32
+---@field ItemLevel int32
+---@field NewDurability float
+---@field DamageReduceModifierName FName
+---@field DuabilityDataName FString

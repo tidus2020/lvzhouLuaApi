@@ -1,0 +1,4 @@
+---@class FGameplayTask_Charge_Data
+---@field MinChargeTime float
+---@field FullChargeTime float
+---@field MaxChargeTime float

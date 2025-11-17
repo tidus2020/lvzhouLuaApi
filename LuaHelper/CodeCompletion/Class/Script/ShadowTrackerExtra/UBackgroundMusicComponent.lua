@@ -1,0 +1,3 @@
+---@class UBackgroundMusicComponent:UActorComponent
+---@field BGMRegisters ULuaArrayHelper
+---@field ActiveMusicRegister UBackgroundMusicRegister

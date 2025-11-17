@@ -1,0 +1,4 @@
+---@class UVisualLoggerKismetLibrary:UBlueprintFunctionLibrary
+---@field LogBox fun(WorldContextObject:UObject,BoxShape:FBox,Text:FString,ObjectColor:FLinearColor,LogCategory:FName)
+---@field LogLocation fun(WorldContextObject:UObject,Location:FVector,Text:FString,ObjectColor:FLinearColor,Radius:float,LogCategory:FName)
+---@field LogText fun(WorldContextObject:UObject,Text:FString,LogCategory:FName)

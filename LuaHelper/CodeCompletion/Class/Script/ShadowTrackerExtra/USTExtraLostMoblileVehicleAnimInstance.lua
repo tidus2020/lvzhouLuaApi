@@ -1,0 +1,12 @@
+---@class USTExtraLostMoblileVehicleAnimInstance:USTVehicleAnimInstance
+---@field OwnerVehicle ASTExtraLostMobileVehicle
+---@field WheelsOffsets ULuaArrayHelper
+---@field WheelRot ULuaArrayHelper
+---@field YawRotSpeed float
+---@field RotSpeedFactor float
+---@field bIgnoreZAxisVel bool
+---@field bCalcReverse bool
+---@field IsShooting bool
+---@field WeaponState ULuaArrayHelper
+---@field MinVelocityShowAnim float
+---@field SuspensionExtendSpeed float

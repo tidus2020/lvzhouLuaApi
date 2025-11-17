@@ -1,0 +1,5 @@
+---@class ERenderFocusRule
+---@field Always int32
+---@field NonPointer int32
+---@field NavigationOnly int32
+---@field Never int32

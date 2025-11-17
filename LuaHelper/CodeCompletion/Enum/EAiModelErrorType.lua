@@ -1,0 +1,12 @@
+---@class EAiModelErrorType
+---@field EAET_None int32
+---@field EAET_BadLogic int32
+---@field EAET_BadLink int32
+---@field EAET_BadService int32
+---@field EAET_BadPredict int32
+---@field EAET_BadGameStart int32
+---@field EAET_BadAIAllocate int32
+---@field EAET_BadModeMapMatch int32
+---@field EAET_BadAIPartnerGameStart int32
+---@field EAET_BadAIPartnerJoin int32
+---@field EAET_BadAIPartnerState int32

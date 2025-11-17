@@ -1,0 +1,1 @@
+---@class UBackpackCharacterAvatarAEAbility_UseConsumables:UBackpackCharacterAvatarActionEffectAbilityHandle

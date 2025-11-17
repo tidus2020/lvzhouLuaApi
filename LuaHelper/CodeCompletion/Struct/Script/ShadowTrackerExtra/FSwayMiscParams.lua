@@ -1,0 +1,6 @@
+---@class FSwayMiscParams
+---@field ScopingSpeed float
+---@field CenterRotateZero float
+---@field ShakeOffsetZero float
+---@field ShakeVelocityZero float
+---@field SightAlphaMap ULuaMapHelper

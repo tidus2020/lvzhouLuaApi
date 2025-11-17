@@ -1,0 +1,4 @@
+---@class FHeavyWeaponBoxSpawnFlow
+---@field BoxName FString
+---@field SpawnTime int64
+---@field SpawnLocation FString

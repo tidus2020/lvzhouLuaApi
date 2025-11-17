@@ -1,0 +1,3 @@
+---@class FVectorRK4SpringInterpolator
+---@field StiffnessConstant float
+---@field DampeningRatio float

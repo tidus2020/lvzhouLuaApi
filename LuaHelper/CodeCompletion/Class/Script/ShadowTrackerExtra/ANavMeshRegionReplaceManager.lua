@@ -1,0 +1,12 @@
+---@class ANavMeshRegionReplaceManager:AActor
+---@field SpawnLostTombRoomBuildConfig:fun()
+---@field ReplaceRegionNavMeshAtLoc:fun(InLoc:FVector,InReplaceKey:FString)
+---@field ReplaceRegionNavMesh:fun(InReplaceArgs:FString)
+---@field GetNavMeshRegionReplaceManager fun(WorldContextObject:UObject):ANavMeshRegionReplaceManager
+---@field NavMeshRegionReplaceList ULuaArrayHelper
+---@field NavDynamicExtLinkTileCoords ULuaArrayHelper
+---@field DebugReplaceKey FString
+---@field AutoFillPathFormat FString
+---@field LostTombRoomConfig ULostTomb_RoomConfig
+---@field LostTombRoomRegionOffset FVector
+---@field LostTombRoomRegionBoxExtent FVector

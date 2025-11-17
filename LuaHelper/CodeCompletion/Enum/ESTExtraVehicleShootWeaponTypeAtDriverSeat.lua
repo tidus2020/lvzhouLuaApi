@@ -1,0 +1,8 @@
+---@class ESTExtraVehicleShootWeaponTypeAtDriverSeat
+---@field VSWT_Flamethrower int32
+---@field VSWT_TankRPG int32
+---@field VSWT_Gatlin int32
+---@field VSWT_HelicopterGatlin int32
+---@field VSWT_HelicopterRPG int32
+---@field VSWT_CoaxialGatlin int32
+---@field VSWT_None int32

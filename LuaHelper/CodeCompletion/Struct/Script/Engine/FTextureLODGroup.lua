@@ -1,0 +1,9 @@
+---@class FTextureLODGroup
+---@field Group TextureGroup
+---@field LODBias int32
+---@field NumStreamedMips int32
+---@field MipGenSettings TextureMipGenSettings
+---@field MinLODSize int32
+---@field MaxLODSize int32
+---@field MinMagFilter FName
+---@field MipFilter FName

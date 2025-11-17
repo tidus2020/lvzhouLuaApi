@@ -1,0 +1,19 @@
+---@class USynthComponent:USceneComponent
+---@field SetSubmixSend:fun(Submix:USoundSubmix,SendLevel:float)
+---@field IsPlaying:fun():bool
+---@field Stop:fun()
+---@field Start:fun()
+---@field bAutoDestroy uint8
+---@field bStopWhenOwnerDestroyed uint8
+---@field bAllowSpatialization uint8
+---@field bOverrideAttenuation uint8
+---@field AttenuationSettings USoundAttenuation
+---@field AttenuationOverrides FSoundAttenuationSettings
+---@field ConcurrencySettings USoundConcurrency
+---@field SoundClass USoundClass
+---@field SourceEffectChain USoundEffectSourcePresetChain
+---@field SoundSubmix USoundSubmix
+---@field SoundSubmixSends ULuaArrayHelper
+---@field bIsUISound uint8
+---@field Synth USynthSound
+---@field AudioComponent UAudioComponent

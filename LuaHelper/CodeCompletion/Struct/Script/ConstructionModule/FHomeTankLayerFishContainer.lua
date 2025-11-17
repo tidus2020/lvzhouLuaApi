@@ -1,0 +1,2 @@
+---@class FHomeTankLayerFishContainer
+---@field FishList ULuaArrayHelper

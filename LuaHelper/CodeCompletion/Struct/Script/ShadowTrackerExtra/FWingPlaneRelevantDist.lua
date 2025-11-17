@@ -1,0 +1,3 @@
+---@class FWingPlaneRelevantDist
+---@field WingPlane ACallerWingPlane
+---@field Distance2D float

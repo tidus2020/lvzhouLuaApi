@@ -1,0 +1,4 @@
+---@class UUGCMobileMotion_Pendulum:UUGCMobileMotionBase
+---@field GetLuaModule:fun():FString
+---@field MiddleValueCycle float
+---@field MaxTickRotate FVector

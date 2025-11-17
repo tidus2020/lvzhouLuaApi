@@ -1,0 +1,2 @@
+---@class FLeftQueueReferenceInfo
+---@field ReferenceList ULuaArrayHelper

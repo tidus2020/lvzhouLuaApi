@@ -1,0 +1,1 @@
+---@class AFlyAnimalAIController:AAnimalAIController

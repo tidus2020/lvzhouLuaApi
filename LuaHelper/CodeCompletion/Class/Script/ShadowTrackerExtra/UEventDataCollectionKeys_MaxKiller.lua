@@ -1,0 +1,3 @@
+---@class UEventDataCollectionKeys_MaxKiller:UEventDataCollectionKeys
+---@field GetType fun(ReturnValue:FString)
+---@field GetUId fun(ReturnValue:FString)

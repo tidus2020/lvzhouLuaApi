@@ -1,0 +1,4 @@
+---@class UInterpTrackDirector:UInterpTrack
+---@field CutTrack ULuaArrayHelper
+---@field bSimulateCameraCutsOnClients uint8
+---@field PreviewCamera ACameraActor

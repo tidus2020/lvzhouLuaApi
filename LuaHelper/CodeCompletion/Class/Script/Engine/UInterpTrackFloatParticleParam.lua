@@ -1,0 +1,2 @@
+---@class UInterpTrackFloatParticleParam:UInterpTrackFloatBase
+---@field ParamName FName

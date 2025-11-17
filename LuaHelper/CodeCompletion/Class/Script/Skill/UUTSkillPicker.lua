@@ -1,0 +1,7 @@
+---@class UUTSkillPicker:UUTSkillBaseWidget
+---@field TickPicker:fun(DeltaTime:float):bool
+---@field PickTargets:fun(OriginPoint:FVector):bool
+---@field BaseData FUTSkillPickerCreateData
+---@field PickedResultTargets ULuaArrayHelper
+---@field IgnoreTargets ULuaArrayHelper
+---@field Filters ULuaArrayHelper

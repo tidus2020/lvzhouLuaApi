@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBreakDoor
+---@field Add:fun(Callback:fun(BreakDoorNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BreakDoorNum:int32),DelegateWrapper:UObject)

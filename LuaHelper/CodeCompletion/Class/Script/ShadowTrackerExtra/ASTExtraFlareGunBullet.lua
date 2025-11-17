@@ -1,0 +1,19 @@
+---@class ASTExtraFlareGunBullet:ASpecialBulletBase
+---@field SphereComponent USphereComponent
+---@field ParticleComp UParticleSystemComponent
+---@field CallSuperAirDropHeight float
+---@field Phase1LastTime float
+---@field Phase2FallZSpeed float
+---@field CallSuperAirSropRadius float
+---@field ParticleScaleParamByDistanceToCamera float
+---@field ForceAirDropType EAirDropType
+---@field AirDropVehiclePath FString
+---@field CallSuccessMsgTipID int32
+---@field TeammateCallSuccessMsgTipID int32
+---@field CacheAirDropType EAirDropType
+---@field WingmanMeshClass UStaticMesh
+---@field WingmanMaterialClass UMaterialInterface
+---@field WingmanParticleClass UParticleSystem
+---@field WingmanBattleAkAudioEventClass UAkAudioEvent
+---@field WingmanEffect FWingmanEffect
+---@field CacheOwnerPlayer ASTExtraBaseCharacter

@@ -1,0 +1,4 @@
+---@class FAirDropBoxParams
+---@field AirdropBoxFallingPosition FVector
+---@field AirdropBoxClass UClass
+---@field AirdropBoxName FString

@@ -1,0 +1,5 @@
+---@class FPropertyPathSegment
+---@field Name FName
+---@field ArrayIndex int32
+---@field Struct UStruct
+---@field Field UField

@@ -1,0 +1,5 @@
+---@class EBuildingPositionType
+---@field BPT_NONE int32
+---@field BPT_NEAR int32
+---@field BPT_FAR int32
+---@field BPT_MAX int32

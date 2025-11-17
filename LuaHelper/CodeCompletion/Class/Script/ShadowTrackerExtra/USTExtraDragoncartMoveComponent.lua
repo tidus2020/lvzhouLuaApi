@@ -1,0 +1,8 @@
+---@class USTExtraDragoncartMoveComponent:USTExtraAircraftMovementComponent
+---@field MaxUpDownPitch float
+---@field MaxUpDownPitchSpeedZ float
+---@field UpDownPitchNoInputScale float
+---@field UpDownPitchSmoothFactor float
+---@field DisableGoDownHeight float
+---@field MinDownDisToLand float
+---@field DeltaAccFactor float

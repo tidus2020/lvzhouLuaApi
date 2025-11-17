@@ -1,0 +1,5 @@
+---@class FComboButtonStyle
+---@field ButtonStyle FButtonStyle
+---@field DownArrowImage FSlateBrush
+---@field MenuBorderBrush FSlateBrush
+---@field MenuBorderPadding FMargin

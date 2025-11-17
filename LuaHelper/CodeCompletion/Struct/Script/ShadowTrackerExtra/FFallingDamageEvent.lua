@@ -1,0 +1,2 @@
+---@class FFallingDamageEvent
+---@field FallingSpeed FVector

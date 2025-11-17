@@ -1,0 +1,17 @@
+---@class UDecalComponent:USceneComponent
+---@field CreateDynamicMaterialInstance:fun():UMaterialInstanceDynamic
+---@field GetDecalMaterial:fun():UMaterialInterface
+---@field SetDecalMaterial:fun(NewDecalMaterial:UMaterialInterface)
+---@field SetSortOrder:fun(Value:int32)
+---@field SetFadeScreenSize:fun(NewFadeScreenSize:float)
+---@field SetFadeOut:fun(StartDelay:float,Duration:float,DestroyOwnerAfterFade:bool)
+---@field GetFadeDuration:fun():float
+---@field GetFadeStartDelay:fun():float
+---@field DecalMaterial UMaterialInterface
+---@field SortOrder int32
+---@field FadeScreenSize float
+---@field FadeStartDelay float
+---@field FadeDuration float
+---@field bDestroyOwnerAfterFade uint8
+---@field bBakeWithLandscape uint8
+---@field DecalSize FVector

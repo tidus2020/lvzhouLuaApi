@@ -1,0 +1,80 @@
+---@class USTCharacterNearDeathComp:UActorComponent
+---@field GetAnybodyCanHelp:fun():bool
+---@field HandlePawnAnimInstanceChanged:fun(Character:ASTExtraBaseCharacter)
+---@field HandleCharacterMovementModeChanged:fun(Character:ACharacter,PrevMovementMode:EMovementMode,PreviousCustomMode:uint8)
+---@field HandleCharacterHealthStatusChanged:fun(PrevStatus:ECharacterHealthStatus,NewStatus:ECharacterHealthStatus)
+---@field HandlePawnOwnerStateChanged:fun(State:EPawnState)
+---@field ManuallyNotifyHUD:fun()
+---@field ClientNotifySuicideHUD:fun()
+---@field SetIsDirectlyDie:fun(bIsDirectlyDie:bool)
+---@field HasAnyTeamatesCanHelp:fun(bIgnoreSelf:bool):bool
+---@field EnterSwimWhileDying:fun()
+---@field CanSwimWhenNearDeath:fun():bool
+---@field ClearNearDeathTeammateIfNeeded:fun(bIgnoreSelf:bool)
+---@field IsNearDeathInvincible:fun():bool
+---@field AddDeadBuff:fun()
+---@field TryGotoZombieStatus:fun(_EventInstigator:AController,bIgnoreSelf:bool):bool
+---@field TryGotoLastBreathOrZombie:fun(EventInstigator:AController,DamageCauser:AActor,DamageEvent:FDamageEvent,_finalDamage:float,IsDamageFromVehicleExplode:bool):bool
+---@field SuicideWhenNearDeathServer:fun()
+---@field SuicideWhenNearDeath:fun()
+---@field S2C_BeCarriedByOther:fun(ByWho:ACharacter,IsTurnInfo:bool)
+---@field S2C_CarryOther:fun(CarryWho:ACharacter,IsTurnInfo:bool)
+---@field S2C_HelpSelf:fun(IsTurnInfo:bool,InReduceTime:float,AutoRescue:bool,ServerTime:float)
+---@field S2C_BeHelpedByOther:fun(ByWho:ACharacter,IsTurnInfo:bool,InReduceTime:float)
+---@field S2C_HelpOther:fun(HelpWho:ACharacter,IsTurnInfo:bool,InReduceTime:float)
+---@field GetRestoredHealth:fun():float
+---@field RescueFinishSuccessfully:fun(HealthAddtive:int32)
+---@field OnRep_BreathChanged:fun()
+---@field DoFinishLastBreath:fun()
+---@field SetHealthSafety:fun(AddVal:float):float
+---@field MakeSureOwnerEnterDeadState:fun()
+---@field AddHealthSafety:fun(AddVal:float,ForceIgnoreInvinceTime:bool):float
+---@field GetBreathMax:fun():float
+---@field GetBreath:fun():float
+---@field IsHealthAlive:fun():bool
+---@field IsHaveLastBreathStatus:fun():bool
+---@field IsFinishedLastBreathStatus:fun():bool
+---@field InitializeOwner:fun(TempPawn:APawn)
+---@field NearDeath_Swim_AnimInstanceClass FSoftClassPath
+---@field OnRescueSucceedWithRef ULuaMulticastDelegateOnRescueSucceedWithRef
+---@field DeadBuffName FName
+---@field BreathMax float
+---@field AssistAccountableDuration float
+---@field EnterNearDeathDamageInvincibleTime float
+---@field RescuingDelayTime float
+---@field RescueFinishPoseStateIfSwimming ESTEPoseState
+---@field ShouldBroadcastTipsToHealthyTeammate bool
+---@field TipsIDToHealthTeammate int32
+---@field IsTurnOnDebugSameTeamAccountable bool
+---@field CurveLayeredDeathInterval UCurveFloat
+---@field MaxDeathTimes int32
+---@field ZombieInitHealth float
+---@field NearDeathAttrModifyNames ULuaArrayHelper
+---@field IsDirectlyDie bool
+---@field HealthStatusOnServer ECharacterHealthStatus
+---@field LastHealthStatusOnServer ECharacterHealthStatus
+---@field ActivityCountdownUIName FName
+---@field CachedActivityCountdownUIName FName
+---@field BreathReduceRate float
+---@field NDExtraDecreaseRate float
+---@field NDDecreaseRate float
+---@field PawnOwner ASTExtraBaseCharacter
+---@field EnterNearDeathSeconds float
+---@field bIsShowingSuicideButton bool
+---@field bIsThereEnemyInSurrounding bool
+---@field CheckEnemyInterval float
+---@field CheckEnemyRadius float
+---@field CheckEnemyNotifyDelayTime float
+---@field CachedCheckEnemyInterval float
+---@field Breath float
+---@field UsePercentageRatherThanValue bool
+---@field NearDeathRestoredOrignalHealth int32
+---@field NearDeathRestoredOrignalBreathAmount int32
+---@field Percentage int32
+---@field EventInstigatorRecorded AController
+---@field DamageCauserRecorded AActor
+---@field DamageEventRecorded FDamageEvent
+---@field MinRecordDeDownTime float
+---@field MaxRecordDeDownTDistance float
+---@field bFatalDamageByFriendUnit bool
+---@field bAnybodyCanHelp bool

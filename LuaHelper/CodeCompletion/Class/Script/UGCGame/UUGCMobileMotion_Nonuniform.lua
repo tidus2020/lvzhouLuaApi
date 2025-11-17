@@ -1,0 +1,2 @@
+---@class UUGCMobileMotion_Nonuniform:UUGCMobileMotionBase
+---@field ExerciseType EUGCMobileNonUniformMotionExerciseType

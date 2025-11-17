@@ -1,0 +1,4 @@
+---@class FGameplayTask_ReplaceCharJumpAnimData
+---@field JumpType ECharacterJumpType
+---@field PoseAnimList ULuaArrayHelper
+---@field FPPPoseAnimList ULuaArrayHelper

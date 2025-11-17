@@ -1,0 +1,3 @@
+---@class UBTService_CheckLocInSpawnerRange:UBTService
+---@field TargetLoc FBlackboardKeySelector
+---@field SpawnerActor FBlackboardKeySelector

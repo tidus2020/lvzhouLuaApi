@@ -1,0 +1,3 @@
+---@class FDeliveryPlayerConfig
+---@field DeliveryItem ULuaArrayHelper
+---@field RightRatingSection float

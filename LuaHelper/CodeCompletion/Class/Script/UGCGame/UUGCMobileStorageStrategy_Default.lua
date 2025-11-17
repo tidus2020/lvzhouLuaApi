@@ -1,0 +1,1 @@
+---@class UUGCMobileStorageStrategy_Default:UObject

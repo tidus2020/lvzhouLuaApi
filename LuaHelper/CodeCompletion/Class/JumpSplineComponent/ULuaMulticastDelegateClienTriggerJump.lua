@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateClienTriggerJump
+---@field Add:fun(Callback:fun(JumpActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(JumpActor:AActor),DelegateWrapper:UObject)

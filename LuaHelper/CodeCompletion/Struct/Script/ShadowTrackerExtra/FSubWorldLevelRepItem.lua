@@ -1,0 +1,3 @@
+---@class FSubWorldLevelRepItem
+---@field SubWorldID FString
+---@field LevelTypeIndexList ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class FLuaNetworkRemoteContent
+---@field Type ELuaNetworkRemoteContentType
+---@field TargetObject UObject
+---@field Content ULuaArrayHelper
+---@field NetworkObjects ULuaArrayHelper
+---@field NetworkStructs ULuaArrayHelper
+---@field DebugInfo FLuaNetworkRemoteContentDebugInfo

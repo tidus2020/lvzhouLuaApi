@@ -1,0 +1,5 @@
+---@class UTriggerCondition_Blueprint:UTriggerCondition
+---@field GetOuterWorld_BlueprintScript:fun():UWorld
+---@field IsSatisfy_BlueprintScript:fun():bool
+---@field NodeName FString
+---@field Parameters ULuaMapHelper

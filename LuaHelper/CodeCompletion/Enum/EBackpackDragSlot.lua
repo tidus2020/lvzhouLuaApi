@@ -1,0 +1,10 @@
+---@class EBackpackDragSlot
+---@field BPDS_None int32
+---@field BPDS_MainShootWeapon1 int32
+---@field BPDS_MainShootWeapon2 int32
+---@field BPDS_SubShootWeapon int32
+---@field BPDS_MeleeWeapon int32
+---@field BPDS_Helmet int32
+---@field BPDS_ArmoredVest int32
+---@field BPDS_Package int32
+---@field BPDS_Grenade int32

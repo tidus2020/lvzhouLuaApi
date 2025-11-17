@@ -1,0 +1,1 @@
+---@class AAINavLinkVolume:AVolume

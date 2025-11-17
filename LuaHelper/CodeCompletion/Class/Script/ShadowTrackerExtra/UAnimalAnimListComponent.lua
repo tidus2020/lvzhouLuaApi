@@ -1,0 +1,3 @@
+---@class UAnimalAnimListComponent:USimpleAnimListBaseComponent
+---@field AnimalAnimDatas ULuaArrayHelper
+---@field AnimalMoveAnimSpeeds ULuaArrayHelper

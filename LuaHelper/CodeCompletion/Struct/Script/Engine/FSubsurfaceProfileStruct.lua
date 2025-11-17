@@ -1,0 +1,4 @@
+---@class FSubsurfaceProfileStruct
+---@field ScatterRadius float
+---@field SubsurfaceColor FLinearColor
+---@field FalloffColor FLinearColor

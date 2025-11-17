@@ -1,0 +1,5 @@
+---@class UAIPathComponent:USceneComponent
+---@field NextGenPathNodeID int32
+---@field PathNodeMap ULuaMapHelper
+---@field bDrawDebug bool
+---@field DebugCurveCharacter ASTExtraCharacter

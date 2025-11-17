@@ -1,0 +1,7 @@
+---@class ECustomFlyingMoveFlag
+---@field CUSTOM_MOVE_FLAG_NONE int32
+---@field CUSTOM_MOVE_FLAG_UP int32
+---@field CUSTOM_MOVE_FLAG_DOWN int32
+---@field CUSTOM_MOVE_FLAG_BURST_UP int32
+---@field CUSTOM_MOVE_FLAG_COMMON int32
+---@field CUSTOM_MOVE_FLAG_MAX int32

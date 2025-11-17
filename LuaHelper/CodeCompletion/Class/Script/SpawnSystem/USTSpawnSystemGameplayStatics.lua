@@ -1,0 +1,5 @@
+---@class USTSpawnSystemGameplayStatics:UGameplayStatics
+---@field FindNearbyGroundLoc fun(WorldContextObject:UObject,OutCount:int32,InCenterLoc:FVector,RangeMin:float,RangeMax:float,TraceHeight:float,TryTimes:int32):ULuaArrayHelper
+---@field UnitFindSpawner fun(WorldContextObject:UObject,UnitUID:int32):ASTSpawnerBase
+---@field ProjectPointToFloorWithComplexCollisionCheck fun(WorldContextObject:UObject,Origin:FVector,bOutHit:bool,bCheckComplex:bool,HitResult:FHitResult,OffsetHeight:float):FVector,bool,FHitResult
+---@field IsEditor fun():bool

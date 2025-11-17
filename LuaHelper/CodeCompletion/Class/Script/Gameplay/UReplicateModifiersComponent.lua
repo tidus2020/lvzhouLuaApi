@@ -1,0 +1,3 @@
+---@class UReplicateModifiersComponent:UActorComponent
+---@field ReplicateItemModifiers:fun(RepItems:ULuaArrayHelper)
+---@field NetReplicateModifiers FNetReplicateModifiers

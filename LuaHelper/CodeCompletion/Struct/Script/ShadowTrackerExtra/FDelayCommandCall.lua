@@ -1,0 +1,4 @@
+---@class FDelayCommandCall
+---@field CommandCallTime float
+---@field ElapsedTime float
+---@field CommandTriggerName FString

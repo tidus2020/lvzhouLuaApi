@@ -1,0 +1,4 @@
+---@class FLastEmoteInfo
+---@field EmoteID int32
+---@field AreaID int32
+---@field EmoteTime float

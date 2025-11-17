@@ -1,0 +1,4 @@
+---@class FDynamicAnimListData
+---@field AnimListGroupName FName
+---@field AnimListComponentForReg ULuaArrayHelper
+---@field bIsRegistered bool

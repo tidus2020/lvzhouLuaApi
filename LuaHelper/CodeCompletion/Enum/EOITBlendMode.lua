@@ -1,0 +1,5 @@
+---@class EOITBlendMode
+---@field OIT_None int32
+---@field OIT_McGuire int32
+---@field OIT_McGuireWithDepth int32
+---@field OIT_MAX int32

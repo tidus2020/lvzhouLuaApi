@@ -1,0 +1,1 @@
+---@class BP_Sniper_AMR_BattleItemHandle_DWSN_Lobby_C:UBackpackWeaponHandle

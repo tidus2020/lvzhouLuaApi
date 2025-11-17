@@ -1,0 +1,4 @@
+---@class ECookTickFlags
+---@field None int32
+---@field MarkupInUsePackages int32
+---@field HideProgressDisplay int32

@@ -1,0 +1,3 @@
+---@class EInfectionSupplyType
+---@field AmmunitionSupply int32
+---@field Fortifier int32

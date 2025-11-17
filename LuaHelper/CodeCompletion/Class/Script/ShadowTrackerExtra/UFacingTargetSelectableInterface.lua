@@ -1,0 +1,2 @@
+---@class UFacingTargetSelectableInterface:UInterface
+---@field SelectFacingTarget:fun(Target0:AActor,Target1:AActor):AActor

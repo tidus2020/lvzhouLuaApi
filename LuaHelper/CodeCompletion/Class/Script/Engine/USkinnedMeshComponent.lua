@@ -1,0 +1,106 @@
+---@class USkinnedMeshComponent:UMeshComponent
+---@field IsSectionBatched:fun(LODIndex:int32):bool
+---@field SetRenderStatic:fun(bNewValue:bool)
+---@field DisableMeshClip4Planes:fun()
+---@field EnableMeshClip4Planes:fun(ClipPlanes:ULuaArrayHelper,bBox:bool)
+---@field DisableMeshClipArc:fun()
+---@field EnableMeshClipArc:fun(ClipPlane:FPlane,ClipSphere:FVector4)
+---@field DisableMeshClipPlane:fun(PlaneIndex:int32)
+---@field EnableMeshClipPlane:fun(ClipPlane:FPlane,PlaneIndex:int32)
+---@field FollowBoneUnHidden:fun(InUnHiddenLeaderComp:USkinnedMeshComponent,BoneName:FName)
+---@field FollowBoneHidden:fun(InHiddenLeaderComp:USkinnedMeshComponent,BoneName:FName,PhysBodyOption:EPhysBodyOp)
+---@field PropagateBoneUnHidden:fun(BoneIndex:int32)
+---@field PropagateBoneHidden:fun(BoneIndex:int32,PhysBodyOption:EPhysBodyOp)
+---@field IsBoneHiddenByName:fun(BoneName:FName):bool
+---@field UnHideBoneByName:fun(BoneName:FName)
+---@field HideBoneByName:fun(BoneName:FName,PhysBodyOption:EPhysBodyOp)
+---@field FindClosestBone_K2:fun(TestLocation:FVector,BoneLocation:FVector,IgnoreScale:float,bRequirePhysicsAsset:bool):FName,FVector
+---@field TransformFromBoneSpace:fun(BoneName:FName,InPosition:FVector,InRotation:FRotator,OutPosition:FVector,OutRotation:FRotator):FVector:FRotator
+---@field TransformToBoneSpace:fun(BoneName:FName,InPosition:FVector,InRotation:FRotator,OutPosition:FVector,OutRotation:FRotator):FVector:FRotator
+---@field BoneIsChildOf:fun(BoneName:FName,ParentBoneName:FName):bool
+---@field GetBoneLocation:fun(BoneName:FName,Space:EBoneSpaces):FVector
+---@field GetBoneTransform:fun(BoneIndex:int32):FTransform
+---@field RemoveMasterPoseComponent:fun()
+---@field SetMasterPoseComponent:fun(NewMasterBoneComponent:USkinnedMeshComponent,bForceUpdate:bool)
+---@field RefreshUpdateRateParamsEnsureTrackerOrder:fun()
+---@field RefreshUpdateRateParams:fun()
+---@field InvalidateCachedBounds:fun()
+---@field SwitchToOverrideSkinWeights:fun(LODIndex:int32)
+---@field IsUsingSkinWeightProfile:fun():bool
+---@field GetCurrentSkinWeightProfileName:fun():FName
+---@field HasSkinweightProfileByName:fun(InProfileName:FName):bool
+---@field UnloadSkinWeightProfile:fun(InProfileName:FName)
+---@field UpdateSkinWeightForRemapping:fun(WeightInfo:FSkinWeightInfoForFPP)
+---@field ClearSkinWeightProfile:fun()
+---@field SetSkinWeightProfile:fun(InProfileName:FName):bool
+---@field ClearSkinWeightOverride:fun(LODIndex:int32)
+---@field SetSkinWeightOverride:fun(LODIndex:int32,SkinWeights:ULuaArrayHelper)
+---@field ClearVertexColorOverride:fun(LODIndex:int32)
+---@field SetVertexColorOverride_LinearColor:fun(LODIndex:int32,VertexColors:ULuaArrayHelper)
+---@field ScaleBoneExtraOffsprings:fun(InputBoneName:FName,InputScale:FVector):int32
+---@field RotateBoneExtraOffsprings:fun(InputBoneName:FName,InputRotation:FRotator):int32
+---@field OffsetBoneExtraOffsprings:fun(InputBoneName:FName,InputTranslation:FVector):int32
+---@field ClearBoneExtraOffset:fun()
+---@field GetParentBone:fun(BoneName:FName):FName
+---@field GetSkeletalMesh:fun():USkeletalMesh
+---@field SetSkeletalMesh:fun(NewMesh:USkeletalMesh,bReinitPose:bool,bCheckBoneMap:bool)
+---@field GetSocketBoneName:fun(InSocketName:FName):FName
+---@field GetBoneName:fun(BoneIndex:int32):FName
+---@field GetBoneIndex:fun(BoneName:FName):int32
+---@field GetNumBones:fun():int32
+---@field SetCapsuleIndirectShadowMinVisibility:fun(NewValue:float)
+---@field SetCastCapsuleIndirectShadow:fun(bNewValue:bool)
+---@field SetCastCapsuleDirectShadow:fun(bNewValue:bool)
+---@field SetForcedLOD:fun(InNewForcedLOD:int32)
+---@field SetMinLOD:fun(InNewMinLOD:int32)
+---@field GetNumLODs:fun():int32
+---@field SetPhysicsAsset:fun(NewPhysicsAsset:UPhysicsAsset,bForceReinit:bool)
+---@field OnSkinnedMeshComponentMeshInited__DelegateSignature:fun(PredicatedLOD:int32)
+---@field OnSkinnedMeshComponentLODResourceUpdated__DelegateSignature:fun(PredicatedLOD:int32)
+---@field SkeletalMesh USkeletalMesh
+---@field MasterPoseComponent USkinnedMeshComponent
+---@field ComponentSpaceBoneExtraTransform ULuaArrayHelper
+---@field bUseBoundsFromMasterPoseComponent uint8
+---@field ChunkIndexPreview int32
+---@field SectionIndexPreview int32
+---@field MaterialIndexPreview int32
+---@field PhysicsAssetOverride UPhysicsAsset
+---@field bOverrideMinLod uint8
+---@field ForcedLodModel int32
+---@field MinLodModel int32
+---@field MaxLodModel int32
+---@field LODDynamicMask ULuaArrayHelper
+---@field LODInfo ULuaArrayHelper
+---@field StreamingDistanceMultiplier float
+---@field WireframeColor FColor
+---@field bForceWireframe uint8
+---@field bDisplayBones_DEPRECATED uint8
+---@field bDisableMorphTarget uint8
+---@field bHideSkin uint8
+---@field bPerBoneMotionBlur uint8
+---@field UpdateBoundsRate uint8
+---@field bComponentUseFixedSkelBounds uint8
+---@field bConsiderAllBodiesForBounds uint8
+---@field bFixCachedLocalBoundsIssue uint8
+---@field MeshComponentUpdateFlag EMeshComponentUpdateFlag
+---@field NeedUpdateEveryFrame bool
+---@field NeedRateTickWhenNoRender bool
+---@field bForceMeshObjectUpdate uint8
+---@field bCanHighlightSelectedSections uint8
+---@field bRecentlyRendered uint8
+---@field ProgressiveDrawingFraction float
+---@field CustomSortAlternateIndexMode uint8
+---@field bCastCapsuleDirectShadow uint8
+---@field bCastCapsuleIndirectShadow uint8
+---@field CapsuleIndirectShadowMinVisibility float
+---@field bCPUSkinning uint8
+---@field CachedLocalBounds FBoxSphereBounds
+---@field bCachedLocalBoundsUpToDate bool
+---@field bEnableUpdateRateOptimizations bool
+---@field bDisplayDebugUpdateRateOptimizations bool
+---@field bRenderStatic uint8
+---@field bUseBoneVisibilityPropagateFeature bool
+---@field bOverrideAnimUpdateRateParameters bool
+---@field bOverrideAnimUpdateRateParameters_OnlySelfComponent bool
+---@field bRunWithOverrideAnimUpdateRateParameters bool
+---@field CustomAnimUpdateRateParams FAnimUpdateRateParameters

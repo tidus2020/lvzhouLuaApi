@@ -1,0 +1,2 @@
+---@class UMeleeAttackDamageStrategyBase:UObject
+---@field StrategyOwner AActor

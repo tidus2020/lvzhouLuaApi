@@ -1,0 +1,3 @@
+---@class FMessageParameter
+---@field Name FName
+---@field Type FName

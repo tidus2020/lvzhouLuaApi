@@ -1,0 +1,13 @@
+---@class EExecuteAirDropOrderResult
+---@field MakeAirDropOrderDone int32
+---@field UndefinedADFReason int32
+---@field RandomDropFailure int32
+---@field NothingToDrop int32
+---@field GameNotStart int32
+---@field GameEnded int32
+---@field GameStateInvalid int32
+---@field DroppingLocationOutSideLandscape int32
+---@field LandscapeExtentInvalid int32
+---@field FlyingDirectionInValid int32
+---@field AirPlaneClassInvalid int32
+---@field NoLandscapeToDrop int32

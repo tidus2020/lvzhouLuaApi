@@ -1,0 +1,6 @@
+---@class FBackpackItemAdditionPropertiesParams
+---@field InstanceID uint64
+---@field ItemID int32
+---@field Name FName
+---@field ValueType uint8
+---@field FloatValue float

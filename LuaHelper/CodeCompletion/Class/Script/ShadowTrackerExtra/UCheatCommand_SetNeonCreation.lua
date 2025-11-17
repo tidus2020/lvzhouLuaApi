@@ -1,0 +1,4 @@
+---@class UCheatCommand_SetNeonCreation:UCheatCommand
+---@field BP_DoExecute:fun(CommandType:int32,bIsOpen:bool):ECheatCommandResultType
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):FNeonCreationInfo
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,CommandType:int32,InIsInvincible:int32):FCheatCommandInfo

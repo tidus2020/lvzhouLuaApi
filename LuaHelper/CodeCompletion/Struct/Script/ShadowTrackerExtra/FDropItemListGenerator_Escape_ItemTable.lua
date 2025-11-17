@@ -1,0 +1,2 @@
+---@class FDropItemListGenerator_Escape_ItemTable
+---@field DropLimitItemSpeKey int32

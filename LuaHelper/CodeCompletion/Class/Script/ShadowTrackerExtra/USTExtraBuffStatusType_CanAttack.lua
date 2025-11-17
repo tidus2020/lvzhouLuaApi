@@ -1,0 +1,1 @@
+---@class USTExtraBuffStatusType_CanAttack:USTBaseBuffStatusType

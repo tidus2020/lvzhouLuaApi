@@ -1,0 +1,4 @@
+---@class FActionParam
+---@field RelatedAttrbute FName
+---@field ParamType FName
+---@field ParamValue FString

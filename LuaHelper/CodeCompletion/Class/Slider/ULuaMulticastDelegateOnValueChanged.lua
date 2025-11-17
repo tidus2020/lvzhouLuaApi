@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnValueChanged
+---@field Add:fun(Callback:fun(Value:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Value:float),DelegateWrapper:UObject)

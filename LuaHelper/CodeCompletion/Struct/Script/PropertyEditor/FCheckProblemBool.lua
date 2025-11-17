@@ -1,0 +1,6 @@
+---@class FCheckProblemBool
+---@field Value bool
+---@field bHasProblem bool
+---@field CheckResult ECheckResult
+---@field Color FLinearColor
+---@field ErrorInfo FString

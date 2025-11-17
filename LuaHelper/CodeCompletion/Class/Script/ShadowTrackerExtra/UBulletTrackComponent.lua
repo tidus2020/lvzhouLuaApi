@@ -1,0 +1,68 @@
+---@class UBulletTrackComponent:UWeaponLogicBaseComponent
+---@field GetWeaponOwnerBulletTrackTickRole:fun():ENetRole
+---@field IsWeaponOwnerSupportBulletTrack:fun():bool
+---@field CheckComponentTick:fun()
+---@field ReloadTssData:fun()
+---@field GetAccessoriesFactorsFromWeaponEntity:fun()
+---@field GetDataFromWeaponEntityNew:fun()
+---@field GetDataFromWeaponEntity:fun()
+---@field GetCurRecoilInfo:fun():FVector
+---@field GetCurDeviation:fun():float
+---@field OnAiWeaponStartFire:fun()
+---@field OnAiWeaponStopFire:fun()
+---@field OnAiWeaponShoot:fun()
+---@field OnWeaponStartFire:fun()
+---@field OnWeaponStopFire:fun()
+---@field OnWeaponShoot:fun()
+---@field HandleGetOwnerActor:fun(OwnerActor:AActor)
+---@field OnEquipDelegate ULuaMulticastDelegateOnEquipDelegate
+---@field HandleGetOwnerActorDelegate ULuaMulticastDelegateHandleGetOwnerActorDelegate
+---@field OnBulletTrackShootDelegate ULuaMulticastDelegateOnBulletTrackShootDelegate
+---@field OnPostGetDataFromWeaponEntity ULuaMulticastDelegateOnPostGetDataFromWeaponEntity
+---@field OnPostGetAccessoriesFactorsFromWeaponEntity ULuaMulticastDelegateOnPostGetAccessoriesFactorsFromWeaponEntity
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field OwnerPlayerController ASTExtraPlayerController
+---@field CurRecoilValue float
+---@field VerticalRecoilTarget float
+---@field HorizontalRecoilTarget float
+---@field VerticalRecoveryTarget float
+---@field CurVerticalRecovery float
+---@field PoseRecoilFactor float
+---@field AccessoriesVRecoilFactor float
+---@field AccessoriesVRecoilFactorModifier float
+---@field VerticalRecoilFactorModifier float
+---@field AccessoriesHRecoilFactor float
+---@field AccessoriesHRecoilFactorModifier float
+---@field AccessoriesAllRecoilFactorModifier float
+---@field HorizontalRecoilFactorModifier float
+---@field AccessoriesRecoveryFactor float
+---@field BlockRecovery bool
+---@field LastCalcHRecoilTargetTime float
+---@field LastHorizontalRecoilTarget float
+---@field LastVerticalRecoilTarget float
+---@field LastVerticalRecoveryTarget float
+---@field CurDeviationValue float
+---@field AccessoriesDeviationFactor float
+---@field AccessoriesFinalDeviationFactor float
+---@field CacheShootingRecoilAcc FVector
+---@field CacheLastShootingRecoil FVector
+---@field DeviationFactorModifier float
+---@field ShootBursts int32
+---@field BurstEmptyHandler FTimerHandle
+---@field BlockPostFireRecovery bool
+---@field PostFirePitchCaptured bool
+---@field PostFireStartPitch float
+---@field PostFireRecoveryPitch float
+---@field LastPostFireRecoveryPitch float
+---@field UseTss int32
+---@field LogIntervalTmp float
+---@field bHasGetWeaponEntityData bool
+---@field DeviationInfo_NoTss FSDeviation
+---@field bNeedGetDataFromWeaponEntity bool
+---@field AccVerticalRecoilTarget float
+---@field AccDetPitch float
+---@field StartRecordAnimFrame bool
+---@field LastAnimFrame uint32
+---@field AccAnimFrameCounter int32
+---@field RecoilInfo_NoTss FSRecoilInfo

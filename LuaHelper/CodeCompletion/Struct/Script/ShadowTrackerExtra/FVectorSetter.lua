@@ -1,0 +1,2 @@
+---@class FVectorSetter
+---@field Value FVector

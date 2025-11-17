@@ -1,0 +1,3 @@
+---@class UTileMapEditorSettings:UObject
+---@field DefaultBackgroundColor FColor
+---@field bShowGridByDefault bool

@@ -1,0 +1,28 @@
+---@class UCheatCommandComponent:UGameModeBaseComponent
+---@field CancelCheatingLifeTime:fun(InAirDropTarget:AActor)
+---@field IsCheating:fun():bool
+---@field SetCheating:fun(InIsCheating:bool)
+---@field IsAsLifeTimeCheatingMarker:fun(InAirDropCheatingMarker:AActor):bool
+---@field MarkAsCheatingMarker:fun(InAirDropCheatingMarker:AActor)
+---@field MarkCheatingLifeTime:fun(InAirDropCheatingMarker:AActor,InIsCheating:bool)
+---@field CheatSpawnLifeTime:fun(InSpawnTarget:AActor)
+---@field CheatAirDropLifeTime:fun(InAirDropTarget:AActor)
+---@field UpdateCheatCommand:fun()
+---@field IsCommandBanned:fun():bool
+---@field FinishCheatCommand:fun(InCommandTriggerController:ASTExtraPlayerController,InCheatCommand:FCheatCommandItem,InCommandResult:ECheatCommandResultType)
+---@field FetchCheatCommandState:fun(InCommandTriggerObj:UObject,InCheatCommand:FCheatCommandItem,OutCommandState:FCheatCommandResultInfo):bool,FCheatCommandResultInfo
+---@field IsCheatCommandExceedExecuteCountThreshold:fun(InCommandTriggerObj:UObject,InCheatCommand:FCheatCommandItem,InCommandInfo:FCheatCommandInfo):bool
+---@field MarkCheatCommandCoolingDownForObj:fun(InCommandTriggerObj:UObject,InCheatCommand:FCheatCommandItem,InCommandInfo:FCheatCommandInfo)
+---@field IsCheatCommandCoolingDownForObj:fun(InCommandTriggerObj:UObject,InCheatCommand:FCheatCommandItem,InCommandInfo:FCheatCommandInfo):bool
+---@field TriggerCheatCommand:fun(InCommandTriggerController:ASTExtraPlayerController,InCheatCommandInfo:FCheatCommandInfo)
+---@field OnGameEnterFinish:fun()
+---@field OnGameEnterFight:fun()
+---@field bBanCommandWhenNotFight bool
+---@field CommandUpdateInterval float
+---@field AirDropLifeTime float
+---@field AirDropVehicleLifeTime float
+---@field SpawnVehicleLifeTime float
+---@field CheatCommandList ULuaMapHelper
+---@field CheatCommandHistoryList ULuaMapHelper
+---@field TimerHandle_CommandUpdate FTimerHandle
+---@field AirDropCheatingMarkerList ULuaArrayHelper

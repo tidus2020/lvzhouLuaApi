@@ -1,0 +1,4 @@
+---@class UMaterialExpressionGIReplace:UMaterialExpression
+---@field Default FExpressionInput
+---@field StaticIndirect FExpressionInput
+---@field DynamicIndirect FExpressionInput

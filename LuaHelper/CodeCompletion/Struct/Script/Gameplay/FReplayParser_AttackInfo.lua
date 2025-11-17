@@ -1,0 +1,10 @@
+---@class FReplayParser_AttackInfo
+---@field EventTime float
+---@field AttackerUID FString
+---@field VictimUID FString
+---@field WeaponID int32
+---@field Hurt float
+---@field Breath float
+---@field HitPos uint8
+---@field DamageTag int32
+---@field AmmoID int32

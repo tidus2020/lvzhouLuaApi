@@ -1,0 +1,4 @@
+---@class FFilterOptionPerAxis
+---@field bX bool
+---@field bY bool
+---@field bZ bool

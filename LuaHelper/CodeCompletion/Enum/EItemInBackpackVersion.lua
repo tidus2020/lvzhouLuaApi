@@ -1,0 +1,3 @@
+---@class EItemInBackpackVersion
+---@field Version1 int32
+---@field Version2 int32

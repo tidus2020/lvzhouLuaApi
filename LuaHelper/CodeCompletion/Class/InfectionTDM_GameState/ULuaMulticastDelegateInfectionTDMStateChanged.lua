@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateInfectionTDMStateChanged
+---@field Add:fun(Callback:fun(StateName:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(StateName:FString),DelegateWrapper:UObject)

@@ -1,0 +1,10 @@
+---@class EHuntBowVerifyResult
+---@field EHuntBowVerifyResult_OK int32
+---@field EHuntBowVerifyResult_FlyTimeError int32
+---@field EHuntBowVerifyResult_ImpactPointDisError int32
+---@field EHuntBowVerifyResult_MoveBaseImpactPointDisError_Moving int32
+---@field EHuntBowVerifyResult_MoveBaseImpactPointDisError_Stop int32
+---@field EHuntBowVerifyResult_MuzzlePosError int32
+---@field EHuntBowVerifyResult_MoveBaseMuzzlePosError_Moving int32
+---@field EHuntBowVerifyResult_MoveBaseMuzzlePosError_Stop int32
+---@field EHuntBowVerifyResult_WeekNet int32

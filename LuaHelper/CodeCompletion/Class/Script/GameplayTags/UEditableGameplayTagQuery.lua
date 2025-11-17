@@ -1,0 +1,4 @@
+---@class UEditableGameplayTagQuery:UObject
+---@field UserDescription FString
+---@field RootExpression UEditableGameplayTagQueryExpression
+---@field TagQueryExportText_Helper FGameplayTagQuery

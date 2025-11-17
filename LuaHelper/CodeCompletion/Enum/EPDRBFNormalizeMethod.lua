@@ -1,0 +1,4 @@
+---@class EPDRBFNormalizeMethod
+---@field OnlyNormalizeAboveOne int32
+---@field AlwaysNormalize int32
+---@field NormalizeWithinMedian int32

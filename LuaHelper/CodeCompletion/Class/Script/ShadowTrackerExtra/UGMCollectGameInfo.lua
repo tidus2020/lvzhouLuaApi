@@ -1,0 +1,6 @@
+---@class UGMCollectGameInfo:UGMCheatObjBase
+---@field ReceiveScreenCapture:fun(CapturePath:FString,CaptureDelayMS:int64)
+---@field ReceiveCVarEnableAutoUploadGameInfoChange:fun()
+---@field GetLuaModule:fun():FString
+---@field ReceiveBeginDestroy:fun()
+---@field ReceivePostInitProperties:fun()

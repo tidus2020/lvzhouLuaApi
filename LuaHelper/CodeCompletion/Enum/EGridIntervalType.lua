@@ -1,0 +1,7 @@
+---@class EGridIntervalType
+---@field GridInterval_Default int32
+---@field GridInterval_10cm int32
+---@field GridInterval_50cm int32
+---@field GridInterval_100cm int32
+---@field GridInterval_200cm int32
+---@field GridInterval_500cm int32

@@ -1,0 +1,8 @@
+---@class UCustomizedDeciCtrlDiffBaseOption:UCustomizedDeciTaskBaseOption
+---@field LODSettings ULuaArrayHelper
+---@field LODs ULuaArrayHelper
+---@field LODScreenSize ULuaMapHelper
+---@field LODTrianglePercent ULuaMapHelper
+---@field LODTriangleNumber ULuaMapHelper
+---@field ManualMarkedLOD ULuaArrayHelper
+---@field TrainMaterialLOD ULuaArrayHelper

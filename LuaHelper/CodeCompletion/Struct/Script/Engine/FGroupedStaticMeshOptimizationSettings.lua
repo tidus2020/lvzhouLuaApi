@@ -1,0 +1,4 @@
+---@class FGroupedStaticMeshOptimizationSettings
+---@field LevelOfDetailType EStaticMeshLODType
+---@field ReductionSettings FMeshReductionSettings
+---@field ProxySettings FMeshProxySettings

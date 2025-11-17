@@ -1,0 +1,2 @@
+---@class FAimOffsetTargetTransformRowData
+---@field RowData ULuaArrayHelper

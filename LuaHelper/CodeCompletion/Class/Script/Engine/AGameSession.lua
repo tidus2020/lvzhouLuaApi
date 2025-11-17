@@ -1,0 +1,7 @@
+---@class AGameSession:AInfo
+---@field MaxSpectators int32
+---@field MaxPlayers int32
+---@field MaxPartySize int32
+---@field MaxSplitscreensPerConnection uint8
+---@field bRequiresPushToTalk bool
+---@field SessionName FName

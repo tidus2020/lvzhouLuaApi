@@ -1,0 +1,2 @@
+---@class UMovieSceneEnumSection:UMovieSceneSection
+---@field EnumCurve FIntegralCurve

@@ -1,0 +1,2 @@
+---@class FSimpleCollisionEvent
+---@field Target UObject

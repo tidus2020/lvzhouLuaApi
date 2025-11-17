@@ -1,0 +1,8 @@
+---@class EWaypointParamType
+---@field DestroyApexCamp int32
+---@field KillMobShow int32
+---@field IdleShow int32
+---@field CastSkillBuff int32
+---@field AttackAircraft int32
+---@field Evacuate int32
+---@field Jump int32

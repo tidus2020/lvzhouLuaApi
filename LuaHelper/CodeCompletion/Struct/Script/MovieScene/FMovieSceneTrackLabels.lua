@@ -1,0 +1,2 @@
+---@class FMovieSceneTrackLabels
+---@field Strings ULuaArrayHelper

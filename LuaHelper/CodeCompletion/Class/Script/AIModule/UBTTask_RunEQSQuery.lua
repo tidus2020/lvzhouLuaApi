@@ -1,0 +1,8 @@
+---@class UBTTask_RunEQSQuery:UBTTask_BlackboardBase
+---@field QueryTemplate UEnvQuery
+---@field QueryParams ULuaArrayHelper
+---@field QueryConfig ULuaArrayHelper
+---@field RunMode EEnvQueryRunMode
+---@field EQSQueryBlackboardKey FBlackboardKeySelector
+---@field bUseBBKey bool
+---@field EQSRequest FEQSParametrizedQueryExecutionRequest

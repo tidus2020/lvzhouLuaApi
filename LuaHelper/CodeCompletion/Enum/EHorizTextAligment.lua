@@ -1,0 +1,4 @@
+---@class EHorizTextAligment
+---@field EHTA_Left int32
+---@field EHTA_Center int32
+---@field EHTA_Right int32

@@ -1,0 +1,3 @@
+---@class FCustomWidget
+---@field ParentWidget UUAEUserWidget
+---@field Widgets ULuaArrayHelper

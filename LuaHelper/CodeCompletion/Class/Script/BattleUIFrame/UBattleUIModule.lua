@@ -1,0 +1,20 @@
+---@class UBattleUIModule:UObject
+---@field SetTickEnabled:fun(Setting:bool)
+---@field FindUI:fun(Name:FName):UUAEUserWidget
+---@field PreLoadUI:fun(Name:FName)
+---@field IsUIShown:fun(Name:FName):bool
+---@field HideUI:fun(Name:FName)
+---@field ShowUIWithCallback:fun(Name:FName,Callback:ULuaDelegateCallback)
+---@field ShowUI:fun(Name:FName)
+---@field UnloadOneUI:fun(Name:FName)
+---@field ReInitialize:fun()
+---@field HideUIAfterPlayerDeadOrBattleResult:fun()
+---@field ReceivePreUnload:fun()
+---@field ReceiveTick:fun(Delta:float)
+---@field ReceivePostLoad:fun()
+---@field ReceivePostInitialize:fun()
+---@field SubModules ULuaArrayHelper
+---@field UIs ULuaArrayHelper
+---@field ModuleUIList ULuaArrayHelper
+---@field BTHUD UBattleHUD
+---@field Presenter UBattleUIPresenter

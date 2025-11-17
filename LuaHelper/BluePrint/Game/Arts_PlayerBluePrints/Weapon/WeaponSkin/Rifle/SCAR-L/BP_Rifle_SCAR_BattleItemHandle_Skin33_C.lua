@@ -1,0 +1,1 @@
+---@class BP_Rifle_SCAR_BattleItemHandle_Skin33_C:BP_Rifle_SCAR_BattleItemHandle_C

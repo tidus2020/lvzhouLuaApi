@@ -1,0 +1,6 @@
+---@class EFFXFSR3QualityMode
+---@field NativeAA int32
+---@field Quality int32
+---@field Balanced int32
+---@field Performance int32
+---@field UltraPerformance int32

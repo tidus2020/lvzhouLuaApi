@@ -1,0 +1,3 @@
+---@class UGameTableCheck_OuterCheckBase:UGameTableCheck_FieldCheckBase
+---@field OuterTable FString
+---@field OuterField FString

@@ -1,0 +1,7 @@
+---@class EBodyPosition
+---@field Non int32
+---@field BodyHead int32
+---@field BodyBody int32
+---@field BodyFoot int32
+---@field BodyTPPSpringArm int32
+---@field BodyTPPCamera int32

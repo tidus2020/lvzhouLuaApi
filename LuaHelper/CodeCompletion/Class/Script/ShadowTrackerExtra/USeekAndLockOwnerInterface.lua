@@ -1,0 +1,12 @@
+---@class USeekAndLockOwnerInterface:UInterface
+---@field IsInterferingWithLocking:fun():bool
+---@field StopPlayAllWeaponLockSound:fun()
+---@field HandleSeekLockRocketExplodedOnServer:fun()
+---@field StopPlayedEnemyLaunchRocket2DSound:fun()
+---@field PlayEnemyLaunchRocket2DSound:fun()
+---@field StopPlayedLockedByEnemy2DSound:fun()
+---@field PlayLockedByEnemy2DSound:fun()
+---@field GetLocationForSeekAndLock:fun():FVector
+---@field NeedPlayLockedByEnemy2DSoundOnSimulatedClient:fun():bool
+---@field CanHearWeaponLockSound:fun():bool
+---@field CanBeSeekAndLocked:fun(TargetComponent:USeekAndLockWeaponComponent):bool

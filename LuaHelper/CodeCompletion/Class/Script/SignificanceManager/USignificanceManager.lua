@@ -1,0 +1,2 @@
+---@class USignificanceManager:UObject
+---@field SignificanceManagerClassName FSoftClassPath

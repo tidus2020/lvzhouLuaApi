@@ -1,0 +1,4 @@
+---@class ESplineSnappingType
+---@field NoSnapping int32
+---@field SnapToSurface int32
+---@field SnapToGround int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDSSendMessageDelegate
+---@field Add:fun(Callback:fun(Message:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Message:FString),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class FFActivityStateEctypeRep
+---@field Actor AActivityBaseActor
+---@field RepInfo FActivityStateRep
+---@field LocalRepInfo FActivityStateRep
+---@field LocalActor AActivityBaseActor

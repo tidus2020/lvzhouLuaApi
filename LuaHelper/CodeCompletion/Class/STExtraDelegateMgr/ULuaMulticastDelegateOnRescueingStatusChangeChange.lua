@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRescueingStatusChangeChange
+---@field Add:fun(Callback:fun(HelpWho:ACharacter,Owner:ACharacter,IsTurnInto:bool,RemainingRescueTime:float,IsFirstPlayerHelper:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HelpWho:ACharacter,Owner:ACharacter,IsTurnInto:bool,RemainingRescueTime:float,IsFirstPlayerHelper:bool),DelegateWrapper:UObject)

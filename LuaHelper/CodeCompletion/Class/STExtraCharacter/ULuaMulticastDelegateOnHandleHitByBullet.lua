@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHandleHitByBullet
+---@field Add:fun(Callback:fun(Causer:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Causer:AActor),DelegateWrapper:UObject)

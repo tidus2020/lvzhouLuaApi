@@ -1,0 +1,8 @@
+---@class FLootProjectileRepMovement
+---@field LinearVelocity FVector
+---@field Location FVector
+---@field Rotation FRotator
+---@field MeshLinearVelocity FVector
+---@field MeshAngularVelocity FVector
+---@field MeshLocation FVector
+---@field MeshRotation FRotator

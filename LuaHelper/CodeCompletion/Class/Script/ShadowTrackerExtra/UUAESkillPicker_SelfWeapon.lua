@@ -1,0 +1,1 @@
+---@class UUAESkillPicker_SelfWeapon:UUAESkillPicker

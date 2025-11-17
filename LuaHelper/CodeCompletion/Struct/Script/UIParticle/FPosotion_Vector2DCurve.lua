@@ -1,0 +1,3 @@
+---@class FPosotion_Vector2DCurve
+---@field X FUIParticleProperty
+---@field Y FUIParticleProperty

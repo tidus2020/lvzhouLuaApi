@@ -1,0 +1,8 @@
+---@class UFC_BloodPaint:UFeatureCustomModule
+---@field OnClearOnDeathByPose:fun(Owner:AActor,EventInstigater:AController,DamageType:int32)
+---@field GetGlobalBloodDecalLimit:fun():int32
+---@field character ACharacter
+---@field GlobalBloodDecalLimit int32
+---@field MyDecalIds ULuaArrayHelper
+---@field DecalMatInstance UMaterialInterface
+---@field DeathBloodSetting FBloodSetting

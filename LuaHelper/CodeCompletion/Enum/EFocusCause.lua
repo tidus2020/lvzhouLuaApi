@@ -1,0 +1,7 @@
+---@class EFocusCause
+---@field Mouse int32
+---@field Navigation int32
+---@field SetDirectly int32
+---@field Cleared int32
+---@field OtherWidgetLostFocus int32
+---@field WindowActivate int32

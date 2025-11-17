@@ -1,0 +1,13 @@
+---@class FEditableTextBoxStyle
+---@field BackgroundImageNormal FSlateBrush
+---@field BackgroundImageHovered FSlateBrush
+---@field BackgroundImageFocused FSlateBrush
+---@field BackgroundImageReadOnly FSlateBrush
+---@field Padding FMargin
+---@field Font FSlateFontInfo
+---@field ForegroundColor FSlateColor
+---@field BackgroundColor FSlateColor
+---@field ReadOnlyForegroundColor FSlateColor
+---@field HScrollBarPadding FMargin
+---@field VScrollBarPadding FMargin
+---@field ScrollBarStyle FScrollBarStyle

@@ -1,0 +1,3 @@
+---@class FOBTransformRecoverOBRepInfo
+---@field PlayerKey uint32
+---@field PlayerID int32

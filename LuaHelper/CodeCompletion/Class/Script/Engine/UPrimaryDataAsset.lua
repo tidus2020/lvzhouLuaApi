@@ -1,0 +1,2 @@
+---@class UPrimaryDataAsset:UDataAsset
+---@field AssetBundleData FAssetBundleData

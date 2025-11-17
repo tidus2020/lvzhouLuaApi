@@ -1,0 +1,8 @@
+---@class FSpectatorPawnOpData
+---@field CurMoveSpeedLevel float
+---@field CurRotateSpeedLevel float
+---@field CurMaxSpeed float
+---@field CurAcceleration float
+---@field CurDeceleration float
+---@field CurAirPhotoPitchRotLevel float
+---@field CurUpDownScale float

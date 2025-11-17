@@ -1,0 +1,3 @@
+---@class UPKRoomJoinCondition:UObject
+---@field CanPlayerJoinInRoom:fun(PC:ASTExtraPlayerController):bool
+---@field FailedTipsID int32

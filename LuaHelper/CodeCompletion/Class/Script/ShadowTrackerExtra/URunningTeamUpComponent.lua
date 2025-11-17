@@ -1,0 +1,6 @@
+---@class URunningTeamUpComponent:UActorComponent
+---@field NotifyPlayerTeamDestroyed:fun()
+---@field AcceptChangeTeam:fun(RequestPlayerKey:int64)
+---@field CancelChangeTeam:fun()
+---@field RequestChangeTeam:fun()
+---@field MaxTeammatesNum int32

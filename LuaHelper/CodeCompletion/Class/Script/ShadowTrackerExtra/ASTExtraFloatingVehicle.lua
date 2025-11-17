@@ -1,0 +1,32 @@
+---@class ASTExtraFloatingVehicle:ASTExtraVehicleBase
+---@field ModifyFloatVehicleMaxAccelerationScale:fun(InScale:float)
+---@field UpdateWaterAndWaveEffect:fun(WaterEffectName:FName,WaveEffectName:FName)
+---@field TickShowWaterEffectParam:fun(DeltaTime:float)
+---@field VehicleCheckTLogFunc:fun()
+---@field CreateVehicleCheckTLogTimer:fun()
+---@field InitVehicle:fun(FuelPercent:int32,bEngineOn:bool,bInHouse:bool,SpawnByRegonActive:bool)
+---@field SetRepUseSyncAtClient:fun(NewValue:bool)
+---@field OnUpdateEffects:fun()
+---@field ApplyConfigDataAfterChangeAvatar:fun()
+---@field GetRotationInputDir:fun():FVector
+---@field BoostModifier float
+---@field FloatingVehicleMovement USTExtraFloatingVehicleMovementComponent
+---@field DisableBuoyancyDistance int32
+---@field DisableBuoyancyTickInLowPlatform bool
+---@field DisableBuoyancyPlatformLevel uint8
+---@field VehicleWaveEffect FName
+---@field VehicleWaterEffect FName
+---@field bShouldTurnOnUseSyncAtClientOnLand bool
+---@field IgnoreDampingVelocityThreshold float
+---@field IgnoreDampingVelocityXYThreshold float
+---@field IgnoreDampingTimeThreshold float
+---@field OpenIgnoreBuoyancyCalc bool
+---@field RepUseSyncAtClient bool
+---@field VehicleCheckTLogTime float
+---@field TLogCheckRoll float
+---@field UseCPPTickEffectParam bool
+---@field ShowWaterEffect_CPP bool
+---@field StopWaterEffectDelay_CPP float
+---@field StopWaterEffectTimer_CPP float
+---@field WaterEffectSpeedThreshold float
+---@field RepMaxAcceleration float

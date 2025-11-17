@@ -1,0 +1,4 @@
+---@class UPESkillTask_ShowTips:UPESkillTaskBase
+---@field TipType EPESkillTipType
+---@field TipsID int32
+---@field TipsString FString

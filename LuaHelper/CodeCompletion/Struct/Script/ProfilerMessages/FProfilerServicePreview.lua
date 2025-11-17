@@ -1,0 +1,2 @@
+---@class FProfilerServicePreview
+---@field bRequestedPreviewState bool

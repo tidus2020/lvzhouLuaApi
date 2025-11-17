@@ -1,0 +1,2 @@
+---@class FNetEventParam
+---@field PropListenerMap ULuaMapHelper

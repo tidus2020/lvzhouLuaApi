@@ -1,0 +1,4 @@
+---@class UCustomMovementServerMoveTrustClient:UCustomMovementServerMoveProxy
+---@field OnPreReconnectOnServer:fun()
+---@field OnClientLostOnServer:fun()
+---@field TeleportToData FTeleportToData

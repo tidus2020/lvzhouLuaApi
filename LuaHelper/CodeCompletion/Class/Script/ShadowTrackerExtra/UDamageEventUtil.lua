@@ -1,0 +1,3 @@
+---@class UDamageEventUtil:UBlueprintFunctionLibrary
+---@field GetUDamageType fun(DamageType:FDamageEvent):UDamageType
+---@field IsA_UDamageType fun(DamageType:FDamageEvent,TargetDamageType:UClass):bool

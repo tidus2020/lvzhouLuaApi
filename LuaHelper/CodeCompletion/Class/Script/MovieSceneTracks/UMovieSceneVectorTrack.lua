@@ -1,0 +1,2 @@
+---@class UMovieSceneVectorTrack:UMovieScenePropertyTrack
+---@field NumChannelsUsed int32

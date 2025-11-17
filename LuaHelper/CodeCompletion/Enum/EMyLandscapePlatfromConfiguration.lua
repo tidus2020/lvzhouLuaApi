@@ -1,0 +1,3 @@
+---@class EMyLandscapePlatfromConfiguration
+---@field PC int32
+---@field Mobile int32

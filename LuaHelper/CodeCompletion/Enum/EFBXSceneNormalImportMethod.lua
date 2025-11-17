@@ -1,0 +1,5 @@
+---@class EFBXSceneNormalImportMethod
+---@field FBXSceneNIM_ComputeNormals int32
+---@field FBXSceneNIM_ImportNormals int32
+---@field FBXSceneNIM_ImportNormalsAndTangents int32
+---@field FBXSceneNIM_MAX int32

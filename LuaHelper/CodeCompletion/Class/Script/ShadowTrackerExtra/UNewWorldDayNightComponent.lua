@@ -1,0 +1,2 @@
+---@class UNewWorldDayNightComponent:UAutomaticDayNightComponent
+---@field NotifyID int32

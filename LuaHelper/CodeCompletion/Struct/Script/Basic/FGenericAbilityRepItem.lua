@@ -1,0 +1,7 @@
+---@class FGenericAbilityRepItem
+---@field GenericAbilityKey FGenericAbilityKey
+---@field GenericAbilityWorkSide uint8
+---@field CachedAbilityKey FGenericAbilityKey
+---@field GenericAbilityPath FSoftClassPath
+---@field GenericAbilityType int32
+---@field CachedRepItemIndex int32

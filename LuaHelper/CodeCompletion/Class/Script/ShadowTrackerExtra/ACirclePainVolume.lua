@@ -1,0 +1,23 @@
+---@class ACirclePainVolume:AUAETriggerArea
+---@field OnGameFinished:fun()
+---@field IsCharacterInBox:fun(InputCharacter:ASTExtraBaseCharacter):bool
+---@field OnPlayerExit:fun(InputCharacter:ASTExtraBaseCharacter)
+---@field OnPlayerEnter:fun(InputCharacter:ASTExtraBaseCharacter)
+---@field CheckCanLeaveInTick:fun(InputCharacter:ASTExtraBaseCharacter):bool
+---@field CheckCanLeave:fun(InputCharacter:ASTExtraBaseCharacter):bool
+---@field CheckCanEnter:fun(InputCharacter:ASTExtraBaseCharacter):bool
+---@field PlayerExit:fun(InputCharacter:ASTExtraBaseCharacter)
+---@field PlayerEnter:fun(InputCharacter:ASTExtraBaseCharacter)
+---@field Infos ULuaArrayHelper
+---@field bOnlyForInterface bool
+---@field bisAddCirclePain bool
+---@field CharacterList ULuaArrayHelper
+---@field BoxCollision UBoxComponent
+---@field bOpenParachuteAfterExiting bool
+---@field BuffTimes float
+---@field bShowTips bool
+---@field bAllowCheckEnterInTick bool
+---@field bUseAABB bool
+---@field AfterRotatorMin FVector
+---@field AfterRotatorMax FVector
+---@field bIgnoreParachuting bool

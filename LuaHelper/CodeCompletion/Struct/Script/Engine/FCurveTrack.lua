@@ -1,0 +1,3 @@
+---@class FCurveTrack
+---@field CurveName FName
+---@field CurveWeights ULuaArrayHelper

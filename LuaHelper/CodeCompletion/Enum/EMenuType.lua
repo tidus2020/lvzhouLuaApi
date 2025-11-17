@@ -1,0 +1,7 @@
+---@class EMenuType
+---@field None int32
+---@field Event int32
+---@field Action int32
+---@field Value int32
+---@field Logic int32
+---@field Condition int32

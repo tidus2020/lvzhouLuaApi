@@ -1,0 +1,142 @@
+---@class UVehicleSeatComponent:UVehicleComponent
+---@field InitializeComponentUGC:fun()
+---@field OnSeatOccupiersWeaponChange:fun(IsEquip:bool,SelfRef:AActor,Weapon:ASTExtraWeapon)
+---@field GetAnimCompTagName:fun(SeatIndex:int32):FName
+---@field SetAnimCompTagName:fun(SeatIndex:int32,TagName:FName)
+---@field ForceAllPassagerExitVehicle:fun(ExitReason:FString)
+---@field GetVehicleShootWeapon:fun(SeatIndex:int32,WeaponIndex:int32):AVehicleShootWeapon
+---@field ResetOccupyCharacterAnimIns:fun(SeatIndex:int32,OccupierState:FSTExtraVehicleOccupierState,bForceReset:bool):FSTExtraVehicleOccupierState
+---@field RefreshOccupyCharacterAnimIns:fun(PlayerCharacter:ASTExtraBaseCharacter)
+---@field AddVehicleWeaponFromSupportKit:fun(SeatID:int32,weaponIndex:int32,weaponIndexSupport:int32):bool
+---@field RemoveVehicleWeapon:fun(SeatID:int32,weaponIndex:int32):bool
+---@field SwitchCurrentWeaponByHoldType:fun(SeatIndex:int32,WeaponHoldType:ESTExtraVehicleShootWeaponHoldType)
+---@field InitVehicleWeaponAttachMentUGCRTE:fun()
+---@field InitVehicleWeaponsUGCRTE:fun()
+---@field InitVehicleWeaponAttachMent:fun()
+---@field InitVehicleWeapons:fun()
+---@field GetVehicleWeaponOnSeatByHoldType:fun(SeatIndex:int32,WeaponHoldType:ESTExtraVehicleShootWeaponHoldType):AVehicleShootWeapon
+---@field GetSecondaryVehicleWeaponIndexOnSeat:fun(SeatIndex:int32):int32
+---@field GetPrimaryVehicleWeaponIndexOnSeat:fun(SeatIndex:int32):int32
+---@field StopSpecificVehicleWeaponOnSeat:fun(Character:ASTExtraPlayerCharacter,SeatId:int32,WeaponIndex:int32)
+---@field StopFireVehicleWeaponOnSeat:fun(Character:ASTExtraPlayerCharacter,SeatId:int32)
+---@field FireSpecificVehicleWeaponOnSeat:fun(Character:ASTExtraPlayerCharacter,SeatId:int32,WeaponIndex:int32)
+---@field FireVehicleWeaponOnSeat:fun(Character:ASTExtraPlayerCharacter,SeatId:int32)
+---@field SetPassengerVehicleWeapon:fun(Character:ASTExtraPlayerCharacter,SeatIdx:int32,bControlVehicleWeapon:bool,bRefreshVehicleWeaponButton:bool,ShootWeaponHoldType:ESTExtraVehicleShootWeaponHoldType)
+---@field GetSeatInfoByIndex:fun(SeatIndex:int32,OutResult:FSTExtraVehicleSeat):bool,FSTExtraVehicleSeat
+---@field LogOccupiers:fun()
+---@field ClientChangeSeatCameraData:fun(Character:ASTExtraPlayerCharacter,OldIndex:int32,NewIndex:int32)
+---@field ClientSetLocalWeaponWillCtr:fun(Character:ASTExtraPlayerCharacter,VehShootWeapon:AVehicleShootWeapon)
+---@field ClientSetLeaveVehicleLocation:fun(Character:ASTExtraPlayerCharacter,LeaveLocation:FVector,Floor:UPrimitiveComponent)
+---@field OnSeatChangedFunction:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field OnSeatDetachedFunction:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field OnSeatAttachedFunction:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field GetPlayerSeatInfo:fun(InPlayer:ASTExtraBaseCharacter,SeatInfo:FSTExtraVehicleSeat):bool,FSTExtraVehicleSeat
+---@field GetSeatNum:fun(ConsiderParentSeatIndex:bool):int32
+---@field GetPlayerCharacterBySeatIndex:fun(InSeatIndex:int32,ConsiderParentSeatIndex:bool):ASTExtraPlayerCharacter
+---@field GetPassenger:fun(SeatIndex:int32,ConsiderParentSeatIndex:bool):ASTExtraPlayerCharacter
+---@field GetLastDriverInVehicle:fun():ASTExtraPlayerCharacter
+---@field GetDriverShoot:fun():ASTExtraPlayerCharacter
+---@field GetDriver:fun(ConsiderParentSeatIndex:bool):ASTExtraPlayerCharacter
+---@field CheckIsLeavePositionValid:fun(enterPos:FVector,leavePos:FVector,Character:ASTExtraPlayerCharacter,ForceUseLineTrace:bool,IgnoreVehicle:bool):bool
+---@field GetFirstCharacterVehicleSeat:fun():FSTExtraVehicleSeat
+---@field GetChracterSeatIndex:fun(Character:ASTExtraBaseCharacter,bGetBySocket:bool):int32
+---@field CanUpDownPerformChangeSeat:fun(SeatIdx:int32):bool
+---@field SetOccupierUseVehicleAnimIns:fun(bIsUseVehicleAnimIns:bool,SeatIdx:int32)
+---@field SetSeatAnimFinish:fun(SeatIdx:int32,bFinishAnim:bool)
+---@field GetSeatAnimFinish:fun(SeatIdx:int32):bool
+---@field OnRepCharacterAttachToSeat:fun(Character:ASTExtraBaseCharacter)
+---@field CheckVehicleSeatInWall:fun(idx:int32):bool
+---@field GetInUseSeatNum:fun():int32
+---@field GetSeatSideType:fun(SeatIndex:int32):EVHSeatSideType
+---@field GetSeatType:fun(CurrentIndex:int32):ESTExtraVehicleSeatType
+---@field IsSeatIndexAvailableWithDriverShootSeat:fun(SeatIndex:int32,playCharacter:ASTExtraPlayerCharacter):bool
+---@field IsSeatAvailableWithDriverShootSeat:fun(SeatType:ESTExtraVehicleSeatType,playCharacter:ASTExtraPlayerCharacter):bool
+---@field GetChildSeatIndexes:fun(InSeatIndex:int32,OutChildSeatIndexes:ULuaArrayHelper):ULuaArrayHelper
+---@field GetEnterVehicleSeatNum:fun():int32
+---@field HasCanEnterVehicleSeat:fun():bool
+---@field IsSameSeat:fun(InSeatIndexA:int32,InSeatIndexB:int32):bool
+---@field IsParentOrChildSeatIndexAvailable:fun(InSeatIndex:int32,InCharacter:ASTExtraBaseCharacter):bool
+---@field IsSeatIndexAvailable:fun(InSeatIndex:int32):bool
+---@field IsSeatAvailable:fun(SeatType:ESTExtraVehicleSeatType):bool
+---@field IsSeatAvailableTeam:fun(InCharacter:ASTExtraBaseCharacter):bool
+---@field IsSeatAuthorityAvailableTeam:fun(InCharacter:ASTExtraBaseCharacter):bool
+---@field MulticastDrawDebugCapsule:fun(Center:FVector,HalfHeight:float,Radius:float,Rotation:FQuat,Color:FColor,bPersistentLines:bool,LifeTime:float,DepthPriority:uint8,Thickness:float)
+---@field MulticastDrawDebugSweepCapsule:fun(Start:FVector,End:FVector,Radius:float,HalfHeight:float,DrawDebugType:EDrawDebugTrace,bHit:bool,OutHit:FHitResult,TraceColor:FLinearColor,TraceHitColor:FLinearColor,DrawTime:float)
+---@field ProcessPawnUseVehWeaponRotation:fun(InChar:ASTExtraBaseCharacter,AttachSocketName:FName)
+---@field CalcFixedCapsuleShape:fun(capsuleComp:UCapsuleComponent,FixedHalfHeight:float,FixedRadius:float):float:float
+---@field OnRep_Attachments:fun()
+---@field OnRep_VehicleWeapons:fun()
+---@field OnRep_OccupierStates:fun()
+---@field OnRep_Occupiers:fun()
+---@field SetSeatOccupiersByIdx:fun(idx:int32,Character:ASTExtraPlayerCharacter)
+---@field GetVehicleAttachments:fun(ReturnValue:ULuaArrayHelper)
+---@field GetVehicleWeapons:fun(ReturnValue:ULuaArrayHelper)
+---@field GetOccupierStates:fun(ReturnValue:ULuaArrayHelper)
+---@field GetSeatOccupiers:fun(ReturnValue:ULuaArrayHelper)
+---@field SeatOccupiers ULuaArrayHelper
+---@field OccupierStates ULuaArrayHelper
+---@field VehicleWeapons ULuaArrayHelper
+---@field VehicleAttachments ULuaArrayHelper
+---@field DriverEnterVehicleTime float
+---@field OldOccupierStates ULuaArrayHelper
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field HideChangeSeat bool
+---@field DriverHideChangeSeat bool
+---@field VaildExitVehicleHeight float
+---@field bDriverCanHoldWeapon bool
+---@field bDriverUseVehicleWeaponShoot bool
+---@field Seats ULuaArrayHelper
+---@field OnVehicleWeaponSeatUpdate ULuaMulticastDelegateOnVehicleWeaponSeatUpdate
+---@field VehicleAttachmentsConfig ULuaArrayHelper
+---@field AlternativeLeaveVehicleSockets ULuaArrayHelper
+---@field AlternativeEnterVehicleSockets ULuaArrayHelper
+---@field LeaveVehicleVelocityScale float
+---@field LeaveVehicleVelZScale float
+---@field bCheckValidLeaveLocationBySweep bool
+---@field bExitVehicleEnterPositionFixUseLocalAxis bool
+---@field bIgnoreParentInExitCheck bool
+---@field bEnableOnSeatChangedClient bool
+---@field ExitVehicleCharacterCapsuleRadiusFix float
+---@field ExitVehicleCharacterCapsuleHalfHeightScale float
+---@field bDrawExitVehicleEnterPosition bool
+---@field bDrawExitVehicleCapsuleSweepResult bool
+---@field bForceExitVehiclePositionZOffsetRelative bool
+---@field ForceExitVehiclePositionZOffset float
+---@field bEnableCheckIsLeavePositionPawnOverlap bool
+---@field OnVehicleSubAnimReplaceConfig_TPP ULuaArrayHelper
+---@field ReplaceSubAnimInterval float
+---@field bStopAllMontageWhenCharacterAttachToSeat bool
+---@field bEnableFlashBackLeaveVehicle bool
+---@field MaxDistanceToFlashBack float
+---@field SaveLeavePosInterval float
+---@field MaxPosNumInList int32
+---@field OverlapCapsuleHalfHeight float
+---@field OverlapCapsuleRadius float
+---@field OverlapOffset float
+---@field SeatGUITypes ULuaArrayHelper
+---@field OnPlayEnterVehicleAnim ULuaMulticastDelegateOnPlayEnterVehicleAnim
+---@field OnPlayExitVehicleAnim ULuaMulticastDelegateOnPlayExitVehicleAnim
+---@field PreSeatAttached ULuaMulticastDelegatePreSeatAttached
+---@field PreSeatDetached ULuaMulticastDelegatePreSeatDetached
+---@field UGC_OnSeatAttachedDelegate ULuaMulticastDelegateUGC_OnSeatAttachedDelegate @ 使用座位;生效范围S;@param Character 乘客;@param SeatType 座位类型;@param SeatIdx 座位Index
+---@field OnSeatAttached ULuaMulticastDelegateOnSeatAttached
+---@field UGC_OnSeatDetachedDelegate ULuaMulticastDelegateUGC_OnSeatDetachedDelegate @ 离开座位;生效范围S;@param Character 乘客;@param SeatType 座位类型;@param SeatIdx 座位Index
+---@field OnSeatDetached ULuaMulticastDelegateOnSeatDetached
+---@field UGC_OnSeatChangedDelegate ULuaMulticastDelegateUGC_OnSeatChangedDelegate @ 离开座位;生效范围S;@param Character 乘客;@param LastSeatType 旧座位类型;@param LastSeatIdx 旧座位Index;@param NewSeatType 新座位类型;@param NewSeatIdx 新座位Index
+---@field OnSeatChanged ULuaMulticastDelegateOnSeatChanged
+---@field OnUpdateSeatGUI ULuaMulticastDelegateOnUpdateSeatGUI
+---@field LatestDriverPlayerName FString
+---@field OnDriverChange ULuaMulticastDelegateOnDriverChange @ 驾驶员变更事件Delegate;@param Driver 当前司机;@param LastDriver 上一位司机
+---@field OnSeatOccupiersUpdate ULuaMulticastDelegateOnSeatOccupiersUpdate
+---@field LatestDriverPlayerUID FString
+---@field MaxInUseSeatGUIIndex int32
+---@field MaxPaddedInUseSeatGUIIndex int32
+---@field RemoteController ASTExtraPlayerController
+---@field OnOccupierStateChange ULuaMulticastDelegateOnOccupierStateChange
+---@field bDelayOnRepOccupiersInReConnect bool
+---@field mp_CurDriver ASTExtraPlayerCharacter
+---@field PassengerViewYawLimit FName
+---@field PassengerViewPitchLimit FName
+---@field WeaponPassengerViewYawLimit FName
+---@field WeaponPassengerViewPitchLimit FName
+---@field EnterVehicleFailMsgID_HasNotEnoughSpace int32

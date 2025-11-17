@@ -1,0 +1,9 @@
+---@class ECompareType
+---@field CMP_Equal int32
+---@field CMP_Less int32
+---@field CMP_LessEqual int32
+---@field CMP_Greater int32
+---@field CMP_GreaterEqual int32
+---@field CMP_NotEqual int32
+---@field CMP_Regex int32
+---@field CMP_MAX int32

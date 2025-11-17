@@ -1,0 +1,3 @@
+---@class EAvatarVisiblityType
+---@field EAllVisible int32
+---@field ETeammateOnly int32

@@ -1,0 +1,5 @@
+---@class FZombieMonsterAnimSerializeData
+---@field AnimType EMonsterPoseType
+---@field AnimListID int32
+---@field AnimName FString
+---@field AnimTime float

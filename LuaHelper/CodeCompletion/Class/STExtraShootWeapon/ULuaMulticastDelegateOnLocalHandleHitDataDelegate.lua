@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLocalHandleHitDataDelegate
+---@field Add:fun(Callback:fun(Data:FBulletHitInfoUploadData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Data:FBulletHitInfoUploadData),DelegateWrapper:UObject)

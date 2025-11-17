@@ -1,0 +1,2 @@
+---@class UCustomProjectileMovementComponent:UProjectileMovementComponent
+---@field bIgnoreWorldBoundsChecks bool

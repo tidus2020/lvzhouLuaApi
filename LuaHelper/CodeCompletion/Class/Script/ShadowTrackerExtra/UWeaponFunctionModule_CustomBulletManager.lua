@@ -1,0 +1,11 @@
+---@class UWeaponFunctionModule_CustomBulletManager:UWeaponFunctionModuleBase
+---@field GetAvailableBulletNum:fun():int32
+---@field ReloadConsumeBulletNum:fun(WantReloadNum:int32):int32
+---@field OnRep_CurBulletNum:fun(OldNum:int32)
+---@field BulletDefineID FItemDefineID
+---@field CurBulletNum int32
+---@field InitBulletNum int32
+---@field MaxBulletNum int32
+---@field BulletAddCD float
+---@field BulletAddNum int32
+---@field OnBulletNumChangedDelegate ULuaMulticastDelegateOnBulletNumChangedDelegate

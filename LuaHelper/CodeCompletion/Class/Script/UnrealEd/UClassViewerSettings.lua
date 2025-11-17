@@ -1,0 +1,3 @@
+---@class UClassViewerSettings:UObject
+---@field DisplayInternalClasses bool
+---@field DeveloperFolderType EClassViewerDeveloperType

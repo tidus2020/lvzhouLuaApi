@@ -1,0 +1,4 @@
+---@class FNodeShowingInfo
+---@field TagID int32
+---@field FullTag FName
+---@field DataString FString

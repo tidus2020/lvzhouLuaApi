@@ -1,0 +1,5 @@
+---@class EPESkillCameraShakeType
+---@field E_PESKILL_CameraShake_Random int32
+---@field E_PESKILL_CameraShake_AxisX int32
+---@field E_PESKILL_CameraShake_AxisY int32
+---@field E_PESKILL_CameraShake_Custom int32

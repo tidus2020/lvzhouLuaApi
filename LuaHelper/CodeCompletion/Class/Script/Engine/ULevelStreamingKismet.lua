@@ -1,0 +1,6 @@
+---@class ULevelStreamingKismet:ULevelStreaming
+---@field CreateLevelInstanceWithLevel fun(OriStreamingLevel:ULevelStreaming,UniqueName:FString,Trans:FTransform,bOutSuccess:bool):ULevelStreamingKismet,bool
+---@field CreateLevelInstanceWithLevelName fun(WorldContextObject:UObject,LevelName:FString,UniqueName:FString,Trans:FTransform,bOutSuccess:bool):ULevelStreamingKismet,bool
+---@field LoadLevelInstance fun(WorldContextObject:UObject,LevelName:FString,Location:FVector,Rotation:FRotator,bOutSuccess:bool):ULevelStreamingKismet,bool
+---@field bInitiallyLoaded uint8
+---@field bInitiallyVisible uint8

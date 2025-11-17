@@ -1,0 +1,5 @@
+---@class EPCInteractionMode
+---@field Original int32
+---@field ScopeInteract int32
+---@field PreciseInteract int32
+---@field Unknown int32

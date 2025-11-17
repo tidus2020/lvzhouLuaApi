@@ -1,0 +1,4 @@
+---@class UWINMSDKHelper:UBlueprintFunctionLibrary
+---@field MSDKLogout fun()
+---@field MSDKLogin fun(platform:int32)
+---@field MSDKGetLoginRecord fun(LoginNotify:FLoginNotifyInfoWrapper):int32,FLoginNotifyInfoWrapper

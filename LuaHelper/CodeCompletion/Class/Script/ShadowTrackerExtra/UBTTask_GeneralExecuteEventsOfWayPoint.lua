@@ -1,0 +1,9 @@
+---@class UBTTask_GeneralExecuteEventsOfWayPoint:UBTTaskNode
+---@field CurrentEventWayPointActor FBlackboardKeySelector
+---@field bEnableWait bool
+---@field WaitTimeCurveFloat UCurveFloat
+---@field CurveFinishWaitTime float
+---@field FixedWaitTime float
+---@field bDirectRotateAIOrRotateToControllerRotation bool
+---@field CacheWayPointEvents ULuaArrayHelper
+---@field CurrentEventWayPointActorPtr AAIEventWayPointActor

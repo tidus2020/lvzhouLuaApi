@@ -1,0 +1,10 @@
+---@class BP_Other_MGL_Mech_C:BP_ShootWeaponProjectileBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Other_Mech_MGL WeaponAnimList_Other_Mech_MGL_C
+---@field WeaponPostReloadState UWeaponPostReloadState
+---@field bUseIdleAnim_0 bool
+---@field CurMagRotSpeed float
+---@field MagRollDegreeOnShot float
+---@field MagRollSpeed float
+---@field TargetMagRollDegree float
+---@field EmptyMagReloadShowTime float

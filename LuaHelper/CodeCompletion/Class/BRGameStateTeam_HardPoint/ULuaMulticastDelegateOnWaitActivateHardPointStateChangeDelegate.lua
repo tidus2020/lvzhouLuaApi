@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWaitActivateHardPointStateChangeDelegate
+---@field Add:fun(Callback:fun(bIsWaitActivateHardPoint:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsWaitActivateHardPoint:bool),DelegateWrapper:UObject)

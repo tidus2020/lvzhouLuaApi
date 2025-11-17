@@ -1,0 +1,6 @@
+---@class URSHHandler:UObject
+---@field RSHScene URSHScene
+---@field FramingPipeline URSHPipeline
+---@field PipelineForGC ULuaSetHelper
+---@field RSHActorGroupMap ULuaMapHelper
+---@field MaterialFilter UMaterialFilter

@@ -1,0 +1,5 @@
+---@class UActionEffect_ShowCDPrompt:UActionEffect
+---@field TotalShowTime float
+---@field bShowWhenSpectating bool
+---@field ShowMsgTip FString
+---@field CancelCDBarEffectConfig FLogicEffectSequenceWrapper

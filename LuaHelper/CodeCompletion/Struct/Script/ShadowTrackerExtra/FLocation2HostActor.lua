@@ -1,0 +1,3 @@
+---@class FLocation2HostActor
+---@field Location FVector
+---@field Host AActor

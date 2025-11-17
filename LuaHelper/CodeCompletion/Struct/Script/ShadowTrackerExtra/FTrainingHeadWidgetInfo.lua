@@ -1,0 +1,2 @@
+---@class FTrainingHeadWidgetInfo
+---@field WidgetPtr UOBModePositionWidget

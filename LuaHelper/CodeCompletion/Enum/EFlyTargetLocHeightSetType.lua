@@ -1,0 +1,3 @@
+---@class EFlyTargetLocHeightSetType
+---@field FlyHeightSet_RelativeGround int32
+---@field FlyHeightSet_RelativeCenter int32

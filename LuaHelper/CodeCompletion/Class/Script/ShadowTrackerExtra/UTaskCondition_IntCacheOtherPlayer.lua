@@ -1,0 +1,6 @@
+---@class UTaskCondition_IntCacheOtherPlayer:UTaskCondition_Base
+---@field PlayerParamKeySelector FTriggerEventParamKeySelector
+---@field BBKeySelector FTaskBlackboardKeySelector
+---@field CompareType EParamCompareType
+---@field IntParam int32
+---@field TaskTableParamType EUniversalTaskTableParamType

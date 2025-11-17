@@ -1,0 +1,4 @@
+---@class FTlogDataStruct
+---@field Value1 ULuaArrayHelper
+---@field Value2 ULuaArrayHelper
+---@field Position FVector

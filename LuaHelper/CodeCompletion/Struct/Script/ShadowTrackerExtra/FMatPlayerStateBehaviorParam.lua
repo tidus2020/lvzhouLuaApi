@@ -1,0 +1,4 @@
+---@class FMatPlayerStateBehaviorParam
+---@field TickInterval int32
+---@field bMeltToShareBuffCheckResult bool
+---@field PlayerMatSelectorList ULuaArrayHelper

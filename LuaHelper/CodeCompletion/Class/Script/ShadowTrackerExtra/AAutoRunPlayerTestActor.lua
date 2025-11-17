@@ -1,0 +1,3 @@
+---@class AAutoRunPlayerTestActor:AActor
+---@field Interval float
+---@field PortalLoctions ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UPVideoPlayerInterface:UInterface
+---@field OnAudioDataUpdateCallback:fun(audioData:ULuaArrayHelper,size:int32,samples:int32,channels:int32,sample_rate:int32,clock:float):bool

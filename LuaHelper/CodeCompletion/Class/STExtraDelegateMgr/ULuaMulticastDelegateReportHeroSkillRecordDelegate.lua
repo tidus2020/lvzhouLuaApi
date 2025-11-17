@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateReportHeroSkillRecordDelegate
+---@field Add:fun(Callback:fun(PlayerKey:uint32,HeroID:int32,SkillID:int32,RecordName:FString,RecordValue:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:uint32,HeroID:int32,SkillID:int32,RecordName:FString,RecordValue:int32),DelegateWrapper:UObject)

@@ -1,0 +1,7 @@
+---@class FWingSyncInfo
+---@field WingOilCount int32
+---@field CurrentWingManID int32
+---@field bFuelSwitch bool
+---@field bHasFuelUsed bool
+---@field NextCallTimeAllowed float
+---@field bForbid bool

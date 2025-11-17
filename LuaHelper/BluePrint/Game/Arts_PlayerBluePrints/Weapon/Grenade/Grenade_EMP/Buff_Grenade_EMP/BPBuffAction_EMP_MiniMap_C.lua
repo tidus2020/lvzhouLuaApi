@@ -1,0 +1,8 @@
+---@class BPBuffAction_EMP_MiniMap_C:USTExtraBuffAction
+---@field NewFunction_Undo:fun()
+---@field CheckBisHaveEMPBuffList:fun():bool
+---@field BanVoiceCheck:fun()
+---@field NoisyMIniMap:fun()
+---@field OnRealDoAction:fun():bool
+---@field OnUndoAction:fun()
+---@field OtherBuffListName ULuaArrayHelper

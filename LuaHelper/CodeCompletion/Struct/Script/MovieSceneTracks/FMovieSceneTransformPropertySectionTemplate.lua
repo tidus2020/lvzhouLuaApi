@@ -1,0 +1,2 @@
+---@class FMovieSceneTransformPropertySectionTemplate
+---@field TemplateData FMovieScene3DTransformTemplateData

@@ -1,0 +1,6 @@
+---@class FZoneActorCacheInfo
+---@field CanAddToZone bool
+---@field CurrentZoneIndex int32
+---@field ZoneActorInstance AGameModeActor
+---@field PlayerList ULuaArrayHelper
+---@field AIList ULuaArrayHelper

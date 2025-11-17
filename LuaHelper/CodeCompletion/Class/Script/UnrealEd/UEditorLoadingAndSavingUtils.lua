@@ -1,0 +1,13 @@
+---@class UEditorLoadingAndSavingUtils:UObject
+---@field ExportScene fun(bExportSelectedActorsOnly:bool)
+---@field ImportScene fun(Filename:FString)
+---@field GetDirtyContentPackages fun(OutDirtyPackages:ULuaArrayHelper):ULuaArrayHelper
+---@field GetDirtyMapPackages fun(OutDirtyPackages:ULuaArrayHelper):ULuaArrayHelper
+---@field SaveCurrentLevel fun():bool
+---@field SaveDirtyPackages fun(bSaveMapPackages:bool,bSaveContentPackages:bool,bPromptUser:bool):bool
+---@field SavePackages fun(PackagesToSave:ULuaArrayHelper,bOnlyDirty:bool):bool
+---@field SaveMap fun(World:UWorld,AssetPath:FString):bool
+---@field LoadMap fun(Filename:FString):UWorld
+---@field LoadMapWithDialog fun():UWorld
+---@field NewMapFromTemplate fun(PathToTemplateLevel:FString,bSaveExistingMap:bool):UWorld
+---@field NewBlankMap fun(bSaveExistingMap:bool):UWorld

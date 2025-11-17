@@ -1,0 +1,13 @@
+---@class UUAESkillAction_ActorPlayMontage:UUAESkillAction
+---@field ActorPicker UUAESkillPicker
+---@field AnimMontage UAnimMontage
+---@field AnimMontageFPP UAnimMontage
+---@field bFemaleUseDifferentAnim bool
+---@field FemaleAnimMontage UAnimMontage
+---@field FemaleAnimMontageFPP UAnimMontage
+---@field StopPrevMontage uint8
+---@field bOnlySimulation uint8
+---@field StartPosition float
+---@field StartSectionName FName
+---@field bUndoStopAnim uint8
+---@field CurrentAnimMontage UAnimMontage

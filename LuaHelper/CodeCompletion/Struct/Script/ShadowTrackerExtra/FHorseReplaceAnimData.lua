@@ -1,0 +1,5 @@
+---@class FHorseReplaceAnimData
+---@field DriverReplaceAnim UAnimationAsset
+---@field PassengerReplaceAnim UAnimationAsset
+---@field ReplacedAnimType ECharacterAnimType
+---@field ReplacedPoseType ECharacterPoseType

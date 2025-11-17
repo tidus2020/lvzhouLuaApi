@@ -1,0 +1,4 @@
+---@class AMapCircleActor:AActor
+---@field GetCenter:fun():FVector
+---@field Radius float
+---@field debugDrawHeightOffset float

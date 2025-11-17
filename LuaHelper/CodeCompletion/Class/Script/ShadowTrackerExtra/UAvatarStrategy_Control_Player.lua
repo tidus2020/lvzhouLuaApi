@@ -1,0 +1,26 @@
+---@class UAvatarStrategy_Control_Player:UAvatarStrategy
+---@field IsForceUseHighQualityMat_ByMeshPack:fun(InCAC:UCharacterAvatarComponent,InMeshPack:FMeshPackage):bool
+---@field IsForceUseHighQualityMat:fun(InCAC:UCharacterAvatarComponent,InHandle:UBackpackAvatarHandle,InSlotID:int32):bool
+---@field IsSlotHasEquiped:fun(InCAC:UCharacterAvatarComponent,InHandle:UBackpackAvatarHandle,InSlotID:int32,OutIsEquiped:bool):bool
+---@field SyncBoneVisibilityWithMaster:fun(InCAC:UCharacterAvatarComponent,InMasterBoneComp:USceneComponent,InSyncBoneComp:USkinnedMeshComponent,InTargetSlot:int32):bool
+---@field GetStaticMesh:fun(InCAC:UCharacterAvatarComponent,InMeshPack:FMeshPackage,bUseLod00:bool,OutStaticMesh:UStaticMesh):bool
+---@field GetSkeletalMesh_NewFPP:fun(InCAC:UCharacterAvatarComponent,InMeshPack:FMeshPackage,bUseLod00:bool,OutSkeletalMesh:USkeletalMesh):bool
+---@field GetSkeletalMesh:fun(InCAC:UCharacterAvatarComponent,InMeshPack:FMeshPackage,bUseLod00:bool,OutSkeletalMesh:USkeletalMesh):bool
+---@field GetMeshResRef_NewFPP:fun(InCAC:UCharacterAvatarComponent,InHandle:UBackpackAvatarHandle,InIsUseLod00:bool,InIsExtraConfig:bool,InIsIgnoreBodyTypeVariant:bool,OutAssetRef:FSoftObjectPath,OutIsNeedReplace:bool):bool
+---@field GetMeshResRefByMeshPack:fun(InCAC:UCharacterAvatarComponent,InMeshPack:FMeshPackage,InIsUseLod00:bool,InIsExtraConfig:bool,OutAssetRef:FSoftObjectPath):bool
+---@field GetMeshResRef:fun(InCAC:UCharacterAvatarComponent,InHandle:UBackpackAvatarHandle,InIsUseLod00:bool,InIsExtraConfig:bool,InIsIgnoreBodyTypeVariant:bool,OutAssetRef:FSoftObjectPath,OutIsNeedReplace:bool):bool
+---@field GetAvatarMeshConfigByMeshPack:fun(InCAC:UCharacterAvatarComponent,InMeshPack:FMeshPackage,InIsUseLod00:bool,OutAvatarMeshConfigRef:FAvatarMeshConfig):bool
+---@field GetAvatarMeshConfig:fun(InCAC:UCharacterAvatarComponent,InHandle:UBackpackAvatarHandle,InIsUseLod00:bool,InIsExtraConfig:bool,OutAvatarMeshConfigRef:FAvatarMeshConfig,OutIsNeedReplace:bool):bool
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)
+---@field bOverride_GetAvatarMeshConfig bool
+---@field bOverride_GetAvatarMeshConfigByMeshPack bool
+---@field bOverride_GetMeshResRef bool
+---@field bOverride_GetMeshResRef_NewFPP bool
+---@field bOverride_GetSkeletalMesh bool
+---@field bOverride_GetSkeletalMesh_NewFPP bool
+---@field bOverride_GetStaticMesh bool
+---@field bOverride_SyncBoneVisibilityWithMaster bool
+---@field bOverride_IsSlotHasEquiped bool
+---@field bOverride_IsForceUseHighQualityMat bool
+---@field bOverride_IsForceUseHighQualityMat_ByMeshPack bool

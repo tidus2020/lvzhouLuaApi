@@ -1,0 +1,29 @@
+---@class UShootWeaponDataModeManager:UObject
+---@field GetAmmoDataExcludeNormalModeType:fun(OutDataMap:ULuaMapHelper):ULuaMapHelper
+---@field GetCurDataModeSolution:fun(OutSollution:FShootWeaponDataModeSolution):bool,FShootWeaponDataModeSolution
+---@field RefreshUIByMultiFuncShootModeType:fun()
+---@field HandlShowHideUIBP:fun(UIBPName:FName,bShow:bool)
+---@field RefreshDynamicUIVisibility:fun()
+---@field HandleMultModeAnimReplaceBP:fun(ShootWeapon:ASTExtraShootWeapon,OldModeType:EMultiFunctionalShootModeType,NewModeType:EMultiFunctionalShootModeType)
+---@field HandleAnimReplaceBP:fun(AttachmentHandle:UBackpackWeaponAttachHandle,ShootWeapon:ASTExtraShootWeapon,bIsEquip:bool)
+---@field OnPostWeaponAttachHandleListChange:fun(InItemHandleList:ULuaArrayHelper)
+---@field IsTemporarySwitchingOnServer:fun():bool
+---@field AddComponentToDefaultShootModeTypeData:fun(LogicComp:UActorComponent)
+---@field SwitchWeaponMultiFunctionalShootModeTypeOnClientByRepData:fun(RepData:FSwitchShootWeaponDataModeRepData):bool
+---@field SwitchWeaponMultiFunctionalShootModeTypeOnServer:fun(ModeType:EMultiFunctionalShootModeType,bDoRep:bool):bool
+---@field AddOrRemoveWeaponDataMode:fun(AttachmentHandle:UBackpackWeaponAttachHandle,ModeType:EMultiFunctionalShootModeType,DataMode:FShootWeaponDataModeConfig,bAdd:bool)
+---@field HandleWeaponPutOnOffAttachment:fun(ItemHandle:UBattleItemHandleBase,bPutOn:bool)
+---@field GetNextMultiFunctionalShootModeType:fun():EMultiFunctionalShootModeType
+---@field ToggleWeaponMultiFunctionalShootModeType:fun()
+---@field SwitchShootModeTypeCD float
+---@field DefaultWeaponLogicCompTemplateConfigList ULuaArrayHelper
+---@field ConsiderWeaponAvatarSlotList ULuaArrayHelper
+---@field OwningShootWeapon ASTExtraShootWeapon
+---@field DataModeSolutionMap ULuaMapHelper
+---@field CurMultiFunctionalShootModeType EMultiFunctionalShootModeType
+---@field CurMultiFunctionalShootModeTypeList ULuaArrayHelper
+---@field LastSwitchShootModeTypeTime float
+---@field TemporaryCacheMultiFunctionalShootModeType EMultiFunctionalShootModeType
+---@field WeaponAvatarSlotToItemHandleMap ULuaMapHelper
+---@field DynamicUIBPName FName
+---@field CurShowDynamicUIBPName FName

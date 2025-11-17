@@ -1,0 +1,7 @@
+---@class FKawaiiAlphaRuntimeRecorder
+---@field LastRecordPawnStateMask uint64
+---@field LastRecordMovementMode EMovementMode
+---@field LastRecordCustomMovementMode ECustomMovmentMode
+---@field MatchedKawaiiAlphaKey FPawnStateAlphaKey
+---@field KawaiiAlphaLerpStartTime float
+---@field bRecalculateKawaiiAlphaMatchConfig bool

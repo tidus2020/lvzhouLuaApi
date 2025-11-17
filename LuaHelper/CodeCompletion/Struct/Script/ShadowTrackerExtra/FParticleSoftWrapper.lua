@@ -1,0 +1,17 @@
+---@class FParticleSoftWrapper
+---@field Template UParticleSystem
+---@field Location FVector
+---@field Rotation FRotator
+---@field Scale FVector
+---@field AttachSocketName FName
+---@field ParticleDontUseAsyncTick bool
+---@field ParticleTickGroup ETickingGroup
+---@field bAutoLoad bool
+---@field EffectParamName FName
+---@field DetachWhenDeactive bool
+---@field bHideWhilePlayerAimOrFPP bool
+---@field bHideWhileInSmoke bool
+---@field SetTranslucentSortPriority bool
+---@field TranslucentSortPriorityToSet int32
+---@field SpawnedComponent UParticleSystemComponent
+---@field CurrentInitParameters ULuaArrayHelper

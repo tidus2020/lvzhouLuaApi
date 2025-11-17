@@ -1,0 +1,15 @@
+---@class FAnimNode_RigidBody
+---@field OverridePhysicsAsset UPhysicsAsset
+---@field LastUsePhysicsAsset UPhysicsAsset
+---@field OverrideWorldGravity FVector
+---@field ExternalForce FVector
+---@field OverlapChannel ECollisionChannel
+---@field bEnableWorldGeometry bool
+---@field SimulationSpace ESimulationSpace
+---@field bOverrideWorldGravity bool
+---@field CachedBoundsScale float
+---@field bUseCompPhysicsAssetWhenNotSet bool
+---@field bUseIntersectDetect bool
+---@field bUseMultipleRigidBodyNodeInitDelay bool
+---@field bComponentSpaceSimulation_DEPRECATED bool
+---@field BoneShiftTolerenceChecker FAnimNodeBoneShiftTolerenceChecker

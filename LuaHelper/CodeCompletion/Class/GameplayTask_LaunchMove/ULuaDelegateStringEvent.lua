@@ -1,0 +1,3 @@
+---@class ULuaDelegateStringEvent
+---@field Add:fun(Callback:fun(OwnerCharacter:ASTExtraBaseCharacter,CustomString:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OwnerCharacter:ASTExtraBaseCharacter,CustomString:FString),DelegateWrapper:UObject)

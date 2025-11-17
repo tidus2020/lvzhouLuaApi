@@ -1,0 +1,13 @@
+---@class UAnimNotify_AKEvenCpp:UAnimNotify
+---@field bCreateNewAKComp bool
+---@field AttachName FName
+---@field TransformOffset FTransform
+---@field Event UAkAudioEvent
+---@field bFollow bool
+---@field EventName FString
+---@field bAutoDestriy bool
+---@field bAutonomousOnly bool
+---@field bAlwaysUpdatePosition bool
+---@field bCheckNewFPPPerson bool
+---@field bCheckConsiderHidden bool
+---@field bFootSound bool

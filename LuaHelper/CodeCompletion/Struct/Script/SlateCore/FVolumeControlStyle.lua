@@ -1,0 +1,7 @@
+---@class FVolumeControlStyle
+---@field SliderStyle FSliderStyle
+---@field HighVolumeImage FSlateBrush
+---@field MidVolumeImage FSlateBrush
+---@field LowVolumeImage FSlateBrush
+---@field NoVolumeImage FSlateBrush
+---@field MutedImage FSlateBrush

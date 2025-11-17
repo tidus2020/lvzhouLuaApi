@@ -1,0 +1,10 @@
+---@class UBlockyCategoryWidget:UUAEUserWidget
+---@field UpdateCategorySelectState:fun(OldIndex:int32,NewIndex:int32)
+---@field ScrollToCategory:fun(CategoryItemWidget:UBlockyCategoryItemWidget)
+---@field GetCategoryContainer:fun():UPanelWidget
+---@field SelectedCategory:fun(CategoryItemWidget:UBlockyCategoryItemWidget)
+---@field FilterWithBlockyMenuItem:fun(item:UBlockyMenuItemObject,MenuItemWidget:UBlockyMenuItemWidget):bool
+---@field CategoryItemWidgetType UClass
+---@field CategoryName FText
+---@field SubScrollBox UScrollBox
+---@field CurrentScrollOffset float

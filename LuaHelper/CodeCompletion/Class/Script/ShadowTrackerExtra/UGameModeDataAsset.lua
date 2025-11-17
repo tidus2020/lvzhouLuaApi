@@ -1,0 +1,3 @@
+---@class UGameModeDataAsset:UDataAsset
+---@field Probabilities ULuaArrayHelper
+---@field GameModeParams ULuaArrayHelper

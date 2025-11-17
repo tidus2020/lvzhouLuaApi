@@ -1,0 +1,6 @@
+---@class ETextureSamplerFilter
+---@field Point int32
+---@field Bilinear int32
+---@field Trilinear int32
+---@field AnisotropicPoint int32
+---@field AnisotropicLinear int32

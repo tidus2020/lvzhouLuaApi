@@ -1,0 +1,3 @@
+---@class FAutoReimportWildcard
+---@field Wildcard FString
+---@field bInclude bool

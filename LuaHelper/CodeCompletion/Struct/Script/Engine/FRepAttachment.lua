@@ -1,0 +1,9 @@
+---@class FRepAttachment
+---@field AttachParent AActor
+---@field LocationOffset FVector_NetQuantize100
+---@field RelativeScale3D FVector_NetQuantize100
+---@field RotationOffset FRotator
+---@field AttachSocket FName
+---@field AttachComponent USceneComponent
+---@field AttachParent_Direct AActor
+---@field bHasValidParent bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateBackpackSlotDisableChangeDelegate
+---@field Add:fun(Callback:fun(SlotName:FName,bEnable:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SlotName:FName,bEnable:bool),DelegateWrapper:UObject)

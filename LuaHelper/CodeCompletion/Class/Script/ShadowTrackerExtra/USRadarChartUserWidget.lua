@@ -1,0 +1,9 @@
+---@class USRadarChartUserWidget:UWidget
+---@field OnHide:fun()
+---@field FreshChartDataToContent:fun()
+---@field RadarBrush USlateBrushAsset
+---@field CenterPointImg UImage
+---@field VertexColor ULuaArrayHelper
+---@field VertexFarPointImg ULuaArrayHelper
+---@field VertexScale ULuaArrayHelper
+---@field VertexUV ULuaArrayHelper

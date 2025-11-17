@@ -1,0 +1,4 @@
+---@class FInputInterpSetting
+---@field RiseRate float
+---@field FallRate float
+---@field NegativeInterpRate float

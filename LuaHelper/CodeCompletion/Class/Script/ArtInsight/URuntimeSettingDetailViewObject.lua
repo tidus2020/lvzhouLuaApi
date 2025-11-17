@@ -1,0 +1,2 @@
+---@class URuntimeSettingDetailViewObject:UObject
+---@field RuntimeSetting FRuntimeSetting

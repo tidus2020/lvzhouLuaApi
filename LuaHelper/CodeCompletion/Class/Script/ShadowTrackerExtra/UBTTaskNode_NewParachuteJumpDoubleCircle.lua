@@ -1,0 +1,6 @@
+---@class UBTTaskNode_NewParachuteJumpDoubleCircle:UBTTaskNode_NewParachuteJumpBase
+---@field OuterRadiusDeltaValue float
+---@field InnerRadiusDeltaValue float
+---@field JumpRangeDistance float
+---@field MaxTargetPositonDistance float
+---@field MaxAttempt int32

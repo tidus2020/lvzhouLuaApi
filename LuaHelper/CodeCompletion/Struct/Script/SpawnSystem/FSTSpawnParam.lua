@@ -1,0 +1,6 @@
+---@class FSTSpawnParam
+---@field UnitConfig FUnitConfig
+---@field Transform FTransform
+---@field AttributeID int32
+---@field SpawnerID uint32
+---@field SpotID FString

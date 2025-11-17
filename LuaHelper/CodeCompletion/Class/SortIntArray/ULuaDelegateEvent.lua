@@ -1,0 +1,3 @@
+---@class ULuaDelegateEvent
+---@field Add:fun(Callback:fun(A:int32,B:int32,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(A:int32,B:int32,ReturnValue:bool),DelegateWrapper:UObject)

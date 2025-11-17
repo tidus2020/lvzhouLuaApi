@@ -1,0 +1,22 @@
+---@class FSTExtraAnimFM_Weapon_Aim
+---@field r_ScopeAimOffsetStand FRotator
+---@field b_IsScoping bool
+---@field b_IsScopingBoltAnim bool
+---@field b_IsDisableAim bool
+---@field b_NoAimOffset bool
+---@field e_SightType ESightType
+---@field b_WeaponAnimUseScopingSight bool
+---@field f_SightAnimBlendAlpha float
+---@field b_ScopeInBoltActionEnable bool
+---@field f_RecoilKickADS float
+---@field b_SightSlow bool
+---@field f_SightSlowBlendStandBaseAlpha float
+---@field b_AimOffsetActive bool
+---@field Switch_AimBlendSpace_Time float
+---@field Switch_AimBlendSpace_Counter float
+---@field bAimBlendSpaceChange bool
+---@field bs_AimBlendSpace UAimOffsetBlendSpace
+---@field bs_AimBlendSpace_Dest UAimOffsetBlendSpace
+---@field bs_AimBlendSpace_DestLast UAimOffsetBlendSpace
+---@field as_AimSlowPose_Stand UAnimSequence
+---@field as_AimSlowPose_Crouch UAnimSequence

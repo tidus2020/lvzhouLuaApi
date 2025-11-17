@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnOpenCreateBlackboardPanel
+---@field Add:fun(Callback:fun(type:FType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(type:FType),DelegateWrapper:UObject)

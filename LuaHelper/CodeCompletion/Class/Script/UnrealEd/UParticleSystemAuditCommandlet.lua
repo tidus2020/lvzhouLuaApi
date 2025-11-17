@@ -1,0 +1,3 @@
+---@class UParticleSystemAuditCommandlet:UCommandlet
+---@field HighSpawnRateOrBurstThreshold float
+---@field FarLODDistanceTheshold float

@@ -1,0 +1,4 @@
+---@class ANote:AActor
+---@field Text FString
+---@field SpriteComponent UBillboardComponent
+---@field ArrowComponent UArrowComponent

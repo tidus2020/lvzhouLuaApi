@@ -1,0 +1,16 @@
+---@class UVehicleInteractorComponent:UVehicleComponent
+---@field ShouldHideUI:fun(SelfCharacter:ASTExtraPlayerCharacter):bool
+---@field EnterDriverBehaviorName FName
+---@field EnterDriverButtonName FName
+---@field EnterPassengerBehaviorName FName
+---@field EnterPassengerButtonName FName
+---@field ChangeTireBehaviorName FName
+---@field ChangeTireButtonName FName
+---@field RepairBehaviorName FName
+---@field RepairButtonName FName
+---@field PickupBehaviorName FName
+---@field PickupButtonName FName
+---@field HideUIStates ULuaArrayHelper
+---@field IgnoreVehicleTriggerBox bool
+---@field bDriverSeatAvailable bool
+---@field bPassengerSeatAvailable bool

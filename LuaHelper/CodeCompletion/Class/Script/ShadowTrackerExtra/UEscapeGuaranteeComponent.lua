@@ -1,0 +1,10 @@
+---@class UEscapeGuaranteeComponent:UGameModeBaseComponent
+---@field GetPlayerGuaranteeCount:fun(PlayerKey:int64):int32
+---@field CollectGuaranteePlayers:fun(PlayerList:ULuaArrayHelper,CauserTeamId:int32,Monster:AActor):ULuaArrayHelper
+---@field RequestMonsterGuaranteeDropItemList:fun(MonsterID:int32,Monster:AActor,KillerPawn:ACharacter):ULuaArrayHelper
+---@field InitGlobalLimitGuarantee:fun(LimitCount:int32)
+---@field InitPlayerLimitGuarantee:fun(PlayerKey:int64)
+---@field GuaranteeCheckDis float
+---@field GameMode AEscapeGameMode
+---@field PlayerCanGuarantee ULuaArrayHelper
+---@field PlayerGuaranteeCountMap ULuaMapHelper

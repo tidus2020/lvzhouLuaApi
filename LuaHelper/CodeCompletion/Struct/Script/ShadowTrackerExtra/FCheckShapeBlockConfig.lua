@@ -1,0 +1,3 @@
+---@class FCheckShapeBlockConfig
+---@field ShapeIndices ULuaArrayHelper
+---@field NextLevelConfig ULuaArrayHelper

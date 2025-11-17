@@ -1,0 +1,4 @@
+---@class ESplicedTrain
+---@field Normal int32
+---@field Master int32
+---@field Cabin int32

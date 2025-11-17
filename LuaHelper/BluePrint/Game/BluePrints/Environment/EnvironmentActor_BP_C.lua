@@ -1,0 +1,5 @@
+---@class EnvironmentActor_BP_C:AEnvironmentActor
+---@field UserConstructionScript:fun()
+---@field ParticleSystem UParticleSystemComponent
+---@field DefaultSceneRoot USceneComponent
+---@field InstanceParameters ULuaArrayHelper

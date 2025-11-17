@@ -1,0 +1,1 @@
+---@class WeaponAnimList_ButterflyKnife_C:UUAECharacterAnimListComponent

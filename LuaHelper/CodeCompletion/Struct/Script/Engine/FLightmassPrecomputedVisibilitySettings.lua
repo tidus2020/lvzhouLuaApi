@@ -1,0 +1,6 @@
+---@class FLightmassPrecomputedVisibilitySettings
+---@field BigBuildingSize float
+---@field bQucikPVS bool
+---@field bOnlyExternalPVS bool
+---@field SampleNumMultiplier float
+---@field bUseAccurateSamplingEndPoint bool

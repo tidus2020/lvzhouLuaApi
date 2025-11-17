@@ -1,0 +1,4 @@
+---@class UGameplayTask_TeleportCharacter:UUAEGameplayTask
+---@field SmoothTeleportCharacter fun(TaskOwner:UObject,TeleportCharacterList:ULuaArrayHelper,PersistEffectClass:UClass,TeleportConfig:FGT_TeleportConfig):UGameplayTask_TeleportCharacter
+---@field ActuallyTeleportAndEndTask:fun(DelayTimeUnApply:float)
+---@field TeleportEffectCache ULuaMapHelper

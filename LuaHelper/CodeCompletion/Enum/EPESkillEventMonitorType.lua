@@ -1,0 +1,4 @@
+---@class EPESkillEventMonitorType
+---@field EPESkillEventMonitorType_Slot int32
+---@field EPESkillEventMonitorType_Tags int32
+---@field EPESkillEventMonitorType_None int32

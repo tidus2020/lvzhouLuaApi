@@ -1,0 +1,9 @@
+---@class ELandscapeMirrorOperation
+---@field MinusXToPlusX int32
+---@field PlusXToMinusX int32
+---@field MinusYToPlusY int32
+---@field PlusYToMinusY int32
+---@field RotateMinusXToPlusX int32
+---@field RotatePlusXToMinusX int32
+---@field RotateMinusYToPlusY int32
+---@field RotatePlusYToMinusY int32

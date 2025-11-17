@@ -1,0 +1,4 @@
+---@class FEnumInt8NetSerializerConfig
+---@field LowerBound int8
+---@field UpperBound int8
+---@field BitCount uint8

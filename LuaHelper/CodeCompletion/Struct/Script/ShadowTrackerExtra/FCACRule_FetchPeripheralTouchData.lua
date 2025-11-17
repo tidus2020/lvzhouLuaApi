@@ -1,0 +1,3 @@
+---@class FCACRule_FetchPeripheralTouchData
+---@field FingerLocY float
+---@field TouchRealTime float

@@ -1,0 +1,3 @@
+---@class FMergedAtlasList
+---@field AtlasList ULuaMapHelper
+---@field ReferenceAtlasType ETextureType

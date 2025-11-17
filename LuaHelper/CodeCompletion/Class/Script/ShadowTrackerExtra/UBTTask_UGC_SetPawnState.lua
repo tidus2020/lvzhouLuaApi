@@ -1,0 +1,3 @@
+---@class UBTTask_UGC_SetPawnState:UBTTaskNode
+---@field InDealMethod EUGCStateDealMethod
+---@field InPawnState EMonsterState

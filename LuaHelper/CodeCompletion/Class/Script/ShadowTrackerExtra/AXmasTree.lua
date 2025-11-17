@@ -1,0 +1,2 @@
+---@class AXmasTree:AUAENetActor
+---@field NotifyAction:fun()

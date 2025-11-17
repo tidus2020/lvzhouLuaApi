@@ -1,0 +1,4 @@
+---@class ECompareRule
+---@field eBigThan int32
+---@field eEqual int32
+---@field eLessThan int32

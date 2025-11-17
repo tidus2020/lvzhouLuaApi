@@ -1,0 +1,2 @@
+---@class FLightmassDirectionalLightSettings
+---@field LightSourceAngle float

@@ -1,0 +1,3 @@
+---@class EMobaFindStrategy
+---@field MobaFindStrategy_Any int32
+---@field MobaFindStrategy_Nearest int32

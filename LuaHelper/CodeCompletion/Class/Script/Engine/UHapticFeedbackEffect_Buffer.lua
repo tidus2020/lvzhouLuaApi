@@ -1,0 +1,3 @@
+---@class UHapticFeedbackEffect_Buffer:UHapticFeedbackEffect_Base
+---@field Amplitudes ULuaArrayHelper
+---@field SampleRate int32

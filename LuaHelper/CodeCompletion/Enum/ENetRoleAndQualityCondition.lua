@@ -1,0 +1,12 @@
+---@class ENetRoleAndQualityCondition
+---@field Autonomous_Low int32
+---@field Autonomous_Middle int32
+---@field Autonomous_High int32
+---@field Simulated_Low int32
+---@field Simulated_Middle int32
+---@field Simulated_High int32
+---@field Autonomous_UltraHigh int32
+---@field Simulated_UltraHigh int32
+---@field Autonomous_Higher_High int32
+---@field Simulated_Higher_High int32
+---@field AllVisible int32

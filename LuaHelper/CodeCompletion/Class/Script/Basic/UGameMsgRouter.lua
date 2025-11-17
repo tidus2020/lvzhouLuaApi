@@ -1,0 +1,5 @@
+---@class UGameMsgRouter:UBlueprintFunctionLibrary
+---@field RouteMsg:fun(InMsgName:FString):bool
+---@field UnRegistMsgListener:fun(InMsgName:FString,InMsgLisenter:UObject)
+---@field RegistMsgListener:fun(InMsgName:FString,InMsgLisenter:UObject,InMsgCallbackFuncName:FString,bInLogMsgCall:bool):bool
+---@field MsgListenerGroupMap ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNoticeUIShowDamageEffect
+---@field Add:fun(Callback:fun(PUID:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PUID:FString),DelegateWrapper:UObject)

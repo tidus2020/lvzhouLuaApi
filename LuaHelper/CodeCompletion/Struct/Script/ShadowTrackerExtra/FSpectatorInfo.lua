@@ -1,0 +1,4 @@
+---@class FSpectatorInfo
+---@field AiType int32
+---@field PlayerKey uint32
+---@field AgentID int32

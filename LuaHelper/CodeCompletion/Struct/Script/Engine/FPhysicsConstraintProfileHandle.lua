@@ -1,0 +1,3 @@
+---@class FPhysicsConstraintProfileHandle
+---@field ProfileProperties FConstraintProfileProperties
+---@field ProfileName FName

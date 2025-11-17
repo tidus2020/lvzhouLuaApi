@@ -1,0 +1,4 @@
+---@class EParticleCollisionResponse
+---@field Bounce int32
+---@field Stop int32
+---@field Kill int32

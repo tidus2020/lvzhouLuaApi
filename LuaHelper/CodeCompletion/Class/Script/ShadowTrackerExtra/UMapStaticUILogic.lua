@@ -1,0 +1,5 @@
+---@class UMapStaticUILogic:UUAEUserWidget
+---@field RemoveMapStaticItem2:fun(itemType:int32,itemID:int32)
+---@field GetItemMapID2:fun(itemType:int32,itemID:int32):int32
+---@field MapItemPool2 ULuaMapHelper
+---@field allItem2 ULuaMapHelper

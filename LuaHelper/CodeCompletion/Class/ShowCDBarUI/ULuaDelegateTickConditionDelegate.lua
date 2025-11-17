@@ -1,0 +1,3 @@
+---@class ULuaDelegateTickConditionDelegate
+---@field Add:fun(Callback:fun(Character:ASTExtraBaseCharacter,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraBaseCharacter,ReturnValue:bool),DelegateWrapper:UObject)

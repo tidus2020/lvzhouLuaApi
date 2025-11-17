@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDeathMatchGameEndDelegate
+---@field Add:fun(Callback:fun(WinTeamID:int32,GameEndType:EDeathMatchGameEndType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WinTeamID:int32,GameEndType:EDeathMatchGameEndType),DelegateWrapper:UObject)

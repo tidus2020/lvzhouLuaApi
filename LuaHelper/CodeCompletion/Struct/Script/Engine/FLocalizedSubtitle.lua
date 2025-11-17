@@ -1,0 +1,6 @@
+---@class FLocalizedSubtitle
+---@field LanguageExt FString
+---@field Subtitles ULuaArrayHelper
+---@field bMature uint8
+---@field bManualWordWrap uint8
+---@field bSingleLine uint8

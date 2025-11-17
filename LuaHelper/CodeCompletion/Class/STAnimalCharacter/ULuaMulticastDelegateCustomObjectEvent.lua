@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCustomObjectEvent
+---@field Add:fun(Callback:fun(ObjPtr:UObject),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ObjPtr:UObject),DelegateWrapper:UObject)

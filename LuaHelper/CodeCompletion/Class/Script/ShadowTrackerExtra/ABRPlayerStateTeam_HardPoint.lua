@@ -1,0 +1,2 @@
+---@class ABRPlayerStateTeam_HardPoint:ABRPlayerStateTeam_DeathMatch
+---@field OccupyScore int32

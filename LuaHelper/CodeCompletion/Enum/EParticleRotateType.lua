@@ -1,0 +1,7 @@
+---@class EParticleRotateType
+---@field None int32
+---@field RotateToHitNormal int32
+---@field RotateToProjectile int32
+---@field RotateToCustomRotation int32
+---@field RotateZToHitNormal int32
+---@field RotateYToHitNormal int32

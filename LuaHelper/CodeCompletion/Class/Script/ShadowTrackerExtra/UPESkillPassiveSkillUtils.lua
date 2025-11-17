@@ -1,0 +1,6 @@
+---@class UPESkillPassiveSkillUtils:UObject
+---@field GetUltimateController fun(CurrentOwner:AActor):AController
+---@field GetUltimateOwner fun(CurrentOwner:AActor):AActor
+---@field TranslateHitPart fun(nDamageHitPart:uint8):EPSkillEventWeaponHitPartType
+---@field CheckTagsMatchContainer fun(SourceTagContainer:FGameplayTagContainer,TargetTags:ULuaArrayHelper,eCondition:EPEPassiveSkillTagsMatchType):bool
+---@field CheckTagsMatch fun(SourceTags:ULuaArrayHelper,TargetNameTags:ULuaArrayHelper,eCondition:EPEPassiveSkillTagsMatchType):bool

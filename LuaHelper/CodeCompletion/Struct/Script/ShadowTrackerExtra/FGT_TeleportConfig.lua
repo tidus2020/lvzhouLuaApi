@@ -1,0 +1,4 @@
+---@class FGT_TeleportConfig
+---@field RelevanceInAdvanceTime float
+---@field LevelChangeConfig FGT_TeleportLevelChange
+---@field CustomNetRelevantClass UClass

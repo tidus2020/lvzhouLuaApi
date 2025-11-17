@@ -1,0 +1,9 @@
+---@class FAnimNode_SpecialWeaponAdditive
+---@field Base FPoseLink
+---@field Additive FPoseLink
+---@field ApplyAttachmentSockets ULuaSetHelper
+---@field Target FSpecialWeaponTransform
+---@field Alpha float
+---@field AlphaScaleBias FInputScaleBias
+---@field LODThreshold int32
+---@field ActualAlpha float

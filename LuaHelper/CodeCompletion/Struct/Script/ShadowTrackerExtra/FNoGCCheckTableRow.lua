@@ -1,0 +1,2 @@
+---@class FNoGCCheckTableRow
+---@field AssetPath FString

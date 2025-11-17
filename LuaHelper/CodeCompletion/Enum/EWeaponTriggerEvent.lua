@@ -1,0 +1,9 @@
+---@class EWeaponTriggerEvent
+---@field EWeaponTriggerEvent_None int32
+---@field EWeaponTriggerEvent_PressFuncBtn int32
+---@field EWeaponTriggerEvent_ReleaseFuncBtn int32
+---@field EWeaponTriggerEvent_ADS int32
+---@field EWeaponTriggerEvent_UnADS int32
+---@field EWeaponTriggerEvent_CancelFire int32
+---@field EWeaponTriggerEvent_TriggerSpesificSkill int32
+---@field EWeaponTriggerEvent_StopSpesificSkill int32

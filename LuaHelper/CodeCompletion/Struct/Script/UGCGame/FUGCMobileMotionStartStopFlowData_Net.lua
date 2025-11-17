@@ -1,0 +1,7 @@
+---@class FUGCMobileMotionStartStopFlowData_Net
+---@field WorldTime float
+---@field PauseFlag EUGCMobileMotionPauseFlag
+---@field State FUGCMobileMotionStartStopState
+---@field StateKeepTime float
+---@field RunTime float
+---@field ArrivedPointIndex int32

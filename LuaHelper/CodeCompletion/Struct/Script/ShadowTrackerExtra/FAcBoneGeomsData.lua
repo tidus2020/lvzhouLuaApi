@@ -1,0 +1,5 @@
+---@class FAcBoneGeomsData
+---@field bIsValid bool
+---@field DataInfo FString
+---@field BoneGeoms ULuaMapHelper
+---@field OrigPath FString

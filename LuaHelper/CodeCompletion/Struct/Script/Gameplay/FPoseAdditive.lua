@@ -1,0 +1,4 @@
+---@class FPoseAdditive
+---@field AnimTarget UAnimationAsset
+---@field AnimRef UAnimationAsset
+---@field DataAsset UAnimAdditiveDataAsset

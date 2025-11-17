@@ -1,0 +1,4 @@
+---@class UBulletFunctionModule_BulletLineEffectScale:UBulletFunctionModuleBase
+---@field CacheBulletLineComp UCustomParticleSystemComponent
+---@field LaunchPos FVector
+---@field ScaleCurve UCurveFloat

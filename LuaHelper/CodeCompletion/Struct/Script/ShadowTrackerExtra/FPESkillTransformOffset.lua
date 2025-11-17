@@ -1,0 +1,3 @@
+---@class FPESkillTransformOffset
+---@field TransformSourceType EPESkillTransformSourceType
+---@field Offset FTransform

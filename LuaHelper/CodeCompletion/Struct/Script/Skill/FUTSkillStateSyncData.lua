@@ -1,0 +1,5 @@
+---@class FUTSkillStateSyncData
+---@field syncParam FUTSkillStateSyncDataParam
+---@field SkillUID int32
+---@field bSkillActive bool
+---@field cdSyncDatas ULuaArrayHelper

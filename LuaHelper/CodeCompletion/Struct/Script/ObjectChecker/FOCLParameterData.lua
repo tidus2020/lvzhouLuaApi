@@ -1,0 +1,7 @@
+---@class FOCLParameterData
+---@field FixObjects bool
+---@field CheckoutObjects bool
+---@field SaveObjects bool
+---@field CheckInObjects bool
+---@field CheckPath ULuaArrayHelper
+---@field CheckOnlyNumber int32

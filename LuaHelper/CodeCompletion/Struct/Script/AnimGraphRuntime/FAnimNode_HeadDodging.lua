@@ -1,0 +1,9 @@
+---@class FAnimNode_HeadDodging
+---@field HeadBone FBoneReference
+---@field Depth int32
+---@field SphereRadius float
+---@field CenterOffset FVector
+---@field ControlPointOffset float
+---@field FarPointLength float
+---@field LerpSpeed float
+---@field bEnable bool

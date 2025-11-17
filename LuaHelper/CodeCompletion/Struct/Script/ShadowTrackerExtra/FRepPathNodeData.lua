@@ -1,0 +1,5 @@
+---@class FRepPathNodeData
+---@field Location FVector
+---@field SpeedScale float
+---@field AnimKey FName
+---@field CurveKey FName

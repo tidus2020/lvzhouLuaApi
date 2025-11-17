@@ -1,0 +1,2 @@
+---@class UGameProjectAreaManager:UObject
+---@field GameProjectAreaList ULuaArrayHelper

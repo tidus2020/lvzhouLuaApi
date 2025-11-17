@@ -1,0 +1,1 @@
+---@class UMaterialExpressionPerInstanceFadeAmount:UMaterialExpression

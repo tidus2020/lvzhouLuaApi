@@ -1,0 +1,4 @@
+---@class FTeamateStateChangedCompressDataHigh
+---@field Location FVector_NetQuantize
+---@field View uint32
+---@field Roll uint8

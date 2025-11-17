@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveActiveMoveStuckResult
+---@field Add:fun(Callback:fun(EscapeResult:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EscapeResult:uint8),DelegateWrapper:UObject)

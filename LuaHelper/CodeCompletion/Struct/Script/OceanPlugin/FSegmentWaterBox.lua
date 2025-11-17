@@ -1,0 +1,11 @@
+---@class FSegmentWaterBox
+---@field WaterBox FBox
+---@field WaterTransform FTransform
+---@field WaterBoxExtend FVector
+---@field WaterBoxAcceptZValue float
+---@field Direction FVector2D
+---@field SpeedValue float
+---@field UseSplineZ bool
+---@field WaveForceMultiplier float
+---@field WaveClusters ULuaArrayHelper
+---@field DirectionSpline USplineComponent

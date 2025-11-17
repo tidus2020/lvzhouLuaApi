@@ -1,0 +1,2 @@
+---@class FMoveBaseRandomConflg
+---@field Prop float

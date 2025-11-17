@@ -1,0 +1,8 @@
+---@class FSplinePoint
+---@field InputKey float
+---@field Position FVector
+---@field ArriveTangent FVector
+---@field LeaveTangent FVector
+---@field Rotation FRotator
+---@field Scale FVector
+---@field Type ESplinePointType

@@ -1,0 +1,19 @@
+---@class AGunMasterBunker:AActor
+---@field EnterBunker:fun(PlayerController:APlayerController)
+---@field PlayDoorAudio:fun(NewDoorState:EDoorState)
+---@field OpenDoor:fun(PlayerController:APlayerController)
+---@field OnRep_DoorState:fun(PreDoorState:EDoorState)
+---@field SetDoorState:fun(NewDoorState:EDoorState)
+---@field DoorState EDoorState
+---@field EnterLimit int32
+---@field AnimTime float
+---@field OpenTime float
+---@field LastCloseTime float
+---@field EscapeMsgID int32
+---@field OpenDoorMsgID int32
+---@field NearCloseDoorMsgID int32
+---@field CloseDoorMsgID int32
+---@field TeammateOpenDoorMsgID int32
+---@field TeammateEscapeMsgID int32
+---@field RootScene USceneComponent
+---@field DoorMesh UStaticMeshComponent

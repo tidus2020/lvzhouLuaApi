@@ -1,0 +1,5 @@
+---@class FInstanceVisibilityData
+---@field PVSHandlerID int32
+---@field InsVisibilityID int32
+---@field bAllowOverride bool
+---@field OverrideTo bool

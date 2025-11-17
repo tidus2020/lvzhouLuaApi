@@ -1,0 +1,6 @@
+---@class UNGCondition_OnButtonClick:USTNewbieGuideConditionBase
+---@field OnButtonClicked:fun()
+---@field WidgetName ULuaArrayHelper
+---@field bUseContains bool
+---@field LogicManger FName
+---@field BindedButton ULuaArrayHelper

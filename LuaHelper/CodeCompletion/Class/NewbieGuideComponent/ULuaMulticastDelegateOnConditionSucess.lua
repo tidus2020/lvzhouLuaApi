@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnConditionSucess
+---@field Add:fun(Callback:fun(CurID:int32,PassConditionCount:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurID:int32,PassConditionCount:int32),DelegateWrapper:UObject)

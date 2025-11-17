@@ -1,0 +1,7 @@
+---@class UBTTask_PxgFindSplinePoint:UBTTaskNode
+---@field SamplingDistance float
+---@field MovedToCurPointRadius float
+---@field bUseSampling bool
+---@field MoveToEndAction EMoveToEndAction
+---@field InputSplineKey FBlackboardKeySelector
+---@field OutputNextPointKey FBlackboardKeySelector

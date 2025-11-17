@@ -1,0 +1,4 @@
+---@class UPeakCompetitionComponent:UGameModeBaseComponent
+---@field GetStageKillRecord:fun(InPlayerKey:uint32):FPeakCompetitionPlayerRecord
+---@field RecordKillEvent:fun(InModeBase:ABattleRoyaleGameModeBase,InKiller:AController,InVictimPlayer:AController)
+---@field PlayerStageKillRecordMap ULuaMapHelper

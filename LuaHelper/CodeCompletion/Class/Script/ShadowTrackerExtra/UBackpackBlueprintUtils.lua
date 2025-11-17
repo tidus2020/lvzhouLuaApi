@@ -1,0 +1,28 @@
+---@class UBackpackBlueprintUtils:UObject
+---@field ReloadPakResID:fun(ResID:int32):int32
+---@field PendingSimpleAsyncRequests ULuaArrayHelper
+---@field PendingAsyncRequests ULuaArrayHelper
+---@field PendingAsyncRequestList ULuaMapHelper
+---@field mapPickupBullet ULuaMapHelper
+---@field mapAttachPos ULuaMapHelper
+---@field AttachMap ULuaMapHelper
+---@field mapOccupationChipPos ULuaMapHelper
+---@field mapOccupationMode ULuaMapHelper
+---@field pickupSetting FPickupSetting
+---@field CanPickUpMedicineAndGrenadeIDList ULuaArrayHelper
+---@field ItemTag ULuaMapHelper
+---@field ItemTypeMap ULuaMapHelper
+---@field CurrentGameModeType EGameModeType
+---@field AttachTableName FString
+---@field SuitEmoteTableName FString
+---@field OccupationTableName FString
+---@field AttachTableList ULuaArrayHelper
+---@field ProposeBulletNum FString
+---@field itemGuid2Useful ULuaMapHelper
+---@field gunMainTypeUseful ULuaMapHelper
+---@field attachMainTypeUseful ULuaMapHelper
+---@field bulletMainTypeUseful ULuaMapHelper
+---@field medicineAndGrenadeMainTypeUseful ULuaMapHelper
+---@field constructTypeUseful ULuaMapHelper
+---@field occupationTypeUseful ULuaMapHelper
+---@field EnableStreamingChannel bool

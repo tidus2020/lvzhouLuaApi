@@ -1,0 +1,3 @@
+---@class FAmphibiousFollowConsumeFuelStratagy
+---@field CurSpeedKMH float
+---@field FuelConsume float

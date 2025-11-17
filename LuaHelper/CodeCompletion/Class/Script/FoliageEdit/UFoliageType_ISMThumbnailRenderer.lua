@@ -1,0 +1,1 @@
+---@class UFoliageType_ISMThumbnailRenderer:UDefaultSizedThumbnailRenderer

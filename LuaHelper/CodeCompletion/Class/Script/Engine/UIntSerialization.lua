@@ -1,0 +1,9 @@
+---@class UIntSerialization:UObject
+---@field UnsignedInt16Variable uint16
+---@field UnsignedInt32Variable uint32
+---@field UnsignedInt64Variable uint64
+---@field SignedInt8Variable int8
+---@field SignedInt16Variable int16
+---@field SignedInt64Variable int64
+---@field UnsignedInt8Variable uint8
+---@field SignedInt32Variable int32

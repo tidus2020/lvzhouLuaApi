@@ -1,0 +1,13 @@
+---@class UTSkillStopReason
+---@field SkillStopReason_UnKown int32
+---@field SkillStopReason_Finished int32
+---@field SkillStopReason_Failed int32
+---@field SkillStopReason_Interrupted int32
+---@field SkillStopReason_PlayerDieInterrupted int32
+---@field SkillStopReason_PlayerDisconnect int32
+---@field SkillStopReason_ClientCallRPC int32
+---@field SkillStopReason_Recycled int32
+---@field SkillStopReason_PawnDestroyed int32
+---@field SkillStopReason_Deactivate int32
+---@field SkillStopReason_LeaveCastingSkill int32
+---@field SkillStopReason_Manul int32

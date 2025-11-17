@@ -1,0 +1,5 @@
+---@class UBTDecorator_Generic_TimeCheck:UBTDecorator
+---@field LastTime FCustomBlackboardProperty_Float
+---@field ArithmeticOperation EArithmeticKeyOperation
+---@field CheckDiffMin FCustomBlackboardProperty_Float
+---@field CheckDiffMax FCustomBlackboardProperty_Float

@@ -1,0 +1,9 @@
+---@class EServerTaskType
+---@field INVALID int32
+---@field LOD1 int32
+---@field LOD2 int32
+---@field PLANT int32
+---@field DR_TEXTURE int32
+---@field UCX int32
+---@field HLOD int32
+---@field COUNT int32

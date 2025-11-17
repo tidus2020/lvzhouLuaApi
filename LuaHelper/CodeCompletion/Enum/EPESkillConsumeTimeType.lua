@@ -1,0 +1,4 @@
+---@class EPESkillConsumeTimeType
+---@field E_PESKILL_ConsumeTime_Activate int32
+---@field E_PESKILL_ConsumeTime_Finish int32
+---@field E_PESKILL_ConsumeTime_Custom int32

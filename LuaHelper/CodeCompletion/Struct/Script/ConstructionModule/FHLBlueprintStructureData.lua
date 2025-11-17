@@ -1,0 +1,2 @@
+---@class FHLBlueprintStructureData
+---@field BlueprintDataContainer UHLBuildingDataBase

@@ -1,0 +1,13 @@
+---@class UFbxSceneImportOptions:UObject
+---@field bCreateContentFolderHierarchy uint8
+---@field bImportAsDynamic uint8
+---@field HierarchyType EFBXSceneOptionsCreateHierarchyType
+---@field bForceFrontXAxis uint8
+---@field ImportTranslation FVector
+---@field ImportRotation FRotator
+---@field ImportUniformScale float
+---@field bTransformVertexToAbsolute bool
+---@field bBakePivotInVertex bool
+---@field bImportStaticMeshLODs uint8
+---@field bImportSkeletalMeshLODs uint8
+---@field bInvertNormalMaps uint8

@@ -1,0 +1,78 @@
+---@class USpineWidget:UPanelWidget
+---@field GetParallaxFactor:fun(ReturnValue:FVector2D)
+---@field SetParallaxFactor:fun(InVec:FVector2D)
+---@field RefreshProperties:fun()
+---@field SetColor:fun(InColor:FLinearColor)
+---@field GetColor:fun():FLinearColor
+---@field SetScale:fun(InScale:float)
+---@field GetScale:fun():float
+---@field Tick:fun(DeltaTime:float,CallDelegates:bool)
+---@field SetSequenceTimeScale:fun(InSequenceTimeScale:float)
+---@field SetSequencePlay:fun(InSequencePlay:FString)
+---@field SetSequenceSkin:fun(InSequenceSkin:FString)
+---@field SequenceReset:fun()
+---@field ClearTrack:fun(trackIndex:int32)
+---@field ClearTracks:fun()
+---@field GetCurrentAnimationName:fun(trackIndex:int32):FString
+---@field GetCurrentTrack:fun(trackIndex:int32):UTrackEntry
+---@field GetCurrent:fun(trackIndex:int32):UTrackEntry
+---@field AddEmptyAnimation:fun(trackIndex:int32,mixDuration:float,delay:float):UTrackEntry
+---@field SetEmptyAnimation:fun(trackIndex:int32,mixDuration:float):UTrackEntry
+---@field AddAnimation:fun(trackIndex:int32,animationName:FString,loop:bool,delay:float):UTrackEntry
+---@field SetAnimation:fun(trackIndex:int32,animationName:FString,loop:bool):UTrackEntry
+---@field GetTimeScale:fun():float
+---@field SetTimeScale:fun(timeScale:float)
+---@field SetPlaybackTime:fun(InPlaybackTime:float,bCallDelegates:bool)
+---@field SetAutoPlay:fun(bInAutoPlays:bool)
+---@field GetAnimationDuration:fun(AnimationName:FString):float
+---@field HasAnimation:fun(AnimationName:FString):bool
+---@field GetAnimations:fun(Animations:ULuaArrayHelper):ULuaArrayHelper
+---@field HasSpineSlot:fun(SlotName:FString):bool
+---@field GetSpineSlots:fun(SpineSlots:ULuaArrayHelper):ULuaArrayHelper
+---@field HasBone:fun(BoneName:FString):bool
+---@field GetBones:fun(Bones:ULuaArrayHelper):ULuaArrayHelper
+---@field GetScaleY:fun():float
+---@field SetScaleY:fun(scaleY:float)
+---@field GetScaleX:fun():float
+---@field SetScaleX:fun(scaleX:float)
+---@field SetSlotsToSetupPose:fun()
+---@field SetBonesToSetupPose:fun()
+---@field SetToSetupPose:fun()
+---@field UpdateWorldTransform:fun()
+---@field SetAttachment:fun(slotName:FString,attachmentName:FString):bool
+---@field SetDefaultSkin:fun():bool
+---@field HasSkin:fun(SkinName:FString):bool
+---@field SetSkin:fun(SkinName:FString):bool
+---@field GetSkins:fun(Skins:ULuaArrayHelper):ULuaArrayHelper
+---@field AreaType ESpineWidgetAreaType
+---@field Scale float
+---@field ScaleAnchor FVector2D
+---@field ComputeBPColor bool
+---@field Atlas USpineAtlasAsset
+---@field SkeletonData USpineSkeletonDataAsset
+---@field NormalBlendMaterial UMaterialInterface
+---@field AdditiveBlendMaterial UMaterialInterface
+---@field MultiplyBlendMaterial UMaterialInterface
+---@field ScreenBlendMaterial UMaterialInterface
+---@field TextureParameterName FName
+---@field DepthOffset float
+---@field Color FLinearColor
+---@field UseWireframe bool
+---@field TestParallax bool
+---@field ParallaxMaxAngle FVector2D
+---@field ParallaxInfo ULuaMapHelper
+---@field SequenceSkin FString
+---@field SequencePlay FString
+---@field SequenceTimeScale float
+---@field BeforeUpdateWorldTransform ULuaDelegateBeforeUpdateWorldTransform
+---@field AfterUpdateWorldTransform ULuaDelegateAfterUpdateWorldTransform
+---@field AnimationStart ULuaDelegateAnimationStart
+---@field AnimationInterrupt ULuaDelegateAnimationInterrupt
+---@field AnimationEvent ULuaDelegateAnimationEvent
+---@field AnimationComplete ULuaDelegateAnimationComplete
+---@field AnimationEnd ULuaDelegateAnimationEnd
+---@field AnimationDispose ULuaDelegateAnimationDispose
+---@field UseExtFactor bool
+---@field pageToMaterial ULuaMapHelper
+---@field trackEntries ULuaSetHelper
+---@field bAutoPlaying bool

@@ -1,0 +1,5 @@
+---@class FWidgetCarouselNavigationBarStyle
+---@field HighlightBrush FSlateBrush
+---@field LeftButtonStyle FButtonStyle
+---@field CenterButtonStyle FButtonStyle
+---@field RightButtonStyle FButtonStyle

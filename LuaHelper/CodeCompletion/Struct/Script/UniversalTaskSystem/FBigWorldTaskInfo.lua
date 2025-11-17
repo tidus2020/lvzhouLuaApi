@@ -1,0 +1,7 @@
+---@class FBigWorldTaskInfo
+---@field TaskID int32
+---@field TaskState EUniversalTaskState
+---@field bCreated bool
+---@field bTrace bool
+---@field TaskVesion int32
+---@field PhaseNodes ULuaArrayHelper

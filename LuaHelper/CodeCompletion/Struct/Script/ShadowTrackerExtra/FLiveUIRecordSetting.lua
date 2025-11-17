@@ -1,0 +1,4 @@
+---@class FLiveUIRecordSetting
+---@field UniqueUIIndex int32
+---@field WidgetName FString
+---@field OuterName FString

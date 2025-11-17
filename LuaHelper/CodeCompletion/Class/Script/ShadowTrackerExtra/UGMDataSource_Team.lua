@@ -1,0 +1,22 @@
+---@class UGMDataSource_Team:UGMDataSource
+---@field TeamMap ULuaMapHelper
+---@field MaxTeamSize int32
+---@field MaxTeamIdInHistory int32
+---@field IsBuildRandomTeamID bool
+---@field CurRandomArrayIndex int32
+---@field OutofOrderTeamID ULuaArrayHelper
+---@field TeamIDToRandomTeamID ULuaMapHelper
+---@field bNeedSyncTeammateToClient bool
+---@field bNeedParachute bool
+---@field Test_TeamNum int32
+---@field Test_TeamPerMaxNum int32
+---@field Test_bUniformDistribution bool
+---@field EditorTest_LeaderCount ULuaArrayHelper
+---@field EditorTest_RatingScore ULuaArrayHelper
+---@field EditorTest_LastGameTeammateUIDs_0 ULuaArrayHelper
+---@field EditorTest_LastGameTeammateUIDs_1 ULuaArrayHelper
+---@field EditorTest_LastGameTeammateUIDs_2 ULuaArrayHelper
+---@field EditorTest_LastGameTeammateUIDs_3 ULuaArrayHelper
+---@field EditorTest_LastGameLeaderUIDs ULuaArrayHelper
+---@field EditorTest_LastGameBattleIDs ULuaArrayHelper
+---@field EditorTest_AutoSwitcher ULuaArrayHelper

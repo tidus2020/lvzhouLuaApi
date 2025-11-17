@@ -1,0 +1,3 @@
+---@class ESearchDir
+---@field FromStart int32
+---@field FromEnd int32

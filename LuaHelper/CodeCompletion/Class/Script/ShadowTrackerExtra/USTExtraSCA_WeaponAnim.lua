@@ -1,0 +1,10 @@
+---@class USTExtraSCA_WeaponAnim:USightActionNode
+---@field UpdateWeaponAnimal:fun(NodeOwner:USTextraSightScopeMgr,IsAngle:bool,IsReset:bool)
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field OnLoadWeaponAnim:fun(InAnimSoftPath:FSoftObjectPath,IsAngle:bool)
+---@field OnWeaponItemHandleChange:fun(AttachmentSocketType:EWeaponAttachmentSocketType,IsEquipped:bool)
+---@field LoadWeaponAnim:fun(NodeOwner:USTextraSightScopeMgr)
+---@field BlendOutTime float
+---@field AngleBlendOutTime float
+---@field WeaponAnimMontage UAnimMontage
+---@field WeaponAngleAnimMontage UAnimMontage

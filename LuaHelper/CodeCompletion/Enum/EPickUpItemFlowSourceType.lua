@@ -1,0 +1,18 @@
+---@class EPickUpItemFlowSourceType
+---@field EPickUpItemFlowSourceType_Box int32
+---@field EPickUpItemFlowSourceType_AirDrop int32
+---@field EPickUpItemFlowSourceType_Normal int32
+---@field EPickUpItemFlowSourceType_Activity int32
+---@field EPickUpItemFlowSourceType_Npc int32
+---@field EPickUpItemFlowSourceType_Vehicle int32
+---@field EPickUpItemFlowSourceType_Drone int32
+---@field EPickUpItemFlowSourceType_SpecialTag int32
+---@field EPickUpItemFlowSourceType_AirDropRain int32
+---@field EPickUpItemFlowSourceType_SpecialItem int32
+---@field EPickUpItemFlowSourceType_PetGiftBox int32
+---@field EPickUpItemFlowSourceType_SpecialInteraction int32
+---@field EPickUpItemFlowSourceType_DelegateTask int32
+---@field EPickUpItemFlowSourceType_SuperPeopleTreasureBox int32
+---@field EPickUpItemFlowSourceType_SuperSourceCore int32
+---@field EPickUpItemFlowSourceType_SuperSourceFragment int32
+---@field EPickUpItemFlowSourceType_SeasonThemedGameplayBox int32

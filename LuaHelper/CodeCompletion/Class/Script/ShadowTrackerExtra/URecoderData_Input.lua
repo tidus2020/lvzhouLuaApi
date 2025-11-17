@@ -1,0 +1,5 @@
+---@class URecoderData_Input:URecorderDataInputBase
+---@field KeyFrame ULuaArrayHelper
+---@field ButtonEvent ULuaArrayHelper
+---@field InitialState FInputInitialState
+---@field ButtonRecoder ULuaArrayHelper

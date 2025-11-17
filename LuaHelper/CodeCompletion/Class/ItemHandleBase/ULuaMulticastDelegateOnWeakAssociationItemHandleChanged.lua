@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeakAssociationItemHandleChanged
+---@field Add:fun(Callback:fun(bIsAdd:bool,InItemAssociation:FItemAssociation),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsAdd:bool,InItemAssociation:FItemAssociation),DelegateWrapper:UObject)

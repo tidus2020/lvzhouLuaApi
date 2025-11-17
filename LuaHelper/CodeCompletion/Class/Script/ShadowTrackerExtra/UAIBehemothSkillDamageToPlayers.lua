@@ -1,0 +1,14 @@
+---@class UAIBehemothSkillDamageToPlayers:UObject
+---@field DamageToPlayersSkillIndex int32
+---@field SkillRange float
+---@field SkillTipTime float
+---@field MsgID int32
+---@field bCastOnLocation bool
+---@field UpdateInterTime float
+---@field CoolDownTime float
+---@field RangeMin float
+---@field RangeMax float
+---@field ConfigMaxEnemiesNum int32
+---@field ConfigIntervalAngle int32
+---@field AIBehemothComponent UAIBehemothComponent
+---@field AIOrderComponent UAIOrderComponent

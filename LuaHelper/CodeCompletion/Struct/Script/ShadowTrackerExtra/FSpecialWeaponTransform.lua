@@ -1,0 +1,3 @@
+---@class FSpecialWeaponTransform
+---@field SpecialWeaponTransformData ULuaMapHelper
+---@field AttachmentSockets ULuaSetHelper

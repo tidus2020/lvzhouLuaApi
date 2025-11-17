@@ -1,0 +1,3 @@
+---@class ESkillEventPassiveType
+---@field ESkillEventPassiveType_Triggered int32
+---@field ESkillEventPassiveType_Periodic int32

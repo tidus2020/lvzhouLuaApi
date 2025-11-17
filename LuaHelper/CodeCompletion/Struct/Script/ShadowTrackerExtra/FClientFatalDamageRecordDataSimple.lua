@@ -1,0 +1,27 @@
+---@class FClientFatalDamageRecordDataSimple
+---@field ClientFatalItemType EClientFatalItemType
+---@field CauserKey uint32
+---@field HitBoneName FName
+---@field CauserPtr AUAECharacter
+---@field CauserTeamId int32
+---@field VictimKey uint32
+---@field RealKillerKey uint32
+---@field DamageType int32
+---@field AdditionalParam int32
+---@field KillFXItemID ULuaArrayHelper
+---@field IsHeadShot bool
+---@field bIsVictimMonster bool
+---@field ResultHealthStatus int32
+---@field RecordRelationShip EFatalDamageRelationShip
+---@field PreviousHealthStatus int32
+---@field IsKilledByMonster bool
+---@field RealKillNum int32
+---@field AliveTeamNum int32
+---@field LocalPlayerAssistNum int32
+---@field KillDistance int32
+---@field MaxKillerStatus EFatalDamageMaxKillStatus
+---@field ExcellentOperationInfos ULuaArrayHelper
+---@field AllTeammateDied bool
+---@field AllTeammateKillBySameTeam bool
+---@field DamageTypeClass UClass
+---@field AdditionalParams ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UWST_AnchorData:UWigetSkinType
+---@field Value FAnchorData

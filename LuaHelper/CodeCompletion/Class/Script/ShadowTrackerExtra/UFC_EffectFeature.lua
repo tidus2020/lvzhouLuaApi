@@ -1,0 +1,5 @@
+---@class UFC_EffectFeature:UFeatureCustomModule
+---@field character ACharacter
+---@field FXPath FSoftObjectPath
+---@field FXSocket FName
+---@field FXComponent UParticleSystemComponent

@@ -1,0 +1,8 @@
+---@class UGMDataSource_DynamicObject:UGMDataSource
+---@field LevelDirectorClass UClass
+---@field IdeaDecalManager AIdeaDecalManager
+---@field DynamicTriggers ULuaArrayHelper
+---@field DynamicBlockActors ULuaArrayHelper
+---@field LevelDirector AUAELevelDirector
+---@field UDPMessageSenderMap ULuaMapHelper
+---@field PickupBoxConfigDataAsset UItemsBoxConfigDataAsset

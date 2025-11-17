@@ -1,0 +1,2 @@
+---@class FSacStructNew
+---@field CriticalVerifyData FSacStructNew_CriticalVerify

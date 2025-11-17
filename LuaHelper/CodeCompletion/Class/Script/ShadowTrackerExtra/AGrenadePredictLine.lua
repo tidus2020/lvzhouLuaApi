@@ -1,0 +1,11 @@
+---@class AGrenadePredictLine:AActor
+---@field HighThrowOffset FVector
+---@field LowThrowOffset FVector
+---@field ThrowMode EThrowGrenadeMode
+---@field PredictLineVelocityScale float
+---@field MaxSimTime float
+---@field GrenadePredictResult FGrenadePredictResult
+---@field GrenadeRadius float
+---@field PredictLineStartLocation FVector
+---@field PredictLineStartVelocity FVector
+---@field LauncheVelocity FVector

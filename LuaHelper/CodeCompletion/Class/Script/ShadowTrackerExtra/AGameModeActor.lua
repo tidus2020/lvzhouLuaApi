@@ -1,0 +1,66 @@
+---@class AGameModeActor:AActor
+---@field OnMyObserversChangeDelegate:fun(ObserverController:ASTExtraPlayerController,bIsEnter:bool)
+---@field ConvertToLevelInstanceName:fun(PackageName:FString):FString
+---@field DestructLevelInstances:fun()
+---@field ConstructLevelInstances:fun()
+---@field GetNumPlayers:fun():int32
+---@field AddDynamicSpawnedActor:fun(Actor:AActor)
+---@field Lua_ServerNotifyClientLoadingComplete:fun(PC:ASTExtraPlayerController)
+---@field Lua_CheckClientLoadingCompleted:fun():bool
+---@field Lua_OnClientLoadingCompleted:fun()
+---@field CheckClientLoadingCompleted:fun()
+---@field GotoFinishedState:fun()
+---@field GotoFightingState:fun()
+---@field GotoReadyState:fun()
+---@field GotoActiveState:fun()
+---@field NotifyClientLoadingComplete:fun(PC:ASTExtraPlayerController)
+---@field TickLocalPlayerPawnLoaded:fun()
+---@field SetInCheatMode:fun(Player:AActor)
+---@field BroadcastInitPlayer:fun(Player:AActor)
+---@field TickSpawnActor:fun()
+---@field AddActorFromLuaTable:fun(X:float,Y:float,Z:float,Roll:float,Pitch:float,Yaw:float,BPPath:FString)
+---@field GetLuaTableFullPath:fun(Idx:int32):FString
+---@field GetNextSceneIndex:fun():int32
+---@field NeedGotoNextScene:fun():bool
+---@field GotoNextScene:fun()
+---@field GotoNextState:fun()
+---@field LuaLogout:fun(PC:ASTExtraPlayerController)
+---@field Logout:fun(PC:ASTExtraPlayerController)
+---@field LuaLogin:fun(PC:ASTExtraPlayerController)
+---@field Login:fun(PC:ASTExtraPlayerController)
+---@field LuaTick:fun()
+---@field OnRep_ForceExit:fun()
+---@field OnRep_State:fun()
+---@field LocalState EGameModeActorState
+---@field StateInfo FGameModeActorStateInfo
+---@field ForceExitState EGameModeActorState
+---@field PassedTime int32
+---@field StateTime int32
+---@field TeamID int32
+---@field PCList ULuaArrayHelper
+---@field ObserverPCList ULuaArrayHelper
+---@field ReplayPawnList ULuaArrayHelper
+---@field CurrentSceneIndex int32
+---@field IsMultiZoneActor bool
+---@field StatePtr UGameModeActorState
+---@field GameModeActorStateActive UGameModeActorState
+---@field GameModeActorStateReady UGameModeActorState
+---@field GameModeActorStateFighting UGameModeActorState
+---@field GameModeActorStateFinished UGameModeActorState
+---@field SpawnActorInfoList ULuaArrayHelper
+---@field SpawnActorList ULuaArrayHelper
+---@field TickFreq float
+---@field GameTotalTime int32
+---@field MaxPlayTimes int32
+---@field ExportedActorLuaTableList ULuaArrayHelper
+---@field PlayerStartTransformList ULuaArrayHelper
+---@field LocalPlayerPawnLoaded bool
+---@field IsClientLoadingCompleted bool
+---@field OnlyNetRelevantForPlayer bool
+---@field ItemsNeedDropIDList ULuaArrayHelper
+---@field IsRelevantToObserver bool
+---@field IsNeedReplay bool
+---@field bUseLevelInstance bool
+---@field LevelInstancePackageNames ULuaArrayHelper
+---@field InstancedLevels ULuaArrayHelper
+---@field LevelInstanceInfos ULuaArrayHelper

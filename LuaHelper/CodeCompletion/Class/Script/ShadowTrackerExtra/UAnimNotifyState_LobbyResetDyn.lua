@@ -1,0 +1,2 @@
+---@class UAnimNotifyState_LobbyResetDyn:UAnimNotifyState
+---@field CallCharacterResetDyn:fun(MeshComp:USkeletalMeshComponent)

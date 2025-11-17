@@ -1,0 +1,10 @@
+---@class FReplayParser_Vehicle
+---@field EventTime float
+---@field UID FString
+---@field VehicleAttachStatus int8
+---@field Location FVector
+---@field VehicleID int32
+---@field VehicleName FString
+---@field VehicleObjID int32
+---@field Occupiers ULuaArrayHelper
+---@field bIsDriver bool

@@ -1,0 +1,2 @@
+---@class EVehicleMultiMoveStateChangeFailReason
+---@field VehicleMultiMoveStateFailReason_None int32

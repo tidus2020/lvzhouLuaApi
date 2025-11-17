@@ -1,0 +1,2 @@
+---@class FSkillConditionWarpper
+---@field SkillCondition UUTSkillCondition

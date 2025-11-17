@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPermissionsGrantedDynamicDelegate
+---@field Add:fun(Callback:fun(Permissions:ULuaArrayHelper,GrantResults:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Permissions:ULuaArrayHelper,GrantResults:ULuaArrayHelper),DelegateWrapper:UObject)

@@ -1,0 +1,17 @@
+---@class UMapMarkSwitchWidget:UUAEUserWidget
+---@field SetMarkListVisible:fun(bVisible:bool)
+---@field DynamicAddCompositeItemToVerticalBox:fun(Category:int32,inSwitchConfig:FMapMarkSwitchConfig)
+---@field AddCompositeItemToVerticalBox:fun(inSwitchConfig:FMapMarkCompositeSwitchData)
+---@field AddItemToVerticalBox:fun(inSwitchConfig:FMapMarkSwitchConfig)
+---@field PreAddCompositeItemWithCheck:fun(inSwitchConfig:FMapMarkCompositeSwitchData):bool
+---@field PreAddItemWithCheck:fun(inSwitchConfig:FMapMarkSwitchConfig):bool
+---@field HideModeCheckBoxText:fun()
+---@field ModifyModeCheckBoxText:fun(CheckBoxStr:FText)
+---@field InitMapMarkData:fun():bool
+---@field MarkSwitchSettings ULuaArrayHelper
+---@field iCurActivedVersion int32
+---@field ModeUIStrList ULuaArrayHelper
+---@field ModeUIArray ULuaArrayHelper
+---@field bShowWithCheckout bool
+---@field ExsitedSwitchIDs ULuaArrayHelper
+---@field ExistedCompositeID ULuaArrayHelper

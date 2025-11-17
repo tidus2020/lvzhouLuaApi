@@ -1,0 +1,2 @@
+---@class USoundSourceEffectFactory:UFactory
+---@field SoundEffectSourcepresetClass UClass

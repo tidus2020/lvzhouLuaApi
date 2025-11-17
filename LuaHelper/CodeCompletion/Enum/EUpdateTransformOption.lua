@@ -1,0 +1,4 @@
+---@class EUpdateTransformOption
+---@field UTP_None int32
+---@field UTP_Lock int32
+---@field UTP_SnapParent int32

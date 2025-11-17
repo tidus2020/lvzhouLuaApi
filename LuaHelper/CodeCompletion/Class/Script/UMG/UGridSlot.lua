@@ -1,0 +1,18 @@
+---@class UGridSlot:UPanelSlot
+---@field SetVerticalAlignment:fun(InVerticalAlignment:EVerticalAlignment)
+---@field SetHorizontalAlignment:fun(InHorizontalAlignment:EHorizontalAlignment)
+---@field SetLayer:fun(InLayer:int32)
+---@field SetColumnSpan:fun(InColumnSpan:int32)
+---@field SetColumn:fun(InColumn:int32)
+---@field SetRowSpan:fun(InRowSpan:int32)
+---@field SetRow:fun(InRow:int32)
+---@field SetPadding:fun(InPadding:FMargin)
+---@field Padding FMargin
+---@field HorizontalAlignment EHorizontalAlignment
+---@field VerticalAlignment EVerticalAlignment
+---@field Row int32
+---@field RowSpan int32
+---@field Column int32
+---@field ColumnSpan int32
+---@field Layer int32
+---@field Nudge FVector2D

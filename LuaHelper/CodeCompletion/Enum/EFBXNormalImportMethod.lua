@@ -1,0 +1,5 @@
+---@class EFBXNormalImportMethod
+---@field FBXNIM_ComputeNormals int32
+---@field FBXNIM_ImportNormals int32
+---@field FBXNIM_ImportNormalsAndTangents int32
+---@field FBXNIM_MAX int32

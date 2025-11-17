@@ -1,0 +1,7 @@
+---@class FGameplayDebuggerInputConfig
+---@field ConfigName FString
+---@field Key FKey
+---@field bModShift uint8
+---@field bModCtrl uint8
+---@field bModAlt uint8
+---@field bModCmd uint8

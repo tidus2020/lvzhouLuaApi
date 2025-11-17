@@ -1,0 +1,4 @@
+---@class EMessageAuthorityType
+---@field EMessageTypeBoth int32
+---@field EMessageTypeServer int32
+---@field EMessageTypeClient int32

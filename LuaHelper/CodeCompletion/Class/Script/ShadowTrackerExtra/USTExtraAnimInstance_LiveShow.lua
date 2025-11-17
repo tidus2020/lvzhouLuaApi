@@ -1,0 +1,7 @@
+---@class USTExtraAnimInstance_LiveShow:USTExtraAnimInstanceBase
+---@field OnEmoteAnimFinished:fun(EmoteIndex:int32,EndReason:EEmoteEndReason)
+---@field DeltaViewOffsetLiveShow FRotator
+---@field StandbyAnimTimeInterval float
+---@field StandbyAnimPawnStateExclusion ULuaArrayHelper
+---@field StandbyGameModeType ULuaArrayHelper
+---@field DanceEmoteIdArray ULuaArrayHelper

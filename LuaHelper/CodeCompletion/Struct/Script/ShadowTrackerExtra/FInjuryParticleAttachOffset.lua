@@ -1,0 +1,4 @@
+---@class FInjuryParticleAttachOffset
+---@field MovementMode EMovementMode
+---@field AttachTransform FTransform
+---@field AttachLocationType EAttachLocation

@@ -1,0 +1,4 @@
+---@class FSameSerialPlayerStartData
+---@field bUsed bool
+---@field BornPointID int32
+---@field PlayerStarts ULuaArrayHelper

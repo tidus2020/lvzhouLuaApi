@@ -1,0 +1,22 @@
+---@class EBlockyBinaryOperation
+---@field EBBO_Add int32
+---@field EBBO_Subtract int32
+---@field EBBO_Multiply int32
+---@field EBBO_Divide int32
+---@field EBBO_Modulus int32
+---@field EBBO_Inequality int32
+---@field EBBO_Equality int32
+---@field EBBO_BitwiseOr int32
+---@field EBBO_BitwiseAnd int32
+---@field EBBO_BitwiseLeftShift int32
+---@field EBBO_BitwiseRightShift int32
+---@field EBBO_BooleanOr int32
+---@field EBBO_BooleanXOr int32
+---@field EBBO_BooleanAnd int32
+---@field EBBO_LessThan int32
+---@field EBBO_LessThanOrEqual int32
+---@field EBBO_GreaterThan int32
+---@field EBBO_GreaterThanOrEqual int32
+---@field EBBO_Remainder int32
+---@field EBBO_Exponentiation int32
+---@field EBBO_ExactDivision int32

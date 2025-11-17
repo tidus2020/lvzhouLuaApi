@@ -1,0 +1,12 @@
+---@class UMeleeAttackAbsorbTargetSelector:UObject
+---@field QueryRadiusBroadPhase float
+---@field QueryRadiusNarrowPhase float
+---@field UseCacheTimeBroadPhase float
+---@field UseCacheTimeNarrowPhase float
+---@field UseCacheDistBroadPhaseSquared float
+---@field UseCacheDistNarrowPhaseSquared float
+---@field bEnableTargetCampFilter bool
+---@field TargetCampFilter int32
+---@field CandidateClasses ULuaArrayHelper
+---@field CachedActorCollection ULuaArrayHelper
+---@field NarrowPhaseActorIndexes ULuaArrayHelper

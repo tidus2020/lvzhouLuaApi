@@ -1,0 +1,6 @@
+---@class UMaterialExpressionFresnel:UMaterialExpression
+---@field ExponentIn FExpressionInput
+---@field Exponent float
+---@field BaseReflectFractionIn FExpressionInput
+---@field BaseReflectFraction float
+---@field Normal FExpressionInput

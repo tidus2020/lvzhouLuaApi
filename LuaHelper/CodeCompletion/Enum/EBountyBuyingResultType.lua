@@ -1,0 +1,4 @@
+---@class EBountyBuyingResultType
+---@field Success int32
+---@field Failed_NotEnoughBounty int32
+---@field Failed_ExceedBuyCountLimit int32

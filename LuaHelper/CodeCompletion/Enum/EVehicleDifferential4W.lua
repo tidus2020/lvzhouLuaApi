@@ -1,0 +1,7 @@
+---@class EVehicleDifferential4W
+---@field LimitedSlip_4W int32
+---@field LimitedSlip_FrontDrive int32
+---@field LimitedSlip_RearDrive int32
+---@field Open_4W int32
+---@field Open_FrontDrive int32
+---@field Open_RearDrive int32

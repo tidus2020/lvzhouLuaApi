@@ -1,0 +1,12 @@
+---@class FEmoteBPTable_TabRes
+---@field InvalidAvatarIDListString FString
+---@field IsPackage int32
+---@field IsPairMotion int32
+---@field IsWalkMotion int32
+---@field IsHologramMotion int32
+---@field ID int32
+---@field Path FString
+---@field BubblePath FString
+---@field IsEffectMotion int32
+---@field EffectPath FString
+---@field EmoteType int32

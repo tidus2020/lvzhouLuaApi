@@ -1,0 +1,6 @@
+---@class FBattleFieldCharacterMapItem
+---@field bInFight uint8
+---@field PlayerKey uint32
+---@field TeamID uint8
+---@field Controller AController
+---@field HealthControlComponent UHealthControlComponent

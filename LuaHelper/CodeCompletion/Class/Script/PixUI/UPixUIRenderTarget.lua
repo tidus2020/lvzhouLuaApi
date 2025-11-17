@@ -1,0 +1,35 @@
+---@class UPixUIRenderTarget:UObject
+---@field GetRenderTarget2DHeight:fun():int32
+---@field GetRenderTarget2DWidth:fun():int32
+---@field GetRenderTarget2D:fun():UTextureRenderTarget2D
+---@field SetExternalRenderTarget2D:fun(pTextureRenderTarget:UTextureRenderTarget2D)
+---@field OnExternalTextInput:fun(fstrNewInput:FString,beEndInput:bool,beLostFocus:bool,beReplace:bool)
+---@field OnExternalKeyBoardEvent:fun(keyEvent:FKeyEvent,eEventType:EPxKeyEventType)
+---@field OnExternalTouchEvent:fun(v2dPosTouch:FVector2D,nPointerIndex:int32,eTouchType:EPxTouchType)
+---@field OnExternalMouseEvent:fun(v2dPosMouse:FVector2D,v2dOffsetWheel:FVector2D,eMouseType:EPxMouseType,uEvent:EPxKeyEventType)
+---@field ReScale:fun(fScale:float)
+---@field ReSize:fun(nNewWidth:int32,nNewHeight:int32)
+---@field HistoryGo:fun(nStep:int32)
+---@field DestroyPage:fun()
+---@field ClosePage:fun()
+---@field PostPxMessage:fun(fstrMessage:FString):int32
+---@field SendPxMessage:fun(fstrMessage:FString):FString
+---@field LoadPageFromGameAssetPath:fun(fstrAssetPath:FString):int32
+---@field LoadPageFromData:fun(arrayData:ULuaArrayHelper,fstrBasePath:FString):int32
+---@field LoadPageFromUrl:fun(fstrUrl:FString):int32
+---@field Create:fun(nWidth:int32,nHeight:int32,fScale:float,bAsyncMode:bool,bGammaSpace:bool,bAntiAliasing:bool):int32
+---@field DelegateOnCreate ULuaMulticastDelegateDelegateOnCreate
+---@field DelegateOnClose ULuaMulticastDelegateDelegateOnClose
+---@field DelegateOnDestroy ULuaMulticastDelegateDelegateOnDestroy
+---@field DelegateOnLoaded ULuaMulticastDelegateDelegateOnLoaded
+---@field DelegateOnScriptStateInit ULuaMulticastDelegateDelegateOnScriptStateInit
+---@field DelegateOnScriptStateDone ULuaMulticastDelegateDelegateOnScriptStateDone
+---@field DelegateOnInternalError ULuaMulticastDelegateDelegateOnInternalError
+---@field DelegateOnExternalOpen ULuaDelegateDelegateOnExternalOpen
+---@field DelegateOnExternalClose ULuaMulticastDelegateDelegateOnExternalClose
+---@field DelegateOnMessage ULuaMulticastDelegateDelegateOnMessage
+---@field DelegateOnAlert ULuaMulticastDelegateDelegateOnAlert
+---@field DelegateOnConfirm ULuaDelegateDelegateOnConfirm
+---@field DelegateOnPrompt ULuaDelegateDelegateOnPrompt
+---@field DelegateOnAppForeground ULuaMulticastDelegateDelegateOnAppForeground
+---@field DelegateOnAppBackground ULuaMulticastDelegateDelegateOnAppBackground

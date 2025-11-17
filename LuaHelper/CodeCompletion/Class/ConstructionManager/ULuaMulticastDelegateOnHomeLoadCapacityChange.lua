@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomeLoadCapacityChange
+---@field Add:fun(Callback:fun(HomeID:uint64,HomeType:EHomeInstanceType,LoadCapacity:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeID:uint64,HomeType:EHomeInstanceType,LoadCapacity:int32),DelegateWrapper:UObject)

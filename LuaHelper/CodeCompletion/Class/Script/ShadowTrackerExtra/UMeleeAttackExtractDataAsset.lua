@@ -1,0 +1,3 @@
+---@class UMeleeAttackExtractDataAsset:UDataAsset
+---@field SampleAnimMontage UAnimMontage
+---@field ExtractedData FMeleeAttackExtractData

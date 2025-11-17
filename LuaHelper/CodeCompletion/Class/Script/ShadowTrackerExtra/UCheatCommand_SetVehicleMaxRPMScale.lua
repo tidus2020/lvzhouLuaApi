@@ -1,0 +1,3 @@
+---@class UCheatCommand_SetVehicleMaxRPMScale:UCheatCommand
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):float
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InMaxRPMScale:float):FCheatCommandInfo

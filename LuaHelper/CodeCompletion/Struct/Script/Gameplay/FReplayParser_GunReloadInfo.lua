@@ -1,0 +1,7 @@
+---@class FReplayParser_GunReloadInfo
+---@field EventTime float
+---@field UID int64
+---@field State int32
+---@field CurBulletNumInClip int32
+---@field CurMaxBulletNumInOneClip int32
+---@field CurBulletNumInBarrel int32

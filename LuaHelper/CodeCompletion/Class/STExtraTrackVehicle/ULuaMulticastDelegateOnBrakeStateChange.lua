@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBrakeStateChange
+---@field Add:fun(Callback:fun(IsBrake:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsBrake:bool),DelegateWrapper:UObject)

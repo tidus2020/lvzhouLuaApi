@@ -1,0 +1,9 @@
+---@class UCapybaraStackCheckSkill:UPersistEffectBase
+---@field IsOwnerInExitStackCheckArea fun(AnimalPawn:AAnimalPartnerBase,InterruptDistance:float):bool
+---@field TickStackConditionInterval float
+---@field TriggerStackDistance float
+---@field InterruptStackPlayerDistance float
+---@field AnimalStackEffectClass UClass
+---@field ForbidStackAnimalStates ULuaArrayHelper
+---@field ForbidStackAnimalDynamicStates ULuaArrayHelper
+---@field ForbidStackPawnDynamicStates ULuaArrayHelper

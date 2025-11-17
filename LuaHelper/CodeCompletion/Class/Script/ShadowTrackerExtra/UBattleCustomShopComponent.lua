@@ -1,0 +1,17 @@
+---@class UBattleCustomShopComponent:UActorComponent
+---@field CoinTypeID int32
+---@field CompShopLevel int32
+---@field IsCheckTransaction bool
+---@field ShowUIListName FString
+---@field IsShowShopByWeight bool
+---@field IsItemShopOpen bool
+---@field LuaCommonItemShopTableName FString
+---@field IsWeaponryShopOpen bool
+---@field LuaWeaponryShopTableName FString
+---@field IsRandomShopOpen bool
+---@field LuaRandomItemShopTableName FString
+---@field RandomItemPrice int32
+---@field IsVehicleShopOpen bool
+---@field LuaVehicleShopTableName FString
+---@field VehiclePrice int32
+---@field VehicleID int32

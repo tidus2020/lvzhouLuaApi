@@ -1,0 +1,3 @@
+---@class FEcoTypeConfigStruct
+---@field ParamToMoney ULuaMapHelper
+---@field ParamToID ULuaMapHelper

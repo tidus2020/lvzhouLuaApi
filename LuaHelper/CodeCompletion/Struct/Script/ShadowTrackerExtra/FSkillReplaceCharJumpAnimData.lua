@@ -1,0 +1,4 @@
+---@class FSkillReplaceCharJumpAnimData
+---@field JumpType ECharacterJumpType
+---@field PoseAnimList ULuaArrayHelper
+---@field FPPPoseAnimList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatetriggerDynamicActorCheckDelegate
+---@field Add:fun(Callback:fun(nowActor:AActor,posVector:FVector,showTime:float,InBrush:FSlateBrush),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(nowActor:AActor,posVector:FVector,showTime:float,InBrush:FSlateBrush),DelegateWrapper:UObject)

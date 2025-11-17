@@ -1,0 +1,4 @@
+---@class FSlotVisiblityItem
+---@field NormalVisibilityConfig FSlotItemVisibilityCondition
+---@field SkinVisibilityConfig FSlotItemVisibilityCondition
+---@field VehicleVisibilityConfig FSlotItemVisibilityCondition

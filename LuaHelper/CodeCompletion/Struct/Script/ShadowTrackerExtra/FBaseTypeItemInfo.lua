@@ -1,0 +1,4 @@
+---@class FBaseTypeItemInfo
+---@field TargetCoord FVector2D
+---@field TargetRotation float
+---@field StateID int32

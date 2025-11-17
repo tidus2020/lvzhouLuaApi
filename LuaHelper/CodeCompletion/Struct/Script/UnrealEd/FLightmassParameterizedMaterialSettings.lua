@@ -1,0 +1,5 @@
+---@class FLightmassParameterizedMaterialSettings
+---@field CastShadowAsMasked FLightmassBooleanParameterValue
+---@field EmissiveBoost FLightmassScalarParameterValue
+---@field DiffuseBoost FLightmassScalarParameterValue
+---@field ExportResolutionScale FLightmassScalarParameterValue

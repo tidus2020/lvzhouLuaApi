@@ -1,0 +1,10 @@
+---@class UNewFPPAnimFMObj_Swim:UAnimFunctionModule_ObjInstance
+---@field SwimParams FSwimParams
+---@field bIsSwimUp bool
+---@field SwimSpeedX float
+---@field SwimSpeedY float
+---@field SwimRotateRoll float
+---@field SwimUpBlendSpace UBlendSpace
+---@field SwimDownBlendSpace UBlendSpace
+---@field SwimUpToDownSequence UAnimSequence
+---@field SwimDownToUpSequence UAnimSequence

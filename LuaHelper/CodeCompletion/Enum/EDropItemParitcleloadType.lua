@@ -1,0 +1,3 @@
+---@class EDropItemParitcleloadType
+---@field StrongReference int32
+---@field SoftReference int32

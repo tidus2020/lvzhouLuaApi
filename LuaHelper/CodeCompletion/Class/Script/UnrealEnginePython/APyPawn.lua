@@ -1,0 +1,8 @@
+---@class APyPawn:APawn
+---@field CallPythonPawnMethodString:fun(method_name:FString):FString
+---@field CallPythonPawnMethodBool:fun(method_name:FString):bool
+---@field CallPythonPawnMethod:fun(method_name:FString)
+---@field PythonModule FString
+---@field PythonClass FString
+---@field PythonTickForceDisabled bool
+---@field PythonDisableAutoBinding bool

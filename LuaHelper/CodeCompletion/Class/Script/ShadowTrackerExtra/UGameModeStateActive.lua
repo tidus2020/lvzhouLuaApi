@@ -1,0 +1,3 @@
+---@class UGameModeStateActive:UGameModeState
+---@field CheckGotoNextState:fun()
+---@field PlayerNumToNextState int32

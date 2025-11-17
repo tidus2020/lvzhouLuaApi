@@ -1,0 +1,3 @@
+---@class ESWingManMovementMode
+---@field eMovement4W int32
+---@field eMovementAircraft int32

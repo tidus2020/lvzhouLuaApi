@@ -1,0 +1,6 @@
+---@class UGameplayTask_ReplaceCharAnim:UUAEGameplayTask
+---@field SetBuffAnimListAttach:fun(bAttached:bool)
+---@field GameplayTask_ReplaceCharAnim fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,ReplaceCharAnimData:FGameplayTask_ReplaceCharAnim_Data):UGameplayTask_ReplaceCharAnim
+---@field ReplaceCharAnim_Data FGameplayTask_ReplaceCharAnim_Data
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field CharacterAnimListComponent UUAECharacterAnimListComponent

@@ -1,0 +1,4 @@
+---@class EMaterialAttributeBlend
+---@field Blend int32
+---@field UseA int32
+---@field UseB int32

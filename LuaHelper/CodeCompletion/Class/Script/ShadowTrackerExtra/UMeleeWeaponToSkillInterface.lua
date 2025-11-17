@@ -1,0 +1,3 @@
+---@class UMeleeWeaponToSkillInterface:UInterface
+---@field GetSkillIndexForMeleeWeapon:fun():int32
+---@field GetSkillEntryForMeleeWeapon:fun(IsPressed:bool):EUTSkillEntry

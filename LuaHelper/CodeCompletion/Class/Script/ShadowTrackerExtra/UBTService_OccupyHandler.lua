@@ -1,0 +1,3 @@
+---@class UBTService_OccupyHandler:UBTService
+---@field OutCurOccupyPointActor FBlackboardKeySelector
+---@field OutIsOccupying FBlackboardKeySelector

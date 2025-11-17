@@ -1,0 +1,2 @@
+---@class UShootMovePlatformInterface:UInterface
+---@field CheckSupportShootCriticalVerify:fun():bool

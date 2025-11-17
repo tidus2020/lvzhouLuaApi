@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnOpenCustomPopup
+---@field Add:fun(Callback:fun(top:FVector2D,bottom:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(top:FVector2D,bottom:FVector2D),DelegateWrapper:UObject)

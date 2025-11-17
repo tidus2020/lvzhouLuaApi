@@ -1,0 +1,3 @@
+---@class UUGCItemWarehouse_Backpack:UUGCItemWarehouseBase
+---@field Backpack UBackpackComponentV2
+---@field ItemInstanceDataRepProxy UUGCBattleItemInstanceDataRepProxy_Backpack

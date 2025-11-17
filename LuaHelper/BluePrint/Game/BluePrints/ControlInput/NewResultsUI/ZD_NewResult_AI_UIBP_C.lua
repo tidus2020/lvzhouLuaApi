@@ -1,0 +1,19 @@
+---@class ZD_NewResult_AI_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field CanvasPanel_BattleValue UCanvasPanel
+---@field CanvasPanel_Level UCanvasPanel
+---@field Image_BarBg UImage
+---@field Image_Roll UImage
+---@field NewButton_Close UNewButton
+---@field ProgressBar_BattleValue_Current UProgressBar
+---@field ProgressBar_BattleValue_Increase UProgressBar
+---@field ProgressBar_Level_Current UProgressBar
+---@field ProgressBar_Level_Increase UProgressBar
+---@field ReuseList2_BattleValue ReuseList2_C
+---@field ReuseList2_Level ReuseList2_C
+---@field TextBlock_10 UTextBlock
+---@field TextBlock_BattleValue UTextBlock
+---@field TextBlock_Favorability UTextBlock
+---@field TextBlock_JingYan UTextBlock
+---@field TextBlock_Level UTextBlock
+---@field TextBlock_Lv UTextBlock

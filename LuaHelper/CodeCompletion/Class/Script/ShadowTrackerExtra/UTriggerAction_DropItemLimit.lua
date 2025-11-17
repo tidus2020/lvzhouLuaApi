@@ -1,0 +1,3 @@
+---@class UTriggerAction_DropItemLimit:UTriggerAction
+---@field LimitConfigInfoInfos ULuaArrayHelper
+---@field PlanLimitTriggerData ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class FTrueSightGenerateGridConfigOverrideInfo
+---@field Name FString
+---@field DataType ETrueSightDataType
+---@field Config UClass
+---@field Tester UClass
+---@field bEnable bool

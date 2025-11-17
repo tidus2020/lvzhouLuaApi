@@ -1,0 +1,4 @@
+---@class EPaintableClothProperty
+---@field MaxDistances int32
+---@field BackstopDistances int32
+---@field BackstopRadius int32

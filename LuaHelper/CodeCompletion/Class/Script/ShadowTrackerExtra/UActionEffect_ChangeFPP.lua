@@ -1,0 +1,3 @@
+---@class UActionEffect_ChangeFPP:UActionEffect
+---@field bIsFPP bool
+---@field bCacheIsFPP bool

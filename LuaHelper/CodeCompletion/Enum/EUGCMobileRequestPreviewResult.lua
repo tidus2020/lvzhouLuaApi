@@ -1,0 +1,3 @@
+---@class EUGCMobileRequestPreviewResult
+---@field Ok int32
+---@field Fail int32

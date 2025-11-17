@@ -1,0 +1,11 @@
+---@class FInformPlayerTypeInfo
+---@field InstigatorName FString
+---@field IsAI bool
+---@field InstigatorUID FString
+---@field DamageType int32
+---@field IsTeammate bool
+---@field IsMurder bool
+---@field IsInCurrentWatchTeam bool
+---@field IsHitDownPlayer bool
+---@field IsUseCustomEx bool
+---@field ExString FString

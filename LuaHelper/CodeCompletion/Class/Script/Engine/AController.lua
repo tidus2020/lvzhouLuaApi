@@ -1,0 +1,40 @@
+---@class AController:AActor
+---@field ResetIgnoreInputFlags:fun()
+---@field IsLookInputIgnored:fun():bool
+---@field ResetIgnoreLookInput:fun()
+---@field SetIgnoreLookInput:fun(bNewLookInput:bool)
+---@field IsMoveInputIgnored:fun():bool
+---@field ResetIgnoreMoveInput:fun()
+---@field SetIgnoreMoveInput:fun(bNewMoveInput:bool)
+---@field StopMovement:fun()
+---@field UnPossess:fun()
+---@field Possess:fun(InPawn:APawn)
+---@field IsLocalController:fun():bool
+---@field IsLocalPlayerController:fun():bool
+---@field IsPlayerController:fun():bool
+---@field GetDesiredRotation:fun():FRotator
+---@field GetViewTarget:fun():AActor
+---@field K2_GetPawn:fun():APawn
+---@field ClientSetRotation:fun(NewRotation:FRotator,bResetCamera:bool)
+---@field ClientSetLocation:fun(NewLocation:FVector,NewRotation:FRotator)
+---@field CastToPlayerController:fun():APlayerController
+---@field OnRep_PlayerState:fun()
+---@field OnRep_Pawn:fun()
+---@field LineOfSightTo:fun(Other:AActor,ViewPoint:FVector,bAlternateChecks:bool):bool
+---@field GetStartSpot:fun():AActor
+---@field ClearStartSpot:fun()
+---@field SetStartSpot:fun(InActor:AActor)
+---@field SetInitialLocationAndRotation:fun(NewLocation:FVector,NewRotation:FRotator)
+---@field SetControlRotation:fun(NewRotation:FRotator)
+---@field GetControlRotation:fun():FRotator
+---@field Pawn APawn
+---@field Character ACharacter
+---@field PlayerState APlayerState
+---@field TransformComponent USceneComponent
+---@field ControlRotation FRotator
+---@field bAttachToPawn uint8
+---@field bIsPlayerController uint8
+---@field IgnoreMoveInput uint8
+---@field IgnoreLookInput uint8
+---@field StateName FName
+---@field OnInstigatedAnyDamage ULuaMulticastDelegateOnInstigatedAnyDamage

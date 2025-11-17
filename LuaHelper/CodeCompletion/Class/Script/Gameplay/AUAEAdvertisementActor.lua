@@ -1,0 +1,23 @@
+---@class AUAEAdvertisementActor:AStaticMeshActor
+---@field ReplaceTexture:fun(Texture:UTexture2D)
+---@field GetDisableAdvertisementCategories fun():int32
+---@field ShouldBeDisabled:fun(DisableAdvertisementCategories:int32):bool
+---@field RequestHttpImage:fun()
+---@field OnRequestImgSuccess:fun(Texture:UTexture2D,RequestedURL:FString)
+---@field OnRep_PicURL:fun()
+---@field OnRep_MeshPath:fun()
+---@field CheckVideoPathAndRequest:fun(InPicURL:FString)
+---@field ShouldReplace:fun():bool
+---@field SetAdvertisementOnlyVisibleToObserver:fun(bNewEnabled:bool)
+---@field SetID:fun(ID:int32)
+---@field SetScale:fun(InScale:FVector)
+---@field SetHttpImage:fun(InPicURL:FString)
+---@field SetStaticMeshPath:fun(InMeshPath:FString)
+---@field StaticMesh UStaticMesh
+---@field StaticMeshPath FString
+---@field PicURL FString
+---@field bAdvertisementOnlyVisibleToObserver bool
+---@field FrontendHud UFrontendHUD
+---@field NetCullDistance float
+---@field NeedDestroyChildActorCom bool
+---@field Id int32

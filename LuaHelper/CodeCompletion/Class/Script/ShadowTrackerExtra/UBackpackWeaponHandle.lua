@@ -1,0 +1,119 @@
+---@class UBackpackWeaponHandle:UBattleItemHandleBase
+---@field ApplyFPPDynamicSocketInfo:fun(SKMesh:USkeletalMesh,STMesh:UStaticMesh,WeaponAvatarComp:UWeaponAvatarComponent)
+---@field RecordNewFPPPoseOffset:fun(SpecialMachineConfigFPP:ULuaArrayHelper,bUsePCMeshConfigCollection:bool)
+---@field RecordNewFPPRefPose:fun(SpecialMachineConfigFPP:ULuaArrayHelper,bUsePCMeshConfigCollection:bool)
+---@field RecordNewFPPSocketInfo:fun(SpecialMachineConfigFPP:ULuaArrayHelper,bUsePCMeshConfigCollection:bool)
+---@field GetFPPDefaultMesh:fun():FSoftObjectPath
+---@field GetThrowPriority:fun():int32
+---@field CheckWeaponCanEquip:fun():bool
+---@field CheckIsUnique:fun(WorldContextObj:UObject):bool
+---@field AddOrSetWeaponAttachmentAdditionalStringData:fun(InName:FName,InValue:FString)
+---@field AddOrSetWeaponAttachmentAdditionalIntData:fun(InName:FName,InValue:int32)
+---@field AddOrSetWeaponAttachmentAdditionalFloatData:fun(InName:FName,InValue:float)
+---@field AddOrSetWeaponAttachmentAdditionalData:fun(InData:FBattleItemAdditionalData)
+---@field CheckCanEquipTargetAttachmentByID:fun(AttachmentID:int32):bool
+---@field TryReturnBullets:fun(BulletDefineID:FItemDefineID,InCount:int32,bDropBulletsWhenNoCapacity:bool,bAdjustWeaponClipBulletNum:bool):int32
+---@field ToggleAttrModifyEnabledOnServer:fun(Weapon:ASTExtraWeapon,bEnable:bool)
+---@field GetReloadDefineID:fun(WorldContextObj:UObject):int32
+---@field ReturnAdditionalBullets:fun(BulletNum:int32):int32
+---@field SetDynamicParameterValueOnMaterials:fun(meshComp:UMeshComponent)
+---@field CollectAdditionalResources:fun():ULuaArrayHelper
+---@field GetWeaponClass:fun():UClass
+---@field GetAvailableWeaponAttachment:fun():ULuaArrayHelper
+---@field SaveWeaponAttachmentListBeforeDrop:fun()
+---@field PreLocalHandleDisuse:fun(Reason:EBattleItemDisuseReason)
+---@field LocalSpawnWrapperOnGround:fun(InWrapperClass:UClass,InOwningCharacter:ASTExtraBaseCharacter):APickUpWrapperActor
+---@field GetWidgetList:fun(UIList:ULuaArrayHelper):ULuaArrayHelper
+---@field BPModifyAutoUse:fun(bInAutoUse:bool,OwnerPawn:ASTExtraBaseCharacter):bool
+---@field LocalAutoEquipAttachments:fun()
+---@field LocalHandleUse:fun(InTarget:FBattleItemUseTarget,InReason:EBattleItemUseReason,InWeaponMgr:UWeaponManagerComponent,InTargetLogicSocket:FName,bInTargetAutoUse:bool,InMainLogicSlot1Name:FName,InMainLogicSlot2Name:FName,InSubLogicSlotName:FName,bInIsPistol:bool,InOwningPlayerController:ASTExtraPlayerController,InCharacterItemHandle:UBattleItemHandleBase,InOwningBackpackComponnent:UBackpackComponent,InOwningCharacter:ASTExtraBaseCharacter,InWeaponClass:UClass,bInResetInitBulletInBullet:bool,OutTargetWeaponActor:ASTExtraWeapon,bOutSocket:FName,bInAutoSwitch:bool):bool
+---@field LocalGetAvailableInstantLogicSocketName:fun(InWeaponMgr:UWeaponManagerComponent,InTargetLogicSocket:FName,bInTargetAutoUse:bool,InMainLogicSlot1Name:FName,InMainLogicSlot2Name:FName,InSubLogicSlotName:FName,bInIsPistol:bool,InOwningPlayerController:ASTExtraPlayerController,bOutNeedPutDownOldWeapon:bool,bOutAutoUse:bool):FName
+---@field GetReadyPakItemDefineID:fun(WorldContextObj:UObject):FItemDefineID
+---@field IsAvatarOf:fun(ResID:int32):bool
+---@field IsAvatarWeapon_Interface:fun(WorldContextObj:UObject):bool
+---@field IsAvatarWeapon:fun(WorldContextObj:UObject):bool
+---@field IsVirtualAvatarHandle:fun(WorldContextObj:UObject):bool
+---@field GetAnimationBPAssetLobby:fun():FSoftObjectPath
+---@field GetAnimationBPLobby:fun():UClass
+---@field ForcePrepareAnimBPAssets:fun():bool
+---@field GetAnimationBPAsset_FPP:fun():FSoftObjectPath
+---@field GetAnimationBPAsset:fun():FSoftObjectPath
+---@field GetAnimationBP_FPP:fun():UClass
+---@field GetAnimationBP:fun():UClass
+---@field GetDefaultAvatarList:fun(DefaultAvatarList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetMeshPackCfgCopy:fun(bOffHand:bool):FWeaponMeshCfg
+---@field GetWeaponIdle:fun():UAnimSequence
+---@field GetMeshPackCfg:fun(MeshCfg:FWeaponMeshCfg):FWeaponMeshCfg
+---@field GetSubSlotID:fun(InIsMale:bool):int32
+---@field GetSlotID:fun():int32
+---@field GetParentDefineIDList:fun(ParentList:ULuaArrayHelper):ULuaArrayHelper
+---@field HandleDisuseInner:fun(Reason:EBattleItemDisuseReason):bool
+---@field bForbidSpawnWrapper bool
+---@field BulletsNumStoreToWrapper int32
+---@field TimeLimitExpiredTipID int32
+---@field CustomWeaponSlotType ESurviveWeaponPropSlot
+---@field BackpackComp UBackpackComponent
+---@field LobbySoloShowMeshOffset FTransform
+---@field LobbySoloShowMeshOffsetOffhand FTransform
+---@field WeaponAnimAdaptMapID int32
+---@field NewFPPMeshAdditiveMap ULuaMapHelper
+---@field SightOffsetMap ULuaMapHelper
+---@field WeaponAttachmentNewSocketTransform ULuaMapHelper
+---@field WeaponScopeAnim UAnimMontage
+---@field WeaponScopeAngleAnim UAnimMontage
+---@field WeaponAttrModifyItemList ULuaArrayHelper
+---@field MeshPackage FWeaponMeshCfg
+---@field bConfigOffHandle bool
+---@field MeshPackage_OffHand FWeaponMeshCfg
+---@field animBP UClass
+---@field bForcePrepareAnimBPAssets bool
+---@field FireAnim UAnimMontage
+---@field ScopeAnimList ULuaArrayHelper
+---@field FireParticle FWeaponParticle
+---@field AttachmentAvatarList ULuaMapHelper
+---@field DefaultAvatarList ULuaArrayHelper
+---@field ParentIDList ULuaArrayHelper
+---@field DefaultWeaponAbilities ULuaArrayHelper
+---@field ParticleEffectList ULuaArrayHelper
+---@field bOpenSightCloseParticle bool
+---@field ParticleEffectDisplayCondition FRoleAndQualitySelector
+---@field WeaponAnimDisplayCondition FRoleAndQualitySelector
+---@field OverrideHitEffectDataAsset UHitEffectDataAsset
+---@field OverrideMagStMesh UStaticMesh
+---@field OverrideMagMat UMaterialInterface
+---@field OverrideHitEffectDataAssetSimulate UHitEffectDataAsset
+---@field OverrideMagStMeshSimulate UStaticMesh
+---@field OverrideMagMatSimulate UMaterialInterface
+---@field SightSocket FName
+---@field AngledSightSocket FName
+---@field NoSightScopeCameraSocket FName
+---@field DefaultSightScopeCameraSocket FName
+---@field MuzzleSocket FName
+---@field bForceEnableAnim bool
+---@field bNeedSyncWithCharacter bool
+---@field OverrideSocket EWeaponAttachmentSocketType
+---@field WeaponAttachmentAdditionalDataList ULuaArrayHelper
+---@field CachedTargetWeapon ASTExtraWeapon
+---@field CachedBattleItemPickupInfo FBattleItemPickupInfo
+---@field CachedWeaponAttachmentListBeforeDrop ULuaArrayHelper
+---@field SightSocketTransform FTransform
+---@field AngledSightSocketTransform FTransform
+---@field MuzzleSocketTransform FTransform
+---@field NoSightScopeCameraSocketTransform FTransform
+---@field CacheOwingPlayer ASTExtraBaseCharacter
+---@field bHasSkillConfig bool
+---@field bEnableInspectingDepthOfView bool
+---@field bServerForceBroadcastOnExcluded bool
+---@field bIsFirstUse bool
+---@field CacheAvailableAttachmentIDList ULuaArrayHelper
+---@field AvatarBehaviorFeatureParamList ULuaArrayHelper
+---@field AssociatedBaseWeaponHandle UBackpackWeaponHandle
+---@field WeaponAttrModifyConfigs ULuaArrayHelper
+---@field SkillCovers ULuaArrayHelper
+---@field CharacterAnimListOverrideList ULuaArrayHelper
+---@field FPPDefaultMesh USkeletalMesh
+---@field DynamicMeshSocketInfo ULuaArrayHelper
+---@field NewFPPRefPose ULuaArrayHelper
+---@field NewFPPRefInfo ULuaArrayHelper
+---@field NewFPPPoseOffset ULuaMapHelper
+---@field SpecialMainWeaponOffsetAttachments ULuaMapHelper

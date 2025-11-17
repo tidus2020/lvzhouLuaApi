@@ -1,0 +1,3 @@
+---@class FBehaviorTreeTemplateInfo
+---@field Asset UBehaviorTree
+---@field Template UBTCompositeNode

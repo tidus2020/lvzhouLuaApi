@@ -1,0 +1,7 @@
+---@class FPoseDriverTarget
+---@field BoneTransforms ULuaArrayHelper
+---@field TargetRotation FRotator
+---@field TargetScale float
+---@field bApplyCustomCurve bool
+---@field CustomCurve FRichCurve
+---@field DrivenName FName

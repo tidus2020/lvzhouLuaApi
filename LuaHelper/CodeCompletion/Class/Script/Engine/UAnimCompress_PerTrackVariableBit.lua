@@ -1,0 +1,6 @@
+---@class UAnimCompress_PerTrackVariableBit:UAnimCompress_PerTrackCompression
+---@field CompressedTranslationBitRate ULuaArrayHelper
+---@field CompressedRotationBitRate ULuaArrayHelper
+---@field CompressedScaleBitRate ULuaArrayHelper
+---@field isCompressed bool
+---@field UncompressBoneName ULuaArrayHelper

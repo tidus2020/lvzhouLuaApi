@@ -1,0 +1,4 @@
+---@class FRoleAndQualityLobbySelector
+---@field RoleAndQualityConfig int32
+---@field bUltraHighSuitHighQuality bool
+---@field EnableLod00MinTCQuality int32

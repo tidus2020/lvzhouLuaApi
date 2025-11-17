@@ -1,0 +1,7 @@
+---@class FRankPlayerInfo
+---@field is_anonymous bool
+---@field is_hide bool
+---@field score int32
+---@field rank_no int32
+---@field province_id int32
+---@field uid int64

@@ -1,0 +1,2 @@
+---@class UEnvQueryTest_Project:UEnvQueryTest
+---@field ProjectionData FEnvTraceData

@@ -1,0 +1,10 @@
+---@class ELabelAnchorMode
+---@field LabelAnchorMode_TopLeft int32
+---@field LabelAnchorMode_TopCenter int32
+---@field LabelAnchorMode_TopRight int32
+---@field LabelAnchorMode_CenterLeft int32
+---@field LabelAnchorMode_Centered int32
+---@field LabelAnchorMode_CenterRight int32
+---@field LabelAnchorMode_BottomLeft int32
+---@field LabelAnchorMode_BottomCenter int32
+---@field LabelAnchorMode_BottomRight int32

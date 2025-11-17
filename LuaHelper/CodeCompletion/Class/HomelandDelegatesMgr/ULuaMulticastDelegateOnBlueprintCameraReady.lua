@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBlueprintCameraReady
+---@field Add:fun(Callback:fun(PreviewCameraActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PreviewCameraActor:AActor),DelegateWrapper:UObject)

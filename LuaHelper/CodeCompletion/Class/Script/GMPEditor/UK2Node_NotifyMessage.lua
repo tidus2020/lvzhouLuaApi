@@ -1,0 +1,3 @@
+---@class UK2Node_NotifyMessage:UK2Node_MessageBase
+---@field InnerVer int32
+---@field NumAdditionalInputs int32

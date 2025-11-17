@@ -1,0 +1,7 @@
+---@class UMaterialExpressionLandscapeLayerWeight:UMaterialExpression
+---@field Base FExpressionInput
+---@field Layer FExpressionInput
+---@field ParameterName FName
+---@field PreviewWeight float
+---@field ConstBase FVector
+---@field ExpressionGUID FGuid

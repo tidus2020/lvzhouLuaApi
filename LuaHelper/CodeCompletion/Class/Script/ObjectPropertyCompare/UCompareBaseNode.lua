@@ -1,0 +1,14 @@
+---@class UCompareBaseNode:UObject
+---@field GetNodeIndexID:fun():int32
+---@field GetOwnerController:fun():APlayerController
+---@field GetOwnerCompareCom:fun():UObjectPropertyCompareBase
+---@field SetEnableTick:fun(InEnable:bool)
+---@field GetEnableTick:fun():bool
+---@field BP_UnInitCompareNode:fun()
+---@field BP_InitCompareNode:fun()
+---@field bIsDefaultNode bool
+---@field bCheckDefaultNode bool
+---@field bEnableTick bool
+---@field NodeIndexID int32
+---@field OwnerCompareCom UObjectPropertyCompareBase
+---@field OwnerController APlayerController

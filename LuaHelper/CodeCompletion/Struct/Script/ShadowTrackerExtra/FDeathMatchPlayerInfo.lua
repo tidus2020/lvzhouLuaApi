@@ -1,0 +1,11 @@
+---@class FDeathMatchPlayerInfo
+---@field UID uint64
+---@field UIDString FString
+---@field PlayerName FString
+---@field IconURL FString
+---@field Gender uint8
+---@field PlatformGender uint8
+---@field PlayerLevel int32
+---@field SegmentLevel int32
+---@field AvatarBoxId int32
+---@field AchievementPrizeIDList ULuaArrayHelper

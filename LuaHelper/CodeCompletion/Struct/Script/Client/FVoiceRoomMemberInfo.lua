@@ -1,0 +1,4 @@
+---@class FVoiceRoomMemberInfo
+---@field openId FString
+---@field memberId int32
+---@field micstatus int32

@@ -1,0 +1,1 @@
+---@class UPESkillEvent_WeaponReload:UPESkillEvent_WeaponBase

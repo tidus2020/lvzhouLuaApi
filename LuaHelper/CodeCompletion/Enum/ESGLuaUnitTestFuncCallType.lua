@@ -1,0 +1,4 @@
+---@class ESGLuaUnitTestFuncCallType
+---@field Cpp int32
+---@field BP int32
+---@field Lua int32

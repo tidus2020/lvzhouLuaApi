@@ -1,0 +1,4 @@
+---@class UBTDecorator_PxgFindBuildingActor:UBTDecorator
+---@field SearchRadius float
+---@field BuildingActorID int32
+---@field OutBuildingActorBlackBoardKey FBlackboardKeySelector

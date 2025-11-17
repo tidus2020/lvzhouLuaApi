@@ -1,0 +1,24 @@
+---@class UCheckBox:UContentWidget
+---@field SetCheckedState:fun(InCheckedState:ECheckBoxState)
+---@field SetIsChecked:fun(InIsChecked:bool)
+---@field GetCheckedState:fun():ECheckBoxState
+---@field IsChecked:fun():bool
+---@field IsPressed:fun():bool
+---@field CheckedState ECheckBoxState
+---@field CheckedStateDelegate ULuaDelegateCheckedStateDelegate
+---@field WidgetStyle FCheckBoxStyle
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field UncheckedImage_DEPRECATED USlateBrushAsset
+---@field UncheckedHoveredImage_DEPRECATED USlateBrushAsset
+---@field UncheckedPressedImage_DEPRECATED USlateBrushAsset
+---@field CheckedImage_DEPRECATED USlateBrushAsset
+---@field CheckedHoveredImage_DEPRECATED USlateBrushAsset
+---@field CheckedPressedImage_DEPRECATED USlateBrushAsset
+---@field UndeterminedImage_DEPRECATED USlateBrushAsset
+---@field UndeterminedHoveredImage_DEPRECATED USlateBrushAsset
+---@field UndeterminedPressedImage_DEPRECATED USlateBrushAsset
+---@field HorizontalAlignment EHorizontalAlignment
+---@field Padding_DEPRECATED FMargin
+---@field BorderBackgroundColor_DEPRECATED FSlateColor
+---@field IsFocusable bool
+---@field OnCheckStateChanged ULuaMulticastDelegateOnCheckStateChanged

@@ -1,0 +1,95 @@
+---@class UGameUserSettings:UObject
+---@field IsHDREnabled:fun():bool
+---@field GetCurrentHDRDisplayNits:fun():int32
+---@field EnableHDRDisplayOutput:fun(bEnable:bool,DisplayNits:int32)
+---@field SupportsHDRDisplayOutput:fun():bool
+---@field ApplyHardwareBenchmarkResults:fun()
+---@field RunHardwareBenchmark:fun(WorkScale:int32,CPUMultiplier:float,GPUMultiplier:float)
+---@field GetGameUserSettings fun():UGameUserSettings
+---@field GetDefaultWindowMode fun():EWindowMode
+---@field GetDefaultWindowPosition fun():FIntPoint
+---@field GetDefaultResolution fun():FIntPoint
+---@field GetRecommendedResolutionScale:fun():float
+---@field GetDefaultResolutionScale:fun():float
+---@field SetToDefaults:fun()
+---@field ResetToCurrentSettings:fun()
+---@field SaveSettings:fun()
+---@field LoadSettings:fun(bForceReload:bool)
+---@field ValidateSettings:fun()
+---@field IsDirty:fun():bool
+---@field GetFoliageQuality:fun():int32
+---@field SetFoliageQuality:fun(Value:int32)
+---@field GetPostProcessingQuality:fun():int32
+---@field SetPostProcessingQuality:fun(Value:int32)
+---@field GetVisualEffectQuality:fun():int32
+---@field SetVisualEffectQuality:fun(Value:int32)
+---@field GetTextureQuality:fun():int32
+---@field SetTextureQuality:fun(Value:int32)
+---@field GetAntiAliasingQuality:fun():int32
+---@field SetAntiAliasingQuality:fun(Value:int32)
+---@field GetShadowQuality:fun():int32
+---@field SetShadowQuality:fun(Value:int32)
+---@field GetViewDistanceQuality:fun():int32
+---@field SetViewDistanceQuality:fun(Value:int32)
+---@field SetResolutionScaleNormalized:fun(NewScaleNormalized:float)
+---@field SetResolutionScaleValueEx:fun(NewScaleValue:float)
+---@field SetResolutionScaleValue:fun(NewScaleValue:int32)
+---@field GetResolutionScaleInformationEx:fun(CurrentScaleNormalized:float,CurrentScaleValue:float,MinScaleValue:float,MaxScaleValue:float):float:float:float:float
+---@field GetResolutionScaleInformation:fun(CurrentScaleNormalized:float,CurrentScaleValue:int32,MinScaleValue:int32,MaxScaleValue:int32):float:int32:int32:int32
+---@field GetOverallScalabilityLevel:fun():int32
+---@field SetOverallScalabilityLevel:fun(Value:int32)
+---@field GetFrameRateLimit:fun():float
+---@field SetFrameRateLimit:fun(NewLimit:float)
+---@field GetAudioQualityLevel:fun():int32
+---@field SetAudioQualityLevel:fun(QualityLevel:int32)
+---@field SetBenchmarkFallbackValues:fun()
+---@field RevertVideoMode:fun()
+---@field ConfirmVideoMode:fun()
+---@field IsVSyncDirty:fun():bool
+---@field IsFullscreenModeDirty:fun():bool
+---@field IsScreenResolutionDirty:fun():bool
+---@field IsVSyncEnabled:fun():bool
+---@field SetVSyncEnabled:fun(bEnable:bool)
+---@field GetPreferredFullscreenMode:fun():EWindowMode
+---@field SetFullscreenMode:fun(InFullscreenMode:EWindowMode)
+---@field GetLastConfirmedFullscreenMode:fun():EWindowMode
+---@field GetFullscreenMode:fun():EWindowMode
+---@field SetBorderlessMode:fun(InBorderlessMode:int32)
+---@field GetBorderlessMode:fun():int32
+---@field SetIsBorderless:fun(InIsBorderless:bool)
+---@field GetIsBorderless:fun():bool
+---@field SetScreenResolution:fun(Resolution:FIntPoint)
+---@field GetDesktopResolution:fun():FIntPoint
+---@field GetLastConfirmedScreenResolution:fun():FIntPoint
+---@field GetScreenResolution:fun():FIntPoint
+---@field ApplyResolutionSettings:fun(bCheckForCommandLineOverrides:bool)
+---@field ApplyNonResolutionSettings:fun()
+---@field ApplySettings:fun(bCheckForCommandLineOverrides:bool)
+---@field bUseVSync bool
+---@field ResolutionSizeX uint32
+---@field ResolutionSizeY uint32
+---@field LastUserConfirmedResolutionSizeX uint32
+---@field LastUserConfirmedResolutionSizeY uint32
+---@field IsBorderless bool
+---@field BorderlessMode int32
+---@field WindowPosX int32
+---@field WindowPosY int32
+---@field FullscreenMode int32
+---@field LastConfirmedFullscreenMode int32
+---@field PreferredFullscreenMode int32
+---@field Version uint32
+---@field AudioQualityLevel int32
+---@field FrameRateLimit float
+---@field DesiredScreenWidth int32
+---@field bUseDesiredScreenHeight bool
+---@field DesiredScreenHeight int32
+---@field LastRecommendedScreenWidth float
+---@field LastRecommendedScreenHeight float
+---@field LastCPUBenchmarkResult float
+---@field LastGPUBenchmarkResult float
+---@field LastCPUBenchmarkSteps ULuaArrayHelper
+---@field LastGPUBenchmarkSteps ULuaArrayHelper
+---@field LastGPUBenchmarkMultiplier float
+---@field bUseHDRDisplayOutput bool
+---@field HDRDisplayOutputNits int32
+---@field OnGameUserSettingsUINeedsUpdate ULuaMulticastDelegateOnGameUserSettingsUINeedsUpdate

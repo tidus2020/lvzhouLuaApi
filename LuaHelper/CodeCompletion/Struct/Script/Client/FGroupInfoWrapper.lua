@@ -1,0 +1,8 @@
+---@class FGroupInfoWrapper
+---@field SnsAction int32
+---@field Flag int32
+---@field ErrorCode int32
+---@field Platform int32
+---@field Desc FString
+---@field wechatGroupInfo FWechatGroupInfomation
+---@field qqGroupInfo FQQGroupInfomation

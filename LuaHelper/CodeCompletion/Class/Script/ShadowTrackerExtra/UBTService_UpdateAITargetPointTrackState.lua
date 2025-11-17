@@ -1,0 +1,9 @@
+---@class UBTService_UpdateAITargetPointTrackState:UBTService
+---@field InTrackTargetBBKey FBlackboardKeySelector
+---@field bCanClimbTargetPointComp bool
+---@field InAttackPointType FString
+---@field InClimbPointType FString
+---@field OutTargetPointTrackTypeBBkey FBlackboardKeySelector
+---@field OutTrackPointBBKey FBlackboardKeySelector
+---@field OutTrackNextPointBBKey FBlackboardKeySelector
+---@field OutClimbTargetBBKey FBlackboardKeySelector

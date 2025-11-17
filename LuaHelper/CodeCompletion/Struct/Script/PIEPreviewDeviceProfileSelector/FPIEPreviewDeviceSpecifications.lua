@@ -1,0 +1,4 @@
+---@class FPIEPreviewDeviceSpecifications
+---@field DevicePlatform EPIEPreviewDeviceType
+---@field AndroidProperties FPIEAndroidDeviceProperties
+---@field IOSProperties FPIEIOSDeviceProperties

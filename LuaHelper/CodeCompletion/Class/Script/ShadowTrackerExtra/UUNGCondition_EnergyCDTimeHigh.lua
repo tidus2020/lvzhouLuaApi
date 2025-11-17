@@ -1,0 +1,1 @@
+---@class UUNGCondition_EnergyCDTimeHigh:USTNewbieGuideConditionBase

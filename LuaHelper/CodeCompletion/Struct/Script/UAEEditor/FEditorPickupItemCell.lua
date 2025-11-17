@@ -1,0 +1,4 @@
+---@class FEditorPickupItemCell
+---@field Count int32
+---@field X int32
+---@field Y int32

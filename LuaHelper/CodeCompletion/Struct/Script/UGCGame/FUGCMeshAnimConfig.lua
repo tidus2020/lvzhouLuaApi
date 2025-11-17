@@ -1,0 +1,6 @@
+---@class FUGCMeshAnimConfig
+---@field RuntimeSubAnimData UGenericCharacterRuntimeSubAnimData
+---@field GameplayTagAnimDataListDefault ULuaArrayHelper
+---@field GameplayTagAnimDataListExtend ULuaArrayHelper
+---@field SubAnimParamList ULuaArrayHelper
+---@field SerializationDataAnimLength ULuaMapHelper

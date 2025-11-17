@@ -1,0 +1,17 @@
+---@class FCurEmoteRes
+---@field CurEmoteId int32
+---@field CurHandle UBackpackEmoteHandle
+---@field CurMainRoleAnimSoftPath FSoftObjectPath
+---@field CurMainRoleAnim UAnimationAsset
+---@field CurLoadedMainRoleAnim UAnimMontage
+---@field CurSectionEmoteAnim UAnimMontage
+---@field CurMultiEmotePathList ULuaArrayHelper
+---@field CurMultiEmoteAnimList ULuaArrayHelper
+---@field CurSlotEmotePathList ULuaArrayHelper
+---@field CurSlotEmoteAnimList ULuaArrayHelper
+---@field CurCameraAnimPath FSoftObjectPath
+---@field CurCameraAnim UCameraAnim
+---@field CurSeqPath FSoftObjectPath
+---@field CurSeq ULevelSequence
+---@field CurSeqActor ALevelSequenceActor
+---@field CurSeqPlayer ULevelSequencePlayer

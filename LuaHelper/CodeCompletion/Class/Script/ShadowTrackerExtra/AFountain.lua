@@ -1,0 +1,12 @@
+---@class AFountain:AActor
+---@field OnFountainStateChanged:fun(bFountainEnable:bool)
+---@field ChangeCharacterJumpLimitOnServer:fun(NewChar:ACharacter)
+---@field LaunchPlayer:fun(NewChar:ACharacter)
+---@field SceneRoot USceneComponent
+---@field IgnoreHeightCheckTime float
+---@field HeightOffset float
+---@field JumpTarget FVector
+---@field JumpTime float
+---@field EnableTime float
+---@field bEnable bool
+---@field EnableInterval float

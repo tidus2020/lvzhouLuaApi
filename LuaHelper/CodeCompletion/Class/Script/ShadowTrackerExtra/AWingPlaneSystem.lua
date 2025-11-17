@@ -1,0 +1,49 @@
+---@class AWingPlaneSystem:AInfo
+---@field NotifyStopWingPlaneCameraEffect:fun()
+---@field IsSkipWingPlaneCameraEffect:fun():bool
+---@field SetSkipWingPlaneCameraEffect:fun(bNeedSkip:bool)
+---@field GetWingPlaneTeamInfo:fun(ReturnValue:ULuaMapHelper)
+---@field GetWingPlaneClusterActor:fun():AClusterActor
+---@field NeedPlayShow:fun():bool
+---@field GetPlayerWingInfo:fun(PlayerKey:FString):FWingManInfoWrapper
+---@field GetMultiAirlinePlane:fun():AActor
+---@field StartWingPlanes:fun(bAsyncLoadItemHandle:bool)
+---@field OnCurrentPlayerParachuting:fun(State:ExtraPlayerLiveState,OwnerCharacter:ACharacter)
+---@field GetInstance fun(WorldContextObject:UObject):AWingPlaneSystem
+---@field ClientAllWingInfos FWingManClientInfo
+---@field CurrentWingPaneList ULuaArrayHelper
+---@field CurrentWingPaneCoverageList ULuaMapHelper
+---@field PlayerCallWingPlaneTimes ULuaMapHelper
+---@field WingmanPlaneParams FAirDropPlaneParams
+---@field WingmanPlaneCallCD float
+---@field WingmanPlaneLifeSpan float
+---@field FreeFuelNum int32
+---@field MaxRevelantWingPlaneNum int32
+---@field WingPlaneComingTipsID int32
+---@field WingPlaneWrongLocTipsID int32
+---@field WingPlaneFuelShortTipsID int32
+---@field WingPlaneSelfSuccessTipsID int32
+---@field WingPlaneTeamSuccessTipsID int32
+---@field WingPlaneInCoverageTipsID int32
+---@field WingPlaneCoverage float
+---@field BornLandForbidenModeType ULuaArrayHelper
+---@field BornLandForbidenTime float
+---@field WingPlaneBornLandForbidenTipsID int32
+---@field bNotifyStopWingPlaneCameraEffect bool
+---@field PlaneWingCluster UClass
+---@field PlanesNum int32
+---@field PlanesLifeTime float
+---@field NeedShowAfterFly float
+---@field AttachLocation FTransform
+---@field WingManInfoRep FWingManInfoRep
+---@field SyncWingPlaneSystem AWingPlaneSystem
+---@field CacheBackpackWingPlaneHandles ULuaArrayHelper
+---@field OnWidgetToTextureRenderTarget2DManagerDrawn ULuaDelegateOnWidgetToTextureRenderTarget2DManagerDrawn
+---@field WingManStaticmeshes ULuaArrayHelper
+---@field WingPlanes AClusterActor
+---@field WingPlaneWidgetClass UClass
+---@field WingPlaneWidget ULuaMapHelper
+---@field WingPlaneTeamInfo ULuaMapHelper
+---@field bBeginTeamRelevant bool
+---@field bSkipWingPlaneCameraEffect bool
+---@field OnWingPlanesCreated ULuaMulticastDelegateOnWingPlanesCreated

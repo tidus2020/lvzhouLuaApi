@@ -1,0 +1,7 @@
+---@class FLightspeedPolySkeletalMeshSettings
+---@field SkeletalMesh USkeletalMesh
+---@field InAnimSequence UAnimSequence
+---@field bSeperatedAnimationSettings bool
+---@field AnimationCheckKind ELightspeedPolyAnimationCheckKind
+---@field BasicAnimationCheckKeyframes ULuaArrayHelper
+---@field AnimationCkeckIndex int32

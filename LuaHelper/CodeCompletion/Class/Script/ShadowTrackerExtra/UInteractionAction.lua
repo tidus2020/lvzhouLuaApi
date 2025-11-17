@@ -1,0 +1,2 @@
+---@class UInteractionAction:UActorComponent
+---@field OwnerInteractionActor ASceneInteractionActor

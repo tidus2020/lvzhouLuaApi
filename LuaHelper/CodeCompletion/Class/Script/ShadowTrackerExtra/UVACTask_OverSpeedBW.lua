@@ -1,0 +1,2 @@
+---@class UVACTask_OverSpeedBW:UVehicleAntiCheatTask
+---@field MaxSpeed float

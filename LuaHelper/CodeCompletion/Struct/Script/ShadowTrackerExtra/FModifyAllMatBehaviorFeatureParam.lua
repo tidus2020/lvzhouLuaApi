@@ -1,0 +1,2 @@
+---@class FModifyAllMatBehaviorFeatureParam
+---@field ModifyAllMatBehaviorFeatureParamItemMap ULuaMapHelper

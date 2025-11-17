@@ -1,0 +1,18 @@
+---@class UPaperTileSet:UObject
+---@field TileSize FIntPoint
+---@field TileSheet UTexture2D
+---@field AdditionalSourceTextures ULuaArrayHelper
+---@field BorderMargin FIntMargin
+---@field PerTileSpacing FIntPoint
+---@field DrawingOffset FIntPoint
+---@field BackgroundColor FLinearColor
+---@field WidthInTiles int32
+---@field HeightInTiles int32
+---@field AllocatedWidth int32
+---@field AllocatedHeight int32
+---@field PerTileData ULuaArrayHelper
+---@field Terrains ULuaArrayHelper
+---@field TileWidth_DEPRECATED int32
+---@field TileHeight_DEPRECATED int32
+---@field Margin_DEPRECATED int32
+---@field Spacing_DEPRECATED int32

@@ -1,0 +1,1 @@
+---@class UUniversalProjectileFilter_NotTeammate:UUniversalProjectileFilter

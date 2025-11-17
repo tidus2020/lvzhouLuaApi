@@ -1,0 +1,2 @@
+---@class FAIStatPlayerVoiceMsg
+---@field MsgType int32

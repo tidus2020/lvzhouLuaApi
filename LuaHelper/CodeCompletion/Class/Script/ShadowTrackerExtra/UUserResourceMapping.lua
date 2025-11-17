@@ -1,0 +1,2 @@
+---@class UUserResourceMapping:UDataAsset
+---@field LogicToPCLogicMapping ULuaMapHelper

@@ -1,0 +1,41 @@
+---@class ASTExtraAirTaxiVehicle:ASTExtraXmasSledVehicle
+---@field ClearVehicleIcon:fun(PC:ASTExtraPlayerController)
+---@field CanShowMark:fun():bool
+---@field ClearAllMarkInfo:fun()
+---@field ClearOtherMarkInfo:fun()
+---@field GetMapAlertManager:fun():UMarkDispatchManager
+---@field CreateEndMark:fun(EndPointInfo:ULuaArrayHelper)
+---@field CreateClickMark:fun(StationMarkList:ULuaArrayHelper)
+---@field CreatePathMark:fun(MarkPath:ULuaArrayHelper)
+---@field GetTaxiTopPlayers:fun(OverlappingPlayers:ULuaArrayHelper):ULuaArrayHelper
+---@field ResetEnterVehicleRange:fun(VehicleEnterRange:float)
+---@field AirTaxiStartLand:fun()
+---@field OnEnterWaitingState:fun()
+---@field OnReachDestIdx:fun(DestIdx:int32)
+---@field OnAirTaxiStop:fun()
+---@field AirTaxiTurnPost:fun(DeltaTime:float)
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field RotateTotalTime float
+---@field ParkingTime float
+---@field ParkingPassTime float
+---@field StopPassTime float
+---@field RisingSourcePos FVector
+---@field RisingEndPos FVector
+---@field FallingSourcePos FVector
+---@field FallingEndPos FVector
+---@field StartTurnIdx int32
+---@field EndTurnIdx int32
+---@field bIsStartTurn bool
+---@field StartTurnCircleCenter FVector
+---@field EndTurnCircleCenter FVector
+---@field WaitDestIdx int32
+---@field MinVelocity float
+---@field bIsSimulateEnterNextSegment bool
+---@field bIsUseClientSimulateTurn bool
+---@field ReplayFixLocationDist float
+---@field HasInitGameState bool
+---@field DispatchMarkInfo ULuaArrayHelper
+---@field ClickMarkDispatchInfo ULuaArrayHelper
+---@field EndMarkDispatchInfo ULuaArrayHelper
+---@field CanShowEndPointInfo bool
+---@field StaticMarkInstanceID int32

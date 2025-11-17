@@ -1,0 +1,4 @@
+---@class FWeaponFlowSchemaAction_NewNode
+---@field AddWeaponActionType EAddWeaponActionType
+---@field TargetObject UObject
+---@field TargetClass UClass

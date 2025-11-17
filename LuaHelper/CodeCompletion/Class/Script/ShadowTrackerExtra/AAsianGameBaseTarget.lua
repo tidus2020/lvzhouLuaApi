@@ -1,0 +1,37 @@
+---@class AAsianGameBaseTarget:AAsianGameEasyBaseTarget
+---@field GetHitIfCrit:fun(ActorLoc:FVector,PointLoc:FVector):bool
+---@field BP_illegalTakeDamage:fun(PC:AController)
+---@field PostTargetDistance:fun(PS:AAsianGamesPlayerState,Distance:float)
+---@field PostTargetTypeGrade:fun(PS:AAsianGamesPlayerState,Grade:int32)
+---@field PostWeaponID:fun(PS:AAsianGamesPlayerState,WeaponID:int32,BisHitCrit:bool)
+---@field PostHitRing:fun(PS:AAsianGamesPlayerState,HitRing:int32)
+---@field PostToPlayerState:fun(EventInstigator:ASTExtraPlayerController)
+---@field BP_PostNetReceiveVelocity:fun(NewVelocity:FVector)
+---@field JudgeTakeDamage:fun():bool
+---@field DestroyMyself:fun()
+---@field DoInZeroHealth:fun(Controller:ASTExtraPlayerController)
+---@field AfterTakeDamage:fun(FinalDamage:float,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field BP_DoInZeroHealthEffect:fun(Controller:ASTExtraPlayerController)
+---@field BP_ClientHealthZeroEffect:fun(Color:EAsianGamesTeamColor)
+---@field ServerRepOnceBisAlive:fun(Bis:bool)
+---@field InitData:fun()
+---@field HitBoxComp UBoxComponent
+---@field TargetStaticComp UStaticMeshComponent
+---@field SceneComponent USceneComponent
+---@field GradeMap ULuaMapHelper
+---@field FuckTest bool
+---@field TargetGrade int32
+---@field GetGrade int32
+---@field SumOfHitGrade int32
+---@field SumOfHit int32
+---@field CritDis float
+---@field CritMulti float
+---@field WeaponDamageCoeff ULuaMapHelper
+---@field BisReset bool
+---@field ResetTime float
+---@field DownKind int32
+---@field RelativeHitCompLoc FVector
+---@field DestroyHandle FTimerHandle
+---@field EffectArray ULuaArrayHelper
+---@field LockDamageForTeamSpecial bool
+---@field DestroyMyselfTime float

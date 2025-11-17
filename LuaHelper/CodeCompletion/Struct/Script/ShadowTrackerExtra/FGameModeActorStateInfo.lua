@@ -1,0 +1,3 @@
+---@class FGameModeActorStateInfo
+---@field State EGameModeActorState
+---@field EnterTime int32

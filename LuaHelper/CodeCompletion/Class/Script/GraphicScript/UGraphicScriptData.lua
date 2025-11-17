@@ -1,0 +1,3 @@
+---@class UGraphicScriptData:UObject
+---@field Workspace UWorkSpace
+---@field LuaCode FString

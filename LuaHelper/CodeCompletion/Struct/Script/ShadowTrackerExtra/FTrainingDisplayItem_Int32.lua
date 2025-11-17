@@ -1,0 +1,3 @@
+---@class FTrainingDisplayItem_Int32
+---@field ItemID int32
+---@field ItemValue int32

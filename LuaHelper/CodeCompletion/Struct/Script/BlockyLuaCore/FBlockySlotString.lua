@@ -1,0 +1,2 @@
+---@class FBlockySlotString
+---@field CustomStr FString

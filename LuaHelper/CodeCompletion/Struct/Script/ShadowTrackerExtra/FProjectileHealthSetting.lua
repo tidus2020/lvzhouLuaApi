@@ -1,0 +1,3 @@
+---@class FProjectileHealthSetting
+---@field Health float
+---@field DamageScale float

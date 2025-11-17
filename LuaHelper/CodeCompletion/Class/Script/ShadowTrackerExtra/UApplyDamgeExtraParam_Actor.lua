@@ -1,0 +1,2 @@
+---@class UApplyDamgeExtraParam_Actor:UApplyDamgeExtraParam
+---@field ActorClassTypes ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class FDuoActionPerformanceRepData
+---@field InviterPlayer ASTExtraBaseCharacter
+---@field InviteePlayer ASTExtraBaseCharacter
+---@field WhereShowICON ULuaArrayHelper
+---@field CustomReplicatedTransform FTransform
+---@field EmoteID int32
+---@field bSetHeadLogo bool

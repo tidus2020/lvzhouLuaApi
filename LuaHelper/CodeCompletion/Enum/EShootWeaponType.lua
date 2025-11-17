@@ -1,0 +1,5 @@
+---@class EShootWeaponType
+---@field EShootWeaponType_Other int32
+---@field EShootWeaponType_Auto int32
+---@field EShootWeaponType_SemiAuto int32
+---@field EShootWeaponType_Bolt int32

@@ -1,0 +1,7 @@
+---@class UAudioRegionMgrComponent:UActorComponent
+---@field SetAkComponent:fun(InAkComponent:UAkComponent)
+---@field AudioRegionDataTable UDataTable
+---@field StopAllAkEvent UAkAudioEvent
+---@field PositionComponent UAkComponent
+---@field AudioRegionIniter UAudioRegionInitializer
+---@field AudioRegionCore UAudioRegion

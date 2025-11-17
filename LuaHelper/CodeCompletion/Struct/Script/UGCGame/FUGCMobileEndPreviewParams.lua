@@ -1,0 +1,2 @@
+---@class FUGCMobileEndPreviewParams
+---@field Reason EUGCMobileEndPreviewReason

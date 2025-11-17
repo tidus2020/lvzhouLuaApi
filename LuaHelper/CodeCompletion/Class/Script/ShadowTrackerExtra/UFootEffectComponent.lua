@@ -1,0 +1,6 @@
+---@class UFootEffectComponent:UActorComponent
+---@field GetFootParticleAttachType:fun(PhysicalSurface:EPhysicalSurface):EAttachLocation
+---@field GetFootParticleSocket:fun(PhysicalSurface:EPhysicalSurface):FName
+---@field GetFootParticleEffect:fun(PhysicalSurface:EPhysicalSurface):UParticleSystem
+---@field FootParticleConfig ULuaMapHelper
+---@field NotPlayConditions ULuaArrayHelper

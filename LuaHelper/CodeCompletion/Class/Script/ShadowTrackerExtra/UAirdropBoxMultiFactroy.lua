@@ -1,0 +1,2 @@
+---@class UAirdropBoxMultiFactroy:UAirdropFactory
+---@field AirDropConfigs ULuaArrayHelper

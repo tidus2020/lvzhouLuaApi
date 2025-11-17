@@ -1,0 +1,14 @@
+---@class FPVEGameModeActorInfo
+---@field SceneIndexList ULuaArrayHelper
+---@field CurrentSceneIndex int32
+---@field PCList ULuaArrayHelper
+---@field CurrentGameModeActor APVECommonGameModeActor
+---@field Status FName
+---@field InstanceConfig UPVECommonInstanceConfig
+---@field InstanceID uint64
+---@field NextGameModeActor APVECommonGameModeActor
+---@field DungeonCounter int32
+---@field StartTime float
+---@field IsTimeOut bool
+---@field TeamScore ULuaMapHelper
+---@field IsSettlement bool

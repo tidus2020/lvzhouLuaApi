@@ -1,0 +1,4 @@
+---@class EPaintDecalTargetValidationType
+---@field ValidTarget int32
+---@field InvalidTarget int32
+---@field OutrangeTarget int32

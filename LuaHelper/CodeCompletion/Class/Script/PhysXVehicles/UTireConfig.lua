@@ -1,0 +1,4 @@
+---@class UTireConfig:UDataAsset
+---@field FrictionScale float
+---@field TireFrictionScales ULuaArrayHelper
+---@field TireFrictionVsSlipGraph ULuaArrayHelper

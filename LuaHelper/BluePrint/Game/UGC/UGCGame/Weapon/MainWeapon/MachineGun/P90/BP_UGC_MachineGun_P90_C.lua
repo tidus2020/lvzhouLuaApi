@@ -1,0 +1,1 @@
+---@class BP_UGC_MachineGun_P90_C:BP_UGC_MachineGun_P90_Parent_C

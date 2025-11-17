@@ -1,0 +1,17 @@
+---@class UBTDecorator_IsSuitableTimeToDeliver:UBTDecorator
+---@field TickInterval float
+---@field DeliverTargetBlackboardKey FBlackboardKeySelector
+---@field bCheckDeliverTargetOverSpeed bool
+---@field DeliverTargetOverSpeedBlackboardKey FBlackboardKeySelector
+---@field bCheckDeliverTargetInVehicle bool
+---@field bSpecificVehicleType bool
+---@field VechicleType ESTExtraVehicleBaseType
+---@field bCheckDeliverTargetInBattle bool
+---@field bCheckDeliverTargetHealth bool
+---@field DeliverTargetHealthLimit float
+---@field bCheckDeliverTargetSignal bool
+---@field DeliverTargetSignalLimit float
+---@field bCheckDeliverTargetNoNearbyDyingTeammate bool
+---@field DeliverTargetNoNearbyDyingTeammateRadius float
+---@field bCheckDeliverTargetNoNearbyEnemy bool
+---@field DeliverTargetNoNearbyEnemyRadius float

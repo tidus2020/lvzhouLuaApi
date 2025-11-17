@@ -1,0 +1,2 @@
+---@class UDropActorCurveInterface:UInterface
+---@field SetDropLocation:fun(bUseCurve:bool,GroupID:int32,StartLoc:FVector,EndLoc:FVector)

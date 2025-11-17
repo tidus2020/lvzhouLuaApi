@@ -1,0 +1,13 @@
+---@class FAIFollowSpeedDebugInfo
+---@field bBuddyMove bool
+---@field bFollowPawnMove bool
+---@field SpeedTranslateStatus int32
+---@field SyncSpeed int32
+---@field ResultSpeed int32
+---@field RealTimeSpeed int32
+---@field AnimationSpeed int32
+---@field FormationType int32
+---@field bLockSpeedType bool
+---@field LockedSpeedType int32
+---@field bLockSpeedTypeAndValue bool
+---@field LockedSpeedTypeAndValue int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnIDIPTriggerEnableEvent
+---@field Add:fun(Callback:fun(EnableTriggersName:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EnableTriggersName:ULuaArrayHelper),DelegateWrapper:UObject)

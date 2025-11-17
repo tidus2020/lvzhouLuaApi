@@ -1,0 +1,22 @@
+---@class FNewbieGuideItem
+---@field ID int32
+---@field Name FString
+---@field Type ENewbieGuideType
+---@field MaxGuideCounts int32
+---@field SubjectPlayerTypes ULuaArrayHelper
+---@field Priority int32
+---@field MuteFlag int32
+---@field PreconditionID int32
+---@field PreconditionTipTimeGap float
+---@field Conditions ULuaArrayHelper
+---@field QuickFinishedListener ULuaArrayHelper
+---@field PreID int32
+---@field FollowID int32
+---@field Duration float
+---@field bIsLimited bool
+---@field bEarlyCheck bool
+---@field UIInfos ULuaArrayHelper
+---@field ModeSettings FNewbieGuideModeSettings
+---@field IsEnabled bool
+---@field bIsTimeEfficient bool
+---@field bIsPCActive bool

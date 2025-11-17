@@ -1,0 +1,13 @@
+---@class UBounceComponent:UActorComponent
+---@field CalculateLaunchVelocity:fun(PlayerPawn:ASTExtraPlayerCharacter):FVector
+---@field BounceCharacter:fun(PlayerPawn:ASTExtraPlayerCharacter)
+---@field OnOverlapEnter:fun(activatedComp:UPrimitiveComponent,otherActor:AActor,otherComp:UPrimitiveComponent,otherBodyIndex:int32,bFromSweep:bool,sweepResult:FHitResult)
+---@field OverlapComponentSelector FActorComponentSelector
+---@field OnBounceDelegate ULuaMulticastDelegateOnBounceDelegate
+---@field OverlapComponent UShapeComponent
+---@field BounceForce float
+---@field MaxBounceForce float
+---@field BounceZObstructionFactor float
+---@field bCounteract bool
+---@field JumpDuration float
+---@field BounceForceFactor float

@@ -1,0 +1,2 @@
+---@class FWidgetInputAxisBindings
+---@field AxisMappings ULuaArrayHelper

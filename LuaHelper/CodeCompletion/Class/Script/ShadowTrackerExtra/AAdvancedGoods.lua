@@ -1,0 +1,14 @@
+---@class AAdvancedGoods:AActor
+---@field RequestChangeState:fun(bStop:bool)
+---@field OnRep_TestRepData:fun()
+---@field IsLuaReplicateSame:fun():bool
+---@field CheckLuaReplicate:fun()
+---@field TestLuaReplicate:fun()
+---@field bEnableLuaRepTest bool
+---@field TestRepInterval float
+---@field TestRepArrrayCount int32
+---@field bNeedCheck bool
+---@field bStopChangeVal bool
+---@field bSubToEmpty bool
+---@field TestRepData ULuaArrayHelper
+---@field TestRepDataPool ULuaArrayHelper

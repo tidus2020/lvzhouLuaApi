@@ -1,0 +1,25 @@
+---@class AVenomFlyActor:AActor
+---@field TriggerEntryEvent:fun(EntryEvent:EUTSkillEntry):bool
+---@field TriggerCustomEvent:fun(EventType:EUAESkillEvent)
+---@field HandleSkillEnd:fun(SkillID:int32,Reason:UTSkillStopReason)
+---@field HandleSkillStart:fun(SkillID:int32)
+---@field TriggerEvent:fun(SkillID:int32,EventType:UTSkillEventType)
+---@field PickedLocationKeyName FName
+---@field PickLocationResultKeyName FName
+---@field HitActorMaxMoveDistLimit float
+---@field StretchArmParticle UParticleSystem
+---@field ParticleAttachedPointName FName
+---@field StretchArmTime float
+---@field bWhetherShrinkArm bool
+---@field ShrinkArmDelay float
+---@field ShrinkArmTime float
+---@field HitAkAudio UAkAudioEvent
+---@field bStopUseControllerRotationYaw bool
+---@field bWaistFollowingController bool
+---@field MaxDeltaYawBetweenControlAndActor float
+---@field SphereComponent USphereComponent
+---@field ActorAttachUIComponent UActorAttachUIComp
+---@field ClawMeshComp UStaticMeshComponent
+---@field StretchArmParticleComp UParticleSystemComponent
+---@field OwnerSkill AUTSkill
+---@field CurrentSkillGUID uint32

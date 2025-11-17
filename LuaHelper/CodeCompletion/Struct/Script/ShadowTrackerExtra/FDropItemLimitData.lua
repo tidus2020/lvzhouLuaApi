@@ -1,0 +1,7 @@
+---@class FDropItemLimitData
+---@field ItemID int32
+---@field Limit int32
+---@field Probability int32
+---@field ConsumedCount int32
+---@field LimitType EDropItmeLimitType
+---@field PeriodLimt ULuaArrayHelper

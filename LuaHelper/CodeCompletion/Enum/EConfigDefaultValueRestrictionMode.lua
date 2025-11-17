@@ -1,0 +1,5 @@
+---@class EConfigDefaultValueRestrictionMode
+---@field None int32
+---@field Warning int32
+---@field Clamp int32
+---@field COUNT int32

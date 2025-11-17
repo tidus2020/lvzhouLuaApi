@@ -1,0 +1,11 @@
+---@class FDropTrackCollisionDetection_StraightRay
+---@field IterationMax int32
+---@field CollisionChannels ULuaArrayHelper
+---@field IgnoreActorClasses ULuaArrayHelper
+---@field StartOffset FVector
+---@field NavSearchExtend FVector
+---@field RandomOffsetCircle float
+---@field BisUseActorLoc bool
+---@field PrintDebugLogEx bool
+---@field CheckDistance float
+---@field CheckStartOffset FVector

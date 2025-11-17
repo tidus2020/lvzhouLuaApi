@@ -1,0 +1,8 @@
+---@class FCarRacingFinPlayerInfo
+---@field PlayerUID int64
+---@field Rank int32
+---@field TimeCost float
+---@field BestTimeCost float
+---@field NewBest bool
+---@field PlayerName FString
+---@field VehicleSkinID int32

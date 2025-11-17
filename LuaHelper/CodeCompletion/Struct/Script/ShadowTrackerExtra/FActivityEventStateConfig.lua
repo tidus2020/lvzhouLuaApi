@@ -1,0 +1,3 @@
+---@class FActivityEventStateConfig
+---@field StateConfig ULuaMapHelper
+---@field StartStateList ULuaArrayHelper

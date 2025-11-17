@@ -1,0 +1,5 @@
+---@class FMovieSceneEventSectionTemplate
+---@field EventData FMovieSceneEventSectionData
+---@field EventReceivers ULuaArrayHelper
+---@field bFireEventsWhenForwards uint8
+---@field bFireEventsWhenBackwards uint8

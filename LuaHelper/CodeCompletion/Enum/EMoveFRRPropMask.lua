@@ -1,0 +1,13 @@
+---@class EMoveFRRPropMask
+---@field EPROP_NONE int32
+---@field EPROP_TARGETACTOR_NGUID int32
+---@field EPROP_CPXSTATE int32
+---@field EPROP_BASEMOVEHEADER int32
+---@field EPROP_MOVEMODE int32
+---@field EPROP_BASEMOVE int32
+---@field EPROP_NORMALMOVE int32
+---@field EPROP_MOVEINPUTSTATE int32
+---@field EPROP_MELEEINF int32
+---@field EPROP_ROEMTEVIEWPITCH int32
+---@field EPROP_TOTALEND int32
+---@field EPROP_ALL int32

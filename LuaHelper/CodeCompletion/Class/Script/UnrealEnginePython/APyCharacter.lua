@@ -1,0 +1,16 @@
+---@class APyCharacter:ACharacter
+---@field SetPythonAttrObject:fun(attr:FString,Object:UObject)
+---@field SetPythonAttrRotator:fun(attr:FString,Rotator:FRotator)
+---@field SetPythonAttrVector:fun(attr:FString,Vector:FVector)
+---@field SetPythonAttrBool:fun(attr:FString,Boolean:bool)
+---@field SetPythonAttrString:fun(attr:FString,String:FString)
+---@field SetPythonAttrFloat:fun(attr:FString,Float:float)
+---@field SetPythonAttrInt:fun(attr:FString,Integer:int32)
+---@field CallPyCharacterMethodFloat:fun(method_name:FString,args:FString):float
+---@field CallPyCharacterMethodString:fun(method_name:FString,args:FString):FString
+---@field CallPyCharacterMethodBool:fun(method_name:FString,args:FString):bool
+---@field CallPyCharacterMethod:fun(method_name:FString,args:FString)
+---@field PythonModule FString
+---@field PythonClass FString
+---@field PythonTickForceDisabled bool
+---@field PythonDisableAutoBinding bool

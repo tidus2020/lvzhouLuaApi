@@ -1,0 +1,2 @@
+---@class UTreasureBoxActorInterface:UInterface
+---@field GetActorOpenState:fun():bool

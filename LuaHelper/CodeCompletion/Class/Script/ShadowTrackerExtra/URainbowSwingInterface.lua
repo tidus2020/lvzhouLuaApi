@@ -1,0 +1,8 @@
+---@class URainbowSwingInterface:UInterface
+---@field GetCurrentRelationCount:fun():int32
+---@field CheckCanBuild:fun(Type:ERainbowSwingBuildType):bool
+---@field GetRelationSwings:fun(CurrentActor:AActor,OtherSideActor:AActor):AActor:AActor
+---@field GetCurrentBuildingType:fun():ERainbowSwingBuildType
+---@field GetRainbowOwner:fun():AActor
+---@field GetIgnoredActors:fun():ULuaArrayHelper
+---@field GetRainbowSwingBuildingTransform:fun(BuildingState:ERainbowSwingBuildType):FTransform

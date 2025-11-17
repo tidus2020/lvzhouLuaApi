@@ -1,0 +1,2 @@
+---@class UGISCondition_IsSkillRunning:UGISObjectCondition
+---@field SkillClass UClass

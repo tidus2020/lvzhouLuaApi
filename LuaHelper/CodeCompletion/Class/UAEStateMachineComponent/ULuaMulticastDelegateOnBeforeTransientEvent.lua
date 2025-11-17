@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBeforeTransientEvent
+---@field Add:fun(Callback:fun(TransientEvent:FString,CurrentState:FString,TransientToState:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TransientEvent:FString,CurrentState:FString,TransientToState:FString),DelegateWrapper:UObject)

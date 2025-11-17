@@ -1,0 +1,5 @@
+---@class EUGCMobileFeatureScope
+---@field None int32
+---@field Edit int32
+---@field Preview int32
+---@field Game int32

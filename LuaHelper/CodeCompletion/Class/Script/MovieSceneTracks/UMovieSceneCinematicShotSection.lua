@@ -1,0 +1,3 @@
+---@class UMovieSceneCinematicShotSection:UMovieSceneSubSection
+---@field DisplayName FText
+---@field ThumbnailReferenceOffset float

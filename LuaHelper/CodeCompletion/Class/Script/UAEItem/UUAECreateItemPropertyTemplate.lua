@@ -1,0 +1,9 @@
+---@class UUAECreateItemPropertyTemplate:UObject
+---@field PostCopyAllPropertyToTarget:fun(Target:UObject)
+---@field CopyPropertyToTarget:fun(Target:UObject,SourcePropertyName:FName,TargetPropertyName:FName):bool
+---@field CopyPropertyFromTarget:fun(Target:UObject,SourcePropertyName:FName,TargetPropertyName:FName):bool
+---@field ItemID int32
+---@field ItemName FString
+---@field StaticMesh UStaticMesh
+---@field StaticMeshPath FString
+---@field PropertyToUAECreateItemPropertyMetaDatas ULuaMapHelper

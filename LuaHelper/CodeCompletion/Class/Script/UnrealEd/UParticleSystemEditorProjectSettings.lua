@@ -1,0 +1,2 @@
+---@class UParticleSystemEditorProjectSettings:UObject
+---@field RangeSetting ULuaArrayHelper

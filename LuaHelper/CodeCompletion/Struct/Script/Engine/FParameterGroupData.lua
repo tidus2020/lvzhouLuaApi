@@ -1,0 +1,3 @@
+---@class FParameterGroupData
+---@field GroupName FString
+---@field GroupSortPriority int32

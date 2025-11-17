@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkillCustomEvent
+---@field Add:fun(Callback:fun(SkillEventType:EUAESkillEvent,SkillOwner:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkillEventType:EUAESkillEvent,SkillOwner:AActor),DelegateWrapper:UObject)

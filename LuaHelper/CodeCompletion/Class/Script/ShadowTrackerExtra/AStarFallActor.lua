@@ -1,0 +1,6 @@
+---@class AStarFallActor:AActor
+---@field CalculatePosition:fun(CurConfig:FStarFallConfig,InTime:float,DirectionOffset:float,YawOffset:float,DisOffset:float):FVector
+---@field Reset:fun()
+---@field AddToStarList:fun(Star:APVEProjectileBase,StartTime:float,CurTime:float,DirectionOffset:float,StageIndex:int32,DisOffset:float,YawOffset:float)
+---@field ConfigList ULuaArrayHelper
+---@field StarList ULuaArrayHelper

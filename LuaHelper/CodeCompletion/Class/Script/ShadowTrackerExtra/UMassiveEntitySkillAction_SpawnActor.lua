@@ -1,0 +1,23 @@
+---@class UMassiveEntitySkillAction_SpawnActor:UMassiveEntitySkillAction
+---@field bOnlyServer bool
+---@field ProjectileLineOffset FVector
+---@field bUseCharacterRotation bool
+---@field bUseAutoTargetRotation bool
+---@field TargetActorOffset FVector
+---@field ProjectileGravityScale float
+---@field Speed float
+---@field MaxDistance float
+---@field VerifyStartDistance float
+---@field VerifyStartForwardDot float
+---@field DelayFlyTime float
+---@field bDelayTimeHide bool
+---@field DelayUpdateTargetLocationTime float
+---@field MaxLifeSpan float
+---@field SkillDamage float
+---@field bUseSelfLocationOffset bool
+---@field SelfLocOffset FVector
+---@field SelfLocRot FRotator
+---@field ProneOffset FVector
+---@field CrouchOffset FVector
+---@field DragonBallLocOffset FVector
+---@field ProjectileActorTemplate UClass

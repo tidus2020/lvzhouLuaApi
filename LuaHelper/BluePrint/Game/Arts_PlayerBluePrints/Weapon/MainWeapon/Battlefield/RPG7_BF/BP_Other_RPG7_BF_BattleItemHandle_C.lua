@@ -1,0 +1,1 @@
+---@class BP_Other_RPG7_BF_BattleItemHandle_C:BattleItemHandle_MainWeapon_C

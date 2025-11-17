@@ -1,0 +1,2 @@
+---@class UPersonaPreviewSceneAnimationController:UPersonaPreviewSceneController
+---@field Animation UAnimationAsset

@@ -1,0 +1,5 @@
+---@class UAkAudioBank:UObject
+---@field AutoLoad bool
+---@field bLoadAsync bool
+---@field bHasLoad bool
+---@field Wems ULuaArrayHelper

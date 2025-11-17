@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAfterDealWithNewMsgDelegate
+---@field Add:fun(Callback:fun(MsgItem:FQuickSignMsg,IsSelf:bool,ShowChat:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MsgItem:FQuickSignMsg,IsSelf:bool,ShowChat:bool),DelegateWrapper:UObject)

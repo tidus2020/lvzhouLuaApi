@@ -1,0 +1,4 @@
+---@class EFileArchiveMode
+---@field Read int32
+---@field Write int32
+---@field Append int32

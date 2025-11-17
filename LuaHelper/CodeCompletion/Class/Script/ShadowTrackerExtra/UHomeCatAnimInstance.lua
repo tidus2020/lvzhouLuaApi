@@ -1,0 +1,29 @@
+---@class UHomeCatAnimInstance:UAnimInstance
+---@field GetCurSwitchAnimSeq:fun():int32
+---@field GetCurDoAnimSeq:fun()
+---@field SetActionSwitchRandomTime:fun()
+---@field SetPoseSwitchRandomTime:fun()
+---@field LoadAnimResFinishCallBack:fun(AsyncIndex:int32)
+---@field LoadAnimResByPoseIndex:fun(PoseIndex:int32)
+---@field GetAllPoseWeights:fun()
+---@field AsycLoadDataTableCB:fun()
+---@field AsycLoadDataTable:fun()
+---@field LoadComplete bool
+---@field SetActionSeqComplete bool
+---@field DataTableLoadComplete bool
+---@field DataTablePath FString
+---@field PoseSwitchTime float
+---@field ActionSwitchTime float
+---@field CurPoseIndex int32
+---@field CurActionTime float
+---@field CurPoseTime float
+---@field AsyncLoadIndex int32
+---@field ActionAnimSeqMap ULuaMapHelper
+---@field SwitchPoseAnimSeqMap ULuaMapHelper
+---@field CurIdleAnimSeq UAnimSequence
+---@field LoadIdleAnimSeq UAnimSequence
+---@field CurActionAnimSeq UAnimSequence
+---@field CurPoseAnimSeq UAnimSequence
+---@field NextIdleAnimSeq UAnimSequence
+---@field PoseWeightsMap ULuaMapHelper
+---@field ActionWeightsMap ULuaMapHelper

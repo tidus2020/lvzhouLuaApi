@@ -1,0 +1,4 @@
+---@class FVehicleRelativeLocationPenetratingInfo
+---@field RelativeLocationPenetrating bool
+---@field FloorTransform FTransform
+---@field VehicleRelativeTransform FTransform

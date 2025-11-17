@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_LookAt:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_LookAt

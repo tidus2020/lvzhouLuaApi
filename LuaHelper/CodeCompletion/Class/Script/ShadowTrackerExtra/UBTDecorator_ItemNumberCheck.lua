@@ -1,0 +1,4 @@
+---@class UBTDecorator_ItemNumberCheck:UBTDecorator
+---@field CheckType EItemNumCheckType
+---@field ItemID int32
+---@field ItemNum int32

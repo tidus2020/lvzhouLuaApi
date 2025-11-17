@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnTakeDamageModify_ExHealth
+---@field Add:fun(Callback:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,ExFinalDamage:float,ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,ExFinalDamage:float,ReturnValue:float),DelegateWrapper:UObject)

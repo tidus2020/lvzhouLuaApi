@@ -1,0 +1,3 @@
+---@class FVehicleWindowState
+---@field CurrentAnimTime float
+---@field CurrentState ESTExtraVehicleWindowState

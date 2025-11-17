@@ -1,0 +1,2 @@
+---@class UMovableGridPathFollowingComponent:UPathFollowingComponent
+---@field GridManager UMovableNavLocalGridManager

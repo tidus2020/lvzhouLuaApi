@@ -1,0 +1,4 @@
+---@class FBlueprintInputDelegateBinding
+---@field bConsumeInput uint8
+---@field bExecuteWhenPaused uint8
+---@field bOverrideParentBinding uint8

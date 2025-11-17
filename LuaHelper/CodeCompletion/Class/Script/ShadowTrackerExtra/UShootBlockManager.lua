@@ -1,0 +1,7 @@
+---@class UShootBlockManager:UObject
+---@field ProcessNextCacheData:fun()
+---@field LoadFile:fun(FilePath:FString)
+---@field GetShootBlockManagerInstance fun(ContextObject:UObject):UShootBlockManager
+---@field SavedFileDir FString
+---@field ShootBlockCacheItemList ULuaArrayHelper
+---@field CurProcessDataIndex int32

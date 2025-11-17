@@ -1,0 +1,3 @@
+---@class FAirlineControllers
+---@field TotalPlayers ULuaArrayHelper
+---@field TotalAIs ULuaArrayHelper

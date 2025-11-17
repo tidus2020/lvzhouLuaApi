@@ -1,0 +1,2 @@
+---@class FFastRemoteReplicationItemBase
+---@field TargetActor AActor

@@ -1,0 +1,3 @@
+---@class EParticleCollisionMode
+---@field SceneDepth int32
+---@field DistanceField int32

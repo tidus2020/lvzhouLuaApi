@@ -1,0 +1,3 @@
+---@class FStateMutual
+---@field state1 int32
+---@field state2 int32

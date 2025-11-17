@@ -1,0 +1,3 @@
+---@class UStaticMeshWidget:UWidget
+---@field StaticMeshAsset USlateVectorArtData
+---@field MeshScale FVector2D

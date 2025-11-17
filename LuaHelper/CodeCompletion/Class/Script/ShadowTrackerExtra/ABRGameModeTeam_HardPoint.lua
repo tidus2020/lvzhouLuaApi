@@ -1,0 +1,2 @@
+---@class ABRGameModeTeam_HardPoint:ABRGameModeTeam_DeathMatch
+---@field HardPointStopJoinConfig FHardPointStopJoinConfig

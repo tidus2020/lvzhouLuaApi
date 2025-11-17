@@ -1,0 +1,6 @@
+---@class FGatherTextFromMetaDataConfiguration
+---@field IsEnabled bool
+---@field IncludePathWildcards ULuaArrayHelper
+---@field ExcludePathWildcards ULuaArrayHelper
+---@field KeySpecifications ULuaArrayHelper
+---@field ShouldGatherFromEditorOnlyData bool

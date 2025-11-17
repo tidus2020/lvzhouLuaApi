@@ -1,0 +1,2 @@
+---@class FModeAvatarFeatureNetMetaData_BountyHunter
+---@field CurUseCreateRoleHeadID int32

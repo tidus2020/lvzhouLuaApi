@@ -1,0 +1,3 @@
+---@class EHitPartJugementType
+---@field HitPos int32
+---@field HitBone int32

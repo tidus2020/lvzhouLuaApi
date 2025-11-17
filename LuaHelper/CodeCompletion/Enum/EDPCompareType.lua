@@ -1,0 +1,9 @@
+---@class EDPCompareType
+---@field DP_Equal int32
+---@field DP_Less int32
+---@field DP_LessEqual int32
+---@field DP_Greater int32
+---@field DP_GreaterEqual int32
+---@field DP_NotEqual int32
+---@field DP_Regex int32
+---@field DP_CMP_MAX int32

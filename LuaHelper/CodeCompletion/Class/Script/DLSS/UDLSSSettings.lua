@@ -1,0 +1,19 @@
+---@class UDLSSSettings:UObject
+---@field bEnableDLSSD3D12 bool
+---@field bEnableDLSSD3D11 bool
+---@field bEnableDLSSVulkan bool
+---@field bEnableDLSSInEditorViewports bool
+---@field bEnableDLSSInPlayInEditorViewports bool
+---@field bShowDLSSSDebugOnScreenMessages bool
+---@field GenericDLSSBinaryPath FString
+---@field bGenericDLSSBinaryExists bool
+---@field NVIDIANGXApplicationId uint32
+---@field CustomDLSSBinaryPath FString
+---@field bCustomDLSSBinaryExists bool
+---@field bAllowOTAUpdate bool
+---@field bShowDLSSIncompatiblePluginsToolsWarnings bool
+---@field DLAAPreset EDLSSPreset
+---@field DLSSQualityPreset EDLSSPreset
+---@field DLSSBalancedPreset EDLSSPreset
+---@field DLSSPerformancePreset EDLSSPreset
+---@field DLSSUltraPerformancePreset EDLSSPreset

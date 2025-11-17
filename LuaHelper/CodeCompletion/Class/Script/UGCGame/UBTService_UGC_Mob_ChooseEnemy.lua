@@ -1,0 +1,7 @@
+---@class UBTService_UGC_Mob_ChooseEnemy:UBTService
+---@field MaxSenseRadius FCustomBlackboardProperty_Float
+---@field MaxViewRadius FCustomBlackboardProperty_Float
+---@field MaxViewAngle FCustomBlackboardProperty_Float
+---@field bSenseMobCharacter bool
+---@field CampFilter int32
+---@field OutTargetEnemyActor FBlackboardKeySelector

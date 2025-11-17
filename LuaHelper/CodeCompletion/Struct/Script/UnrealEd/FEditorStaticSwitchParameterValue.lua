@@ -1,0 +1,2 @@
+---@class FEditorStaticSwitchParameterValue
+---@field ParameterValue uint8

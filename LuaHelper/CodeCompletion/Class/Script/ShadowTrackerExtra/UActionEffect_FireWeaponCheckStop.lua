@@ -1,0 +1,3 @@
+---@class UActionEffect_FireWeaponCheckStop:UActionEffect
+---@field Key_HandledStartTime FUAEBlackboardKeySelector
+---@field Key_bNeedStopFire FUAEBlackboardKeySelector

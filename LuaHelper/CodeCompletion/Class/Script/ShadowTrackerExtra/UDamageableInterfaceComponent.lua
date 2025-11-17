@@ -1,0 +1,12 @@
+---@class UDamageableInterfaceComponent:UActorComponent
+---@field AddRadialImpulse_BP:fun(Origin:FVector,Radius:float,Strength:float,DamageTypeClass:UClass,Falloff:ERadialImpulseFalloff,bVelChange:bool)
+---@field GetBeVehicleDamagedCoefficient_BP:fun():int32
+---@field GetBeVehicleDamageSpeed_BP:fun():int32
+---@field CalcFinalMomentum_BP:fun(DamageTypeClass:UClass,BaseMomentun:float):float
+---@field GetDamageableGameObjectType_BP:fun():ULuaArrayHelper
+---@field GetDamageRateByTarget_BP:fun(Target:AActor):float
+---@field GetAdditionaAbsoluteDamageFromDamageEvent_BP:fun(DamageEvent:FDamageEvent):float
+---@field GetDamageRateFromDamageEvent_BP:fun(DamageEvent:FDamageEvent):float
+---@field CalcFinalDamageRate_BP:fun(DamageEvent:FDamageEvent,Attacker:AActor):float
+---@field PostTakeDamage_BP:fun(FinalDamage:float,Hit:FHitResult,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,DamageEventFlags:EDamageEventFlags)
+---@field PreTakeDamage_BP:fun(DamageAmount:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float

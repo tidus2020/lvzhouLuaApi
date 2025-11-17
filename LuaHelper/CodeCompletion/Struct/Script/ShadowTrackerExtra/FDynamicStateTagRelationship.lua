@@ -1,0 +1,4 @@
+---@class FDynamicStateTagRelationship
+---@field Tag FGameplayTag
+---@field TagsToInterrupt FGameplayTagContainer
+---@field TagsToDisable FGameplayTagContainer

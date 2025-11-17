@@ -1,0 +1,25 @@
+---@class ASTTrainingModePlayerState:ASTExtraPlayerState
+---@field GetItemID:fun(ItemName:FString):int32
+---@field GetDisplayDataString:fun(ItemID:int32):FString
+---@field AddSwingTimeCount:fun(InAdditionalTime:float)
+---@field AddSwingCount:fun(SwingPlayerKey:FString,CharacterGender:ECharacterGender,Count:int32)
+---@field GetStatisticsDataString:fun(ItemName:FString):FString
+---@field GetStatisticsData_Int64:fun(ItemName:FString):int64
+---@field SetStatisticsData_Int64:fun(ItemName:FString,ItemValue:int64)
+---@field AddStatisticsCount_Int64:fun(ItemName:FString,Count:int64)
+---@field GetStatisticsData_Int32:fun(ItemName:FString):int32
+---@field SetStatisticsData_Int32:fun(ItemName:FString,ItemValue:int32)
+---@field AddStatisticsCount_Int32:fun(ItemName:FString,Count:int32)
+---@field GetStatisticsData:fun(ItemName:FString):float
+---@field SetStatisticsData:fun(ItemName:FString,ItemValue:float)
+---@field AddStatisticsCount:fun(ItemName:FString,Count:float)
+---@field OnRep_TrainingDisplayData:fun()
+---@field CollectTrainingStatisticsDataLua:fun()
+---@field CollectTrainingStatisticsData:fun()
+---@field GetTrainingStatisticsData:fun():FTrainingStatisticsData
+---@field TrainingDisplayDataChange__DelegateSignature:fun()
+---@field OnTrainingDisplayDataChange ULuaMulticastDelegateOnTrainingDisplayDataChange
+---@field bAchieveAce bool
+---@field TrainingStatisticsData FTrainingStatisticsData
+---@field TrainingDisplayData FTrainingDisplayData
+---@field TotalSwingTime float

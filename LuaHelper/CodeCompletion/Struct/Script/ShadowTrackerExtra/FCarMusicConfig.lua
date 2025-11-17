@@ -1,0 +1,5 @@
+---@class FCarMusicConfig
+---@field MusicAssetPath FString
+---@field MusicProbability int32
+---@field MusicActivatedTime FDateTime
+---@field MusicDeactivatedTime FDateTime

@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_FunctionCall:UAddonGraphNode_Action
+---@field Function FAddonNode_ActionFunctionCall

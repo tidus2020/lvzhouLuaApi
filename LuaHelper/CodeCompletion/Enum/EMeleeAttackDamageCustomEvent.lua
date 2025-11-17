@@ -1,0 +1,3 @@
+---@class EMeleeAttackDamageCustomEvent
+---@field PreComboJumpPhase int32
+---@field HandleMeleeAttackHitResult int32

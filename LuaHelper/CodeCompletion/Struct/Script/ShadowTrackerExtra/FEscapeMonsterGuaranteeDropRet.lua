@@ -1,0 +1,4 @@
+---@class FEscapeMonsterGuaranteeDropRet
+---@field ItemData FPickUpItemData
+---@field DropType EGenerateItemEntityType
+---@field OwnerUID uint64

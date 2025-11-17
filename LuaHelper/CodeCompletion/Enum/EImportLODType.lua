@@ -1,0 +1,3 @@
+---@class EImportLODType
+---@field ILT_PaintedFoliage int32
+---@field ILT_IndividualActors int32

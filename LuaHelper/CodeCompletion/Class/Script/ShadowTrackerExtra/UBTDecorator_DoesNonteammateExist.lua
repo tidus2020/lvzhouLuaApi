@@ -1,0 +1,3 @@
+---@class UBTDecorator_DoesNonteammateExist:UBTDecorator
+---@field InCenterLocation FBlackboardKeySelector
+---@field InSearchRadius float

@@ -1,0 +1,3 @@
+---@class ULuaDelegateAnimationStart
+---@field Add:fun(Callback:fun(entry:UTrackEntry),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(entry:UTrackEntry),DelegateWrapper:UObject)

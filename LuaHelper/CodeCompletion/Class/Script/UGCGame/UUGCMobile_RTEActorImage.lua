@@ -1,0 +1,21 @@
+---@class UUGCMobile_RTEActorImage:UUGCMobile_RTEObject
+---@field GetImageDataRecordTransform:fun():bool
+---@field FindImageTypeItem:fun(ImageTypeFlag:uint8,InInstanceID:int32,InStartPos:int32,ToForward:bool):int32
+---@field GetCurrentPosition:fun():int32
+---@field GetImageCount:fun():int32
+---@field ApplyPositionCurrent:fun(IsNewData:bool)
+---@field ApplyPositionSub:fun()
+---@field ApplyPositionAdd:fun()
+---@field ApplyObjectImageDoubleData:fun(InIndex:int32,IsAdd:bool)
+---@field EmptyAllObjectImage:fun()
+---@field EmptyToCurrentPosition:fun()
+---@field EmptyObjectImage:fun(InIndex:int32)
+---@field RemoveObjectImageByPosition:fun(InPosition:int32):bool
+---@field RemoveObjectImage:fun(InOperateResult:FRTEOperateResult):bool
+---@field AddObjectImage:fun(InImage:FRTEOperateImage,InAppendToIndex:int32):FRTEOperateResult
+---@field CreateActorImage:fun(InActor:AActor,InActorCache:UUGCMobile_RTEActorCache,ImageType:EObjectImageType,OutObjectImage:FRTEOperateImage):bool,FRTEOperateImage
+---@field CreateObjectImage:fun(InActorList:ULuaArrayHelper,InActorCache:UUGCMobile_RTEActorCache,ImageType:EObjectImageType,OutObjectImage:FRTEOperateImage):bool,FRTEOperateImage
+---@field bIsApplyImage bool
+---@field MaxObjectImageCount int32
+---@field CurrentPosition int32
+---@field ObjectImageList ULuaArrayHelper

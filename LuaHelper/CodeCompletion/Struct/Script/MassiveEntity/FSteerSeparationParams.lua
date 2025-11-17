@@ -1,0 +1,3 @@
+---@class FSteerSeparationParams
+---@field SeperationMaxAcceleration float
+---@field MaxSeperationDistance float

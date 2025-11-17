@@ -1,0 +1,3 @@
+---@class FOptionalMovieSceneBlendType
+---@field BlendType EMovieSceneBlendType
+---@field bIsValid bool

@@ -1,0 +1,1 @@
+---@class UIntProperty:UNumericProperty

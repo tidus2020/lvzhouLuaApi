@@ -1,0 +1,4 @@
+---@class UGamemodeActorManagerInterface:UInterface
+---@field GetManagedBuildingActors:fun(OutActors:ULuaArrayHelper):ULuaArrayHelper
+---@field RemoveNewBuildingActor:fun(NewActor:AActor)
+---@field AppendNewBuildingActor:fun(NewActor:AActor)

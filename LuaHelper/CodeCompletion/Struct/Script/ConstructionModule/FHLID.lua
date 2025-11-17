@@ -1,0 +1,3 @@
+---@class FHLID
+---@field ID int32
+---@field bInstance bool

@@ -1,0 +1,25 @@
+---@class UPresetDesc:UObjectDesc
+---@field NameContainsString:fun(filter:FString):bool
+---@field GetLocaleName:fun():FString
+---@field IsCodeNameEmpty:fun():bool
+---@field IsNameEmpty:fun():bool
+---@field HasIcon:fun():bool
+---@field GetType:fun():FType
+---@field KeyName FString
+---@field Name FString
+---@field CodeName FString
+---@field Icon FString
+---@field Menu FText
+---@field Category FText
+---@field CustomMenu FString
+---@field CustomCategory FString
+---@field AnimationPath FString
+---@field SoundPath FString
+---@field IsSelected bool
+---@field bNeedCustomFilterCategory bool
+---@field Visible bool
+---@field Removed bool
+---@field Localed bool
+---@field IsDynamic bool
+---@field bHasHostObject bool
+---@field HostObject UObject

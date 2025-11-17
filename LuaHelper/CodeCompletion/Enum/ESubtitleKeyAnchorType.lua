@@ -1,0 +1,4 @@
+---@class ESubtitleKeyAnchorType
+---@field Low int32
+---@field Mid int32
+---@field Up int32

@@ -1,0 +1,5 @@
+---@class UMaterialExpressionSceneDepthWithoutWater:UMaterialExpression
+---@field InputMode EMaterialSceneAttributeInputMode
+---@field Input FExpressionInput
+---@field ConstInput FVector2D
+---@field FallbackDepth float

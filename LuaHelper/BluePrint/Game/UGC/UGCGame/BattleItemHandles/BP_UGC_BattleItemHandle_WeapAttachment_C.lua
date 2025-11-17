@@ -1,0 +1,28 @@
+---@class BP_UGC_BattleItemHandle_WeapAttachment_C:UUGCBackpackWeaponAttachHandle
+---@field GetLuaModule:fun():FString
+---@field CanEquip:fun():bool
+---@field HandleUnEquip:fun():bool
+---@field HandleEquip:fun():bool
+---@field WeightBiggerThen:fun(A:int32,B:int32):bool
+---@field CheckCanUseTarget:fun(TargetHandle:UItemHandleBase,UseReason:EBattleItemUseReason):bool
+---@field ReplaceAttach:fun(TWeaponItemHandle:UGCBackpackShootWeaponHandle_BP_C,ShootWeaponHandleList:ULuaArrayHelper)
+---@field CanSwap:fun(SpecificId:UBackpackWeaponAttachHandle):bool
+---@field FilterWeaponItemHandle:fun(InputItemHandle:UBattleItemHandleBase,IsPickupDirectlyEquip:bool,InUseReason:EBattleItemUseReason,WithUseReason:bool):FBattleItemUseTarget,bool,UGCBackpackShootWeaponHandle_BP_C,ASTExtraWeapon
+---@field ExtractItemData:fun():FBattleItemData
+---@field CreateWrapperOnGround:fun(Count:int32,Reason:EBattleItemDropReason)
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field ReturnWeaponAdditionalBulletsToBackpack:fun(Weapon:ASTExtraShootWeapon,BulletNum:int32)
+---@field OnEquip:fun()
+---@field OnUnEquip:fun()
+---@field Weapon ASTExtraShootWeapon
+---@field WrapperClass UClass
+---@field OwningBackpackComponent UBackpackComponent
+---@field CachedWeaponHandle UGCBackpackShootWeaponHandle_BP_C
+---@field SoftWrapperClass UClass
+---@field ShootWeaponSlotList ULuaArrayHelper
+---@field bGroupPickShield bool
+---@field OwningPC AController
+---@field UGCWrapperClass UClass

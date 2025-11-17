@@ -1,0 +1,3 @@
+---@class FAttrModifyItem_ID
+---@field ModifyItemID int32
+---@field AttrModifyItem_ID_CacheAffactTargetInfo ULuaArrayHelper

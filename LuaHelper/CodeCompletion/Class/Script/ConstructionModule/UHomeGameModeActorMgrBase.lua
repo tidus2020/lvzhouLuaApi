@@ -1,0 +1,25 @@
+---@class UHomeGameModeActorMgrBase:UGameModeBaseComponent
+---@field LuaCanNewPlayerJoin:fun():bool
+---@field LuaOnGameOver:fun()
+---@field LuaOnHomeInstanceEndPlay:fun(Homeland:AHomeGameModeActor)
+---@field LuaOnPlayerRealExit:fun(PC:ASTExtraPlayerController)
+---@field LuaOnPlayerRealJoin:fun(PC:ASTExtraPlayerController)
+---@field ReceivedDynamicLevels:fun(HomeID:int64,DynamicLevelNames:ULuaArrayHelper)
+---@field OnHomeInstanceEndPlay:fun(HomeInstance:AHomeGameModeActor)
+---@field OnActorEndPlay:fun(Actor:AActor,EndPlayReason:EEndPlayReason)
+---@field OnGameOver:fun()
+---@field OnPlayerRealExit:fun(PlayerController:ASTExtraPlayerController)
+---@field OnPlayerRealJoin:fun(PlayerController:ASTExtraPlayerController)
+---@field GetPlayerStartOnDynamicActor:fun(Controller:APlayerController):AActor
+---@field CanNewPlayerLogin:fun(PlayerID:FPlayerID,ErrorMessage:FString):bool,FString
+---@field GetHomeInstanceStatus:fun(InstanceID:int64):FName
+---@field GetAllHomeInstancesDesc:fun():FString
+---@field GetAllHomeInstances:fun():ULuaArrayHelper
+---@field GetHomeInstance:fun(HomeIndex:FHomeIndexParams):AHomeGameModeActor
+---@field NumPlayer int32
+---@field MultiHomePositionConfig FMultiHomePositionConfig
+---@field HomeInstancePosFreeList ULuaArrayHelper
+---@field HomeInstanceTypeToClassMapping ULuaMapHelper
+---@field bUseLevelInstance bool
+---@field HomeTypeToClassMappingWithLevelInstance ULuaMapHelper
+---@field DSLifeTime float

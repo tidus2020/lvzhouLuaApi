@@ -1,0 +1,2 @@
+---@class FGeneratedDayNightCache
+---@field GeneratedDayNightInfos ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class ESimulationSpace
+---@field ComponentSpace int32
+---@field WorldSpace int32
+---@field RootBoneSpace int32
+---@field ActorSpace int32

@@ -1,0 +1,2 @@
+---@class FHomeFishDistanceInfo
+---@field DistanceMap ULuaMapHelper

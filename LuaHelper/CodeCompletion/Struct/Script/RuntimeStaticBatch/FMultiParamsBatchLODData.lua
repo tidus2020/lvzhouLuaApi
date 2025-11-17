@@ -1,0 +1,2 @@
+---@class FMultiParamsBatchLODData
+---@field SectionRSHDynamicInstancingParameters ULuaArrayHelper

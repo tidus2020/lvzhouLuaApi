@@ -1,0 +1,8 @@
+---@class EAIAttributeTestType
+---@field None int32
+---@field HealthPercent int32
+---@field BackpackBullet int32
+---@field ClipBullet int32
+---@field InfectType int32
+---@field UpgradeLv int32
+---@field EquipDurability int32

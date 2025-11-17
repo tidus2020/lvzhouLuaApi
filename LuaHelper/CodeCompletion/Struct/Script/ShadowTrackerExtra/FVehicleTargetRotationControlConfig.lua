@@ -1,0 +1,23 @@
+---@class FVehicleTargetRotationControlConfig
+---@field Enabled bool
+---@field bRollVsSpeedEnabled bool
+---@field RollControlScaling float
+---@field RollMaxAngle float
+---@field PitchControlScaling float
+---@field PitchMaxAngle float
+---@field bNewStiffness bool
+---@field AdvanceRotationStiffnessNew float
+---@field RotationStiffnessNew float
+---@field RotationStiffnessMinSpeedInkm float
+---@field RotationStiffnessMinHeight float
+---@field FireRotationStiffness float
+---@field FireRotationStiffnessMinSpeedInkm float
+---@field FireRotationStiffnessMinHeight float
+---@field FireRotationStiffnessConstantStep bool
+---@field CentreRotationMinSpeedInkm float
+---@field CentreRotationMinHeight float
+---@field CentreRotationStiffnessNew float
+---@field RollCentreRotationStiffness float
+---@field RollCentreRotationStiffnessJustRoll float
+---@field RotationDamping float
+---@field MaxAccel float

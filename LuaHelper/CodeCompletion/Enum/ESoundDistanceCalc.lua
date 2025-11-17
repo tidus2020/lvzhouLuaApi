@@ -1,0 +1,6 @@
+---@class ESoundDistanceCalc
+---@field SOUNDDISTANCE_Normal int32
+---@field SOUNDDISTANCE_InfiniteXYPlane int32
+---@field SOUNDDISTANCE_InfiniteXZPlane int32
+---@field SOUNDDISTANCE_InfiniteYZPlane int32
+---@field SOUNDDISTANCE_MAX int32

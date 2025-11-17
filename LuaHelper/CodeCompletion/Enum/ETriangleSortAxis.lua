@@ -1,0 +1,5 @@
+---@class ETriangleSortAxis
+---@field TSA_X_Axis int32
+---@field TSA_Y_Axis int32
+---@field TSA_Z_Axis int32
+---@field TSA_MAX int32

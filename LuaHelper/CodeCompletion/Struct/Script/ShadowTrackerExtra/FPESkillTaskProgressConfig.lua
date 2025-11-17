@@ -1,0 +1,3 @@
+---@class FPESkillTaskProgressConfig
+---@field TimePercents float
+---@field Color FLinearColor

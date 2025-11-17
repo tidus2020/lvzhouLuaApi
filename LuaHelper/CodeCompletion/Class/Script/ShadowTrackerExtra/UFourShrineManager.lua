@@ -1,0 +1,17 @@
+---@class UFourShrineManager:UObject
+---@field StaticRegisterActor fun(ShrineActorType:EShrineActorType,BeastType:EBeastType,RegisterActor:AActor)
+---@field TriggerEvent:fun(BeastType:EBeastType,ShrineEvent:EShrineEvent)
+---@field UnRegisterRelicActor:fun(BeastType:EBeastType,InActor:AActor):bool
+---@field RegisterRelicActor:fun(BeastType:EBeastType,InActor:AActor):bool
+---@field UnRegisterShrineActor:fun(BeastType:EBeastType):bool
+---@field RegisterShrineActor:fun(BeastType:EBeastType,InActor:AActor):bool
+---@field UnRegisterBeastActor:fun(BeastType:EBeastType):bool
+---@field RegisterBeastActor:fun(BeastType:EBeastType,InActor:AActor):bool
+---@field GetShrineActor:fun(BeastType:EBeastType):AActor
+---@field GetBeastActor:fun(BeastType:EBeastType):AActor
+---@field ClearInstance fun()
+---@field OnGameEnterFinish:fun()
+---@field Get fun(NetActor:AActor):UFourShrineManager
+---@field ShrineActors ULuaMapHelper
+---@field BeastActors ULuaMapHelper
+---@field ShrineHoldActors ULuaMapHelper

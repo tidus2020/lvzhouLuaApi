@@ -1,0 +1,4 @@
+---@class FSensitiveStrStruct
+---@field map_id int32
+---@field scene_id int32
+---@field NameTableIndex int32

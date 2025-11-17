@@ -1,0 +1,5 @@
+---@class UBTTask_FindFormationMember:UBTTaskNode
+---@field InSearchMemberRadius float
+---@field InSearchMemberTag FName
+---@field InFindStrategy EFindFormationMemberStrategy
+---@field OutMemberBlackboardKey FBlackboardKeySelector

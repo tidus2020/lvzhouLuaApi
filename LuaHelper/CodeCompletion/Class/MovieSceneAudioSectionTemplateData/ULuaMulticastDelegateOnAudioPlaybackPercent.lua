@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAudioPlaybackPercent
+---@field Add:fun(Callback:fun(PlayingSoundWave:USoundWave,PlaybackPercent:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayingSoundWave:USoundWave,PlaybackPercent:float),DelegateWrapper:UObject)

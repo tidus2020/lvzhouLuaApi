@@ -1,0 +1,2 @@
+---@class UWST_UInt8:UWigetSkinType
+---@field Value uint8

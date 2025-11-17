@@ -1,0 +1,15 @@
+---@class UStreamingSettings:UDeveloperSettings
+---@field AsyncLoadingThreadEnabled uint8
+---@field WarnIfTimeLimitExceeded uint8
+---@field TimeLimitExceededMultiplier float
+---@field TimeLimitExceededMinTime float
+---@field MinBulkDataSizeForAsyncLoading int32
+---@field UseBackgroundLevelStreaming uint8
+---@field AsyncLoadingUseFullTimeLimit uint8
+---@field AsyncLoadingTimeLimit float
+---@field PriorityAsyncLoadingExtraTime float
+---@field LevelStreamingActorsUpdateTimeLimit float
+---@field LevelStreamingComponentsRegistrationGranularity int32
+---@field LevelStreamingUnregisterComponentsTimeLimit float
+---@field LevelStreamingComponentsUnregistrationGranularity int32
+---@field EventDrivenLoaderEnabled uint8

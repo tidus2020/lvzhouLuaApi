@@ -1,0 +1,5 @@
+---@class UMiniMapSettingObject:UObject
+---@field HiddenMeshPaths ULuaArrayHelper
+---@field ReplaceMeshPaths ULuaArrayHelper
+---@field ReplaceMaterialPaths ULuaArrayHelper
+---@field ImageHeight uint32

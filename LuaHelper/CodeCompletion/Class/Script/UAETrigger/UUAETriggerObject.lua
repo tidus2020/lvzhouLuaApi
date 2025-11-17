@@ -1,0 +1,17 @@
+---@class UUAETriggerObject:UObject
+---@field RunType EUAETriggerRunType
+---@field TriggerName FString
+---@field OuterActor AActor
+---@field TriggerEventsClass ULuaArrayHelper
+---@field TriggerActions ULuaArrayHelper
+---@field TriggerConditions ULuaArrayHelper
+---@field CarrierFlowNode UFlowNodeBase
+---@field TriggeredEvents ULuaSetHelper
+---@field CompleteActions ULuaSetHelper
+---@field OwnerLevelDirector AUAELevelDirector
+---@field bEnableTick bool
+---@field TickInterval float
+---@field bShouldReplicateAction bool
+---@field Description FString
+---@field bCacheParamToTriggerObject bool
+---@field EventParams ULuaArrayHelper

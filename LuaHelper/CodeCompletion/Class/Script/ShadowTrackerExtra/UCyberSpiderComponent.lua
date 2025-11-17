@@ -1,0 +1,11 @@
+---@class UCyberSpiderComponent:UActorComponent
+---@field OnHackableObjectFound:fun(Target:AActor)
+---@field BlueprintLeaveCyberDomain:fun()
+---@field LeaveCyberDomain:fun()
+---@field BlueprintEnterCyberDomain:fun()
+---@field EnterCyberDomain:fun()
+---@field HackableObject AActor
+---@field HackingObject AActor
+---@field DontAllowHackingStates ULuaArrayHelper
+---@field VoiceCheckIcon FSlateBrush
+---@field bIsInCyberDomain bool

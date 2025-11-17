@@ -1,0 +1,4 @@
+---@class FAnimNode_ModifyBoneWithFunction
+---@field AdditionalPoses ULuaArrayHelper
+---@field FunctionName FName
+---@field CachedPrototypeFunction UFunction

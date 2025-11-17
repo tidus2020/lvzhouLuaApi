@@ -1,0 +1,46 @@
+---@class UCameraMoveComponent:UActorComponent
+---@field CrossBorder:fun(Border:ECameraBorderType)
+---@field GetPos:fun():ECameraPosType
+---@field CheckOutOfBound:fun()
+---@field UpdateCameraPosZone:fun()
+---@field EnableCameraMove:fun(bEnable:bool)
+---@field CleanTouchInfo:fun()
+---@field SetTouchInfo:fun(X:float,Y:float)
+---@field OnTouchEnd:fun()
+---@field OnTouchBegin:fun(X:float,Y:float)
+---@field InitCurrentCamera:fun()
+---@field CurrentCameraActor ACameraActor
+---@field bOutOfBound bool
+---@field PrevFingerLoc FVector2D
+---@field hasPressed bool
+---@field bMouseScrolling bool
+---@field bScrollUp bool
+---@field bPressScroll bool
+---@field ScrollingTargetZ float
+---@field ScrollBias float
+---@field AllowedScrollErrorDistance float
+---@field bNeedMoveCamera bool
+---@field bNeedEasingAfterRelease bool
+---@field FinalTarget float
+---@field ScreenFactor float
+---@field HighestPos float
+---@field LowestPos float
+---@field HighestReboundEdge float
+---@field LowestReboundEdge float
+---@field MoveSpeed float
+---@field MaxBias float
+---@field DampingFactor float
+---@field DampingFactorEasing float
+---@field StandardX float
+---@field HighestPos_Long float
+---@field LowestPos_Long float
+---@field HighestPos_Short float
+---@field LowestPos_Short float
+---@field bNeedRebound bool
+---@field HighestReboundEdge_Long float
+---@field LowestReboundEdge_Long float
+---@field HighestReboundEdge_Short float
+---@field LowestReboundEdge_Short float
+---@field ReboundSpeed float
+---@field CurPos ECameraPosType
+---@field CameraCrossBorderDelegate ULuaMulticastDelegateCameraCrossBorderDelegate

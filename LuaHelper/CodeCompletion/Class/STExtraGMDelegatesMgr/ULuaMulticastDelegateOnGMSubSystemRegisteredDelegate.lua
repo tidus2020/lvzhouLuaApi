@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGMSubSystemRegisteredDelegate
+---@field Add:fun(Callback:fun(InSubSystemType:ESubSystemType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InSubSystemType:ESubSystemType),DelegateWrapper:UObject)

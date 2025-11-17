@@ -1,0 +1,5 @@
+---@class FTaskGraphInitParam_DoorTest
+---@field WorldSize FVector2D
+---@field BlockLoadTime float
+---@field WorldLeftTopCorner FVector2D
+---@field BlockSize FVector2D

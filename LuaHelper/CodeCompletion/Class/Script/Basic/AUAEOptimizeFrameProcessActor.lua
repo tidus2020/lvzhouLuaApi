@@ -1,0 +1,4 @@
+---@class AUAEOptimizeFrameProcessActor:AActor
+---@field CalledNumPerFrame int32
+---@field CandidateCalledActor ULuaArrayHelper
+---@field CalledFunc FName

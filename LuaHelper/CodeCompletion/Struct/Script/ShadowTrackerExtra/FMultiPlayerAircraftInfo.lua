@@ -1,0 +1,4 @@
+---@class FMultiPlayerAircraftInfo
+---@field MultiPlayerAircraftItemID int32
+---@field bHaveMultiPlayerAircraft bool
+---@field MultiPlayerAircraftLevel int32

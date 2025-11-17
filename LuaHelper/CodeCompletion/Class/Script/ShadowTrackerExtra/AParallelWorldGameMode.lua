@@ -1,0 +1,2 @@
+---@class AParallelWorldGameMode:ASTExtraGameMode
+---@field ParallelLevelManager UParallelLevelManager

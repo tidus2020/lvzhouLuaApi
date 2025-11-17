@@ -1,0 +1,2 @@
+---@class UParticleModuleRotationRateMultiplyLife:UParticleModuleRotationRateBase
+---@field LifeMultiplier FRawDistributionFloat

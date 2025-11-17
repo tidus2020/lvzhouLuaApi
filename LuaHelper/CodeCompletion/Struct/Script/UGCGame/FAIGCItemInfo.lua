@@ -1,0 +1,5 @@
+---@class FAIGCItemInfo
+---@field AssetId int32
+---@field Transform FJsonTransform
+---@field TextureColor FJsonColor
+---@field TextureID int32

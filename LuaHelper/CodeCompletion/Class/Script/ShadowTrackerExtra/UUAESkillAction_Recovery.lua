@@ -1,0 +1,14 @@
+---@class UUAESkillAction_Recovery:UUAESkillAction
+---@field OnRecoveryBeginBP:fun()
+---@field OnRecoveryFinishBP:fun(TargetCharacter:ASTExtraBaseCharacter,ChangedValue:float)
+---@field TryGetBuffCauserCharacter:fun():ASTExtraBaseCharacter
+---@field TargetPicker UUTSkillPicker
+---@field PropertyName FString
+---@field RecoveryType ERecoveryType
+---@field RecoveryValue float
+---@field RecoveryLimit float
+---@field RunOnServer bool
+---@field ReasonType ERecoveryReasonType
+---@field bPercent bool
+---@field HasEffectWhenNearDeath bool
+---@field bCanBeIgnoredByGM bool

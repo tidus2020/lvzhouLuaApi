@@ -1,0 +1,5 @@
+---@class MobileEditor_ItemMuchMode_UIBP_C:UUAEUserWidget
+---@field CanvasPanel_Delete UCanvasPanel
+---@field Image_Icon UImage
+---@field NewButton_Delete UNewButton
+---@field TextBlock_Name UTextBlock

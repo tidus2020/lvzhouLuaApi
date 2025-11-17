@@ -1,0 +1,4 @@
+---@class ERecastWithoutLayerCachePartitioning
+---@field Watershed int32
+---@field Monotone int32
+---@field LayerRegion int32

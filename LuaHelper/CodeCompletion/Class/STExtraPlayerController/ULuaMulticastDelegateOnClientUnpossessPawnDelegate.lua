@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientUnpossessPawnDelegate
+---@field Add:fun(Callback:fun(PC:ASTExtraPlayerController,Char:ASTExtraCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PC:ASTExtraPlayerController,Char:ASTExtraCharacter),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class FAIShootingPoseOffsetInfo
+---@field ShootingPoseShootPointOffsetArray ULuaArrayHelper
+---@field CrouchToStandHeightOffset float
+---@field ProneToStandHeightOffset float
+---@field ShootingPoseShootPointOffsetMap ULuaMapHelper

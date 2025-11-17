@@ -1,0 +1,5 @@
+---@class FLobbyBgMatData
+---@field matUsage FString
+---@field matSoftPtr UMaterialInstance
+---@field BgMeshName FName
+---@field slotToMaterial ULuaArrayHelper

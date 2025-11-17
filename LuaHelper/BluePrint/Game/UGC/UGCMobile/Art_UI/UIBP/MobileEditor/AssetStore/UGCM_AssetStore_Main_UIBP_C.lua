@@ -1,0 +1,15 @@
+---@class UGCM_AssetStore_Main_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Construct:fun()
+---@field CanvasPanel_Close UCanvasPanel
+---@field CanvasPanel_SubTab UCanvasPanel
+---@field Common_Currency_01 UGCM_Common_Currency_UIBP_C
+---@field Common_Currency_02 UGCM_Common_Currency_UIBP_C
+---@field DynaCanvasPanel_Combination UDynaCanvasPanel
+---@field NewButton_Close UNewButton
+---@field ReuseList2_Asset ReuseList2_C
+---@field ReuseList2_SubTab ReuseList2_C
+---@field ReuseList_Btn ReuseList2_C
+---@field ScaleBox_IPX UScaleBox
+---@field UGCM_AssetStore_AssetTips UGCM_AssetStore_AssetTips_UIBP_C
+---@field WidgetSwitcher_Content UWidgetSwitcher

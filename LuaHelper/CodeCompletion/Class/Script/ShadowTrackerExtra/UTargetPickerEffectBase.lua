@@ -1,0 +1,3 @@
+---@class UTargetPickerEffectBase:UActionEffect
+---@field PickResultListSimple ULuaArrayHelper
+---@field PickResultList ULuaArrayHelper

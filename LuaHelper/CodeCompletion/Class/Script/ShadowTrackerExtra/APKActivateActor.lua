@@ -1,0 +1,32 @@
+---@class APKActivateActor:AUAERegionActor
+---@field GetRoomObjWithRoomID:fun(InRoomID:int32):UPKRoomObj
+---@field AddRoomInfo:fun(roomInfo:FRoomUIItemInfo)
+---@field UpdateRoomInfo:fun(RoomID:int32,roomInfo:FRoomUIItemInfo)
+---@field GetRoomUIItemOwnerUID fun(InInfo:FRoomUIItemInfo):FString
+---@field RequestCreatePKRoom:fun(PC:ASTExtraPlayerController):int32
+---@field OnRep_Infos:fun()
+---@field OnRep_UIDS:fun()
+---@field GetInteractivatePosition:fun():FVector
+---@field TranslatePlayersToTargetPostion:fun(InPCs:ULuaArrayHelper)
+---@field BPAfterTransformRemoveDelayList:fun(PlayerList:ULuaArrayHelper)
+---@field NotifyInfoHasUpdate:fun()
+---@field BPPKEnd:fun(PlayerList:ULuaArrayHelper)
+---@field OnPKEnd:fun(PlayerList:ULuaArrayHelper)
+---@field BPBeforeDestroyRoom:fun(InRoomID:int32)
+---@field BPPKDownCountWithoutQuit:fun(InRoomID:int32)
+---@field BPPKBegin:fun(PlayerList:ULuaArrayHelper)
+---@field OnPKBegin:fun(PlayerList:ULuaArrayHelper)
+---@field CanPlayerJoinThisRegionPK:fun(PC:ASTExtraPlayerController):bool
+---@field OnPlayerLeave:fun(OverlappedActor:AActor,Other:AActor)
+---@field OnPlayerEnter:fun(OverlappedActor:AActor,Other:AActor)
+---@field MyID int32
+---@field PlayerKey2RoomID ULuaMapHelper
+---@field RoomInfoList ULuaArrayHelper
+---@field AllRoomUIDs FRegionPlayerUIDS
+---@field RoomClass UClass
+---@field JoinCondition UPKRoomJoinCondition
+---@field TransformPositions ULuaArrayHelper
+---@field RoomType int32
+---@field bEnableTransform bool
+---@field UIDReplicated bool
+---@field InfoReplicated bool

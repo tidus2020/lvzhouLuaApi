@@ -1,0 +1,4 @@
+---@class EComponentMobility
+---@field Static int32
+---@field Stationary int32
+---@field Movable int32

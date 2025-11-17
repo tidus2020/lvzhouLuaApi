@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUIMountedDelegate
+---@field Add:fun(Callback:fun(Child:UUAEUserWidget,Parent:UUAEUserWidget,ChildPanelSlot:UCanvasPanelSlot),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Child:UUAEUserWidget,Parent:UUAEUserWidget,ChildPanelSlot:UCanvasPanelSlot),DelegateWrapper:UObject)

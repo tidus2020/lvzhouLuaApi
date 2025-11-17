@@ -1,0 +1,64 @@
+---@class ASTExtraFPVDrone:ASTExtraUAVVehicle
+---@field GetControllerOrCached:fun():AController
+---@field OnRep_TargetActor:fun()
+---@field IsDiving:fun():bool
+---@field HandleOnVehicleHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field OnClientDiveToTarget:fun(IsSuccess:bool)
+---@field RspDiveToTarget:fun(IsSuccess:bool)
+---@field ServerDiveToTarget:fun(Target:AActor)
+---@field DiveToTarget:fun()
+---@field GetLockUIInfo:fun(OutPosition:FVector2D,OutScale:FVector2D,OutColor:FLinearColor):FVector2D:FVector2D:FLinearColor
+---@field WantShowLockUI:fun():bool
+---@field OnSelfBeLocked:fun()
+---@field OnRep_ReplicatedLockTarget:fun()
+---@field IsLockComplete:fun():bool
+---@field CheckTargetIsVisible:fun(Target:AActor):bool
+---@field GetCurrentSeekAndLockStage:fun():int32
+---@field AddCharacterTarget:fun(Target:ASTExtraBaseCharacter)
+---@field RemoveTarget:fun(Target:AActor)
+---@field AddTarget:fun(Target:AActor)
+---@field SendLockTargetToServer:fun(Target:AActor)
+---@field ClientOnVehicleHealthStateChangedNativeEvent:fun(HealthState:ESTExtraVehicleHealthState)
+---@field BPOnExplod:fun()
+---@field NotDestroyWhenShutDown:fun():bool
+---@field FPVDroneMovement USTExtraFPVDroneMovementComponent
+---@field FPVSeekAndLockCrossHairComponent UFPVSeekAndLockCrossHairComponent
+---@field TrySeekAndGetLockTargetInterval float
+---@field CheckSeekAndGetLockTargetVisibilityInterval float
+---@field TraceTargetInterval float
+---@field InitialLockFrameLength float
+---@field FinalLockFrameLength float
+---@field MaxSeekDistance float
+---@field SeekAreaPixelSize float
+---@field SeekStageConfig ULuaArrayHelper
+---@field DefaultBorderColor FLinearColor
+---@field LockUIScale float
+---@field Sfx_Locking UAkAudioEvent
+---@field Sfx_StopLocking UAkAudioEvent
+---@field Sfx_LockComplete UAkAudioEvent
+---@field Sfx_StartDive UAkAudioEvent
+---@field LockWidget UWidget
+---@field BorderWidget UWidget
+---@field TrySeekAndGetLockTargetTimer float
+---@field CheckSeekAndGetLockTargetVisibilityTimer float
+---@field ReplicatedLockTarget AActor
+---@field MaxDiveTime float
+---@field DiveUIStylePath FString
+---@field NoLockedTargetTipsID int32
+---@field Sfx_NoLockedTarget UAkAudioEvent
+---@field ExplosionBaseDamage float
+---@field ExplosionMinimumDamage float
+---@field ExplosionRadiusInner float
+---@field ExplosionRadiusOuter float
+---@field ExplosionRadiusNoCollision float
+---@field ExplosionDamageFalloff float
+---@field ExplosionBaseMomentumMag float
+---@field ExplosionDamageType UClass
+---@field HitExplosionIgnoreActors ULuaArrayHelper
+---@field bIsDiving bool
+---@field bUsingDiveUIStyle bool
+---@field DivePressed bool
+---@field CacheController AController
+---@field TargetActor AActor
+---@field DiveTimer float
+---@field HasExploded bool

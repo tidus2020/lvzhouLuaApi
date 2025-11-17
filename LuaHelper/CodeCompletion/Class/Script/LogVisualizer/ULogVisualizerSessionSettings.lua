@@ -1,0 +1,2 @@
+---@class ULogVisualizerSessionSettings:UObject
+---@field bEnableGraphsVisualization bool

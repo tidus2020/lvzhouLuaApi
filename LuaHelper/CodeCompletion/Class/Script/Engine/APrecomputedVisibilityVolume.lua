@@ -1,0 +1,7 @@
+---@class APrecomputedVisibilityVolume:AVolume
+---@field bOnlyInteriorComputed bool
+---@field bOnlyUesdInDS bool
+---@field PVSMode EPVSMode
+---@field bAutoRCR bool
+---@field AutoRCRMaxSize float
+---@field SaveNewFolderName FName

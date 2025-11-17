@@ -1,0 +1,6 @@
+---@class FPlayerGrowthRow
+---@field Level int32
+---@field LevelUpExp float
+---@field BackpackCapacityGrowth float
+---@field SpeedGrowth float
+---@field DamageGrowth float

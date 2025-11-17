@@ -1,0 +1,3 @@
+---@class FUGCTeamDeathBattleArea
+---@field BattleAreaID int32
+---@field bEnable bool

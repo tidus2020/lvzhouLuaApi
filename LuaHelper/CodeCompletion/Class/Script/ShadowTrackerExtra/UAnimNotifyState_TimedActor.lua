@@ -1,0 +1,25 @@
+---@class UAnimNotifyState_TimedActor:UAnimNotifyState
+---@field ValidateParameters:fun(MeshComp:USkeletalMeshComponent):bool
+---@field bIgnoreWhenModeAvatarFeatureDisplay bool
+---@field bIgnoreWhenModeAvatarFeatureDisplayStrictly bool
+---@field ActorTemplate UClass
+---@field SocketName FName
+---@field bIgnoreMeshVisibility bool
+---@field bCheckInNewFPPMode bool
+---@field bCheckInOldFPPAnimMode bool
+---@field TransformOffset FTransform
+---@field LocationRule EAttachmentRule
+---@field RotationRule EAttachmentRule
+---@field ScaleRule EAttachmentRule
+---@field ActorTag FName
+---@field bUseAnimLengthToActorLife bool
+---@field bUseForLobbyInspect bool
+---@field SequencePlayerTag FName
+---@field bAlignSequenceBySeqTag bool
+---@field bUseActorLodInfo bool
+---@field ActorTemplateLodInfo FAnimNotifyTimedActorLodInfo
+---@field DeviceActorSelectorCollection FTimedActor_DeviceActorSelectorCollection
+---@field PreviousActorTemplates ULuaArrayHelper
+---@field PreviousSocketNames ULuaArrayHelper
+---@field PreviousActorTags ULuaArrayHelper
+---@field SpawnedActorCached ULuaMapHelper

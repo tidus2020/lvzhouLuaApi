@@ -1,0 +1,6 @@
+---@class UPESkillCondition_BackpackItem:UPESkillConditionBase
+---@field CheckCondition:fun():bool
+---@field ItemIDWrapper FIntGetter
+---@field CompareOperation ECompareOperation
+---@field CompareValueWrapper FIntGetter
+---@field OwnerController ASTExtraPlayerController

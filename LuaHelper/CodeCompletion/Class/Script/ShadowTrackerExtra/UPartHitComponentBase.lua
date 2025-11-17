@@ -1,0 +1,4 @@
+---@class UPartHitComponentBase:UActorComponent
+---@field GetHitBodyType:fun(InHitPos:FVector,InImpactVec:FVector,InBoneName:FString):EAvatarDamagePosition
+---@field GetCurHitPartJugementType:fun():EHitPartJugementType
+---@field RefreshWorldBoxCollision:fun(Countdown:float)

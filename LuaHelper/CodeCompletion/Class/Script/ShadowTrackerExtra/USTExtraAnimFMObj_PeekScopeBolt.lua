@@ -1,0 +1,2 @@
+---@class USTExtraAnimFMObj_PeekScopeBolt:UAnimFunctionModule_ObjInstance
+---@field f_TargetForgripWeight_Right int32

@@ -1,0 +1,2 @@
+---@class FMaterialAttributesInput
+---@field PropertyConnectedBitmask int32

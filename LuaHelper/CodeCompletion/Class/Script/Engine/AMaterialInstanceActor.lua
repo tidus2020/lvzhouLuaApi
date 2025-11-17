@@ -1,0 +1,2 @@
+---@class AMaterialInstanceActor:AActor
+---@field TargetActors ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class EWidgetGeometryMode
+---@field Plane int32
+---@field Cylinder int32

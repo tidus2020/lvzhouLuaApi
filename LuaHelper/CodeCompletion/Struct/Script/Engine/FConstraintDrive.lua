@@ -1,0 +1,6 @@
+---@class FConstraintDrive
+---@field Stiffness float
+---@field Damping float
+---@field MaxForce float
+---@field bEnablePositionDrive uint8
+---@field bEnableVelocityDrive uint8

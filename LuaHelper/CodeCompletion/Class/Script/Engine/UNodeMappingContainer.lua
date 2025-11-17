@@ -1,0 +1,3 @@
+---@class UNodeMappingContainer:UObject
+---@field NodeMapping ULuaMapHelper
+---@field SourceAsset UBlueprint

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnParachuteAnimSubInstanceNeedSwitch
+---@field Add:fun(Callback:fun(bSwitchToParachute:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bSwitchToParachute:bool),DelegateWrapper:UObject)

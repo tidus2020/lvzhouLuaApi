@@ -1,0 +1,3 @@
+---@class AEliteProjectile_DrillGrenadeSubProjectile:AEliteProjectile_MeshOnly
+---@field IgnoreComponentWhenMoving:fun(ComponentToIgnore:UPrimitiveComponent,ItemIndex:int32,BoneName:FName)
+---@field MoveIgnoreData ULuaArrayHelper

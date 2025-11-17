@@ -1,0 +1,2 @@
+---@class UMovieSceneCameraShakeTrack:UMovieSceneNameableTrack
+---@field CameraShakeSections ULuaArrayHelper

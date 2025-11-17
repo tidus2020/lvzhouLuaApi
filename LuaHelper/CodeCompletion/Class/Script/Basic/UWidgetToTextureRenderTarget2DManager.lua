@@ -1,0 +1,5 @@
+---@class UWidgetToTextureRenderTarget2DManager:UObject
+---@field DrawTextToTextureRenderTarget2DAsync:fun(Params:FDrawTextToTextureRenderTarget2DParams,OnWidgetToTextureRenderTarget2DManagerDrawn:ULuaDelegateOnWidgetToTextureRenderTarget2DManagerDrawn)
+---@field ReleaseCachedParams:fun()
+---@field NameToTextureRenderTarget2DManagerWidgetInfos ULuaMapHelper
+---@field CachedParams ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class EReporterLineStyle
+---@field Line int32
+---@field Dash int32

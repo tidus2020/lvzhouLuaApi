@@ -1,0 +1,6 @@
+---@class EAINewThrowProjectilePhase
+---@field None int32
+---@field SwitchWeapon int32
+---@field BeforeThrow int32
+---@field Hold int32
+---@field AfterThrow int32

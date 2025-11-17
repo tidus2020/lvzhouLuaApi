@@ -1,0 +1,7 @@
+---@class FColumnProxy
+---@field PosInt32Hash FPosInt32Hash
+---@field Quadrant int32
+---@field Height int32
+---@field ColumnActor AActor
+---@field CurrentBuildID int32
+---@field ProxyTypeMap ULuaMapHelper

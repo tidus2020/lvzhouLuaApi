@@ -1,0 +1,12 @@
+---@class FServerCheckBox
+---@field PoseID ESTEPoseState
+---@field BodyBoundBoxExtent FVector
+---@field HeadBoundBoxExtent FVector
+---@field Offset FVector
+---@field PitchOffset FVector
+---@field ReferenceHSlope float
+---@field ReferenceVSlope float
+---@field HMinScale float
+---@field VMinScale float
+---@field HMaxScale float
+---@field VMaxScale float

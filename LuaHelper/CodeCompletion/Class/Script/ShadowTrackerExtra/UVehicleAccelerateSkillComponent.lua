@@ -1,0 +1,13 @@
+---@class UVehicleAccelerateSkillComponent:UVehicleSkillBaseComponent
+---@field ReqStartVehicleSkill:fun()
+---@field OnClientAcc ULuaMulticastDelegateOnClientAcc
+---@field SkillState EVehicleAccelerateSkillState
+---@field fMaxSpeed float
+---@field fAccSize float
+---@field fAccTime float
+---@field AccEffectName FName
+---@field cdTime float
+---@field AllowAccForwardInput float
+---@field NormalCameraLength float
+---@field AccCameraLength float
+---@field CameraSwitchTime float

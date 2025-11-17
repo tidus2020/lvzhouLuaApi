@@ -1,0 +1,2 @@
+---@class FPreviewAssetAttachContainer
+---@field AttachedObjects ULuaArrayHelper

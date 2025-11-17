@@ -1,0 +1,12 @@
+---@class UURevivalPointWidget:UUAEUserWidget
+---@field ShowHideAllRevivalUI:fun(isFreeCameraInOB:bool)
+---@field DisText UTextBlock
+---@field ArrowImage UCanvasPanel
+---@field Border_SideDistanceNative UBorder
+---@field CanvasPanel UCanvasPanel
+---@field FilterDistance int32
+---@field MinShowPanelDistance int32
+---@field Limit FVector4
+---@field UIOffset FVector2D
+---@field AllRevivalPointSyncData ULuaArrayHelper
+---@field ChangeFactors ULuaArrayHelper

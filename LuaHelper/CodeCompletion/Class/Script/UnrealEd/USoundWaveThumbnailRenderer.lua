@@ -1,0 +1,1 @@
+---@class USoundWaveThumbnailRenderer:UThumbnailRenderer

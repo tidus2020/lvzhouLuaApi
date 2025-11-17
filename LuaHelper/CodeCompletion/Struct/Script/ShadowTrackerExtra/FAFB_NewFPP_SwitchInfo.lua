@@ -1,0 +1,9 @@
+---@class FAFB_NewFPP_SwitchInfo
+---@field SwitchingMesh USkeletalMesh
+---@field SwitchingAnim UClass
+---@field TempOverrideNonAvatarMeshComp UMeshComponent
+---@field SwitchingSlot EAvatarSlotType
+---@field bSwitchingToAvatar bool
+---@field bSwitchingToFixedFPPAvatar bool
+---@field bSwitchingNeedMappingSkeleton bool
+---@field bValidInfo bool

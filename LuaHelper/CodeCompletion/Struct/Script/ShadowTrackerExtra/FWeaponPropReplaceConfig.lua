@@ -1,0 +1,2 @@
+---@class FWeaponPropReplaceConfig
+---@field WeaponPropReplaceData ULuaMapHelper

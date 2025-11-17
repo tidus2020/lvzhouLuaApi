@@ -1,0 +1,4 @@
+---@class FAIFollowLocationWeightConfig
+---@field StaticWeightLeft float
+---@field StaticWeightRight float
+---@field StaticWeightMiddle float

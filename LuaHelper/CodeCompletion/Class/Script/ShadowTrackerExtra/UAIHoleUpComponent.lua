@@ -1,0 +1,5 @@
+---@class UAIHoleUpComponent:UAIAbilityComponent
+---@field OccludeBuildingActorByRemoveTime float
+---@field OccludeBuildingActorInvalidDis float
+---@field InvalidOccludeBuildingPosAgainCheckCD float
+---@field OccludePosInvalidDis float

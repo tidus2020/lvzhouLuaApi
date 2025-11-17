@@ -1,0 +1,4 @@
+---@class FCarRacingRoadQueryResult
+---@field bInsideRoad bool
+---@field Distance float
+---@field Angle float

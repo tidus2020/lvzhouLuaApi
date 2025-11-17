@@ -1,0 +1,5 @@
+---@class EAnimCurveType
+---@field AttributeCurve int32
+---@field MaterialCurve int32
+---@field MorphTargetCurve int32
+---@field MaxAnimCurveType int32

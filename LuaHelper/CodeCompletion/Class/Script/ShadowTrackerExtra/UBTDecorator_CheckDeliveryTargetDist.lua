@@ -1,0 +1,2 @@
+---@class UBTDecorator_CheckDeliveryTargetDist:UBTDecorator
+---@field DeliveryTargetDistLimit float

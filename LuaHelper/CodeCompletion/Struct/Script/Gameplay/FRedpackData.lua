@@ -1,0 +1,3 @@
+---@class FRedpackData
+---@field Count int32
+---@field RedpackID FString

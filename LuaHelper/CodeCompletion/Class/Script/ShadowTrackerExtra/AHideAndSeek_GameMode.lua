@@ -1,0 +1,35 @@
+---@class AHideAndSeek_GameMode:ABRGameModeTeam_DeathMatch
+---@field GameRoundEnd:fun()
+---@field DestroyWarningCircle:fun()
+---@field GenerateWarningCircle:fun()
+---@field FindStartPoint:fun(Player:AController):AActor
+---@field NotifyPrePlayerExit:fun(PlayerKey:uint32,PlayerType:FName)
+---@field RestartPlayer:fun(NewPlayer:AController)
+---@field SameSerialPlayerStartsMap ULuaMapHelper
+---@field UsedSameSerialPlayerStartsMap ULuaMapHelper
+---@field WarningCircleType UClass
+---@field PositionMax FVector
+---@field PositionMin FVector
+---@field CircleData ULuaArrayHelper
+---@field CircleFindHiderRatioList ULuaMapHelper
+---@field MoveDistanceProbability int32
+---@field NotFindProbability int32
+---@field RevivedProbability int32
+---@field HiderFlashNum int32
+---@field HiderBaitNum int32
+---@field SeekerBallonNum int32
+---@field SeekerExploreNum int32
+---@field RevivalStartTime int32
+---@field RevivalResistTime int32
+---@field RevivalInteractionTime int32
+---@field RevivalNum int32
+---@field InitialSeekerNum int32
+---@field MaxRoundCanJoin int32
+---@field RoundStopJoinTime int32
+---@field AdvanceTime int32
+---@field CrazyStartTime int32
+---@field SpeedUpBuffTime int32
+---@field SkillBuffTime int32
+---@field HideAndSeek_GameRoundEnd ULuaMulticastDelegateHideAndSeek_GameRoundEnd
+---@field AIHiderController UClass
+---@field AISeekerController UClass

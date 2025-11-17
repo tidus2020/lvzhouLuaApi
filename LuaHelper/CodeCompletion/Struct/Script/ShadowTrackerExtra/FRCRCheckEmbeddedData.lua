@@ -1,0 +1,10 @@
+---@class FRCRCheckEmbeddedData
+---@field RCRBoxIndex int32
+---@field RCRBoxName FString
+---@field RCRBoxLoc FVector
+---@field InnerStartLoc FVector
+---@field OuterStartLoc FVector
+---@field EndLoc FVector
+---@field EmbeddedWallThickness float
+---@field EmbeddedDistance float
+---@field CheckType ERCRCheckGapType

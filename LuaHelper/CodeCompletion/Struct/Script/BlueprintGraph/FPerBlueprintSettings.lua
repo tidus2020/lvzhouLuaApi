@@ -1,0 +1,4 @@
+---@class FPerBlueprintSettings
+---@field Breakpoints ULuaArrayHelper
+---@field WatchedPins ULuaArrayHelper
+---@field DataPoints ULuaArrayHelper

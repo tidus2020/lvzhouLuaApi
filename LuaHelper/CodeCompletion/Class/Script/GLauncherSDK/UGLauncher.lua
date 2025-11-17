@@ -1,0 +1,13 @@
+---@class UGLauncher:UObject
+---@field GetEncodeUrl fun(Url:FString):FString
+---@field GLauncherFree fun()
+---@field GLauncherSetGameHwnd fun():bool
+---@field GLauncherPufferInfo fun():FString
+---@field GLauncherUpdateInfo fun():FString
+---@field GLauncherMapleInfo fun():FString
+---@field GLauncherTriggerPufferUpdate fun():bool
+---@field GLauncherCheckUpdate fun():bool
+---@field GLauncherGetInstallChannelInfo fun():FString
+---@field GLauncherGetLoginInfo fun():FGLauncherLoginInfo
+---@field GLauncherGetLoginInfoJsonStr fun():FString
+---@field GLauncherInitialize fun():bool

@@ -1,0 +1,9 @@
+---@class FUAEResList
+---@field ResIndex int32
+---@field ResPathName FString
+---@field ServerNeedLoad bool
+---@field ClientNeedLoad bool
+---@field iEditorLoadType bool
+---@field BuildClientNeed bool
+---@field BuildServerNeed bool
+---@field IsResident bool

@@ -1,0 +1,4 @@
+---@class FSocketAnimCurveSyncData
+---@field CurrentTime float
+---@field CurrentLocation FVector
+---@field CurrentRotation FQuat

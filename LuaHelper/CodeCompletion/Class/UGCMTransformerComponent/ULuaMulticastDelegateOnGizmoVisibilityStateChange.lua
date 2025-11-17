@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGizmoVisibilityStateChange
+---@field Add:fun(Callback:fun(bVisibility:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bVisibility:bool),DelegateWrapper:UObject)

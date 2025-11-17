@@ -1,0 +1,3 @@
+---@class FWeaponAttachItemUnit
+---@field defineID FItemDefineID
+---@field socket EWeaponAttachmentSocketType

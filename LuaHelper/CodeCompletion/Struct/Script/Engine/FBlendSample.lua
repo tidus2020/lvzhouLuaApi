@@ -1,0 +1,5 @@
+---@class FBlendSample
+---@field Animation UAnimSequence
+---@field SampleValue FVector
+---@field RateScale float
+---@field bIsValid bool

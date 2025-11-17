@@ -1,0 +1,9 @@
+---@class EAIStatProgressType
+---@field NONE int32
+---@field CURE int32
+---@field RESCUE int32
+---@field ENERGY int32
+---@field RESCUING int32
+---@field PLANT int32
+---@field DEFUSE int32
+---@field ESCAPE_OPENING_SUPPLYBOX int32

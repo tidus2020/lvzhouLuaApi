@@ -1,0 +1,3 @@
+---@class FVehicleAvatarMaterialName
+---@field SlotName FName
+---@field ParamName FName

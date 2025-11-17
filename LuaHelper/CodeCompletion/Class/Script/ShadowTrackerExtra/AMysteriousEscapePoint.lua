@@ -1,0 +1,31 @@
+---@class AMysteriousEscapePoint:AActor
+---@field EscapePlayer fun(InContextObj:UObject)
+---@field PayEscapeCash fun(InContextObj:UObject)
+---@field NotifyOutofEvacuateTime:fun(InTargetCamp:int32)
+---@field NotifyEvacuateTime:fun(InTargetCamp:int32)
+---@field NotifyEvacuateSuccess:fun(InTargetController:ASTExtraPlayerController)
+---@field NotifyPayCashSuccess:fun(InTargetController:ASTExtraPlayerController)
+---@field NotifyNotEnoughCash:fun(InTargetController:ASTExtraPlayerController)
+---@field GetEscapedPlayerNum:fun():int32
+---@field IsCampCanEvacuate:fun(InCampID:int32):bool
+---@field IsCampCanPay:fun(InCampID:int32):bool
+---@field EscapePointID int32
+---@field EscapePointState EMysteriousEscapePointState
+---@field PayCashCampList ULuaArrayHelper
+---@field EvacuatePlayerList ULuaArrayHelper
+---@field EvacuateTimeLimit float
+---@field EvacuatePlayerCountLimit int32
+---@field PayCashID int32
+---@field PayCashCount int32
+---@field bAllowRepeatPay bool
+---@field bLocalPlayerEvacuateActionTriggered bool
+---@field CheckPayCashCampListTimerHandle FTimerHandle
+---@field CheckPayCashCampListInterval float
+---@field ClientTriggerEscapePointController AActor
+---@field PayCashMsgID int32
+---@field TeammatePayCashMsgID int32
+---@field EvacuateTimeRemindTime int32
+---@field EvacuateTimeRemindMsgID int32
+---@field OutofEvacuateTimeMsgID int32
+---@field TeammateEvacuateMsgID int32
+---@field NotEnoughCashMsgID int32

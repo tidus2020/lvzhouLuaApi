@@ -1,0 +1,3 @@
+---@class FCarRacingFinInfos
+---@field bisOver bool
+---@field Data ULuaArrayHelper

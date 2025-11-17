@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChangeAmmoDelegate
+---@field Add:fun(Callback:fun(AmmoDefineID:FItemDefineID),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AmmoDefineID:FItemDefineID),DelegateWrapper:UObject)

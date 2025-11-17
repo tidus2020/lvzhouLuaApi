@@ -1,0 +1,7 @@
+---@class EBUIProperty
+---@field UIP_None int32
+---@field UIP_DestroyOnHide int32
+---@field UIP_AsyncCreation int32
+---@field UIP_GCOnDestroy int32
+---@field UIP_LuaFullGCOnDestroy int32
+---@field UIP_Default int32

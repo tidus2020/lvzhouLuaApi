@@ -1,0 +1,5 @@
+---@class UTaskCondition_Base:UUniversalTaskConditionNode
+---@field GetPlayerControllerByKey:fun(PlayerKeySelector:FTaskBlackboardKeySelector):ASTExtraPlayerController
+---@field GetPlayerStateByKey:fun(PlayerKeySelector:FTaskBlackboardKeySelector):ASTExtraPlayerState
+---@field GetOwnerPlayerController:fun():ASTExtraPlayerController
+---@field GetPlayerControllerFromEvent:fun(PlayerParamKeySelector:FTriggerEventParamKeySelector):ASTExtraPlayerController

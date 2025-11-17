@@ -1,0 +1,6 @@
+---@class UHardreferenceUObject:UActorComponent
+---@field SkipForDS bool
+---@field SkipForClient bool
+---@field UObjectRefArray ULuaArrayHelper
+---@field UClassRefArray ULuaArrayHelper
+---@field UserWidgetRefArray ULuaArrayHelper

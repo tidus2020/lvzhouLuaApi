@@ -1,0 +1,19 @@
+---@class FDamageNumberConfig
+---@field UpScaleFactor float
+---@field ScaleRandom int32
+---@field ScaleRandOffset float
+---@field HeadDrawColor FLinearColor
+---@field HeadDrawOutlineColor FLinearColor
+---@field HeadOutlineSize int32
+---@field HeadSizeScale float
+---@field BodyDrawColor FLinearColor
+---@field BodyDrawOutlineColor FLinearColor
+---@field BodyOutlineSize int32
+---@field BodySizeScale float
+---@field DefalutOringialPosition FVector2D
+---@field OringialPositionEnemy FVector2D
+---@field OringialPosRandom int32
+---@field OriginalPosRandom FVector2D
+---@field SpeedCurve UCurveVector
+---@field TimeLife float
+---@field DamageFormatText FText

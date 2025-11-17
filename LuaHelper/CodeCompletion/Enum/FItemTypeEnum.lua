@@ -1,0 +1,8 @@
+---@class FItemTypeEnum
+---@field Weapon int32
+---@field Accessories int32
+---@field Bullet int32
+---@field Cloth int32
+---@field DefenceandBack int32
+---@field MedicineAndGrenade int32
+---@field Pendant int32

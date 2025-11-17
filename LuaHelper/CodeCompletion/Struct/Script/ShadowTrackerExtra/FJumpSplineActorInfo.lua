@@ -1,0 +1,12 @@
+---@class FJumpSplineActorInfo
+---@field JumpActor AActor
+---@field UsedSpline USplineComponent
+---@field MoveSpeedCurve UCurveFloat
+---@field MoveSpeedZCurve UCurveFloat
+---@field CurMoveTime float
+---@field CurMoveDis float
+---@field SkillUID int32
+---@field TargetKey FString
+---@field bLaunched bool
+---@field TimeToLost float
+---@field token int32

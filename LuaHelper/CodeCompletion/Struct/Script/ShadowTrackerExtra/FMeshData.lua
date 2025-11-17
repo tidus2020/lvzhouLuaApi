@@ -1,0 +1,15 @@
+---@class FMeshData
+---@field stMesh UStaticMesh
+---@field skMesh USkeletalMesh
+---@field matIns UMaterialInstance
+---@field additionalMats ULuaArrayHelper
+---@field meshType EMeshType
+---@field hiddenBy ULuaArrayHelper
+---@field doHiddenSlots ULuaArrayHelper
+---@field replacedSlots ULuaArrayHelper
+---@field MultireplacedSlots ULuaArrayHelper
+---@field materialReplacedBy FReplacedSlotInfo
+---@field hideBoneSlots ULuaArrayHelper
+---@field definedID FItemDefineID
+---@field subSlot EAvatarSubSlot
+---@field functionValid bool

@@ -1,0 +1,4 @@
+---@class FSpawnItemLocAndRotInfo
+---@field Loc FVector
+---@field Rot FRotator
+---@field Weight int32

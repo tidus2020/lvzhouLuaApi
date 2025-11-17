@@ -1,0 +1,3 @@
+---@class FRMAFoliageToolsFoliageBuffer
+---@field _Transform ULuaArrayHelper
+---@field _Mesh ULuaArrayHelper

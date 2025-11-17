@@ -1,0 +1,2 @@
+---@class UOBTransformAnimInstance:UAnimInstance
+---@field OwnerCharacter AOBTransformCharacter

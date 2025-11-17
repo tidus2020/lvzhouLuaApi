@@ -1,0 +1,4 @@
+---@class EInfectionCampType
+---@field InvalidCamp int32
+---@field HumanCamp int32
+---@field InfectedCamp int32

@@ -1,0 +1,1 @@
+---@class UTriggerAction_TerminateShrinkCircle:UTriggerAction

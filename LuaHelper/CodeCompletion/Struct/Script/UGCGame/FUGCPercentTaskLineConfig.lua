@@ -1,0 +1,3 @@
+---@class FUGCPercentTaskLineConfig
+---@field PercentTaskID int32
+---@field Priority int32

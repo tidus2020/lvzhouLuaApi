@@ -1,0 +1,1 @@
+---@class UScreenAppearanceProvider_Weather_Plane:UScreenAppearanceProvider_Plane

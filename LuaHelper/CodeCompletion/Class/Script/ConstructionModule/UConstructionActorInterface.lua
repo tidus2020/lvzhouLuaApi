@@ -1,0 +1,13 @@
+---@class UConstructionActorInterface:UInterface
+---@field GetCurrentWallPapers:fun():ULuaMapHelper
+---@field OnMaterialSet:fun(SectionID:int32,WallPaperID:int32)
+---@field OnMaterialPreview:fun(SectionID:int32,WallPaperID:int32)
+---@field OnHighLight:fun(bHighlight:bool,BaseColor:FLinearColor)
+---@field OnPinned:fun(bUnpinned:bool)
+---@field OnFocusChanged:fun(bIsLostFocus:bool)
+---@field SetEave:fun(bHasEave:bool)
+---@field SetMirror:fun(bMirror:bool)
+---@field GetWallpaperMesh:fun():UStaticMeshComponent
+---@field GetMesh:fun():UStaticMeshComponent
+---@field SetActorData:fun(InBuildingID:FConstructActorData)
+---@field GetActorData:fun():FConstructActorData

@@ -1,0 +1,3 @@
+---@class ULobbyBaseAnimInstance:UAnimInstance
+---@field LobbyAlphaValue float
+---@field LobbyAlphaStateMap FAlphaStateConfig

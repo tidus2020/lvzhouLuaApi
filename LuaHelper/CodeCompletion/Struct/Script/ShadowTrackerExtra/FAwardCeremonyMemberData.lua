@@ -1,0 +1,5 @@
+---@class FAwardCeremonyMemberData
+---@field UID int32
+---@field Name FString
+---@field Gender int32
+---@field PlayerWearList ULuaArrayHelper

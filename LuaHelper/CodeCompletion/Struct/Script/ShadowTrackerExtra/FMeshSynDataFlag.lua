@@ -1,0 +1,5 @@
+---@class FMeshSynDataFlag
+---@field defineID FItemDefineID
+---@field operationType ESyncOperation
+---@field SyncID int32
+---@field SynAdditionalData FSyncAdditionDataArray

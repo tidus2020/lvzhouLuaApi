@@ -1,0 +1,2 @@
+---@class UWST_EditableTextStyle:UWigetSkinType
+---@field Value FEditableTextStyle

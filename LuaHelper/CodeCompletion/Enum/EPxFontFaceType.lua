@@ -1,0 +1,12 @@
+---@class EPxFontFaceType
+---@field FaceType100 int32
+---@field FaceType200 int32
+---@field FaceType300 int32
+---@field FaceType350 int32
+---@field FaceType400 int32
+---@field FaceType500 int32
+---@field FaceType600 int32
+---@field FaceType700 int32
+---@field FaceType800 int32
+---@field FaceType900 int32
+---@field FaceType950 int32

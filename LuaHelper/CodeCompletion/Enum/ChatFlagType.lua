@@ -1,0 +1,9 @@
+---@class ChatFlagType
+---@field FlagNone int32
+---@field DanagerForward int32
+---@field SaveMe int32
+---@field Congregation int32
+---@field SuppliesHere int32
+---@field GetOnCar int32
+---@field NeedSupplies int32
+---@field Dice int32

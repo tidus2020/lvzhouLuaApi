@@ -1,0 +1,7 @@
+---@class UImgMediaSettings:UObject
+---@field DefaultFps float
+---@field CacheBehindPercentage float
+---@field CacheSizeGB float
+---@field ExrDecoderThreads uint32
+---@field DefaultProxy FString
+---@field UseDefaultProxy bool

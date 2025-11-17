@@ -1,0 +1,3 @@
+---@class EAttracttedTargetType
+---@field ActorTarget int32
+---@field LocationTarget int32

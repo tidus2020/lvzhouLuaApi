@@ -1,0 +1,4 @@
+---@class EHearSoundCharacterType
+---@field CharacterType_Zombie int32
+---@field CharacterType_Animal int32
+---@field CharacterType_AIPlayer int32

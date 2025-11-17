@@ -1,0 +1,6 @@
+---@class FUGCCommodityExecuteCommand
+---@field Command FString
+---@field CommodityID uint64
+---@field Count uint64
+---@field SellingPriceAfterDiscount int32
+---@field bPlayerPrivilegeNeedChecked bool

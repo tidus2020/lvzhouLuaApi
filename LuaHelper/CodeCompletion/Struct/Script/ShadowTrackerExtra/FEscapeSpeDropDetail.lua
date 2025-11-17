@@ -1,0 +1,3 @@
+---@class FEscapeSpeDropDetail
+---@field MonsterID int32
+---@field Num int32

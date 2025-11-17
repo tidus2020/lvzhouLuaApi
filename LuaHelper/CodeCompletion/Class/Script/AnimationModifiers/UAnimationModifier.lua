@@ -1,0 +1,6 @@
+---@class UAnimationModifier:UObject
+---@field OnRevert:fun(AnimationSequence:UAnimSequence)
+---@field OnApply:fun(AnimationSequence:UAnimSequence)
+---@field RevisionGuid FGuid
+---@field AppliedGuid FGuid
+---@field StoredNativeRevision int32

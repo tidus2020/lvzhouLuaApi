@@ -1,0 +1,4 @@
+---@class EAddPlayerToSceneResult
+---@field Result_Success int32
+---@field Result_Full int32
+---@field Result_Error int32

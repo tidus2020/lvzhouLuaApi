@@ -1,0 +1,5 @@
+---@class FVehicleBehaviorCfg
+---@field FlameAnim FMontageWithParticleAudio
+---@field DriftAnim FMontageWithParticleAudio
+---@field ControlAnim FMontageWithParticleAudio
+---@field MultiParticleAudiosShow ULuaMapHelper

@@ -1,0 +1,6 @@
+---@class FAvatarBodyTypeAdaptInfo
+---@field ScaleBoneName FName
+---@field ExtraScaleBoneNameList ULuaArrayHelper
+---@field Scale3D FVector
+---@field bIsOverrideScale bool
+---@field bForceDisableFollowMasterBoneVisibility bool

@@ -1,0 +1,3 @@
+---@class UOccupationHandleBase:UBattleItemHandleBase
+---@field LocalSpawnWrapperOnGround:fun(InWrapperClass:UClass,InOwningCharacter:ASTExtraBaseCharacter):APickUpWrapperActor
+---@field BackpackComp UBackpackComponent

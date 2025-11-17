@@ -1,0 +1,3 @@
+---@class ERTEMViewTargetMoveType
+---@field MoveType_Normal int32
+---@field MoveType_LoclRotator int32

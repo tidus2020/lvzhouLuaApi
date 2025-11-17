@@ -1,0 +1,7 @@
+---@class EHDRCaptureGamut
+---@field HCGM_Rec709 int32
+---@field HCGM_P3DCI int32
+---@field HCGM_Rec2020 int32
+---@field HCGM_ACES int32
+---@field HCGM_ACEScg int32
+---@field HCGM_MAX int32

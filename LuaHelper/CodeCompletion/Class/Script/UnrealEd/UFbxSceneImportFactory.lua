@@ -1,0 +1,9 @@
+---@class UFbxSceneImportFactory:USceneImportFactory
+---@field SceneImportOptions UFbxSceneImportOptions
+---@field SceneImportOptionsStaticMesh UFbxSceneImportOptionsStaticMesh
+---@field SceneImportOptionsSkeletalMesh UFbxSceneImportOptionsSkeletalMesh
+---@field StaticMeshImportData UFbxStaticMeshImportData
+---@field SkeletalMeshImportData UFbxSkeletalMeshImportData
+---@field AnimSequenceImportData UFbxAnimSequenceImportData
+---@field TextureImportData UFbxTextureImportData
+---@field ReimportData UFbxSceneImportData

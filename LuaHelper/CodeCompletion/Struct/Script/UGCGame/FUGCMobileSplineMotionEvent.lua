@@ -1,0 +1,2 @@
+---@class FUGCMobileSplineMotionEvent
+---@field SplineIndex int32

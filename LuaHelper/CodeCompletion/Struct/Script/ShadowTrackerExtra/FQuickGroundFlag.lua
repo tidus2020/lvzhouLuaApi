@@ -1,0 +1,6 @@
+---@class FQuickGroundFlag
+---@field index int32
+---@field flagID int32
+---@field hitPosition FVector
+---@field itemID int32
+---@field isValidPosition bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHoveredWidgetChanged
+---@field Add:fun(Callback:fun(WidgetComponent:UWidgetComponent,PreviousWidgetComponent:UWidgetComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WidgetComponent:UWidgetComponent,PreviousWidgetComponent:UWidgetComponent),DelegateWrapper:UObject)

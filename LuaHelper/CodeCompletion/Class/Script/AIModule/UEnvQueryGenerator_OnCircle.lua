@@ -1,0 +1,13 @@
+---@class UEnvQueryGenerator_OnCircle:UEnvQueryGenerator_ProjectedPoints
+---@field CircleRadius FAIDataProviderFloatValue
+---@field SpaceBetween FAIDataProviderFloatValue
+---@field NumberOfPoints FAIDataProviderIntValue
+---@field PointOnCircleSpacingMethod EPointOnCircleSpacingMethod
+---@field ArcDirection FEnvDirection
+---@field ArcAngle FAIDataProviderFloatValue
+---@field AngleRadians float
+---@field CircleCenter UClass
+---@field bIgnoreAnyContextActorsWhenGeneratingCircle bool
+---@field CircleCenterZOffset FAIDataProviderFloatValue
+---@field TraceData FEnvTraceData
+---@field bDefineArc uint8

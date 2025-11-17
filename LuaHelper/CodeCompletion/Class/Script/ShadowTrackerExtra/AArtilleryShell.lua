@@ -1,0 +1,10 @@
+---@class AArtilleryShell:AActor
+---@field DestroyShell:fun()
+---@field ServerFly:fun()
+---@field HandleExplosion:fun(HitResult:FHitResult)
+---@field PMComp UBulletMovementComponent
+---@field Velocity FVector
+---@field ExplosionParticle UParticleSystem
+---@field ExplosionSound UAkAudioEvent
+---@field FlySound UAkAudioEvent
+---@field FlySoundDelayTime float

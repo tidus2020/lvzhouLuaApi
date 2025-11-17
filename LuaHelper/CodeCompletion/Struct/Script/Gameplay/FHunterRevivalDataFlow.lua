@@ -1,0 +1,2 @@
+---@class FHunterRevivalDataFlow
+---@field HunterRevivalDatas ULuaArrayHelper

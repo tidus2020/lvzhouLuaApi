@@ -1,0 +1,4 @@
+---@class FSaStateReportConfig
+---@field ReportThres int32
+---@field ReportCoolDown float
+---@field ReportDuration float

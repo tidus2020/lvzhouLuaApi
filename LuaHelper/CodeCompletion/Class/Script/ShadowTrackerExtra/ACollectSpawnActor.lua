@@ -1,0 +1,16 @@
+---@class ACollectSpawnActor:AActor
+---@field SetTargetActor:fun(InActor:AActor)
+---@field GetTargetActor:fun():AActor
+---@field SetActorToFace:fun(InActor:AActor)
+---@field IsActorInRange:fun(InActor:AActor):bool
+---@field OnHandleActorSpawnEvent:fun(InSpawnActor:AActor)
+---@field OnHandleActorSpawn:fun(InSpawnActor:AActor)
+---@field UnHandleSpawnActor:fun()
+---@field HandleSpawnActor:fun()
+---@field QueryMobilityType int32
+---@field OffsetToFace float
+---@field TraceOffset float
+---@field TraceChannelList ULuaArrayHelper
+---@field DesiredClass UClass
+---@field ActorOriginPos FVector
+---@field BoxExtent FVector

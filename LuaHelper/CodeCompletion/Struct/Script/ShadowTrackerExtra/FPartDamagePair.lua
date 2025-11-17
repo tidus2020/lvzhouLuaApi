@@ -1,0 +1,15 @@
+---@class FPartDamagePair
+---@field isDestroy bool
+---@field partName EBodyPartName
+---@field brokenDamage float
+---@field accumDamage float
+---@field FXPath FSoftObjectPath
+---@field FXSocket FName
+---@field newPose ESTEPoseState
+---@field newAnimListTag FName
+---@field switchListAnimation UAnimMontage
+---@field switchListTime float
+---@field MaterialSlotName FName
+---@field attrModName FString
+---@field attrMods ULuaArrayHelper
+---@field bloodSetting FBloodSetting

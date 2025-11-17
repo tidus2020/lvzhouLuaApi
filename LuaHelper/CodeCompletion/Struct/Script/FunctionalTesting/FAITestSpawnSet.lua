@@ -1,0 +1,5 @@
+---@class FAITestSpawnSet
+---@field SpawnInfoContainer ULuaArrayHelper
+---@field Name FName
+---@field bEnabled uint8
+---@field FallbackSpawnLocation AActor

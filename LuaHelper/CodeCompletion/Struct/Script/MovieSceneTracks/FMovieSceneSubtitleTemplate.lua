@@ -1,0 +1,2 @@
+---@class FMovieSceneSubtitleTemplate
+---@field Params FMovieSceneSubtitleParams

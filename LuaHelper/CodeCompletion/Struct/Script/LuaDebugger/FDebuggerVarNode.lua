@@ -1,0 +1,6 @@
+---@class FDebuggerVarNode
+---@field Name FText
+---@field Type FText
+---@field Value FText
+---@field NameWeakIndex int32
+---@field ValueWeakIndex int32

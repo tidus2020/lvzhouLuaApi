@@ -1,0 +1,3 @@
+---@class FEditorConfigBlend_CoreData_Table
+---@field TablePath FSoftObjectPath
+---@field TableID int32

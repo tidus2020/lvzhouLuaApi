@@ -1,0 +1,1 @@
+---@class ULightspeedPolyLODRecipeFactory:UFactory

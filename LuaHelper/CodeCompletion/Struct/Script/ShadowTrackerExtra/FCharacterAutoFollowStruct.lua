@@ -1,0 +1,3 @@
+---@class FCharacterAutoFollowStruct
+---@field IsFollowing bool
+---@field Target ASTExtraBaseCharacter

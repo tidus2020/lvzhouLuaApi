@@ -1,0 +1,3 @@
+---@class EAIWayPointEventType
+---@field ExecuteInLua int32
+---@field ExecuteInBTTask int32

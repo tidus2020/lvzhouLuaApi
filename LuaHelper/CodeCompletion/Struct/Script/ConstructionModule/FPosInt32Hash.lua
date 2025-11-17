@@ -1,0 +1,4 @@
+---@class FPosInt32Hash
+---@field x int32
+---@field y int32
+---@field z int32

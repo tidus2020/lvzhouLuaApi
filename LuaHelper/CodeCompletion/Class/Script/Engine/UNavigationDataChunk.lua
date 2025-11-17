@@ -1,0 +1,2 @@
+---@class UNavigationDataChunk:UObject
+---@field NavigationDataName FName

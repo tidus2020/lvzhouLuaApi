@@ -1,0 +1,5 @@
+---@class EPEPassiveSkillDisplayType
+---@field PEPassiveSkillDisplayType_Hidden int32 @ 被动技能在状态栏显示类型
+---@field PEPassiveSkillDisplayType_AlwaysShow int32 @ 被动技能在状态栏显示类型
+---@field PEPassiveSkillDisplayType_ShowWhenActive int32 @ 被动技能在状态栏显示类型
+---@field PEPassiveSkillDisplayType_ShowOnTrigger int32 @ 被动技能在状态栏显示类型

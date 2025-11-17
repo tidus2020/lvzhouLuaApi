@@ -1,0 +1,7 @@
+---@class EAvatarVehicleState
+---@field NoneState int32
+---@field DefaultState int32
+---@field EngineOn int32
+---@field Running int32
+---@field Boosting int32
+---@field Brake int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWallPaperStateChange
+---@field Add:fun(Callback:fun(IsCanSave:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsCanSave:bool),DelegateWrapper:UObject)

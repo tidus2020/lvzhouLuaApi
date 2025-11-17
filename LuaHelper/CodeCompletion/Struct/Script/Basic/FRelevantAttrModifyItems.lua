@@ -1,0 +1,2 @@
+---@class FRelevantAttrModifyItems
+---@field AllAttrModifyItems ULuaArrayHelper

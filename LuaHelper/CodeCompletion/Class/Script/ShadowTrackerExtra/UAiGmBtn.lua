@@ -1,0 +1,3 @@
+---@class UAiGmBtn:UUserWidget
+---@field OnSelect:fun()
+---@field MyText UTextBlock

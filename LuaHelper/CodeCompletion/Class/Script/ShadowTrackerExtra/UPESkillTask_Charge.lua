@@ -1,0 +1,5 @@
+---@class UPESkillTask_Charge:UPESkillTaskBase
+---@field MinChargeTime float
+---@field FullChargeTime float
+---@field MaxChargeTime float
+---@field bAutoNextStepWhenChargeMax bool

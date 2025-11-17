@@ -1,0 +1,2 @@
+---@class FHomelandItemListInfo
+---@field ItemInfos ULuaMapHelper

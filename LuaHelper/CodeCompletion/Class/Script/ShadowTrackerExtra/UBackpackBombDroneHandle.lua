@@ -1,0 +1,3 @@
+---@class UBackpackBombDroneHandle:UBackpackUAVHandle
+---@field HandleEnable:fun(bEnable:bool):bool
+---@field BombCount int32

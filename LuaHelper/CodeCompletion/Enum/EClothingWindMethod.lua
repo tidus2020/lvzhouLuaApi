@@ -1,0 +1,3 @@
+---@class EClothingWindMethod
+---@field Legacy int32
+---@field Accurate int32

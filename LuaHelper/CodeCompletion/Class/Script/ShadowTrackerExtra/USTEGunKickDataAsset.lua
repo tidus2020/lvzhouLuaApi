@@ -1,0 +1,11 @@
+---@class USTEGunKickDataAsset:UDataAsset
+---@field bEnabled bool
+---@field bRotateByCameraInADS bool
+---@field MinStopTime float
+---@field SingleShotCurveValidStart int32
+---@field EaseOutPower float
+---@field RandMinLeft FGunKickRandItem
+---@field RandMinRight FGunKickRandItem
+---@field RandMaxLeft FGunKickRandItem
+---@field RandMaxRight FGunKickRandItem
+---@field GunKickItemList ULuaArrayHelper

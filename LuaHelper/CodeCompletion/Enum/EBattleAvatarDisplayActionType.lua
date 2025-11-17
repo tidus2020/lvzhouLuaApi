@@ -1,0 +1,13 @@
+---@class EBattleAvatarDisplayActionType
+---@field None int32
+---@field SwitchViewToDisplayAvatar int32
+---@field PlayAudio int32
+---@field SwitchViewToBattlePawn int32
+---@field CameraFade int32
+---@field SwitchUI_BattleToStartDisplay int32
+---@field SwitchUI_StartDisplayToBattle int32
+---@field SwitchUI_BattleToEndDisplay int32
+---@field SwitchUI_EndDisplayToResult int32
+---@field PlayCameraAnim int32
+---@field CastMsgToUI int32
+---@field TerminateDisplay int32

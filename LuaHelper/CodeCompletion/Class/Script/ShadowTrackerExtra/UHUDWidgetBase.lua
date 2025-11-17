@@ -1,0 +1,32 @@
+---@class UHUDWidgetBase:UObject
+---@field DrawMaterial:fun(Material:UMaterialInterface,X:float,Y:float,Width:float,Height:float,MaterialU:float,MaterialV:float,MaterialUWidth:float,MaterialVHeight:float,DrawOpacity:float,DrawColor:FLinearColor,RenderOffset:FVector2D,Rotation:float,RotPivot:FVector2D)
+---@field DrawTexture:fun(Texture:UTexture,X:float,Y:float,Width:float,Height:float,MaterialU:float,MaterialV:float,MaterialUL:float,MaterialVL:float,DrawOpacity:float,DrawColor:FLinearColor,RenderOffset:FVector2D,Rotation:float,RotPivot:FVector2D,bApplyHUDRenderPos:bool,bSkipPCScale:bool)
+---@field DrawText:fun(Text:FText,X:float,Y:float,Font:UFont,bDrawShadow:bool,ShadowDirection:FVector2D,ShadowColor:FLinearColor,bDrawOutline:bool,OutlineColor:FLinearColor,TextScale:float,DrawOpacity:float,DrawColor:FLinearColor,TextHorzAlignment:ETextHorzPos,TextVertAlignment:ETextVertPos,RenderInfo:FFontRenderInfo):FVector2D
+---@field ApplyHUDColor:fun(DrawColor:FLinearColor):FLinearColor
+---@field Draw:fun(DeltaTime:float)
+---@field ShouldDraw:fun(bShowScores:bool):bool
+---@field SetHidden:fun(bIsHidden:bool)
+---@field bCallBlueprintDrawFunction bool
+---@field DesignedResolution float
+---@field Position FVector2D
+---@field Size FVector2D
+---@field Origin FVector2D
+---@field ScreenPosition FVector2D
+---@field bScaleByDesignedResolution uint8
+---@field bMaintainAspectRatio uint8
+---@field Opacity float
+---@field bIgnoreHUDBaseColor uint8
+---@field PCScale float
+---@field HUDOwner ASurviveHUD
+---@field ExtraPlayerOwner ASTExtraPlayerController
+---@field CharacterOwner APawn
+---@field bHidden uint8
+---@field LastRenderTime float
+---@field RenderPosition FVector2D
+---@field RenderSize FVector2D
+---@field RenderScale float
+---@field CanvasCenter FVector2D
+---@field Canvas UCanvas
+---@field AspectScale float
+---@field CanvasClip FVector2D
+---@field RenderObjectList ULuaArrayHelper

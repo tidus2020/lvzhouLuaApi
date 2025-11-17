@@ -1,0 +1,4 @@
+---@class EVehicleAccelerateSkillState
+---@field CanUse int32
+---@field Accelerateing int32
+---@field CD int32

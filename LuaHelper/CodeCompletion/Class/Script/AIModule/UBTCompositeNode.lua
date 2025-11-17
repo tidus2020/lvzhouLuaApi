@@ -1,0 +1,3 @@
+---@class UBTCompositeNode:UBTNode
+---@field Children ULuaArrayHelper
+---@field Services ULuaArrayHelper

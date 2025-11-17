@@ -1,0 +1,3 @@
+---@class FTimedActor_DeviceQualityActorSelectorForLobby
+---@field RoleAndQualityLobbySelector FRoleAndQualityLobbySelector
+---@field ActorTemplate UClass

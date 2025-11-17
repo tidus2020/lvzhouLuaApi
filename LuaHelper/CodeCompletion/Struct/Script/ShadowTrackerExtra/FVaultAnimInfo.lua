@@ -1,0 +1,2 @@
+---@class FVaultAnimInfo
+---@field AnimSoftPtr UAnimMontage

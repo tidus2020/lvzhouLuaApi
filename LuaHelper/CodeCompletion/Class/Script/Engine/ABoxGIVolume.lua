@@ -1,0 +1,2 @@
+---@class ABoxGIVolume:AActor
+---@field VolumeComponent UGIBoxVolumeComponent

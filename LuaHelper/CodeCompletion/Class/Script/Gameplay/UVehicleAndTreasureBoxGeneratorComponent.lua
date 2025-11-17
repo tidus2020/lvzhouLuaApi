@@ -1,0 +1,41 @@
+---@class UVehicleAndTreasureBoxGeneratorComponent:UBaseGeneratorComponent
+---@field SetCatetoryRate:fun(Rates:ULuaMapHelper)
+---@field GetVehicleSubTypeParamValueByName:fun(Name:FString):int32
+---@field GetVehicleTypeParamValueByName:fun(Name:FString):int32
+---@field CheckTileLevelsVisible:fun()
+---@field InitVehicleGenerator:fun(InItemTableName:FString,InVehicleTypeParam:ULuaMapHelper,InVehicleSubTypeParam:ULuaMapHelper):FString:ULuaMapHelper:ULuaMapHelper
+---@field WriteVehicleSpotStatisticsDatas:fun()
+---@field WriteVehicleClassStatisticsDatas:fun()
+---@field WriteAllVehicleStatisticsDatasToLog:fun()
+---@field WriteAllVehicleStatisticsDatas:fun()
+---@field GenerateSpotOnTick:fun(DeltaTime:float)
+---@field AddVehicleClassCount:fun(Path:FString,IsValid:bool,Count:int32)
+---@field AddVehicleSpotCount:fun(SpotType:ESpotType,Path:FString,LocationX:float,LocationY:float,LocationZ:float)
+---@field DeleteGroups:fun()
+---@field GetRandomCategory:fun(SpotWeights:ULuaArrayHelper):FString
+---@field RandomTreasureBoxSingleSpots:fun(AllSpots:ULuaArrayHelper,Property:FTreasureBoxSpotProperty):ULuaArrayHelper:FTreasureBoxSpotProperty
+---@field RandomTreasureBoxSpotsByType:fun(Property:FTreasureBoxSpotProperty,Spots:FVehicleSpotComponentArray):FTreasureBoxSpotProperty:FVehicleSpotComponentArray
+---@field RandomSingleSpots:fun(AllSpots:ULuaArrayHelper,Property:FVehicleSpotProperty):ULuaArrayHelper:FVehicleSpotProperty
+---@field RandomSpotsByType:fun(Property:FVehicleSpotProperty,Spots:FVehicleSpotComponentArray):FVehicleSpotProperty:FVehicleSpotComponentArray
+---@field GetRandomVehicleClass:fun(Category:FString):FVehicleGenerateSpawnData
+---@field GetTreasureBoxSpotRandomInfo:fun(SpotProperty:FTreasureBoxSpotProperty):FVehicleGenerateRandomInfo,FTreasureBoxSpotProperty
+---@field GetVehicleSpotRandomInfo:fun(SpotProperty:FVehicleSpotProperty):FVehicleGenerateRandomInfo,FVehicleSpotProperty
+---@field GetVehicleSpotRandomInfoBySpotType:fun(SpotType:ESpotType):FVehicleGenerateRandomInfo
+---@field RegisterVehicleGenerateSpawnData:fun(Data:FVehicleGenerateSpawnData)
+---@field LoadVehicleGenerateTable:fun()
+---@field RandomGroups:fun()
+---@field RegisterGroupSpotComponent:fun(GroupSpotComponent:UGroupSpotSceneComponent)
+---@field VehicleSpotSceneComponentList ULuaArrayHelper
+---@field VehicleSpotPropertys ULuaArrayHelper
+---@field TreasureBoxSpotPropertys ULuaArrayHelper
+---@field bStatisticsValid bool
+---@field bIsRandom bool
+---@field AllVehicleSpots ULuaMapHelper
+---@field AllTreasureBoxSpots ULuaMapHelper
+---@field VehicleGenerateSpawnDatas ULuaMapHelper
+---@field VehicleStatisticsData FVehicleGenerateStatisticsData
+---@field RegionType ERegionType
+---@field VehicleDataTable UUAEDataTable
+---@field VehicleTypeParam ULuaMapHelper
+---@field VehicleSubTypeParam ULuaMapHelper
+---@field CategoryRates ULuaMapHelper

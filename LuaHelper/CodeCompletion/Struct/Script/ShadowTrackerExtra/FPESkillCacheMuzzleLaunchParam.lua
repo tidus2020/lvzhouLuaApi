@@ -1,0 +1,3 @@
+---@class FPESkillCacheMuzzleLaunchParam
+---@field MuzzlePos FVector
+---@field TargetAimPos FVector

@@ -1,0 +1,4 @@
+---@class USingleFastReadFileConfig:UObject
+---@field PlayID int32
+---@field ZoneType EZoneType
+---@field SaveName FString

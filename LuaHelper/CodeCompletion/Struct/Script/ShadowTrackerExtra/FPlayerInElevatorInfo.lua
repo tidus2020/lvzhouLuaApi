@@ -1,0 +1,4 @@
+---@class FPlayerInElevatorInfo
+---@field MinZ float
+---@field MaxZ float
+---@field ElevatorBox FVector

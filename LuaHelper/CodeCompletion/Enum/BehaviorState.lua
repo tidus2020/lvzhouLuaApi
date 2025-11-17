@@ -1,0 +1,5 @@
+---@class BehaviorState
+---@field Wild int32
+---@field NoWildWalking int32
+---@field NoWildTurning int32
+---@field NoWildJumping int32

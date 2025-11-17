@@ -1,0 +1,2 @@
+---@class UMovieSceneEventTimelinessSection:UMovieSceneNewEventSectionBase
+---@field Events ULuaArrayHelper

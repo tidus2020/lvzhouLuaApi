@@ -1,0 +1,8 @@
+---@class ETriangleSortOption
+---@field TRISORT_None int32
+---@field TRISORT_CenterRadialDistance int32
+---@field TRISORT_Random int32
+---@field TRISORT_MergeContiguous int32
+---@field TRISORT_Custom int32
+---@field TRISORT_CustomLeftRight int32
+---@field TRISORT_MAX int32

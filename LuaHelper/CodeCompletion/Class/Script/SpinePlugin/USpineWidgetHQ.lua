@@ -1,0 +1,4 @@
+---@class USpineWidgetHQ:USpineWidget
+---@field HighQualityAtlas USpineAtlasAsset
+---@field HighQualitySkeletonData USpineSkeletonDataAsset
+---@field DeviceLevelLimit int32

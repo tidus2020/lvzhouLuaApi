@@ -1,0 +1,2 @@
+---@class UK2Node_MultiGate:UK2Node_ExecutionSequence
+---@field DataNode UK2Node_TemporaryVariable

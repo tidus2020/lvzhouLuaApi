@@ -1,0 +1,16 @@
+---@class FSpatialSoundMaterial
+---@field MaterialName FString
+---@field MaterialIndex int32
+---@field LowFreqTransmission float
+---@field MidFreqTransmission float
+---@field HighFreqTransmission float
+---@field LowFreqReflection1 float
+---@field LowFreqReflection2 float
+---@field LowFreqReflection3 float
+---@field MidFreqReflection1 float
+---@field MidFreqReflection2 float
+---@field MidFreqReflection3 float
+---@field HighFreqReflection1 float
+---@field HighFreqReflection2 float
+---@field HighFreqReflection3 float
+---@field Scattering float

@@ -1,0 +1,7 @@
+---@class FInstancedMesh
+---@field StaticMesh UStaticMesh
+---@field ScaleMultiplier float
+---@field Probability float
+---@field Mobility EComponentMobility
+---@field bEnableCollision bool
+---@field Instancer UHierarchicalInstancedStaticMeshComponent

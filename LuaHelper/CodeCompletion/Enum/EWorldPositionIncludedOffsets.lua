@@ -1,0 +1,6 @@
+---@class EWorldPositionIncludedOffsets
+---@field WPT_Default int32
+---@field WPT_ExcludeAllShaderOffsets int32
+---@field WPT_CameraRelative int32
+---@field WPT_CameraRelativeNoOffsets int32
+---@field WPT_MAX int32

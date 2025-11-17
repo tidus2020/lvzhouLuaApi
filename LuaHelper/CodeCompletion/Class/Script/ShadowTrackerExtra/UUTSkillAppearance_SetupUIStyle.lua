@@ -1,0 +1,6 @@
+---@class UUTSkillAppearance_SetupUIStyle:UUTSkillAction
+---@field Reset_Internal:fun()
+---@field UndoAction_Internal:fun()
+---@field UIStyle UUserWidgetStyle
+---@field bPhaseFinishRemove bool
+---@field bUndoRemove bool

@@ -1,0 +1,3 @@
+---@class FHardwareCursorReference
+---@field CursorPath FName
+---@field HotSpot FVector2D

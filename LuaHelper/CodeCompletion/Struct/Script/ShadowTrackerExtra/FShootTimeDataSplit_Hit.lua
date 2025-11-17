@@ -1,0 +1,1 @@
+---@class FShootTimeDataSplit_Hit

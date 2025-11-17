@@ -1,0 +1,12 @@
+---@class AGameEntranceActor:AUAERegionActor
+---@field TrigEntranceFunction:fun(bBegin:bool):bool
+---@field SceneRoot USceneComponent
+---@field TriggerSphere USphereComponent
+---@field ParticleSystem UParticleSystemComponent
+---@field ReplaceMaterialTextureComponent UReplaceMaterialTextureComponent
+---@field Index int32
+---@field MainModeID int32
+---@field ModeID FString
+---@field ModeID_Num uint64
+---@field UniqueID FName
+---@field bInArea bool

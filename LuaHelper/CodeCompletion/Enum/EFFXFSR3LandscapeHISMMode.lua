@@ -1,0 +1,4 @@
+---@class EFFXFSR3LandscapeHISMMode
+---@field Off int32
+---@field AllStatic int32
+---@field StaticWPO int32

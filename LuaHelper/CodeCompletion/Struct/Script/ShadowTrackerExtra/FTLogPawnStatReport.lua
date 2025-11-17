@@ -1,0 +1,3 @@
+---@class FTLogPawnStatReport
+---@field BPName FString
+---@field Count int32

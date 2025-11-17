@@ -1,0 +1,2 @@
+---@class FValidTeleportLocationFinderWrapper
+---@field LocationFinder UValidTeleportLocationFinder

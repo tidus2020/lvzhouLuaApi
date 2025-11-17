@@ -1,0 +1,9 @@
+---@class FBattleItemPickupInfo
+---@field Source UObject
+---@field bSourceDropedByPlayer bool
+---@field bNotAutoEquipAndUse bool
+---@field Count int32
+---@field AdditionalData ULuaArrayHelper
+---@field bAutoEquip bool
+---@field AutoEquipTarget FBattleItemUseTarget
+---@field bTriggerEvent bool

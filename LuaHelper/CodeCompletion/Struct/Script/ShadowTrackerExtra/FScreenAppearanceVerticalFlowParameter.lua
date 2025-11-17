@@ -1,0 +1,6 @@
+---@class FScreenAppearanceVerticalFlowParameter
+---@field MainTex UTexture
+---@field Color FLinearColor
+---@field Direction EParticleDirection
+---@field Ratio float
+---@field Duration float

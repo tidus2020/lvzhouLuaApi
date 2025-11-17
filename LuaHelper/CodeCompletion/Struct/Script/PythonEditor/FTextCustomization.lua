@@ -1,0 +1,3 @@
+---@class FTextCustomization
+---@field Font FString
+---@field Color FLinearColor

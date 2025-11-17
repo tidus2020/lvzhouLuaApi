@@ -1,0 +1,2 @@
+---@class UDataAssetFactory:UFactory
+---@field DataAssetClass UClass

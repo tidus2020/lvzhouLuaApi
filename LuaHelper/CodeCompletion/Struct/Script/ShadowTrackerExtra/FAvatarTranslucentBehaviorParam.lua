@@ -1,0 +1,2 @@
+---@class FAvatarTranslucentBehaviorParam
+---@field AvatarTranslucentConfig FAvatarTranslucentConfig

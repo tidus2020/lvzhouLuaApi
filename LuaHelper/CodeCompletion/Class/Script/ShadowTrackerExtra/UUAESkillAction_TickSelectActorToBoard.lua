@@ -1,0 +1,4 @@
+---@class UUAESkillAction_TickSelectActorToBoard:UUAESkillAction
+---@field ActorPicker UUAESkillPicker
+---@field FinalActorKey FUAEBlackboardKeySelector
+---@field FinalLocationKey FUAEBlackboardKeySelector

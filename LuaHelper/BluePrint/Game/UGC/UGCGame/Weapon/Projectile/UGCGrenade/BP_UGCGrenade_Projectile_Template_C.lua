@@ -1,0 +1,14 @@
+---@class BP_UGCGrenade_Projectile_Template_C:AUniversalProjectileBase
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field RotatingMovement URotatingMovementComponent
+---@field Capsule UCapsuleComponent
+---@field ParticleSystem UParticleSystemComponent
+---@field StaticMesh UStaticMeshComponent
+---@field Noise FProjectileExplosionNoise
+---@field RadialTargetsFinder FExplosionFinderWrapper
+---@field LocationMarker FActorLocationMarker
+---@field ExplosionFindFunction UExplosionFinder
+---@field OldSchoolGameModeIDs ULuaArrayHelper
+---@field RangeScale float
+---@field EffectScale float

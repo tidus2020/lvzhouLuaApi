@@ -1,0 +1,6 @@
+---@class FSimpleCollisionLine
+---@field Start FVector
+---@field End FVector
+---@field HitLocation FVector
+---@field ImpactLocation FVector
+---@field HitNormal FVector

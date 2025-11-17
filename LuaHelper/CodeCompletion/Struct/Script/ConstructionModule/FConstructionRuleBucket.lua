@@ -1,0 +1,2 @@
+---@class FConstructionRuleBucket
+---@field Rules ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FRevengeEvent
+---@field IRevengedWhom ULuaMapHelper

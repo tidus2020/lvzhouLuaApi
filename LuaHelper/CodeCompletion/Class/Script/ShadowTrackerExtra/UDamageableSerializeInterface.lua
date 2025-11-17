@@ -1,0 +1,2 @@
+---@class UDamageableSerializeInterface:UInterface
+---@field ForSerializeTag_VictimLocation:fun():bool

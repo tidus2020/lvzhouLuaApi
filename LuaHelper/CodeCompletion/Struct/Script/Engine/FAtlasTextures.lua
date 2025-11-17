@@ -1,0 +1,4 @@
+---@class FAtlasTextures
+---@field Textures ULuaArrayHelper
+---@field TextureSize FVector2D
+---@field MinMipMapTextureIdx int32

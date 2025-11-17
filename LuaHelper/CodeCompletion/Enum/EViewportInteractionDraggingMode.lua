@@ -1,0 +1,9 @@
+---@class EViewportInteractionDraggingMode
+---@field Nothing int32
+---@field TransformablesWithGizmo int32
+---@field TransformablesAtLaserImpact int32
+---@field AssistingDrag int32
+---@field TransformablesFreely int32
+---@field World int32
+---@field Interactable int32
+---@field Material int32

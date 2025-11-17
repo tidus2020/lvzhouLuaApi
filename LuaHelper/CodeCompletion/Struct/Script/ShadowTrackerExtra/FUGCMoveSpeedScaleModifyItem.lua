@@ -1,0 +1,5 @@
+---@class FUGCMoveSpeedScaleModifyItem
+---@field AttrModifyItemName FString
+---@field AttrName FString
+---@field ValidPawnStateList ULuaArrayHelper
+---@field ModifierValue float

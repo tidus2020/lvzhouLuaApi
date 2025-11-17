@@ -1,0 +1,4 @@
+---@class UPESkillTask_SwitchPersonPerspective:UPESkillTaskBase
+---@field TargetPersonPerspective EPEPersonPerspectiveType
+---@field AutoRevert bool
+---@field ForceSwitch bool

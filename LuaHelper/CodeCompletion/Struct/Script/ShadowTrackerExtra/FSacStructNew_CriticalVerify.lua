@@ -1,0 +1,9 @@
+---@class FSacStructNew_CriticalVerify
+---@field ShootFrame uint16
+---@field ShootTracePoint FVector
+---@field bShooterPitch bool
+---@field HitClientSimulateMoveTime float
+---@field bNetSerializeHitClientTime bool
+---@field HitClientTime int32
+---@field HitClientMeshOffsetOnRep FVector
+---@field bNetSerializeCriticalInfo bool

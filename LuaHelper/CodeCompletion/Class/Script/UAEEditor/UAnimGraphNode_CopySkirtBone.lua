@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_CopySkirtBone:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_CopySkirtBone

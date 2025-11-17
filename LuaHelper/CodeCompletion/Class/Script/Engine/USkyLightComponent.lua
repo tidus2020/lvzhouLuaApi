@@ -1,0 +1,27 @@
+---@class USkyLightComponent:ULightComponentBase
+---@field RecaptureSky:fun()
+---@field SetMinOcclusion:fun(InMinOcclusion:float)
+---@field SetOcclusionExponent:fun(InOcclusionExponent:float)
+---@field SetOcclusionContrast:fun(InOcclusionContrast:float)
+---@field SetOcclusionTint:fun(InTint:FColor)
+---@field SetCubemapBlend:fun(SourceCubemap:UTextureCube,DestinationCubemap:UTextureCube,InBlendFraction:float)
+---@field SetCubemap:fun(NewCubemap:UTextureCube)
+---@field SetLightColor:fun(NewLightColor:FLinearColor)
+---@field SetVolumetricScatteringIntensity:fun(NewIntensity:float)
+---@field SetIndirectLightingIntensity:fun(NewIntensity:float)
+---@field SetIntensity:fun(NewIntensity:float)
+---@field SourceType ESkyLightSourceType
+---@field Cubemap UTextureCube
+---@field SourceCubemapAngle float
+---@field CubemapResolution int32
+---@field SkyDistanceThreshold float
+---@field bCaptureEmissiveOnly bool
+---@field bLowerHemisphereIsBlack bool
+---@field LowerHemisphereColor FLinearColor
+---@field OcclusionMaxDistance float
+---@field Contrast float
+---@field OcclusionExponent float
+---@field MinOcclusion float
+---@field OcclusionTint FColor
+---@field OcclusionCombineMode EOcclusionCombineMode
+---@field BlendDestinationCubemap UTextureCube

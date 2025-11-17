@@ -1,0 +1,4 @@
+---@class ELightspeedPolyOutputColorSpace
+---@field Undefined int32
+---@field Linear int32
+---@field sRGB int32

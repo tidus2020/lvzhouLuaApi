@@ -1,0 +1,5 @@
+---@class EGameplayTagAnimListCompType
+---@field AnimListComp_Character int32
+---@field AnimListComp_Weapon int32
+---@field AnimListComp_Monster int32
+---@field AnimListComp_Max int32

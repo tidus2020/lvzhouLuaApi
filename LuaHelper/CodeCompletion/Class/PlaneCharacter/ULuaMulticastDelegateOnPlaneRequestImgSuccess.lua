@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlaneRequestImgSuccess
+---@field Add:fun(Callback:fun(Plane:APlaneCharacter,Texture:UTexture2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Plane:APlaneCharacter,Texture:UTexture2D),DelegateWrapper:UObject)

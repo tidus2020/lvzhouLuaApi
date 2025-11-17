@@ -1,0 +1,4 @@
+---@class UBTService_TurnAround:UBTService
+---@field OutTatget FBlackboardKeySelector
+---@field TurnAroundVelocity float
+---@field bTurnOnlyOnServer bool

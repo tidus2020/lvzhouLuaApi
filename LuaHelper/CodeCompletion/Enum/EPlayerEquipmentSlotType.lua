@@ -1,0 +1,8 @@
+---@class EPlayerEquipmentSlotType
+---@field EPlayerEquipmentSlotType_None int32
+---@field EPlayerEquipmentSlotType_HeadEquipemtSlot int32
+---@field EPlayerEquipmentSlotType_ChestEquipemtSlot int32
+---@field EPlayerEquipmentSlotType_JacketEquipemtSlot int32
+---@field EPlayerEquipmentSlotType_BackEquipemtSlot int32
+---@field EPlayerEquipmentSlotType_LegsEquipemtSlot int32
+---@field EPlayerEquipmentSlotType_FeetEquipemtSlot int32

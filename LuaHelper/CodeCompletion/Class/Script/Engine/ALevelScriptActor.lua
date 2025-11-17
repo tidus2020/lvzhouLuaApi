@@ -1,0 +1,6 @@
+---@class ALevelScriptActor:AActor
+---@field WorldOriginLocationChanged:fun(OldOriginLocation:FIntVector,NewOriginLocation:FIntVector)
+---@field LevelReset:fun()
+---@field SetCinematicMode:fun(bCinematicMode:bool,bHidePlayer:bool,bAffectsHUD:bool,bAffectsMovement:bool,bAffectsTurning:bool)
+---@field RemoteEvent:fun(EventName:FName):bool
+---@field bInputEnabled uint8

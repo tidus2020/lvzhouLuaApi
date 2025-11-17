@@ -1,0 +1,11 @@
+---@class EAvatarSubSlot
+---@field ESubSlot_None int32
+---@field ESubSlot_HairOrnament int32
+---@field ESubSlot_VeilSlot int32
+---@field ESubSlot_HoodSlot int32
+---@field ESubSlot_SilkStockingSlot int32
+---@field ESubSlot_StockingSlot int32
+---@field ESubSlot_BootsSlot int32
+---@field ESubSlot_HighTops int32
+---@field ESubSlot_Glide int32
+---@field ESubSlot_Wingcloth int32

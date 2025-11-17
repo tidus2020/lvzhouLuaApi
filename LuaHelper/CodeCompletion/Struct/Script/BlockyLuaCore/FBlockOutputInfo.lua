@@ -1,0 +1,4 @@
+---@class FBlockOutputInfo
+---@field Infos ULuaArrayHelper
+---@field SlotHostBlock UBlockBase
+---@field TargetBlock UBlockBase

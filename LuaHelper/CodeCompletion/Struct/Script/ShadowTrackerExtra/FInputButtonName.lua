@@ -1,0 +1,6 @@
+---@class FInputButtonName
+---@field WidgetName FString
+---@field OuterName FString
+---@field bUseContains bool
+---@field LogicManger FName
+---@field EventID int32

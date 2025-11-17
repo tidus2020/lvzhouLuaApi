@@ -1,0 +1,5 @@
+---@class FWeaponSkillConfig
+---@field SkillActiveCondition EWeaponGAActiveCondition
+---@field bIsBindFireBtn bool
+---@field OverrideApplyTime float
+---@field ItemSkillInstance UBasicPersistEffect

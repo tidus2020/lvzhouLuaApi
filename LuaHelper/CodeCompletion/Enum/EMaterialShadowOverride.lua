@@ -1,0 +1,6 @@
+---@class EMaterialShadowOverride
+---@field MSO_Default int32
+---@field MSO_NoShadow int32
+---@field MSO_NoFilter int32
+---@field MSO_PCF1x1 int32
+---@field MSO_MAX int32

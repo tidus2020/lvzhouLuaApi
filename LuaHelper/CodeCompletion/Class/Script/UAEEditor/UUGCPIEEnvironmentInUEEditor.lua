@@ -1,0 +1,4 @@
+---@class UUGCPIEEnvironmentInUEEditor:UObject
+---@field GetInstance fun():UUGCPIEEnvironmentInUEEditor
+---@field UGCPIEEnvironmentInUEEditorClass UClass
+---@field UGCActorLuaManager UUGCActorLuaManager

@@ -1,0 +1,14 @@
+---@class UUGCMobileDetailViewWidget:UUserWidget
+---@field SetObjectRootHandle:fun(InPropertyHandle:FUGCMobileBPPropertyHandle,bNotForceRefresh:bool)
+---@field SetObjects:fun(InObjects:ULuaArrayHelper,bNotForceRefresh:bool)
+---@field SetObject:fun(InObject:UObject,bNotForceRefresh:bool)
+---@field SetOwningPropertyEditor:fun(InOwningPropertyEditor:UUGCMobilePropertyEditor)
+---@field GetOwningPropertyEditor:fun():UUGCMobilePropertyEditor
+---@field OnPostPropertyChangedDelegate__DelegateSignature:fun(PropertyWidget:UUGCMobilePropertyWidget,PropertyChangedType:EUGCMobilePropertyChangedType)
+---@field OnPrePropertyChangedDelegate__DelegateSignature:fun(PropertyWidget:UUGCMobilePropertyWidget)
+---@field OwningPropertyEditor UUGCMobilePropertyEditor
+---@field ObjectRootHandle FUGCMobileBPPropertyHandle
+---@field bCustomizeHeaderRequested bool
+---@field bCustomizeChildrenRequested bool
+---@field OnPrePropertyChangedDelegate ULuaMulticastDelegateOnPrePropertyChangedDelegate
+---@field OnPostPropertyChangedDelegate ULuaMulticastDelegateOnPostPropertyChangedDelegate

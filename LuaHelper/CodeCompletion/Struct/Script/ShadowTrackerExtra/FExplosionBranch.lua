@@ -1,0 +1,4 @@
+---@class FExplosionBranch
+---@field ActorFilterList ULuaArrayHelper
+---@field ExplosionEffectApplierList ULuaArrayHelper
+---@field FalseBranchApplierList ULuaArrayHelper

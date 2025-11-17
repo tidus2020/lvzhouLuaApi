@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePlayerSwitchDSStateChangedDelegate
+---@field Add:fun(Callback:fun(NewPlayerSwitchDSState:EPlayerSwitchDSState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewPlayerSwitchDSState:EPlayerSwitchDSState),DelegateWrapper:UObject)

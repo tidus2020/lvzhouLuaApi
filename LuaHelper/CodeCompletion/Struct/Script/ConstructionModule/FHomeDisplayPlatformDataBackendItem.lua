@@ -1,0 +1,6 @@
+---@class FHomeDisplayPlatformDataBackendItem
+---@field InstanceID int32
+---@field sex int32
+---@field suitId int32
+---@field build_res_id int32
+---@field lobby_items ULuaArrayHelper

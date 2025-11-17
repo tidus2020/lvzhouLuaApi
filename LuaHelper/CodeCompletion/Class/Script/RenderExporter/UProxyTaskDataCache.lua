@@ -1,0 +1,5 @@
+---@class UProxyTaskDataCache:UObject
+---@field MeshTaskIDMap ULuaMapHelper
+---@field MeshInstanceIDMap ULuaMapHelper
+---@field ProxyTaskDataMarks ULuaMapHelper
+---@field Path_Tag_TaskStatusMarks ULuaMapHelper

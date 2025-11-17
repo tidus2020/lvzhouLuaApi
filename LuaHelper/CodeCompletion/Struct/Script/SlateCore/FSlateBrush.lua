@@ -1,0 +1,15 @@
+---@class FSlateBrush
+---@field ImageSize FVector2D
+---@field Margin FMargin
+---@field Tint_DEPRECATED FLinearColor
+---@field TintColor FSlateColor
+---@field ResourceObject UObject
+---@field ResourceName FName
+---@field UVRegion FBox2D
+---@field DrawAs ESlateBrushDrawType
+---@field Tiling ESlateBrushTileType
+---@field Mirroring ESlateBrushMirrorType
+---@field ImageType ESlateBrushImageType
+---@field bUseImageSizeAsTextureSize uint8
+---@field bIsDynamicallyLoaded uint8
+---@field bHasUObject_DEPRECATED uint8

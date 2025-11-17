@@ -1,0 +1,11 @@
+---@class FSTExtraAnimFM_Foregrip
+---@field ForceLockForegrip ForceLockParam
+---@field b_ShouldAdditiveForegrip bool
+---@field b_ForegripAnimValid bool
+---@field bs_ForegripAnim UBlendSpace1D
+---@field f_ForegripAnimParam float
+---@field f_BlendForgripWeight float
+---@field f_BlendForgripWeight_Left float
+---@field f_BlendForgripWeight_Right float
+---@field b_ShouldBlendForegripIK bool
+---@field b_FPPShouldAdditiveSingleHandleForegrip bool

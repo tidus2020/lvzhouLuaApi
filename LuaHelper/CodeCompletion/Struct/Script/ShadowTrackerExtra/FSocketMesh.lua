@@ -1,0 +1,4 @@
+---@class FSocketMesh
+---@field SocketName FName
+---@field MeshComp UStaticMeshComponent
+---@field SkMeshComp USkeletalMeshComponent

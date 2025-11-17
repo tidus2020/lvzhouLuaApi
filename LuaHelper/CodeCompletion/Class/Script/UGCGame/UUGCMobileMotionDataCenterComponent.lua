@@ -1,0 +1,18 @@
+---@class UUGCMobileMotionDataCenterComponent:UActorComponent
+---@field GetLuaModule:fun():FString
+---@field CleanUp:fun()
+---@field ClientGetAutoStartTime:fun():double
+---@field SyncMotionStartToClient:fun(MotionComponent:UUGCMobileMotionComponent)
+---@field SyncMotionToClient:fun(MotionComponent:UUGCMobileMotionComponent,bReliable:bool)
+---@field GetMotionComponents:fun():ULuaArrayHelper
+---@field RemoveMotionComponent:fun(MotionComponent:UUGCMobileMotionComponent)
+---@field AddMotionComponent:fun(MotionComponent:UUGCMobileMotionComponent)
+---@field HasAuthority:fun():bool
+---@field MotionComponents ULuaArrayHelper
+---@field IDToComponentMap ULuaMapHelper
+---@field ComponentToIDMap ULuaMapHelper
+---@field LastSyncWorldTime double
+---@field LastSyncIndex int32
+---@field SyncDataIndexMap ULuaMapHelper
+---@field BatchedStartDataSet ULuaSetHelper
+---@field AutoStartTime double

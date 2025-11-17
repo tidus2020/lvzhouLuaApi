@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCameraCut
+---@field Add:fun(Callback:fun(CameraComponent:UCameraComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CameraComponent:UCameraComponent),DelegateWrapper:UObject)

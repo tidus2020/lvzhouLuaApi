@@ -1,0 +1,2 @@
+---@class FBuffEventTypeItem
+---@field EventType USTBaseBuffEventType

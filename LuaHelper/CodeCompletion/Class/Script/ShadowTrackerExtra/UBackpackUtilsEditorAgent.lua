@@ -1,0 +1,4 @@
+---@class UBackpackUtilsEditorAgent:UObject
+---@field CreateItemIDByTableID fun(ItemTableID:int32):FItemDefineID
+---@field SetBackpackNeedInitTable fun(IsNeedInitTable:bool)
+---@field ReleaseBackpackUtils fun()

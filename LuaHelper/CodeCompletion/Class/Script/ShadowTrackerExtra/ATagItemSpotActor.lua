@@ -1,0 +1,6 @@
+---@class ATagItemSpotActor:AActor
+---@field TagSphereComponent USphereComponent
+---@field ItemSpotAddTags ULuaArrayHelper
+---@field ItemSpotDeleteTags ULuaArrayHelper
+---@field ItemSpotGroupAddTags ULuaArrayHelper
+---@field ItemSpotGroupDeleteTags ULuaArrayHelper

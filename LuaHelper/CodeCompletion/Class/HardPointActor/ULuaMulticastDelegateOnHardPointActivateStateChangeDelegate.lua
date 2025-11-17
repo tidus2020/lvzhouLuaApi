@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHardPointActivateStateChangeDelegate
+---@field Add:fun(Callback:fun(HardPointActor:AHardPointActor,IsActivate:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HardPointActor:AHardPointActor,IsActivate:bool),DelegateWrapper:UObject)

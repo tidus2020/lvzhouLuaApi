@@ -1,0 +1,41 @@
+---@class ARevivalChecker:AUAERegionActor
+---@field FindRevivalCheckerByCheckerID fun(CheckerID:int32):ARevivalChecker
+---@field GetRegionPlayerNum fun():ULuaMapHelper
+---@field GetPlayerControllerInChecker fun(WorldContextObjects:UObject):ULuaArrayHelper
+---@field ChangePlayerNumInChecker:fun(PlayerKey:int64)
+---@field GetSpecificRad:fun(TeamID:int32):float
+---@field RevivalProcess:fun(PlayerState:ASTExtraPlayerState,PlayerKeys:ULuaArrayHelper)
+---@field OnRep_bEnabled:fun()
+---@field SetSizeData:fun(inSizeData:FVector)
+---@field CheckPlayerInPlayerList fun(InCharacter:ASTExtraPlayerCharacter):bool
+---@field ShowMeshCollision:fun()
+---@field PostLeave:fun(InCharacter:ASTExtraBaseCharacter)
+---@field PostEnter:fun(InCharacter:ASTExtraBaseCharacter)
+---@field PostRevivalCheckerState:fun(bEnabled:bool)
+---@field RefreshMeshCollision:fun()
+---@field CheckRevivalCheckerValidity:fun():bool
+---@field CheckPlayerWhetherInRange:fun(PlayerPawn:ASTExtraBaseCharacter):bool
+---@field OnPlayerParachuteLanded:fun(PlayerKey:uint32)
+---@field TlogTheData:fun(TlogType:ERevivalCheckerStatisticType,Playerkey:int64)
+---@field EnableRevivalCard:fun(PlayerState:ASTExtraPlayerState)
+---@field DisableRevivalCard:fun(PlayerState:ASTExtraPlayerState)
+---@field PostPlayerDeath:fun(Character:ASTExtraBaseCharacter)
+---@field OnPlayerDeath:fun(Character:ASTExtraBaseCharacter)
+---@field ModifyPlayerList:fun(PlayerKey:int64,bAdd:bool)
+---@field SceneCom USceneComponent
+---@field UIMarkComponent UActorMarkComponent
+---@field RevivalCheckerID int32
+---@field RevivalDelayTime float
+---@field ParachuteHeight float
+---@field ParachuteRadius float
+---@field TickCheckInternal float
+---@field bUseTickCheck bool
+---@field EnableTimeRangeList ULuaArrayHelper
+---@field bEnabled bool
+---@field LifeCycleRatio float
+---@field SizeData FVector
+---@field bNeedShowUIMark bool
+---@field AutoGiveCardID int32
+---@field RegionTags ULuaSetHelper
+---@field OnPlayerNumInCheckerChanged ULuaMulticastDelegateOnPlayerNumInCheckerChanged
+---@field PlayerNumInCheckerList ULuaArrayHelper

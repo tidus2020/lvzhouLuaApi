@@ -1,0 +1,6 @@
+---@class FGvoiceTeamQuit
+---@field GVoiceTeamID FString
+---@field GVoiceRoomID FString
+---@field GVoiceTeamMemberID int32
+---@field GVoiceRoomMemberID int32
+---@field UID uint64

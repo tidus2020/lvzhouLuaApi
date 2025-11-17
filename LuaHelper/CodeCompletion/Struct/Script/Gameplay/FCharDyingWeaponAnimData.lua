@@ -1,0 +1,4 @@
+---@class FCharDyingWeaponAnimData
+---@field AnimType ECharacterDyingWeaponAnimType
+---@field AnimTypeName FName
+---@field CharAnim UAnimationAsset

@@ -1,0 +1,2 @@
+---@class FWingmanEffect
+---@field WingmanAirdropBoxEffectSEQActorPath FString

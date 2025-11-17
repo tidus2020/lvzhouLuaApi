@@ -1,0 +1,23 @@
+---@class AHomeFarmManagerActor:AUAERegionActor
+---@field ClientRegisterFarm:fun()
+---@field SetIsShowStatus:fun(IsShow:bool)
+---@field SetHomeFarmData:fun(FarmLevel:int32,FarmUnlockFlower:int64,FlowerLists:ULuaArrayHelper,GridData:ULuaArrayHelper)
+---@field GetPlantActor:fun(GridID:int32):AHomeFarmPlantActor
+---@field OnServerTick:fun(DeltaTime:float)
+---@field SendGenerateGrass:fun()
+---@field SendGetFarmData:fun()
+---@field OnPlayerStateInitialized:fun(InPlayerState:ASTExtraPlayerState)
+---@field SpawnPlantSquares:fun()
+---@field SetFarmCenterLocation:fun()
+---@field InitFarmBaseActor:fun()
+---@field PlantSquareClass UClass
+---@field ClientTickRate float
+---@field ServerTickRate float
+---@field PlantActors ULuaArrayHelper
+---@field GridPoint ULuaArrayHelper
+---@field UpdateIndex int32
+---@field UpdateIndexStep int32
+---@field HomeID int64
+---@field NextGrassTime int32
+---@field HomeFarmData FHomeFarmData
+---@field IsPlantInitialized bool

@@ -1,0 +1,3 @@
+---@class FPropertiesToRecordForClass
+---@field Class UClass
+---@field Properties ULuaArrayHelper

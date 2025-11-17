@@ -1,0 +1,4 @@
+---@class EMeshDeviceAdaptationType
+---@field NoAdaptation int32
+---@field MidLowAdaptation int32
+---@field LowAdaptation int32

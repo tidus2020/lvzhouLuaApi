@@ -1,0 +1,7 @@
+---@class UMaterialExpressionLinearInterpolate:UMaterialExpression
+---@field A FExpressionInput
+---@field B FExpressionInput
+---@field Alpha FExpressionInput
+---@field ConstA float
+---@field ConstB float
+---@field ConstAlpha float

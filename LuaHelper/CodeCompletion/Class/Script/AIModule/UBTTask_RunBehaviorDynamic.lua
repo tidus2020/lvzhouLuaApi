@@ -1,0 +1,4 @@
+---@class UBTTask_RunBehaviorDynamic:UBTTaskNode
+---@field InjectionTag FGameplayTag
+---@field DefaultBehaviorAsset UBehaviorTree
+---@field BehaviorAsset UBehaviorTree

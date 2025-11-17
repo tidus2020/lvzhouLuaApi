@@ -1,0 +1,38 @@
+---@class UAvatarBehaviorFeature:UObject
+---@field GetConfigParamIndex:fun():int32
+---@field GetMatStaticSwitchParamValues fun(InMat:UMaterialInterface,InParameterNames:ULuaArrayHelper,OutParameterNameValueMap:ULuaMapHelper):FString
+---@field GetMatStaticSwitchParamNames fun(InMat:UMaterialInterface,OutParameterNames:ULuaArrayHelper)
+---@field GetMatStaticSwitchParamDiffInfo fun(InMatL:UMaterialInterface,InMatR:UMaterialInterface,InIsOnlySameNameDiffValue:bool):FString
+---@field IsSafeForGameThread fun():bool
+---@field IsReleaseDelayed:fun():bool
+---@field TryApplyMat:fun(InMeshComp:UMeshComponent,InMatRes:UMaterialInterface,InSlotName:FName):bool
+---@field IsCompatibleWithBaseMat:fun(InBaseMatInterface:UMaterialInterface,InMatInstance:UMaterialInstance):bool
+---@field TryCloneMatInstanceFromBaseMat:fun(InBaseMat:UMaterialInterface,InMatInstance:UMaterialInstance):UMaterialInterface
+---@field HandleCameraModeChange:fun(InNewCameraMode:EPlayerCameraMode)
+---@field ReferenceFeatureRes:fun()
+---@field OnEntityMeshVisibilityChange:fun()
+---@field CollectBehaviorFeatureRes:fun(OutBehaviorFeatureResList:ULuaArrayHelper)
+---@field PostAvatarRender:fun()
+---@field PreAvatarRender:fun()
+---@field IsNeedTick:fun():bool
+---@field TickBehavior:fun()
+---@field IsNeedDelayRelease:fun():bool
+---@field DelayReleaseBehavior:fun()
+---@field ReleaseBehaviorFeature:fun()
+---@field InitBehaviorFeature:fun(InOwnerAvatarComp:UAvatarComponent,InOwnerAvatarEntity:UAvatarEntity,InConfigParamIndex:int32)
+---@field bOverride_InitBehaviorFeature bool
+---@field bOverride_ReleaseBehaviorFeature bool
+---@field bOverride_DelayReleaseBehavior bool
+---@field bOverride_IsNeedDelayRelease bool
+---@field bOverride_TickBehavior bool
+---@field bOverride_IsNeedTick bool
+---@field bOverride_PreAvatarRender bool
+---@field bOverride_PostAvatarRender bool
+---@field bOverride_CollectBehaviorFeatureRes bool
+---@field bOverride_OnEntityMeshVisibilityChange bool
+---@field OwnerAvatarComp UAvatarComponent
+---@field OwnerAvatarEntity UAvatarEntity
+---@field ConfigParamIndex int32
+---@field FeatureResRefList ULuaArrayHelper
+---@field FeatureResSoftRefList ULuaArrayHelper
+---@field bIsReleaseDelayed bool

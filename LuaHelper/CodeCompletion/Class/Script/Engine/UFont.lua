@@ -1,0 +1,17 @@
+---@class UFont:UObject
+---@field FontCacheType EFontCacheType
+---@field Characters ULuaArrayHelper
+---@field Textures ULuaArrayHelper
+---@field IsRemapped int32
+---@field EmScale float
+---@field Ascent float
+---@field Descent float
+---@field Leading float
+---@field Kerning int32
+---@field ImportOptions FFontImportOptionsData
+---@field NumCharacters int32
+---@field MaxCharHeight ULuaArrayHelper
+---@field ScalingFactor float
+---@field LegacyFontSize int32
+---@field LegacyFontName FName
+---@field CompositeFont FCompositeFont

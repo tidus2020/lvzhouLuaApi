@@ -1,0 +1,4 @@
+---@class BP_UGCMSplineGroupActor_C:AUGCMobileSplineGroupActor
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field DefaultSceneRoot USceneComponent

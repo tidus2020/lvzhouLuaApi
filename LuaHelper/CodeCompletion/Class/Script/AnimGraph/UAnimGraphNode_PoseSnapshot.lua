@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_PoseSnapshot:UAnimGraphNode_Base
+---@field Node FAnimNode_PoseSnapshot

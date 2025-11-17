@@ -1,0 +1,10 @@
+---@class FObserverHostEventCDInfo
+---@field EventName FString
+---@field CD float
+---@field CurCD float
+---@field EndTime float
+---@field CurTime float
+---@field TriggerTimes int32
+---@field MaxTriggerTimes int32
+---@field TriggerTimesGroup int32
+---@field IsMultiple bool

@@ -1,0 +1,4 @@
+---@class FHoverInputInterpSetting
+---@field ShouldInterp bool
+---@field RiseRate float
+---@field FallRate float

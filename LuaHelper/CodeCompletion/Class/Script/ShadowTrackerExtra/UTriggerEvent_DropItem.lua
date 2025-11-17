@@ -1,0 +1,1 @@
+---@class UTriggerEvent_DropItem:UTriggerEvent_Task

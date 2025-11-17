@@ -1,0 +1,3 @@
+---@class UUAEBPAction_CacheObject:USTExtraBuffAction
+---@field GetCachedObject:fun(OwnerActorComponent:UObject):UObject
+---@field SetCachedObject:fun(OwnerActorComponent:UObject,cachedObj:UObject)

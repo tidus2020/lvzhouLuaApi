@@ -1,0 +1,58 @@
+---@class UPlayerClimbLadderComponent:UActorComponent
+---@field ResetPlayerLocation:fun(Player:AActor,RemainDistanceSquare:float)
+---@field CheckPreAddClimbRequest:fun()
+---@field UpdateClimbLadderAnimProgress:fun(DeltaTime:float)
+---@field ResetClimbLadderAnimProgress:fun(NewClimbRequest:ELadderClimbState)
+---@field BP_CheckPlayerBlock:fun(bClimbUp:bool):bool
+---@field BP_OnRespawned:fun()
+---@field UpdateHandIKEnable:fun()
+---@field ReqClimbUpOrDownLadder:fun(bClimbUp:bool)
+---@field BP_CalculateAnimProgress:fun(NewClimbRequest:ELadderClimbState):float
+---@field BP_IsClimbRequestDataValid:fun(DestStepIndex:int32,DestAnimScale:float):bool
+---@field BP_OnNotClimbUpDownTransitionFinish:fun(TransitionState:EPlayerLadderState,PredictStepIndex:int32)
+---@field StartNotClimbUpDownTransition:fun(DestLoc:FVector,LerpTime:float,TransitionState:EPlayerLadderState,PredictStepIndex:int32)
+---@field StartNotClimbUpDownTransitionAllParams:fun(DestLoc:FVector,DestRot:FRotator,LerpTime:float,TransitionState:EPlayerLadderState,PredictStepIndex:int32,TransitionCurve:UCurveFloat,TransitionPlaneCurve:UCurveFloat)
+---@field BP_HandleClimbVaultOrJumpServer:fun(ClimbRequest:ELadderClimbState):bool
+---@field ResetCurStepIndex:fun()
+---@field ResetPredictStepIndex:fun()
+---@field SetCurStepIndex:fun(StepIndex:int32)
+---@field SetPredictStepIndex:fun(StepIndex:int32)
+---@field SafeSetAnimTimeScale:fun(NewScale:float)
+---@field IsClimbingUpOrDown:fun():bool
+---@field AddClimbRequestServer:fun(bClimbUp:bool)
+---@field ResetClimbState:fun()
+---@field SetCurrentLadder:fun(InCurLadder:ALadderActor)
+---@field OnRep_CurLadder:fun()
+---@field LadderMoveAnimTime float
+---@field CurveErrorRange float
+---@field RemainDistanceSquareValue float
+---@field RightHandIKInfo_Up ULuaArrayHelper
+---@field LeftHandIKInfo_Up ULuaArrayHelper
+---@field RightHandIKInfo_Down ULuaArrayHelper
+---@field LeftHandIKInfo_Down ULuaArrayHelper
+---@field RightHandEffectorLocation FVector
+---@field RightHandJointTargetLocation FVector
+---@field LeftHandEffectorLocation FVector
+---@field LeftHandJointTargetLocation FVector
+---@field BodyMoveOffset FVector
+---@field bEnableRightHandIK bool
+---@field bEnableLeftHandIK bool
+---@field CurPlayerLadderState EPlayerLadderState
+---@field CurClimbState ELadderClimbState
+---@field ClimbLadderAnimProgress float
+---@field LadderMoveAnimTimeScale float
+---@field PredictLadderStepIndex int32
+---@field CurLadderStepIndex int32
+---@field CurLadder ALadderActor
+---@field ChangeDirTimesPerClimb int32
+---@field TransitingTransformTime float
+---@field CurTransitionCurve UCurveFloat
+---@field CurPlaneTransitionCurve UCurveFloat
+---@field TransitingTransformTotalTime float
+---@field TransitingSrcTransform FTransform
+---@field TransitingDestTransform FTransform
+---@field bEnablePreClimbRequest bool
+---@field CorrectLocationDeviation float
+---@field PreAddClimbRequestDistance float
+---@field PreAddClimbRequestValidTime float
+---@field LastClimbRequestTime float

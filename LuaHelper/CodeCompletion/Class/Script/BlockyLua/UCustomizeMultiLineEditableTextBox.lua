@@ -1,0 +1,8 @@
+---@class UCustomizeMultiLineEditableTextBox:UMultiLineEditableTextBox
+---@field OnMultiLineEditableTextBoxCommittedWithSerialIdEvent__DelegateSignature:fun(CommittedText:FText,CommitMethod:ETextCommit,SerialId:int32)
+---@field OnTextPreCommitted ULuaMulticastDelegateOnTextPreCommitted
+---@field OnTextReceiveCommitted ULuaMulticastDelegateOnTextReceiveCommitted
+---@field TextCountLimit int32
+---@field SerialId int32
+---@field LimitEmojiInput bool
+---@field IsReceiveCheckStringResult bool

@@ -1,0 +1,3 @@
+---@class EFakePlayerType
+---@field DefaultFakePlayer int32
+---@field EscapeFakePlayer int32

@@ -1,0 +1,14 @@
+---@class UHomeRSHHandler:URSHHandler
+---@field OnHomeConstructionHighLight:fun(Actor:AActor,bIsHighLight:bool)
+---@field OnHomeConstructionEdit:fun(Actor:AActor,bPreview:bool)
+---@field OnHomeConstructionFocusChanged:fun(Actor:AActor,bIsLostFocus:bool)
+---@field OnHomeConstructionModify:fun(Actor:AActor)
+---@field OnHomeConstructionDelete:fun(Actor:AActor)
+---@field OnHomeConstructionSpawn:fun(Actor:AActor)
+---@field OnHomeBlueprintPreviewRecover:fun()
+---@field OnHomeBlueprintPreviewSpawnFinished:fun()
+---@field OnBeforePostInitSpawnHomeData:fun(InHomeData:UHomelandData)
+---@field OnFinishPostInitHomeData:fun(InHomeData:UHomelandData)
+---@field HomeData UHomelandData
+---@field ConstructionManager UConstructionManager
+---@field BuildSceneTree FHomeRSHSceneTree

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerStateUpdated
+---@field Add:fun(Callback:fun(InPlayerState:ASTExtraPlayerState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InPlayerState:ASTExtraPlayerState),DelegateWrapper:UObject)

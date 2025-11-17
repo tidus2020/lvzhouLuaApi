@@ -1,0 +1,14 @@
+---@class UBackpackCharacterAvatarTwinsAbilityHandle:UBackpackCharacterAvatarAbilityHandle
+---@field GetResourceByDeviceRole:fun(InCharacter:ASTExtraPlayerCharacter,InClothID:int32,PlayerCameraMode:EPlayerCameraMode):UParticleSystem
+---@field GetAllConfigByClothID:fun(InClothID:int32,InGender:int32,InCharacter:ASTExtraPlayerCharacter):FCharacterAvatarChangeTwinsDataForAbility
+---@field ClientRestoreFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ClientModifyFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ServerRestoreFocusTarget:fun()
+---@field ServerModifyFocusTarget:fun()
+---@field CharacterAvatarChangeTwinsDataForAbilityMale ULuaMapHelper
+---@field CharacterAvatarChangeTwinsDataForAbilityFemale ULuaMapHelper
+---@field TwinsMap ULuaMapHelper
+---@field CharacterAvatarChangeTwinsBlackList FCharacterAvatarChangeTwinsBlackList
+---@field ParticleSystemDeviceRoleBehaviorParam ULuaMapHelper
+---@field BountyHunterClothID ULuaArrayHelper
+---@field SuperPeopleClothID ULuaArrayHelper

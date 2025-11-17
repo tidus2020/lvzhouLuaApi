@@ -1,0 +1,3 @@
+---@class FTriggerEventParamKeySelector
+---@field SelectedKeyName FName
+---@field ParamData FString

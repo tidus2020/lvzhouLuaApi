@@ -1,0 +1,3 @@
+---@class EVehCameraDataType
+---@field VehCameraDataType_IndoorLowerCamera int32
+---@field VehCameraDataType_Max int32

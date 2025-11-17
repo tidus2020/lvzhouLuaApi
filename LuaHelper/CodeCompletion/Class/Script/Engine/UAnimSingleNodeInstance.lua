@@ -1,0 +1,17 @@
+---@class UAnimSingleNodeInstance:UAnimInstance
+---@field SetPreviewCurveOverride:fun(PoseName:FName,Value:float,bRemoveIfZero:bool)
+---@field GetAnimationAsset:fun():UAnimationAsset
+---@field SetAnimationAsset:fun(NewAsset:UAnimationAsset,bIsLooping:bool,InPlayRate:float)
+---@field StopAnim:fun()
+---@field PlayAnim:fun(bIsLooping:bool,InPlayRate:float,InStartPosition:float)
+---@field GetLength:fun():float
+---@field SetPlaying:fun(bIsPlaying:bool)
+---@field SetBlendSpaceInput:fun(InBlendInput:FVector)
+---@field SetPositionWithPreviousTime:fun(InPosition:float,InPreviousTime:float,bFireNotifies:bool)
+---@field SetPosition:fun(InPosition:float,bFireNotifies:bool)
+---@field SetReverse:fun(bInReverse:bool)
+---@field SetPlayRate:fun(InPlayRate:float)
+---@field SetLooping:fun(bIsLooping:bool)
+---@field CurrentAsset UAnimationAsset
+---@field PostEvaluateAnimEvent ULuaDelegatePostEvaluateAnimEvent
+---@field OnAnimSinglePlayAnim ULuaMulticastDelegateOnAnimSinglePlayAnim

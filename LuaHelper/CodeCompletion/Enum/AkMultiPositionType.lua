@@ -1,0 +1,5 @@
+---@class AkMultiPositionType
+---@field SingleSource int32
+---@field MultiSources int32
+---@field MultiDirections int32
+---@field Last int32

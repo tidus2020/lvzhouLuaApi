@@ -1,0 +1,20 @@
+---@class UMusicClientElec:UMusicClientCompBase
+---@field ServerBeatNote:fun(HitSuccIndex:int32)
+---@field ServerLeaveSeat:fun()
+---@field OnRep_MusicCenter:fun()
+---@field OnRep_SeatIndex:fun()
+---@field ServerReconnectRecover:fun()
+---@field OnRep_MusicGamePlayInfo:fun()
+---@field OnLoadFinished:fun()
+---@field OnRep_MusicType:fun()
+---@field SeatIndex int32
+---@field simulateSkillID int32
+---@field AnimMontage ULuaArrayHelper
+---@field HitEventName ULuaArrayHelper
+---@field BrokenDelayTime float
+---@field MusicSeat AElectricMusicSeat
+---@field MusicCenter AElectricMusic
+---@field DiffMontageSpan float
+---@field ViewRot FRotator
+---@field TargetArmLength float
+---@field TargetSocketOffset FVector

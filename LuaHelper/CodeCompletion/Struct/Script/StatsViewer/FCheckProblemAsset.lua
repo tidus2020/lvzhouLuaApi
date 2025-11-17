@@ -1,0 +1,5 @@
+---@class FCheckProblemAsset
+---@field ClassName FName
+---@field PackagePath FName
+---@field ObjectName FName
+---@field ErrorInfo FString

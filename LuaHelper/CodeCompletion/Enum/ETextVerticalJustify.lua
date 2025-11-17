@@ -1,0 +1,4 @@
+---@class ETextVerticalJustify
+---@field Top int32
+---@field Middle int32
+---@field Down int32

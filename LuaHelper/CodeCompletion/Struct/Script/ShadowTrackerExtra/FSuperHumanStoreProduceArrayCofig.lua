@@ -1,0 +1,4 @@
+---@class FSuperHumanStoreProduceArrayCofig
+---@field StartSecond float
+---@field EndSecond float
+---@field config ULuaArrayHelper

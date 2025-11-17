@@ -1,0 +1,9 @@
+---@class UCategoryItemWidget:UUserWidget
+---@field Init:fun(InCategoryName:FString,Main:UMainWidget,Menu:UMenuItemWidget)
+---@field Button_Seleted UButton
+---@field TextBlock_CategoryName UTextBlock
+---@field VerticalBox_Items UVerticalBox
+---@field MainWidget UMainWidget
+---@field Items ULuaArrayHelper
+---@field MenuItem UMenuItemWidget
+---@field CurrentSelectedItem UBlockyLuaItemWidget

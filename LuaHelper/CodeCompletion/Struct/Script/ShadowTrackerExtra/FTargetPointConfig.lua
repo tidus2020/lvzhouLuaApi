@@ -1,0 +1,3 @@
+---@class FTargetPointConfig
+---@field Point FVector
+---@field Weight int32

@@ -1,0 +1,2 @@
+---@class UGSListener_OnJumpBtnClick:UGSListener_OnButtonClick
+---@field OnJumpBtnClick:fun()

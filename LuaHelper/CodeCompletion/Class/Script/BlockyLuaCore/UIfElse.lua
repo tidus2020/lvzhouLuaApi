@@ -1,0 +1,3 @@
+---@class UIfElse:UExecuteable
+---@field IfCondition UIfElseCondition
+---@field ElseConditions ULuaArrayHelper

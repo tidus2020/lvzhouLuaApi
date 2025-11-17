@@ -1,0 +1,5 @@
+---@class EVehicleSkillType
+---@field None int32
+---@field Teleport int32
+---@field Jump int32
+---@field Drift int32

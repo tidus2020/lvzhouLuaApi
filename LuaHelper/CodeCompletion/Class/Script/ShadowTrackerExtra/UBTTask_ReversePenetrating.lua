@@ -1,0 +1,9 @@
+---@class UBTTask_ReversePenetrating:UBTTaskNode
+---@field Tolerance float
+---@field HeightOffset float
+---@field MaxReversePenetratingDistance float
+---@field TraceChannel ECollisionChannel
+---@field TraceDownDistance float
+---@field bNotWater bool
+---@field bNotHouse bool
+---@field bLog bool

@@ -1,0 +1,13 @@
+---@class ULogicEffectBase:UObject
+---@field GetUAEBlackboard:fun():UUAEBlackboard
+---@field GetOwnerShootWeapon:fun():ASTExtraShootWeapon
+---@field GetOwnerWeapon:fun():ASTExtraWeapon
+---@field GetOwnerBaseCharacter:fun():ASTExtraBaseCharacter
+---@field GetOwnerCharacter:fun():ASTExtraCharacter
+---@field UnApplyEffect:fun()
+---@field ApplyEffect:fun()
+---@field Init:fun(InOwnerActor:AActor)
+---@field LoopInterval float
+---@field SubEffectListWrapper FLogicEffectSequenceWrapper
+---@field EffectOwnerActor AActor
+---@field LoopTimerHandle FTimerHandle

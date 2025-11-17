@@ -1,0 +1,2 @@
+---@class FCircleTypeItemInfo
+---@field TargetRadius float

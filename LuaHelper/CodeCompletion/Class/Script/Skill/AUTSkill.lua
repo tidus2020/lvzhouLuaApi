@@ -1,0 +1,62 @@
+---@class AUTSkill:AActor
+---@field IsSkillSinglePhaseRep:fun():bool
+---@field GetSpecificBlackboard:fun():UUAEBlackboard
+---@field GetSpecificSkillManager:fun():UUTSkillManagerComponent
+---@field FillPhases:fun()
+---@field GetSkillPhasePercentage:fun(SkillManagerComponent:UUTSkillManagerComponent):float
+---@field SetSkillPhasePercentage:fun(SkillManagerComponent:UUTSkillManagerComponent,Percentage:float)
+---@field GetSkillGlobalUID:fun():int32
+---@field GetSkillPhase:fun(PhaseIndex:int32):UUTSkillPhase
+---@field CanSinglePhaseRepWithRPC:fun():bool
+---@field JumpToPhase:fun(SkillManagerComponent:UUTSkillManagerComponent,PhaseID:int32):bool
+---@field StopSkillTickCDWhenEnd:fun(SkillManagerComponent:UUTSkillManagerComponent)
+---@field StopSkillTickCD:fun(SkillManagerComponent:UUTSkillManagerComponent,coolDownIndex:int32)
+---@field DoSkillCoolDown:fun(SkillManagerComponent:UUTSkillManagerComponent,coolDownIndex:int32,SpecialEnergyCost:float)
+---@field GetSkillCDInfo:fun(SkillManagerComponent:UUTSkillManagerComponent):ULuaArrayHelper
+---@field IsCDOK:fun(SkillManagerComponent:UUTSkillManagerComponent):bool
+---@field CheckPlayCondition:fun(SKillManagerComponent:UUTSkillManagerComponent):bool
+---@field CanBePlayed:fun(SkillManagerComponent:UUTSkillManagerComponent,bShowErrorMsg:bool):bool
+---@field OnEvent:fun(SkillManagerComponent:UUTSkillManagerComponent,TheEventType:UTSkillEventType,PhaseIndex:int32):bool
+---@field GetComponentByTag:fun(ComponentClass:UClass,Tag:FName):UActorComponent
+---@field bNeedSync bool
+---@field SkillName FString
+---@field SkillGroup FName
+---@field SkillTypes ULuaArrayHelper
+---@field bSinglePhaseRep bool
+---@field bSinglePhaseRepWithRPC bool
+---@field bPhaseJumpUnLimit bool
+---@field bOBResimulate bool
+---@field SkillCastType ESkillCastType
+---@field bShouldMonopolize bool
+---@field NotStoppedMonopolizeSkillClass ULuaArrayHelper
+---@field NotAllowedMonopolizeSkillClass ULuaArrayHelper
+---@field NotAllowedMonopolizeSkillPromptID int32
+---@field bMonopolizeSelf bool
+---@field bMeleeSkill bool
+---@field bCheckFirstPhaseConditions bool
+---@field bNeedAutonomousClientSimulate bool
+---@field bNeedSyncStopAfterPrePerformance bool
+---@field bKeepCastingWhenDisconnect bool
+---@field bStopUntilSkillFinish bool
+---@field USE_NEW_SKILLCD bool
+---@field BaseData FUTSkillCreateData
+---@field SkillCategory int32
+---@field BlackboardParamList ULuaArrayHelper
+---@field BlackboardParamActorClass ULuaArrayHelper
+---@field ItemID int32
+---@field bEditUgcAdvancedConfig bool
+---@field BasePhase UUTSkillPhase
+---@field InstancedNodeNameToMemoryMap ULuaMapHelper
+---@field InstancedNodesTotalSize int32
+---@field ParentFolderPath ULuaArrayHelper
+---@field LastEditBluePrintTime int64
+---@field DoActionFuncKey FSkillFuncNameSelector
+---@field UndoActionFuncKey FSkillFuncNameSelector
+---@field UpdateActionFuncKey FSkillFuncNameSelector
+---@field ResetActionFuncKey FSkillFuncNameSelector
+---@field SpecificActionDelayTime float
+---@field ConditionFuncKey FSkillFuncNameSelector
+---@field Holder UUTSkillBaseWidget
+---@field CurComponentNameIndex int32
+---@field IsSkillEnabled bool
+---@field LoadedGlobalUIDDataAsset USkillGlobalUIDDataAsset

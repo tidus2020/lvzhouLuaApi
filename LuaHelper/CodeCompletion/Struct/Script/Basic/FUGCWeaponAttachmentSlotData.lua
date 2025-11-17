@@ -1,0 +1,4 @@
+---@class FUGCWeaponAttachmentSlotData
+---@field SlotName FName
+---@field AllowTypes ULuaArrayHelper
+---@field AllowTags ULuaArrayHelper

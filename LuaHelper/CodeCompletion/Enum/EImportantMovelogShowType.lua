@@ -1,0 +1,8 @@
+---@class EImportantMovelogShowType
+---@field MVShowType_None int32
+---@field MVShowType_Log int32
+---@field MVShowType_Screen int32
+---@field MVShowType_HUD int32
+---@field MVShowType_Tips int32
+---@field MVShowType_MessageBox int32
+---@field MVShowType_GMFeedBack int32

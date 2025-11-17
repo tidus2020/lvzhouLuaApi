@@ -1,0 +1,3 @@
+---@class FCameraAnimData
+---@field AnimType ECameraCurveAnimType
+---@field AnimCurve UCurveVector

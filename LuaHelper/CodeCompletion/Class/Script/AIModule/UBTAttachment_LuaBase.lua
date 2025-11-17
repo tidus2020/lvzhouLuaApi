@@ -1,0 +1,2 @@
+---@class UBTAttachment_LuaBase:UBTService
+---@field AIOwner AAIController

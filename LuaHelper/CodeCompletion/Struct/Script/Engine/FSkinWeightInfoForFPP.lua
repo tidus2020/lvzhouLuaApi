@@ -1,0 +1,4 @@
+---@class FSkinWeightInfoForFPP
+---@field SourceBoneName FName
+---@field TargetBoneName FName
+---@field WeightScale int32

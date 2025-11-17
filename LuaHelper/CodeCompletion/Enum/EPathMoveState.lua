@@ -1,0 +1,17 @@
+---@class EPathMoveState
+---@field Empty int32
+---@field Walk int32
+---@field Crawl_H int32
+---@field Crawl_V int32
+---@field Crawl_HtoV int32
+---@field Crawl_VtoH int32
+---@field Climb_Window int32
+---@field Climb_Wall int32
+---@field Fall int32
+---@field Climb_Single int32
+---@field Climb_Double int32
+---@field Run int32
+---@field Jump int32
+---@field JumpExStart int32
+---@field JumpExLoop int32
+---@field JumpExEnd int32

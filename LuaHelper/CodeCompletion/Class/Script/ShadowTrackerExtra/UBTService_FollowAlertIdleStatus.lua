@@ -1,0 +1,4 @@
+---@class UBTService_FollowAlertIdleStatus:UBTService
+---@field bOnlyEnterFollowWhenFollowPawnMove bool
+---@field InTooFarFromFollowPawnKey FBlackboardKeySelector
+---@field OutFollowPawnKey FBlackboardKeySelector

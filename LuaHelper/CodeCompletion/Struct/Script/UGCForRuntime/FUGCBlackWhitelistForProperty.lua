@@ -1,0 +1,5 @@
+---@class FUGCBlackWhitelistForProperty
+---@field ClassName FName
+---@field bUseWhiteList bool
+---@field CategoryNames ULuaArrayHelper
+---@field PropertyNames ULuaArrayHelper

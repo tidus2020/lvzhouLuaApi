@@ -1,0 +1,19 @@
+---@class UCheatCommand_SpawnVehicle:UCheatCommand
+---@field IsStaticRoad:fun(InTestActor:AActor):bool
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo,OutVehicleID:int32,OutVehicleHP:float):bool,int32,float
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InVehicleID:int32,InVehicleHP:float):FCheatCommandInfo
+---@field ValidateLocationForSpawn_WaterArea:fun(InWorld:UWorld,InWaterArea:AActor,InVehicleBox:FVector,InQuat:FQuat,InLocation:FVector):bool,FVector
+---@field ValidateLocationForSpawn:fun(InWorld:UWorld,InPawn:APawn,InVehicleBox:FVector,InQuat:FQuat,InLocation:FVector):bool,FVector
+---@field GetVehicleTransform_WaterArea:fun(InWorld:UWorld,InController:ASTExtraPlayerController,InVehicleBox:FVector,InTriggerTransform:FTransform,OutVehicleTransform:FTransform):bool,FTransform
+---@field GetVehicleTransform:fun(InWorld:UWorld,InController:ASTExtraPlayerController,InVehicleBox:FVector,InTriggerTransform:FTransform,OutVehicleTransform:FTransform):bool,FTransform
+---@field GetVehicleShapeBoxSize:fun(InVehicleID:int32):FString
+---@field IsWaterAreaVehicle:fun(InVehicleID:int32):bool
+---@field GetVehiclePathFromID:fun(InVehicleID:int32):FString
+---@field SpawnVehicle:fun(InController:ASTExtraPlayerController,InVehicleID:int32,InVehicleHP:float):ECheatCommandResultType
+---@field SearchLocationStep float
+---@field MaxSpawnLocSearchNum int32
+---@field MaxSpawnLocTestNum int32
+---@field MaxSpawnLocSearchNum_WaterArea int32
+---@field MaxSpawnLocTestNum_WaterArea int32
+---@field StaticFloorKeyWordList ULuaArrayHelper
+---@field ValidLocationActorTag FName

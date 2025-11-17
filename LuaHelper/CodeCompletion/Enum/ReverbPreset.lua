@@ -1,0 +1,25 @@
+---@class ReverbPreset
+---@field REVERB_Default int32
+---@field REVERB_Bathroom int32
+---@field REVERB_StoneRoom int32
+---@field REVERB_Auditorium int32
+---@field REVERB_ConcertHall int32
+---@field REVERB_Cave int32
+---@field REVERB_Hallway int32
+---@field REVERB_StoneCorridor int32
+---@field REVERB_Alley int32
+---@field REVERB_Forest int32
+---@field REVERB_City int32
+---@field REVERB_Mountains int32
+---@field REVERB_Quarry int32
+---@field REVERB_Plain int32
+---@field REVERB_ParkingLot int32
+---@field REVERB_SewerPipe int32
+---@field REVERB_Underwater int32
+---@field REVERB_SmallRoom int32
+---@field REVERB_MediumRoom int32
+---@field REVERB_LargeRoom int32
+---@field REVERB_MediumHall int32
+---@field REVERB_LargeHall int32
+---@field REVERB_Plate int32
+---@field REVERB_MAX int32

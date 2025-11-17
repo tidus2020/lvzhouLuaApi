@@ -1,0 +1,13 @@
+---@class UUGCPickupWrapperActorManager:UObject
+---@field PrintDebugInfo:fun():FString
+---@field GetWrapperByItemTag:fun(ItemTag:FName):ULuaArrayHelper
+---@field GetWrapperByCustomType:fun(CustomType:FString):ULuaArrayHelper
+---@field GetWrapperByItemID:fun(ItemID:int32):ULuaArrayHelper
+---@field UnRegisterWrapper:fun(WrapperActor:AUGCPickUpWrapperActor,DefineID:FItemDefineID)
+---@field RegisterOneWrapper:fun(WrapperActor:AUGCPickUpWrapperActor)
+---@field ClearInValidMap:fun()
+---@field bInitialized bool
+---@field ClearRate float
+---@field ItemIDWrapperMap ULuaMapHelper
+---@field CustomTypeWrapperMap ULuaMapHelper
+---@field ItemTagWrapperMap ULuaMapHelper

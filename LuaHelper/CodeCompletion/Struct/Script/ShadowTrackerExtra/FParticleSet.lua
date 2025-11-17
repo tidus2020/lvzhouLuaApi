@@ -1,0 +1,8 @@
+---@class FParticleSet
+---@field Particle UParticleSystem
+---@field LobbyParticle UParticleSystem
+---@field SocketName FName
+---@field Transform FTransform
+---@field bWithModelParticle bool
+---@field bExtraPartParticle bool
+---@field bIgnoreWhenExtraPartSocketHidden bool

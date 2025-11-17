@@ -1,0 +1,6 @@
+---@class FHomeCapsuleInfo
+---@field bCanChangeCapsuleHalfHeight bool
+---@field CapsuleHalfHeight_StandClassic float
+---@field CapsuleHalfHeight_StandBuild float
+---@field CapsuleHalfHeight_CrouchClassic float
+---@field CapsuleHalfHeight_CrouchBuild float

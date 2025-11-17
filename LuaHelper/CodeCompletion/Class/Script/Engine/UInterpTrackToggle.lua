@@ -1,0 +1,7 @@
+---@class UInterpTrackToggle:UInterpTrack
+---@field ToggleTrack ULuaArrayHelper
+---@field bActivateSystemEachUpdate uint8
+---@field bActivateWithJustAttachedFlag uint8
+---@field bFireEventsWhenForwards uint8
+---@field bFireEventsWhenBackwards uint8
+---@field bFireEventsWhenJumpingForwards uint8

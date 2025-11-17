@@ -1,0 +1,4 @@
+---@class FAIStatPlayerKnockDownInfo
+---@field PlayerKey uint32
+---@field PlayerType int32
+---@field TimeStamp int64

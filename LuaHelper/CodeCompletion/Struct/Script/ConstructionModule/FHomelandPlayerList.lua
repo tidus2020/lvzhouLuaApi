@@ -1,0 +1,3 @@
+---@class FHomelandPlayerList
+---@field HomeID uint64
+---@field PlayerList ULuaArrayHelper

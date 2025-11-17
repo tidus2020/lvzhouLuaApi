@@ -1,0 +1,3 @@
+---@class FPropReplaceDataItem
+---@field DstObj UObject
+---@field DataSetClassPath FSoftClassPath

@@ -1,0 +1,4 @@
+---@class EDeformEffectType
+---@field Never int32
+---@field InRegion int32
+---@field Always int32

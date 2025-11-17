@@ -1,0 +1,2 @@
+---@class UBTService_UpdateShootingConfig:UBTService
+---@field TimeShootingConfig ULuaArrayHelper

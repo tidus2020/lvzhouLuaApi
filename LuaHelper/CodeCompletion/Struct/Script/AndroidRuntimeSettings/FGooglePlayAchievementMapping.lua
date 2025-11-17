@@ -1,0 +1,3 @@
+---@class FGooglePlayAchievementMapping
+---@field Name FString
+---@field AchievementID FString

@@ -1,0 +1,3 @@
+---@class FUGCItemUsefulType
+---@field ItemUseful FItemUsefulType
+---@field bOverride bool

@@ -1,0 +1,4 @@
+---@class UUGCMRuntimeCheckSettings:UObject
+---@field RoundTime float
+---@field BaseMaterialFolders ULuaArrayHelper
+---@field IgnoreMaterialFolders ULuaArrayHelper

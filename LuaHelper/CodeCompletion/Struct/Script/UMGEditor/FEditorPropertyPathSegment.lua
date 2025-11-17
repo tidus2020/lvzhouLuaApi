@@ -1,0 +1,5 @@
+---@class FEditorPropertyPathSegment
+---@field Struct UStruct
+---@field MemberName FName
+---@field MemberGuid FGuid
+---@field IsProperty bool

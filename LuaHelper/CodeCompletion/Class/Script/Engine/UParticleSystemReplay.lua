@@ -1,0 +1,2 @@
+---@class UParticleSystemReplay:UObject
+---@field ClipIDNumber int32

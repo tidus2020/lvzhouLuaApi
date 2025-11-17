@@ -1,0 +1,3 @@
+---@class USeasonTask_ReportProgress:UUniversalTaskActionNode
+---@field AbortTaskWhenFinish bool
+---@field SyncSetToTeammates bool

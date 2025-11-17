@@ -1,0 +1,20 @@
+---@class UWeaponLaserEffectComponent:UWeaponLogicBaseComponent
+---@field LaserLineParticleTemplate UParticleSystem
+---@field LaserImpactParticleTemplate UParticleSystem
+---@field bLaserAttachToWeaponMesh bool
+---@field LaserAttachCompTag FName
+---@field LaserAttachSocket FName
+---@field LineTraceInterval float
+---@field LaserLength float
+---@field LaserColor FLinearColor
+---@field LaserLengthParamName FName
+---@field LaserColorParamName FName
+---@field bUseSpecifyEndTarget bool
+---@field bUseDefaultDirWhenSpecifyEndTargetDirRotTooFar bool
+---@field ThresholdAngleCheckForDefaultDirAndSpecifyEndTargetDir float
+---@field CurSpecifyEndTarget FVector
+---@field LaserLineParticleComp UParticleSystemComponent
+---@field LaserImpactParticleComp UParticleSystemComponent
+---@field LaserAttachComp USceneComponent
+---@field bInitLaserFinished bool
+---@field bIsInitingLaser bool

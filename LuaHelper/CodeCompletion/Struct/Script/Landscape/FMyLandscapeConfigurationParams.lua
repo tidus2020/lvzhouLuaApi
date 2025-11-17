@@ -1,0 +1,16 @@
+---@class FMyLandscapeConfigurationParams
+---@field SaveAssetNameBSM FString
+---@field SaveAssetPathBSM FString
+---@field ImproveLODToBuild bool
+---@field SaveExtendDataBSM bool
+---@field IniLODLevelBSM uint8
+---@field MinLODLevelBSM uint8
+---@field FarFactorBSM float
+---@field EnableCullingUnderHeightBSM bool
+---@field CullingUnderHeightBSM float
+---@field SkirtDeepZBSM int32
+---@field SkirtAngleBSM int32
+---@field BorderUVOffsetBSM float
+---@field ComponentSizeQuadsReducedBSM int32
+---@field HighQualityMesh UStaticMesh
+---@field HighQualityMeshDestroyHight float

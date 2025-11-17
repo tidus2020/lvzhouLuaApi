@@ -1,0 +1,3 @@
+---@class ESlotDisableShowType
+---@field Lock int32
+---@field Hidden int32

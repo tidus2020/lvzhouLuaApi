@@ -1,0 +1,4 @@
+---@class FOverturnWrapper
+---@field TargetRollAngle float
+---@field ShouldOverturn bool
+---@field OverturnDirectionSign float

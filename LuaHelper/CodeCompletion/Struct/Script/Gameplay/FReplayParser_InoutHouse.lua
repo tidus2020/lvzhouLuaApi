@@ -1,0 +1,4 @@
+---@class FReplayParser_InoutHouse
+---@field EventTime float
+---@field UID int64
+---@field IsInHouse int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnConstructionValidChange
+---@field Add:fun(Callback:fun(IsValidConstruct:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsValidConstruct:bool),DelegateWrapper:UObject)

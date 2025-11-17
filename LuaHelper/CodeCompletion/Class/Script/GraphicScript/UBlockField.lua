@@ -1,0 +1,29 @@
+---@class UBlockField:UObject
+---@field BPDragNewBlock:fun():UBlock
+---@field DragNewBlock:fun():UBlock
+---@field GetWorkSpace:fun():UWorkSpace
+---@field SetSourceBlock:fun(Block:UBlock)
+---@field GetRegisterName:fun():FString
+---@field GetFieldValue:fun():FString
+---@field SetFieldValue:fun(ValueStr:FString)
+---@field BPValidateValue:fun(ValueStr:FString):bool
+---@field ValidateValue:fun(ValueStr:FString):bool
+---@field Dispose:fun()
+---@field BPInitModel:fun()
+---@field InitModel:fun()
+---@field BPInitView:fun()
+---@field InitView:fun()
+---@field BPInit:fun()
+---@field Init:fun()
+---@field Name FString
+---@field ValueType FString
+---@field Value FString
+---@field Size FVector2D
+---@field IsDispose bool
+---@field SourceBlock UBlock
+---@field Visible bool
+---@field Enabled bool
+---@field Serializable bool
+---@field DragToBlock bool
+---@field PrefixField FString
+---@field SuffixField FString

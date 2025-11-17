@@ -1,0 +1,7 @@
+---@class UBackpackSideExpressionHandle:UBattleItemHandleBase
+---@field SideExpressionMaterial UMaterialInterface
+---@field SideExpressionTexure UTexture
+---@field SideExpressionSpineAtlasAsset USpineAtlasAsset
+---@field SideExpressionSpineSkeletonDataAsset USpineSkeletonDataAsset
+---@field bUseTexure bool
+---@field bUseSpine bool

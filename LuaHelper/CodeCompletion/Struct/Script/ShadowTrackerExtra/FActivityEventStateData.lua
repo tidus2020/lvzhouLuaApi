@@ -1,0 +1,5 @@
+---@class FActivityEventStateData
+---@field StateMachineName FName
+---@field CurrentStateName FName
+---@field EnterTime float
+---@field StatePeriod float

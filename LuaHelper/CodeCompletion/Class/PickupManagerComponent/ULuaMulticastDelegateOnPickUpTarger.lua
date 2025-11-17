@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPickUpTarger
+---@field Add:fun(Callback:fun(Target:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Target:AActor),DelegateWrapper:UObject)

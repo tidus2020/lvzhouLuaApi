@@ -1,0 +1,3 @@
+---@class FAIStatWinnerState
+---@field TeamID int32
+---@field PlayerIDs ULuaArrayHelper

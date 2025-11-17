@@ -1,0 +1,23 @@
+---@class FRepMovementFRR
+---@field MVType EFRR_TYPE
+---@field LinearVelocity FVector
+---@field Location FVector
+---@field ReplicatedMovementMode uint8
+---@field Rotation FRotator
+---@field ReplicatedMoveInputState FVector
+---@field ReplicatedCpxPawnState uint64
+---@field ReplicatedPawnStateForDiff uint64
+---@field RelicatedPoseStateForDiff uint8
+---@field RelicatedPawnDisableStateForDiff uint64
+---@field SerializeMask uint16
+---@field BasedMove FFRRBesedMove
+---@field bHasSerializedWrite bool
+---@field bMoveTypeChangded bool
+---@field MeleeCombatInf FMeleeCombatPhaseInfo_ForFRR
+---@field RemoteViewPitch uint8
+---@field ClientLastReplicatedPawnState uint64
+---@field LastPoseState ESTEPoseState
+---@field ClientLastReplicatedPawnDisableState uint64
+---@field LocationQuantizationLevel EVectorQuantization
+---@field VelocityQuantizationLevel EVectorQuantization
+---@field RotationQuantizationLevel ERotatorQuantization

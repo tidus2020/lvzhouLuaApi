@@ -1,0 +1,2 @@
+---@class FUAESkillAction_DamageReductionData
+---@field DamageReductionKey ULuaArrayHelper

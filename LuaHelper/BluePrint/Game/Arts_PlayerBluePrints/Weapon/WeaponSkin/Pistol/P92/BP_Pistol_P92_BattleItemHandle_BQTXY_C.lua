@@ -1,0 +1,1 @@
+---@class BP_Pistol_P92_BattleItemHandle_BQTXY_C:BP_Pistol_P92_BattleItemHandle_C

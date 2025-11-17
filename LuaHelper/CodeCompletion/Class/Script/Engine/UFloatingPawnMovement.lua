@@ -1,0 +1,7 @@
+---@class UFloatingPawnMovement:UPawnMovementComponent
+---@field MaxSpeed float
+---@field Acceleration float
+---@field Deceleration float
+---@field TurningBoost float
+---@field FloatingMoveSpeedScale float
+---@field bPositionCorrected uint8

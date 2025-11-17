@@ -1,0 +1,4 @@
+---@class FUGCMobileMotionSyncState
+---@field MotionMoving int32
+---@field MotionStoppingWaitSync int32
+---@field MotionStoppingNoSync int32

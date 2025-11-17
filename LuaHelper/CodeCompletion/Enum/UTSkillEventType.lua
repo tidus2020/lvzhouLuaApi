@@ -1,0 +1,27 @@
+---@class UTSkillEventType
+---@field SET_KEY_DOWN int32 @ 技能事件类型
+---@field SET_KEY_UP int32 @ 技能事件类型
+---@field SET_COLLIDE_TARGET int32 @ 技能事件类型
+---@field SET_MISS_TARGET int32 @ 技能事件类型
+---@field SET_HIT_TARGET int32 @ 技能事件类型
+---@field SET_KILL_TARGET int32 @ 技能事件类型
+---@field SET_COLLIDE_ACTOR int32 @ 技能事件类型
+---@field SET_FINDPATH_FINISH int32 @ 技能事件类型
+---@field SET_SKILL_ACTIVE int32 @ 技能事件类型
+---@field SET_SKILL_CAST int32 @ 技能事件类型
+---@field SET_SKILL_INIT int32 @ 技能事件类型
+---@field SET_PHASE_START int32 @ 技能事件类型
+---@field SET_PHASE_FINISH int32 @ 技能事件类型
+---@field SET_PHASE_FINISH_EARLY int32 @ 技能事件类型
+---@field SET_PHASE_INTERRUPT int32 @ 技能事件类型
+---@field SET_SKILL_FINISH int32 @ 技能事件类型
+---@field SET_SKILL_CANCEL int32 @ 技能事件类型
+---@field SET_SKILL_CLOSE int32 @ 技能事件类型
+---@field SET_SKILL_INTERRUPT int32 @ 技能事件类型
+---@field SET_NO_TARGET int32 @ 技能事件类型
+---@field SET_NO_LOCATION int32 @ 技能事件类型
+---@field SET_ATTEMPT_ACTIVE int32 @ 技能事件类型
+---@field SET_SKILLENERGY_EMPTY int32 @ 技能事件类型
+---@field SET_SKILLENERGY_FULL int32 @ 技能事件类型
+---@field SET_SKILL_START_CONDITION int32 @ 技能事件类型
+---@field SET_DEFAULT_MAX int32 @ 技能事件类型

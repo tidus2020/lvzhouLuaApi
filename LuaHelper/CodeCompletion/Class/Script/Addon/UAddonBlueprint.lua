@@ -1,0 +1,2 @@
+---@class UAddonBlueprint:UBlueprint
+---@field AddonGraphs ULuaArrayHelper

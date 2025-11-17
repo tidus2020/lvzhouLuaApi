@@ -1,0 +1,2 @@
+---@class UDestroyActorPermission:UObject
+---@field CanDestroyActor:fun(Actor:AActor):bool

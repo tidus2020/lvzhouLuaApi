@@ -1,0 +1,5 @@
+---@class EThrowLimitation
+---@field None int32
+---@field Angle int32
+---@field PathBlocked int32
+---@field Collision int32

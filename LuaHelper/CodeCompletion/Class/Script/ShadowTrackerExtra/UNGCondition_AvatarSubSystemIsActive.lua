@@ -1,0 +1,3 @@
+---@class UNGCondition_AvatarSubSystemIsActive:USTNewbieGuideConditionBase
+---@field IsOK:fun():bool
+---@field AvatarSubSystemClass UClass

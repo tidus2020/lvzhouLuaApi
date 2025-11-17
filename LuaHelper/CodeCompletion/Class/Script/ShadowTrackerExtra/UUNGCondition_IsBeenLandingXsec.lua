@@ -1,0 +1,2 @@
+---@class UUNGCondition_IsBeenLandingXsec:USTNewbieGuideConditionBase
+---@field ActiveTime float

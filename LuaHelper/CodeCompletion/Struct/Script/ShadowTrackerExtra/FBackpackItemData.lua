@@ -1,0 +1,6 @@
+---@class FBackpackItemData
+---@field Num int32
+---@field BaseData FPickUpGlobalDataTableRow
+---@field bIsUsing bool
+---@field FinishPercentage float
+---@field SurvivePickUpGlobalCategory ESurvivePickUpGlobalCategory

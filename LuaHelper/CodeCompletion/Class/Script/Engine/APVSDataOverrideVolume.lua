@@ -1,0 +1,4 @@
+---@class APVSDataOverrideVolume:AVolume
+---@field OverrideTagList ULuaMapHelper
+---@field OverrideActorList ULuaMapHelper
+---@field OverrideISMList ULuaMapHelper

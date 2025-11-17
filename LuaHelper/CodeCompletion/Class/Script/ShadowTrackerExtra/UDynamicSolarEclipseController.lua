@@ -1,0 +1,11 @@
+---@class UDynamicSolarEclipseController:UDynamicWeatherController
+---@field DyanmicSolarEclipseParamName FName
+---@field SolarEclipseCurve UCurveFloat
+---@field ParticleBaily UParticleSystem
+---@field ParticleBailyCurve UCurveFloat
+---@field ParticleBailyCurve1 UCurveFloat
+---@field ParticleBailyCurveScale UCurveFloat
+---@field ParticleBailyRelative FTransform
+---@field ParticleBailyCom UParticleSystemComponent
+---@field MaterialInstanceDynamic UMaterialInstanceDynamic
+---@field LensFlareActor ALensFlareActor

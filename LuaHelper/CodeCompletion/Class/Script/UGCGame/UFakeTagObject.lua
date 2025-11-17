@@ -1,0 +1,2 @@
+---@class UFakeTagObject:UObject
+---@field TempArray ULuaArrayHelper

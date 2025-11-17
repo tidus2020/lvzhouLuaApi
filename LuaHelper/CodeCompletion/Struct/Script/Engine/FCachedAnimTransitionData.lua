@@ -1,0 +1,4 @@
+---@class FCachedAnimTransitionData
+---@field StateMachineName FName
+---@field FromStateName FName
+---@field ToStateName FName

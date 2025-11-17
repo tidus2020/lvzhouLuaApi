@@ -1,0 +1,5 @@
+---@class UCsvCollectDataReportStrategic:UAssetRefStrategicBase
+---@field MapAutoStartConfig ULuaArrayHelper
+---@field MapBlackList ULuaArrayHelper
+---@field ExceptionBlackList ULuaArrayHelper
+---@field PostBattleStatInterval float

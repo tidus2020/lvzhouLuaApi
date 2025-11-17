@@ -1,0 +1,2 @@
+---@class UUAESkillStringEventEffectMapForEditor:UUTSkillEventEffectMapForEditor
+---@field EventString FString

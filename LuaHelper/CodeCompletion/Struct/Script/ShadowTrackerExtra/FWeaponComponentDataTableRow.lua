@@ -1,0 +1,4 @@
+---@class FWeaponComponentDataTableRow
+---@field WeaponComponentID int32
+---@field Type EWeaponComponentType
+---@field ShowMesh UStaticMesh

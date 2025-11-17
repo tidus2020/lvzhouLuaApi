@@ -1,0 +1,4 @@
+---@class FComparableGrenadeItemType
+---@field BattleItemData FBattleItemData
+---@field GrenadeItemID int32
+---@field ItemPriority int32

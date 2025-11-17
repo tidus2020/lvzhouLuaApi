@@ -1,0 +1,4 @@
+---@class BP_VehicleRepairComponent_C:UVehicleRepairComponent
+---@field TriggerSkillEvent:fun()
+---@field OnRepairVehicleSucceed:fun(bIsSucceed:bool)
+---@field SetChangeTireRotateRotation:fun()

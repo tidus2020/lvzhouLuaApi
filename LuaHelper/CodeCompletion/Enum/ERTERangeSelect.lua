@@ -1,0 +1,4 @@
+---@class ERTERangeSelect
+---@field None int32
+---@field SelectAdd int32
+---@field SelectRemove int32

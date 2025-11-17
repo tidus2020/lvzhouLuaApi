@@ -1,0 +1,2 @@
+---@class USufBoardLogic:UFloatLogic
+---@field MySurfBoardMove USurfBoardComp

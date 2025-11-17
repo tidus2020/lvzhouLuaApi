@@ -1,0 +1,4 @@
+---@class FMarkerSyncAnimPosition
+---@field PreviousMarkerName FName
+---@field NextMarkerName FName
+---@field PositionBetweenMarkers float

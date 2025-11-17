@@ -1,0 +1,6 @@
+---@class FCACRule_CheckMoveLineTouchInfo
+---@field force float
+---@field TouchGameTime float
+---@field FrameIndex int32
+---@field Location FVector
+---@field TouchRealTime FDateTime

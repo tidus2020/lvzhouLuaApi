@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRevivalStateChangeDelegate
+---@field Add:fun(Callback:fun(InRevivalState:bool,IsIDCapPick:bool,PlayAniAndSound:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InRevivalState:bool,IsIDCapPick:bool,PlayAniAndSound:bool),DelegateWrapper:UObject)

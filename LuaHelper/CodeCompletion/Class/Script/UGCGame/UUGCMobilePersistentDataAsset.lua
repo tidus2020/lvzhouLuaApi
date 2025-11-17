@@ -1,0 +1,5 @@
+---@class UUGCMobilePersistentDataAsset:UDataAsset
+---@field EnvType EUGCMobileEnvType
+---@field ModeType EUGCMobileModeType
+---@field MapID int32
+---@field UGCData ULuaArrayHelper

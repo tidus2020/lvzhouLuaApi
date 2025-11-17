@@ -1,0 +1,2 @@
+---@class FLobbyPetAnimInfoArray
+---@field PetAnimInfoList ULuaArrayHelper

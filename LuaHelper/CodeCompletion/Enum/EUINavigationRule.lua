@@ -1,0 +1,7 @@
+---@class EUINavigationRule
+---@field Escape int32
+---@field Explicit int32
+---@field Wrap int32
+---@field Stop int32
+---@field Custom int32
+---@field Invalid int32

@@ -1,0 +1,3 @@
+---@class EUGCChooseEnemyStrategy
+---@field Nearest int32
+---@field RangeRandom int32

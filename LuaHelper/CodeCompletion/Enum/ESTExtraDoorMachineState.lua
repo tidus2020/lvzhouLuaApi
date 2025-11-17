@@ -1,0 +1,5 @@
+---@class ESTExtraDoorMachineState
+---@field None int32
+---@field Charging int32
+---@field Follow int32
+---@field Dash int32

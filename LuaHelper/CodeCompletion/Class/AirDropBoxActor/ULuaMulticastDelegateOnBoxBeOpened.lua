@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBoxBeOpened
+---@field Add:fun(Callback:fun(Box:AAirDropBoxActor,PC:APlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Box:AAirDropBoxActor,PC:APlayerController),DelegateWrapper:UObject)

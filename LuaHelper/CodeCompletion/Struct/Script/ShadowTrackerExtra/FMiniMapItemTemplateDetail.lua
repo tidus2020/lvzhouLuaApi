@@ -1,0 +1,2 @@
+---@class FMiniMapItemTemplateDetail
+---@field ItemTemplatePath FString

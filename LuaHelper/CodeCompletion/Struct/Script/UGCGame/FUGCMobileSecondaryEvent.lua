@@ -1,0 +1,2 @@
+---@class FUGCMobileSecondaryEvent
+---@field DisplayName FName

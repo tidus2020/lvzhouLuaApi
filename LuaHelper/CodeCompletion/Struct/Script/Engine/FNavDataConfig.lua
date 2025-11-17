@@ -1,0 +1,6 @@
+---@class FNavDataConfig
+---@field Name FName
+---@field Color FColor
+---@field DefaultQueryExtent FVector
+---@field NavigationDataClass UClass
+---@field NavigationDataClassName FSoftClassPath

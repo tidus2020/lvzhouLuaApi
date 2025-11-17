@@ -1,0 +1,2 @@
+---@class UAssetMappingTable:UObject
+---@field MappedAssets ULuaArrayHelper

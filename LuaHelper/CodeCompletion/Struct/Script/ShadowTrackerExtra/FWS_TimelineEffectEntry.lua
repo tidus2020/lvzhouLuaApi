@@ -1,0 +1,4 @@
+---@class FWS_TimelineEffectEntry
+---@field StartTime float
+---@field EndTime float
+---@field EffectFunc FWS_TimelineEffectFunc

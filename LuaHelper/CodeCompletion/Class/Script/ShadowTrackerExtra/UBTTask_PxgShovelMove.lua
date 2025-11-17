@@ -1,0 +1,8 @@
+---@class UBTTask_PxgShovelMove:UBTTaskNode
+---@field MinCosValue float
+---@field MinShovelDistance float
+---@field ShovelMoveCD float
+---@field ExecutionDuration FVector2D
+---@field AlwaysSuccess bool
+---@field DebugDrawPath bool
+---@field InTargetLoc FBlackboardKeySelector

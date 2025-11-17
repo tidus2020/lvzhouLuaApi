@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerEnterCallingForRevivalStatus
+---@field Add:fun(Callback:fun(bIsCalling:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsCalling:bool),DelegateWrapper:UObject)

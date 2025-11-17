@@ -1,0 +1,2 @@
+---@class UEnvQueryGenerator_ProjectedPoints:UEnvQueryGenerator
+---@field ProjectionData FEnvTraceData

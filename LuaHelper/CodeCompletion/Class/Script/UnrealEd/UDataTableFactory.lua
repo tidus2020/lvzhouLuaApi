@@ -1,0 +1,2 @@
+---@class UDataTableFactory:UFactory
+---@field Struct UScriptStruct

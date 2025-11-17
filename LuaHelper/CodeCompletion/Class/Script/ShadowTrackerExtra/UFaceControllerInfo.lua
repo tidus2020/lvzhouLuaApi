@@ -1,0 +1,19 @@
+---@class UFaceControllerInfo:USceneComponent
+---@field InitBoneTransform:fun()
+---@field Reset:fun()
+---@field UpdateFaceBoneTransformsToAnimInst:fun(skMeshComp:USkeletalMeshComponent)
+---@field SetEditMesh:fun(InBakeFaceSkeletalMesh:USkeletalMesh)
+---@field ChangeControllerValue:fun(ControllerId:int32,Value:float)
+---@field LoadFaceControllerList:fun(Filename:FString)
+---@field InitEditMesh:fun(InBakeFaceSkeleton:USkeletalMesh)
+---@field NeedInit bool
+---@field FaceControllerFilename FString
+---@field BoneNamesFilename FString
+---@field FaceBoneList FFaceBoneList
+---@field SymBoneList ULuaArrayHelper
+---@field UnsymBoneList ULuaArrayHelper
+---@field FaceBoneTransforms ULuaArrayHelper
+---@field FaceControllerList FFaceControllerList
+---@field Controllers ULuaArrayHelper
+---@field ControllersNames ULuaArrayHelper
+---@field ControllersValues ULuaArrayHelper

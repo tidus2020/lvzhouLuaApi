@@ -1,0 +1,4 @@
+---@class UUTSkillLocationPicker_FromBlackbpard:UUTSkillLocationPicker
+---@field ObjectName FName
+---@field UseOffsetBaseOnLineBetween bool
+---@field LocationOffset FVector

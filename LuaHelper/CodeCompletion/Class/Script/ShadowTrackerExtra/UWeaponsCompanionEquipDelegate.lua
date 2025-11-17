@@ -1,0 +1,7 @@
+---@class UWeaponsCompanionEquipDelegate:UObject
+---@field SetWeapon:fun(newWeapon:ASTExtraWeapon)
+---@field SetComponent:fun(comp:UWeaponsCompanionVoiceComponent)
+---@field Component UWeaponsCompanionVoiceComponent
+---@field Weapon ASTExtraWeapon
+---@field TempIsEquip bool
+---@field TempAttachHandle UBackpackWeaponAttachHandle

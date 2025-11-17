@@ -1,0 +1,2 @@
+---@class ELevelsCheckObjectSets
+---@field LevelsCheckObjectSets_Default int32

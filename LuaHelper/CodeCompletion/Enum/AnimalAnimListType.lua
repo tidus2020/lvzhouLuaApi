@@ -1,0 +1,17 @@
+---@class AnimalAnimListType
+---@field Idle int32
+---@field Idle_Arder int32
+---@field Walk int32
+---@field Trot int32
+---@field Run int32
+---@field Watch int32
+---@field Dead int32
+---@field BeHit int32
+---@field Fear int32
+---@field Cute int32
+---@field Swimming int32
+---@field Cute2 int32
+---@field Stun int32
+---@field Hold int32
+---@field Falling int32
+---@field Max int32

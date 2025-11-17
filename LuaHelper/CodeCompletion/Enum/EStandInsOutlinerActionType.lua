@@ -1,0 +1,8 @@
+---@class EStandInsOutlinerActionType
+---@field InvalidAction int32
+---@field CreateStandInMeshActor int32
+---@field AddActorToStandInMeshActor int32
+---@field MoveActorToStandInMeshActor int32
+---@field RemoveActorFromStandInMeshActor int32
+---@field MergeStandInMeshActors int32
+---@field Max int32

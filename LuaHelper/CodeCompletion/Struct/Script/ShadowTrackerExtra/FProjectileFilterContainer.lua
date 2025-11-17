@@ -1,0 +1,3 @@
+---@class FProjectileFilterContainer
+---@field MatchType EProjectileMatchType
+---@field Filters ULuaArrayHelper

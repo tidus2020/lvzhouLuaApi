@@ -1,0 +1,3 @@
+---@class UK2Node_GetActorSequenceBinding:UK2Node
+---@field SourceSequence FSoftObjectPath
+---@field Binding FMovieSceneObjectBindingID

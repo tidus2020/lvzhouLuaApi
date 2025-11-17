@@ -1,0 +1,11 @@
+---@class FAvatarMaterialEffectValue
+---@field UseOtherIndexParameter int32
+---@field IsLoop bool
+---@field IsPingPong bool
+---@field StateValue float
+---@field ValueRange FVector2D
+---@field StateLinearColorValue FLinearColor
+---@field LinearColorValueStart FLinearColor
+---@field LinearColorValueEnd FLinearColor
+---@field LoopSpeed float
+---@field FloatCurveRef UCurveFloat

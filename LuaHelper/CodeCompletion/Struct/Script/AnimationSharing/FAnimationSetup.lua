@@ -1,0 +1,4 @@
+---@class FAnimationSetup
+---@field AnimSequence UAnimSequence
+---@field AnimBlueprint UClass
+---@field NumRandomizedInstances int32

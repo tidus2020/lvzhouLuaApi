@@ -1,0 +1,2 @@
+---@class UReplayWidgetOb:UReplayWidgetBase
+---@field RefreshKillorHitDownUIData:fun()

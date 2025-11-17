@@ -1,0 +1,3 @@
+---@class FActivatedHardPointDataRecord
+---@field HardPointActor AHardPointActor
+---@field WinTeamID int32

@@ -1,0 +1,4 @@
+---@class UAssetImportData:UObject
+---@field SourceFilePath_DEPRECATED FString
+---@field SourceFileTimestamp_DEPRECATED FString
+---@field SourceData FAssetImportInfo

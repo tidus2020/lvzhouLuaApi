@@ -1,0 +1,3 @@
+---@class EGender
+---@field Male int32
+---@field Female int32

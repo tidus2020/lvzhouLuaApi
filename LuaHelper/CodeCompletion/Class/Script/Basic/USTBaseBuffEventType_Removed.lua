@@ -1,0 +1,1 @@
+---@class USTBaseBuffEventType_Removed:USTBaseBuffEventType

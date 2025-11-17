@@ -1,0 +1,5 @@
+---@class FSTExtraAnimFM_Home_MoveState
+---@field b_IsFlying bool
+---@field m_pHomePawnMgrComponent UHomePawnMgrComponent
+---@field DisableYawRotate_Run bool
+---@field DisableYawRotate_Fly bool

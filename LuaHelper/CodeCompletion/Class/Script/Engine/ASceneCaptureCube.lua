@@ -1,0 +1,4 @@
+---@class ASceneCaptureCube:ASceneCapture
+---@field OnInterpToggle:fun(bEnable:bool)
+---@field CaptureComponentCube USceneCaptureComponentCube
+---@field DrawFrustum UDrawFrustumComponent

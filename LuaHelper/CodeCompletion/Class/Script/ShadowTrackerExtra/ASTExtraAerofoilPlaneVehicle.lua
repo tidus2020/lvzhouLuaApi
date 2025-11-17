@@ -1,0 +1,165 @@
+---@class ASTExtraAerofoilPlaneVehicle:ASTExtraWheeledVehicle
+---@field OnPlaneHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field InFireControlToPlayAnim:fun():bool
+---@field GetFireTargetRot:fun():FRotator
+---@field CustomPostNetReceivePhysicState:fun(Loc:FVector,Rot:FRotator,LinVel:FVector,AngVel:FVector)
+---@field GetObFreeCamera:fun():FRotator
+---@field GetObSmartCamera:fun():FRotator
+---@field TickOBSmartCamearInputEvent:fun(DeltaTime:float)
+---@field SyncSmartCameraInputUnReliable:fun(Input:FRotator,bFreeCamera:bool)
+---@field SyncSmartCameraInput:fun(Input:FRotator,bFreeCamera:bool)
+---@field OnRep_FreeCameraInput:fun()
+---@field OnRep_SmartCameraInput:fun()
+---@field CheckEasyMode:fun():bool
+---@field HaveVehicleInputEvent:fun():bool
+---@field ProcessPostNetReceivePhysicsState:fun()
+---@field SpeedYawERelease:fun()
+---@field SpeedYawEPress:fun()
+---@field SpeedYawQRelease:fun()
+---@field SpeedYawQPress:fun()
+---@field SpeedDownRelease:fun()
+---@field SpeedDownPress:fun()
+---@field SpeedUpRelease:fun()
+---@field SpeedUpPress:fun()
+---@field AfterAerofoilTick:fun(DeltaTime:float)
+---@field SendJetHitEngineHead:fun(OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field OnJetHitEngineHeadCollision:fun()
+---@field UpdateAerofoilVehicleAudio:fun(DeltaTime:float)
+---@field OnTouchMoveEvent:fun(Yaw:float,Pitch:float)
+---@field UpdateScreenLine:fun()
+---@field UpdateSmartCamera:fun(DeltaTime:float)
+---@field UpdateAerofoilEffects:fun(DeltaTime:float)
+---@field UpdateFireControl:fun(DeltaTime:float)
+---@field IsEasyMode:fun():bool
+---@field SetYawInput:fun(NewValue:float)
+---@field SetPitchInput:fun(NewValue:float)
+---@field SetRollInput:fun(NewValue:float)
+---@field SetThrottleInput:fun(NewValue:float,bFromUI:bool)
+---@field ClearAllInputState:fun()
+---@field AerofoilMovement UAerofoilMovementComponent
+---@field AirVehicleComponent UAirVehicleComponent
+---@field ThrottleInput float
+---@field RollInput float
+---@field YawInput float
+---@field PitchInput float
+---@field NoFuelTipsDisplayCooldown float
+---@field NoFuelTipsDisplayTime float
+---@field bUIThrottleInput bool
+---@field HighSpeedThreshold float
+---@field PropellerBone FName
+---@field PropellerEffect FName
+---@field PitchEffect FName
+---@field RollEffect FName
+---@field L_wingExplosionEffect FName
+---@field R_wingExplosionEffect FName
+---@field EngineExplosionEffect FName
+---@field L_wingExplosionEffect_static FName
+---@field R_wingExplosionEffect_static FName
+---@field EngineExplosionEffect_static FName
+---@field SpeedInKmPlayStaticPartExplosionEffect float
+---@field ShowEffectDiffThreshold float
+---@field MinShowEffectDisToLand float
+---@field RollChange bool
+---@field YawChange bool
+---@field PitchChange bool
+---@field CurCameraPitch float
+---@field DefaultPitchOffset float
+---@field SpeedInKmCanApplyCameraEffect float
+---@field HeightCanApplyCameraEffect float
+---@field CameraPitchCurveByAngularVel UCurveFloat
+---@field MaxCameraPitch float
+---@field MinCameraPitch float
+---@field PitchCameraSetting FInputInterpSetting
+---@field CameraYawCurveByAngularVel UCurveFloat
+---@field MaxCameraYaw float
+---@field CurCameraYaw float
+---@field YawCameraSetting FInputInterpSetting
+---@field CameraRollCurveByAngularVel UCurveFloat
+---@field RollCameraSetting FInputInterpSetting
+---@field MaxCameraRoll float
+---@field CurCameraRot FRotator
+---@field CurTargetOffset FVector
+---@field CurCameraRoll float
+---@field ForwardSpeedToRotSpeed float
+---@field JetCameraConfig FCameraOffsetData
+---@field MaxSpringArmLength float
+---@field NormalSpringArmLength float
+---@field ScreenLine FName
+---@field ValidShowScreenLineAngel float
+---@field ScreenLineCenterOffset FVector
+---@field ScreenForwardLength float
+---@field ForwardSpeedToSpringArmLength UCurveFloat
+---@field ForwardSpeedToTargetOffset UCurveVector
+---@field CameraInputSizeToResetTargetOffset float
+---@field CameraInputTargetInterpSpeed float
+---@field CameraInputTargetInterpThreshold float
+---@field bCameraInputCorrectToOriginal bool
+---@field MaxYawFireBtnInput float
+---@field MaxPitchFireBtnInput float
+---@field MaxTotalYawFireBtnInput float
+---@field MaxTotalPitchFireBtnInput float
+---@field TickEffectAndAudioTimer float
+---@field TickEffectAndAudioInterval float
+---@field bEnablePostTickScreenLine bool
+---@field bOnPressFireBtn bool
+---@field TotalFireRotPressInput FRotator
+---@field bLastCameraFireState bool
+---@field FireBtnInput FVector
+---@field FireInputScaleFactor float
+---@field DriverAimTraceProfileName FName
+---@field DriverAimTargetMaxDist float
+---@field DriverAimTargetMinDist float
+---@field DriverAimTargetLoc FVector
+---@field bHasDriverAimTargetLoc bool
+---@field Sfx_BrokenEngineLoop UAkAudioEvent
+---@field Sfx_BrokenEngineLoop_Team UAkAudioEvent
+---@field Sfx_NormalEngineLoop UAkAudioEvent
+---@field Sfx_NormalEngineLoop_Team UAkAudioEvent
+---@field Sfx_EngineExplosion UAkAudioEvent
+---@field Sfx_Wind UAkAudioEvent
+---@field Sfx_WingBrokenWind UAkAudioEvent
+---@field Sfx_WingExplosion UAkAudioEvent
+---@field SpeedToMotorRPM FVector4
+---@field Sfx_RollAudioEvent UAkAudioEvent
+---@field Sfx_RollStopAudioEvent UAkAudioEvent
+---@field RollDegreeCanPlayRollAudioEvent float
+---@field bPlayStopRollAudioEvent bool
+---@field WingSfxLoop FSTExtraVehicleSfxLoop
+---@field RollEventSfxLoop FSTExtraVehicleSfxLoop
+---@field EngineDestroyOnHitSpeed float
+---@field EngineDestroyOnHitThreshold float
+---@field EnginePowerOffOnHitThreshold float
+---@field VehicleEnginePartIndex int32
+---@field LWingPartIndex int32
+---@field RWingPartIndex int32
+---@field EngineDestroyToPowerEfficiency float
+---@field bEnableClearRPM bool
+---@field VehicleSpringArmString FString
+---@field ZeroInputConsumeFuelFactor float
+---@field bUsePreSimulateReplicatedMovement bool
+---@field bUseUseVehiclePhysicErrorCorrection bool
+---@field VehicleErrorCorrection FVehicleRigidBodyErrorCorrection
+---@field LastReceiveReplicatedMovementTime float
+---@field LerpReplicatedTime float
+---@field LastReplicatedMovement FRepMovement
+---@field PreSimulRotationDampFactor float
+---@field SmartCameraInput FRotator
+---@field FreeCameraInput FRotator
+---@field CurSmartCameraInput FRotator
+---@field CurFreeCameraInput FRotator
+---@field LerpSmartCameraInputSpeed float
+---@field LerpFreeSmartCameraInputSpeed float
+---@field SoundComponentWingRight UAkComponent
+---@field SoundComponentWingLeft UAkComponent
+---@field CameraComp UCameraComponent
+---@field FireControlStateCheckThreshold float
+---@field PlaneHeadMaterial UPhysicalMaterial
+---@field CheckPhysicsSyncType int32
+---@field FastBackSmartCameraTimer float
+---@field DefaultBackSmartCameraTime float
+---@field FastBackSmartCameraTimerSpeedThreshold float
+---@field FastBackSmartCameraTimerDisToLand float
+---@field VehicleUseTimeWarnList ULuaArrayHelper
+---@field AlreadyVehicleUseTimeWarnIdx int32
+---@field AntiCheatVehicleSpeed float
+---@field AntiCheatVehicleAltitude float

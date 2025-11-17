@@ -1,0 +1,2 @@
+---@class AUTSkillVolume:AVolume
+---@field Skills ULuaArrayHelper

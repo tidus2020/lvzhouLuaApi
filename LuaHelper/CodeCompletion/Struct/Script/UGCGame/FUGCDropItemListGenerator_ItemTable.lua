@@ -1,0 +1,6 @@
+---@class FUGCDropItemListGenerator_ItemTable
+---@field ProduceID int32
+---@field ProduceGroupID int32
+---@field CachedConfig FCommonDropItemConfig
+---@field DropConfigTable UUAEDataTable
+---@field DropRuleTable UUAEDataTable

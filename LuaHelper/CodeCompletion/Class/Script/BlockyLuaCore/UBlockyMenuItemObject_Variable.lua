@@ -1,0 +1,9 @@
+---@class UBlockyMenuItemObject_Variable:UBlockyMenuItemObject
+---@field NewArrayVariable:fun()
+---@field NewVariable:fun()
+---@field FilterAccess:fun(InAccess:EBlockyAccessType)
+---@field IsCurrentCategoryEmpty:fun():bool
+---@field IsPlayerBlackboard:fun():bool
+---@field FilterBlackboard:fun(bIsPlayerVar:bool)
+---@field IsBlackBoardVariable:fun():bool
+---@field Access EBlockyAccessType

@@ -1,0 +1,2 @@
+---@class FMeshAnimListData
+---@field AnimDataList ULuaArrayHelper

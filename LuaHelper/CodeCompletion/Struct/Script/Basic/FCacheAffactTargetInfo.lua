@@ -1,0 +1,7 @@
+---@class FCacheAffactTargetInfo
+---@field AffectTarget AActor
+---@field bIsResource bool
+---@field FinalAddValue float
+---@field ResValue FSoftObjectPath
+---@field bIsBool bool
+---@field bFinalBoolValue bool

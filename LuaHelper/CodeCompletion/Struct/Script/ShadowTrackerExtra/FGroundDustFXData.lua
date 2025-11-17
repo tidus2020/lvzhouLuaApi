@@ -1,0 +1,4 @@
+---@class FGroundDustFXData
+---@field Particle UParticleSystem
+---@field Scale FVector
+---@field Delay float

@@ -1,0 +1,2 @@
+---@class FMovePackLostRecord
+---@field ReportInterval float

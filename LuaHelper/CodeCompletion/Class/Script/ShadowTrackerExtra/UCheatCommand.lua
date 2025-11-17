@@ -1,0 +1,16 @@
+---@class UCheatCommand:UObject
+---@field FinishCommandWithInfo fun(InCommandTriggerController:ASTExtraPlayerController,InCommandResultInfo:FCheatCommandResultInfo)
+---@field FinishCommand fun(InCommandTriggerController:ASTExtraPlayerController,InCommandType:ECheatCommandType,InResultType:ECheatCommandResultType)
+---@field UpdateCommand:fun(InDeltaTime:float)
+---@field DoExecuteCommand:fun(InCommandInfo:FCheatCommandInfo,InCommandTriggerController:ASTExtraPlayerController):ECheatCommandResultType
+---@field IsInForbiddenState:fun(InCommandTriggerController:ASTExtraPlayerController,InCommandInfo:FCheatCommandInfo):bool
+---@field MarkCustomCoolingDown:fun(InCommandTriggerObj:UObject,InRealTime:float,InCommandInfo:FCheatCommandInfo):bool
+---@field IsInCustomCoolingdown:fun(InCommandTriggerObj:UObject,InRealTime:float,InCommandInfo:FCheatCommandInfo):bool
+---@field IsUseCustomCooldownTime:fun(InCommandTriggerObj:UObject,InCommandInfo:FCheatCommandInfo):bool
+---@field IsExceedCustomExecuteCountThreshold:fun(InCommandTriggerObj:UObject,InCommandInfo:FCheatCommandInfo):bool
+---@field IsUseCustomExecuteCountThreshold:fun(InCommandTriggerObj:UObject,InCommandInfo:FCheatCommandInfo):bool
+---@field IsPassCommandParamCheck:fun(InCommandInfo:FCheatCommandInfo,InCommandTriggerController:ASTExtraPlayerController):bool
+---@field TryExecuteCommand:fun(InCommandInfo:FCheatCommandInfo,InCommandTriggerController:ASTExtraPlayerController):ECheatCommandResultType
+---@field IsCommandResultSuccess fun(InResultType:ECheatCommandResultType):bool
+---@field HasCommandExecuteAuthority:fun():bool
+---@field ForbiddenPawnStateList ULuaArrayHelper

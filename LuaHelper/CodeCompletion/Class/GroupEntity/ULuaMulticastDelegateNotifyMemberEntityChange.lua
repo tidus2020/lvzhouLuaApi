@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNotifyMemberEntityChange
+---@field Add:fun(Callback:fun(NewActor:AActor,Index:int32,IsAdd:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewActor:AActor,Index:int32,IsAdd:bool),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class AAvatarShowcaseSyncActor_PeakCompete:AAvatarShowcaseSyncActor_SpecifyWeapon
+---@field OnRep_TeamInfo:fun()
+---@field SetTargetPlayerStates:fun(InputTargetPlayerState:ULuaArrayHelper)
+---@field TeamInfo FShowcaseTeamInfo

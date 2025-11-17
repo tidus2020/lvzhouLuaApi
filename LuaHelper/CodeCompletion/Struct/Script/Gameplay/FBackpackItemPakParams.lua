@@ -1,0 +1,4 @@
+---@class FBackpackItemPakParams
+---@field InstanceID uint64
+---@field Count int32
+---@field BinData ULuaArrayHelper

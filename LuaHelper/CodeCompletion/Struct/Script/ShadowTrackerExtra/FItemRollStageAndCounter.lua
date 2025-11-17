@@ -1,0 +1,5 @@
+---@class FItemRollStageAndCounter
+---@field eRollStage ERollState
+---@field RollTimeCounter int32
+---@field MaxValue int32
+---@field TombBox APlayerTombBox

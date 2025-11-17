@@ -1,0 +1,4 @@
+---@class UUAEPCUIStyleManager:UObject
+---@field AsyncLoadPCUIStyle:fun(PCUIStyle:FString,Load:bool)
+---@field CurrentApplyRefStyle ULuaArrayHelper
+---@field MobileToPCUIStyle ULuaMapHelper

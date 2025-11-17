@@ -1,0 +1,2 @@
+---@class FSTExtraAnimFM_CharacterData_Avatar
+---@field v_MoveVelocity FVector

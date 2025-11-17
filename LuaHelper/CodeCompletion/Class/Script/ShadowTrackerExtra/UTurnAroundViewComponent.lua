@@ -1,0 +1,5 @@
+---@class UTurnAroundViewComponent:UOnlyActorComponent
+---@field GetToString:fun():FString
+---@field FocusTurnData FFocusTargetItem
+---@field bTurnOnlyOnServer bool
+---@field MyChar ACharacter

@@ -1,0 +1,5 @@
+---@class FAnimNode_CurveSource
+---@field SourcePose FPoseLink
+---@field SourceBinding FName
+---@field Alpha float
+---@field CurveSource TScriptInterface

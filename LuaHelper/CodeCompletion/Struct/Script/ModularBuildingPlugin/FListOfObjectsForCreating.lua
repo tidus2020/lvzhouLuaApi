@@ -1,0 +1,3 @@
+---@class FListOfObjectsForCreating
+---@field SlotsForCreating ULuaArrayHelper
+---@field ListName FText

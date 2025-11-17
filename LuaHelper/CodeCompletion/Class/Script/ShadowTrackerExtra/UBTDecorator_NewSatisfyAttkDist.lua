@@ -1,0 +1,4 @@
+---@class UBTDecorator_NewSatisfyAttkDist:UBTDecorator
+---@field DefaultAttackDist float
+---@field bIsInversed bool
+---@field ExtraDistance float

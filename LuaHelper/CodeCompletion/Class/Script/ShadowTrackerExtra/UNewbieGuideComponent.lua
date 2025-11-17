@@ -1,0 +1,41 @@
+---@class UNewbieGuideComponent:UActorComponent
+---@field NewbieGuideOnSendNewbieMsg__DelegateSignature:fun(TipsID:int32,IsStart:bool,CurTipsItemIndex:int32)
+---@field NewbieGuideOnUIInfoIsValid__DelegateSignature:fun(CurID:int32,InMessage:FString)
+---@field NewbieGuideOnCreateWidget__DelegateSignature:fun(Widget:UUserWidget)
+---@field NewbieGuideOnConditionSucess__DelegateSignature:fun(CurID:int32,PassConditionCount:int32)
+---@field EnableNewbieGuideUI:fun(Index:int32,IsEnable:bool)
+---@field TestNewbieGuideUI:fun(Index:int32)
+---@field AddFinishedCount:fun(ID:int32)
+---@field GetFinishedCount:fun(ID:int32):int32
+---@field AddGuidPriority:fun(Index:int32,Priority:int32)
+---@field GetNewbieGuidInfo:fun():ULuaArrayHelper
+---@field ResetGuid:fun(Category:ENewbieGuidePlayerCategory,ModeID:int32)
+---@field FinishCurrentGuide:fun()
+---@field IsValid:fun(InItem:FNewbieGuideItem):bool
+---@field GetAllNewbieGuideItemDataAssetPathAndObject:fun():ULuaMapHelper
+---@field UnRegisterNewGuide:fun(NewbieGuideItem:UClass):bool
+---@field RegisterNewGuide:fun(NewbieGuideItemDataAsset:UClass):bool
+---@field GetIsAllowNewGuide:fun():bool
+---@field InitComponent:fun(_OwnerController:ASTExtraPlayerController,_FinishedTips:ULuaArrayHelper,_FinishedCounts:ULuaArrayHelper,curPlayerCategory:ENewbieGuidePlayerCategory)
+---@field SendNewbieMsg:fun(tipsID:int32,isStart:bool,tipsIndex:int32)
+---@field CheckConditonGuide:fun()
+---@field CurTipsID int32
+---@field IsStartShowingGuide bool
+---@field OpenNewbieGuideSwitch bool
+---@field GuideInterval float
+---@field MaxGuideLevel int32
+---@field items ULuaArrayHelper
+---@field RegisterItems ULuaArrayHelper
+---@field OwnerController ASTExtraPlayerController
+---@field FinishedTips ULuaArrayHelper
+---@field FinishedCounts ULuaArrayHelper
+---@field CurrentPlayerCategory ENewbieGuidePlayerCategory
+---@field bInitializationCompletesImmediatelyTick bool
+---@field bDataCompleteInitializationComplete bool
+---@field ZombieModeGuideInfo FZombieModeGuideInfo
+---@field pGuideTextTable UUAEDataTable
+---@field OnConditionSucess ULuaMulticastDelegateOnConditionSucess
+---@field OnCreateWidget ULuaMulticastDelegateOnCreateWidget
+---@field OnUIInfoIsValid ULuaMulticastDelegateOnUIInfoIsValid
+---@field OnSendNewbieMsg ULuaMulticastDelegateOnSendNewbieMsg
+---@field DebugModeID FString

@@ -1,0 +1,7 @@
+---@class FMagicFieldTargetFilter
+---@field bFilterEnemy bool
+---@field bFilterFriendly bool
+---@field bFilterNeutral bool
+---@field AllowedActorClasses ULuaArrayHelper
+---@field IgnoredActorClasses ULuaArrayHelper
+---@field bRequireLineOfSight bool

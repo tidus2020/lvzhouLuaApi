@@ -1,0 +1,1 @@
+---@class WeaponAnimList_PistolWithShield_FN57_C:UUAECharacterAnimListComponent

@@ -1,0 +1,7 @@
+---@class USTExtraBuffAction_AttrModify:UUAESkillActionBP
+---@field AuthorityOnly bool
+---@field AttrModifier FAttrModifyItem
+---@field bResetRemove bool
+---@field bAutoRemove bool
+---@field PawnStateListDisableModify ULuaArrayHelper
+---@field bRemoveBeforeAdd bool

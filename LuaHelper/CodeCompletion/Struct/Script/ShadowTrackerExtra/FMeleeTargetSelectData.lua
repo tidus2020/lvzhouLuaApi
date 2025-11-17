@@ -1,0 +1,8 @@
+---@class FMeleeTargetSelectData
+---@field FootBlockedScorePercent float
+---@field CandidateCheckOffset float
+---@field MaxDistance float
+---@field MinDistance float
+---@field bCalcAxisZ bool
+---@field MaxAngle float
+---@field MinAngle float

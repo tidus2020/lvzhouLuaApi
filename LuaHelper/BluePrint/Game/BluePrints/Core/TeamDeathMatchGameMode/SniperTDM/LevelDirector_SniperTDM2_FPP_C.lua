@@ -1,0 +1,4 @@
+---@class LevelDirector_SniperTDM2_FPP_C:ASTExtraLevelDirector
+---@field Solo_LoadedEvent:fun()
+---@field UserConstructionScript:fun()
+---@field DefaultSceneRoot USceneComponent

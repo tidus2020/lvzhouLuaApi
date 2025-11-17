@@ -1,0 +1,4 @@
+---@class UBTService_HomePetCheckState:UBTService
+---@field OutHomePetState FBlackboardKeySelector
+---@field InFollowState int32
+---@field FollowTargetBBName FName

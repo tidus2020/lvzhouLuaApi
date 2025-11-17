@@ -1,0 +1,4 @@
+---@class UEndUserSettings:UObject
+---@field bSendAnonymousUsageDataToEpic bool
+---@field bSendMeanTimeBetweenFailureDataToEpic bool
+---@field bAllowUserIdInUsageData bool

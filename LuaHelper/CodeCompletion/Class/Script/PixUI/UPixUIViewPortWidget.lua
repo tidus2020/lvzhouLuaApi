@@ -1,0 +1,20 @@
+---@class UPixUIViewPortWidget:UUserWidget
+---@field OnPixUITransformDelegate:fun(ePxWidgetTransFormType:EPxWidgetTransformType,nParam1:int32,nParam2:int32)
+---@field OnPixUIPromptDelegate:fun(fstrTip:FString,fstrDefault:FString):FString
+---@field OnPixUIConfirmDelegate:fun(fstrConfirmMsg:FString):bool
+---@field OnPixUIOpenDelegate:fun(fstrUrl:FString,fstrName:FString,fstrFeatures:FString,bReplace:bool):int32
+---@field ClosePxView:fun()
+---@field PostPxViewMessage:fun(fstrMessage:FString)
+---@field LoadPxViewFromGameAssetPath:fun(fstrAssetPath:FString):int32
+---@field LoadPxViewFromData:fun(arrayData:ULuaArrayHelper,fstrRootPath:FString):int32
+---@field LoadPxViewFromUrl:fun(fstrUrl:FString):int32
+---@field ClosePage:fun()
+---@field SendPxMessage:fun(fstrMessage:FString):FString
+---@field PostPxMessage:fun(fstrMessage:FString):int32
+---@field LoadPageFromGameAssetPath:fun(fstrAssetPath:FString):int32
+---@field LoadPageFromData:fun(arrayData:ULuaArrayHelper,fstrRootPath:FString):int32
+---@field LoadPageFromUrl:fun(fstrUrl:FString):int32
+---@field GetPixUIWidget:fun():UPixUIWidget
+---@field PixUIWidgetOpenDelegate ULuaDelegatePixUIWidgetOpenDelegate
+---@field PixUIWidgetConfirmDelegate ULuaDelegatePixUIWidgetConfirmDelegate
+---@field PixUIWidgetPromptDelegate ULuaDelegatePixUIWidgetPromptDelegate

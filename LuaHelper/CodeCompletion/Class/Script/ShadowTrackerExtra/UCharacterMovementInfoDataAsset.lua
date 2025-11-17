@@ -1,0 +1,3 @@
+---@class UCharacterMovementInfoDataAsset:UDataAsset
+---@field CharacterMovementClientSendMoveFPS ULuaArrayHelper
+---@field MoveCombineNetMoveDeltaFPS int32

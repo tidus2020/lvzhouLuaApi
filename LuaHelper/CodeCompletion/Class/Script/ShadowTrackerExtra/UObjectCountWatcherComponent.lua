@@ -1,0 +1,7 @@
+---@class UObjectCountWatcherComponent:UActorComponent
+---@field GetObjectsByCategory fun(WorldContextObject:UObject,Category:FName):ULuaArrayHelper
+---@field GetObjectByIndex:fun(Category:FName,Index:int32):UObject
+---@field GetObjectNum:fun(Category:FName):int32
+---@field RemoveObjectByIndex:fun(Category:FName,Index:int32):UObject
+---@field RemoveObject:fun(Category:FName,Object:UObject):int32
+---@field AddObject:fun(Category:FName,NewObject:UObject):int32

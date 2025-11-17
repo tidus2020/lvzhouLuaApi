@@ -1,0 +1,11 @@
+---@class FButtonCfg
+---@field MountTarget UWidget
+---@field MountTargetName FString
+---@field PlayStylePath FString
+---@field StopStylePath FString
+---@field PlayText FString
+---@field StopText FString
+---@field AnchorsData FAnchors
+---@field MarginData FMargin
+---@field Position FVector2D
+---@field ZOrder int32

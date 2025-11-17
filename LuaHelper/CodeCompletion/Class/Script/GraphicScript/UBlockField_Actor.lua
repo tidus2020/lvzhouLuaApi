@@ -1,0 +1,5 @@
+---@class UBlockField_Actor:UBlockField
+---@field SelectedActor AActor
+---@field FieldUniqueTag FName
+---@field CachedActorName FName
+---@field CachedActorTooltip FString

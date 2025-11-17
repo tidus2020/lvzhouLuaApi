@@ -1,0 +1,10 @@
+---@class UCharacterThrowComponent_Building:UCharacterThrowComponent
+---@field GetCalculatedThrowVelocityDirection:fun():FRotator
+---@field CheckThrowLimitation:fun(Reason:EThrowLimitation,OutOrigin:FVector):bool,EThrowLimitation,FVector
+---@field BP_CanThrowCheck:fun():bool
+---@field BP_CanAimCheck:fun():bool
+---@field ThrowablePitch FVector2D
+---@field ThrowableHeightOffset float
+---@field SpiralRadius float
+---@field bUseClampLimitPitch bool
+---@field ClampLimitPitch FVector2D

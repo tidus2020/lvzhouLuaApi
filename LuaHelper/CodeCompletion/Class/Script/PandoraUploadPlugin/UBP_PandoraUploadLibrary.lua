@@ -1,0 +1,8 @@
+---@class UBP_PandoraUploadLibrary:UBlueprintFunctionLibrary
+---@field BP_GetSavePath fun(strSavePath:FString):FString
+---@field BP_TcUploadCancel fun(nSessionId:int32):int32
+---@field BP_TcUploadVideFile fun(strSignature:FString,strVideoPath:FString,strCoverPath:FString,bEnableResume:bool,bEnableHttps:bool,strFileName:FString):int32
+---@field BP_TcUploadUnInit fun():int32
+---@field BP_TcUploadInit fun():int32
+---@field GetInstance fun():UBP_PandoraUploadLibrary
+---@field m_TcUploadEventDelegate ULuaMulticastDelegatem_TcUploadEventDelegate

@@ -1,0 +1,4 @@
+---@class UTriggerCondition_SpecifiedPlace:UTriggerCondition_Task
+---@field SetTriggerItemType:fun(TriggerItemType:ETaskTriggerItemType)
+---@field GetTriggerItemTypeFromData:fun(InDataSource:UVariableSet,outTriggerItemType:ETaskTriggerItemType):bool,ETaskTriggerItemType
+---@field SpecifiedTriggerItemType ETaskTriggerItemType

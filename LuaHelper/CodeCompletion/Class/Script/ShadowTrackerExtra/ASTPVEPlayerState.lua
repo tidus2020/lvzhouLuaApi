@@ -1,0 +1,10 @@
+---@class ASTPVEPlayerState:ASTExtraPlayerState
+---@field OnRep_KillStreakNum:fun()
+---@field KillStreakNum int32
+---@field MonsterKillTotalNum int32
+---@field MonsterHeadShootKillTotalNum int32
+---@field MonsterKillNumMap ULuaMapHelper
+---@field MonsterDamageAmount float
+---@field DamageFromMonsterAmount float
+---@field ZombieKillFlow ULuaArrayHelper
+---@field SurvivalSeconds int32

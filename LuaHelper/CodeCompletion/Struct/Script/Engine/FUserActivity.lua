@@ -1,0 +1,2 @@
+---@class FUserActivity
+---@field ActionName FString

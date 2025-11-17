@@ -1,0 +1,10 @@
+---@class USoundMix:UObject
+---@field bApplyEQ uint8
+---@field EQPriority float
+---@field EQSettings FAudioEQEffect
+---@field SoundClassEffects ULuaArrayHelper
+---@field InitialDelay float
+---@field FadeInTime float
+---@field Duration float
+---@field FadeOutTime float
+---@field bChanged uint8

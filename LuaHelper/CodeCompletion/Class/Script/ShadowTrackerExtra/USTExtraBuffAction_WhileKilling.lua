@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_WhileKilling:USTExtraBuffAction
+---@field WhileKilling:fun(Killee:uint32,Killer:uint32,OwnerUAECharacter:AUAECharacter,OwnerSTBaseBuffSystemComponent:USTBaseBuffSystemComponent,BuffName:FName)
+---@field GetLevelEventListener:fun():ULevelEventListener
+---@field LevelEventListenerKeySelector FUAEBlackboardKeySelector

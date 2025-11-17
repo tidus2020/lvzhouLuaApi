@@ -1,0 +1,3 @@
+---@class FGameAttributePair
+---@field CurrentValueAttr FGameAttributeContainer
+---@field MaxValueAttr FGameAttributeContainer

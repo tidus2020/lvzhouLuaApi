@@ -1,0 +1,3 @@
+---@class EPickerFromBlackboard_DataType
+---@field Actor int32
+---@field Circle int32

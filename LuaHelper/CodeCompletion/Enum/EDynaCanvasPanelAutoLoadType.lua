@@ -1,0 +1,3 @@
+---@class EDynaCanvasPanelAutoLoadType
+---@field Sync int32
+---@field ASync int32

@@ -1,0 +1,2 @@
+---@class UEnvQueryTest_PathfindingBatch:UEnvQueryTest_Pathfinding
+---@field ScanRangeMultiplier FAIDataProviderFloatValue

@@ -1,0 +1,3 @@
+---@class FAIPathNodeConnection
+---@field NextPathNodeID int32
+---@field Weight float

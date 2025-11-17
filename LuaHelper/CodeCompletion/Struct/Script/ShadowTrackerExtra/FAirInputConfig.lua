@@ -1,0 +1,5 @@
+---@class FAirInputConfig
+---@field RollInterpolation FInputInterpSetting
+---@field PitchInterpolation FInputInterpSetting
+---@field ThrottleForwardInterpolation FInputInterpSetting
+---@field ThrottleBackwardInterpolation FInputInterpSetting

@@ -1,0 +1,41 @@
+---@class UPKRoomNetAlienationData:URepViaPCNetAlienationData
+---@field RemovePlayerRelevant:fun(InPC:ASTExtraPlayerController)
+---@field AddPlayerRelevant:fun(InPC:ASTExtraPlayerController)
+---@field GetPlayerInfoUID fun(InInfo:FPKRoomPlayerInfo):FString
+---@field SetMyOwnerForNetRelevant:fun(InRoom:UPKRoomObj)
+---@field SortPlayerList:fun()
+---@field BPReceiveBeginDownCount:fun(worldtimes:float,stage:EPKRoomState,remianingtimes:float)
+---@field BroadcastBeginDownCount:fun(worldtimes:float,stage:EPKRoomState,remianingtimes:float)
+---@field BP_ShowFinishTips:fun()
+---@field BP_EarlyEnd:fun()
+---@field BP_PreDestroy:fun()
+---@field GetOwnerRole:fun():ENetRole
+---@field OnRep_RoomPlayerList:fun()
+---@field OnRep_Queuing:fun()
+---@field OnRep_RoomState:fun()
+---@field OnRep_RoomOwner:fun()
+---@field SetQueuing:fun(tmpQueuing:bool)
+---@field SetRoomOwnerPlayerKey:fun(InPlayerKey:uint32)
+---@field ChangeRoomState:fun(state:EPKRoomState)
+---@field UpdateScore:fun(scores:ULuaArrayHelper)
+---@field RemovePlayerInfo:fun(PC:ASTExtraPlayerController)
+---@field SetRoomTypeAndPKTimes:fun(InRoomType:int32,InPkTimes:int32)
+---@field SetRoomID:fun(TmpRoomID:int32)
+---@field AddPlayerInfo:fun(PC:ASTExtraPlayerController)
+---@field RoomID int32
+---@field PKRoomState EPKRoomState
+---@field RoomOwnerPlayerKey int64
+---@field RoomPlayerList ULuaArrayHelper
+---@field bQueuing bool
+---@field SortedPlayerList ULuaArrayHelper
+---@field RoomType int32
+---@field ReadyTime float
+---@field BeginTime float
+---@field MinBeginNumbers int32
+---@field MaxNumbers int32
+---@field bEnableAutoBegin bool
+---@field DisableTags ULuaArrayHelper
+---@field PKTimes float
+---@field TlogID int32
+---@field NetRelevantOwner UPKRoomObj
+---@field bHasEnd bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDestructed
+---@field Add:fun(Callback:fun(DestructedComponent:UPickUpWrapperDestructibleComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DestructedComponent:UPickUpWrapperDestructibleComponent),DelegateWrapper:UObject)

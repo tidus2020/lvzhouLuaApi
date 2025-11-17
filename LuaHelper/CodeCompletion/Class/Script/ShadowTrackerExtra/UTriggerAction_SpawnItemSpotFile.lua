@@ -1,0 +1,11 @@
+---@class UTriggerAction_SpawnItemSpotFile:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field bUseCountLimit bool
+---@field bReloadCookSpot bool
+---@field UseAttachToHoseActor bool
+---@field bActorSpread bool
+---@field SpreadSpeed float
+---@field SpreadInterval float
+---@field SpawnSpotFileLimitCfgList ULuaArrayHelper
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils
+---@field SpotDataSerialize FUAESpotDataSerialize

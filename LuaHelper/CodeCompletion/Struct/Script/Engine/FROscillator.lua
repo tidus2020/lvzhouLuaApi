@@ -1,0 +1,4 @@
+---@class FROscillator
+---@field Pitch FFOscillator
+---@field Yaw FFOscillator
+---@field Roll FFOscillator

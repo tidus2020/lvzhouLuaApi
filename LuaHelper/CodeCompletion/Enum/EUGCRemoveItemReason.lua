@@ -1,0 +1,5 @@
+---@class EUGCRemoveItemReason
+---@field Default int32
+---@field Transfer int32
+---@field ExceedCellCapacity int32
+---@field SortOut int32

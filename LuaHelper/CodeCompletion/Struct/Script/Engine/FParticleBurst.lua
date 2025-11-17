@@ -1,0 +1,4 @@
+---@class FParticleBurst
+---@field Count int32
+---@field CountLow int32
+---@field Time float

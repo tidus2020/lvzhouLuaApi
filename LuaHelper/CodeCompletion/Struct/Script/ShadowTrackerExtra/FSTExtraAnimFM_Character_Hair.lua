@@ -1,0 +1,3 @@
+---@class FSTExtraAnimFM_Character_Hair
+---@field b_UseHairAnimDynamics bool
+---@field v_MoveVelocityInWorldSpaceReverse FVector

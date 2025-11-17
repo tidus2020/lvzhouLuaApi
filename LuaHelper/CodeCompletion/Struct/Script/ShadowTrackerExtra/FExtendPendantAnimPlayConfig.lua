@@ -1,0 +1,4 @@
+---@class FExtendPendantAnimPlayConfig
+---@field bAlwaysPlayDefaultAnim bool
+---@field DefaultAnimParam FExtendPendantAnimPlayParam
+---@field RandomAnimParamList ULuaArrayHelper

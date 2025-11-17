@@ -1,0 +1,1 @@
+---@class SC_CirclePain_C:UScreenAppearanceProvider_Plane

@@ -1,0 +1,6 @@
+---@class ESnowballLaunchState
+---@field ESLS_None int32
+---@field ESLS_Pushing int32
+---@field ESLS_JumpingIn int32
+---@field ESLS_Launching int32
+---@field ESLS_Finish int32

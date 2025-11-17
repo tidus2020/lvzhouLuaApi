@@ -1,0 +1,3 @@
+---@class ULuaDelegateUGCPickupUsefulDelegate
+---@field Add:fun(Callback:fun(defineID:FItemDefineID,ReturnValue:FUGCItemUsefulType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(defineID:FItemDefineID,ReturnValue:FUGCItemUsefulType),DelegateWrapper:UObject)

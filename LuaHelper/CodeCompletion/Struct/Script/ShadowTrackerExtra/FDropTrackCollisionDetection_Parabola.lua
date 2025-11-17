@@ -1,0 +1,12 @@
+---@class FDropTrackCollisionDetection_Parabola
+---@field IterationMax int32
+---@field CollisionChannels ULuaArrayHelper
+---@field IgnoreActorClasses ULuaArrayHelper
+---@field bEnableDropInWater bool
+---@field GravityCoefficient float
+---@field ParabolicHigh float
+---@field AvoidLength float
+---@field StartOffset FVector
+---@field GroundOffset FVector
+---@field BisUseActorLoc bool
+---@field PrintDebugLogEx bool

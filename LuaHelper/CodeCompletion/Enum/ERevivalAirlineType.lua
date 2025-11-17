@@ -1,0 +1,5 @@
+---@class ERevivalAirlineType
+---@field NextCircle int32
+---@field Flight int32
+---@field Private int32
+---@field Scheduled int32

@@ -1,0 +1,2 @@
+---@class FIngameFriendChat
+---@field ChatList ULuaArrayHelper

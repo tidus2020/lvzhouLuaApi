@@ -1,0 +1,2 @@
+---@class UFieldOfViewTargetCategoryGetterInterface:UInterface
+---@field GetFieldOfViewTargetCategory:fun(Context:UObject):FString

@@ -1,0 +1,2 @@
+---@class UBTDecorator_Mob_IsHasState:UBTDecorator
+---@field MonsterAIState EMonsterState

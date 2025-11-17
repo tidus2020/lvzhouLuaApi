@@ -1,0 +1,3 @@
+---@class UBTTask_BattleField_FindTargetPTInHardPT:UBTTaskNode
+---@field InHardPTKey FBlackboardKeySelector
+---@field OutTargetPTKey FBlackboardKeySelector

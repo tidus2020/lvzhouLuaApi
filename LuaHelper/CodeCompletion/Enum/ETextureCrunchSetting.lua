@@ -1,0 +1,4 @@
+---@class ETextureCrunchSetting
+---@field TCS_Default int32
+---@field TCS_EnableCrunchCompression int32
+---@field TCS_DisableCrunchCompression int32

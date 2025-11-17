@@ -1,0 +1,10 @@
+---@class FBattleItemFeatureData
+---@field UnitWeight float
+---@field MaxCount int32
+---@field bUnique bool
+---@field bStackable bool
+---@field bEquippable bool
+---@field bConsumable bool
+---@field bAutoEquipAndDrop bool
+---@field SortingPriority int32
+---@field ItemType int32

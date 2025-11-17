@@ -1,0 +1,7 @@
+---@class ULevelSequence:UMovieSceneSequence
+---@field MovieScene UMovieScene
+---@field ObjectReferences FLevelSequenceObjectReferenceMap
+---@field BindingReferences FLevelSequenceBindingReferences
+---@field PossessedObjects_DEPRECATED ULuaMapHelper
+---@field DirectorBlueprint UBlueprint
+---@field DirectorClass UClass

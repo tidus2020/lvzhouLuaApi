@@ -1,0 +1,2 @@
+---@class UTaskParam_TableParam:UTaskParamBase
+---@field TaskTableParamType EUniversalTaskTableParamType

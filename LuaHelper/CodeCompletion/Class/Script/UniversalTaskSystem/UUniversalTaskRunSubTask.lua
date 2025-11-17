@@ -1,0 +1,4 @@
+---@class UUniversalTaskRunSubTask:UUniversalTaskActionNode
+---@field SubTaskPath FString
+---@field bDeplicatedTask bool
+---@field SubTask UUniversalTask

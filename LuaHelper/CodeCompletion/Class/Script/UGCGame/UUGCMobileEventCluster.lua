@@ -1,0 +1,11 @@
+---@class UUGCMobileEventCluster:UObject
+---@field GetNum:fun():int32
+---@field GetNameAt:fun(Index:int32):FName
+---@field FindValidDefaultName:fun():FName
+---@field RenameAt:fun(Index:int32,NewName:FName):bool
+---@field RemoveAt:fun(Index:int32)
+---@field Emplace:fun()
+---@field GetOuterObject:fun():UObject
+---@field ConditionArrayName FName
+---@field EventArrayName FName
+---@field EventDefaultNamePrefix FName

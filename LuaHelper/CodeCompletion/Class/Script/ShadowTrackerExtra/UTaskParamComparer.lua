@@ -1,0 +1,2 @@
+---@class UTaskParamComparer:UObject
+---@field CompareType EParamCompareType

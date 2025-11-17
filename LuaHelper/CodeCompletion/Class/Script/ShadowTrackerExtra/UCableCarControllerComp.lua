@@ -1,0 +1,16 @@
+---@class UCableCarControllerComp:UActorComponent
+---@field OnServerMoveEvent:fun(bIsMove:bool)
+---@field ServerMoveTo:fun(MoveLocation:FVector)
+---@field ServerLeaveCableCar:fun(Player:ASTExtraBaseCharacter,bCheckDeath:bool)
+---@field ServerEnterCableCar:fun(Player:ASTExtraBaseCharacter)
+---@field ServerRequestRun:fun()
+---@field ServerSetCableCarRunningState:fun(InCableCarRunningState:ECableCarRunningState)
+---@field EntranceOverlapTag FName
+---@field EnterOffsetLocations ULuaArrayHelper
+---@field StandOffsetYaw float
+---@field LeaveOffsetLocations ULuaArrayHelper
+---@field MoveComponent UCustomActorMoveComponent
+---@field EntranceOverlapComp UPrimitiveComponent
+---@field CableCarRunningState ECableCarRunningState
+---@field EntrancePlayers ULuaArrayHelper
+---@field InsidePlayers ULuaArrayHelper

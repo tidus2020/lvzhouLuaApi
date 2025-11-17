@@ -1,0 +1,8 @@
+---@class USTExtraBalloonMovementComponent:USTExtraAircraftMovementComponent
+---@field SinglePlayerAngle float
+---@field ForceOnlyMode bool
+---@field bUseAdapt bool
+---@field bSimulateOnClient bool
+---@field DisableGoDownHeight float
+---@field DeltaLinearScale float
+---@field DeltaAngularScale float

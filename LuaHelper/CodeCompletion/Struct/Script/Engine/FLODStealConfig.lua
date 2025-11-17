@@ -1,0 +1,3 @@
+---@class FLODStealConfig
+---@field StealerTileShortName FString
+---@field TargetTileShortName FString

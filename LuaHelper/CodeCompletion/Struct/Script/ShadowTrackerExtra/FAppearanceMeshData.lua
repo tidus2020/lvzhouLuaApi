@@ -1,0 +1,2 @@
+---@class FAppearanceMeshData
+---@field AppearanceMeshComp UStaticMeshComponent

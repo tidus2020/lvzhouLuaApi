@@ -1,0 +1,3 @@
+---@class UTriggerAction_RevivePlayerParachute:UTriggerAction
+---@field bWithBackpackItem bool
+---@field RevivalBackbackCfgs ULuaArrayHelper

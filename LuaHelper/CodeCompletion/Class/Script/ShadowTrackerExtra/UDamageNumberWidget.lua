@@ -1,0 +1,12 @@
+---@class UDamageNumberWidget:UHUDWidgetBase
+---@field DamageFont UFont
+---@field NumberList ULuaArrayHelper
+---@field MaxDamageHistoryCount int32
+---@field DamageHistoryLifeTime float
+---@field DefaultSpeedCurve UCurveVector
+---@field DamageNumberConfigArray ULuaArrayHelper
+---@field TargetDistanceBase float
+---@field HeadDamageTexture UTexture2D
+---@field HeadDamageTextureOffset FVector2D
+---@field HeadDamageTextureSize FVector2D
+---@field StylePolicyClass UClass

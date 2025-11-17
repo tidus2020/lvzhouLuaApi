@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActorOutLimitDelegate
+---@field Add:fun(Callback:fun(TargetActor:AActor,bIsDestroy:bool,bReactivated:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TargetActor:AActor,bIsDestroy:bool,bReactivated:bool),DelegateWrapper:UObject)

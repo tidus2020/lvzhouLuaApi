@@ -1,0 +1,10 @@
+---@class FStaticMeshSourceModel
+---@field BuildSettings FMeshBuildSettings
+---@field ReductionSettings FMeshReductionSettings
+---@field RemeshingSettings_DEPRECATED FSimplygonRemeshingSettings
+---@field bHasBeenSimplified bool
+---@field OptimizationSettings FGroupedStaticMeshOptimizationSettings
+---@field LODDistance_DEPRECATED float
+---@field ScreenSize float
+---@field SourceImportFilename FString
+---@field bImportWithBaseMesh bool

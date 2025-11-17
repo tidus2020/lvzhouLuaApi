@@ -1,0 +1,8 @@
+---@class URSHPipeline:UObject
+---@field RSHHandler URSHHandler
+---@field InComponents ULuaArrayHelper
+---@field BatchDescs ULuaArrayHelper
+---@field Refs FRSHRefenrence
+---@field MeshLODGroups ULuaArrayHelper
+---@field RSHActor ARSHActor
+---@field Config FRSHConfig

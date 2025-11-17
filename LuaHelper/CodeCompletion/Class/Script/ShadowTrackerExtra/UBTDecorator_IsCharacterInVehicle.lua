@@ -1,0 +1,4 @@
+---@class UBTDecorator_IsCharacterInVehicle:UBTDecorator
+---@field CharBlackboardKey FBlackboardKeySelector
+---@field bSpecificVehicleType bool
+---@field VechicleType ESTExtraVehicleBaseType

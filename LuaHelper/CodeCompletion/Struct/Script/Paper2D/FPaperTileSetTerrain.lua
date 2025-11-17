@@ -1,0 +1,3 @@
+---@class FPaperTileSetTerrain
+---@field TerrainName FString
+---@field CenterTileIndex int32

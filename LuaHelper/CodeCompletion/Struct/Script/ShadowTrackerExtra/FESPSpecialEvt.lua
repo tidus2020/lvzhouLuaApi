@@ -1,0 +1,3 @@
+---@class FESPSpecialEvt
+---@field CachedTabInf FEscapeSpecialEvt_TabRes
+---@field bTriggered bool

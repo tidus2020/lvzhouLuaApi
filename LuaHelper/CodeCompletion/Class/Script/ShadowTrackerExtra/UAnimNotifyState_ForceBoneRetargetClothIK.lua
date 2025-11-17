@@ -1,0 +1,16 @@
+---@class UAnimNotifyState_ForceBoneRetargetClothIK:UAnimNotifyState
+---@field NotifyEnd_NonAnim_ForceBoneRetargetClothIK fun(InTriggerActor:AActor,InForceIKStateParam:FAnimNotifyForceIKStateParam)
+---@field NotifyBegin_NonAnim_ForceBoneRetargetClothIK fun(InTriggerActor:AActor,InForceIKStateParam:FAnimNotifyForceIKStateParam)
+---@field bEnableTickDetect bool
+---@field bLeftHandIK bool
+---@field bRightHandIK bool
+---@field bLeftFootIK bool
+---@field bRightFootIK bool
+---@field ExcludeAvatarIDList ULuaArrayHelper
+---@field bLobbyLeftHandIK bool
+---@field bLobbyRightHandIK bool
+---@field bLobbyLeftFootIK bool
+---@field bLobbyRightFootIK bool
+---@field LobbyExcludeAvatarIDList ULuaArrayHelper
+---@field TriggerMesh UObject
+---@field TriggerAnim UObject

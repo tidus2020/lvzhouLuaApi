@@ -1,0 +1,2 @@
+---@class UUGCMobileCombinationPersistentDataAsset:UDataAsset
+---@field OperateImageList ULuaArrayHelper

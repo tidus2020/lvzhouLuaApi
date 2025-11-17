@@ -1,0 +1,3 @@
+---@class FTeamSegmentInfo
+---@field TeamID int32
+---@field SegmentID int32

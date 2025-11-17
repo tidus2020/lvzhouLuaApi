@@ -1,0 +1,8 @@
+---@class UCustomNetRelevantWithPC:UCustomNetRelevantBase
+---@field GetRelevantPC:fun():ULuaArrayHelper
+---@field ClearRelevantPC:fun()
+---@field RemoveRelevantPC:fun(PC:APlayerController)
+---@field AddRelevantPC:fun(PC:APlayerController)
+---@field bIsRelevant bool
+---@field bForceNetRelevant bool
+---@field PCs ULuaArrayHelper

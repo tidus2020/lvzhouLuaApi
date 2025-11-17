@@ -1,0 +1,5 @@
+---@class FPESkillWeaponHitCounterConfig
+---@field CounterType EPSkillEventWeaponHitCounterType
+---@field TargetValue FIntGetter
+---@field DamageTags FGameplayTagContainer
+---@field DamagePosition EPSkillEventWeaponHitPartType

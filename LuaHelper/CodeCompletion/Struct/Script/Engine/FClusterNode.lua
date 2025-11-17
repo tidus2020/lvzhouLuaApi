@@ -1,0 +1,7 @@
+---@class FClusterNode
+---@field BoundMin FVector
+---@field FirstChild int32
+---@field BoundMax FVector
+---@field LastChild int32
+---@field FirstInstance int32
+---@field LastInstance int32

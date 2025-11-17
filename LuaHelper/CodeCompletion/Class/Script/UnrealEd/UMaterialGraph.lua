@@ -1,0 +1,5 @@
+---@class UMaterialGraph:UEdGraph
+---@field Material UMaterial
+---@field MaterialFunction UMaterialFunction
+---@field RootNode UMaterialGraphNode_Root
+---@field OriginalMaterialFullName FString

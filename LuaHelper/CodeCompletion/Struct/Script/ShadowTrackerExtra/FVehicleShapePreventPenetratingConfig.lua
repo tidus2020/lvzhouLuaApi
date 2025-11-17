@@ -1,0 +1,8 @@
+---@class FVehicleShapePreventPenetratingConfig
+---@field bOverrideBlueprintConfig bool
+---@field bUseSphereSweepToPreventPenetrating bool
+---@field SphereSweepToPreventPenetrating_SphereRadius ULuaArrayHelper
+---@field SphereSweepToPreventPenetrating_Offset ULuaArrayHelper
+---@field bUseBoxOverlapToPreventPenetrating bool
+---@field BoxOverlapPreventPenetrating_BoxExtend ULuaArrayHelper
+---@field BoxOverlapPreventPenetrating_Offset ULuaArrayHelper

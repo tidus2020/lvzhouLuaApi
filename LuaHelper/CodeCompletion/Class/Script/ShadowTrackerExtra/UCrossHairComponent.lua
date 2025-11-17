@@ -1,0 +1,55 @@
+---@class UCrossHairComponent:UWeaponLogicBaseComponent
+---@field ShouldHandleCustomCrossHair:fun():bool
+---@field OnTableLoaded:fun(Table:UUAEDataTable)
+---@field HideCustomCrossHair:fun()
+---@field HandlePlayerSwitchCameraModeEvent:fun(Mode:EPlayerCameraMode)
+---@field OnSaveCustomCrossHair:fun()
+---@field OnSettingChanged:fun()
+---@field OnAsyncFinishShowUI:fun(UI:UWidget)
+---@field CheckShootHit:fun(InHitUIIconData:FWeaponHitUIIconData)
+---@field GetCrossHairData:fun():FWeaponCrossHairPerformData
+---@field DrawCrosshairTexture:fun(WeaponHudWidget:UHUDWidgetBase,CurCrossHairData:FWeaponCrossHairPerformData)
+---@field GetCurCrossHairDeviation:fun():float
+---@field CanWeaknessCross:fun():bool
+---@field StartWeaknessCrossHair:fun()
+---@field UpdateComponentTick:fun()
+---@field DrawWeaponCrosshairInner:fun(WeaponHudWidget:UHUDWidgetBase,DeltaTime:float)
+---@field CrossHairData ULuaArrayHelper
+---@field WeaknessCrossHairData ULuaArrayHelper
+---@field NeedWeakness bool
+---@field WeaknessTime float
+---@field WeaknessRateTime float
+---@field IsWeakness bool
+---@field PistolCenterDownDis float
+---@field bDrawDebugCrossHairCircleArea bool
+---@field DrawDebugCrossHairCircleAreaSteps float
+---@field bDrawDebugSpreadCircleArea bool
+---@field DrawDebugSpreadCircleAreaSteps float
+---@field RotateAngle float
+---@field bEnableRotateAngle bool
+---@field PlayerController ASTExtraPlayerController
+---@field bSkipPCTextureScale bool
+---@field ShootWeaponEntity UShootWeaponEntity
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field BulletTrackComp UBulletTrackComponent
+---@field CrossHairTextureNormal UTexture2D
+---@field CrossHairEmptyHand UTexture2D
+---@field CrossHairPistolEdge UTexture2D
+---@field CrossHairPistolCenter UTexture2D
+---@field CrossHairShotGun UTexture2D
+---@field bHasOverFunctionDrawWeaponCrosshairInner bool
+---@field bOverrideHitData bool
+---@field LastCheckTime float
+---@field bNeedDrawHitPoint bool
+---@field bIsHighfrequency bool
+---@field CheckHitWorldPoint FVector
+---@field CheckHitScreenPoint FVector2D
+---@field HitUIIconData FWeaponHitUIIconData
+---@field bEnablePreConfig bool
+---@field CustomCrossHairWidget UCrossHairWidget
+---@field ShowCrossHairState int32
+---@field UIName FName
+---@field bShowCustomCrossHair bool
+---@field bNeedNoShootIcon bool
+---@field SettingChangedListenerID uint64
+---@field bShouldDrawWhenDyingUsing bool

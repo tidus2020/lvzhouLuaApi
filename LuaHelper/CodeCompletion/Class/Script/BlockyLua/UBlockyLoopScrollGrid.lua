@@ -1,0 +1,6 @@
+---@class UBlockyLoopScrollGrid:UBlockyLoopScrollBase
+---@field ScrollToItem:fun(Index:int32)
+---@field ItemSize FVector2D
+---@field Padding FVector2D
+---@field bAlignGrid bool
+---@field bAlignAnimation bool

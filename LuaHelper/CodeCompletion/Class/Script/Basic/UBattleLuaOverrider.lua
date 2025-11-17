@@ -1,0 +1,3 @@
+---@class UBattleLuaOverrider:UBlueprintFunctionLibrary
+---@field TryToGetOptionalLuaExtend fun(ClassName:FString,OutLuaTemplate:FString):bool,FString
+---@field Init fun()

@@ -1,0 +1,27 @@
+---@class EUAESkillEvent
+---@field UAESkillEvent_None int32 @ 技能事件
+---@field GrenadeModeChange int32 @ 技能事件
+---@field ReadyToThrowGrenade int32 @ 技能事件
+---@field ThrowGrenade int32 @ 技能事件
+---@field SkillCancel int32 @ 技能事件
+---@field GrenadeTimeOut int32 @ 技能事件
+---@field SwitchWeapon int32 @ 技能事件
+---@field SwitchWeaponInterrupt int32 @ 技能事件
+---@field SwitchWeaponFinish int32 @ 技能事件
+---@field UnEquipWeapon int32 @ 技能事件
+---@field UnEquipWeaponFinish int32 @ 技能事件
+---@field SkillInterrupt int32 @ 技能事件
+---@field SkillPlayerDieInterrupt int32 @ 技能事件
+---@field PickItem int32 @ 技能事件
+---@field CanGiveInterrupt int32 @ 技能事件
+---@field BeginAccept int32 @ 技能事件
+---@field GivingInterrupt int32 @ 技能事件
+---@field ReceivingInterrupt int32 @ 技能事件
+---@field Hurt int32 @ 技能事件
+---@field DoorOperation int32 @ 技能事件
+---@field MovementActive int32 @ 技能事件
+---@field MovementInactive int32 @ 技能事件
+---@field MovementBounce int32 @ 技能事件
+---@field MovementStop int32 @ 技能事件
+---@field ChangePose int32 @ 技能事件
+---@field Land int32 @ 技能事件

@@ -1,0 +1,2 @@
+---@class UParticleModuleAccelerationBase:UParticleModule
+---@field bAlwaysInWorldSpace uint8

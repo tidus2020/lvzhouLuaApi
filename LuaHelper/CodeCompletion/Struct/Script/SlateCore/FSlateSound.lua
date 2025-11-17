@@ -1,0 +1,2 @@
+---@class FSlateSound
+---@field ResourceObject UObject

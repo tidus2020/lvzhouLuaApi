@@ -1,0 +1,5 @@
+---@class UHomeFishGroupInfo:UObject
+---@field KindId int32
+---@field FishGroupList ULuaArrayHelper
+---@field SlackFishGroup UHomeFishGroup
+---@field FockingCount ULuaArrayHelper

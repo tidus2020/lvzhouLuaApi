@@ -1,0 +1,2 @@
+---@class UStreamMediaSource:UBaseMediaSource
+---@field StreamUrl FString

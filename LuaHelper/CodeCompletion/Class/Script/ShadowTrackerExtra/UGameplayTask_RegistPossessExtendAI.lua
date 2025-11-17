@@ -1,0 +1,2 @@
+---@class UGameplayTask_RegistPossessExtendAI:UGameplayTask_RegistPossess
+---@field RegistPossessExtendAI fun(TaskOwner:UObject,TargetCharacter:ASTExtraBaseCharacter,Value:FRegistPossessValue):UGameplayTask_RegistPossessExtendAI

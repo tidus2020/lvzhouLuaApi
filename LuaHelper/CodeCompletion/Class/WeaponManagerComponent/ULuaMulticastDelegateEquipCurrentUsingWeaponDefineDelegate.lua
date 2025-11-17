@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateEquipCurrentUsingWeaponDefineDelegate
+---@field Add:fun(Callback:fun(DefineID:FItemDefineID,bEquiped:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DefineID:FItemDefineID,bEquiped:bool),DelegateWrapper:UObject)

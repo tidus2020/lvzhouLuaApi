@@ -1,0 +1,6 @@
+---@class UProjectileMovementPath_Homing:UProjectileMovementPathBase
+---@field OnTargetChange:fun(Pawn:APawn)
+---@field InitialSpeed float
+---@field ProjectileGravityScale float
+---@field Acceleration float
+---@field MaxSpeed float

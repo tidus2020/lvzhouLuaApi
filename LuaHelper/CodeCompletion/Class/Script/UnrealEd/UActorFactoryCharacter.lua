@@ -1,0 +1,1 @@
+---@class UActorFactoryCharacter:UActorFactory

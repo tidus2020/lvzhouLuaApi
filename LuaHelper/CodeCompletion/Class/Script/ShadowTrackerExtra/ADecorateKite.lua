@@ -1,0 +1,12 @@
+---@class ADecorateKite:AActor
+---@field ProcessAfterAttachToVehicle:fun()
+---@field OnRemoveModelFromVehicle:fun(VehicleBase:ASTExtraVehicleBase,SkillManager:UVehicleSkillManagerComponent)
+---@field OnAttachModelToVehicle:fun(VehicleBase:ASTExtraVehicleBase,SkillManager:UVehicleSkillManagerComponent)
+---@field OnRep_KiteSkillHandle:fun()
+---@field RecoveryKite:fun()
+---@field ConsumeKite:fun()
+---@field SetKiteSkillHandle:fun(SkillHandle:UVehicleKiteSkillHandle)
+---@field Mesh USkeletalMeshComponent
+---@field AttachedVehicle ASTExtraVehicleBase
+---@field AttachSocketName FName
+---@field KiteSkillHandle UVehicleKiteSkillHandle

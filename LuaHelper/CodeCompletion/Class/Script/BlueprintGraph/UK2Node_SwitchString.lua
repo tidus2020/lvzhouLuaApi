@@ -1,0 +1,3 @@
+---@class UK2Node_SwitchString:UK2Node_Switch
+---@field PinNames ULuaArrayHelper
+---@field bIsCaseSensitive uint8

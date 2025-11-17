@@ -1,0 +1,9 @@
+---@class UMobaVisualFieldFeature_Peer:UVisualFieldFeature_Peer
+---@field MobaVisualFieldFrame FMobaVisualFieldFrame
+---@field OnPeerVisualFieldMetaUpdated ULuaMulticastDelegateOnPeerVisualFieldMetaUpdated
+---@field HeroVisualDistance float
+---@field MinionVisualDistance float
+---@field MonsterVisualDistance float
+---@field AllPlayers ULuaArrayHelper
+---@field AllMinions ULuaArrayHelper
+---@field AllMonsters ULuaArrayHelper

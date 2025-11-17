@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerRescueOthersDelegate
+---@field Add:fun(Callback:fun(SavorKey:uint32,InjuredKey:uint32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SavorKey:uint32,InjuredKey:uint32),DelegateWrapper:UObject)

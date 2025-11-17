@@ -1,0 +1,4 @@
+---@class FCrossActorManager
+---@field Prototype UClass
+---@field SideActor AActor
+---@field SocketIndex int32

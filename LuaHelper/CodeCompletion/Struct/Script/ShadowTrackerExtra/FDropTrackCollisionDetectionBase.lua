@@ -1,0 +1,4 @@
+---@class FDropTrackCollisionDetectionBase
+---@field bRelativeOffset bool
+---@field bDrawDebug bool
+---@field DebugLineLifeTime float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTransPawnFinish
+---@field Add:fun(Callback:fun(NewPawn:APawn,OldPawn:APawn),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewPawn:APawn,OldPawn:APawn),DelegateWrapper:UObject)

@@ -1,0 +1,7 @@
+---@class FPESkillTransition
+---@field UID FString
+---@field Entry FPESkillTransitionEntryPin
+---@field Exit FPESkillTransitionExitPin
+---@field Conditions ULuaArrayHelper
+---@field Priority int32
+---@field OwnerSkill UPersistEffectSkill

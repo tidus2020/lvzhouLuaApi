@@ -1,0 +1,3 @@
+---@class UMaterialExpressionReflectionVectorWS:UMaterialExpression
+---@field CustomWorldNormal FExpressionInput
+---@field bNormalizeCustomWorldNormal uint8

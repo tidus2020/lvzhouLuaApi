@@ -1,0 +1,2 @@
+---@class FGameModeParams
+---@field CurrentGameModeState FName

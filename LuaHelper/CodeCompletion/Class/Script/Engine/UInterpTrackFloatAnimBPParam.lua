@@ -1,0 +1,4 @@
+---@class UInterpTrackFloatAnimBPParam:UInterpTrackFloatBase
+---@field AnimBlueprintClass UClass
+---@field AnimClass UClass
+---@field ParamName FName

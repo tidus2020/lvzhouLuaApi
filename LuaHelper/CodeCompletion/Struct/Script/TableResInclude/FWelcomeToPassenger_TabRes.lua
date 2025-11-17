@@ -1,0 +1,6 @@
+---@class FWelcomeToPassenger_TabRes
+---@field AvatarItemID_VoicePakageID FString
+---@field WelcomeToPassenger_VoiceProbability1 int32
+---@field WelcomeToPassenger_VoiceID1 int32
+---@field WelcomeToPassenger_VoiceProbability2 int32
+---@field WelcomeToPassenger_VoiceID2 int32

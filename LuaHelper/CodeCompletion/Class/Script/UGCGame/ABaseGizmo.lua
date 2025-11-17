@@ -1,0 +1,47 @@
+---@class ABaseGizmo:AActor
+---@field GetTransformProgressState:fun():bool
+---@field SetTransformProgressState:fun(bInProgress:bool,CurrentDomain:ETransformationDomain)
+---@field SetGizmoVisibility:fun(bVisible:bool)
+---@field ApplyTransformToTarget:fun(DeltaTransform:FTransform,TargetActors:ULuaArrayHelper,bIsFirstEdit:bool):bool
+---@field ShouldCustomTargetTransform:fun():bool
+---@field GetCustomAttachedActor:fun():AActor
+---@field ShouldAttachToActor:fun():bool
+---@field GetDragDirection:fun():FVector
+---@field OnActorTransformChanged:fun(DeltaTransform:float)
+---@field SetDomainSelected:fun(RuntimeTransformerComponent:UUGCMTransformerComponent,Domain:ETransformationDomain,bSelected:bool)
+---@field OnFixedDomainChange:fun(FixedDomain:ETransformationDomain)
+---@field GetHideAxises:fun():ULuaSetHelper
+---@field ClearHideAxises:fun()
+---@field HideGizmoAxis:fun(HideAxis:ETransformationDomain)
+---@field GetSnappedTransform:fun(outFinalDeltaBetweenTarAndSnapDelta:FTransform,DeltaTransform:FTransform,Domain:ETransformationDomain,SnappingValue:float,LookingVector:FVector):FTransform,FTransform
+---@field GetTransformationDomain:fun(ComponentHit:UActorComponent):ETransformationDomain
+---@field ScaleGizmoSceneNew:fun(CameraViewComponent:UCameraComponent,DeltaTransform:FTransform,Domain:ETransformationDomain,SelectedActor:AActor)
+---@field ScaleGizmoScene:fun(ReferenceLocation:FVector,ReferenceLookDirection:FVector,FieldOfView:float,DeltaTransform:FTransform,Domain:ETransformationDomain,SelectedActor:AActor)
+---@field GetDeltaTransform:fun(LookingVector:FVector,RayStartPoint:FVector,RayEvndPoint:FVector,Domain:ETransformationDomain,DragDomain:ETransformationDomain,Offset:FVector):FTransform
+---@field UpdateGizmoSpace:fun(SpaceType:ESpaceType)
+---@field GetGizmoType:fun():ETransformationType
+---@field OnGizmoStateChange ULuaMulticastDelegateOnGizmoStateChange
+---@field SelectedMesh ULuaArrayHelper
+---@field MaterialForSelection UMaterialInterface
+---@field OriginalMaterials ULuaArrayHelper
+---@field RootScene USceneComponent
+---@field ScalingScene USceneComponent
+---@field X_AxisBox UBoxComponent
+---@field Y_AxisBox UBoxComponent
+---@field Z_AxisBox UBoxComponent
+---@field X_AxisPivot USceneComponent
+---@field Y_AxisPivot USceneComponent
+---@field Z_AxisPivot USceneComponent
+---@field PreviousRayStartPoint FVector
+---@field PreviousRayEndPoint FVector
+---@field GizmoSceneScaleFactor float
+---@field GizmoSceneScaleFactorOrthographic float
+---@field CameraArcRadius float
+---@field CurrentSpaceType ESpaceType
+---@field HideAxises ULuaSetHelper
+---@field DragDirection FVector
+---@field DomainMap ULuaMapHelper
+---@field bTransformInProgress bool
+---@field bIsPrevRayValid bool
+---@field bCustomTargetTransform bool
+---@field bAttachToTarget bool

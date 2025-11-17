@@ -1,0 +1,6 @@
+---@class FCustomSkillLimit
+---@field ImportantMaxSpeed uint32
+---@field SkillMaxDistance uint32
+---@field bPullBackWhileReach bool
+---@field DelayType ECustomSkillDelayType
+---@field ForceEndCustomTimeWithDelay float

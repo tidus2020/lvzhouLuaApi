@@ -1,0 +1,4 @@
+---@class EWeaponSightType
+---@field NormalSight int32
+---@field AngleSight int32
+---@field WeaponSight int32

@@ -1,0 +1,18 @@
+---@class VH_SeaPlane_C:ASTExtraSeaPlaneVehicle
+---@field CancelDontDamage:fun()
+---@field SetDontDamageAndTime:fun(DontDamage:bool,Time:float)
+---@field CanLeaveVehilce:fun():bool
+---@field UserConstructionScript:fun()
+---@field STExtraMultiMovementManager USTExtraMultiMovementManagerComponent
+---@field STExtraFloatingVehicleMovement USTExtraFloatingVehicleMovementComponent
+---@field AnimList_Passager_R UUAEChaVehAnimListComponent
+---@field AirVehicle UAirVehicleComponent
+---@field HardreferenceUObject UHardreferenceUObject
+---@field MotorgliderFly UMotorgliderFlyComponent
+---@field Camera UCameraComponent
+---@field VehicleSpringArm UVehicleSpringArmComponent
+---@field AnimList_Passager UUAEChaVehAnimListComponent
+---@field UAEChaVehAnimList_driver UUAEChaVehAnimListComponent
+---@field ExplosionDamage_Air float
+---@field ExplosionDamage_Land float
+---@field DS_DontDamageTimer FTimerHandle

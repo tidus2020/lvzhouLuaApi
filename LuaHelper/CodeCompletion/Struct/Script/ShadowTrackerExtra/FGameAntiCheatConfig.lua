@@ -1,0 +1,5 @@
+---@class FGameAntiCheatConfig
+---@field bOpenExLaunchDirectHeightControl bool
+---@field VictimDistanceOvrride float
+---@field VsBackwardRangeForce int32
+---@field bReportSidBad bool

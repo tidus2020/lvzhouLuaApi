@@ -1,0 +1,13 @@
+---@class AAsianColorTargetLeaf:AAsianGameBaseTarget
+---@field DoPerformance:fun(_LeafState:TargetLeafState)
+---@field OnRep_LeafState:fun()
+---@field BPConfirmStateActive:fun(state:TargetLeafState)
+---@field ConfirmAliveByParentInServer:fun()
+---@field ConfirmDeactiveByParentInServer:fun()
+---@field ConfirmDiedByParentInServer:fun()
+---@field PostToParentActorWithController:fun(PC:ASTExtraPlayerController)
+---@field PostToParentActor:fun()
+---@field DoInZeroHealth:fun(Controller:ASTExtraPlayerController)
+---@field TeamIndex int32
+---@field ChildIndex int32
+---@field LeafState TargetLeafState

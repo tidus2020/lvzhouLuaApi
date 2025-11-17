@@ -1,0 +1,4 @@
+---@class UOverShoulderPerspective:UPerspectiveInterface
+---@field PoseStateChange:fun(State:ESTEPoseState):bool
+---@field CheckIsOverShoulder:fun():bool
+---@field OverShoulder:fun(bState:bool):bool

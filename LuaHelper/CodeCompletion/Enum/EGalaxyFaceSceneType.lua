@@ -1,0 +1,4 @@
+---@class EGalaxyFaceSceneType
+---@field GalaxyFaceSystem int32
+---@field Lobby int32
+---@field Fighting int32

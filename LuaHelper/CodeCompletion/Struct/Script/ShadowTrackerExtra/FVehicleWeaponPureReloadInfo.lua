@@ -1,0 +1,7 @@
+---@class FVehicleWeaponPureReloadInfo
+---@field RepIndex int32
+---@field bInPureReloading bool
+---@field ClipID int32
+---@field ClipNum int32
+---@field State EFreshWeaponStateType
+---@field bIsFailed bool

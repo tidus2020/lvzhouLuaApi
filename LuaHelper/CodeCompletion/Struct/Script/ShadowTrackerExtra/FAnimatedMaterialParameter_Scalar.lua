@@ -1,0 +1,3 @@
+---@class FAnimatedMaterialParameter_Scalar
+---@field MaterialParameterCurve UCurveFloat
+---@field MaterialParameterName FName

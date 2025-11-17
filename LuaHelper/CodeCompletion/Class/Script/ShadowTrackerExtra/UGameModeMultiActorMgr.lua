@@ -1,0 +1,34 @@
+---@class UGameModeMultiActorMgr:UGameModeBaseComponent
+---@field DropItemsFromPlayer:fun(Controller:APlayerController,ItemIDList:ULuaArrayHelper)
+---@field ConsumeItemFromPlayer:fun(Controller:APlayerController,ItemID:int32,Count:int32):bool
+---@field AddItemToPlayer:fun(Controller:APlayerController,ItemID:int32,Count:int32):bool
+---@field InitAIParams:fun(AIName:FString,InCharacter:AUAECharacter,InController:AAIController,ItemList:ULuaArrayHelper)
+---@field MoveToTransform:fun(DestinTrans:FTransform,PC:ASTExtraPlayerController)
+---@field SetCanAddPlayerToScean:fun(InValue:bool)
+---@field RemoveZoneEmptyInfo:fun(InZoneID:int32,InZoneIndex:int32)
+---@field RemoveEmptyInfo:fun()
+---@field RemoveAllZone:fun()
+---@field RemoveZoneInfo:fun(InZoneID:int32,InZoneIndex:int32)
+---@field RemoveZoneActor:fun(GameModeActor:AGameModeActor)
+---@field RemovePlayerFromScene:fun(Controller:APlayerController)
+---@field AddPlayerToZoneScene:fun(Controller:APlayerController,InZoneID:int32,InZoneIndex:int32):EAddPlayerResult
+---@field AddPlayerToTeamScene:fun(Controller:APlayerController,InZoneID:int32):EAddPlayerResult
+---@field AddPlayerToScene:fun(Controller:APlayerController,InZoneID:int32,bForceNew:bool):EAddPlayerResult
+---@field CreateZoneActor:fun(InZoneID:int32,InZoneIndex:int32):AGameModeActor
+---@field FindZoneActorWithPlayer:fun(Controller:APlayerController):AGameModeActor
+---@field FindZoneActor:fun(InZoneID:int32,InZoneIndex:int32):AGameModeActor
+---@field CalculateZoneIndex:fun(InZoneID:int32,bForceNew:bool):int32
+---@field GetMaxZoneCount:fun(InZoneID:int32):int32
+---@field GetTeamZoneIndexID:fun(InTeamID:int32,InZoneID:int32,OutZoneIndex:int32,CheckFull:bool):bool,int32
+---@field GetTeamZoneID:fun(InTeamID:int32,OutZoneID:int32,OutZoneIndex:int32,CheckFull:bool):bool,int32,int32
+---@field GetPlayerZoneID:fun(Controller:APlayerController,OutZoneID:int32,OutZoneIndex:int32):bool,int32,int32
+---@field PlayerIsInZone:fun(Controller:APlayerController):bool
+---@field IsZoneReady:fun(InZoneID:int32):bool
+---@field CanEnterZone:fun(InZoneID:int32,InZoneIndex:int32):bool
+---@field OnAsyncLoadClassComplete:fun(InZoneID:int32)
+---@field OnPlayerRealExit:fun(PC:APlayerController)
+---@field bExitLastZoneIfIn bool
+---@field bVerticalSpawnActor bool
+---@field AIKeyStartID int32
+---@field ZoneConfigs ULuaArrayHelper
+---@field ZonesList ULuaArrayHelper

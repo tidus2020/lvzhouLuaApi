@@ -1,0 +1,4 @@
+---@class FBlueprintInputKeyDelegateBinding
+---@field InputChord FInputChord
+---@field InputKeyEvent EInputEvent
+---@field FunctionNameToBind FName

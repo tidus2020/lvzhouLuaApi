@@ -1,0 +1,33 @@
+---@class UCustomHotSpotManager:UObject
+---@field GetLuaModule:fun():FString
+---@field SplitPositionKey64:fun(PositionKey:uint64,OutOffsetPositionX:int32,OutOffsetPositionY:int32):int32:int32
+---@field CombinePositionKey64:fun(OffsetPositionX:int32,OffsetPositionY:int32):uint64
+---@field SplitPositionKey:fun(PositionKey:uint32,OutOffsetPositionX:int32,OutOffsetPositionY:int32):int32:int32
+---@field CombinePositionKey:fun(OffsetPositionX:int32,OffsetPositionY:int32):uint32
+---@field GetFinalHotSpotDataListNum:fun():int32
+---@field IsCustomHotSpotSaveGame:fun(SaveGame:USaveGame):bool
+---@field ClearCustomHotSpotSaveGame:fun(bCompleteClear:bool)
+---@field ClearAllCustomHotSpotData:fun(bCompleteClear:bool)
+---@field ResizeRenderTarget2D:fun(TextureRenderTarget2D:UTextureRenderTarget2D,SizeX:int32,SizeY:int32)
+---@field DrawHotSpotRenderTarget2D:fun(TextureRenderTarget2D:UTextureRenderTarget2D)
+---@field ProcessHotSpotGrayDataList:fun(SizeX:int32,SizeY:int32,CurrentStage:int32,TotalStage:int32,bInitGrayDataList:bool):bool
+---@field GenerationFinalHotSpotDataList:fun(SaveGameList:ULuaArrayHelper,ViewportPixelSizeX:int32,ViewportPixelSizeY:int32,ViewportScale:float,SizeX:int32,SizeY:int32,UIRectLeft:float,UIRectTop:float,UIRectRight:float,UIRectBottom:float):bool
+---@field AddHotSpotLayoutData:fun(CustomType:int32,CenterPositionX:float,CenterPositionY:float,MinX:float,MinY:float,MaxX:float,MaxY:float)
+---@field UpdateCustomHotSpotItemData:fun(CustomType:int32,OffsetPositionX:float,OffsetPositionY:float)
+---@field FillCustomHotSpotSaveGame:fun(bCompleteClear:bool)
+---@field InitHotSpotSaveGame:fun():bool
+---@field Shutdown:fun()
+---@field Initialize:fun()
+---@field CustomHotSpotData FCustomHotSpotData
+---@field CustomTypeToMaxPositionKeyMap ULuaMapHelper
+---@field CustomTypeToLayoutDataMap ULuaMapHelper
+---@field FinalHotSpotDataList ULuaArrayHelper
+---@field FinalGrayDataList ULuaArrayHelper
+---@field HotSpotHighPixelDataMap ULuaMapHelper
+---@field RTHotSpotHighPixelDataMap ULuaMapHelper
+---@field PositionSamplingFractor int32
+---@field ViewportPixelThreshold int32
+---@field RTPixelThreshold int32
+---@field MaxUInt16Num int32
+---@field ViewportInteractionMaxNum int32
+---@field CustomHotSpotSaveGame UCustomHotSpotSaveGame

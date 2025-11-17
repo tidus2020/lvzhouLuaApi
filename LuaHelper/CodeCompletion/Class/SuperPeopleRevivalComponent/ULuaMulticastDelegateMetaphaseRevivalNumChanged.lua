@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMetaphaseRevivalNumChanged
+---@field Add:fun(Callback:fun(Num:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Num:int32),DelegateWrapper:UObject)

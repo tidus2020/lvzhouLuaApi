@@ -1,0 +1,7 @@
+---@class FOpAngleCfg
+---@field FacePitchMin float
+---@field FacePitchMax float
+---@field BackAngleMin float
+---@field BackAngleMax float
+---@field BackPitchMin float
+---@field BackPitchMax float

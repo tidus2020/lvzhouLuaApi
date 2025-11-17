@@ -1,0 +1,7 @@
+---@class FVisualFieldFeatureParam
+---@field VisualFieldFeatureClass UClass
+---@field VisualFieldUpdateInterval float
+---@field MaxVisualFieldDistanceSquared float
+---@field VisualCheckBoneList ULuaArrayHelper
+---@field DefaultFOVAngle float
+---@field VisualCheckChanelList ULuaArrayHelper

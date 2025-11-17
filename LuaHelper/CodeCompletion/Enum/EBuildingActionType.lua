@@ -1,0 +1,7 @@
+---@class EBuildingActionType
+---@field EBA_PreBuild int32
+---@field EBA_BuildAtScreenPos int32
+---@field EBA_DoubleClickBuild int32
+---@field EBA_CustomEventBuild int32
+---@field EBA_INTERNAL_SERVER_CHECK_TYPE int32
+---@field EBA_Max int32

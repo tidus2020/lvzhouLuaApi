@@ -1,0 +1,2 @@
+---@class URecordData_PawnInfoData:URecordData
+---@field KeyFrame ULuaArrayHelper

@@ -1,0 +1,8 @@
+---@class AStandInMeshActor:AActor
+---@field StaticMeshComponent UStaticMeshComponent
+---@field SubActors ULuaArrayHelper
+---@field SubObjects ULuaArrayHelper
+---@field bDirty bool
+---@field Settings FReplacementMeshSettings
+---@field Id FGuid
+---@field GameStandIn AActor

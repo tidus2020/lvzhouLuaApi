@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateVehicleChargingStateChangedDelegate
+---@field Add:fun(Callback:fun(bInCharging:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bInCharging:bool),DelegateWrapper:UObject)

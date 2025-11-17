@@ -1,0 +1,70 @@
+---@class AFutureCarrier:AActor
+---@field SetGMReviveParam:fun(DQSTime:float,DLHTime:float)
+---@field GetRandomBornLocation:fun():FVector
+---@field GoParachute:fun(Character:ASTExtraPlayerCharacter)
+---@field GetBackupPositionArray:fun():ULuaArrayHelper
+---@field GetBackupPosition:fun(index:int32):FVector2D
+---@field GetRandomLandPoint:fun(InPositions:ULuaArrayHelper,WhiteCircleCenter:FVector):FVector
+---@field IsValidLocation:fun(InOutPosition:FVector,StartHight:float,EndHight:float,bGetZ:bool):bool,FVector
+---@field CircleCenterDeviation:fun(WhiteCircleCenter:FVector):FVector
+---@field FindPointInWhiteCircle:fun(DeltaLength:float):FVector2D
+---@field SpawnCarrierSpline:fun(PawnClass:UClass):AActor
+---@field SwitchMapIcon:fun(index:int32)
+---@field GotoSleep:fun()
+---@field SpawnPickUp:fun()
+---@field GetPlayerList:fun():ULuaArrayHelper
+---@field ModifyPlayerList:fun(bAdd:bool,Character:ASTExtraBaseCharacter)
+---@field DestroyActorOnGround:fun()
+---@field Leave:fun()
+---@field HideMeshsOnPlayerOnGround:fun()
+---@field SceneCom USceneComponent
+---@field CurMoveType EFutureCarrierMoveType
+---@field FutureCarrierLeaveDelegate ULuaMulticastDelegateFutureCarrierLeaveDelegate
+---@field FutureCarrierPreLeaveDelegate ULuaMulticastDelegateFutureCarrierPreLeaveDelegate
+---@field FutureCarrierNoHumanDelegate ULuaMulticastDelegateFutureCarrierNoHumanDelegate
+---@field FutureCarrierBeforeRealLeaveDelegate ULuaMulticastDelegateFutureCarrierBeforeRealLeaveDelegate
+---@field FutureCarrierUniqueID int32
+---@field bEnableReviveGM bool
+---@field DelayQuitSpectating float
+---@field DelayLookHelicopter float
+---@field bNeedCleanState bool
+---@field InitialMoveType EFutureCarrierMoveType
+---@field ShipDirectionType ULuaMapHelper
+---@field MapCenter FVector2D
+---@field TeleportRepeaterPos ULuaArrayHelper
+---@field EnableRandomTarget bool
+---@field StopableType ULuaArrayHelper
+---@field UnstopableType ULuaArrayHelper
+---@field BackupPoints ULuaArrayHelper
+---@field PickRandomPointTimes int32
+---@field TeleportUpTag FName
+---@field bEnableLeave bool
+---@field ShipLeaveTime float
+---@field ShipPreLeaveTime float
+---@field PreLeaveMsgID int32
+---@field LeaveSpeedRate float
+---@field MapIconID int32
+---@field PlayerStateMapIconID int32
+---@field MiniMapOffset FVector
+---@field UpdateInterval float
+---@field bNeedChangeIcon bool
+---@field SpawnItemDelay float
+---@field PlayerLandDistanceMax float
+---@field PlayerLandHeightOffsetMax float
+---@field DynamicSplineMovementComponent UDynamicSplineMovementComponent
+---@field bEnableSleep bool
+---@field SleepDelay float
+---@field bEnableDelayRep bool
+---@field RepDelayTime float
+---@field bCustomNRF bool
+---@field NotRelevantDeltaZ float
+---@field NotRelevantHeightZ float
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float
+---@field ParaMoveDistance float
+---@field ReviveAreaRange float
+---@field ReviveAreaDeviation float
+---@field MarkSyncData FMarkSyncData
+---@field FutureCarrierPlayerList ULuaArrayHelper
+---@field MiniMapRecord ULuaMapHelper

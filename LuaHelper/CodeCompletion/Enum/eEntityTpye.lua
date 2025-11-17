@@ -1,0 +1,3 @@
+---@class eEntityTpye
+---@field Melee int32
+---@field Rnage int32

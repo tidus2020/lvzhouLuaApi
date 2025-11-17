@@ -1,0 +1,1 @@
+---@class UDSAgentNet:UDSNet

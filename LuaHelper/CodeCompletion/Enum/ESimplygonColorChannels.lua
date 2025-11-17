@@ -1,0 +1,4 @@
+---@class ESimplygonColorChannels
+---@field RGBA int32
+---@field RGB int32
+---@field L int32

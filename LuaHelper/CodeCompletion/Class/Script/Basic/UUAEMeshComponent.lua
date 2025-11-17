@@ -1,0 +1,16 @@
+---@class UUAEMeshComponent:USkeletalMeshComponent
+---@field ResetLODBias:fun()
+---@field SyncBoneVisibilityWithMaster:fun(InMasterBoneComp:USceneComponent)
+---@field SetUseMasterLOD:fun(IsUse:bool)
+---@field SetIsWeapon:fun(isWeapon:bool)
+---@field SetCharMode:fun(bMainChar:bool)
+---@field UpdateLODStatus:fun():bool
+---@field bMainCharMesh bool
+---@field bIsHidden bool
+---@field bIsUseMasterLOD bool
+---@field bUseBoneRetargetLODFeature bool
+---@field bDonotHiddenWhenHeadLOD2 bool
+---@field bDonotHiddenWhenSimulatedHeadHide bool
+---@field OnUAEMeshVisibleChanged ULuaMulticastDelegateOnUAEMeshVisibleChanged
+---@field OnUAEMeshHiddenInGameChanged ULuaMulticastDelegateOnUAEMeshHiddenInGameChanged
+---@field bCanFollowMasterBoneVisibility bool

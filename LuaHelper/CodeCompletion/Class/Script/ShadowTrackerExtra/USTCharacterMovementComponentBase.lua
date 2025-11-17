@@ -1,0 +1,46 @@
+---@class USTCharacterMovementComponentBase:UCharacterMovementComponent
+---@field SetAISimpleWalking:fun(Value:bool)
+---@field ClientPrintImportantLog:fun(Info:FImportantMoveLogInfo)
+---@field SyncClientMoveDebugInfo:fun(MoveLogInfo:FCharacterClientMoveLogInfo)
+---@field SyncServerMoveDebugInfo:fun(MoveLogInfo:FCharacterMoveLogInfo)
+---@field StopLogRecord:fun()
+---@field StartLogRecord:fun(Name:FString,MaxRecordCount:int32)
+---@field GetDebugState:fun():FString
+---@field SetIgnoreFallingDamageCount:fun(Value:int32)
+---@field SetCanWalkInWater:fun(Value:bool)
+---@field CanWalkInWater:fun():bool
+---@field SetCustomLandMoveMode:fun(NewCustomLandMovemode:ECustomMovmentMode,bPersistent:bool)
+---@field SetAllowablePositionErrorDistSquared:fun(DistanceSuared:float)
+---@field JumpCDOk:fun():bool
+---@field IsBoxPushStaticPawn:fun(Actor:AActor):bool
+---@field IsOpenSaveLastSweepFindFloorHit:fun(Actor:AActor):bool
+---@field IsStrictCustomMovementServerPriority:fun():bool
+---@field SetStrictCustomMovementServerPriority:fun(bValue:bool)
+---@field GetCustomMovementModeByTag:fun(Tag:FGameplayTag):ECustomMovmentMode
+---@field UnRegisterCustomMovementByTag:fun(Tag:FGameplayTag)
+---@field RegisterCustomMovementByTag:fun(Tag:FGameplayTag,CustomMovementCls:UClass,SkillID:int32)
+---@field SetCustomMovementEnableByTag:fun(Tag:FGameplayTag,bEnable:bool,bExitCurrentMovemode:bool)
+---@field GetCustomMovementInstanceByTag:fun(Tag:FGameplayTag):UCustomMovementBase
+---@field UnRegisterCustomMovement:fun(_CustomMovementMode:ECustomMovmentMode)
+---@field RegisterCustomMovement:fun(_CustomMovementMode:ECustomMovmentMode,CustomMovementCls:UClass,SkillID:int32)
+---@field SetCustomMovementEnable:fun(_CustomMovementMode:ECustomMovmentMode,bEnable:bool,bExitCurrentMovemode:bool)
+---@field GetCustomMovementInstance:fun(_CustomMovementMode:ECustomMovmentMode):UCustomMovementBase
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field CustomMovementMagagerCls UClass
+---@field CurrentCustomMovement UCustomMovementBase
+---@field CustomMovementManager UCustomMovementManager
+---@field WaitingForRegisterMovements ULuaArrayHelper
+---@field bUseNewResolvePenetration bool
+---@field bUseUEComputeFloorDist bool
+---@field MovePhysicsInfo FMovePhysicsInfoData
+---@field ApplyImpactPhysicsForcesCharacterMovementTickUsePostPhysics bool
+---@field OriginalPrimaryComponentTickGroup ETickingGroup
+---@field MultiJumpCD float
+---@field LastJumpTime float
+---@field LandToJumpCD float
+---@field AllowablePositionErrorDistSquared float
+---@field LastMoveHit FHitResult
+---@field LastSweepFindFloorHit FHitResult
+---@field ServerMoveLogInfo FCharacterMoveLogInfo
+---@field ClientMoveLogInfo FCharacterMoveLogInfo

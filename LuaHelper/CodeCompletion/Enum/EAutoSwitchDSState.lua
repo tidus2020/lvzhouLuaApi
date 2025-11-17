@@ -1,0 +1,5 @@
+---@class EAutoSwitchDSState
+---@field Idle int32
+---@field Switching int32
+---@field ForceSwitching int32
+---@field Closing int32

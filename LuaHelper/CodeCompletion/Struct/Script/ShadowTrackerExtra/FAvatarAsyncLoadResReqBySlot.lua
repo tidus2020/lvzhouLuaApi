@@ -1,0 +1,3 @@
+---@class FAvatarAsyncLoadResReqBySlot
+---@field SlotID int32
+---@field ResList ULuaArrayHelper

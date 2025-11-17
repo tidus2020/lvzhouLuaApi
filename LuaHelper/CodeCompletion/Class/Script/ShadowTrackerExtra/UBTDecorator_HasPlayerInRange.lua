@@ -1,0 +1,4 @@
+---@class UBTDecorator_HasPlayerInRange:UBTDecorator
+---@field InSearchRadius float
+---@field InExclusiveItemList ULuaArrayHelper
+---@field OutNearestPlayer FBlackboardKeySelector

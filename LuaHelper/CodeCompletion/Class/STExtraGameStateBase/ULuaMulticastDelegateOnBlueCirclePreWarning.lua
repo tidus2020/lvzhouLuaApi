@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBlueCirclePreWarning
+---@field Add:fun(Callback:fun(BlueCirclePreWarningTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BlueCirclePreWarningTime:float),DelegateWrapper:UObject)

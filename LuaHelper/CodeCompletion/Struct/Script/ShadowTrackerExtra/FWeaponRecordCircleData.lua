@@ -1,0 +1,4 @@
+---@class FWeaponRecordCircleData
+---@field centrePod FVector2D
+---@field radius float
+---@field OpenTime float

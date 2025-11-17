@@ -1,0 +1,9 @@
+---@class EInterpolationBlend
+---@field Linear int32
+---@field Cubic int32
+---@field Sinusoidal int32
+---@field EaseInOutExponent2 int32
+---@field EaseInOutExponent3 int32
+---@field EaseInOutExponent4 int32
+---@field EaseInOutExponent5 int32
+---@field MAX int32

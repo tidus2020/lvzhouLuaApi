@@ -1,0 +1,31 @@
+---@class UComboBoxString:UWidget
+---@field GetOptionCount:fun():int32
+---@field GetSelectedOption:fun():FString
+---@field SetSelectedOption:fun(Option:FString)
+---@field RefreshOptions:fun()
+---@field ClearSelection:fun()
+---@field ClearOptions:fun()
+---@field GetOptionAtIndex:fun(Index:int32):FString
+---@field FindOptionIndex:fun(Option:FString):int32
+---@field RemoveOption:fun(Option:FString):bool
+---@field AddOption:fun(Option:FString)
+---@field OnClosingEvent__DelegateSignature:fun()
+---@field OnOpeningEvent__DelegateSignature:fun()
+---@field OnSelectionChangedEvent__DelegateSignature:fun(SelectedItem:FString,SelectionType:ESelectInfo)
+---@field DefaultOptions ULuaArrayHelper
+---@field SelectedOption FString
+---@field WidgetStyle FComboBoxStyle
+---@field ItemStyle FTableRowStyle
+---@field ContentPadding FMargin
+---@field MaxListHeight float
+---@field HasDownArrow bool
+---@field EnableGamepadNavigationMode bool
+---@field Font FSlateFontInfo
+---@field ForegroundColor FSlateColor
+---@field bIsFocusable bool
+---@field bForceNotify bool
+---@field OnGenerateWidgetEvent ULuaDelegateOnGenerateWidgetEvent
+---@field OnGenerateSelectWidgetEvent ULuaDelegateOnGenerateSelectWidgetEvent
+---@field OnSelectionChanged ULuaMulticastDelegateOnSelectionChanged
+---@field OnOpening ULuaMulticastDelegateOnOpening
+---@field OnClosing ULuaMulticastDelegateOnClosing

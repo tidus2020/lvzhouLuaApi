@@ -1,0 +1,3 @@
+---@class UAnimNotifyState_DrawMeleeDamageCollision:UAnimNotifyState
+---@field OptionalDamageStrategyClass UClass
+---@field DrawLifeTime float

@@ -1,0 +1,4 @@
+---@class UDestroySessionCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field DestroySession fun(WorldContextObject:UObject,PlayerController:APlayerController):UDestroySessionCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

@@ -1,0 +1,2 @@
+---@class FUGCItemEntityGenerator_BackPack
+---@field PickupReason EBattleItemPickupReason

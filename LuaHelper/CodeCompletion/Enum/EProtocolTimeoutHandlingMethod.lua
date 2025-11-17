@@ -1,0 +1,3 @@
+---@class EProtocolTimeoutHandlingMethod
+---@field ExceptionReport int32
+---@field Crash int32

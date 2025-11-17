@@ -1,0 +1,5 @@
+---@class FWS_UIMsgParams
+---@field Message FString
+---@field ModuleName FString
+---@field bWithParams bool
+---@field Params ULuaArrayHelper

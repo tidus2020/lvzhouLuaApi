@@ -1,0 +1,7 @@
+---@class USTExtraBattleItemHandleBase:ULuaBattleItemHandleBase
+---@field OwningBackpackComponent UBackpackComponent
+---@field OwningPlayerController ASTExtraPlayerController
+---@field OwningAIController ABaseAIController
+---@field OwningCharacter ASTExtraBaseCharacter
+---@field WrapperPutdownTrans FTransform
+---@field SourceWrapperTrans FTransform

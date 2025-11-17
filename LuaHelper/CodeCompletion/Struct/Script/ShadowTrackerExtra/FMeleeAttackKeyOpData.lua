@@ -1,0 +1,2 @@
+---@class FMeleeAttackKeyOpData
+---@field SingleClickTimeThreshold float

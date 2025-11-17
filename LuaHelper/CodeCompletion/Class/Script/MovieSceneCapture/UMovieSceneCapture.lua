@@ -1,0 +1,8 @@
+---@class UMovieSceneCapture:UObject
+---@field CaptureType FCaptureProtocolID
+---@field ProtocolSettings UMovieSceneCaptureProtocolSettings
+---@field Settings FMovieSceneCaptureSettings
+---@field bUseSeparateProcess bool
+---@field bCloseEditorWhenCaptureStarts bool
+---@field AdditionalCommandLineArguments FString
+---@field InheritedCommandLineArguments FString

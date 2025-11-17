@@ -1,0 +1,7 @@
+---@class UBTTask_GunLocIDToPoint:UBTTaskNode
+---@field IDToPointType EGunLocIDToPointType
+---@field GunLocIDBBKey FBlackboardKeySelector
+---@field TargetPointBBKey FBlackboardKeySelector
+---@field RunAwayDistance float
+---@field RunAwayRandomRadius float
+---@field RunAwayRandomTimes int32

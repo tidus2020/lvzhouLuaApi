@@ -1,0 +1,12 @@
+---@class FAPPayResponseInfo
+---@field resultCode int32
+---@field payState int32
+---@field provideState int32
+---@field netState int32
+---@field realSaveNum int32
+---@field payItem int32
+---@field payChannel FString
+---@field resultMsg FString
+---@field resultInerCode FString
+---@field isReprovide bool
+---@field billno FString

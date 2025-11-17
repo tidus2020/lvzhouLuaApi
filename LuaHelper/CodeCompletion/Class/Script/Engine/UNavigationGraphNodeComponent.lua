@@ -1,0 +1,4 @@
+---@class UNavigationGraphNodeComponent:USceneComponent
+---@field Node FNavGraphNode
+---@field NextNodeComponent UNavigationGraphNodeComponent
+---@field PrevNodeComponent UNavigationGraphNodeComponent

@@ -1,0 +1,3 @@
+---@class FBlockyLogItemMetaInfo
+---@field BlockId FString
+---@field ParentBlockId FString

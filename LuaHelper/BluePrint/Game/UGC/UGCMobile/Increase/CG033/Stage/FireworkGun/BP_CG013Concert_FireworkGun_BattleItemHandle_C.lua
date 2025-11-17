@@ -1,0 +1,1 @@
+---@class BP_CG013Concert_FireworkGun_BattleItemHandle_C:BP_Pistol_FireworkGun_BattleItemHandle_NewYear_C

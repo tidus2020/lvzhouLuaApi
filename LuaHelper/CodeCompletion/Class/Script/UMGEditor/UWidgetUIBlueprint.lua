@@ -1,0 +1,3 @@
+---@class UWidgetUIBlueprint:UWidgetBlueprint
+---@field DefaultWidgetTree UWidgetTree
+---@field ReadOnlyWidgetTree UWidgetTree

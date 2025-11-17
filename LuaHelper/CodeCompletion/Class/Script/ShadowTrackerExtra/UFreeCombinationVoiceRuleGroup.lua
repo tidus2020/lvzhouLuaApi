@@ -1,0 +1,11 @@
+---@class UFreeCombinationVoiceRuleGroup:UObject
+---@field RequestDeactiveRules:fun(Rules:ULuaArrayHelper)
+---@field RequestActiveRules:fun(RulesPath:ULuaMapHelper)
+---@field Tick:fun(DeltaTime:float)
+---@field Component UFreeCombinationVoiceComponent
+---@field Customize UFreeCombinationVoiceCustomize
+---@field OnTick ULuaMulticastDelegateOnTick
+---@field NeedActiveRules ULuaMapHelper
+---@field ActiveRules ULuaMapHelper
+---@field AsyncLoadSerialNumber int32
+---@field AsyncLoadIDs ULuaSetHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRepServerTimeSeconds
+---@field Add:fun(Callback:fun(NewServerTimeSeconds:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewServerTimeSeconds:float),DelegateWrapper:UObject)

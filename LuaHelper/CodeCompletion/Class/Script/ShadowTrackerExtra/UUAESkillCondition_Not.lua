@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_Not:UUAESkillCondition
+---@field Condition UUAEBaseSkillCondition

@@ -1,0 +1,5 @@
+---@class UUAESkillAction_PickerToBB:UUAESkillAction
+---@field InnerPicker UUAESkillPicker
+---@field PickedActorKey FUAEBlackboardKeySelector
+---@field PickedClassKey FUAEBlackboardKeySelector
+---@field PickedActorResult FUAEBlackboardKeySelector

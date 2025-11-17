@@ -1,0 +1,10 @@
+---@class AShootingPlane:AActivityBaseActor
+---@field OwnerPC APlayerController
+---@field AIClass UClass
+---@field HitRange float
+---@field HitDamage float
+---@field bTickUpadateSocketOffset bool
+---@field bTickUpadateTargetOffset bool
+---@field bCheckEnemyHit bool
+---@field CameraOffsetComp USceneComponent
+---@field SpringArmComp USTExtraVehicleSpringArmComponent

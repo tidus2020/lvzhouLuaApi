@@ -1,0 +1,6 @@
+---@class FExFootIKInfo
+---@field IKBoneOrSocketName FName
+---@field FixedBoneOrSocketName FName
+---@field IKBoneOrSocketOffset FVector
+---@field IKEffectorOffset FVector
+---@field IKEffectorRotation FRotator

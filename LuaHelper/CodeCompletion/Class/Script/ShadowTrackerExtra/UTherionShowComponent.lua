@@ -1,0 +1,6 @@
+---@class UTherionShowComponent:UGameModeBaseComponent
+---@field NotifyGameFightingStatePassedTimeCallback:fun(InPassedTime:int32)
+---@field OnGameEnterFinish:fun()
+---@field OnGameEnterFight:fun()
+---@field TherionShowTriggerInfo ULuaMulticastDelegateTherionShowTriggerInfo
+---@field DataSource UGMDataSource_TherionShow

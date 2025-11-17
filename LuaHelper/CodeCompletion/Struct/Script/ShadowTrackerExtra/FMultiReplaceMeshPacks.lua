@@ -1,0 +1,4 @@
+---@class FMultiReplaceMeshPacks
+---@field bIgnoreDefaultChildSlotItem bool
+---@field Flags ULuaArrayHelper
+---@field MeshPackItem FMeshPackage

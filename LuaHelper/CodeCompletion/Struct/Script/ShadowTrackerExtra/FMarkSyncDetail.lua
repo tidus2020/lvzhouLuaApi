@@ -1,0 +1,7 @@
+---@class FMarkSyncDetail
+---@field InstanceID int32
+---@field StateID int32
+---@field TemplateID int32
+---@field Coordination FVector
+---@field ItemType ECommMiniMapItemType
+---@field ChangeBit bool

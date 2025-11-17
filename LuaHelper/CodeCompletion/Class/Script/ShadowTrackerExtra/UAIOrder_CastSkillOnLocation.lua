@@ -1,0 +1,4 @@
+---@class UAIOrder_CastSkillOnLocation:UAIOrder
+---@field SkillIndex int32
+---@field Location FVector
+---@field Radius float

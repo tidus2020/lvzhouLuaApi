@@ -1,0 +1,2 @@
+---@class UFourBeastComponent:UActorComponent
+---@field BeastType EBeastType

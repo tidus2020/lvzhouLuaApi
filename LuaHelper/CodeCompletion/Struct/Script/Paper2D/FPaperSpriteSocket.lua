@@ -1,0 +1,3 @@
+---@class FPaperSpriteSocket
+---@field LocalTransform FTransform
+---@field SocketName FName

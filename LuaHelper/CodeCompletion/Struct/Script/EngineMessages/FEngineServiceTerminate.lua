@@ -1,0 +1,2 @@
+---@class FEngineServiceTerminate
+---@field UserName FString

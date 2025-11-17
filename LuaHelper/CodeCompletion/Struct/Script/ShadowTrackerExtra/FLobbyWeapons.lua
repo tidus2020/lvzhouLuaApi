@@ -1,0 +1,5 @@
+---@class FLobbyWeapons
+---@field WeaponTemp1 ASTExtraWeapon
+---@field bWeaponTemp1Used bool
+---@field WeaponTemp2 ASTExtraWeapon
+---@field bWeaponTemp2Used bool

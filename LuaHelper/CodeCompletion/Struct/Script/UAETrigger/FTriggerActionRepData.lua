@@ -1,0 +1,5 @@
+---@class FTriggerActionRepData
+---@field RepID int64
+---@field UID int64
+---@field ActionClassName FString
+---@field ParamDatas ULuaArrayHelper

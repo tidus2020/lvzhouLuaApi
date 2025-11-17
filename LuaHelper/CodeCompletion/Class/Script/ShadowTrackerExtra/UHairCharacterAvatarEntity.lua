@@ -1,0 +1,4 @@
+---@class UHairCharacterAvatarEntity:UCharacterAvatarEntity
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field ApplyAnimation:fun()
+---@field DelayApplyAnimFrameCount int32

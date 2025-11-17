@@ -1,0 +1,2 @@
+---@class USoundNodeDoppler:USoundNode
+---@field DopplerIntensity float

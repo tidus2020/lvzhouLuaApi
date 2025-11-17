@@ -1,0 +1,16 @@
+---@class USTQuadrupedCharacterVaultComp:UPlayerVaultComponent
+---@field OnVaultEnd:fun()
+---@field IsVaulting:fun():bool
+---@field RealStartVault:fun(dis:float,height:float,length:float,VaultKey:FString,startPos:FVector,endPos:FVector,vaultRot:FRotator,checkActor:AActor,crossblockMaxFall:float,crossblockMaxDis:float,hitpoint:FVector,movedir:FRotator,bCheckDynamicBlock:bool)
+---@field GetCurVaultEndPos:fun():FVector
+---@field bSetStartRotationWithCurveRootMotion bool
+---@field RotationCurveRootMotionAngleLimit float
+---@field RotationConfigs ULuaArrayHelper
+---@field bCalcVelocity bool
+---@field bEnableSlideAlongSurface bool
+---@field bNeedConstraintOnNavMesh bool
+---@field CurveRootMotionKeyName FName
+---@field bPauseFollowWhenStartVault bool
+---@field bResetMeshRelativeRotationWhenStartVault bool
+---@field bInRotationCurveRootMotion bool
+---@field StartCheckActor AActor

@@ -1,0 +1,17 @@
+---@class FAnimNode_LookAt
+---@field BoneToModify FBoneReference
+---@field LookAtBone_DEPRECATED FBoneReference
+---@field LookAtSocket_DEPRECATED FName
+---@field LookAtTarget FBoneSocketTarget
+---@field LookAtLocation FVector
+---@field LookAtAxis_DEPRECATED EAxisOption
+---@field CustomLookAtAxis_DEPRECATED FVector
+---@field LookAt_Axis FAxis
+---@field bUseLookUpAxis bool
+---@field LookUpAxis_DEPRECATED EAxisOption
+---@field CustomLookUpAxis_DEPRECATED FVector
+---@field LookUp_Axis FAxis
+---@field LookAtClamp float
+---@field InterpolationType EInterpolationBlend
+---@field InterpolationTime float
+---@field InterpolationTriggerThreashold float

@@ -1,0 +1,3 @@
+---@class FCharacterMovementServerMoveSubframe
+---@field MovementOwner USTCharacterMovementComponent
+---@field ClientMoveDataCache ULuaArrayHelper

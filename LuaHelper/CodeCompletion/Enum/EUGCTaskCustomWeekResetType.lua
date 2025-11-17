@@ -1,0 +1,8 @@
+---@class EUGCTaskCustomWeekResetType
+---@field Monday int32 @ 活跃任务线周重置类型枚举
+---@field Tuesday int32 @ 活跃任务线周重置类型枚举
+---@field Wednesday int32 @ 活跃任务线周重置类型枚举
+---@field Thursday int32 @ 活跃任务线周重置类型枚举
+---@field Friday int32 @ 活跃任务线周重置类型枚举
+---@field Saturday int32 @ 活跃任务线周重置类型枚举
+---@field Sunday int32 @ 活跃任务线周重置类型枚举

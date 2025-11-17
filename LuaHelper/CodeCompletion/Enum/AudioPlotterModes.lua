@@ -1,0 +1,4 @@
+---@class AudioPlotterModes
+---@field NonEdit int32
+---@field Edit int32
+---@field Modify int32

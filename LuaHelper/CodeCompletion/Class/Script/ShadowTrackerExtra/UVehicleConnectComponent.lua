@@ -1,0 +1,7 @@
+---@class UVehicleConnectComponent:UVehicleComponent
+---@field CurrentLevel int32
+---@field RelativeLocationA FVector
+---@field RelativeLocationB FVector
+---@field bCanSeparateConnect bool
+---@field VehicleOwner ASTExtraVehicleBase
+---@field mapRecordVehicleItemHandle ULuaMapHelper

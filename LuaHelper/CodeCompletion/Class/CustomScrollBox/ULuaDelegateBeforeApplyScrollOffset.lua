@@ -1,0 +1,3 @@
+---@class ULuaDelegateBeforeApplyScrollOffset
+---@field Add:fun(Callback:fun(Target:UCustomScrollBox,CurOffset:float,IsRightClickScroll:bool,ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Target:UCustomScrollBox,CurOffset:float,IsRightClickScroll:bool,ReturnValue:float),DelegateWrapper:UObject)

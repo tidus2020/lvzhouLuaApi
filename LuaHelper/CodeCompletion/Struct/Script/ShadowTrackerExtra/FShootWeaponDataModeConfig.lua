@@ -1,0 +1,3 @@
+---@class FShootWeaponDataModeConfig
+---@field WeaponLogicCompTemplateConfigList ULuaArrayHelper
+---@field bDisableScopeIn bool

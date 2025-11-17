@@ -1,0 +1,2 @@
+---@class APixelProjectedReflectionVisibilityVolume:AVolume
+---@field MaxDrawDistance float

@@ -1,0 +1,6 @@
+---@class EMarkStatus
+---@field EMAS_HIDE int32
+---@field EMAS_SHOW int32
+---@field EMAS_CUSTOMEVENT int32
+---@field EMAS_UPDATETRANSFORMONLY int32
+---@field EMAS_RECIRCLE int32

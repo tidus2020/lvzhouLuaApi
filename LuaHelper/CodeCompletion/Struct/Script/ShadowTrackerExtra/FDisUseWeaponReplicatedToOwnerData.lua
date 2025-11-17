@@ -1,0 +1,2 @@
+---@class FDisUseWeaponReplicatedToOwnerData
+---@field OperationIndex int32

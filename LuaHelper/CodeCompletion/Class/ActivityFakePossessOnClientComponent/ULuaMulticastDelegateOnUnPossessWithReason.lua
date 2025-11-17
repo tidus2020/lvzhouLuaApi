@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUnPossessWithReason
+---@field Add:fun(Callback:fun(PC:ASTExtraPlayerController,Reason:EUnPossessReason),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PC:ASTExtraPlayerController,Reason:EUnPossessReason),DelegateWrapper:UObject)

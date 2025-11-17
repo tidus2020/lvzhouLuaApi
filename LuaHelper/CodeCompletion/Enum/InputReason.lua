@@ -1,0 +1,5 @@
+---@class InputReason
+---@field IR_TouchInput int32
+---@field IR_AimAssist int32
+---@field IR_WeaponRecoil int32
+---@field IR_Max int32

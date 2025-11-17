@@ -1,0 +1,4 @@
+---@class UCustomParticleSystemComponent:UParticleSystemComponent
+---@field AddCollisionIgnoreActor:fun(IgnoreActor:AActor)
+---@field CollisionIgnoreActors ULuaArrayHelper
+---@field bShowImpactInfo bool

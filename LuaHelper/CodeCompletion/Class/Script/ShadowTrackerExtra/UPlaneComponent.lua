@@ -1,0 +1,70 @@
+---@class UPlaneComponent:UGameModeBaseComponent
+---@field OnGameModeReadyStateTimeChanged:fun(Time:int32)
+---@field ReceivePreCalculatePlane:fun()
+---@field PreCalculatePlane:fun(bForcePreCalculate:bool)
+---@field GetAllAirlines:fun():ULuaArrayHelper
+---@field IsPlaneReady:fun(PlaneData:FPlaneData):bool
+---@field IsPlaneStarted:fun(PlaneData:FPlaneData):bool
+---@field ReplacePlane:fun(Controller:ASTExtraPlayerController,Index:int32):bool
+---@field GetReplacedPlaneClass:fun():UClass
+---@field MultiAirlinesStage:fun():bool
+---@field ToggleRestrictedZone:fun(InHasPlaneRZone:bool)
+---@field ForceJumpOffPlane:fun()
+---@field SetVolcanoDisasterRatio:fun(InRatio:float)
+---@field GetCurPlaneRouteData:fun():FGameModeParam
+---@field SetCustomFlight:fun(StartPoint:FVector2D,EndPoint:FVector2D)
+---@field GetSeasonPlane:fun():FString
+---@field IsEnabled:fun():bool
+---@field SetEnable:fun(InEnable:bool)
+---@field FindOrAddPlane:fun(Plane:AActor):FPlaneData
+---@field GetLastForceJumpPos:fun():FVector2D
+---@field GetLastCanJumpPos:fun():FVector2D
+---@field GetCurPlaneData:fun(PC:AController):FPlaneData
+---@field SetPlaneCanJump:fun(bCan:bool)
+---@field IsMyPlaneCanJump:fun(PC:AController):bool
+---@field GetPlane:fun(PC:AController):AActor
+---@field OnAILeavePlane:fun(InAI:AAIController)
+---@field OnAIEnterPlane:fun(InAI:AAIController)
+---@field OnDestroyAI:fun(InAI:AAIController)
+---@field OnSpawnAI:fun(InAI:AAIController)
+---@field OnPlayerLeavePlane:fun(PC:APlayerController)
+---@field OnPlayerEnterPlane:fun(Plane:AActor,PC:APlayerController)
+---@field OnPlayerLogout:fun(InPlayer:APlayerController)
+---@field OnPlayerPostLogin:fun(InPlayer:APlayerController)
+---@field GetExtraPawn:fun(Data:FPlaneData):int32
+---@field CheckPlanePos:fun(DeltaTime:float)
+---@field NotifyAIEnterPlane:fun()
+---@field NotifyPlayersEnterPlane:fun()
+---@field NotifySpawnMultiPlayerAircraft:fun()
+---@field IsFlightStarted:fun(PC:AController):bool
+---@field SetCurPlayerNumOnPlane:fun()
+---@field SetTotalPlayerNumOnPlane:fun()
+---@field EndCurFlight:fun(Plane:AActor)
+---@field EndAllAirlines:fun()
+---@field StartCurFlight:fun()
+---@field CalcJumpPoint:fun(TmpPlaneRouteData:FGameModeParam,StartLoc:FVector2D,TargetLoc:FVector2D,CanJumpLoc:FVector2D,ForceJumpLoc:FVector2D):FVector2D:FVector2D
+---@field ChangeRoute:fun(StartPoint:FVector2D,EndPoint:FVector2D,Controller:APlayerController)
+---@field SetRoute:fun()
+---@field SetTotalPlayers:fun()
+---@field SetCurFlight:fun()
+---@field SetCachedTotalPlayers:fun(InTotalPlayers:ULuaArrayHelper,InTotalAis:ULuaArrayHelper)
+---@field SeasonPlanes ULuaArrayHelper
+---@field EquippedPlane UClass
+---@field ReplacedPlane UClass
+---@field CurPlaneData FPlaneData
+---@field PlayersOnPlaneDataList ULuaArrayHelper
+---@field PreCalculatePlaneTime int32
+---@field bEnabled bool
+---@field bHasEscortPlanes uint8
+---@field CachedTotalPlayer ULuaArrayHelper
+---@field CachedTotalAI ULuaArrayHelper
+---@field bHasPlaneRZone bool
+---@field LastForceJumpPos FVector2D
+---@field LastCanJumpPos FVector2D
+---@field FlightTimes int32
+---@field OverJumpTimeFromGotoPlane float
+---@field StartCurFlightTime float
+---@field bNotifyAllPlayerLeavePlane bool
+---@field DataSource UGMDataSource_AirRoute
+---@field bCloseMoveInputStateExSimulateRep bool
+---@field LuaPath FString

@@ -1,0 +1,5 @@
+---@class ECombatDroneRewardPointType
+---@field None int32
+---@field ExcellentOperation int32
+---@field Rescue int32
+---@field Revival int32

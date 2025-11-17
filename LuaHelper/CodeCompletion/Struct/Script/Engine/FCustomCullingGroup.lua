@@ -1,0 +1,6 @@
+---@class FCustomCullingGroup
+---@field ActiveZones ULuaArrayHelper
+---@field VisibleZones ULuaArrayHelper
+---@field OrientedActiveZone ULuaArrayHelper
+---@field OrientedVisibleZone ULuaArrayHelper
+---@field bActive bool

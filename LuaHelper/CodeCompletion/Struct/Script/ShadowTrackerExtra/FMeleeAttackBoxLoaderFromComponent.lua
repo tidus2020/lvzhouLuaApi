@@ -1,0 +1,2 @@
+---@class FMeleeAttackBoxLoaderFromComponent
+---@field CachedComp UBoxComponent

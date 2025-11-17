@@ -1,0 +1,14 @@
+---@class UFC_LiteEventMgr:UFeatureCustomModule
+---@field HandlePlayerApplyDamageToTargetWithFlagCommon:fun(Damage:float,DamageType:int32,DamageApplyer:ASTExtraCharacter,VictimActor:AActor,EventInstigator:AController,DamageCauser:AActor,DamageFlag:int32,ItemID:int32)
+---@field HandlePlayerApplyDamageToTargetWithFlag:fun(Damage:float,DamageType:int32,DamageApplyer:ASTExtraCharacter,VictimActor:AActor,EventInstigator:AController,DamageCauser:AActor,DamageFlag:int32)
+---@field HandleVictimPlayerDead:fun(VictimPlayer:ASTExtraCharacter)
+---@field HandleOwnerPlayerDead:fun(OwnerPlayer:ASTExtraCharacter)
+---@field HandlePlayerApplyDamageToTarget:fun(Damage:float,DamageEvent:FDamageEvent,DamageApplyer:ASTExtraCharacter,VictimActor:AActor,EventInstigator:AController,DamageCauser:AActor)
+---@field OnOwnerPlayerDeadDelegate__DelegateSignature:fun(VictimPlayer:ASTExtraCharacter)
+---@field BF_ApplyDamageToTargetBattleFieldDamageEventID int32
+---@field BF_MilitaryRankTaskEventID int32
+---@field BF_ApplyDamageAccInterval float
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field ApplyDamageRecordMap ULuaMapHelper
+---@field OnOwnerPlayerDeadDelegate ULuaMulticastDelegateOnOwnerPlayerDeadDelegate
+---@field SyncInstigatorDamagePackageRecordMap ULuaMapHelper

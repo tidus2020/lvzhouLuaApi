@@ -1,0 +1,241 @@
+---@class UUGCMobile_RTEFingerObject:UUGCMobile_RTEObject
+---@field ReplaceAllPreviewToActor:fun():bool
+---@field ReplacePreviewToSelectActor:fun(InPreviewActor:AActor):bool
+---@field ReplaceSelectActorToPreview:fun(InPreviewActor:AActor):bool
+---@field ActorIsPreviewOfSelectActor:fun(InActor:AActor):bool
+---@field CheckIsEditorLocked:fun():bool
+---@field SetEditorLocked:fun(InLocked:bool)
+---@field GetEnableTapSelectInMultiSelect:fun():bool
+---@field SetEnableTapSelectInMultiSelect:fun(InSelect:bool)
+---@field ShowTips:fun(TipsID:int32)
+---@field NotifySelectCountOver:fun()
+---@field CheckSelectCountFull:fun():bool
+---@field RemoveFromRangeSelectedRemoveList:fun(Actor:AActor)
+---@field Event_UpdateSelectActorLocation:fun()
+---@field Event_RangeSelectUpdatePoint:fun(InLeftBotton:FVector2D,InRightTop:FVector2D)
+---@field Event_RangeSelectActive:fun(IsActive:bool)
+---@field GetEnableDragActor:fun():bool
+---@field SetEnableDragActor:fun(InEnable:bool)
+---@field GetGridPlaneNormal:fun(InOutNoemal:FVector,InRotateState:int32,InForword:bool)
+---@field GetLinkRootChildList:fun(InRootActor:AActor,OutRootChildList:ULuaArrayHelper,InSelectList:ULuaArrayHelper)
+---@field GetRangeSelectIsActive:fun():bool
+---@field GetActiveRangeSelectFinger:fun():ETouchIndex
+---@field SetActiveRangeSelectFinger:fun(InFingerIndex:ETouchIndex)
+---@field UpdateCurrentRangeSelectListRemove:fun()
+---@field UpdateCurrentRangeSelectListAdd:fun()
+---@field UpdateRangeSelectList:fun()
+---@field UpdateInScreenRangeActorList:fun()
+---@field ActorInScreenRangeWithChildren:fun(InActor:AActor,ScreenLeftBottom:FVector2D,ScreenRightTop:FVector2D):bool
+---@field ActorInScreenRange:fun(InActor:AActor,ScreenLeftBottom:FVector2D,ScreenRightTop:FVector2D):bool
+---@field GetRangeSelectType:fun():ERTERangeSelect
+---@field SetRangeSelect:fun(InSelectType:ERTERangeSelect)
+---@field GetSceneBounds:fun():FBox
+---@field GetTranslateDPIScale:fun():bool
+---@field GetCameraViewComponent:fun():UCameraComponent
+---@field SetCameraProjectionMode:fun(ProjectionMode:ECameraProjectionMode)
+---@field SetUseCacheCustomZ:fun(InUseCustomZ:bool)
+---@field InverseTranslateDPIScalePoint:fun(InPoint:FVector,bForceScale:bool)
+---@field TranslateDPIScalePoint:fun(InPoint:FVector,ForceScale:bool)
+---@field GetVTMaxSensitivity:fun():int32
+---@field GetVTSensitivity:fun():int32
+---@field SetVTSensitivityFloat:fun(InSensitivity:float,InNeedSave:bool)
+---@field SetVTSensitivity:fun(InSensitivity:int32,InNeedSave:bool)
+---@field GetEnableSelectActorState:fun():bool
+---@field SetEnableSelectActorState:fun(InEnableSelectState:bool)
+---@field GetEnableSelectActor:fun():bool
+---@field SetEnableSelectActor:fun(InEnableSelect:bool)
+---@field GetIsOutBoundSelectedActor:fun():bool
+---@field DeprojectScreenToWorld:fun(CameraTrans:FTransform,ScreenPosition:FVector2D,WorldPosition:FVector,WorldDirection:FVector):bool,FVector,FVector
+---@field GetIsCopying:fun():bool
+---@field GetIsMultiSelectOrRangeSelect:fun():bool
+---@field GetIsMultiSelect:fun():bool
+---@field SetMultiSelect:fun(multiSelect:bool)
+---@field StopSelectedActorMove:fun()
+---@field ActorInBoundAtTransform:fun(InActor:AActor,InTransform:FTransform):bool
+---@field ActorInBound:fun(InActor:AActor):bool
+---@field UpdateActorBoundState:fun(InActor:AActor,InCheckChild:bool,InChangeChildState:bool):bool
+---@field UpdateSelectedActorBoundState:fun()
+---@field UpdateSelectedActorLocation:fun(InWorldPos:FVector)
+---@field UpdateSelectedActorOffset:fun(InWorldPos:FVector)
+---@field GetSelectActorWithFingerIndex:fun(InFingerIndex:ETouchIndex):AActor
+---@field GetRootSelectActor:fun(InActor:AActor):AActor
+---@field ActorIsSelected:fun(InActor:AActor,IncludeParent:bool):bool
+---@field FindSelectedIndex:fun(InSelected:AActor):int32
+---@field UpdateSelectActorFingerIndex:fun(InSelectIndex:int32,InFingerIndex:ETouchIndex)
+---@field UpdateLastLastTouchMotion:fun(InFingerIndex:ETouchIndex,InMotionType:ERTEFingerMotionType)
+---@field CalcSelectActorCount:fun(InSelectedActor:AActor):int32
+---@field CleanSelectActorCount:fun()
+---@field RefreshSelectActorCountByActor:fun(InSelected:AActor)
+---@field RefreshSelectActorCount:fun(SelectInfo:FRTESelectActorInfo,Mode:int32):FRTESelectActorInfo
+---@field OnSelectActor:fun(InSelectedActor:AActor,InSelect:bool)
+---@field ClearAllInValidSelectActor:fun()
+---@field ClearAllSelectActorWithIgnore:fun(InIgnoreList:ULuaArrayHelper)
+---@field ClearAllSelectActor:fun()
+---@field RemoveSelectActorMulti:fun(InSelectedList:ULuaArrayHelper)
+---@field RemoveSelectActorChildrenByActor:fun(InActor:AActor)
+---@field RemoveSelectActorByActor:fun(InSelected:AActor):bool
+---@field RemoveSelectActor:fun(InSelectIndex:int32)
+---@field LuaPostSelectActor:fun(InSelected:AActor)
+---@field LuaPreSelectActor:fun(InSelected:AActor)
+---@field AddSelectActorAction:fun(InSelected:AActor)
+---@field AddSelectActorMulti:fun(InSelectedList:ULuaArrayHelper):bool
+---@field AddSelectActor:fun(InSelected:AActor)
+---@field GetScreenPoint:fun(InFingerIndex:ETouchIndex,OutPoint:FVector):bool,FVector
+---@field GetViewTargetMoveType:fun():ERTEMViewTargetMoveType
+---@field GetViewTargetRotatorLoclRotator:fun():FRotator
+---@field GetViewTargetRotator:fun():FRotator
+---@field GetViewTargetLocationLoclRotator:fun():FVector
+---@field GetViewTargetLocation:fun():FVector
+---@field GetViewTargetActor:fun():AActor
+---@field GetSelectActorInfoLast:fun(OutActorInfo:FRTESelectActorInfo):bool,FRTESelectActorInfo
+---@field GetSelectActorLast:fun():AActor
+---@field GetSelectActor:fun():AActor
+---@field GetSelectActorList:fun():ULuaArrayHelper
+---@field GetSelectActorListInner:fun(OutList:ULuaArrayHelper)
+---@field GetSelectActorCountWithChild:fun():int32
+---@field GetSelectActorCount:fun():int32
+---@field ReplaceSelectActorListInfo:fun(InActorList:ULuaArrayHelper,InFingerIndex:ETouchIndex)
+---@field GetViewTargetUsePawn:fun():bool
+---@field GetGroundPoint:fun(Location:FVector,InNormalDir:FVector,useViewTargetZ:bool,useCustomZ:bool,CustomZ:float,InRotateState:uint8,ignoreActorList:ULuaArrayHelper,OutPoint:FVector,LockMaxDistance:float,ignoreSelectedActors:bool):bool,FVector
+---@field GetGroundPointWithScreenPos:fun(ScreenPos:FVector,useViewTargetZ:bool,useCustomZ:bool,CustomZ:float,InRotateState:uint8,ignoreActorList:ULuaArrayHelper,OutPoint:FVector,LockMaxDistance:float,ignoreSelectedActors:bool):bool,FVector
+---@field IsFreeMove:fun():bool
+---@field IsRunningDestinLocation:fun():bool
+---@field SetViewTargetDirectToLocation:fun(InLocation:FVector)
+---@field SetViewTargetDestinLocation:fun(InLocation:FVector)
+---@field IsRunningDestinRotator:fun():bool
+---@field SetViewTargetDirectToRotator:fun(InRotator:FRotator)
+---@field SetViewTargetDestinRotator:fun(InRotator:FRotator)
+---@field SetViewTargetDestinDir:fun(InXAxis:FVector,InZAxis:FVector)
+---@field AddCameraDistance:fun(AddDelta:float,bForce:bool)
+---@field AddJoystickRate:fun(AddDelta:FVector2D)
+---@field AddViewTargetRotation:fun(AddDelta:FRotator)
+---@field AddViewTargetNormalRateZ:fun(AddDelta:float)
+---@field AddViewTargetLocation:fun(AddDelta:FVector)
+---@field SetViewTargetMoveType:fun(InMoveType:ERTEMViewTargetMoveType)
+---@field HandlePlayerCharacterHidden:fun(bHidden:bool)
+---@field SwitchViewTarget:fun(InViewTargetUsePawn:bool,InForce:bool)
+---@field UpdateSelectActorFingers:fun(InMoveFingers:ULuaArrayHelper):ULuaArrayHelper
+---@field GetWorldPosOnViewPlane:fun(ScreenPos:FVector,PlaneOriPoint:FVector,OutPoint:FVector):bool,FVector
+---@field GetViewPosToVirtualPlanePos:fun(ScreenPos:FVector,CurSelectedActor:AActor,useViewTargetZ:bool,useCustomZ:bool,CustomZ:float,InRotateState:uint8,ignoreActorList:ULuaArrayHelper,OutPoint:FVector,LockMaxDistance:float,ignoreSelectedActors:bool):bool,FVector
+---@field UpdateMoveViewTarget:fun(DeltaTime:float,NeedForceUpdate:bool)
+---@field UpdateViewtargetFingers:fun(InMoveFingers:ULuaArrayHelper):ULuaArrayHelper
+---@field MoveFingers:fun(InMoveFingers:ULuaArrayHelper):ULuaArrayHelper
+---@field ClearFingers:fun()
+---@field RemoveFinger:fun(InRemoveFingers:ULuaArrayHelper):ULuaArrayHelper
+---@field AddFinger:fun(InAddFingers:ULuaArrayHelper):ULuaArrayHelper
+---@field CheckFingerValid:fun()
+---@field SimulateFingerMove:fun(SourFingerIndex:ETouchIndex,SimuFingerIndex:ETouchIndex)
+---@field ProcessTouchUpdate:fun()
+---@field HandleAppWillDeactivate:fun()
+---@field MoveRight:fun(rate:float)
+---@field MoveForward:fun(rate:float)
+---@field InputTouchRepeat:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchEnd:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchBegin:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field IsTouchBlockedByWidget:fun(ScreenPoint:FVector2D):bool
+---@field IsPointInWidgetCollision:fun(ScreenPoint:FVector2D,Widget:UWidget):bool
+---@field InitSceneBox:fun(InBox:FBox)
+---@field InitRuntimeEditor:fun(NormalTrans:FTransform,LockRotatorTrans:FTransform)
+---@field OnRepCharacter:fun(InRepCharacter:ASTExtraBaseCharacter)
+---@field OnTouchInterfaceChanged:fun()
+---@field InitFromConfig:fun()
+---@field bIsBindInputCom bool
+---@field bIsInitSceneBounds bool
+---@field bEnableSelectActor bool
+---@field bEnableSelectActorState bool
+---@field bIsOutBoundSelectedActor bool
+---@field bIsEnableDragActor bool
+---@field bSelectNumOverNotice bool
+---@field bDebugTwoFingers bool
+---@field bDebugTwoFingersSyncMove bool
+---@field bPrintPos bool
+---@field bDebugDrawRay bool
+---@field bPersistentLines bool
+---@field DebugDrawRayTime float
+---@field bGuidMoveCenter bool
+---@field bAppWillDeactivateCleanFinger bool
+---@field bCheckFingerStateValid bool
+---@field bActorMoveUseCustomZ bool
+---@field bFingerBeginFillToRepeatList bool
+---@field bMoveGateDIPBeStart bool
+---@field bUseCustomJoystick bool
+---@field bIsMultiSelect bool
+---@field bTranslateDPIScale bool
+---@field fTransitionRotatorTimeSpeed float
+---@field MaxFingerCount int32
+---@field AlawyUpdateSelectOffsetFingerCount int32
+---@field ScreenMoveGateDIP FVector2D
+---@field HiddenPawnMask EActorHiddenMask
+---@field bViewTargetUsePawn bool
+---@field bUseViewTargetBound bool
+---@field bProjectUseCameraCom bool
+---@field ViewTargetMoveType ERTEMViewTargetMoveType
+---@field ViewTargetSpringArm USpringArmComponent
+---@field CameraViewComponent UCameraComponent
+---@field pViewTargetActor AActor
+---@field pCustomViewTargetActor AActor
+---@field CustomViewTargetActorClass UClass
+---@field UseCameraMgrPitchLimit bool
+---@field ViewTargetRotatorPitchLimit FVector2D
+---@field ViewTargetRotatorPitchLimitMode1 FVector2D
+---@field ViewTargetDistanceLimit FVector2D
+---@field ViewTargetDistanceLimitMode1 FVector2D
+---@field ViewTargetOrthoWidthLimit FVector2D
+---@field ViewTargetOrthoWidthLimitMode1 FVector2D
+---@field ViewTargetRotatorRate FVector2D
+---@field ViewTargetRotatorRateNormal FVector2D
+---@field ViewTargetLocationRate FVector
+---@field ViewTargetLocationRateNormal FVector
+---@field DestinViewTargetDistanceRate float
+---@field DestinViewTargetMinDelta float
+---@field FreeViewDiatanceFaultTolerant float
+---@field FreeViewAngleFaultTolerant float
+---@field ViewTargetDistanceMode0 float
+---@field ViewTargetDistanceMode1 float
+---@field ViewTargetBoundOffset FVector
+---@field ScreenParallelZ float
+---@field VTCurrentSensitivityIndex int32
+---@field VTDefaultSensitivityIndex int32
+---@field ViewTargetSensitivityInfoList ULuaArrayHelper
+---@field CollisionChannels ULuaArrayHelper
+---@field MaxDisToCamera float
+---@field fTraceDistance float
+---@field SceneBounds FBox
+---@field ViewTargetBounds FBox
+---@field ViewTargetRotatorInfo FRTEViewTargetRotatorInfo
+---@field ViewTargetLocationInfo FRTEViewTargetLocationInfo
+---@field CurrTouchMap ULuaMapHelper
+---@field LastTouchMap ULuaMapHelper
+---@field TempTouchMap ULuaMapHelper
+---@field RepeatTouchList ULuaArrayHelper
+---@field AddTouchList ULuaArrayHelper
+---@field RemoveTouchList ULuaArrayHelper
+---@field FrameRemoveTouchMap ULuaMapHelper
+---@field TempTouchList ULuaArrayHelper
+---@field SimulateFingerMap ULuaMapHelper
+---@field SelectList ULuaArrayHelper
+---@field SelectInfos ULuaMapHelper
+---@field CacheCustomZ float
+---@field bUseCacheCustomZ bool
+---@field bResetUseCacheCustomZ bool
+---@field bEnableTapSelectInMultiSelect bool
+---@field SelectLockPool ULuaSetHelper
+---@field RangeSelectType ERTERangeSelect
+---@field bGetDataResult bool
+---@field IsLastSetCamera bool
+---@field bIsEditorLocked bool
+---@field ActiveRangeSelectDistance float
+---@field RangeSelectList ULuaArrayHelper
+---@field CurrentActiveRangeSelectList ULuaArrayHelper
+---@field CurrentRootActiveRangeSelectList ULuaArrayHelper
+---@field CurrentRangeRemoveList ULuaArrayHelper
+---@field InScreenRangeActorList ULuaArrayHelper
+---@field LastFrame int32
+---@field LeftBottomPoint FVector2D
+---@field RightTopPoint FVector2D
+---@field SceneActorLocation FVector
+---@field MaxSelectCount int32
+---@field CurSelectCountWithChild int32
+---@field SelectDisallowMultiSelectActorTips int32
+---@field SelectDisallowCopyActorTips int32
+---@field TouchBlockWidgetNames ULuaArrayHelper

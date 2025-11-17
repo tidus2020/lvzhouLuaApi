@@ -1,0 +1,10 @@
+---@class UFaceControllerUtils:UObject
+---@field GetIsParsed fun():bool
+---@field ParseFaceBoneConfig fun(InFaceBoneList:FFaceBoneList):FFaceBoneList
+---@field ParseFaceControllerConfig fun(InFaceControllerList:FFaceControllerList):FFaceControllerList
+---@field LoadFaceBoneList fun(Filename:FString)
+---@field LoadFaceControllerList fun(Filename:FString)
+---@field GetSymmetryBoneTransform fun(SourceTransform:FTransform,DestTransform:FTransform):FTransform
+---@field ComputeBoneScale fun(ScaMin:FVector,ScaMax:FVector,Value:float,BoneTrans:FTransform):FVector:FVector:FTransform
+---@field ComputeBoneRotation fun(RotMin:FQuat,RotMax:FQuat,Value:float,BoneTrans:FTransform):FQuat:FQuat:FTransform
+---@field ComputeBonePostion fun(PosMin:FVector,PosMax:FVector,Value:float,BoneTrans:FTransform):FVector:FVector:FTransform

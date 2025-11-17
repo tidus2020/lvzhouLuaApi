@@ -1,0 +1,1 @@
+---@class BP_Rifle_SCAR_BattleItemHandle_DTMY3_Lobby_C:UBackpackWeaponHandle

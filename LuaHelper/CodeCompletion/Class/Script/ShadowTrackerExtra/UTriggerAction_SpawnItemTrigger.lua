@@ -1,0 +1,7 @@
+---@class UTriggerAction_SpawnItemTrigger:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field UseCfgLocation bool
+---@field CfgLocation FVector
+---@field UseCfgRot bool
+---@field CfgRotator FRotator
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils

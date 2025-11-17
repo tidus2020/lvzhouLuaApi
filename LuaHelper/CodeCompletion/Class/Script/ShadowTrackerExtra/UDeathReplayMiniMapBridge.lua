@@ -1,0 +1,7 @@
+---@class UDeathReplayMiniMapBridge:UGameMiniMapBridgeBase
+---@field RefreshMapRealTimeInfoVictimPlayer:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field RefreshMapRealTimeInfoBlueCircle:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field RefreshMapRealTimeInfoWhiteCircle:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field RefreshMapRealTimeInfoPlayer:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field InitializeMapItemInfoPlayer:fun(InitInfo:FWidgetItemInitInfo):FWidgetItemInitInfo
+---@field UpdateMapCenterActorInfo:fun(MapCenterRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo

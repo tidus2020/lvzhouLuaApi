@@ -1,0 +1,3 @@
+---@class FWeaponVisibilityConfig
+---@field WeaponSlotVisibilityConfigList ULuaArrayHelper
+---@field WeaponAttachmentSlotVisibilityConfigList ULuaArrayHelper

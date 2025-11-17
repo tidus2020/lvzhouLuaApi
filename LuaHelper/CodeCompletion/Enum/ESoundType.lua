@@ -1,0 +1,23 @@
+---@class ESoundType
+---@field SoundType_FootStep_Default int32
+---@field SoundType_FootStep_Walk int32
+---@field SoundType_FootStep_Run int32
+---@field SoundType_FootStep_Crouch int32
+---@field SoundType_FootStep_Prone int32
+---@field SoundType_Weapon_L_WithSilencer int32
+---@field SoundType_Weapon_L_WithoutSilencer int32
+---@field SoundType_Weapon_M_WithSilencer int32
+---@field SoundType_Weapon_M_WithoutSilencer int32
+---@field SoundType_Weapon_S_WithSilencer int32
+---@field SoundType_Weapon_S_WithoutSilencer int32
+---@field SoundType_Weapon_BulletImpact int32
+---@field SoundType_Glass int32
+---@field SoundType_Grenade int32
+---@field SoundType_FlashBomb int32
+---@field SoundType_SmokeBomb int32
+---@field SoundType_BurningBottle int32
+---@field SoundType_Vehicle int32
+---@field SoundType_Cracker int32
+---@field SoundType_YearBeastCracker int32
+---@field SoundType_C4 int32
+---@field SoundType_StickyBomb int32

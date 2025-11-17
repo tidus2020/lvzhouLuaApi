@@ -1,0 +1,19 @@
+---@class FAnimAdditiveParams
+---@field bUseCopyMotion bool
+---@field TranslationOffset FRotator
+---@field RotationOffset FRotator
+---@field RotationPivot FVector
+---@field TranslationScale FVector
+---@field RotationScale float
+---@field TranslationRemapCurve UCurveVector
+---@field RotationRemapCurve UCurveFloat
+---@field bFixSprintRootRotation bool
+---@field ArmMeshSpaceAlpha_L float
+---@field ArmMeshSpaceAlpha_R float
+---@field ArmSwayAlpha_L float
+---@field ArmSwayAlpha_R float
+---@field HandAlpha_L float
+---@field HandAlpha_R float
+---@field bUseHandIK bool
+---@field HandIKAlpha_L float
+---@field HandIKAlpha_R float

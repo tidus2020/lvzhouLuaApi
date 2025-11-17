@@ -1,0 +1,3 @@
+---@class FMLAISoundConfig
+---@field TransDist float
+---@field FilterClass UClass

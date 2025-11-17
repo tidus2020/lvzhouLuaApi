@@ -1,0 +1,3 @@
+---@class FConditionInfo
+---@field ConditionType EConditionType
+---@field OutPlayer FBlackboardKeySelector

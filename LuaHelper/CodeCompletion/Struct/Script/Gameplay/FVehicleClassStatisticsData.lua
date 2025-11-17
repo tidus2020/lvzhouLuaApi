@@ -1,0 +1,4 @@
+---@class FVehicleClassStatisticsData
+---@field VehiclePath FString
+---@field bValidPath bool
+---@field AllVehicleCount int32

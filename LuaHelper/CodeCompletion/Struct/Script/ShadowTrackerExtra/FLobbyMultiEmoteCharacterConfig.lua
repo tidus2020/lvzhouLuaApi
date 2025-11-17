@@ -1,0 +1,7 @@
+---@class FLobbyMultiEmoteCharacterConfig
+---@field LocationKey EDuoActionPerformanceLocation
+---@field Character AActor
+---@field EmoteHandle UBackpackEmoteHandle
+---@field OriginTransform FTransform
+---@field BindingGuid FGuid
+---@field CacheOriginAnimClass UClass

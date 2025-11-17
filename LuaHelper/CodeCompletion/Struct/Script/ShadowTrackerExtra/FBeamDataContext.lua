@@ -1,0 +1,18 @@
+---@class FBeamDataContext
+---@field bLaunching bool
+---@field SourceActor AActor
+---@field SourceScene USceneComponent
+---@field SourceSocketName FString
+---@field bNeedAttachSource bool
+---@field BeamComp UBeamComponent
+---@field TargetActor AActor
+---@field TargetScene USceneComponent
+---@field TargetSocketName FString
+---@field SourcePos FVector
+---@field Direction FVector
+---@field Length float
+---@field TargetPos FVector
+---@field LaunchTimeStamp float
+---@field BeamLineParticleComp UParticleSystemComponent
+---@field BeamImpactParticleComp UParticleSystemComponent
+---@field BeamSourceParticleComp UParticleSystemComponent

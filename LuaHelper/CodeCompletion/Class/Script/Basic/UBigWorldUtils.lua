@@ -1,0 +1,2 @@
+---@class UBigWorldUtils:UBlueprintFunctionLibrary
+---@field IsUsingNewDSProcess fun():bool

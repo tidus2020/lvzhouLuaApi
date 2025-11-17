@@ -1,0 +1,8 @@
+---@class ECancelHostingReason
+---@field ECancelHostingReason_Initiator int32
+---@field ECancelHostingReason_TimeOut int32
+---@field ECancelHostingReason_SelfDie int32
+---@field ECancelHostingReason_HosterDie int32
+---@field ECancelHostingReason_HosterLostConnect int32
+---@field ECancelHostingReason_BattleResult int32
+---@field ECancelHostingReason_BanHost int32

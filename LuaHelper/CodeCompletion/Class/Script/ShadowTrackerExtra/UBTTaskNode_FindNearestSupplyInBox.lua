@@ -1,0 +1,3 @@
+---@class UBTTaskNode_FindNearestSupplyInBox:UBTTaskNode
+---@field OutPickUpWrapperList FBlackboardKeySelector
+---@field PickUpDistance float

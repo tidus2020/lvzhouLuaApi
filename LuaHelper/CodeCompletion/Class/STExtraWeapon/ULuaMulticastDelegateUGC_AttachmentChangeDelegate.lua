@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUGC_AttachmentChangeDelegate
+---@field Add:fun(Callback:fun(AttachHandleID:int32,IsEquip:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AttachHandleID:int32,IsEquip:bool),DelegateWrapper:UObject)

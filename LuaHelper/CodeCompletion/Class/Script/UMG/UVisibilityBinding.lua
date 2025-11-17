@@ -1,0 +1,2 @@
+---@class UVisibilityBinding:UPropertyBinding
+---@field GetValue:fun():ESlateVisibility

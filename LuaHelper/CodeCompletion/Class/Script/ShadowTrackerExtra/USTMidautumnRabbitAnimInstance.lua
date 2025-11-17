@@ -1,0 +1,28 @@
+---@class USTMidautumnRabbitAnimInstance:USTAnimalAnimInstance
+---@field OnRabbitJump:fun()
+---@field RabbitStateCheck:fun(DeltaSeconds:float)
+---@field InterruptCurAnim:fun(STCharacter:ASTExtraPlayerCharacter)
+---@field UpdateStandbyState:fun(DeltaSeconds:float)
+---@field TryPlayStandbyAnim:fun()
+---@field TryPlayJumpMontage:fun()
+---@field CanPlayStandbyAnim:fun():bool
+---@field StandbyAnimTimeInterval float
+---@field StandbyAnimPawnStateExclusion ULuaArrayHelper
+---@field RabbitStandByAnim UAnimMontage
+---@field RabbitJumpAnim UAnimMontage
+---@field CurRabbitAnimMontage UAnimMontage
+---@field bIsRabbitMoving bool
+---@field RabbitForwardSpeed float
+---@field RabbitRightwardSpeed float
+---@field bIsRabbitJump bool
+---@field bRabbitEnterJump bool
+---@field bIsRabbitJumpAnimEnd bool
+---@field bIsRabbitFalling bool
+---@field bIsRabbitLand bool
+---@field bIsRabbitLandAnimEnd bool
+---@field bIsChaGrabWeapon bool
+---@field CurCharacterAnimMontage UAnimMontage
+---@field CharacterStandByAnim UAnimMontage
+---@field CharacterJumpAnim UAnimMontage
+---@field CharacterRifleStandByAnim UAnimMontage
+---@field CharacterRifleJumpAnim UAnimMontage

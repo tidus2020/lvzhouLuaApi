@@ -1,0 +1,4 @@
+---@class ECustomDataType
+---@field All int32
+---@field EVector int32
+---@field EScalar int32

@@ -1,0 +1,2 @@
+---@class FShowBindConfigData_BindingsConfig
+---@field Bindings ULuaArrayHelper

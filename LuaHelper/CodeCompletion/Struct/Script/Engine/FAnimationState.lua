@@ -1,0 +1,6 @@
+---@class FAnimationState
+---@field Transitions ULuaArrayHelper
+---@field StateRootNodeIndex int32
+---@field StartNotify int32
+---@field EndNotify int32
+---@field FullyBlendedNotify int32

@@ -1,0 +1,3 @@
+---@class ULuaDelegateModifyFreeCameraRotation
+---@field Add:fun(Callback:fun(NewFPPCamera:UNewFPPCameraComponent,FreeCameraDeltaRotation:FRotator,ReturnValue:FRotator),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewFPPCamera:UNewFPPCameraComponent,FreeCameraDeltaRotation:FRotator,ReturnValue:FRotator),DelegateWrapper:UObject)

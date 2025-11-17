@@ -1,0 +1,5 @@
+---@class EHomeAuditState
+---@field None int32
+---@field Auditing int32
+---@field Success int32
+---@field Failed int32

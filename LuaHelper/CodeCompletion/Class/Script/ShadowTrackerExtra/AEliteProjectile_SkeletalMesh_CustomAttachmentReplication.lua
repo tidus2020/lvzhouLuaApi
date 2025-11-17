@@ -1,0 +1,2 @@
+---@class AEliteProjectile_SkeletalMesh_CustomAttachmentReplication:AEliteProjectile_SkeletalMesh
+---@field bNeedAttachmentReplication bool

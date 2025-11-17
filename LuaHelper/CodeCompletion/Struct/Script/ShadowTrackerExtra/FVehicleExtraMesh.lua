@@ -1,0 +1,5 @@
+---@class FVehicleExtraMesh
+---@field SocketForExtra FName
+---@field ExtraMesh UStaticMesh
+---@field ExtraMeshMaterial UMaterialInterface
+---@field DstTags ULuaArrayHelper

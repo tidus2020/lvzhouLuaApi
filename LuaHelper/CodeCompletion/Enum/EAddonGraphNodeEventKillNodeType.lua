@@ -1,0 +1,2 @@
+---@class EAddonGraphNodeEventKillNodeType
+---@field InstigateKill int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateController_MemberVoice
+---@field Add:fun(Callback:fun(IntParam1:int32,IntParam2:int32,BoolParam:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IntParam1:int32,IntParam2:int32,BoolParam:bool),DelegateWrapper:UObject)

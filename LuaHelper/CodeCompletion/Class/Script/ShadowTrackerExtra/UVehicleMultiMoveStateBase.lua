@@ -1,0 +1,32 @@
+---@class UVehicleMultiMoveStateBase:UObject
+---@field TryChangeToSpesificTargetState:fun():bool
+---@field BPTick:fun(DeltaTime:float)
+---@field BPEndState:fun():bool
+---@field EndState:fun():bool
+---@field BPBeginState:fun(LastStateType:EVehicleMoveCompType):bool
+---@field BeginState:fun(LastStateType:EVehicleMoveCompType):bool
+---@field BPCheckCondition:fun(LastState:EVehicleMoveCompType):bool
+---@field CheckCondition:fun(LastState:EVehicleMoveCompType):bool
+---@field IsServer:fun():bool
+---@field GetNetRole:fun():ENetRole
+---@field GetOwnerMovementManager:fun():USTExtraMultiMovementManagerComponent
+---@field GetStateMovementComponent:fun():UPawnMovementComponent
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field GetOwnerSafety:fun():USTExtraMultiMovementManagerComponent
+---@field GetNetOwnerActor:fun():AActor
+---@field OnVehicleTick:fun(DeltaTime:float)
+---@field EndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field Init:fun(InOwnerVehicle:ASTExtraVehicleBase,InStateMovement:UPawnMovementComponent)
+---@field bEnableTick bool
+---@field bEnableNetWork bool
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field StateMovement UPawnMovementComponent
+---@field OwnerMovementManager USTExtraMultiMovementManagerComponent
+---@field VehicleMoveCompType EVehicleMoveCompType
+---@field bCanEnterAnyState bool
+---@field bNeedConditionGateCheck bool
+---@field ConditionGateMap ULuaArrayHelper
+---@field SpesificTargetState EVehicleMoveCompType
+---@field bSyncSpesificStateToServer bool
+---@field OnBeginStateDelegate ULuaMulticastDelegateOnBeginStateDelegate
+---@field OnEndStateDelegate ULuaMulticastDelegateOnEndStateDelegate

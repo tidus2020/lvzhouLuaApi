@@ -1,0 +1,13 @@
+---@class ECharAnimEventType
+---@field ECharAnimEvent_PoseChange int32
+---@field ECharAnimEvent_PickUp int32
+---@field ECharAnimEvent_Fire int32
+---@field ECharAnimEvent_Reload int32
+---@field ECharAnimEvent_Switch int32
+---@field ECharAnimEvent_Peek int32
+---@field ECharAnimEvent_PeekAim int32
+---@field ECharAnimEvent_Bolt int32
+---@field ECharAnimEvent_DropWeapon int32
+---@field ECharAnimEvent_PostFire int32
+---@field ECharAnimEvent_WeaponInspect int32
+---@field ECharAnimEvent_Max int32

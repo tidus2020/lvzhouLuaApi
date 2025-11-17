@@ -1,0 +1,23 @@
+---@class UMultiLineEditableTextBox:UTextLayoutWidget
+---@field SetIsEnableMultiLineTextInsertNewLine:fun(bEnable:bool)
+---@field SetIsReadOnly:fun(bReadOnly:bool)
+---@field SetError:fun(InError:FText)
+---@field SetHintText:fun(InText:FText)
+---@field SetText:fun(InText:FText)
+---@field GetText:fun():FText
+---@field OnMultiLineEditableTextBoxCommittedEvent__DelegateSignature:fun(Text:FText,CommitMethod:ETextCommit)
+---@field OnMultiLineEditableTextBoxChangedEvent__DelegateSignature:fun(Text:FText)
+---@field Text FText
+---@field HintText FText
+---@field HintTextDelegate ULuaDelegateHintTextDelegate
+---@field WidgetStyle FEditableTextBoxStyle
+---@field TextStyle FTextBlockStyle
+---@field bIsReadOnly bool
+---@field AllowContextMenu bool
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field Font_DEPRECATED FSlateFontInfo
+---@field ForegroundColor_DEPRECATED FLinearColor
+---@field BackgroundColor_DEPRECATED FLinearColor
+---@field ReadOnlyForegroundColor_DEPRECATED FLinearColor
+---@field OnTextChanged ULuaMulticastDelegateOnTextChanged
+---@field OnTextCommitted ULuaMulticastDelegateOnTextCommitted

@@ -1,0 +1,3 @@
+---@class UUGCLuaConsoleMsgHandlerComponent:UActorComponent
+---@field PassMessageToClient:fun(message:FString)
+---@field PassMessageToServer:fun(message:FString)

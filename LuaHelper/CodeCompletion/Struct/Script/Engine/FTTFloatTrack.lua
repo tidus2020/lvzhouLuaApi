@@ -1,0 +1,2 @@
+---@class FTTFloatTrack
+---@field CurveFloat UCurveFloat

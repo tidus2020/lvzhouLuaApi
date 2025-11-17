@@ -1,0 +1,8 @@
+---@class FAirAttackCfg
+---@field EscapeTime float
+---@field AttackLastingTime float
+---@field BlackAirAttackDelayTime float
+---@field AttackAreaRadius float
+---@field OuterRadius float
+---@field TotalBombs int32
+---@field BombsRadius int32

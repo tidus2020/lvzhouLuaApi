@@ -1,0 +1,5 @@
+---@class UPESkillTask_Weapon_AttrModify:UPESkillTaskPeriod
+---@field TargetType EPESkillSelectTarget
+---@field AttrItems ULuaArrayHelper
+---@field bRecoverWhenDeactivate bool
+---@field arrChangeWeaponAttributeTask ULuaArrayHelper

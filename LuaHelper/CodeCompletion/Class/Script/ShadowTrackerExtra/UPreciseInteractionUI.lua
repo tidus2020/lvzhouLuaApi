@@ -1,0 +1,24 @@
+---@class UPreciseInteractionUI:UUAEUserWidget
+---@field GetBehaviorInfo:fun():ULuaArrayHelper
+---@field GetRealInteractorPrimitives:fun():ULuaArrayHelper
+---@field GetRealInteractors:fun():ULuaArrayHelper
+---@field GetInteractorPrimitiveWeakObjectPtr:fun():UPrimitiveComponent
+---@field GetInteractorWeakObjectPtr:fun():UObject
+---@field IsInteractorPrimitiveValid:fun():bool
+---@field IsInteractorValid:fun():bool
+---@field CanExecuteInteractBehavior:fun(PlayerController:APlayerController,BehaviorKey:FName):bool
+---@field ExecuteInteractBehavior:fun(PlayerController:APlayerController,BehaviorKey:FName):bool
+---@field GetUISlot:fun():int32
+---@field GetOwnerNativeClassPath:fun():FString
+---@field GetOwnerClassPath:fun():FString
+---@field GetIdentityID:fun():int32
+---@field SetData:fun(Data:FInteractBehaviorList)
+---@field OnReUsed:fun()
+---@field OnRecycled:fun()
+---@field OnUpdated:fun()
+---@field OnCreated:fun()
+---@field InteractorWeakObjectPtr UObject
+---@field InteractorPrimitiveWeakObjectPtr UPrimitiveComponent
+---@field Behaviors ULuaArrayHelper
+---@field BehaviorData FInteractBehaviorList
+---@field ShowOffset FVector2D

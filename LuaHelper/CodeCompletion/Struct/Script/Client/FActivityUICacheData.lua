@@ -1,0 +1,3 @@
+---@class FActivityUICacheData
+---@field UIName FName
+---@field OwnerObject UObject

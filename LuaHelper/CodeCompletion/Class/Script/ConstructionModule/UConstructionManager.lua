@@ -1,0 +1,126 @@
+---@class UConstructionManager:UObject
+---@field IsInBatchOperation:fun():bool
+---@field SetInBatchOperation:fun(bInIsInBatchOperation:bool)
+---@field ApplyGroupDataCheckRule:fun(InOutConstructDataList:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field ApplyGroupRules:fun(InRuleType:EConstructGroupRuleType,InOutConstructDataList:ULuaArrayHelper,bStopsAtFirstFail:bool):bool,ULuaArrayHelper
+---@field AddGroupRule:fun(InRule:UConstructionModuleRuleBase,InRuleType:EConstructGroupRuleType,InPriority:int32)
+---@field InitGroupRules:fun()
+---@field ClearLocalConstruction:fun()
+---@field AddToLocalSpawnedConstructionList:fun(LocalSpawnedConstruction:AActor)
+---@field DestroyConstructionActor:fun(ConstructionActor:AActor,bCheckActorName:bool)
+---@field ApplyNormalizeRotationRule:fun(InOutConstructData:FConstructData):bool,FConstructData
+---@field ApplyQuadTraceRule:fun(InOutConstructData:FConstructData):bool,FConstructData
+---@field ApplyGridPositioninRule:fun(InOutConstructData:FConstructData):bool,FConstructData
+---@field ApplyDecoCheckRule:fun(InOutConstructData:FConstructData):bool,FConstructData
+---@field ApplySetParentRule:fun(InOutConstructData:FConstructData):bool,FConstructData
+---@field ApplyDataCheckRule:fun(InOutConstructData:FConstructData):bool,FConstructData
+---@field ApplySingleBlueprintRules:fun(InOutConstructData:FConstructData):bool,FConstructData
+---@field ApplyWholeBlueprintOverlapRule:fun(InOutConstructData:FConstructData):bool,FConstructData
+---@field ApplyRulesWithExclusionaryRules:fun(InRuleType:EConstructRuleType,InOutConstructData:FConstructData,InExclusionaryRules:ULuaArrayHelper,bStopsAtFirstFail:bool):bool,FConstructData,ULuaArrayHelper
+---@field ApplyRules:fun(InRuleType:EConstructRuleType,InOutConstructData:FConstructData,bStopsAtFirstFail:bool):bool,FConstructData
+---@field AddRule:fun(InRule:UConstructionModuleRuleBase,InRuleType:EConstructRuleType,InPriority:int32)
+---@field GetConstructionBoundingBox:fun(HomeID:int64,HomeType:EHomeInstanceType,InstanceID:int32):FVector
+---@field GetHouseBounds:fun(HomeID:int64,HomeType:EHomeInstanceType):FBoxSphereBounds
+---@field GetHomelandBuildingSummary:fun(HomeID:int64,HomeType:EHomeInstanceType):FHomelandBuildingsSummary
+---@field IsHomelandInitialized:fun(HomeID:int64,HomeType:EHomeInstanceType):bool
+---@field NotifyConstructCountBatchChanged:fun(HomeID:int64,HomeType:EHomeInstanceType,ItemList:ULuaArrayHelper)
+---@field NotifyConstructCountChangedByConstructData:fun(InConstructData:FConstructData,ReplacedBuildingID:int32)
+---@field NotifyConstructCountChanged:fun(HomeID:int64,HomeType:EHomeInstanceType,ItemID:int32)
+---@field UpdateConstructionAdsorption:fun(ConstructData:FConstructData)
+---@field GetNeedBuyCountByBuildingID:fun(HomeID:int64,HomeType:EHomeInstanceType,BuildingID:int32):int32
+---@field RefreshItemsCount:fun(HomeID:int64)
+---@field ClearHomeRepConstruction:fun(HomeID:int64,HomeType:EHomeInstanceType)
+---@field ClearHomeConstruction:fun(HomeID:int64,HomeType:EHomeInstanceType)
+---@field DeleteItemID2InstanceID:fun(HomeID:int64,HomeType:EHomeInstanceType,ItemID:int32,InstanceID:int32)
+---@field AddItemID2InstanceID:fun(HomeID:int64,HomeType:EHomeInstanceType,ItemID:int32,InstanceID:int32)
+---@field GetItemDepotCount:fun(InHomeID:int64,InBuildingID:int32):int32
+---@field DelValidationItemInfo:fun(InValidationItemInfo:ULuaMapHelper,InHomeID:int64,InBuildingID:int32):ULuaMapHelper
+---@field AddValidationItemInfoForBlueprint:fun(InValidationItemInfo:ULuaMapHelper,InHomeID:int64,InBuildingID:int32):ULuaMapHelper
+---@field GetValidationItemInfoForBlueprint:fun(InConstructDatas:ULuaArrayHelper):ULuaMapHelper
+---@field AddValidationItemInfo:fun(InValidationItemInfo:ULuaMapHelper,InHomeID:int64,InBuildingID:int32,IsCreate:bool):ULuaMapHelper
+---@field GetValidationItemInfo:fun(InConstructDatas:ULuaArrayHelper):ULuaMapHelper
+---@field SwitchHomelandLight:fun(HomeID:int64,Switch:bool,PC:ASTExtraPlayerController)
+---@field GetHomelandInteractiveActors:fun(HomeID:int64,HomeType:EHomeInstanceType):ULuaArrayHelper
+---@field GetHomelandConstructionObjectManagerUnit:fun(HomeID:int64,HomeType:EHomeInstanceType,ReturnValue:FConstructionObjectManagerUnit)
+---@field GetHomelandActorsBySubType:fun(HomeID:int64,HomeType:EHomeInstanceType,SubType:int32):ULuaArrayHelper
+---@field GetHomelandActorsByType:fun(HomeID:int64,HomeType:EHomeInstanceType,Type:int32):ULuaArrayHelper
+---@field GetHomelandActorsByItemId:fun(HomeID:int64,HomeType:EHomeInstanceType,ItemID:int32):ULuaArrayHelper
+---@field GetGlobalItemId2InstanceIdMap:fun(HomeType:EHomeInstanceType):ULuaMapHelper
+---@field GetHomeConstructionHeight:fun(HomeID:int64,HomeType:EHomeInstanceType):int32
+---@field GetHomeConstructionTotalItemInfo:fun(HomeID:int64,HomeType:EHomeInstanceType):UConstructionTotalItemInfo
+---@field ReplaceConstruction:fun(ConstructData:FConstructData,ReplacedBuildingID:int32)
+---@field ModifyConstruction:fun(ConstructData:FConstructData)
+---@field DestroyIDConflictConstruction:fun(ConstructionActor:AActor)
+---@field DestroyConstruction:fun(ConstructData:FConstructData,bCheckActorName:bool)
+---@field DelConstruction:fun(ConstructData:FConstructData)
+---@field AddConstructionStatistics:fun(ConstructData:FConstructData)
+---@field AddConstruction:fun(ConstructData:FConstructData)
+---@field EmplaceInstance:fun(ConstructionActor:AActor)
+---@field ConfirmInstance:fun(ConstructionActor:AActor,ConstructActorData:FConstructActorData)
+---@field HasConstructionRecord:fun(HomeType:EHomeInstanceType,HomeID:int64,InstanceID:int32):bool
+---@field EmplaceConstruction:fun(HomeType:EHomeInstanceType,HomeID:int64,InstanceID:int32,InActor:AActor,bIsRep:bool)
+---@field RemoveRepConstruction:fun(HomeType:EHomeInstanceType,HomeID:int64,InstanceID:int32,InConstruction:AActor)
+---@field RemoveConstruction:fun(HomeType:EHomeInstanceType,HomeID:int64,InstanceID:int32,bIsRep:bool)
+---@field GetAllConstructions:fun(HomeType:EHomeInstanceType,HomeID:int64):ULuaArrayHelper
+---@field GetConstruction:fun(HomeID:int64,HomeType:EHomeInstanceType,InstanceID:int32):AActor
+---@field GetGlobalInstanceIDMap:fun(HomeType:EHomeInstanceType):ULuaMapHelper
+---@field GetConstructNumDetail:fun(HomeID:int64,HomeType:EHomeInstanceType):ULuaMapHelper
+---@field GetConstructionNum:fun(HomeID:int64,HomeType:EHomeInstanceType,BuildingID:int32):int32
+---@field GetConstructionStatistic:fun(HomeID:int64,HomeType:EHomeInstanceType):UConstructionStatistics
+---@field GetGlobalConstructionStatisticsMap:fun(HomeType:EHomeInstanceType):ULuaMapHelper
+---@field ParseQuadRectFromString:fun(Str:FString,OutMin:FVector2D,OutMax:FVector2D):bool,FVector2D,FVector2D
+---@field IsValidBuildID:fun(InBuildingID:int32):bool
+---@field GetConstructionConfigByBuildingID:fun(InBuildingID:int32,ReturnValue:FConstructConfig)
+---@field ConstructGlobalConfiguration:fun()
+---@field Init:fun()
+---@field GlobalConstructConfigMap ULuaMapHelper
+---@field OnConstructionSpawn ULuaMulticastDelegateOnConstructionSpawn
+---@field OnConstructionModify ULuaMulticastDelegateOnConstructionModify
+---@field OnConstructionDelete ULuaMulticastDelegateOnConstructionDelete
+---@field OnConstructionEdit ULuaMulticastDelegateOnConstructionEdit
+---@field OnConstructionHighLight ULuaMulticastDelegateOnConstructionHighLight
+---@field OnConstructionOperateSuccess ULuaMulticastDelegateOnConstructionOperateSuccess
+---@field OnHomeLuxuryChange ULuaMulticastDelegateOnHomeLuxuryChange
+---@field OnHomeHightChange ULuaMulticastDelegateOnHomeHightChange
+---@field OnHomeLoadCapacityChange ULuaMulticastDelegateOnHomeLoadCapacityChange
+---@field ConstructGlobalData FConstructGlobalData
+---@field WallpaperPhysMats ULuaArrayHelper
+---@field WallpaperIgnorePhysMats ULuaArrayHelper
+---@field GroupExclusionaryRules ULuaArrayHelper
+---@field GlobalConstructionStatisticsMap_Life ULuaMapHelper
+---@field GlobalConstructionStatisticsMap ULuaMapHelper
+---@field GlobalInstanceIDMap_Life ULuaMapHelper
+---@field GlobalInstanceIDMap_LifeRep ULuaMapHelper
+---@field GlobalInstanceIDMap ULuaMapHelper
+---@field GlobalInstanceIDMap_Rep ULuaMapHelper
+---@field GlobalItemId2InstanceIdMap_Life ULuaMapHelper
+---@field GlobalItemId2InstanceIdMap ULuaMapHelper
+---@field GroundPositioningRule UGroundPositioningRule
+---@field BasePositioningRule UBasePositioningRule
+---@field GridPositioningRule UGridPositioningRule
+---@field AnywherePositioningRule UAnywherePositioningRule
+---@field SetParentRule USetParentRule
+---@field AdsorptionPositioningRule UAdsorptionPositioningRule
+---@field NewAdsorptionPositioningRule UNewAdsorptionPositioningRule
+---@field SphereAdsorptionPositioningRule USphereAdsorptionPositioningRule
+---@field BlueprintAdsorptionPositioningRule UBlueprintAdsorptionPositioningRule
+---@field ReplacePositioningRule UReplacePositioningRule
+---@field NormalizeRotationRule UNormalizeRotationRule
+---@field QuadTraceRule UQuadTraceRule
+---@field PermissionCheckRule UPermissionCheckRule
+---@field DecoCheckRule UDecoCheckRule
+---@field OverlapCheckRule UOverlapCheckRule
+---@field BuildGroupCheckRule UBuildGroupCheckRule
+---@field AdsorptionCheckRule UAdsorptionCheckRule
+---@field ReplaceBuildCheckRule UReplaceBuildCheckRule
+---@field DataCheckRule UDataCheckRule
+---@field BatchPositioningRule UBatchPositioningRule
+---@field BlueprintOverlapCheckRule UBlueprintOverlapCheckRule
+---@field AllConstructionRules ULuaMapHelper
+---@field GroupBasePositioningRule UGroupBasePositioningRule
+---@field GroupSetParentRule UGroupSetParentRule
+---@field GroupQuadTraceRule UGroupQuadTraceRule
+---@field GroupBuildGroupCheckRule UGroupBuildGroupCheckRule
+---@field AllConstructionGroupRules ULuaMapHelper
+---@field bIsInBatchOperation bool
+---@field LocalSpawnedConstructionList ULuaArrayHelper

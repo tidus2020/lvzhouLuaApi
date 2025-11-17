@@ -1,0 +1,2 @@
+---@class UBlackboardKeyType_String:UBlackboardKeyType
+---@field StringValue FString

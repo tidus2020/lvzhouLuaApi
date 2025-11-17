@@ -1,0 +1,2 @@
+---@class UUnrealEdKeyBindings:UObject
+---@field KeyBindings ULuaArrayHelper

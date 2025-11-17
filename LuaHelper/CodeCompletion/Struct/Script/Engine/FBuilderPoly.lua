@@ -1,0 +1,5 @@
+---@class FBuilderPoly
+---@field VertexIndices ULuaArrayHelper
+---@field Direction int32
+---@field ItemName FName
+---@field PolyFlags int32

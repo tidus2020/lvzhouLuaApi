@@ -1,0 +1,4 @@
+---@class FCameraTrackingFocusSettings
+---@field ActorToTrack AActor
+---@field RelativeOffset FVector
+---@field bDrawDebugTrackingFocusPoint uint8

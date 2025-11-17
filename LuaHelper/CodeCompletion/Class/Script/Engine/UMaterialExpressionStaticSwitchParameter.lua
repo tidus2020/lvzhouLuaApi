@@ -1,0 +1,3 @@
+---@class UMaterialExpressionStaticSwitchParameter:UMaterialExpressionStaticBoolParameter
+---@field A FExpressionInput
+---@field B FExpressionInput

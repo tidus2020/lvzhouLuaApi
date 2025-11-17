@@ -1,0 +1,4 @@
+---@class EParticleLimitType
+---@field DontSpawnOrPlay int32
+---@field DelaySpawnOrPlay int32
+---@field ReplaceTheEarliest int32

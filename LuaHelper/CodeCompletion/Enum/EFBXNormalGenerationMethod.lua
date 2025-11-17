@@ -1,0 +1,3 @@
+---@class EFBXNormalGenerationMethod
+---@field BuiltIn int32
+---@field MikkTSpace int32

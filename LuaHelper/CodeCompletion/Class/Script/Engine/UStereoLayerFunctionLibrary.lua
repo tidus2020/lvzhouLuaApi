@@ -1,0 +1,5 @@
+---@class UStereoLayerFunctionLibrary:UBlueprintFunctionLibrary
+---@field EnableAutoLoadingSplashScreen fun(InAutoShowEnabled:bool)
+---@field HideSplashScreen fun()
+---@field ShowSplashScreen fun()
+---@field SetSplashScreen fun(Texture:UTexture,Scale:FVector2D,Offset:FVector2D,bShowLoadingMovie:bool,bShowOnSet:bool)

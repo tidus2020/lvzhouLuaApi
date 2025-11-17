@@ -1,0 +1,4 @@
+---@class FFlowLightConfig
+---@field bUseFlowLightConfig bool
+---@field SpecificEmoteConfig ULuaArrayHelper
+---@field EmoteTypeConfig ULuaArrayHelper

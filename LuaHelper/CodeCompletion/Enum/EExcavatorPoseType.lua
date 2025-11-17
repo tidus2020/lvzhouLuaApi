@@ -1,0 +1,4 @@
+---@class EExcavatorPoseType
+---@field MRT_Rep int32
+---@field MRT_Local int32
+---@field MRT_Query int32

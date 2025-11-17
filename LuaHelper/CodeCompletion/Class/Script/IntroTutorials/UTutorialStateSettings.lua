@@ -1,0 +1,3 @@
+---@class UTutorialStateSettings:UObject
+---@field TutorialsProgress ULuaArrayHelper
+---@field bDismissedAllTutorials bool

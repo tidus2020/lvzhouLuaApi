@@ -1,0 +1,6 @@
+---@class ETouchType
+---@field Began int32
+---@field Moved int32
+---@field Stationary int32
+---@field Ended int32
+---@field NumTypes int32

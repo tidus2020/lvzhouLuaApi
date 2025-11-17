@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSwitchPersonPerspectiveWeaponSkMesh
+---@field Add:fun(Callback:fun(bIsFPP:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsFPP:bool),DelegateWrapper:UObject)

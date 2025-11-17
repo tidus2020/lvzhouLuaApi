@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateWeatherRecover
+---@field Add:fun(Callback:fun(BlendInStarted:bool,BlendSaturated:bool,BlendOutStarted:bool,BlendOutEnded:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BlendInStarted:bool,BlendSaturated:bool,BlendOutStarted:bool,BlendOutEnded:bool),DelegateWrapper:UObject)

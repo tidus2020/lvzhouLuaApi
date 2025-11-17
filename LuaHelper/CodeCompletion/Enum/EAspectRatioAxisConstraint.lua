@@ -1,0 +1,5 @@
+---@class EAspectRatioAxisConstraint
+---@field AspectRatio_MaintainYFOV int32
+---@field AspectRatio_MaintainXFOV int32
+---@field AspectRatio_MajorAxisFOV int32
+---@field AspectRatio_MAX int32

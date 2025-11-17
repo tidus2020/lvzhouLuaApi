@@ -1,0 +1,2 @@
+---@class UExplosionEffectApplier_MakeNoise:UExplosionEffectApplier
+---@field NoiseApplyFunction FNoiseApplierFunction

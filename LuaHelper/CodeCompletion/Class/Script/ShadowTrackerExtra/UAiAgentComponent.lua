@@ -1,0 +1,2 @@
+---@class UAiAgentComponent:UActorComponent
+---@field WeaponConfig URespawnItemConfig

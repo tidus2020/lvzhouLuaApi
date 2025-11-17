@@ -1,0 +1,14 @@
+---@class ECharacterParachuteMultiAnimType
+---@field ECharParachuteMultiAnim_Driver_FreeFalling int32
+---@field ECharParachuteMultiAnim_Driver_FreeFallingTurn int32
+---@field ECharParachuteMultiAnim_Driver_FreeFallingStart int32
+---@field ECharParachuteMultiAnim_Passenger_FreeFalling int32
+---@field ECharParachuteMultiAnim_Passenger_FreeFallingTurn int32
+---@field ECharParachuteMultiAnim_Passenger_FreeFallingStart int32
+---@field ECharParachuteMultiAnim_Driver_FreeFalling_Male int32
+---@field ECharParachuteMultiAnim_Driver_FreeFallingTurn_Male int32
+---@field ECharParachuteMultiAnim_Driver_FreeFallingStart_Male int32
+---@field ECharParachuteMultiAnim_Passenger_FreeFalling_Male int32
+---@field ECharParachuteMultiAnim_Passenger_FreeFallingTurn_Male int32
+---@field ECharParachuteMultiAnim_Passenger_FreeFallingStart_Male int32
+---@field ECharParachuteMultiAnim_Max int32

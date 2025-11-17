@@ -1,0 +1,2 @@
+---@class UBackpackWeaponEmoteAbilityHandle:UBackpackWeaponDSEnableAbilityHandle
+---@field MappingTable UUAEDataTable

@@ -1,0 +1,12 @@
+---@class UTriggerAction_SpawnItemAreaZombie:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field SpawnZombieTotal float
+---@field SpawnZombieFrequnce float
+---@field UseSpawnZombieCD bool
+---@field SpawnZombieCDCount int32
+---@field SpawnZombieCDTime float
+---@field AreaZombieList ULuaArrayHelper
+---@field UseCalculateByPlayer bool
+---@field StopSpawn bool
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils
+---@field SpotDataSerialize FUAESpotDataSerialize

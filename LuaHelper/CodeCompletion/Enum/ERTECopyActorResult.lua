@@ -1,0 +1,11 @@
+---@class ERTECopyActorResult
+---@field Copy_Success int32
+---@field Copy_ReachCountLimitSome int32
+---@field Copy_CopyCanContinue int32
+---@field Copy_AllActorSkip int32
+---@field Copy_OutOfCapacity int32
+---@field Copy_ReachCountLimitAll int32
+---@field Copy_CopyNumInValid int32
+---@field Copy_ReachCombinationChildCountLimit int32
+---@field Copy_OutOfMotionComponents int32
+---@field Copy_Error int32

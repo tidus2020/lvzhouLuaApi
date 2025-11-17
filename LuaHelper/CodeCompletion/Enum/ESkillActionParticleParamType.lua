@@ -1,0 +1,3 @@
+---@class ESkillActionParticleParamType
+---@field Float int32
+---@field Vector int32

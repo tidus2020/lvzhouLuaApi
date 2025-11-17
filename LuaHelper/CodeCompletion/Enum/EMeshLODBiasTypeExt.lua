@@ -1,0 +1,17 @@
+---@class EMeshLODBiasTypeExt
+---@field Lobby_Low int32
+---@field Lobby_Middle int32
+---@field Lobby_High int32
+---@field Autonomous_Low int32
+---@field Autonomous_Middle int32
+---@field Autonomous_High int32
+---@field Simulate_Low int32
+---@field Simulate_Middle int32
+---@field Simulate_High int32
+---@field Lobby_UltraHigh int32
+---@field Autonomous_UltraHigh int32
+---@field Simulate_UltraHigh int32
+---@field Lobby_Higher_High int32
+---@field Autonomous_Higher_High int32
+---@field Simulate_Higher_High int32
+---@field AllVisible int32

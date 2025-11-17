@@ -1,0 +1,8 @@
+---@class FSeasonTaskUIWeekItems
+---@field TaskItemsArray ULuaArrayHelper
+---@field WeekIndex int32
+---@field TaskItemsCount int32
+---@field TracingItemsCount int32
+---@field bIsShowing int32
+---@field bHasGetTaskStr bool
+---@field LastRequestTime int64

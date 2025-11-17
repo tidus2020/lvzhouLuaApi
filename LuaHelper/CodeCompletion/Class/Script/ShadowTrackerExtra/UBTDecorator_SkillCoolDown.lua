@@ -1,0 +1,5 @@
+---@class UBTDecorator_SkillCoolDown:UBTDecorator_NewCoolDown
+---@field bComputeSkillInnerCoolDown bool
+---@field SkillIndex int32
+---@field SkillClass UClass
+---@field SkillCDOverride float

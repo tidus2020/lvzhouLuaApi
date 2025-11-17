@@ -1,0 +1,3 @@
+---@class ESearchCase
+---@field CaseSensitive int32
+---@field IgnoreCase int32

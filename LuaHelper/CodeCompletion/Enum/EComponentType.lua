@@ -1,0 +1,12 @@
+---@class EComponentType
+---@field None int32
+---@field TranslationX int32
+---@field TranslationY int32
+---@field TranslationZ int32
+---@field RotationX int32
+---@field RotationY int32
+---@field RotationZ int32
+---@field Scale int32
+---@field ScaleX int32
+---@field ScaleY int32
+---@field ScaleZ int32

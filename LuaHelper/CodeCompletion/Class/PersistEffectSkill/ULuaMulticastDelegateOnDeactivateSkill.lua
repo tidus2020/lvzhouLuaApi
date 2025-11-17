@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDeactivateSkill
+---@field Add:fun(Callback:fun(Reason:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Reason:uint8),DelegateWrapper:UObject)

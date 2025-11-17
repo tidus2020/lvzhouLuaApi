@@ -1,0 +1,2 @@
+---@class UWaypointParam_AttackAircraft:UWaypointParamBase
+---@field SkillIndex int32

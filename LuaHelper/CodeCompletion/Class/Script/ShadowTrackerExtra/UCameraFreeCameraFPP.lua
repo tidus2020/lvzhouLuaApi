@@ -1,0 +1,10 @@
+---@class UCameraFreeCameraFPP:UObject
+---@field CameraComp UCameraComponent
+---@field bForceUseCameraComponentRotation bool
+---@field FreeCameraOffsetRadius float
+---@field FreeCameraOffsetRadiusMap ULuaMapHelper
+---@field ProbeRadius float
+---@field SpecialStatePitchLimitMin float
+---@field SpecialStatePitchLimitMax float
+---@field DefaultFieldOfView float
+---@field WeaponOffsetDistance float

@@ -1,0 +1,6 @@
+---@class UBigWorldTaskUtil:UBlueprintFunctionLibrary
+---@field NotifyCommonTaskEventWithParams fun(PC:APlayerController,EventID:int32,ParamsInt:ULuaArrayHelper)
+---@field NotifyItemConsumeTaskEvent fun(PC:APlayerController,ItemID:int32,Count:int32)
+---@field NotifyCommonTaskEventWithIntState fun(PC:APlayerController,EventID:int32,ParamInt:int32,ParamInt1:int32)
+---@field NotifyCommonTaskEvent fun(PC:APlayerController,EventID:int32,ParamInt:int32)
+---@field HasTask fun(PC:APlayerController,TaskID:int32):bool

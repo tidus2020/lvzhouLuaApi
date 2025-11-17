@@ -1,0 +1,11 @@
+---@class FMVVMBlueprintViewBinding
+---@field ViewModelPath FMVVMBlueprintPropertyPath
+---@field WidgetPath FMVVMBlueprintPropertyPath
+---@field BindingType EMVVMBindingMode
+---@field bOverrideExecutionMode bool
+---@field OverrideExecutionMode EMVVMExecutionMode
+---@field Conversion FMVVMBlueprintViewConversionPath
+---@field Errors ULuaArrayHelper
+---@field BindingId FGuid
+---@field bEnabled bool
+---@field bCompile bool

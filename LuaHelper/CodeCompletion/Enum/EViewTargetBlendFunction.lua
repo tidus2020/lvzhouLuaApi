@@ -1,0 +1,7 @@
+---@class EViewTargetBlendFunction
+---@field VTBlend_Linear int32
+---@field VTBlend_Cubic int32
+---@field VTBlend_EaseIn int32
+---@field VTBlend_EaseOut int32
+---@field VTBlend_EaseInOut int32
+---@field VTBlend_MAX int32

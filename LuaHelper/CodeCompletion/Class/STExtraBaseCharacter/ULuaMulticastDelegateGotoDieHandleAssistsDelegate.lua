@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateGotoDieHandleAssistsDelegate
+---@field Add:fun(Callback:fun(EventInstigator:AController,DamageCauser:AActor,DamageEvent:FDamageEvent,_finalDamage:float,_hitImpulseDir:FVector,_hitInfo:FHitResult,bIsHeadShot:bool,killer:ASTExtraPlayerState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventInstigator:AController,DamageCauser:AActor,DamageEvent:FDamageEvent,_finalDamage:float,_hitImpulseDir:FVector,_hitInfo:FHitResult,bIsHeadShot:bool,killer:ASTExtraPlayerState),DelegateWrapper:UObject)

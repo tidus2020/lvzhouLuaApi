@@ -1,0 +1,12 @@
+---@class EProjectileEffectApplyCondition
+---@field ApplyOnImpact int32
+---@field ApplyOnStop int32
+---@field ApplyOnDestroyed int32
+---@field ApplyOnHitGround int32
+---@field ApplyOnHitPawn int32
+---@field ApplyOnHitNotPawn int32
+---@field ApplyContinueAlive int32
+---@field ApplyContinueAfterStop int32
+---@field ApplyContinueAfterOnGround int32
+---@field ApplyOnCompleteBounceTarget int32
+---@field ApplyOnCompletePenetrate int32

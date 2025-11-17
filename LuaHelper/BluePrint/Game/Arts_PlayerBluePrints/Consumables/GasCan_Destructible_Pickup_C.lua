@@ -1,0 +1,16 @@
+---@class GasCan_Destructible_Pickup_C:GasCan_Pickup_C
+---@field GetNeedBlockVerify:fun():bool
+---@field DisplayVoiceVisualization:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveDestroyed:fun()
+---@field ObjectCountWatcher UObjectCountWatcherComponent
+---@field STBaseBuffSystem USTBaseBuffSystemComponent
+---@field Box UBoxComponent
+---@field AkSoundPlayerScene UAkSoundPlayerSceneComponent
+---@field ExplosionFX UParticleSystemComponent
+---@field BP_GasolineCanExplosionComponent BP_GasolineCanExplosionComponent_C
+---@field ObjectCountCategory FName
+---@field MaxExplosionFXNum int32
+---@field VoiceVisualizationDisplayDistance float
+---@field VoiceVisualizationDisplayTime float
+---@field ExplodeFunc UExplosionFinder

@@ -1,0 +1,7 @@
+---@class FUGCMobileMotionPendulumState
+---@field MotionIndex uint8
+---@field MotionSpace EUGCMobileMotionCompSpace
+---@field MiddleValueCycle float
+---@field MaxTickRotate FVector
+---@field State EUGCMobileMotionState
+---@field StateTempTime double

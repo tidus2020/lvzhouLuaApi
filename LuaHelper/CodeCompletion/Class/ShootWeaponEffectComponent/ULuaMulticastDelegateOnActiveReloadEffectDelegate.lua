@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActiveReloadEffectDelegate
+---@field Add:fun(Callback:fun(bActive:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bActive:bool),DelegateWrapper:UObject)

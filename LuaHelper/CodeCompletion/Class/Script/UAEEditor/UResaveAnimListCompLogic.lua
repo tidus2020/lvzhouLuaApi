@@ -1,0 +1,2 @@
+---@class UResaveAnimListCompLogic:UObject
+---@field bUseMd5Cache bool

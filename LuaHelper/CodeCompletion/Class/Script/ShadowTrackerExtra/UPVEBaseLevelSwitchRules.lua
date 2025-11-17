@@ -1,0 +1,7 @@
+---@class UPVEBaseLevelSwitchRules:UObject
+---@field GetOuterObject:fun():UPVECommonGameModeActorMgr
+---@field LuaNeedGotoNextScene:fun(InstanceID:int64):bool
+---@field LuaGetNextSceneIndex:fun(InstanceID:int64):int32
+---@field NeedGotoNextScene:fun(InstanceID:int64):bool
+---@field GetNextSceneIndex:fun(InstanceID:int64):int32
+---@field IsServerMode bool

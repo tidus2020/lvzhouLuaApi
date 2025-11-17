@@ -1,0 +1,14 @@
+---@class ANewTrainShootingPracticeTarget:AShootingPracticeTarget
+---@field AddShowHitDamage:fun(Damage:float,bHeadShot:bool,bDeadlyShot:bool)
+---@field AfterTakeDamage:fun(FinalDamage:float,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,HitLoc:FVector):float
+---@field BoxCompCritical UBoxComponent
+---@field BoxCompNormal UBoxComponent
+---@field CriticalDamage float
+---@field NormalDamage float
+---@field OtherPartDamage float
+---@field bUseWeaponHitPartCoff_Critical bool
+---@field bUseWeaponHitPartCoff_Normal bool
+---@field CurShootID uint32
+---@field DestroyMyselfTime float
+---@field JustUseSuperTakeDamage bool
+---@field BisDestroyMyself bool

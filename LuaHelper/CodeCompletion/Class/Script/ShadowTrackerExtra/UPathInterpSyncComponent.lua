@@ -1,0 +1,16 @@
+---@class UPathInterpSyncComponent:UActorComponent
+---@field DoPathNodeInterp:fun(lookAtBlockHeight:float,blockLength:float,startPos:FVector,endPos:FVector)
+---@field NotifyServerPathProgress:fun(PathIndex:int32,PathTime:float)
+---@field PawnStartPathNodeInterp:fun(PathNodeData:ULuaArrayHelper,SvrStartLoc:FVector)
+---@field PawnStartVault:fun(BlockDistance:float,BlockHeight:float,BlockLength:float,BlockMaxFall:float,BlockMaxDist:float,StartPos:FVector,HitPoint:FVector,MoveDir:FRotator)
+---@field bUseForVault bool
+---@field VaultConfigData ULuaArrayHelper
+---@field PathInterpCurveConfigData ULuaMapHelper
+---@field PathInterpAnimData ULuaMapHelper
+---@field InterpCorrectionTimeInterval float
+---@field LineInterpStopRadius float
+---@field LoopAnimData FPlayerAIVaultAnimData
+---@field StartAnimData FPlayerAIVaultAnimData
+---@field EndAnimData FPlayerAIVaultAnimData
+---@field CurUpCurve UCurveFloat
+---@field CurForwardCurve UCurveFloat

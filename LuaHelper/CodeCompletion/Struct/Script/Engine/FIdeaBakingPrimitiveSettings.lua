@@ -1,0 +1,6 @@
+---@class FIdeaBakingPrimitiveSettings
+---@field IdeaMaterialDiffuse float
+---@field LightmapBoost float
+---@field DiscardPixelFrontfaceFactor float
+---@field SunIntensity float
+---@field LocalLightsAffectMaxDistance float

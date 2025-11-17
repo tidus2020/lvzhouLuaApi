@@ -1,0 +1,6 @@
+---@class UUAESkillCondition_MoveDist:UUAESkillCondition
+---@field OperatorType EOperatorType
+---@field DistValue float
+---@field bIgnoreX bool
+---@field bIgnoreY bool
+---@field bIgnoreZ bool

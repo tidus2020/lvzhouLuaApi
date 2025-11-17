@@ -1,0 +1,4 @@
+---@class UUAESkillAction_PlayMontageWithWateringBase:UUAESkillAction
+---@field AnimMontage UAnimMontage
+---@field StopPrevMontage bool
+---@field bKeepAnimation bool

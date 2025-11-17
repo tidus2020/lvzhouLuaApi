@@ -1,0 +1,3 @@
+---@class UIntroLuaAction:UIntroActionBase
+---@field LuaFunctionName FString
+---@field LuaParameter FString

@@ -1,0 +1,5 @@
+---@class BP_Pistol_R1895_C:BP_ShootPistol_Base_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Pistol_R1895 WeaponAnimList_Pistol_R1895_C
+---@field WeaponPostReloadState UWeaponPostReloadState
+---@field bUseIdleAnim_0_0_1 bool

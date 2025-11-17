@@ -1,0 +1,3 @@
+---@class ULuaDelegateStateChangeDelegate
+---@field Add:fun(Callback:fun(ClientActorManager:UObject,ActorState:ECAM_ActorState,ActorHandle:FCAM_ActorHandle),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ClientActorManager:UObject,ActorState:ECAM_ActorState,ActorHandle:FCAM_ActorHandle),DelegateWrapper:UObject)

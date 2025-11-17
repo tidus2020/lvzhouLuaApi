@@ -1,0 +1,14 @@
+---@class UMoveAbilityInterface:UInterface
+---@field InterpTurnAround:fun(bActive:bool,FocusLocation:FVector):bool
+---@field ShouldTurnAroundInServer:fun(FocusLocation:FVector):bool
+---@field GetMaxSpeedAttrName:fun():FString
+---@field GetDefaultMaxSpeed:fun():float
+---@field GetMaxSpeed:fun():float @获取最大移动速度; 生效范围S
+---@field SetMaxSpeed:fun(InSpeed:float,Resaon:int32):float @设置最大移动速度; 生效范围S; @param InSpeed 要设置的最大移动速度; @param Resaon 设置原因
+---@field GetCurrVelocity:fun():FVector
+---@field StopMove:fun() @停止移动; 生效范围S
+---@field MoveTo:fun(InDestination:FVector,InStopRadius:float,IncludesAgentRadius:bool,IncludesGoalRadius:bool,GoalRadius:float,GoalHeight:float,GoalOffset:FVector):EGenericMoveState @移动到指定位置; 生效范围S; @param InDestination 要移动到的目的地; @param InStopRadius 停止半径; @param IncludesAgentRadius 是否包含代理半径; @param IncludesGoalRadius 是否包含目标半径; @param GoalRadius 目标半径; @param GoalHeight 目标高度; @param GoalOffset 目标偏移
+---@field SetAvoidanceGroup:fun(InAviodanceGroup:EGenericAvoidanceGroup,AvoidanceGroupMask:int32) @设置避障组; 生效范围S; @param InAviodanceGroup 要设置的避障组; @param AvoidanceGroupMask 避障组掩码
+---@field EnterCustomMovemode:fun(Enter:bool)
+---@field Disable:fun(DisableFlag:int32,bForceStop:bool) @禁用移动能力; 生效范围S; @param DisableFlag 禁用标记; @param bForceStop 是否强制停止移动
+---@field Enable:fun(EnableFlag:int32) @启用移动能力; 生效范围S; @param EnableFlag 启用标记

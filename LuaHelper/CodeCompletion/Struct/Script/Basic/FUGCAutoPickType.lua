@@ -1,0 +1,3 @@
+---@class FUGCAutoPickType
+---@field bAutoPick bool
+---@field bOverride bool

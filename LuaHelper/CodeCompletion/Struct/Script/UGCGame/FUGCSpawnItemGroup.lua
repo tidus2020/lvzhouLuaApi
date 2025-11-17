@@ -1,0 +1,3 @@
+---@class FUGCSpawnItemGroup
+---@field ItemList ULuaArrayHelper
+---@field Weight int64

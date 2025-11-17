@@ -1,0 +1,20 @@
+---@class FAirplaneData
+---@field PlaneHeight float
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float
+---@field DestinationCenter FVector
+---@field PlaneVelocity FVector
+---@field PlaneStartLoc FVector
+---@field PlaneEndLoc FVector
+---@field CanJumpLoc FVector2D
+---@field ForceJumpLoc FVector2D
+---@field TotalPlayerNum int32
+---@field TotalAINum int32
+---@field TotalPlayers ULuaArrayHelper
+---@field CurPlayers ULuaArrayHelper
+---@field TotalAIs ULuaArrayHelper
+---@field CurAIs ULuaArrayHelper
+---@field bForceShowAirline bool
+---@field PlaneType EPlaneTypeForTlog
+---@field ReplayFlightGUID FString

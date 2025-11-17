@@ -1,0 +1,3 @@
+---@class AExtraLinkLine:AActor
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field PeerCharacter ASTExtraBaseCharacter

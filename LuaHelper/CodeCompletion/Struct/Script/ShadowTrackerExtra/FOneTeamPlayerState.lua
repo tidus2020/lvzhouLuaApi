@@ -1,0 +1,3 @@
+---@class FOneTeamPlayerState
+---@field TeamID int32
+---@field TeammateStates ULuaArrayHelper

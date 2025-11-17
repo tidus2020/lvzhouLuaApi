@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkirtPoseEnter
+---@field Add:fun(Callback:fun(SkirtPose:ESkirtPoseType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkirtPose:ESkirtPoseType),DelegateWrapper:UObject)

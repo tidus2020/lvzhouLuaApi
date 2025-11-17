@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomeCrossHairChange
+---@field Add:fun(Callback:fun(CrossHairType:EHomeCrossHair),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CrossHairType:EHomeCrossHair),DelegateWrapper:UObject)

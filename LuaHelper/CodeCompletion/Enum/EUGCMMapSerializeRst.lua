@@ -1,0 +1,4 @@
+---@class EUGCMMapSerializeRst
+---@field Ser_Success int32
+---@field Ser_Failed int32
+---@field Ser_Warnnings int32

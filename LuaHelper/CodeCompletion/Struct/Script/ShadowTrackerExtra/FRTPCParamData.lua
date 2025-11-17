@@ -1,0 +1,4 @@
+---@class FRTPCParamData
+---@field RTPCKey FString
+---@field Value float
+---@field InterpolationTimeMs int32

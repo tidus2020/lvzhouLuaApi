@@ -1,0 +1,12 @@
+---@class ESlotClickType
+---@field Default int32
+---@field MenuItems int32
+---@field InputWithType int32
+---@field CustomSelection int32
+---@field InputEnumWithIcon int32
+---@field InputBoolean int32
+---@field Variables int32
+---@field Preset int32
+---@field TypeFilter int32
+---@field TypeString int32
+---@field All int32

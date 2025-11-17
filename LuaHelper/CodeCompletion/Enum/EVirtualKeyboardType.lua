@@ -1,0 +1,7 @@
+---@class EVirtualKeyboardType
+---@field Default int32
+---@field Number int32
+---@field Web int32
+---@field Email int32
+---@field Password int32
+---@field AlphaNumeric int32

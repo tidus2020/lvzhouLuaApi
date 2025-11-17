@@ -1,0 +1,1 @@
+---@class BP_ATV_BattleItemHandle_3_C:BP_ATV_BattleItemHandle_C

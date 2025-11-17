@@ -1,0 +1,3 @@
+---@class FDropItem_CheckFunctionName
+---@field FunctionName_OneParam_BoolReturn FName
+---@field Function UFunction

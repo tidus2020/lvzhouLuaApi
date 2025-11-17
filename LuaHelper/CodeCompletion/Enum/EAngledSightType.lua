@@ -1,0 +1,5 @@
+---@class EAngledSightType
+---@field Switch int32
+---@field AngledSight int32
+---@field NormalSight int32
+---@field NormalWeaponSight int32

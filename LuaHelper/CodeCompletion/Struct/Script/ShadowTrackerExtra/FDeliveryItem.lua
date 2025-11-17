@@ -1,0 +1,3 @@
+---@class FDeliveryItem
+---@field Percent int32
+---@field DeliveryNum int32

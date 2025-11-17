@@ -1,0 +1,26 @@
+---@class UEventParameterWidget:UUserWidget
+---@field UpdateShowCustomClickType:fun(bIncludeCustomClickType:bool)
+---@field SetSelectedOption:fun(Option:FString)
+---@field Button_Collapsed UButton
+---@field Button_Del UButton
+---@field TextBlock_TipName UTextBlock
+---@field VerticalBox_Property UVerticalBox
+---@field TextBlock_DisplayName UTextBlock
+---@field EditableTextBox_Name UEditableTextBox
+---@field EditableTextBox_CodeName UEditableTextBox
+---@field CheckBox_IsArray UCheckBox
+---@field Button_Type UButton
+---@field TextBlock_Type UTextBlock
+---@field VerticalBox_CustomSelection UVerticalBox
+---@field EditableTextBox_CustomClickType UEditableTextBox
+---@field EditableTextBox_CustomClickTypeName UEditableTextBox
+---@field WBP_ClickType UTypeWidget
+---@field EditableTextBox_TypeSyncSource UEditableTextBox
+---@field HorizontalBox_DefaultValue UHorizontalBox
+---@field EditableTextBox_DefaultValue UEditableTextBox
+---@field EditableTextBox_MaxValue UEditableTextBox
+---@field EditableTextBox_MinValue UEditableTextBox
+---@field CheckBox_ShowDefaultValue UCheckBox
+---@field CheckBox_HasTriangle UCheckBox
+---@field EditableTextBox_OnParamChanged UEditableTextBox
+---@field Main UMainWidget

@@ -1,0 +1,2 @@
+---@class FMovieSceneVectorKeyStructBase
+---@field Time float

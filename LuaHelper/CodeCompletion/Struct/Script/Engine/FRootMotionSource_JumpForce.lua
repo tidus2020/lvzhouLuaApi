@@ -1,0 +1,7 @@
+---@class FRootMotionSource_JumpForce
+---@field Rotation FRotator
+---@field Distance float
+---@field Height float
+---@field bDisableTimeout bool
+---@field PathOffsetCurve UCurveVector
+---@field TimeMappingCurve UCurveFloat

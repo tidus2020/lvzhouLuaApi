@@ -1,0 +1,4 @@
+---@class FHomeCullingFishTank
+---@field FishTankActor AHomeFishTankActor
+---@field FishMap ULuaMapHelper
+---@field bVisible bool

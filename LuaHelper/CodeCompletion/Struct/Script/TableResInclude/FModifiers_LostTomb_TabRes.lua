@@ -1,0 +1,10 @@
+---@class FModifiers_LostTomb_TabRes
+---@field ID int32
+---@field Name FString
+---@field Desc FString
+---@field AttrName FString
+---@field AttrValue_f float
+---@field FightCapacity int32
+---@field ValueDesc_f float
+---@field RangeValueDesc1_f float
+---@field RangeValueDesc2_f float

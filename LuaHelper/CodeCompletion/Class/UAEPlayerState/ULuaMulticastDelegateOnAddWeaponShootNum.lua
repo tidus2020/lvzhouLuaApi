@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAddWeaponShootNum
+---@field Add:fun(Callback:fun(PlayerState:AUAEPlayerState,AddNum:int32,SumNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerState:AUAEPlayerState,AddNum:int32,SumNum:int32),DelegateWrapper:UObject)

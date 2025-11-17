@@ -1,0 +1,5 @@
+---@class FProxyConfig
+---@field ServerType EServer
+---@field ServerIP FString
+---@field UserName FString
+---@field Password FString

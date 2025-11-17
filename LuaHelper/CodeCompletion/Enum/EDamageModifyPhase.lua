@@ -1,0 +1,3 @@
+---@class EDamageModifyPhase
+---@field VeryEarly int32
+---@field Final int32

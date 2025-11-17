@@ -1,0 +1,8 @@
+---@class ERoundingMode
+---@field HalfToEven int32
+---@field HalfFromZero int32
+---@field HalfToZero int32
+---@field FromZero int32
+---@field ToZero int32
+---@field ToNegativeInfinity int32
+---@field ToPositiveInfinity int32

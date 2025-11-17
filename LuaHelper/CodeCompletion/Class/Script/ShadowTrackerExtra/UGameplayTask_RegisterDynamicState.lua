@@ -1,0 +1,7 @@
+---@class UGameplayTask_RegisterDynamicState:UUAEGameplayTask
+---@field RegisterDynamicStateChange fun(TaskOwner:UObject,Actor:AActor,TagGroups:FGameplayTagGroups):UGameplayTask_RegisterDynamicState
+---@field OnInterrupt:fun(PBComp:UPersistBaseComponent,Tag:FGameplayTag)
+---@field RegistDynamicStateDelegate__DelegateSignature:fun()
+---@field OnFail ULuaMulticastDelegateOnFail
+---@field OnInterrupted ULuaMulticastDelegateOnInterrupted
+---@field PBCompoent UPersistBaseComponent

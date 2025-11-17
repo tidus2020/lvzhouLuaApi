@@ -1,0 +1,3 @@
+---@class UPESkillWithPredict:UPersistEffectSkill
+---@field JumpToStateWithPredict:fun(StateName:FName,EnterTime:float,bPause:bool) @生效范围：SC; 跳转状态带主端预测
+---@field ActivateSkillWithPredict:fun() @生效范围：SC; 释放技能带主端预测

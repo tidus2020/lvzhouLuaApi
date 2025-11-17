@@ -1,0 +1,8 @@
+---@class FNodeSpawnData
+---@field CachedTitle FText
+---@field SourceNode UAnimGraphNode_Base
+---@field SourceStateNode UAnimStateNodeBase
+---@field AnimInstanceClass UClass
+---@field SourceBlueprint UAnimBlueprint
+---@field Getter UField
+---@field GetterContextString FString

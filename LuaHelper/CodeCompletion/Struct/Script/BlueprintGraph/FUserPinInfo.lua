@@ -1,0 +1,5 @@
+---@class FUserPinInfo
+---@field PinName FString
+---@field PinType FEdGraphPinType
+---@field DesiredPinDirection EEdGraphPinDirection
+---@field PinDefaultValue FString

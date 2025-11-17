@@ -1,0 +1,2 @@
+---@class UK2Node_SwitchName:UK2Node_Switch
+---@field PinNames ULuaArrayHelper

@@ -1,0 +1,10 @@
+---@class UEditorSettings:UObject
+---@field bLoadTheMostRecentlyLoadedProjectAtStartup bool
+---@field bEditorAnalyticsEnabled_DEPRECATED bool
+---@field LocalDerivedDataCache FDirectoryPath
+---@field RecentlyOpenedProjectFiles ULuaArrayHelper
+---@field CreatedProjectPaths ULuaArrayHelper
+---@field bCopyStarterContentPreference bool
+---@field CompletedSurveys ULuaArrayHelper
+---@field InProgressSurveys ULuaArrayHelper
+---@field AutoScalabilityWorkScaleAmount float

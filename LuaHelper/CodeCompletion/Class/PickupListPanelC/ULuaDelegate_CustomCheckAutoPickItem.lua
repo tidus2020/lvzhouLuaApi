@@ -1,0 +1,3 @@
+---@class ULuaDelegate_CustomCheckAutoPickItem
+---@field Add:fun(Callback:fun(InBox:APlayerTombBox,pickup:FSearchedPickUpItemResult,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InBox:APlayerTombBox,pickup:FSearchedPickUpItemResult,ReturnValue:bool),DelegateWrapper:UObject)

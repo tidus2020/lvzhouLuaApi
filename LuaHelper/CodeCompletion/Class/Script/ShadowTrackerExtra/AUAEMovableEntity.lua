@@ -1,0 +1,19 @@
+---@class AUAEMovableEntity:AMovableEntity
+---@field BP_AddBuff:fun(BuffName:FName,SkillActor:AController,LayerCount:int32,BuffApplierActor:AActor,CauserActor:AActor)
+---@field ReportCPUAnimDeviceInfo:fun(Info:FString,param:FString)
+---@field StopSelfAllAudio:fun()
+---@field HideMiniMapMark:fun()
+---@field Health float
+---@field HeadZOffset float
+---@field SkillManager UMassiveEntitySkillManager
+---@field BuffSystemComponent USTBaseBuffSystemComponent
+---@field AttrComp UAttrModifyComponent
+---@field DeadAKEvent ULuaMapHelper
+---@field StopLoopAKEvent UAkAudioEvent
+---@field bDrawDamageNumber bool
+---@field HitBoxTagName FString
+---@field CheckCollisionCD float
+---@field bEnableCustomURO bool
+---@field CustomAnimUpdateRateParams ULuaArrayHelper
+---@field MaxEvalRateForInterpolationConfig int32
+---@field HitBoxComp UCapsuleComponent

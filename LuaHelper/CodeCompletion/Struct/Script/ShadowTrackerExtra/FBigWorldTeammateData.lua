@@ -1,0 +1,9 @@
+---@class FBigWorldTeammateData
+---@field UID uint64
+---@field PlayerKey uint32
+---@field PawnLoc FVector2D
+---@field PawnYaw float
+---@field MapMark FVector
+---@field MapMultiMark ULuaArrayHelper
+---@field LiveState ExtraPlayerLiveState
+---@field TeamIndex int32

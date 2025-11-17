@@ -1,0 +1,27 @@
+---@class ULiftMovementComponent:UFloatingPawnMovement
+---@field ReceiveOnImpact:fun(Hit:FHitResult,TimeSlice:float,MoveDelta:FVector)
+---@field AddInputVector:fun(WorldVector:FVector,bForce:bool)
+---@field SetEndLocation:fun(NewEndLocation:FVector)
+---@field SetStartLocation:fun(NewStartLocation:FVector)
+---@field GetEndLocation:fun():FVector
+---@field GetStartLocation:fun():FVector
+---@field SetSkipUpdate:fun(bNewValue:bool)
+---@field OnRep_LiftRepMovement:fun()
+---@field OnArrivedLimitedLocDelegate__DelegateSignature:fun(ArrivedLoc:FVector)
+---@field OnLiftImpactDelegate__DelegateSignature:fun(ImpactResult:FHitResult)
+---@field LiftRepMovement FLiftRepMovement
+---@field MovementSmoothAlpha float
+---@field bFirstRepMovementOver bool
+---@field bEnableRepMovement bool
+---@field bForceClientNotSimulation bool
+---@field OnArrivedLimitedLocDelegate ULuaMulticastDelegateOnArrivedLimitedLocDelegate
+---@field EndLocation FVector
+---@field StartLocation FVector
+---@field OnLiftImpactDelegate ULuaMulticastDelegateOnLiftImpactDelegate
+---@field bUseCurveSpeed bool
+---@field CurveSpeed UCurveFloat
+---@field ActorOwner AActor
+---@field CurrentMovingTime float
+---@field bAutoSetTagsWhenSetUpdatedComponent bool
+---@field AutoSetTags ULuaArrayHelper
+---@field AutoSetTagsParent ULuaArrayHelper

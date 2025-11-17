@@ -1,0 +1,5 @@
+---@class UPixUIEditorSettings:UObject
+---@field bUsePfbsData bool
+---@field PixUIHtmlSrcDir FDirectoryPath
+---@field PixUIHtmlDstDir FDirectoryPath
+---@field arrHtmlFilePath ULuaArrayHelper

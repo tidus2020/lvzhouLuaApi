@@ -1,0 +1,4 @@
+---@class TargetLeafState
+---@field Alive int32
+---@field Died int32
+---@field DeActive int32

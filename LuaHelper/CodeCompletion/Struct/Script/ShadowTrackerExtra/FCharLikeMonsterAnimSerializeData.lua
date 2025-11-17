@@ -1,0 +1,5 @@
+---@class FCharLikeMonsterAnimSerializeData
+---@field AnimType ECharLikeMonsterAnimType
+---@field StateType ECharLikeMonsterStateType
+---@field AnimName FString
+---@field AnimTime float

@@ -1,0 +1,2 @@
+---@class UAnimationMotionCurveDataAsset:UDataAsset
+---@field AnimationFloatCurves ULuaMapHelper

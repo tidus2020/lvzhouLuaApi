@@ -1,0 +1,11 @@
+---@class APxgTeam:AActor
+---@field GetBlackboardComponent:fun():UBlackboardComponent
+---@field ClearMembers:fun()
+---@field GetMembers:fun(Members:ULuaArrayHelper):ULuaArrayHelper
+---@field RemoveMember:fun(Member:AActor)
+---@field AddMember:fun(Member:AActor)
+---@field IsEmpty:fun():bool
+---@field GetTeamIndex:fun():int32
+---@field SetTeamIndex:fun(InTeamIndex:int32)
+---@field BlackboardData UBlackboardData
+---@field BlackboardComponent UBlackboardComponent

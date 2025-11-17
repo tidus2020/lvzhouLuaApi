@@ -1,0 +1,4 @@
+---@class FMovieSceneEditorData
+---@field ExpansionStates ULuaMapHelper
+---@field WorkingRange FFloatRange
+---@field ViewRange FFloatRange

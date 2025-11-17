@@ -1,0 +1,5 @@
+---@class ECharacterBodyAnimHurtType
+---@field Body_None int32
+---@field Body_Head int32
+---@field Body_Torso int32
+---@field Body_Leg int32

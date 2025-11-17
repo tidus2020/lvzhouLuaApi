@@ -1,0 +1,3 @@
+---@class EAISenseNotifyType
+---@field OnEveryPerception int32
+---@field OnPerceptionChange int32

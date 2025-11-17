@@ -1,0 +1,6 @@
+---@class UBlockyBlockDisplayWidget_Custom:UBlockyBlockDisplayWidget
+---@field UpdateName:fun(name:FString)
+---@field Init:fun(type:ECustomBlockType)
+---@field Config UCustomConfig
+---@field BlockName FString
+---@field ParamName ULuaArrayHelper

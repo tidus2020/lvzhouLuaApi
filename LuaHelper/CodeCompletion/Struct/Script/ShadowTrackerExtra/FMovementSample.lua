@@ -1,0 +1,3 @@
+---@class FMovementSample
+---@field Location FVector
+---@field Rot FRotator

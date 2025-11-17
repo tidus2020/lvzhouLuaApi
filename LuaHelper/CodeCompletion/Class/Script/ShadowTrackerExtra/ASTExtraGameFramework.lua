@@ -1,0 +1,69 @@
+---@class ASTExtraGameFramework:AUAEGameMode
+---@field OnGameEnterFinish:fun()
+---@field OnGameEnterFight:fun()
+---@field CheckMatchGoalAchieved:fun()
+---@field GetCircleMgrComponent:fun():UCircleMgrComponent
+---@field LuaGotoNearDeath:fun(DamageInstigator:AController,VictimPawn:APawn)
+---@field ModifyTeamID:fun(PlayerController:APlayerController)
+---@field LuaModifyDamage:fun(Damage:float,DamageType:int32,InstigatorPlayerState:ASTExtraPlayerState,VictimPlayerState:ASTExtraPlayerState):float
+---@field LuaKilled:fun(Killer:AController,Victimer:AController,VictimPawn:APawn,DamageType:int32,DamageEvent:FDamageEvent)
+---@field LuaTick:fun()
+---@field LuaPostAILogin:fun(NewPlayer:AFakePlayerAIController)
+---@field LuaOnPlayerRealExit:fun(Exiting:APlayerController)
+---@field LuaPostLogin:fun(NewPlayer:APlayerController)
+---@field LuaLogin:fun(NewPlayer:UPlayer,InRemoteRole:ENetRole,Portal:FString,Options:FString,UniqueId:FUniqueNetIdRepl,ErrorMessage:FString):FString,FString
+---@field IsInState:fun(TargetGameModeState:FName):bool
+---@field RemovePickupItemLimitedCount:fun(Index:int32)
+---@field SetPickupItemLimitedCount:fun(Index:int32,MaxCount:int32)
+---@field SetPickupItemListLimitedCount:fun(Index:int32,MaxCount:int32)
+---@field CheckPickupItemLimitedCount:fun(InTargetItem:FItemDefineID,InTargetBackpack:UBackpackComponent,InTargetPickupCount:int32,OutLimitedItemCount:int32):bool,int32
+---@field GetPlayerWeaponUseReport:fun(PlayerKey:int64,OutReport:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field ModifyFinalRecoverHealth:fun(RecoverValue:float,CauserInstigator:AController,TargetController:AController,RecoveryCauser:AActor,TargetActor:AActor,ExtraRecoverTags:ULuaArrayHelper,ExtraResult:FExtraDamageCalculationResult):float,FExtraDamageCalculationResult
+---@field ModifyFinalDamage:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,VictimController:AController,DamageCauser:AActor,VictimActor:AActor,ExtraResult:FExtraDamageCalculationResult):float,FExtraDamageCalculationResult
+---@field OnBeginRecording:fun()
+---@field SpawnBaseCharacter:fun(CharacterClass:UClass,Location:FVector,Rotation:FRotator):ASTExtraBaseCharacter
+---@field OnReportStringMsgToTLog fun()
+---@field OnAddStringMsgToTLog fun(ReportType:FString,ReportSubType:FString,ReportKeyWords:FString,ReportKeyWordsCount:int32,bReplace:bool,StatType:int32)
+---@field TickCheckAIStats:fun(Deltatime:float)
+---@field IsUGCGameMode:fun():bool
+---@field CanEnterAgain:fun():bool
+---@field QuitGameIsNotEscape:fun():bool
+---@field HasMatchGoalAchieved:fun():bool
+---@field DSForceEnterFinishState:fun()
+---@field OnGameModeStateChange:fun()
+---@field ChangeStateGM:fun(TargetGameModeState:FName)
+---@field CreateDynamicGameModeComponent:fun(InSubSystemId:ESubSystemType)
+---@field ReleaseGameModeComponents:fun()
+---@field CreateDynamicComponentForCharacter_Internal:fun(DynamicCompClass:UClass,AECharacter:AUAECharacter,bIsServerOnly:bool,bUseStableCompName:bool)
+---@field CreateDynamicComponentForPlayerController_Internal:fun(DynamicCompClass:UClass,AEPlayerController:AUAEPlayerController,bIsServerOnly:bool,bUseStableCompName:bool)
+---@field RegisterComponentInternal:fun(InSubSystemId:ESubSystemType,NewComp:UActorComponent,bAddToRoot:bool)
+---@field CreateGameModeComponents:fun()
+---@field OnKillHappened:fun(Killer:AController,VictimPlayer:AController,DamageType:UDamageType)
+---@field FindAIControllerWithPlayerKey:fun(PlayerKey:uint32):AFakePlayerAIController
+---@field ModifySpecMotionRestCostCountResponse:fun(PlayerKey:uint32,PlayerType:FName,Result:int32,ItemID:int32,Count:int32)
+---@field ModifyDecalDyeCountResponse:fun(PlayerKey:uint32,PlayerType:FName,Result:int32,ItemID:int32,Count:int32)
+---@field ModifyGlideCountResponse:fun(PlayerKey:uint32,PlayerType:FName,Result:int32,ItemID:int32,Count:int32)
+---@field PickupItemLimitInfoCollection FPickupItemLimitInfoCollection
+---@field bIsOpenShovelingAbility bool
+---@field bIsAllowCloseShovelingAbility bool
+---@field bEnableDamage bool
+---@field bColllectWeaponInfo bool
+---@field DebugGameModeID FString
+---@field DebugClientModeID int32
+---@field DebugSubModeGroup int32
+---@field bIsMatchGoalAchieved bool
+---@field bQuitGameIsNotEscape bool
+---@field bCanEnterAgain bool
+---@field GameModeAcConfig FGameAntiCheatConfig
+---@field SyncOBDataActor UClass
+---@field GameModeProfileName FString
+---@field OnGameModeDamageModifyDelegate ULuaDelegateOnGameModeDamageModifyDelegate
+---@field OnGameModeVehicleDamageModifyDelegate ULuaDelegateOnGameModeVehicleDamageModifyDelegate
+---@field CurGameModeState FName
+---@field WorldLoadedType uint8
+---@field bSupportLuaExtension bool
+---@field LuaTickFreq float
+---@field DynamicFeatureConfigs ULuaArrayHelper
+---@field bSupportLuaLoginErrorMessage bool
+---@field bIsCreateSyncOBActor bool
+---@field STGameState ASTExtraGameStateBase

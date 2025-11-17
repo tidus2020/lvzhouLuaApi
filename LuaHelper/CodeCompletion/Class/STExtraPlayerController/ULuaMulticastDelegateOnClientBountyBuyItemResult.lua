@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientBountyBuyItemResult
+---@field Add:fun(Callback:fun(ResultID:int32,ProductID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ResultID:int32,ProductID:int32),DelegateWrapper:UObject)

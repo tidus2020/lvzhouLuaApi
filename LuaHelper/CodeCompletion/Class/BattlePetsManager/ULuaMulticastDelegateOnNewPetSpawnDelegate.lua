@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNewPetSpawnDelegate
+---@field Add:fun(Callback:fun(NewPet:ABattlePet,bSucc:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewPet:ABattlePet,bSucc:bool),DelegateWrapper:UObject)

@@ -1,0 +1,20 @@
+---@class AGMAShootingRoom:AGameModeActor
+---@field OnRep_CurRoomStatus:fun()
+---@field GetCurPCInRoom:fun():ASTExtraPlayerController
+---@field BPFinishTraining:fun()
+---@field FinishTraining:fun()
+---@field BPBeginTraining:fun()
+---@field BeginTraining:fun(SubRange:AShootingRoomSubRange)
+---@field SetRoomStatus:fun(RoomStatus:EShootingRoomStatus)
+---@field BisCanBeginTraining:fun():bool
+---@field BisInTraining:fun():bool
+---@field GetPlayerInWhichTrainig:fun():ERoomRangeType
+---@field GetPlayerInWhichRange:fun():AShootingRoomSubRange
+---@field ResetTimer FTimerHandle
+---@field BisFlagForReset bool
+---@field CurRoomStatus EShootingRoomStatus
+---@field TrainResetTime float
+---@field CurTrainingRangeType ERoomRangeType
+---@field CurRoomSubRange AShootingRoomSubRange
+---@field OnBeginTrain ULuaMulticastDelegateOnBeginTrain
+---@field OnFinishTrain ULuaMulticastDelegateOnFinishTrain

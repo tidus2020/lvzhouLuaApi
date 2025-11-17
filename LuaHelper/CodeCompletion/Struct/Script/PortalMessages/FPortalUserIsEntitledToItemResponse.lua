@@ -1,0 +1,2 @@
+---@class FPortalUserIsEntitledToItemResponse
+---@field Result FPortalUserIsEntitledToItemResult

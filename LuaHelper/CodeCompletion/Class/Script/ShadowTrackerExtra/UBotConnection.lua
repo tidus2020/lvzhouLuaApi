@@ -1,0 +1,14 @@
+---@class UBotConnection:UObject
+---@field SetRunning:fun():bool
+---@field GetBotType:fun():FString
+---@field GetRPC:fun():UBotRPC
+---@field RemoveChannel:fun(PlayerKey:uint32):bool
+---@field GetChannel:fun(PlayerKey:uint32):UBotChannel
+---@field AddChannel:fun(BotChannel:UBotChannel):bool
+---@field Close:fun():bool
+---@field Tick:fun(DeltaTime:float)
+---@field Init:fun(InBotModeComponent:UBotModeComponent,InBotType:FString)
+---@field BotChannels ULuaArrayHelper
+---@field BotModeComponent UBotModeComponent
+---@field BotType FString
+---@field ConnectionState EBotConnectionState

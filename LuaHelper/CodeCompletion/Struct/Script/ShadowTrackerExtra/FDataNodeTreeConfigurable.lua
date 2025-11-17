@@ -1,0 +1,4 @@
+---@class FDataNodeTreeConfigurable
+---@field NodeTagTable UDataTable
+---@field NodeTreeRootTag FName
+---@field bIsTreeCreated bool

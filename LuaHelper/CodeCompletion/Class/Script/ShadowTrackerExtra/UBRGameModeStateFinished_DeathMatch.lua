@@ -1,0 +1,1 @@
+---@class UBRGameModeStateFinished_DeathMatch:UGameModeStateFinishedTeam

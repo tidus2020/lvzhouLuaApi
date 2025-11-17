@@ -1,0 +1,3 @@
+---@class UUGCEvaluationTaskType:UUGCTaskTypeBase
+---@field GetTaskNode:fun():UUGCTaskBase
+---@field TaskNode UUGCEvaluationTask

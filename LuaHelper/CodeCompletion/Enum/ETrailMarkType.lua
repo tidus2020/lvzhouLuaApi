@@ -1,0 +1,4 @@
+---@class ETrailMarkType
+---@field Normal int32
+---@field Slipping int32
+---@field Broken int32

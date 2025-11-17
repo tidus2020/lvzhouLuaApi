@@ -1,0 +1,2 @@
+---@class FWeatherParameterCurves_Stars
+---@field StarsIntensity UCurveFloat

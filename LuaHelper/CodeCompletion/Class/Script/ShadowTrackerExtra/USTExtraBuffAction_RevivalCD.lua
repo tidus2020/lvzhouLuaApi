@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_RevivalCD:USTExtraBuffAction
+---@field TickInterval float
+---@field ItemType int32
+---@field OverTimeTipID int32

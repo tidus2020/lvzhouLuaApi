@@ -1,0 +1,3 @@
+---@class FEmoteToNameTag
+---@field NameTag FName
+---@field GenderType ELobbyCharacterAnimType

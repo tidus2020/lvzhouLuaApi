@@ -1,0 +1,5 @@
+---@class FVehicleSimViewData
+---@field ViewPitch uint8
+---@field ViewYaw uint8
+---@field ViewRoll uint8
+---@field FreeCamera bool

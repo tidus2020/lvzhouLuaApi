@@ -1,0 +1,19 @@
+---@class ULobbyPhysicsAlphaMgr:UActorComponent
+---@field UpdateCurAlphaStateMap:fun()
+---@field UpdateInterpAlpha:fun()
+---@field WeaponTickFunc:fun()
+---@field ItemTickFunc:fun()
+---@field GetCurOwnerAnimIns:fun():UAnimInstance
+---@field SetTargetAlpha:fun(InAlphaState:FAlphaState)
+---@field OnRotateStop:fun()
+---@field OnRotating:fun()
+---@field CurOwnerType EOwnerType
+---@field CurOwner AActor
+---@field CurItemShowActor ALobbyItemShowActor
+---@field CurWeaponActor AWeaponShowActor
+---@field CurrentAlpha float
+---@field TargetAlpha float
+---@field CurInterpolationSpeed float
+---@field CurErrorTolerance float
+---@field RotatingTriggerValue float
+---@field CurAlphaStateMap FAlphaStateConfig

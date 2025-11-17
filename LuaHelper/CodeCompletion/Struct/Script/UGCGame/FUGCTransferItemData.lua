@@ -1,0 +1,3 @@
+---@class FUGCTransferItemData
+---@field ItemDefineID FItemDefineID
+---@field ItemCount int32

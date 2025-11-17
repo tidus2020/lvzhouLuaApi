@@ -1,0 +1,18 @@
+---@class Oasis_CardShop_Desc_UIBP_C:UUAEUserWidget
+---@field Construct:fun()
+---@field CanvasPanel_Desc UCanvasPanel
+---@field HorizontalBox_Price UHorizontalBox
+---@field Image_Coins UImage
+---@field Image_Commodity UImageEx
+---@field Image_Market_Goods_QualityBg UImage
+---@field Image_Market_Goods_QualityLine UImage
+---@field Image_Money UImage
+---@field NewButton_Buy UNewButton
+---@field Text_MoneyNum UTextBlock
+---@field Text_NumberCoins UTextBlock
+---@field TextBlock_Desc UUTRichTextBlock
+---@field TextBlock_Name UTextBlock
+---@field TextBlock_Num UTextBlock
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_But04Disable_UIBP UGCM_But04Disable_UIBP_C
+---@field WidgetSwitcher_Buy UWidgetSwitcher

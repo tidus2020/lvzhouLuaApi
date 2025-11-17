@@ -1,0 +1,2 @@
+---@class UMaterialCookSettings:UObject
+---@field MaterialShaderFeatureLevelQualityToSkip ULuaArrayHelper

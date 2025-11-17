@@ -1,0 +1,7 @@
+---@class UGeomModifier_Pen:UGeomModifier_Edit
+---@field bAutoExtrude uint8
+---@field bCreateConvexPolygons uint8
+---@field bCreateBrushShape uint8
+---@field ExtrudeDepth int32
+---@field ShapeVertices ULuaArrayHelper
+---@field MouseWorldSpacePos FVector

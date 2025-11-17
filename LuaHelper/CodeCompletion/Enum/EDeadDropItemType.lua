@@ -1,0 +1,4 @@
+---@class EDeadDropItemType
+---@field InBackpack int32 @ 死亡掉落配置枚举
+---@field Drop int32 @ 死亡掉落配置枚举
+---@field Remove int32 @ 死亡掉落配置枚举

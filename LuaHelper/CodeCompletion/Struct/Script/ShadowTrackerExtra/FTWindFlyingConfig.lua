@@ -1,0 +1,7 @@
+---@class FTWindFlyingConfig
+---@field FlyingTime float
+---@field LaunchVelocityZMin float
+---@field LaunchVelocityZMax float
+---@field JoyStickSensitivity float
+---@field UpDownDeltaTime float
+---@field UpDownDeltaVelocityZ float

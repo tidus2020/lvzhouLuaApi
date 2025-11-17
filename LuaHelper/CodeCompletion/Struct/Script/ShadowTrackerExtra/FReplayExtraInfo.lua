@@ -1,0 +1,2 @@
+---@class FReplayExtraInfo
+---@field UIDList ULuaArrayHelper

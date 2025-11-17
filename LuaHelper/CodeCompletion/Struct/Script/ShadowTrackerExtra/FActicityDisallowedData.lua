@@ -1,0 +1,3 @@
+---@class FActicityDisallowedData
+---@field DisallowedStates ULuaArrayHelper
+---@field ActivityID int32

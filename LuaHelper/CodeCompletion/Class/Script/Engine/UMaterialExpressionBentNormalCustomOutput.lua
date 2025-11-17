@@ -1,0 +1,2 @@
+---@class UMaterialExpressionBentNormalCustomOutput:UMaterialExpressionCustomOutput
+---@field Input FExpressionInput

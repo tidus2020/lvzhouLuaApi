@@ -1,0 +1,7 @@
+---@class FHideAndSeekMainItem_TabRes
+---@field ID int32
+---@field GroupID int32
+---@field BPPath FString
+---@field Count int32
+---@field Weight int32
+---@field RandRot int32

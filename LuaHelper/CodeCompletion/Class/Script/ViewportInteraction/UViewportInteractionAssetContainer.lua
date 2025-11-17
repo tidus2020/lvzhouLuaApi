@@ -1,0 +1,23 @@
+---@class UViewportInteractionAssetContainer:UDataAsset
+---@field GizmoHandleSelectedSound USoundBase
+---@field GizmoHandleDropSound USoundBase
+---@field SelectionChangeSound USoundBase
+---@field SelectionDropSound USoundBase
+---@field SelectionStartDragSound USoundBase
+---@field GridSnapSound USoundBase
+---@field ActorSnapSound USoundBase
+---@field UndoSound USoundBase
+---@field RedoSound USoundBase
+---@field GridMesh UStaticMesh
+---@field TranslationHandleMesh UStaticMesh
+---@field UniformScaleHandleMesh UStaticMesh
+---@field ScaleHandleMesh UStaticMesh
+---@field PlaneTranslationHandleMesh UStaticMesh
+---@field RotationHandleMesh UStaticMesh
+---@field RotationHandleSelectedMesh UStaticMesh
+---@field StartRotationIndicatorMesh UStaticMesh
+---@field CurrentRotationIndicatorMesh UStaticMesh
+---@field FreeRotationHandleMesh UStaticMesh
+---@field GridMaterial UMaterialInterface
+---@field TransformGizmoMaterial UMaterialInterface
+---@field TranslucentTransformGizmoMaterial UMaterialInterface

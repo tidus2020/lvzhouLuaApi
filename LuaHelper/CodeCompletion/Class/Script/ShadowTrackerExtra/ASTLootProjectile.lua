@@ -1,0 +1,30 @@
+---@class ASTLootProjectile:AActor
+---@field IsFoor:fun():bool
+---@field IsInWater:fun():bool
+---@field SpawnLootBox:fun():bool
+---@field Multi_ReactivateSimulation:fun()
+---@field Multi_StopSimulation:fun(InStopLocation:FTransform,InStopLocationMesh:FTransform,InLinearVelocity:FVector,InAngularVelocity:FVector)
+---@field OnProjectileStopSim:fun(ImpactResult:FHitResult)
+---@field OnImpact:fun(ImpactResult:FHitResult,ImpactVelocity:FVector)
+---@field OnRep_ProjectileReplicatedMovement:fun()
+---@field SetReplicateMovement:fun(bInReplicateMovement:bool)
+---@field ProjectileReplicatedMovement FLootProjectileRepMovement
+---@field ProjectileMovement UProjectileMovementComponent
+---@field CollisionComp USphereComponent
+---@field ParticleComp UParticleSystemComponent
+---@field MeshComp UStaticMeshComponent
+---@field InterpolationTargetComp USphereComponent
+---@field ConstraintComp UPhysicsConstraintComponent
+---@field ImpactSound UAkAudioEvent
+---@field AkComp UAkComponent
+---@field IgnoreImpactActorClasses ULuaArrayHelper
+---@field bNetUseDistanceRelevancy uint8
+---@field ProjectileLife float
+---@field DestroyAtExplosion uint8
+---@field PostExplodeLifetime float
+---@field MeshInitialRotationRate FVector
+---@field bGenerateStartingVelocity bool
+---@field MinStartingVelocity FVector
+---@field MaxStartingVelocity FVector
+---@field MinImpactVelocityForSound float
+---@field TimeBetweenImpactSound float

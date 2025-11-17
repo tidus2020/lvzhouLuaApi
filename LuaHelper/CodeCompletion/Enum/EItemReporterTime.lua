@@ -1,0 +1,3 @@
+---@class EItemReporterTime
+---@field Generate int32
+---@field Circulation int32

@@ -1,0 +1,3 @@
+---@class FSpeciesRatioStruct
+---@field Desc FString
+---@field UnitRatios ULuaArrayHelper

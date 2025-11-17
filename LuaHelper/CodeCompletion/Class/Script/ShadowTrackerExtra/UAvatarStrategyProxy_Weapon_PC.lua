@@ -1,0 +1,1 @@
+---@class UAvatarStrategyProxy_Weapon_PC:UAvatarStrategyProxy_Weapon

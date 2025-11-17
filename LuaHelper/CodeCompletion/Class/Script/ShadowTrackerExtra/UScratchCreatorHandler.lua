@@ -1,0 +1,6 @@
+---@class UScratchCreatorHandler:UObject
+---@field CreateScratch:fun(HitResults:ULuaArrayHelper,HitterPosition:FVector,ScratchSetting:FScratchSetting)
+---@field OwnerActor AActor
+---@field ScratchRuntimeCaches ULuaMapHelper
+---@field ClearInvalidDecalTimeout float
+---@field ClearInvalidDecalUpdateInterval float

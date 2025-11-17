@@ -1,0 +1,5 @@
+---@class EUpdateWaypointResult
+---@field Default int32
+---@field InvalidWaypoint int32
+---@field ArrivedWaypoint int32
+---@field PathFinished int32

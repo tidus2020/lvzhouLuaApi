@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_AssetPlayerBase:UAnimGraphNode_Base
+---@field SyncGroup FAnimationGroupReference

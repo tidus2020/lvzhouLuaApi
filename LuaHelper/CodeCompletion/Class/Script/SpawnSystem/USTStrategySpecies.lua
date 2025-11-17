@@ -1,0 +1,8 @@
+---@class USTStrategySpecies:USTStrategyBase
+---@field GeAllCacheConfigIDs:fun():ULuaArrayHelper
+---@field Supply:fun(ReferencedCount:int32,SpotSpecies:ULuaArrayHelper):ULuaArrayHelper
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field bUseLuaConfigs uint8
+---@field SpeciesData USTSpeciesDataAsset
+---@field SupplySpawnSpeciesDelegate ULuaDelegateSupplySpawnSpeciesDelegate
+---@field CacheSpeciesArray ULuaArrayHelper

@@ -1,0 +1,8 @@
+---@class FAnimControlTrackKey
+---@field StartTime float
+---@field AnimSeq UAnimSequence
+---@field AnimStartOffset float
+---@field AnimEndOffset float
+---@field AnimPlayRate float
+---@field bLooping uint8
+---@field bReverse uint8

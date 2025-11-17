@@ -1,0 +1,7 @@
+---@class FPromotionMatchInfo
+---@field TaskID int32
+---@field Status int32
+---@field Progress int32
+---@field TargetProgress int32
+---@field CurSegmentLevel int32
+---@field SegmentLevelNum int32

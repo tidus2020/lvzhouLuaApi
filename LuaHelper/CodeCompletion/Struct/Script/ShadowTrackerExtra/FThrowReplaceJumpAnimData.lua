@@ -1,0 +1,3 @@
+---@class FThrowReplaceJumpAnimData
+---@field TPP FCharacterJumpAnimData
+---@field FPP FCharacterJumpAnimData

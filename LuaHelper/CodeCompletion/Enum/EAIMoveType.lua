@@ -1,0 +1,3 @@
+---@class EAIMoveType
+---@field StraightMove int32
+---@field CurveMove int32

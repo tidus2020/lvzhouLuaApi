@@ -1,0 +1,18 @@
+---@class UMonsterTreasureBoxProbeComponent:UGameModeProbeComponent
+---@field Update:fun(DeltaTime:float)
+---@field GetZombieModeLevelZombiePlanTableDataByID:fun(id:int32):ULuaArrayHelper
+---@field GetZombieModeLabelOfMonsterTableDataByMonsterId:fun(MonsterID:int32):ULuaArrayHelper
+---@field GetZombieModeLabelOfMonsterTableDataByLabel:fun(Label:int32):ULuaArrayHelper
+---@field GetZombieModeLabelOfMonsterTableDataByID:fun(id:int32):FBTZombieModeLabelOfMonster
+---@field GetMonsterTreasureBoxTableDataByID:fun(id:int32):FMonsterTreasureBoxTableData
+---@field GeneratorMonsterTreaseureBox:fun()
+---@field RegisterGroupSpotComponent:fun(GroupSpotComponent:UGroupSpotSceneComponent)
+---@field RangeMonsterTreasureBoxGroups:fun(WaveNum:int32,MonsterTreasureBoxNum:int32,DistanceWeight:int32,AngleWeight:int32,MonsterRefeshPlanID:int32)
+---@field InitialItemTable:fun()
+---@field AllMonsterSpotGroups ULuaArrayHelper
+---@field CurrentMonsterSpotGroups ULuaArrayHelper
+---@field MonsterTreasureBoxTableDatas ULuaArrayHelper
+---@field ZombieModeLabelOfMonsters ULuaArrayHelper
+---@field ZombieModeLevelZombiePlans ULuaArrayHelper
+---@field MaxLiveMonsterNum int32
+---@field NeedToUpdateMonsterSpotGroups ULuaArrayHelper

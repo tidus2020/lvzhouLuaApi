@@ -1,0 +1,33 @@
+---@class AOBTransformCharacter:ACharacter
+---@field IsInConcernObj:fun():bool
+---@field ReMatchMat:fun()
+---@field MatchNormalMat:fun()
+---@field MatchStateMat:fun()
+---@field TriggerStringEvent:fun(SkillID:int32,EventTypeStr:FString):bool
+---@field TriggerSkillCustomEvent:fun(SkillIndex:int32,EventType:EUAESkillEvent):bool
+---@field TriggerEntryEvent_Implementation:fun(EntryEvent:EUTSkillEntry):bool
+---@field TriggerCustomEvent_Implementation:fun(EventType:EUAESkillEvent)
+---@field GetCurSkillWithCache:fun():AUTSkill
+---@field GetCurSkill:fun():AUTSkill
+---@field GetSkillManager:fun():UUTSkillManagerComponent
+---@field GetJumpState:fun():bool
+---@field GetSkillManagerComponent:fun():UUTSkillManagerComponent
+---@field GetVelocitySafety:fun():FVector
+---@field ClientReqJump:fun()
+---@field GetViewRotation:fun():FRotator
+---@field SetPlayerDiedLiveState:fun()
+---@field AnimParam FOBTransformAnimParam
+---@field bOnJumpState bool
+---@field bLocalOnJumpState bool
+---@field bStopSyncWhileLostConnect bool
+---@field bIgnoreOutofWorld bool
+---@field MeshContainer USceneComponent
+---@field TurnInPlaceAngel float
+---@field SmoothRotateMeshYawSpeed float
+---@field DoorAndWindowsQueryType ULuaArrayHelper
+---@field SkillManagerComponent UUTSkillManagerComponent
+---@field NormalMatRes UMaterialInterface
+---@field StateMatRes UMaterialInterface
+---@field BuffFastShapeParam FAvatarFastShapeParam
+---@field TickCounter int32
+---@field TickInt int32

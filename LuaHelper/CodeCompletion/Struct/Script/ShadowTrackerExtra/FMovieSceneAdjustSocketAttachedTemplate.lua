@@ -1,0 +1,2 @@
+---@class FMovieSceneAdjustSocketAttachedTemplate
+---@field CustomParamMatchName FName

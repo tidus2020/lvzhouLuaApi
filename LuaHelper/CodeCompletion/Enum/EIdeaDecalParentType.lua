@@ -1,0 +1,5 @@
+---@class EIdeaDecalParentType
+---@field NoParent int32
+---@field MovableStaticMesh int32
+---@field SkeletalMesh int32
+---@field DestroyableStaticMesh int32

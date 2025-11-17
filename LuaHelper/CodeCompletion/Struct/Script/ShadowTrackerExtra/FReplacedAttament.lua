@@ -1,0 +1,5 @@
+---@class FReplacedAttament
+---@field targetWeaponIDList ULuaArrayHelper
+---@field replacedAttachmentCfg FWeaponMeshCfg
+---@field AttachmentAnimListClass ULuaArrayHelper
+---@field replacedAttachmentMatIndex int32

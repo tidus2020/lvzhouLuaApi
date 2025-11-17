@@ -1,0 +1,39 @@
+---@class UTrackEntry:UObject
+---@field isValidAnimation:fun():bool
+---@field getAnimationDuration:fun():float
+---@field getAnimationName:fun():FString
+---@field SetMixDuration:fun(mixDuration:float)
+---@field GetMixDuration:fun():float
+---@field SetMixTime:fun(mixTime:float)
+---@field GetMixTime:fun():float
+---@field SetAlpha:fun(alpha:float)
+---@field GetAlpha:fun():float
+---@field SetTimeScale:fun(timeScale:float)
+---@field GetTimeScale:fun():float
+---@field SetTrackEnd:fun(trackEnd:float)
+---@field GetTrackEnd:fun():float
+---@field SetTrackTime:fun(trackTime:float)
+---@field GetTrackTime:fun():float
+---@field SetDelay:fun(delay:float)
+---@field GetDelay:fun():float
+---@field SetAnimationLast:fun(animationLast:float)
+---@field GetAnimationLast:fun():float
+---@field SetAnimationEnd:fun(animationEnd:float)
+---@field GetAnimationEnd:fun():float
+---@field SetAnimationStart:fun(animationStart:float)
+---@field GetAnimationStart:fun():float
+---@field SetDrawOrderThreshold:fun(drawOrderThreshold:float)
+---@field GetDrawOrderThreshold:fun():float
+---@field SetAttachmentThreshold:fun(attachmentThreshold:float)
+---@field GetAttachmentThreshold:fun():float
+---@field SetEventThreshold:fun(eventThreshold:float)
+---@field GetEventThreshold:fun():float
+---@field SetLoop:fun(loop:bool)
+---@field GetLoop:fun():bool
+---@field GetTrackIndex:fun():int32
+---@field AnimationStart ULuaDelegateAnimationStart
+---@field AnimationInterrupt ULuaDelegateAnimationInterrupt
+---@field AnimationEvent ULuaDelegateAnimationEvent
+---@field AnimationComplete ULuaDelegateAnimationComplete
+---@field AnimationEnd ULuaDelegateAnimationEnd
+---@field AnimationDispose ULuaDelegateAnimationDispose

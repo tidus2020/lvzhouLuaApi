@@ -1,0 +1,7 @@
+---@class UBTDecorator_IsAtLocation:UBTDecorator_BlackboardBase
+---@field AcceptableRadius float
+---@field ParametrizedAcceptableRadius FAIDataProviderFloatValue
+---@field GeometricDistanceType FAIDistanceType
+---@field bUseParametrizedRadius uint8
+---@field bUseNavAgentGoalLocation uint8
+---@field bPathFindingBasedTest uint8

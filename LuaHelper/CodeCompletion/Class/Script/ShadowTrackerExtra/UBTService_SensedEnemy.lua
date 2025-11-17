@@ -1,0 +1,7 @@
+---@class UBTService_SensedEnemy:UBTService
+---@field IsNotSeeTargetTime float
+---@field SensedRadius float
+---@field EquipWeaponSensedRadius float
+---@field EquipWeaponNightSensedRadius float
+---@field EmergencyRadius float
+---@field AISensedEnemyPoseRatio ULuaMapHelper

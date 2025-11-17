@@ -1,0 +1,3 @@
+---@class FSimViewDataWrapper
+---@field SVD FSimViewData
+---@field Time float

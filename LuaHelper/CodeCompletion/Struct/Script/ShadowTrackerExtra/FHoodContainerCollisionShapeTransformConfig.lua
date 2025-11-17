@@ -1,0 +1,4 @@
+---@class FHoodContainerCollisionShapeTransformConfig
+---@field ShapeOriginLocation FVector
+---@field ShapeOriginRotation FRotator
+---@field ShapeTransformConfigs ULuaArrayHelper

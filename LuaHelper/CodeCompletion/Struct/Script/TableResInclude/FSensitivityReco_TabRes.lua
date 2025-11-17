@@ -1,0 +1,9 @@
+---@class FSensitivityReco_TabRes
+---@field SensitivityID int32
+---@field SensitivityKey FString
+---@field SetName FString
+---@field TabID int32
+---@field Condition1 int32
+---@field Condition2 int32
+---@field Condition3 int32
+---@field Condition4 int32

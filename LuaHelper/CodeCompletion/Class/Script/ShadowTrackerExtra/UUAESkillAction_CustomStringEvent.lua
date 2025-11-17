@@ -1,0 +1,3 @@
+---@class UUAESkillAction_CustomStringEvent:UUAESkillAction
+---@field triggerToAllSkill bool
+---@field customStringEvent FString

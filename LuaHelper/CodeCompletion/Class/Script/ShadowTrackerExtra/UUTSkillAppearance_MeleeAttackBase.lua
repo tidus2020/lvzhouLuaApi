@@ -1,0 +1,3 @@
+---@class UUTSkillAppearance_MeleeAttackBase:UUTSkillAction
+---@field BP_DoMeleeHurtAppearance:fun(SkillManagerComponent:UUTSkillManagerComponent,AttackInfos:ULuaArrayHelper)
+---@field bOpenAsynchronousLock_Appearance bool

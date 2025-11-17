@@ -1,0 +1,10 @@
+---@class UFracturedSkinnedMeshComponent:USkinnedMeshComponent
+---@field DestructibleAction EFracturedMeshDestructibleAction
+---@field ImpactEffType EFracturedImpactEffType
+---@field ImpactEffSpreadOutFactor float
+---@field ShowFracturedMaxDistance float
+---@field ShowFracturedMaxDistanceBuffer float
+---@field ShowFracturedTime float
+---@field RemovePhysicsIfFragmentHidden uint8
+---@field FracturedMesh UFracturedSkeletalMesh
+---@field BodySetup UBodySetup

@@ -1,0 +1,8 @@
+---@class ATestMoveActor:AMoveablePlatformBaseActor
+---@field MaxSpeed float
+---@field StartMoveDir FVector
+---@field MaxMoveDis float
+---@field bIsOpenSelfMove bool
+---@field SmoothNetUpdateTime float
+---@field TestMoveComponent UTestMoveComponent
+---@field TestRelativeMoveIndex int32

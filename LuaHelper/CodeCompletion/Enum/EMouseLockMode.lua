@@ -1,0 +1,4 @@
+---@class EMouseLockMode
+---@field DoNotLock int32
+---@field LockOnCapture int32
+---@field LockAlways int32

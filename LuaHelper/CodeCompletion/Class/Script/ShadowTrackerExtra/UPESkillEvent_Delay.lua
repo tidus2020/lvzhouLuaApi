@@ -1,0 +1,2 @@
+---@class UPESkillEvent_Delay:UPESkillEventBase
+---@field Delay FFloatGetter

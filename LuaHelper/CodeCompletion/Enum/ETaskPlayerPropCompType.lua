@@ -1,0 +1,9 @@
+---@class ETaskPlayerPropCompType
+---@field ETPC_None int32
+---@field ETPP_Distance int32
+---@field ETPP_KillNum int32
+---@field ETPP_DamageType int32
+---@field ETPP_HealthPercent int32
+---@field ETPP_MurderWeaponID int32
+---@field ETPP_InfectedType int32
+---@field ETPP_InfectionCampType int32

@@ -1,0 +1,176 @@
+---@class UGalaxyFaceUtils:UActorComponent
+---@field OnAutonomousAvatarChange:fun(IsAutonomousAvatar:bool,LoadEventFrom:UAvatarComponent)
+---@field CheckLastRequestBodyTypeIsMatch:fun():bool
+---@field UpdateDefaultMesh:fun()
+---@field ReceiveOnCharacterAvatarRenderFinish:fun()
+---@field UpdateGalaxyFaceByHiddenFaceAvatar:fun(InMasterComponent:USkeletalMeshComponent,LastDefaultFaceMesh:USkeletalMesh)
+---@field UpdateGalaxyFace:fun(InMasterComponent:USkeletalMeshComponent,bIsMale:bool,LastBakedMesh:USkeletalMesh)
+---@field CheckAndApplyOrBakeMeshSkeleton:fun(InMasterComponent:USkeletalMeshComponent,bIsMale:bool,NewMesh:USkeletalMesh)
+---@field RefreshHairEntityIfMeshChangeAndDirty:fun()
+---@field CheckSkeletonIsSame:fun(InFirstSkMesh:USkeletalMesh,InSecondSkMesh:USkeletalMesh):bool
+---@field ClearGalaxyFaceData:fun()
+---@field OnCharacterAvatarRenderFinish:fun(LoadEventFrom:UAvatarComponent)
+---@field GetCurClientBakeState:fun():EFaceHiddenState
+---@field MarkFaceStateDataDirty:fun()
+---@field SetUseConditionalFaceData:fun(Flag:bool)
+---@field OnRep_FaceData_Conditional:fun()
+---@field OnRep_FaceState:fun()
+---@field MarkFaceInfoDataDirty:fun()
+---@field OnRep_FaceData:fun()
+---@field HasOpenIncrementBakeMesh:fun():bool
+---@field GetChangedParentAndChildBoneIndexArray:fun(Size:int32,pSourceSkeletalMesh:USkeletalMesh):bool
+---@field GetFaceBoneByName:fun(BoneName:FName):int32
+---@field CheckControllerChanged:fun(ControllerId:int32):bool
+---@field CheckSelfOrParentHasBeenChanged:fun(BoneIndex:int32,pSourceSkeletalMesh:USkeletalMesh):bool
+---@field GetChangedBoneIndex:fun():bool
+---@field GetChangedControllersAndMakeupCommands:fun():bool
+---@field HasLastFaceData:fun():bool
+---@field RollBackGalaxyMesh:fun(NeedBakeMeshComp:USkeletalMeshComponent)
+---@field BakeEmotionMesh:fun(FaceDataStr:FString,Gender:int32,NeedBakeMeshComp:USkeletalMeshComponent)
+---@field CreateFaceDataFromText fun(importText:FString,obj:UObject):FGalaxyFaceData
+---@field GetFaceDataExportText fun(faceData:FGalaxyFaceData,obj:UObject):FString
+---@field ConvertStringToFaceData fun(str:FString):FGalaxyFaceData
+---@field ConvertFaceDataToReplicatedFaceData fun(InFaceData:FGalaxyFaceData):FGalaxyFaceReplicatedData
+---@field ConvertReplicatedFaceDataToFaceData fun(InGalaxyFaceReplicatedData:FGalaxyFaceReplicatedData):FGalaxyFaceData
+---@field ConvertFaceDataToString fun(faceData:FGalaxyFaceData):FString
+---@field SetGalaxySkinParamInternel:fun(MeshComp:UMeshComponent,MatSkin:UMaterialInterface,SlotName:FName)
+---@field SetGalaxySkinParam:fun(MeshComp:UMeshComponent,MatSkin:UMaterialInterface,SlotName:FName,SlotId:int32)
+---@field SetCustomFaceTexSwitch:fun()
+---@field SetCurSkinParam:fun(BaseMaterialParamMap:ULuaMapHelper,RoughnessMaterialParamMap:ULuaMapHelper)
+---@field GetCurSkinRoughness:fun():float
+---@field GetCurSkinColor:fun():FLinearColor
+---@field GetRenderTarget:fun(Prefix:FString):UTextureRenderTarget2D
+---@field SaveRenderTargetToFile fun(rt:UTextureRenderTarget2D,fileDestination:FString):bool
+---@field SetMakeupDataConfig:fun(isMale:bool)
+---@field SetCurGalaxyFaceSceneType:fun()
+---@field GetDrawMatInternel:fun(MatSoftObjPtr:UMaterialInterface):UMaterialInterface
+---@field GetDrawMat:fun(isMale:bool,Prefix:FString):UMaterialInterface
+---@field ParseMaterialParamInternel:fun(Command:FString,Value:FString,BaseMaterialParamMap:ULuaMapHelper,NormalMaterialParamMap:ULuaMapHelper,RoughnessMaterialParamMap:ULuaMapHelper,EyeMaterialParamMap:ULuaMapHelper,EyeBallParamMap:ULuaMapHelper,EyelashParamMap:ULuaMapHelper,SkinParamMap:ULuaMapHelper,MatTextureMap:ULuaMapHelper):ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper
+---@field ParseMaterialParam:fun(MakeupMaterialParamMap:ULuaMapHelper,BaseMaterialParamMap:ULuaMapHelper,NormalMaterialParamMap:ULuaMapHelper,RoughnessMaterialParamMap:ULuaMapHelper,EyeMaterialParamMap:ULuaMapHelper,EyeBallParamMap:ULuaMapHelper,EyelashParamMap:ULuaMapHelper,SkinParamMap:ULuaMapHelper,MatTextureMap:ULuaMapHelper):ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper:ULuaMapHelper
+---@field OnAsyncLoadTextureList:fun(AsyncIndex:int32)
+---@field SetMaterialParamFaceInternel:fun(dstMat:UMaterialInstanceDynamic,MaterialParamMap:ULuaMapHelper,Prefix:FString)
+---@field DrawFaceInternel:fun(MaterialParamMap:ULuaMapHelper,Prefix:FString):UTextureRenderTarget2D
+---@field StartDrawFace:fun(BaseMaterialParamMap:ULuaMapHelper,NormalMaterialParamMap:ULuaMapHelper,RoughnessMaterialParamMap:ULuaMapHelper,EyeMaterialParamMap:ULuaMapHelper,EyeBallParamMap:ULuaMapHelper,EyelashParamMap:ULuaMapHelper,SkinParamMap:ULuaMapHelper)
+---@field FilterNotSupportCommands:fun(MakeupCommands:ULuaMapHelper,OutMakeupCommands:ULuaMapHelper):ULuaMapHelper
+---@field DrawGalaxyFace:fun(FaceMesh:USkeletalMeshComponent,InMakeupCommands:ULuaMapHelper)
+---@field ReadMakeupData:fun(MakeupCommands:ULuaMapHelper,MakeupMaterialParamMap:ULuaMapHelper):ULuaMapHelper
+---@field GetCurBakedFaceMesh:fun():USkeletalMesh
+---@field GetCurDefaultFaceMesh:fun():USkeletalMesh
+---@field ApplyGalaxyFaceMesh:fun(headComp:USkeletalMeshComponent,skMesh:USkeletalMesh)
+---@field GetBakeUseMesh_New:fun(Gender:int32,IsAutonomous:bool,CurHeadId:int32,bLod00:bool):FSoftObjectPath
+---@field GetBakeUseMesh:fun(Gender:int32,IsAutonomous:bool,CurHeadId:int32,bLod00:bool):FSoftObjectPath
+---@field GetAssetByGender:fun(Gender:int32,maleAsset:USkeletalMesh,femaleAsset:USkeletalMesh):USkeletalMesh
+---@field InitilizeControllerValues:fun()
+---@field InitBoneTransform:fun()
+---@field SetEditMesh:fun(InBakeFaceSkeletalMesh:USkeletalMesh)
+---@field ChangeControllerValue:fun(ControllerId:int32,Value:float)
+---@field InitEditMesh:fun(InBakeFaceSkeleton:USkeletalMesh)
+---@field CopyMesh:fun(SrcMesh:USkeletalMesh,RefMesh:USkeletalMesh):USkeletalMesh
+---@field PreBake:fun(pSourceSkeletalMesh:USkeletalMesh,controllers:ULuaMapHelper):ULuaMapHelper
+---@field OnAsyncLoadAssets:fun(FaceDataStr:FString,Gender:int32,NeedBakeMeshComp:USkeletalMeshComponent,AsyncIndex:int32)
+---@field AsyncLoadPinchFaceAssets:fun(FaceDataStr:FString,Gender:int32,NeedBakeMeshComp:USkeletalMeshComponent)
+---@field DispatchParallelBakeFaceTask:fun(controllers:ULuaMapHelper,controllerConfig:UFaceControllerListDataAsset,faceBoneConfig:UFaceBoneListDataAsset,pSourceSkeletalMesh:USkeletalMesh,NeedBakeMesh:USkeletalMesh,BakeLod:int32,BakeMaxLod:uint8,AsyncIndex:int32)
+---@field SyncBakeFaceMesh:fun(FaceDataStr:FString,Gender:int32,NeedBakeMeshComp:USkeletalMeshComponent)
+---@field AsyncBakeFaceMesh:fun(FaceDataStr:FString,Gender:int32,NeedBakeMeshComp:USkeletalMeshComponent)
+---@field EnableHighResFaceWithSkeletonInGame:fun(bEnable:bool):bool
+---@field IsHighResFaceWithSkeletonInGameEnabled:fun():bool
+---@field EnableHighResFaceInGame:fun(bEnable:bool):bool
+---@field IsHighResFaceInGameEnabled:fun():bool
+---@field OnClientModeIDChanged:fun(ClientModeID:int32)
+---@field OnGameModeIDChanged:fun(GameModeID:FString)
+---@field IsCurGameModeSupported:fun():bool
+---@field IsMakeupOpen:fun():bool
+---@field IsES2Device:fun():bool
+---@field IsOpenAsyncCalculateBake:fun():bool
+---@field IsGalaxyFaceOpen:fun():bool
+---@field bNeedRebakeFaceAsset bool
+---@field Controllerlist_asset UFaceControllerListDataAsset
+---@field Facebonelist_asset UFaceBoneListDataAsset
+---@field SourceSkeletalMesh USkeletalMesh
+---@field CopySkeletalMesh USkeletalMesh
+---@field LastCopySkeletalMesh USkeletalMesh
+---@field FaceControllerFilename FString
+---@field BoneNamesFilename FString
+---@field MaleBakeLOD00Mesh_New USkeletalMesh
+---@field FemaleBakeLOD00Mesh_New USkeletalMesh
+---@field MaleBakeMesh_New USkeletalMesh
+---@field FemaleBakeMesh_New USkeletalMesh
+---@field MaleLodBakeMesh_New USkeletalMesh
+---@field FemaleLodBakeMesh_New USkeletalMesh
+---@field MaleLobbyBakeMesh_New USkeletalMesh
+---@field FemaleLobbyBakeMesh_New USkeletalMesh
+---@field MaleBakeLOD00Mesh USkeletalMesh
+---@field FemaleBakeLOD00Mesh USkeletalMesh
+---@field MaleBakeMesh USkeletalMesh
+---@field FemaleBakeMesh USkeletalMesh
+---@field MaleLodBakeMesh USkeletalMesh
+---@field FemaleLodBakeMesh USkeletalMesh
+---@field MaleLobbyBakeMesh USkeletalMesh
+---@field FemaleLobbyBakeMesh USkeletalMesh
+---@field MaleEmoteBakeMesh USkeletalMesh
+---@field FemaleEmoteBakeMesh USkeletalMesh
+---@field CurFaceMeshComp USkeletalMeshComponent
+---@field PinchFaceAssetsPathList ULuaArrayHelper
+---@field CurFaceDataStr FString
+---@field CurDefaultFaceMesh USkeletalMesh
+---@field CurBakedFaceMesh USkeletalMesh
+---@field CurFaceData FGalaxyFaceData
+---@field bIsGalaxyFaceOpen bool
+---@field bIsHighResFaceInGameEnabled bool
+---@field bIsHighResFaceWithSkeletonInGameEnabled bool
+---@field HighResFaceID int32
+---@field HighResFaceIDWithSkeleton int32
+---@field GameModeIDWhiteList ULuaArrayHelper
+---@field GameModeIDBlackListForPC ULuaArrayHelper
+---@field DrawRtMaterials_Male FDrawRTMaterials
+---@field DrawRtMaterials_Female FDrawRTMaterials
+---@field FemaleMakeupData UClass
+---@field MaleMakeupData UClass
+---@field RTSizeMap ULuaMapHelper
+---@field MakeupDefaultValue_Male ULuaMapHelper
+---@field MakeupDefaultValue_Female ULuaMapHelper
+---@field TextureMapDataTable UUAEDataTable
+---@field MakeupDataTable UUAEDataTable
+---@field GalaxyHidenTable UUAEDataTable
+---@field MakeupDataConfig UGalaxyFaceMakeupDataConfig
+---@field LoadedTextureResourceMap ULuaMapHelper
+---@field CurSoftTextureMap ULuaMapHelper
+---@field CurBaseMaterialParamMap ULuaMapHelper
+---@field CurNormalMaterialParamMap ULuaMapHelper
+---@field CurRoughnessMaterialParamMap ULuaMapHelper
+---@field CurEyeBallParamMap ULuaMapHelper
+---@field CurEyelashParamMap ULuaMapHelper
+---@field CurSkinParamMap ULuaMapHelper
+---@field CurEyeMaterialParamMap ULuaMapHelper
+---@field AsyncLoadTexIdx int32
+---@field CurDeviceLevel int32
+---@field IsMale bool
+---@field GalaxyFaceSceneType EGalaxyFaceSceneType
+---@field baseTex UTextureRenderTarget2D
+---@field normalTex UTextureRenderTarget2D
+---@field roughnessTex UTextureRenderTarget2D
+---@field EyeTex UTextureRenderTarget2D
+---@field CurSkinColor FLinearColor
+---@field CurSkinRoughness float
+---@field IsSetSkin bool
+---@field EmotionDefaultMesh USkeletalMesh
+---@field EmotionBakedMesh USkeletalMesh
+---@field LastFaceData FGalaxyFaceData
+---@field LastFaceDataStr FString
+---@field bHasLastFaceData bool
+---@field bUseIncrementBakeMesh bool
+---@field ChangedParentAndChildBoneIndexMap ULuaMapHelper
+---@field ChangedControllerMap ULuaMapHelper
+---@field ChangedBoneIndexMap ULuaMapHelper
+---@field ChangedMakeUpCommandMap ULuaMapHelper
+---@field FaceInfoReplicatedData FGalaxyFaceReplicatedData
+---@field FaceInfoReplicatedData_Conditional FGalaxyFaceReplicatedData
+---@field FaceInfoData FString
+---@field FaceState FFaceState
+---@field FaceHiddenState EFaceHiddenState
+---@field OnBakeFaceFinished ULuaMulticastDelegateOnBakeFaceFinished
+---@field OnSkinColorChanged ULuaMulticastDelegateOnSkinColorChanged
+---@field bReinitAnim bool
+---@field bEnableFlushOptimize bool
+---@field MasterComponent USkeletalMeshComponent
+---@field LastBakeRequestBodyType int32

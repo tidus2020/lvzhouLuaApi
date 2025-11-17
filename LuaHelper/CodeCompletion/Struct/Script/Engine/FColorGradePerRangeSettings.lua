@@ -1,0 +1,6 @@
+---@class FColorGradePerRangeSettings
+---@field Saturation FVector4
+---@field Contrast FVector4
+---@field Gamma FVector4
+---@field Gain FVector4
+---@field Offset FVector4

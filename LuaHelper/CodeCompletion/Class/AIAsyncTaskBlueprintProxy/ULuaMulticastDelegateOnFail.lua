@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFail
+---@field Add:fun(Callback:fun(MovementResult:EPathFollowingResult),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MovementResult:EPathFollowingResult),DelegateWrapper:UObject)

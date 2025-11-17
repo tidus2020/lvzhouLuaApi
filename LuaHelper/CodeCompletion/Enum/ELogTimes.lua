@@ -1,0 +1,5 @@
+---@class ELogTimes
+---@field None int32
+---@field UTC int32
+---@field SinceGStartTime int32
+---@field Local int32

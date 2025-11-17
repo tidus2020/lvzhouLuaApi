@@ -1,0 +1,4 @@
+---@class FBoneOffset
+---@field bTransition bool
+---@field bRotation bool
+---@field bScale bool

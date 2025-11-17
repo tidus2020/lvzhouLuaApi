@@ -1,0 +1,9 @@
+---@class UPaperExtractSpriteGridSettings:UObject
+---@field CellWidth int32
+---@field CellHeight int32
+---@field NumCellsX int32
+---@field NumCellsY int32
+---@field MarginX int32
+---@field MarginY int32
+---@field SpacingX int32
+---@field SpacingY int32

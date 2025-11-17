@@ -1,0 +1,3 @@
+---@class FTimeStretchCurveMarker
+---@field Time float
+---@field Alpha float

@@ -1,0 +1,5 @@
+---@class UCheckRevivalSelfInterface:UInterface
+---@field TrigAllBattleResultIfConditionMatch:fun()
+---@field TrigBattleResultIfConditionMatch:fun()
+---@field CustomCheckCanAutoRevivalSelf:fun():bool
+---@field CustomCheckPlayerCanReviveSelf:fun():bool

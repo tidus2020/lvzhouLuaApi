@@ -1,0 +1,8 @@
+---@class FBPDataTime
+---@field Year int32
+---@field Month int32
+---@field Day int32
+---@field Hour int32
+---@field Minute int32
+---@field Second int32
+---@field Millisecond int32

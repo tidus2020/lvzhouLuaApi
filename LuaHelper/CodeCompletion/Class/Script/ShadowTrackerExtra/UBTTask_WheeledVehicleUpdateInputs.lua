@@ -1,0 +1,9 @@
+---@class UBTTask_WheeledVehicleUpdateInputs:UBTTaskNode
+---@field TargetThrottleInputKey FBlackboardKeySelector
+---@field TargetSteeringInputKey FBlackboardKeySelector
+---@field TargetHandbrakeInputKey FBlackboardKeySelector
+---@field AvoidanceSteeringInputKey FBlackboardKeySelector
+---@field MinRequiredThrottleChange float
+---@field MinRequiredSteeringChange float
+---@field TargetSteeringWeight float
+---@field AvoidanceSteeringWeight float

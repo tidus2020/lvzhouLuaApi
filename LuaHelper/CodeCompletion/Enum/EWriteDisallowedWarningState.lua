@@ -1,0 +1,5 @@
+---@class EWriteDisallowedWarningState
+---@field WDWS_PendingWarn int32
+---@field WDWS_Warned int32
+---@field WDWS_WarningUnnecessary int32
+---@field WDWS_MAX int32

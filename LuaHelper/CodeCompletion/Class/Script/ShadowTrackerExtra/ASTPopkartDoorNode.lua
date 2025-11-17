@@ -1,0 +1,14 @@
+---@class ASTPopkartDoorNode:ASTPopkartAreaTrigger
+---@field AlreadyPassDoorEffect:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field JustPassDoorEffect:fun(vehicle:ASTExtraWheeledVehicle)
+---@field PassDoorEffect:fun(vehicle:ASTExtraWheeledVehicle)
+---@field PassDoorEffectTagChange:fun()
+---@field OnPassDoorEffectTagChange:fun()
+---@field PassEffect UParticleSystemComponent
+---@field PassAcceleratePercent float
+---@field PassAccelerateMaxSpeed float
+---@field PassAccelerateMinSpeed float
+---@field PopKartPassDoorAccelerateValidTime float
+---@field UseClientPassDoorEffect bool
+---@field PassDoorEffectTag int32
+---@field PopKartPassDoorTips int32

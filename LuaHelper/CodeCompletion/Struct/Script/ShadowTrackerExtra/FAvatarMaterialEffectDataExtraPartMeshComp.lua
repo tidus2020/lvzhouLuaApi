@@ -1,0 +1,2 @@
+---@class FAvatarMaterialEffectDataExtraPartMeshComp
+---@field ExtraPartMeshCompWeakRef ULuaArrayHelper

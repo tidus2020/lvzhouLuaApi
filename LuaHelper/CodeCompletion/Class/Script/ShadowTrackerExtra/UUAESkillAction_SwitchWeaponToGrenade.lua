@@ -1,0 +1,4 @@
+---@class UUAESkillAction_SwitchWeaponToGrenade:UUAESkillAction
+---@field WeaponSlotName FString
+---@field ItemDefineID FItemDefineID
+---@field bUseSwitchAnim bool

@@ -1,0 +1,4 @@
+---@class APlaneViewerPawn:APawn
+---@field CapsuleComponent UCapsuleComponent
+---@field CameraBoom USpringArmComponent
+---@field FollowCamera UCameraComponent

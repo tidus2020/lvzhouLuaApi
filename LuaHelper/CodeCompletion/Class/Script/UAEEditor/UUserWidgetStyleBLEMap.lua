@@ -1,0 +1,2 @@
+---@class UUserWidgetStyleBLEMap:UDataAsset
+---@field BLEMap ULuaArrayHelper

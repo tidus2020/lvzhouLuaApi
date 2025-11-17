@@ -1,0 +1,2 @@
+---@class ULightspeedPolyPipeline:UObject
+---@field LightspeedPolyMeshBuildSettings FLightspeedPolyMeshBuildSettings

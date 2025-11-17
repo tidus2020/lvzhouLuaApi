@@ -1,0 +1,1 @@
+---@class UActorFilter_Monster:UActorFilter

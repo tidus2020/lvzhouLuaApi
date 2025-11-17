@@ -1,0 +1,20 @@
+---@class BP_UGC_GenericMobPawn_Base_C:AUGCGenericCharacter
+---@field GetLuaModule:fun():FString
+---@field LuaRecycled:fun()
+---@field LuaRespawn:fun()
+---@field LuaEndPlay:fun()
+---@field LuaBeginPlay:fun()
+---@field GetDropComponent:fun():UGCPresetCommonDropItemComponent_C
+---@field GetHatredPart:fun():UUGCTargetProducer_EnemyHatred
+---@field SetHatredType:fun(Typee:int32)
+---@field UserConstructionScript:fun()
+---@field BPDie:fun(KillingDamage:float,EventInstigator:AController,DamageCauser:AActor,DamageEvent:FDamageEvent,DamageTypeID:int32)
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field BPOnRespawned:fun()
+---@field BPOnRecycled:fun()
+---@field GeneralPartHit UGeneralPartHitComponent
+---@field UGCPresetCommonDropItemComponent UGCPresetCommonDropItemComponent_C
+---@field SimulateSyncSmooth USimulateSyncSmoothComponent
+---@field CrowdAgent UCrowdAgentComponent
+---@field ActorMark UActorMarkComponent
+---@field Spawner BP_MonsterSpawner_C

@@ -1,0 +1,4 @@
+---@class FCoolDownType
+---@field OtherStateType FName
+---@field PStateType EPawnState
+---@field CDTime float

@@ -1,0 +1,2 @@
+---@class UMaterialEditorSettings:UObject
+---@field MaliOfflineCompilerPath FFilePath

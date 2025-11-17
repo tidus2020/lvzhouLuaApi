@@ -1,0 +1,4 @@
+---@class ULocalizedOverlays:UOverlays
+---@field DefaultOverlays UBasicOverlays
+---@field LocaleToOverlaysMap ULuaMapHelper
+---@field AssetImportData UAssetImportData

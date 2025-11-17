@@ -1,0 +1,11 @@
+---@class UBlockyStringWidget:UUAEUserWidget
+---@field ReceiveCheckStringResult:fun(result:bool,ValidString:FString,Data:FCheckStringHandleData)
+---@field StoreSlotDataWithSerialId:fun(serialId:int32)
+---@field StrDelEnt:fun(value:FText):FText
+---@field SetResult:fun(value:FString,serialId:int32)
+---@field SetText:fun(value:FString)
+---@field ResultSlotsMap ULuaMapHelper
+---@field LinkedSlotHost UBlockBase
+---@field GraphData UBlockyGraphData
+---@field TextBoxSize FVector2D
+---@field IsFinishedInput bool

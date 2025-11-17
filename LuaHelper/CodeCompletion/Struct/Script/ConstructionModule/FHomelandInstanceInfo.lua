@@ -1,0 +1,3 @@
+---@class FHomelandInstanceInfo
+---@field HomelandGameModeActor AHomelandGameModeActor
+---@field ConstructionGameModeActor AHomelandGameModeActor

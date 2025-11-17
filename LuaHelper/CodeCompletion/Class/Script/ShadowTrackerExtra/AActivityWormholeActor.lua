@@ -1,0 +1,25 @@
+---@class AActivityWormholeActor:AActivityBaseActor
+---@field SpawnWormholeBox:fun(WormholeBoxLoc:FVector,PlayerCount:int32)
+---@field InitWormholePlayer:fun(InPlayerList:ULuaArrayHelper)
+---@field EndLifeSpan float
+---@field WormholeBoxLocRadio float
+---@field WormholeStateConfig ULuaMapHelper
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float
+---@field CurrentStateIndex int32
+---@field CurrentStateTime float
+---@field CurrentTime float
+---@field CurrentTotalTime float
+---@field FreeFlyJoystickSensitivity float
+---@field FreeFlyForwardMaxSpeed float
+---@field FreeFlySideMaxSpeed float
+---@field DisableStateList ULuaArrayHelper
+---@field WormholePlayerList ULuaArrayHelper
+---@field bWormholeFlyingStart bool
+---@field FlyEndLocationPlayerOffset float
+---@field WormholeEndLocRadio float
+---@field WormholeEndLocZOffset float
+---@field ParachuteJumpRadius float
+---@field ParachuteJumpPlayerOffset float
+---@field ParachuteJumpOffsetZ float

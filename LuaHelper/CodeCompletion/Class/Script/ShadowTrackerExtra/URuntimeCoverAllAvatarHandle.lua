@@ -1,0 +1,3 @@
+---@class URuntimeCoverAllAvatarHandle:UBackpackAvatarHandle
+---@field CoverAllCharacterMesh USkeletalMesh
+---@field CoverAllAnimBP UClass

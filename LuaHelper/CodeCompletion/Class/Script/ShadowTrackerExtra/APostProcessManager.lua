@@ -1,0 +1,12 @@
+---@class APostProcessManager:AActor
+---@field DestroyManager fun()
+---@field GetInstance fun():APostProcessManager
+---@field EnableDrawOutlineEffect:fun(IsEnable:bool)
+---@field GetPPVByTag:fun(TagName:FName):APostProcessVolume
+---@field GetActivePPV:fun():APostProcessVolume
+---@field PPHighEndMat UMaterialInterface
+---@field PPLowEndMat UMaterialInterface
+---@field OutlineColor FLinearColor
+---@field OutlineThickness float
+---@field IsPPEnabled bool
+---@field OutlineEnabledSlots ULuaArrayHelper

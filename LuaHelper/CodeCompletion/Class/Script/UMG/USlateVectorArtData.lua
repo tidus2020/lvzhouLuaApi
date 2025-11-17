@@ -1,0 +1,8 @@
+---@class USlateVectorArtData:UObject
+---@field MeshAsset UStaticMesh
+---@field SourceMaterial UMaterialInterface
+---@field VertexData ULuaArrayHelper
+---@field IndexData ULuaArrayHelper
+---@field Material UMaterialInterface
+---@field ExtentMin FVector2D
+---@field ExtentMax FVector2D

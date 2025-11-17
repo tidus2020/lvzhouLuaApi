@@ -1,0 +1,2 @@
+---@class FVehicleTranslucentBehaviorParam
+---@field AvatarTranslucentConfig FVehicleTranslucentConfig

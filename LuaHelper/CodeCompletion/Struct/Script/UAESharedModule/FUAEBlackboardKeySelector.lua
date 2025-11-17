@@ -1,0 +1,2 @@
+---@class FUAEBlackboardKeySelector
+---@field SelectedKeyName FName

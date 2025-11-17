@@ -1,0 +1,5 @@
+---@class ESTExtraLockedVehicleStatus
+---@field ESOnlyOwnerCanDriver int32
+---@field EStrangerCannotGetIn int32
+---@field EStrangerOnlyPassenger int32
+---@field ESUnlockVehicle int32

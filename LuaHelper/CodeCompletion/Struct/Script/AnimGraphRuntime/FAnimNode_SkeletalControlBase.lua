@@ -1,0 +1,7 @@
+---@class FAnimNode_SkeletalControlBase
+---@field ComponentPose FComponentSpacePoseLink
+---@field Alpha float
+---@field AlphaScaleBias FInputScaleBias
+---@field LODThreshold int32
+---@field bActiveNode bool
+---@field ActualAlpha float

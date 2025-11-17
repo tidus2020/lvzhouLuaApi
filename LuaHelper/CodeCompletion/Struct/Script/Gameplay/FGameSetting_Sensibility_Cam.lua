@@ -1,0 +1,9 @@
+---@class FGameSetting_Sensibility_Cam
+---@field CamLensSenNoneSniper float
+---@field CamLensSenNoneSniperFP float
+---@field CamLensSenRedDotSniper float
+---@field CamLensSen2XSniper float
+---@field CamLensSen3XSniper float
+---@field CamLensSen4XSniper float
+---@field CamLensSen6XSniper float
+---@field CamLensSen8XSniper float

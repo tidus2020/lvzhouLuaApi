@@ -1,0 +1,4 @@
+---@class FLobbyCharacterWeaponAnimData
+---@field PosIndex ELobbyCharacterPosIndex
+---@field CharPosName FString
+---@field GenderWeaponAnimList ULuaArrayHelper

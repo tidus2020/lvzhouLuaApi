@@ -1,0 +1,4 @@
+---@class EComponentListDataDiffLevel
+---@field EComponentListDataDiffLevel_Select int32
+---@field EComponentListDataDiffLevel_Comp int32
+---@field EComponentListDataDiffLevel_BP int32

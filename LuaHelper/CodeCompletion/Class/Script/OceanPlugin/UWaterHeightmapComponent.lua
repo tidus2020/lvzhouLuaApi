@@ -1,0 +1,7 @@
+---@class UWaterHeightmapComponent:UActorComponent
+---@field DesiredCellSize float
+---@field bOnlyCollidingComponents bool
+---@field GridSizeMultiplier float
+---@field bDrawUsedTriangles bool
+---@field bDrawHeightmap bool
+---@field OceanManager AOceanManager

@@ -1,0 +1,1 @@
+---@class BP_MachineGun_AKS74U_BattleItemHandle_PASSW_Lobby_C:UBackpackWeaponHandle

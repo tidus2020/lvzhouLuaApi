@@ -1,0 +1,2 @@
+---@class UMeleeAttackTargetSelectScorer:UObject
+---@field SelectConditionList ULuaArrayHelper

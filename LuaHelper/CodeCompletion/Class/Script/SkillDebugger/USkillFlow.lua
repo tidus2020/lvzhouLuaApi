@@ -1,0 +1,32 @@
+---@class USkillFlow:UObject
+---@field SetOwnerComponent:fun(NewOwner:UActorComponent)
+---@field GetOwnerComponent:fun():UActorComponent
+---@field SetOwnerActor:fun(NewOwner:AActor)
+---@field GetOwnerActor:fun():AActor
+---@field EndPlay:fun()
+---@field Tick:fun(DeltaSeconds:float)
+---@field BeginPlay:fun()
+---@field GetRootNode:fun():USkillFlowNode
+---@field RunFlowOnce:fun()
+---@field ResumeFlow:fun()
+---@field PauseFlow:fun()
+---@field StopFlow:fun()
+---@field RunFlow:fun()
+---@field SkillID int32
+---@field TaskTypeID int32
+---@field TargetTaskProgress int32
+---@field CurrentTaskProgress int32
+---@field TaskRunningState ESkillFlowState
+---@field RootNode USkillFlowNode
+---@field AllTaskNodes ULuaArrayHelper
+---@field bIsEventTriggerTask bool
+---@field BaseTaskAsset USkillFlow
+---@field TaskEventFunctionLibrary UClass
+---@field SkillFlowGraph UEdGraph
+---@field LastEditedDocuments ULuaArrayHelper
+---@field OwnerActor AActor
+---@field OwnerComp UActorComponent
+---@field ContextString FString
+---@field NodeEntryList ULuaArrayHelper
+---@field NodeTickList ULuaArrayHelper
+---@field TempTickList ULuaArrayHelper

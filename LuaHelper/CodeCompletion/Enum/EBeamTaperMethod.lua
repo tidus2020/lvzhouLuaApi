@@ -1,0 +1,5 @@
+---@class EBeamTaperMethod
+---@field PEBTM_None int32
+---@field PEBTM_Full int32
+---@field PEBTM_Partial int32
+---@field PEBTM_MAX int32

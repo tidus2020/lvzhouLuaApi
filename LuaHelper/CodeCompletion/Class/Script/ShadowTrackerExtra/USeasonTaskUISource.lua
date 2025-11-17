@@ -1,0 +1,18 @@
+---@class USeasonTaskUISource:UObject
+---@field GetTaskListAndPlayerNameByIndex:fun(idx:int32,InfoList:ULuaArrayHelper,PlayerName:FString):bool,ULuaArrayHelper,FString
+---@field SortCurTracingTasks:fun():bool
+---@field ShowOverTracingTips:fun()
+---@field GetMaxTracingNum:fun():int32
+---@field GetCurWeekIndex:fun():int32
+---@field OnReceiveReelTask:fun(TaskDetailList:ULuaArrayHelper)
+---@field OnReceiveWeekItemsCount:fun(SimpleInfos:ULuaArrayHelper)
+---@field OnReceiveWeekTasks:fun(WeekIndex:int32,TaskDetailList:ULuaArrayHelper)
+---@field SendRequestWeekTasks:fun(inWeekIndex:int32)
+---@field SendRequstReelTasks:fun(TaskIDs:ULuaArrayHelper)
+---@field OnSendEditSingleTaskItem:fun(TaskID:int32,isTracing:bool,iWeekIndex:int32,ItemIndex:int32)
+---@field OnReceiveTracingTaskIDs:fun(TaskIDs:ULuaArrayHelper)
+---@field OnSendRequestTracingTaskIDs:fun()
+---@field CurTracingTasks ULuaArrayHelper
+---@field TotalTasks ULuaArrayHelper
+---@field CurReelTaskInfo ULuaArrayHelper
+---@field pSeasonTaskWidgetRef USeasonTaskWidget

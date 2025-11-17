@@ -1,0 +1,3 @@
+---@class FPersistActivityUIInfo
+---@field UINameAndShowModeArray ULuaArrayHelper
+---@field OldUINameAndShowModeArray ULuaArrayHelper

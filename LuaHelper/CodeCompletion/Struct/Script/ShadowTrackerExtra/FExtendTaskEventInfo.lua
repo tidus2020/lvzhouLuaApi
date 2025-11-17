@@ -1,0 +1,3 @@
+---@class FExtendTaskEventInfo
+---@field Describe FString
+---@field TypeIDList ULuaArrayHelper

@@ -1,0 +1,12 @@
+---@class FKeyBind
+---@field Key FKey
+---@field Command FString
+---@field Control uint8
+---@field Shift uint8
+---@field Alt uint8
+---@field Cmd uint8
+---@field bIgnoreCtrl uint8
+---@field bIgnoreShift uint8
+---@field bIgnoreAlt uint8
+---@field bIgnoreCmd uint8
+---@field bDisabled uint8

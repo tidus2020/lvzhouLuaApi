@@ -1,0 +1,9 @@
+---@class UPawnActionsComponent:UActorComponent
+---@field K2_ForceAbortAction:fun(ActionToAbort:UPawnAction):EPawnActionAbortState
+---@field K2_AbortAction:fun(ActionToAbort:UPawnAction):EPawnActionAbortState
+---@field K2_PushAction:fun(NewAction:UPawnAction,Priority:EAIRequestPriority,Instigator:UObject):bool
+---@field K2_PerformAction fun(Pawn:APawn,Action:UPawnAction,Priority:EAIRequestPriority):bool
+---@field ControlledPawn APawn
+---@field ActionStacks ULuaArrayHelper
+---@field ActionEvents ULuaArrayHelper
+---@field CurrentAction UPawnAction

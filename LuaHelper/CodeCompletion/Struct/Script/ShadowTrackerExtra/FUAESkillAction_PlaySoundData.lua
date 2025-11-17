@@ -1,0 +1,2 @@
+---@class FUAESkillAction_PlaySoundData
+---@field PlayingID int32

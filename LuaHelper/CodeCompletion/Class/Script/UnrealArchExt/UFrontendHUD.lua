@@ -1,0 +1,44 @@
+---@class UFrontendHUD:UObject
+---@field GetExtension:fun():UFrontendHUDExtension
+---@field UninstallExtension:fun()
+---@field ExtendHUD:fun(InClass:UClass):UFrontendHUDExtension
+---@field SwitchGameStatus:fun(GameStatus:FName,Options:FString)
+---@field ReuseUnusedWidget:fun(InManagerName:FString)
+---@field AddUnusedWidget:fun(InManagerName:FString)
+---@field GetLogicManagerList:fun():ULuaArrayHelper
+---@field GetLogicManagerByName:fun(LogicManagerTagName:FName):ULogicManagerBase
+---@field GetLogicManager:fun(LogicManagerIndex:int32):ULogicManagerBase
+---@field GetUtils:fun():UFrontendUtils
+---@field OnClientGameModeStartPlay:fun(GameModeName:FString)
+---@field OnWidgetAnimationFinished:fun(AnimName:FString)
+---@field BroadcastMsgWithTarget:fun(strMsg:FString,module:FString,TargetName:FName)
+---@field BroadcastMsg:fun(strMsg:FString,module:FString)
+---@field ClearLogicManagerByName:fun(managerName:FString)
+---@field SetupLogicManagerByName:fun(managerName:FString)
+---@field GetGameMode:fun():AGameMode
+---@field GetPlayerController:fun():APlayerController
+---@field GetGameViewportClient:fun():UGameViewportClient
+---@field GetWorld:fun():UWorld
+---@field GetGameInstance:fun():UGameInstance
+---@field BroadcastBackwardUIListHide:fun(BackwardUINameList:ULuaArrayHelper)
+---@field BroadcastUIOperationType:fun(OperationType:FUIOperationType,UIName:FName,BlueprintPathName:FString,UIWidget:UUAEUserWidget)
+---@field GameInstance UGameInstance
+---@field FrontendUtilsClassName FString
+---@field Utils UFrontendUtils
+---@field LogicManagerList ULuaArrayHelper
+---@field LogicManagerMap ULuaMapHelper
+---@field UnusedWidgetMinCount int32
+---@field UnusedWidgetMaxCount int32
+---@field UnusedWidgetKeepTime int32
+---@field PopedUIDataStackMaxCount int32
+---@field IsSameStatusDestroyUIPendingLobby int32
+---@field CurrentGameStatus FName
+---@field PendingGameStatus FName
+---@field FromGameStatus FName
+---@field LatestGameStatusURL FString
+---@field LoadedUIStyleNameSet ULuaSetHelper
+---@field CurrentGameStatusWorld UWorld
+---@field Extension UFrontendHUDExtension
+---@field GetGameModeIDOnGameStateCreated ULuaMulticastDelegateGetGameModeIDOnGameStateCreated
+---@field BattleAvatarStageActionUIMsgDelegate ULuaMulticastDelegateBattleAvatarStageActionUIMsgDelegate
+---@field OnPlayerControllerBeginPlayClient ULuaMulticastDelegateOnPlayerControllerBeginPlayClient

@@ -1,0 +1,13 @@
+---@class ClassicTeamCompetitionGameMode_C:BP_UGCGameBase_TDM_C
+---@field GetLuaModule:fun():FString
+---@field SetGameModeParam:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field BP_AttrModifyProbeComp_TeamDeathMatch BP_AttrModifyProbeComp_TeamDeathMatch_C
+---@field ParamSettingClass UClass
+---@field bIsAutoEquipped bool
+---@field bCustomTeamSelection bool
+---@field TeamPlayerNum ULuaArrayHelper
+---@field TeamItemConfig ULuaArrayHelper
+---@field ParamSetting UUGCTeamDeathMatchParamSetting
+---@field bChooseEquipment bool

@@ -1,0 +1,4 @@
+---@class FDamageEvent
+---@field DamageTypeClass UClass
+---@field DamageSourceObj UObject
+---@field DamageImpulseScale float

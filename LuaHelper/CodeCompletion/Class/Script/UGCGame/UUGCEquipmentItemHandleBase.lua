@@ -1,0 +1,8 @@
+---@class UUGCEquipmentItemHandleBase:UUGCBattleItemHandleBase
+---@field Equipping:fun():bool
+---@field bAutoTryEquip bool
+---@field Slots ULuaArrayHelper
+---@field EquipPESkillList ULuaArrayHelper
+---@field AttrModifyItemSimpleList ULuaArrayHelper
+---@field EquipingPESkillList ULuaArrayHelper
+---@field EquipingAttrModifyItemIDList ULuaArrayHelper

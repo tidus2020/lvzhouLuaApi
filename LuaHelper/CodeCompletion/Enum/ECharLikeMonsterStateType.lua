@@ -1,0 +1,5 @@
+---@class ECharLikeMonsterStateType
+---@field ECharLikeMonsterState_Normal int32
+---@field ECharLikeMonsterState_Idle int32
+---@field ECharLikeMonsterState_Battle int32
+---@field ECharLikeMonsterState_Max int32

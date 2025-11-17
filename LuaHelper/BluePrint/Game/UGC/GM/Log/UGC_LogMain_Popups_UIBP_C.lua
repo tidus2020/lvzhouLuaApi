@@ -1,0 +1,22 @@
+---@class UGC_LogMain_Popups_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field GetExtractXmlAttributesToMap:fun(InputText:FString):ULuaMapHelper
+---@field GetDataItemManager:fun():UTagLogWidgetDataItemManager
+---@field Construct:fun()
+---@field Button_Class UButton
+---@field Button_Jump UButton
+---@field Button_Source UButton
+---@field CanvasPanel_TabSearch UCanvasPanel
+---@field CustomScrollBox_0 UCustomScrollBox
+---@field DynaCanvasPanel_Filter UDynaCanvasPanel
+---@field DynaCanvasPanel_Time UDynaCanvasPanel
+---@field EditableText_Search UMultiLineEditableText
+---@field NewButton_Del UNewButton
+---@field NewButton_Log UButton
+---@field NewButton_TabSearch UNewButton
+---@field ReuseListSp_Log ReuseListSp_C
+---@field TextBlock_ClassTitle UTextBlock
+---@field TextBlock_SourceTitle UTextBlock
+---@field WidgetSwitcher_Class UWidgetSwitcher
+---@field WidgetSwitcher_LogBut UWidgetSwitcher
+---@field WidgetSwitcher_Source UWidgetSwitcher

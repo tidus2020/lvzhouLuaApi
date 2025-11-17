@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateFireworksFinishDelegate
+---@field Add:fun(Callback:fun(Actor:AFireworksActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Actor:AFireworksActor),DelegateWrapper:UObject)

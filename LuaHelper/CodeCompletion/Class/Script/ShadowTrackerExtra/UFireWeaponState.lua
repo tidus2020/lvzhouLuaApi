@@ -1,0 +1,18 @@
+---@class UFireWeaponState:UWeaponStateBase
+---@field ResetShootLock:fun()
+---@field CheckConditionBP:fun(InRet:bool,LastState:EFreshWeaponStateType):bool
+---@field SupportSimDelayStopFirePendingStateList ULuaArrayHelper
+---@field bDisableTick bool
+---@field bWeaponUseConsistentFire bool
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field LastFireLevelTime float
+---@field LastBurstFireLevelTime float
+---@field StartFiringLevelTime float
+---@field shootLockIndex int32
+---@field shootLockThreshold int32
+---@field InEmptyFireState bool
+---@field CurCheckShowShootVoiceTime float
+---@field OpenPressBtnStay bool
+---@field IsFired bool
+---@field HandledStartTime float
+---@field bSimClientCheckAndStopFire bool

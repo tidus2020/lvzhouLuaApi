@@ -1,0 +1,18 @@
+---@class EVehicleFailReason
+---@field Default int32
+---@field NoSpace int32
+---@field CheckDistanceFail int32
+---@field CheckBlockFail int32
+---@field CheckCharacterStateFail int32
+---@field CheckWeaponStateFail int32
+---@field CheckAliveStateFail int32
+---@field CheckCanRideFail int32
+---@field CheckInnerStateFail int32
+---@field CheckSystemFail int32
+---@field CheckTeamConditionFail int32
+---@field CheckSeatFail int32
+---@field PlayingEnterVehicleAnim int32
+---@field CheckTeamAuthorityFail int32
+---@field CheckVehiclePosFail int32
+---@field StateCantChangeSeat int32
+---@field CheckBeforeReqEnterVehicle int32

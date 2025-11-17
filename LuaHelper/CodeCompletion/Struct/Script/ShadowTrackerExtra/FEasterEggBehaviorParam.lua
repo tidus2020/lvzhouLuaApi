@@ -1,0 +1,5 @@
+---@class FEasterEggBehaviorParam
+---@field ParticleSetList ULuaArrayHelper
+---@field TickInterval int32
+---@field MeleeTriggerThreshold int32
+---@field MeleeFrameTriggerThreshold int32

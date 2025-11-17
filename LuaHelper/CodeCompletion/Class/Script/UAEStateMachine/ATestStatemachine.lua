@@ -1,0 +1,2 @@
+---@class ATestStatemachine:AActor
+---@field UAEStateMachineComponent UUAEStateMachineComponent

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUnlockAnimInstanceLOD
+---@field Add:fun(Callback:fun(Character:ASTExtraBaseCharacter,LODLevel:int32,ForceUpdate:bool,LockKeyName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraBaseCharacter,LODLevel:int32,ForceUpdate:bool,LockKeyName:FName),DelegateWrapper:UObject)

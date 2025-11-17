@@ -1,0 +1,2 @@
+---@class UParticleModuleLocationWorldOffset_Seeded:UParticleModuleLocationWorldOffset
+---@field RandomSeedInfo FParticleRandomSeedInfo

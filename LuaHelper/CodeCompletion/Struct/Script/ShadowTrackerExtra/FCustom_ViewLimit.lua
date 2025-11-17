@@ -1,0 +1,3 @@
+---@class FCustom_ViewLimit
+---@field ViewLimits_Override ULuaMapHelper
+---@field ViewLimits_Additive ULuaMapHelper

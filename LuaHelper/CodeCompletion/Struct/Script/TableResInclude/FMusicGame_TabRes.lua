@@ -1,0 +1,24 @@
+---@class FMusicGame_TabRes
+---@field SongID int32
+---@field BPM int32
+---@field StartTime int32
+---@field EndTime int32
+---@field ShowTime int32
+---@field OneError int32
+---@field TwoError int32
+---@field ThreeError int32
+---@field OneAward int32
+---@field TwoAward int32
+---@field ThreeAward int32
+---@field HitCD int32
+---@field XMLFile FString
+---@field BankName FString
+---@field EventName FString
+---@field OneEvaluation int32
+---@field TwoEvaluation int32
+---@field ThreeEvaluation int32
+---@field RankOne int32
+---@field RankTow int32
+---@field RankThree int32
+---@field RankFour int32
+---@field RankFive int32

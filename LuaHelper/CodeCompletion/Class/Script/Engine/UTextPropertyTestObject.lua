@@ -1,0 +1,4 @@
+---@class UTextPropertyTestObject:UObject
+---@field DefaultedText FText
+---@field UndefaultedText FText
+---@field TransientText FText

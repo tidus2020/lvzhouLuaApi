@@ -1,0 +1,8 @@
+---@class UHelicopterGatlinRotateCalculator:UVehicleShootWeaponRotateCalculator
+---@field AxisSocket FName
+---@field bUseYawLimit bool
+---@field YawMaxLimit float
+---@field YawMinLimit float
+---@field bUsePitchLimit bool
+---@field PitchMaxLimit float
+---@field PitchMinLimit float

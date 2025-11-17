@@ -1,0 +1,3 @@
+---@class FWeaponModificationData
+---@field WeaponID int32
+---@field ModuleList ULuaArrayHelper

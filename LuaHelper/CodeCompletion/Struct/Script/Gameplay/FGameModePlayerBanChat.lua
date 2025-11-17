@@ -1,0 +1,4 @@
+---@class FGameModePlayerBanChat
+---@field end_time int32
+---@field reason FString
+---@field ban_type int32

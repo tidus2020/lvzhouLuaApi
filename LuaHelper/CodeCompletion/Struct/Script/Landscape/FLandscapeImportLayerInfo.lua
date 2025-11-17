@@ -1,0 +1,4 @@
+---@class FLandscapeImportLayerInfo
+---@field LayerName FName
+---@field LayerInfo ULandscapeLayerInfoObject
+---@field SourceFilePath FString

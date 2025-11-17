@@ -1,0 +1,5 @@
+---@class FMeleeAttackDamageHitInfo
+---@field ImpactPoint FVector_NetQuantize
+---@field AttackDirection FVector_NetQuantize
+---@field HitActor AActor
+---@field HitBoneName FName

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePostUpdateCameraManagerDelegate
+---@field Add:fun(Callback:fun(DeltaSeconds:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DeltaSeconds:float),DelegateWrapper:UObject)

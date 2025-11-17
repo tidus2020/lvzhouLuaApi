@@ -1,0 +1,8 @@
+---@class UObserverProbeComponent:UGameModeBaseComponent
+---@field OnPlayerFiringStop:fun(InPlayerKey:uint32)
+---@field OnPlayerFiringStart:fun(InPlayerKey:uint32)
+---@field SyncPlayerStaticInfo:fun()
+---@field CollectFiringPlayerInfo:fun()
+---@field CollectAllPlayerInfo:fun()
+---@field OnPlayerRealExit:fun(Exiting:APlayerController)
+---@field OnNormalPlayerLogin:fun(InController:AUAEPlayerController)

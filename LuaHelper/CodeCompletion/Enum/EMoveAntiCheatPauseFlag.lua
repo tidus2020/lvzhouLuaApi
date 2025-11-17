@@ -1,0 +1,3 @@
+---@class EMoveAntiCheatPauseFlag
+---@field EMACPF_Default int32
+---@field EMACPF_MAX int32

@@ -1,0 +1,68 @@
+---@class UActorComponent:UObject
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field RemoveTickPrerequisiteComponent:fun(PrerequisiteComponent:UActorComponent)
+---@field RemoveTickPrerequisiteActor:fun(PrerequisiteActor:AActor)
+---@field AddTickPrerequisiteComponent:fun(PrerequisiteComponent:UActorComponent)
+---@field AddTickPrerequisiteActor:fun(PrerequisiteActor:AActor)
+---@field SetTickGroup:fun(NewTickGroup:ETickingGroup)
+---@field K2_DestroyComponent:fun(Object:UObject)
+---@field GetComponentTickInterval:fun():float
+---@field SetComponentTickInterval:fun(TickInterval:float)
+---@field IsComponentTickEnabledByExternal:fun():bool
+---@field IsComponentTickEnabled:fun():bool
+---@field SetComponentTickEnabled:fun(bEnabled:bool)
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field ReceiveBeginPlay:fun()
+---@field SetIsReplicated:fun(ShouldReplicate:bool)
+---@field SetTickableWhenPaused:fun(bTickableWhenPaused:bool)
+---@field SetAutoActivate:fun(bNewAutoActivate:bool)
+---@field IsActive:fun():bool
+---@field ToggleActive:fun()
+---@field SetActive:fun(bNewActive:bool,bReset:bool)
+---@field Deactivate:fun()
+---@field Activate:fun(bReset:bool)
+---@field ComponentHasTag:fun(Tag:FName):bool
+---@field GetOwner:fun():AActor
+---@field OnRep_IsActive:fun()
+---@field OnRep_Replicates:fun()
+---@field IsBeingDestroyed:fun():bool
+---@field ReceiveScriptNetworkRemoteContent:fun(Content:FScriptNetworkRemoteContent)
+---@field ClientSendScriptNetworkRemoteContent_Unreliable:fun(Content:FScriptNetworkRemoteContent)
+---@field ClientSendScriptNetworkRemoteContent:fun(Content:FScriptNetworkRemoteContent)
+---@field ServerSendScriptNetworkRemoteContent_Unreliable:fun(Content:FScriptNetworkRemoteContent)
+---@field ServerSendScriptNetworkRemoteContent:fun(Content:FScriptNetworkRemoteContent)
+---@field CallSubObjectLuaOnRep:fun(InObject:UObject)
+---@field OnRep_ScriptNetworkReplicatedPropertyWrapper:fun()
+---@field ForceNetUpdate:fun()
+---@field GetToString:fun():FString
+---@field PrimaryComponentTick FActorComponentTickFunction
+---@field DSTickInterval float
+---@field ComponentTags ULuaArrayHelper
+---@field AssetUserData ULuaArrayHelper
+---@field NetUpdateFrequency float
+---@field bAllowBPReceiveTickEvent bool
+---@field TickAdapterIntvlOverride uint8
+---@field bSyncOwnerTickAdapter uint8
+---@field ScriptNetworkReplicatedPropertyWrapper FScriptNetworkReplicatedPropertyWrapper
+---@field bSupportSuspendTick uint8
+---@field bDestroyIfOnClientNoLocalControl uint8
+---@field bReplicates uint8
+---@field bNetAddressable uint8
+---@field bDeferedConstructComponent uint8
+---@field bSkipNewDuplicateComponent uint8
+---@field bNameStableForBackupRestore uint8
+---@field bNeedBackupRestoreForCustomSerialize uint8
+---@field bEnableTickWhenOutOfRegion uint8
+---@field bCreatedByConstructionScript_DEPRECATED uint8
+---@field bInstanceComponent_DEPRECATED uint8
+---@field bAutoActivate uint8
+---@field bIsActive uint8
+---@field bEditableWhenInherited uint8
+---@field bCanEverAffectNavigation uint8
+---@field bIsEditorOnly uint8
+---@field bNeedsLoadForClient uint8
+---@field bNeedsLoadForServer uint8
+---@field CreationMethod EComponentCreationMethod
+---@field UCSModifiedProperties ULuaArrayHelper
+---@field OnComponentActivated ULuaMulticastDelegateOnComponentActivated
+---@field OnComponentDeactivated ULuaMulticastDelegateOnComponentDeactivated

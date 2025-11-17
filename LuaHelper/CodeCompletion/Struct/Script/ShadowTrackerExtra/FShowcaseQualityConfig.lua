@@ -1,0 +1,3 @@
+---@class FShowcaseQualityConfig
+---@field AvatarQuality EDisplayQuality
+---@field MemoryAndTextureSize ULuaArrayHelper

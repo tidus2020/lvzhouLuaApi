@@ -1,0 +1,2 @@
+---@class AHomePositionActor:AActor
+---@field HomeIndex int32

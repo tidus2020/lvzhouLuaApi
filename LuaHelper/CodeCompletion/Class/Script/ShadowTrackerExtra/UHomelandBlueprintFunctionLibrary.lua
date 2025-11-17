@@ -1,0 +1,6 @@
+---@class UHomelandBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetSubTypeIDFromItemID fun(ItemID:int32):int32
+---@field GetHomeStoreTypeFromItemID fun(ItemID:int32):EHomeStoreItemType
+---@field BisUseDefaultClass fun(HomeStoreItemType:EHomeStoreItemType):bool
+---@field GetDefaultClassFromHomeStoreType fun(HomeStoreItemType:EHomeStoreItemType):FString
+---@field GetHomeStoreType fun(SubType:int32):EHomeStoreItemType

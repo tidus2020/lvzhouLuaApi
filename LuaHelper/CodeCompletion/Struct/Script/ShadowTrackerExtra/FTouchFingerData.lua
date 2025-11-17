@@ -1,0 +1,4 @@
+---@class FTouchFingerData
+---@field Location FVector
+---@field TouchBeginTime float
+---@field TouchFlag ETouchFingerFlag

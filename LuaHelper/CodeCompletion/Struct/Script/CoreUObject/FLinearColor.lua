@@ -1,0 +1,5 @@
+---@class FLinearColor
+---@field R float
+---@field G float
+---@field B float
+---@field A float

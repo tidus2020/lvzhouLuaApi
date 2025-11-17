@@ -1,0 +1,2 @@
+---@class FRuntimeFloatCurveHaptic
+---@field FloatCurves FRichCurve

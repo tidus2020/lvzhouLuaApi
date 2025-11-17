@@ -1,0 +1,14 @@
+---@class UEOGStrategyBase:UObject
+---@field MakeLog:fun()
+---@field MakeXPCallReport:fun()
+---@field ReportFlow:fun()
+---@field StrategyKey FName
+---@field MyFlow FDSSafePolicyFlow
+---@field bContinueOnFailed bool
+---@field ReportFlag int32
+---@field bEnable bool
+---@field OwnerCollection FName
+---@field OwnerCheckPoint FName
+---@field OwnerGameModeId ULuaArrayHelper
+---@field CachedGameMode AUAEGameMode
+---@field ExecutePriority int32

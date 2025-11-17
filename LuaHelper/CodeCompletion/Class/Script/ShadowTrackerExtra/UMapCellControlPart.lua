@@ -1,0 +1,2 @@
+---@class UMapCellControlPart:UBasicLogicPart
+---@field UpdateMapCellInterval float

@@ -1,0 +1,9 @@
+---@class FAIGridLocationDataAvoidPlayer
+---@field PlayerCoverGridRadius int32
+---@field PathDirN EAIAvoidPlayerPathDir
+---@field PlayerCoverAddCost float
+---@field PlayerCoverCostNearbyDesc float
+---@field NoPlayerCoverCost float
+---@field AvoidPlayerConsiderRange float
+---@field TryFindGridLocTimes int32
+---@field FindGridLocSizeScale float

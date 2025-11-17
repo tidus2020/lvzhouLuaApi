@@ -1,0 +1,7 @@
+---@class FAIStatNearbyItemState
+---@field Category int32
+---@field ItemID int32
+---@field Position FVector
+---@field Type int32
+---@field UID int32
+---@field Durability float

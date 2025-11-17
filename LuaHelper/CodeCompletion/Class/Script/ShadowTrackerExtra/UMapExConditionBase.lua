@@ -1,0 +1,2 @@
+---@class UMapExConditionBase:UObject
+---@field IsOK:fun():bool

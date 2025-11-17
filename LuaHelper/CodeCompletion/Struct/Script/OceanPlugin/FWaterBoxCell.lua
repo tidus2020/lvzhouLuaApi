@@ -1,0 +1,8 @@
+---@class FWaterBoxCell
+---@field CellXY FVector2D
+---@field CellCenter FVector
+---@field AllBinormals ULuaArrayHelper
+---@field WaveDirection FVector
+---@field WaveZ float
+---@field PushForceDirection FVector
+---@field Speed float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDMServer_OnGlobalAudioDelegate
+---@field Add:fun(Callback:fun(KillerKey:uint32,VictimKey:uint32,GlobalAudioReason:EDeathMatchGlobalAudioType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KillerKey:uint32,VictimKey:uint32,GlobalAudioReason:EDeathMatchGlobalAudioType),DelegateWrapper:UObject)

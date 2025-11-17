@@ -1,0 +1,6 @@
+---@class FDestructibleDebrisParameters
+---@field DebrisLifetimeMin float
+---@field DebrisLifetimeMax float
+---@field DebrisMaxSeparationMin float
+---@field DebrisMaxSeparationMax float
+---@field ValidBounds FBox

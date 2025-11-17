@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUndoActionChange
+---@field Add:fun(Callback:fun(HasUndoAction:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HasUndoAction:bool),DelegateWrapper:UObject)

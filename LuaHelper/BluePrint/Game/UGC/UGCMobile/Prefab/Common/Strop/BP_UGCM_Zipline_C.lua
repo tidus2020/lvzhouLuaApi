@@ -1,0 +1,9 @@
+---@class BP_UGCM_Zipline_C:BP_ZiplineTemplate_C
+---@field SetZiplineEnable:fun(bEnable:bool)
+---@field Init:fun()
+---@field SetLocationAndRotation:fun(NewLocation:FVector,NewRotation:FRotator,IsSetPointA:bool)
+---@field UserConstructionScript:fun()
+---@field ReceiveAnyDamage:fun(Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field ReceiveDestroyed:fun()
+---@field ActorA AActor
+---@field ActorB AActor

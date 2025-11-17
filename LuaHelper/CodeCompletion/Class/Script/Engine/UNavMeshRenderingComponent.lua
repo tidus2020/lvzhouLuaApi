@@ -1,0 +1,1 @@
+---@class UNavMeshRenderingComponent:UPrimitiveComponent

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomelandBlueprintFinishPlacement
+---@field Add:fun(Callback:fun(bSuccessful:bool,HomeID:int64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bSuccessful:bool,HomeID:int64),DelegateWrapper:UObject)

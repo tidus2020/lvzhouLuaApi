@@ -1,0 +1,3 @@
+---@class UAsianGameTrack_CircleComponent:UAsianGameTrackComponent
+---@field Radius float
+---@field AsianGameTrack_CircleComponentDevDebugInfo FAsianGameTrack_CircleComponentDevDebugInfo

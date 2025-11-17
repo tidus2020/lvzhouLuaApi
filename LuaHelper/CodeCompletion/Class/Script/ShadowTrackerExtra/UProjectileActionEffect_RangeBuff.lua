@@ -1,0 +1,5 @@
+---@class UProjectileActionEffect_RangeBuff:UProjectileActionEffect_RangeEffectBase
+---@field BuffClassList ULuaArrayHelper
+---@field OverwriteTime FFloatGetter
+---@field StackNum FFloatGetter
+---@field Probability FFloatGetter

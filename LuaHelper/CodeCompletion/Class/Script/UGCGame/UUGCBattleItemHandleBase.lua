@@ -1,0 +1,25 @@
+---@class UUGCBattleItemHandleBase:UCommonBattleItemHandleBase
+---@field ItemID int32
+---@field ItemName FString
+---@field MaxNumberOfStacks int32
+---@field IconTexture FSoftObjectPath
+---@field CanUse bool
+---@field CanDrop bool
+---@field CanRemove bool
+---@field ItemDetail FString
+---@field PickupDetail FString
+---@field Tags ULuaArrayHelper
+---@field ItemQuality int32
+---@field CustomizedType FString
+---@field PickupWrapperMesh FSoftObjectPath
+---@field TransformOffset FTransform
+---@field ShouldPersist bool
+---@field UnitWeightConfig float
+---@field WeightforOrder int32
+---@field ClassesTags ULuaMapHelper
+---@field DeadDropItemType EDeadDropItemType
+---@field PickUpSound FString
+---@field PickUpBank FString
+---@field DropSound FString
+---@field DropBank FString
+---@field ReloadID int32

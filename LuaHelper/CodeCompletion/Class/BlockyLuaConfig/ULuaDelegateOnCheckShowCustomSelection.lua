@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnCheckShowCustomSelection
+---@field Add:fun(Callback:fun(CustomClickType:FString,Desc:UObjectDesc,followers:ULuaArrayHelper,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CustomClickType:FString,Desc:UObjectDesc,followers:ULuaArrayHelper,ReturnValue:bool),DelegateWrapper:UObject)

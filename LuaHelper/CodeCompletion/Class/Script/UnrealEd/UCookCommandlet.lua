@@ -1,0 +1,2 @@
+---@class UCookCommandlet:UCommandlet
+---@field FullGCAssetClassNames ULuaArrayHelper

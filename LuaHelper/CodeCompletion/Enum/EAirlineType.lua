@@ -1,0 +1,4 @@
+---@class EAirlineType
+---@field Classic int32
+---@field CircleCenter int32
+---@field Initial int32

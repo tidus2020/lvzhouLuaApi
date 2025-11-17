@@ -1,0 +1,7 @@
+---@class ESimplygonTextureStrech
+---@field None int32
+---@field VerySmall int32
+---@field Small int32
+---@field Medium int32
+---@field Large int32
+---@field VeryLarge int32

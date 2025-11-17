@@ -1,0 +1,2 @@
+---@class FSimpleCharAnimParamList
+---@field IdleBlendSpaceValue int32

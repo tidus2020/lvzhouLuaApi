@@ -1,0 +1,3 @@
+---@class FAnimPhysPlanarLimit_UE5
+---@field DrivingBone FBoneReference
+---@field PlaneTransform FTransform

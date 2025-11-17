@@ -1,0 +1,3 @@
+---@class FDynamicTriggerConfig
+---@field Transforms ULuaArrayHelper
+---@field TriggerClassPath FString

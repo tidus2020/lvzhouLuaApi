@@ -1,0 +1,3 @@
+---@class FSeekAndLockStageConfig
+---@field LockTotalTime float
+---@field ShrinkSpeed float

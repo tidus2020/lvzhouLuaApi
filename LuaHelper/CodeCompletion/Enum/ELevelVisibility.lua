@@ -1,0 +1,3 @@
+---@class ELevelVisibility
+---@field Visible int32
+---@field Hidden int32

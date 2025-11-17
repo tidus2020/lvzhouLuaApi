@@ -1,0 +1,2 @@
+---@class UUAESkillPickerFilter_IgnoreActorClass:UUTSkillPickerFilter
+---@field IgnoreActorClass ULuaArrayHelper

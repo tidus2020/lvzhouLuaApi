@@ -1,0 +1,17 @@
+---@class UVehicleLinkComponent:UVehicleComponent
+---@field PostPhysxComponentTick FVehicleLinkMeshPostPhysxTick
+---@field RepdNewWorldLocation FVector
+---@field RepdNewWorldRotation FRotator
+---@field EnableAdjustOnSimulateProxy bool
+---@field MinLocalDistSquared float
+---@field LocationAdjustAlpha float
+---@field MinLocalAngularDif float
+---@field AngularAdjustAlpha float
+---@field EnableAdjustVelocity bool
+---@field MinLineraVelocitySquaredDif float
+---@field MinAngularVelocitySquaredDif float
+---@field ForceAdjust bool
+---@field LinkMeshRelativeLocation FVector
+---@field NoCtrAdjustMinDisSquared float
+---@field RepLinkMeshParam FRepLinkMeshParam
+---@field bRepHasConstraint bool

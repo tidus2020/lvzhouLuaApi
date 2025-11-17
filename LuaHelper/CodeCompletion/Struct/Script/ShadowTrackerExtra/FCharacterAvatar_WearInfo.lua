@@ -1,0 +1,3 @@
+---@class FCharacterAvatar_WearInfo
+---@field EquipedSkinList ULuaArrayHelper
+---@field EquipedPendantList ULuaArrayHelper

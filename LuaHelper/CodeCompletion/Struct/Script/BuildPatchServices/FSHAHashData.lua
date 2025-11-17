@@ -1,0 +1,2 @@
+---@class FSHAHashData
+---@field Hash uint8

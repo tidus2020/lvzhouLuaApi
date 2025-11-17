@@ -1,0 +1,2 @@
+---@class UActionEffect_IdleWeaponBegin:UActionEffect
+---@field IdleHandler FTimerHandle

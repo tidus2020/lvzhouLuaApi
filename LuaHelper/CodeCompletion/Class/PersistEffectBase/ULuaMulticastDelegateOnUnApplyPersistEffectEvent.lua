@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUnApplyPersistEffectEvent
+---@field Add:fun(Callback:fun(Buff:UPersistEffectBase,Reason:EPersistEffectUnApplyReason),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Buff:UPersistEffectBase,Reason:EPersistEffectUnApplyReason),DelegateWrapper:UObject)

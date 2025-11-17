@@ -1,0 +1,2 @@
+---@class UWeaponFlowCompositeNode:UWeaponFlowActionNode
+---@field ConditionRoot UWeaponFlowConditionNode

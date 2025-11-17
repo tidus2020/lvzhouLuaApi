@@ -1,0 +1,5 @@
+---@class ALostTomb_MapGenerateGameMode:AGameModeBase
+---@field GenerateMap:fun()
+---@field MapTable ULostTomb_MapTable
+---@field GenerateActorClass UClass
+---@field CacheActor ULuaArrayHelper

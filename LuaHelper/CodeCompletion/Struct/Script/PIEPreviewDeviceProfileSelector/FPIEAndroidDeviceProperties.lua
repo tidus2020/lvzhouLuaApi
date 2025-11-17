@@ -1,0 +1,11 @@
+---@class FPIEAndroidDeviceProperties
+---@field GPUFamily FString
+---@field GLVersion FString
+---@field VulkanVersion FString
+---@field AndroidVersion FString
+---@field DeviceMake FString
+---@field DeviceModel FString
+---@field UsingHoudini bool
+---@field VulkanAvailable bool
+---@field GLES2RHIState FPIERHIOverrideState
+---@field GLES31RHIState FPIERHIOverrideState

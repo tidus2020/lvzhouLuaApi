@@ -1,0 +1,6 @@
+---@class UPlantInstancedStaticMeshComponent:UInstancedStaticMeshComponent
+---@field UpdateInstanceIndex:fun()
+---@field RemovePlantInstance:fun(GridID:int32)
+---@field AddPlantInstanceWithGridID:fun(GridID:int32,InstanceLocation:FVector)
+---@field Grid2Instance ULuaMapHelper
+---@field InstanceTransform2Index ULuaMapHelper

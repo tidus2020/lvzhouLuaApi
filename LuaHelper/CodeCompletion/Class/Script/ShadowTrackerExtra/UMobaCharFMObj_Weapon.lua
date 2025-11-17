@@ -1,0 +1,27 @@
+---@class UMobaCharFMObj_Weapon:UAnimFunctionModule_ObjInstance
+---@field HandleForceUpdateFireLoopPlayRate:fun()
+---@field HandlePlayerWeaponStateChanged:fun(NewState:EFreshWeaponStateType)
+---@field IdleAimTriggerTurnAngleThreshold float
+---@field IdleAimOffsetMaxYawAngle float
+---@field IdleAimRecoverInterpMaxAngle float
+---@field AimRootOffsetRecoverInterValue_Min float
+---@field AimRootOffsetRecoverInterValue_Max float
+---@field ExitIdleAimInterValue float
+---@field IdleAimStayTimeThreshold float
+---@field IdleAimStayTimeAngleThreshold float
+---@field f_ViewRotation_IN_Scoping float
+---@field f_DeltaYawBetweenViewAndActor float
+---@field f_DeltaYawBetweenViewAndActor_Reverse float
+---@field f_DeltaYawDegreeToSequenceRatio float
+---@field bAimOffsetAnimValid bool
+---@field bEnableUseAimOffset bool
+---@field bIdleMultDirAimValid bool
+---@field e_WeaponState EFreshWeaponStateType
+---@field e_WeaponTypeNew EWeaponTypeNew
+---@field b_Reloading bool
+---@field b_IsScoping bool
+---@field b_IsBolting bool
+---@field b_ScopeInBoltActionEnable bool
+---@field bs_AimBlendSpace UBlendSpace1D
+---@field LoopFireMontage UAnimMontage
+---@field bUseAccumulateFire bool

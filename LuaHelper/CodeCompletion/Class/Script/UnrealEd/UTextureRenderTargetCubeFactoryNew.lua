@@ -1,0 +1,3 @@
+---@class UTextureRenderTargetCubeFactoryNew:UFactory
+---@field Width int32
+---@field Format uint8

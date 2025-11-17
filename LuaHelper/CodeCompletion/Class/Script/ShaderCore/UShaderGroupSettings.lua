@@ -1,0 +1,9 @@
+---@class UShaderGroupSettings:UObject
+---@field Groups_IOS ULuaArrayHelper
+---@field Groups_AOS ULuaArrayHelper
+---@field Levels_IOS ULuaArrayHelper
+---@field Levels_AOS ULuaArrayHelper
+---@field Levels_PC ULuaArrayHelper
+---@field Paks_IOS ULuaArrayHelper
+---@field Paks_AOS ULuaArrayHelper
+---@field Paks_PC ULuaArrayHelper

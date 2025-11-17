@@ -1,0 +1,5 @@
+---@class FEmoteServerSpawnActor_TabRes
+---@field ID int32
+---@field EmoteID int32
+---@field AnimationName_n FName
+---@field ActorBPPath FString

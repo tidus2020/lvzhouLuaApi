@@ -1,0 +1,4 @@
+---@class FVerifyInfoSwitch_ValueInRange
+---@field RangeStart int32
+---@field RangeEnd int32
+---@field RepNamePrefix FString

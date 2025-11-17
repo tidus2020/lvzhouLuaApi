@@ -1,0 +1,5 @@
+---@class FWarningCircleData
+---@field WarningCircleNum int32
+---@field WarningCircleAppearTime int32
+---@field WarningCircleExistTime int32
+---@field CircleRadius float

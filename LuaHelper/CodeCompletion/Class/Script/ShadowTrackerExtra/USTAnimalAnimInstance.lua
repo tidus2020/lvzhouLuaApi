@@ -1,0 +1,25 @@
+---@class USTAnimalAnimInstance:USTExtraSimpleAnimInstanceBase
+---@field OnLeaveState:fun(state:int32)
+---@field OnEnterState:fun(state:int32)
+---@field CacheAnimDataList:fun(ForceRefreshVar:bool)
+---@field CacheAnimState:fun(DeltaSeconds:float)
+---@field b_Hit bool
+---@field b_Moving bool
+---@field b_Trot bool
+---@field b_Running bool
+---@field f_MoveRate float
+---@field v_HitVector FVector
+---@field b_IsFighting bool
+---@field b_Holding bool
+---@field b_Falling bool
+---@field A_Idle UAnimSequence
+---@field A_Idle_Arder UAnimMontage
+---@field A_MoveAnim_Walk UAnimSequence
+---@field A_MoveAnim_Trot UAnimSequence
+---@field A_MoveAnim_Run UAnimSequence
+---@field A_HitAnim UBlendSpace
+---@field A_DeadAnim UAnimMontage
+---@field A_FearAnim UAnimMontage
+---@field A_CuteAnim UAnimMontage
+---@field A_Hold UAnimSequence
+---@field A_Falling UAnimSequence

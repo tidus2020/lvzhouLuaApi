@@ -1,0 +1,12 @@
+---@class USTExtraBuffAction_Dot:USTExtraBuffAction
+---@field CalculateLayerDamageAmmount:fun(DamageAmmount:float):float
+---@field IntervalTime float
+---@field bPercent bool
+---@field DotValue float
+---@field NeedMultiplyDamageForLayer bool
+---@field bUseBuffApplierAsDamageCauser bool
+---@field bUseBuffApplierAsDamageCauserInUGCMobile bool
+---@field bLayeredDamage bool
+---@field CurveLayeredDamage UCurveFloat
+---@field DamageTypeClass UClass
+---@field HasEffectWhenNearDeath bool

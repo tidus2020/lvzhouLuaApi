@@ -1,0 +1,5 @@
+---@class UAutomaticDayNightComponent:UGameModeBaseComponent
+---@field GetWeatherTime:fun():float
+---@field GetWeatherTypeOfGameID:fun(InGameID:uint64):EWeatherSequenceType
+---@field GetWeatherType:fun():EWeatherSequenceType
+---@field AutomaticDayNightSystem FAutomaticDayNightSystem

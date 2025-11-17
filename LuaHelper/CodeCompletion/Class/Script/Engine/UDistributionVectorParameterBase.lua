@@ -1,0 +1,7 @@
+---@class UDistributionVectorParameterBase:UDistributionVectorConstant
+---@field ParameterName FName
+---@field MinInput FVector
+---@field MaxInput FVector
+---@field MinOutput FVector
+---@field MaxOutput FVector
+---@field ParamModes DistributionParamMode

@@ -1,0 +1,6 @@
+---@class UAnimNotifyState_AvatarMatChange:UAnimNotifyState
+---@field SetUpParamInputMapInner:fun(InputItem:FMatParamSet,CurMeshComp:UMeshComponent,SlotId:int32):FMatParamSet
+---@field SetUpParamInputMap:fun(InputItem:FMatParamSet,MyAvatarCom:UCharacterAvatarComponent):FMatParamSet
+---@field bNeedRevertParam bool
+---@field ParamInputArray FMatParamSetArray
+---@field ParamInputMap ULuaMapHelper

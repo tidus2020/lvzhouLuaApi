@@ -1,0 +1,5 @@
+---@class FItemAssociation
+---@field AssociationName FName
+---@field AssociationTargetDefineID FItemDefineID
+---@field AssociationTargetHandle UItemHandleBase
+---@field bSkipParentAssociationUse bool

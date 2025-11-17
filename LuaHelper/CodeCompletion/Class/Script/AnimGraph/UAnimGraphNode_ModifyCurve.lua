@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_ModifyCurve:UAnimGraphNode_Base
+---@field Node FAnimNode_ModifyCurve

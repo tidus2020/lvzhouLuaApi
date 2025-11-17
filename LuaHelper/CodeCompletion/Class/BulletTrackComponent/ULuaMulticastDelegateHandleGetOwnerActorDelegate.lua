@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateHandleGetOwnerActorDelegate
+---@field Add:fun(Callback:fun(OwnerActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OwnerActor:AActor),DelegateWrapper:UObject)

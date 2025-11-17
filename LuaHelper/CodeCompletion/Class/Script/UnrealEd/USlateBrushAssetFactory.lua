@@ -1,0 +1,2 @@
+---@class USlateBrushAssetFactory:UFactory
+---@field InitialTexture UTexture2D

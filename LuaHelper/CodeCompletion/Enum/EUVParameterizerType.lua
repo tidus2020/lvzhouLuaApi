@@ -1,0 +1,3 @@
+---@class EUVParameterizerType
+---@field ChartAggregator int32
+---@field Parameterizer int32

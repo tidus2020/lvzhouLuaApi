@@ -1,0 +1,26 @@
+---@class UCanvasPanelSlot:UPanelSlot
+---@field OnAntiAdaptationOffsetsChange:fun()
+---@field SetMaximum:fun(InMaximumAnchors:FVector2D)
+---@field SetMinimum:fun(InMinimumAnchors:FVector2D)
+---@field GetAntiAdaptation:fun():bool
+---@field SetAntiAdaptation:fun(InbAntiAdaptation:bool)
+---@field GetZOrder:fun():int32
+---@field SetZOrder:fun(InZOrder:int32)
+---@field GetAutoSize:fun():bool
+---@field SetAutoSize:fun(InbAutoSize:bool)
+---@field GetAlignment:fun():FVector2D
+---@field SetAlignment:fun(InAlignment:FVector2D)
+---@field GetAnchors:fun():FAnchors
+---@field SetAnchors:fun(InAnchors:FAnchors)
+---@field GetOffsets:fun():FMargin
+---@field SetOffsets:fun(InOffset:FMargin)
+---@field GetSize:fun():FVector2D
+---@field SetSize:fun(InSize:FVector2D)
+---@field GetPosition:fun():FVector2D
+---@field SetPosition:fun(InPosition:FVector2D)
+---@field GetLayout:fun():FAnchorData
+---@field SetLayout:fun(InLayoutData:FAnchorData)
+---@field LayoutData FAnchorData
+---@field bAutoSize bool
+---@field ZOrder int32
+---@field bAntiAdaptation bool

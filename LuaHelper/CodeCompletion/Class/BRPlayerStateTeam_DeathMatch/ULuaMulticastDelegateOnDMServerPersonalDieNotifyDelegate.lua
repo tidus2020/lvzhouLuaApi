@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDMServerPersonalDieNotifyDelegate
+---@field Add:fun(Callback:fun(KillerKey:uint32,KillerCauserRecords:ULuaArrayHelper,AssisterKeys:ULuaArrayHelper,VictimDamageRecords:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KillerKey:uint32,KillerCauserRecords:ULuaArrayHelper,AssisterKeys:ULuaArrayHelper,VictimDamageRecords:ULuaArrayHelper),DelegateWrapper:UObject)

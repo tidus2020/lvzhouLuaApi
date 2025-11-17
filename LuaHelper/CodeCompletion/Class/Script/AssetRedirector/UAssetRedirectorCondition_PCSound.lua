@@ -1,0 +1,1 @@
+---@class UAssetRedirectorCondition_PCSound:UAssetRedirectorCondition_PlatformWindows

@@ -1,0 +1,5 @@
+---@class ESkillCastType
+---@field Normal int32
+---@field Trigger int32
+---@field Passive int32
+---@field Max int32

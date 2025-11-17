@@ -1,0 +1,3 @@
+---@class FSimulatedRootMotionReplicatedMove
+---@field Time float
+---@field RootMotion FRepRootMotionMontage

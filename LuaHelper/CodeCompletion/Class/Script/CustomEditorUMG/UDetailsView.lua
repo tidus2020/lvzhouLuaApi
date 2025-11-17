@@ -1,0 +1,5 @@
+---@class UDetailsView:UWidget
+---@field SetPropertyVisbility:fun(Name:FName,Vis:EPropertyVisbility)
+---@field SetObject:fun(Object:UObject)
+---@field bUseNormalDetail bool
+---@field bVisableDefault bool

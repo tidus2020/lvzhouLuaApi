@@ -1,0 +1,9 @@
+---@class FExitVehicleExceptionData
+---@field UIShowState bool
+---@field LastEnterVehicle float
+---@field LastExitVehicle float
+---@field PawnState ULuaArrayHelper
+---@field CharacterLoc FVector
+---@field CharacterName FString
+---@field AttachActor AActor
+---@field Result int32

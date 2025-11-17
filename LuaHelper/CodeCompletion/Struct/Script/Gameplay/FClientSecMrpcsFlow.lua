@@ -1,0 +1,3 @@
+---@class FClientSecMrpcsFlow
+---@field SecMrpcsFlowID uint8
+---@field MrpcsFlowData ULuaArrayHelper

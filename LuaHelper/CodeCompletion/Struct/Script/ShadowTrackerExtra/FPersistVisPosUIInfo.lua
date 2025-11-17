@@ -1,0 +1,3 @@
+---@class FPersistVisPosUIInfo
+---@field bSetUp bool
+---@field HideUIName FName

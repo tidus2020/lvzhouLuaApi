@@ -1,0 +1,34 @@
+---@class UEditableTextBox:UWidget
+---@field HasError:fun():bool
+---@field ClearError:fun()
+---@field SetIsReadOnly:fun(bReadOnly:bool)
+---@field SetError:fun(InError:FText)
+---@field SetHintText:fun(InText:FText)
+---@field SetText:fun(InText:FText)
+---@field GetText:fun():FText
+---@field OnEditableTextBoxCommittedEvent__DelegateSignature:fun(Text:FText,CommitMethod:ETextCommit)
+---@field OnEditableTextBoxChangedEvent__DelegateSignature:fun(Text:FText)
+---@field Text FText
+---@field TextDelegate ULuaDelegateTextDelegate
+---@field WidgetStyle FEditableTextBoxStyle
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field HintText FText
+---@field HintTextDelegate ULuaDelegateHintTextDelegate
+---@field Font_DEPRECATED FSlateFontInfo
+---@field ForegroundColor_DEPRECATED FLinearColor
+---@field BackgroundColor_DEPRECATED FLinearColor
+---@field ReadOnlyForegroundColor_DEPRECATED FLinearColor
+---@field IsReadOnly bool
+---@field IsPassword bool
+---@field MinimumDesiredWidth float
+---@field Padding_DEPRECATED FMargin
+---@field IsCaretMovedWhenGainFocus bool
+---@field SelectAllTextWhenFocused bool
+---@field RevertTextOnEscape bool
+---@field ClearKeyboardFocusOnCommit bool
+---@field SelectAllTextOnCommit bool
+---@field AllowContextMenu bool
+---@field KeyboardType EVirtualKeyboardType
+---@field ShapedTextOptions FShapedTextOptions
+---@field OnTextChanged ULuaMulticastDelegateOnTextChanged
+---@field OnTextCommitted ULuaMulticastDelegateOnTextCommitted

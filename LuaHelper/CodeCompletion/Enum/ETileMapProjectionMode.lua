@@ -1,0 +1,5 @@
+---@class ETileMapProjectionMode
+---@field Orthogonal int32
+---@field IsometricDiamond int32
+---@field IsometricStaggered int32
+---@field HexagonalStaggered int32

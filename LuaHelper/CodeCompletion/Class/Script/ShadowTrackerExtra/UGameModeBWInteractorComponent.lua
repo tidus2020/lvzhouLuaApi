@@ -1,0 +1,7 @@
+---@class UGameModeBWInteractorComponent:UGameModeBaseComponent
+---@field GetLobbyTime:fun():int64
+---@field RemoveHandle:fun(IdipID:int32)
+---@field FindHandleByID:fun(IdipID:int32):UBWInteractorHandle
+---@field CreateHandleWithClass:fun(IdipID:int32,ClassPath:FString,Params:FString)
+---@field CreateHandle:fun(IdipID:int32,Params:FString)
+---@field BWInteractorHandleArray ULuaMapHelper

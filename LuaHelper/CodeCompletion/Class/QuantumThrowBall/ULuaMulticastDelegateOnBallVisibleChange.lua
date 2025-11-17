@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBallVisibleChange
+---@field Add:fun(Callback:fun(BallActor:AQuantumThrowBall,bvisible:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BallActor:AQuantumThrowBall,bvisible:bool),DelegateWrapper:UObject)

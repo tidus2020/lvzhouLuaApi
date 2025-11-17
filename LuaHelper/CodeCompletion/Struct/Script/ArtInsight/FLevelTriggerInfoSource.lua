@@ -1,0 +1,6 @@
+---@class FLevelTriggerInfoSource
+---@field LevelPath FString
+---@field PackageName FName
+---@field TriggerLevelDistance int32
+---@field bAlwaysLoad bool
+---@field bWCControl bool

@@ -1,0 +1,3 @@
+---@class FWeaponAbilityEmote_TabRes
+---@field AbilityID int32
+---@field EmoteID int32

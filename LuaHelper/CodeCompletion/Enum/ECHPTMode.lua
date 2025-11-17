@@ -1,0 +1,3 @@
+---@class ECHPTMode
+---@field ECHPTMode_Any int32
+---@field ECHPTMode_All int32

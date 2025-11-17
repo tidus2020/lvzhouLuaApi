@@ -1,0 +1,4 @@
+---@class FHomeConsoleCVar
+---@field GameCVar FString
+---@field Value float
+---@field CacheValue float

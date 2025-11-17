@@ -1,0 +1,8 @@
+---@class FGenericCharacterAnimConfigData
+---@field bCanEditAnimTag bool
+---@field AnimGameplayTag FGameplayTag
+---@field bIsConfigCorrect bool
+---@field bShowDisplayInfo bool
+---@field DisplayInfo FString
+---@field AnimAsset UAnimationAsset
+---@field ErrorDisplayInfo FString

@@ -1,0 +1,2 @@
+---@class UAkAcousticTexture:UObject
+---@field EditColor FLinearColor

@@ -1,0 +1,22 @@
+---@class USTExtraBusinessFunctionLibrary:UBlueprintFunctionLibrary
+---@field SpawnAirplane fun(WorldContextObject:UObject,PlayerKeyList:ULuaArrayHelper,Location:FVector,RevivalBackbackCfgs:ULuaArrayHelper,CreateAirplaneParam:FCreateAirplaneParam,SpecificIndex:int32):bool,ULuaArrayHelper,FCreateAirplaneParam
+---@field EventFunc_FinishMatch fun(WorldContextObject:UObject):bool
+---@field EventFunc_TeamBattleResultBatch fun(WorldContextObject:UObject,TeamIDList:ULuaArrayHelper):bool
+---@field EventFunc_TeamBattleResult fun(WorldContextObject:UObject,TeamID:int32):bool
+---@field EventFunc_LeaveRevival fun(WorldContextObject:UObject,PlayerKey:uint32,SaviorKey:uint32):bool
+---@field EventFunc_EnterRevival fun(WorldContextObject:UObject,PlayerKey:uint32,KillerKey:uint32):bool
+---@field EventFunc_TeamTerminated fun(WorldContextObject:UObject,TeamID:int32):bool
+---@field EventFunc_RemoveDynamicRank fun(WorldContextObject:UObject,PlayerKey:uint32):bool
+---@field EventFunc_AddDynamicRank fun(WorldContextObject:UObject,PlayerKey:uint32,bIsWinner:bool):bool
+---@field EventFunc_PlayerKilled fun(WorldContextObject:UObject,PlayerKey:uint32,KillerKey:uint32,RealKillerKey:uint32):bool
+---@field EventFunc_PlayerFailed fun(WorldContextObject:UObject,PlayerKey:uint32):bool
+---@field EventFunc_PlayerEscape fun(WorldContextObject:UObject,PlayerKey:uint32):bool
+---@field RandomBackPack fun(RevivalBackbackCfgs:ULuaArrayHelper,RevivalBackbackTotalWeight:int32):int32,ULuaArrayHelper
+---@field GenerateSinglePlayerBackPack fun(PlayerController:ASTExtraPlayerController,RevivalBackbackCfgs:ULuaArrayHelper,RevivalBackbackTotalWeight:int32,SpecificIndex:int32):ULuaArrayHelper
+---@field GenerateBackPack fun(PlayerControllersMap:ULuaMapHelper,RevivalBackbackCfgs:ULuaArrayHelper,RevivalBackbackTotalWeight:int32,SpecificIndex:int32):ULuaArrayHelper
+---@field InitRevivalBackPack fun(RevivalBackbackTotalWeight:int32,RevivalBackbackCfgs:ULuaArrayHelper):int32:ULuaArrayHelper
+---@field SetPlayersRevival fun(WorldContextObject:UObject,PlaneParam:FCreateAirplaneParam,AirplaneControllerMap:ULuaMapHelper,CurPlaneData:FAirplaneData):ULuaMapHelper
+---@field SetSinglePlayerRevival fun(WorldContextObject:UObject,PlaneParam:FCreateAirplaneParam,PlayerController:ASTExtraPlayerController,PlaneCharacter:AAirplaneCharacter,CurPlaneData:FAirplaneData)
+---@field CreateAirlineForPlayersByStartLoc fun(WorldContextObject:UObject,PlayerKeyList:ULuaArrayHelper,StartLocation:FVector,CreateAirplaneParam:FCreateAirplaneParam,bResetPlayerAvatar:bool):bool
+---@field CreateAirlineForPlayersV2 fun(WorldContextObject:UObject,PlayerKeyList:ULuaArrayHelper,Location:FVector,CreateAirplaneParam:FCreateAirplaneParam,bResetPlayerAvatar:bool):bool
+---@field CreateAirlineForPlayers fun(WorldContextObject:UObject,PlayerKeyList:ULuaArrayHelper,Location:FVector,CreateAirplaneParam:FCreateAirplaneParam):bool

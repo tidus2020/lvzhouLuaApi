@@ -1,0 +1,10 @@
+---@class UPartHitSimpleComponent:UPartHitComponent
+---@field CalcHitBodyType:fun(hitPos:FVector,Projvec:FVector,centerPos:FVector,bodyDef:FBodyTypeDef):EAvatarDamagePosition
+---@field GetHitBodyTypeByHitPos:fun(InHitPos:FVector):EAvatarDamagePosition
+---@field GetHitBodyType:fun(InHitPos:FVector,InImpactVec:FVector,InBoneName:FString):EAvatarDamagePosition
+---@field GetHitBoxComponent:fun():USceneComponent
+---@field HitBoxComponent USceneComponent
+---@field HitBoxComponentTag FName
+---@field HitBoxAttachSocket FName
+---@field bDebugDrawHitPos bool
+---@field DebugDrawHitPosTime float

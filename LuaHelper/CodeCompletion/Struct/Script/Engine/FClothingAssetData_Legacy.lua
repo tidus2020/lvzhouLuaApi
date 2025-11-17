@@ -1,0 +1,5 @@
+---@class FClothingAssetData_Legacy
+---@field AssetName FName
+---@field ApexFileName FString
+---@field bClothPropertiesChanged bool
+---@field PhysicsProperties FClothPhysicsProperties_Legacy

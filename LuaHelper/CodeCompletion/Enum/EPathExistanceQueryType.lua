@@ -1,0 +1,4 @@
+---@class EPathExistanceQueryType
+---@field NavmeshRaycast2D int32
+---@field HierarchicalQuery int32
+---@field RegularPathFinding int32

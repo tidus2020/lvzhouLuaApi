@@ -1,0 +1,4 @@
+---@class UMaterialExpressionDynamicInstancingParameter:UMaterialExpression
+---@field ParameterName FName
+---@field DefaultValue FLinearColor
+---@field ParameterIndex int32

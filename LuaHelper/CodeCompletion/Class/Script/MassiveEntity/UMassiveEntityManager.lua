@@ -1,0 +1,70 @@
+---@class UMassiveEntityManager:UActorComponent
+---@field GetDefaultEnemyActor:fun():AActor
+---@field AddSceneSpecialCrowdAgent:fun(CrowdAgent:UObject)
+---@field GetRandomPointInRadius:fun(InOrigin:FVector,InRadius:float,OutLocation:FVector):bool,FVector
+---@field RaycastOnNavmesh:fun(InStart:FVector,InEnd:FVector,InProjectExtent:FVector,OutHitLocation:FVector):bool,FVector
+---@field DespawnEntity:fun(InEntityId:int32)
+---@field ShowOrHideSteerDebugPannel:fun(bIsShow:bool)
+---@field ShowOrHideAllEntity:fun(bIsShow:bool)
+---@field FrozenAllEntity:fun(bIsFrozen:bool)
+---@field GetServerMassiveEntityManager:fun():UMassiveEntityManager
+---@field DeleteAllEntity:fun()
+---@field GetNextValidDataFrame:fun(InFrameNo:int32,InDataType:ESteerDebugerDataType):int32
+---@field GetPrevValidDataFrame:fun(InFrameNo:int32,InDataType:ESteerDebugerDataType):int32
+---@field GetAllEntityByChannel:fun(InChannel:eFilterChannel):ULuaArrayHelper
+---@field GetAllEntityByClass:fun(InEntityClass:UClass):ULuaArrayHelper
+---@field SpawnEntity:fun(InEntityClass:UClass,InPosition:FVector,InRotation:FRotator,InMoveType:eCrowdMoveType):int32
+---@field TestAgentIntersectionWithNeighbors:fun(InPosition:FVector,InRotation:FRotator,InVelocity:FVector,InRadius:float,InHeight:float,InCrowdMobveType:eCrowdMoveType)
+---@field TestPathIntersectionWithLocalBoundary:fun(InCenter:FVector,InProjectExtent:FVector,InQueryRadius:float,InMoveDirection:FVector)
+---@field TestOrderAttack:fun(InTargetPosition:FVector)
+---@field TestLocalPlanPath:fun(InTargetPosition:FVector,InDebugDrawDurationTime:float)
+---@field TestMoveAlongSurface:fun(InStart:FVector,InProjectExtent:FVector,InTestVec:FVector,InColor:FColor)
+---@field DebugDrawLocalBoundary:fun(InCenter:FVector,InProjectExtent:FVector,InQueryRadius:float,InColor:FColor)
+---@field DefaultEnemyActor AActor
+---@field SeparationParams FSteerSeparationParams
+---@field AlignmentParams FSteerAlignmentParams
+---@field FollowPathParams FSteerFollowPathParams
+---@field LocalPathMapBlockParams FLocalPathMapBlockParams
+---@field MapCellInitialParams FMapCellInitialParams
+---@field bOptimalAttackTargetLocation bool
+---@field UpdateBlockDetectionIntervel float
+---@field BlockDetectionDistance float
+---@field bUseLocalCrowdMove bool
+---@field CollisionHandleNum int32
+---@field MassiveEntityFindFloor float
+---@field AvoidSameGroupType int32
+---@field velBias float
+---@field weightDesVel float
+---@field weightCurVel float
+---@field weightSide float
+---@field weightToi float
+---@field horizTime float
+---@field adaptiveDivs float
+---@field adaptiveRings float
+---@field adaptiveDepth float
+---@field MaxDistSquaredForceUpdatePath float
+---@field MaxDistSquaredForceUpdatePathUnReachable float
+---@field IsPause bool
+---@field IsRunSingleFrame bool
+---@field bCalcVelocityByPos bool
+---@field SteerDebugerPanelClass UClass
+---@field SteerDebugerPanel UUserWidget
+---@field DefaultUpdatePlayerPawnTime float
+---@field bOnlyMoveOnDS bool
+---@field SectorQueryAngle int32
+---@field MaxAINumPerSector int32
+---@field UpdateSectorAINum float
+---@field QueryRadius float
+---@field FaceToEnemyDistance float
+---@field FrameNo int32
+---@field FilterClass UClass
+---@field IsEnableSteerDebugDraw bool
+---@field SteerDebugInfo FSteerDebugInfo
+---@field bNeighborAddStopDis bool
+---@field FindFloorCollisionChannel ECollisionChannel
+---@field FindFloorIgnoreCollisionChannels ULuaArrayHelper
+---@field EntityActors ULuaArrayHelper
+---@field EntityIdAlloc int32
+---@field FindFloorUpLength float
+---@field FindFloorDownLength float
+---@field FindPathExtent FVector

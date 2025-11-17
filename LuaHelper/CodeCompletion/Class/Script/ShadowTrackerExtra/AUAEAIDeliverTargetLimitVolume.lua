@@ -1,0 +1,2 @@
+---@class AUAEAIDeliverTargetLimitVolume:AVolume
+---@field DeliverLimitAreaType EDeliverTargetLimitAreaType

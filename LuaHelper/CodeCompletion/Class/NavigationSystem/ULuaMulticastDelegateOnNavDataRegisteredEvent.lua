@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNavDataRegisteredEvent
+---@field Add:fun(Callback:fun(NavData:ANavigationData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NavData:ANavigationData),DelegateWrapper:UObject)

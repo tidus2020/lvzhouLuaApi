@@ -1,0 +1,10 @@
+---@class UImportanceSamplingLibrary:UBlueprintFunctionLibrary
+---@field ImportanceSample fun(Texture:FImportanceTexture,Rand:FVector2D,Samples:int32,Intensity:float,SamplePosition:FVector2D,SampleColor:FLinearColor,SampleIntensity:float,SampleSize:float):FVector2D:FLinearColor:float:float
+---@field BreakImportanceTexture fun(ImportanceTexture:FImportanceTexture,Texture:UTexture2D,WeightingFunc:EImportanceWeight):UTexture2D:EImportanceWeight
+---@field MakeImportanceTexture fun(Texture:UTexture2D,WeightingFunc:EImportanceWeight):FImportanceTexture
+---@field NextSobolCell3D fun(Index:int32,NumCells:int32,PreviousValue:FVector):FVector
+---@field RandomSobolCell3D fun(Index:int32,NumCells:int32,Cell:FVector,Seed:FVector):FVector
+---@field NextSobolCell2D fun(Index:int32,NumCells:int32,PreviousValue:FVector2D):FVector2D
+---@field RandomSobolCell2D fun(Index:int32,NumCells:int32,Cell:FVector2D,Seed:FVector2D):FVector2D
+---@field NextSobolFloat fun(Index:int32,Dimension:int32,PreviousValue:float):float
+---@field RandomSobolFloat fun(Index:int32,Dimension:int32,Seed:float):float

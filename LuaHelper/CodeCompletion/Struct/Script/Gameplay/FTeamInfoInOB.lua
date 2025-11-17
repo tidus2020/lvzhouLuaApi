@@ -1,0 +1,7 @@
+---@class FTeamInfoInOB
+---@field TeamID int32
+---@field IsShowLogo bool
+---@field LogoPicUrl FString
+---@field KillNum int32
+---@field LiveMemberNum int32
+---@field LogoWorldPostion FVector

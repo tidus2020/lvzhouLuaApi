@@ -1,0 +1,5 @@
+---@class UNGCondition_ChangeSeatAccurately:USTNewbieGuideConditionBase
+---@field OuterName FString
+---@field WidgetName FString
+---@field bUseContains bool
+---@field specialVehicleType ULuaArrayHelper

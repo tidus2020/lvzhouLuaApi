@@ -1,0 +1,3 @@
+---@class FTriggerAction_TakeDamageConfig
+---@field Type EDamageType
+---@field Value float

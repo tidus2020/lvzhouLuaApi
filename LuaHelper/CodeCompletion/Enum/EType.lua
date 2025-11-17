@@ -1,0 +1,7 @@
+---@class EType
+---@field None int32
+---@field Data int32
+---@field Stream int32
+---@field Replace int32
+---@field DataSplitByTime int32
+---@field Max int32

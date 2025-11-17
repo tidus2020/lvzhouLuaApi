@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnTakeDamageModify_Override
+---@field Add:fun(Callback:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,ExFinalDamage:float,IsHeadShot:bool,DamageHitPosition:uint8,Params:FTakeDamageParams,ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,ExFinalDamage:float,IsHeadShot:bool,DamageHitPosition:uint8,Params:FTakeDamageParams,ReturnValue:float),DelegateWrapper:UObject)

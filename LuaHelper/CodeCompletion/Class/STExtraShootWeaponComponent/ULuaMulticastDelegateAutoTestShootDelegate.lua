@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAutoTestShootDelegate
+---@field Add:fun(Callback:fun(ShootStartPos:FVector,ShootRotation:FRotator),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ShootStartPos:FVector,ShootRotation:FRotator),DelegateWrapper:UObject)

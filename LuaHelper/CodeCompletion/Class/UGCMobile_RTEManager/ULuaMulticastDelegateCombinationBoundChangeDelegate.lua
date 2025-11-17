@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCombinationBoundChangeDelegate
+---@field Add:fun(Callback:fun(InActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InActor:AActor),DelegateWrapper:UObject)

@@ -1,0 +1,1 @@
+---@class FMoveBaseInfo_NetQuantize

@@ -1,0 +1,5 @@
+---@class FAnimGameplayTagData
+---@field OwnerAnimListCompType EGameplayTagAnimListCompType
+---@field AnimGameplayTag FGameplayTag
+---@field PoseType ECharacterPoseType
+---@field AnimAsset UAnimationAsset

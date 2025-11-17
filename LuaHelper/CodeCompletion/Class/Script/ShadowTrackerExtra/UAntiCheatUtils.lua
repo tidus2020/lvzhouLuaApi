@@ -1,0 +1,3 @@
+---@class UAntiCheatUtils:UBlueprintFunctionLibrary
+---@field VerifyShootTimeTraceSphere fun(InShooter:ASTExtraBaseCharacter,InTraceEnd:FVector,InTraceStatrt:FVector,InRadius:float):bool
+---@field GetSafeName fun(InObj:UObject):FString

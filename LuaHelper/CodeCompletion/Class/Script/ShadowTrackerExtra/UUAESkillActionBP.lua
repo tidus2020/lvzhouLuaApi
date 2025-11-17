@@ -1,0 +1,8 @@
+---@class UUAESkillActionBP:UUAESkillAction
+---@field Reset_Internal:fun()
+---@field UpdateAction_Internal:fun(DeltaSeconds:float)
+---@field UndoAction_Internal:fun()
+---@field RealDoAction_Internal:fun():bool
+---@field PreCloseSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)
+---@field PostActiveSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)
+---@field PostInitSkill:fun(SkillManagerComponent:UUTSkillManagerComponent,CurOwnerSkill:AUTSkill)

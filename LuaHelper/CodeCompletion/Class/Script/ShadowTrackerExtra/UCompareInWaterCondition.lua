@@ -1,0 +1,5 @@
+---@class UCompareInWaterCondition:UCompareBaseCondition
+---@field UnderWaterHeight float
+---@field CurrentPawnLocation FVector
+---@field WaterWeakPtr AWaterSwimActor
+---@field ParamList ULuaArrayHelper

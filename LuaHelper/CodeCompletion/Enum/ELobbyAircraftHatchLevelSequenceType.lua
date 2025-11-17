@@ -1,0 +1,7 @@
+---@class ELobbyAircraftHatchLevelSequenceType
+---@field LobbyAircraftHatchLevelSeq_Default int32
+---@field LobbyAircraftHatchLevelSeq_One int32
+---@field LobbyAircraftHatchLevelSeq_Two int32
+---@field LobbyAircraftHatchLevelSeq_Three int32
+---@field LobbyAircraftHatchLevelSeq_Four int32
+---@field LobbyAircraftHatchLevelSeq_Max int32

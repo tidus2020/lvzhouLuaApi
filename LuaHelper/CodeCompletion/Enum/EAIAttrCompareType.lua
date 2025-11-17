@@ -1,0 +1,4 @@
+---@class EAIAttrCompareType
+---@field None int32
+---@field Great int32
+---@field Less int32

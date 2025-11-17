@@ -1,0 +1,8 @@
+---@class UReturnItemWidget:UUserWidget
+---@field SetSelectedOption:fun(Option:FString)
+---@field CheckBox_IsArray UCheckBox
+---@field HorizontalBox_IsArray UHorizontalBox
+---@field HorizontalBox_Type UHorizontalBox
+---@field Button_Type UButton
+---@field TextBlock_Type UTextBlock
+---@field Main UMainWidget

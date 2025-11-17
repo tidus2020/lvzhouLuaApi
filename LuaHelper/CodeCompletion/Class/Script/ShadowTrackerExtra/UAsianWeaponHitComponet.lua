@@ -1,0 +1,2 @@
+---@class UAsianWeaponHitComponet:UWeaponHitComponet
+---@field OnWeaponHit:fun(_FinalImpactResult:FHitResult,OwningShootWeapon:ASTExtraShootWeapon)

@@ -1,0 +1,2 @@
+---@class FAIDataProviderTypedValue
+---@field PropertyType UClass

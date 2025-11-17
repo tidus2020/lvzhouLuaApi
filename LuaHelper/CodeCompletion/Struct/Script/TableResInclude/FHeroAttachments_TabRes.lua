@@ -1,0 +1,11 @@
+---@class FHeroAttachments_TabRes
+---@field KeyID int32
+---@field CoreRou1ID int32
+---@field CoreRou2ID int32
+---@field CoreRou3ID int32
+---@field CoreSqu1ID int32
+---@field CoreSqu2ID int32
+---@field CoreSqu3ID int32
+---@field CoreTri1ID int32
+---@field CoreTri2ID int32
+---@field CoreTri3ID int32

@@ -1,0 +1,4 @@
+---@class USoundNodeWavePlayer:USoundNodeAssetReferencer
+---@field SoundWaveAssetPtr USoundWave
+---@field SoundWave USoundWave
+---@field bLooping uint8

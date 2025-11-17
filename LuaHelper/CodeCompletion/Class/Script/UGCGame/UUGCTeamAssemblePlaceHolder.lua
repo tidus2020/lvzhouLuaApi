@@ -1,0 +1,6 @@
+---@class UUGCTeamAssemblePlaceHolder:USceneComponent
+---@field GetViewportSpacePosition:fun(Camera:UCameraComponent,bDPIScaled:bool):FVector2D
+---@field SpawnActor:fun():AActor
+---@field PlayerInfoWidgetOffset FVector2D
+---@field PreviewMesh UStaticMesh
+---@field PreviewMeshComponent UStaticMeshComponent

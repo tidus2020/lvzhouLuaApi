@@ -1,0 +1,2 @@
+---@class UBehaviorTreeGraphNode_Root:UBehaviorTreeGraphNode
+---@field BlackboardAsset UBlackboardData

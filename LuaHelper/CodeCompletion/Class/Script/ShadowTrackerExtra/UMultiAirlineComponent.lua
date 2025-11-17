@@ -1,0 +1,12 @@
+---@class UMultiAirlineComponent:UPlaneComponent
+---@field GetAirlinesNum:fun():int32
+---@field ForceUseMultiAirlines:fun()
+---@field MultiAirlinesStage:fun():bool
+---@field GetCurPlaneData:fun(PC:AController):FPlaneData
+---@field Airlines ULuaArrayHelper
+---@field AirlinePlayersMap ULuaMapHelper
+---@field StartCurFlightTimes ULuaMapHelper
+---@field bNotifyPreCalculateAirlines bool
+---@field TerminalClass UClass
+---@field AirlinesNum int32
+---@field TerminalMap ULuaMapHelper

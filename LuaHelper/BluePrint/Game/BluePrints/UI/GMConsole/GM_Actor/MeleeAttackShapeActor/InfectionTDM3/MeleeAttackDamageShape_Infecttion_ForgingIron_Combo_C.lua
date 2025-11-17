@@ -1,0 +1,10 @@
+---@class MeleeAttackDamageShape_Infecttion_ForgingIron_Combo_C:AMeleeAttackDamageShapeDebugActor
+---@field UserConstructionScript:fun()
+---@field MeleeAttackDamageSphere5 UMeleeAttackDamageSphere
+---@field MeleeAttackDamageSphere4 UMeleeAttackDamageSphere
+---@field MeleeAttackDamageSphere3 UMeleeAttackDamageSphere
+---@field MeleeAttackDamageSphere2 UMeleeAttackDamageSphere
+---@field WeaponDebugMesh UStaticMeshComponent
+---@field MeleeAttackDamageSphere1 UMeleeAttackDamageSphere
+---@field MeleeAttackDamageSphere UMeleeAttackDamageSphere
+---@field DefaultSceneRoot USceneComponent

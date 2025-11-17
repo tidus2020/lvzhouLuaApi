@@ -1,0 +1,3 @@
+---@class EAnimKeepBoneRetargetFeatureConfigType
+---@field E_AKBRFCT_ItemSubType int32
+---@field E_AKBRFCT_ItemID int32

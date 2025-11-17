@@ -1,0 +1,8 @@
+---@class EScanPropOperationType
+---@field NONE int32
+---@field PROP_GET_VALUE int32
+---@field PROP_EQU_VALUE int32
+---@field PROP_NEQ_VALUE int32
+---@field PROP_GET_VALUE_R int32
+---@field PROP_EQU_VALUE_R int32
+---@field PROP_NEQ_VALUE_R int32

@@ -1,0 +1,9 @@
+---@class Finfect_level_config_table_TabRes
+---@field id int32
+---@field ClassPath FString
+---@field enum_id int32
+---@field value int32
+---@field hp_f float
+---@field melee_damage_f float
+---@field speed_f float
+---@field weapon_damage_f float

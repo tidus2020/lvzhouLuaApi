@@ -1,0 +1,3 @@
+---@class FQuickChatIDAndAudio
+---@field chatTextID int32
+---@field AudioID int32

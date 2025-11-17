@@ -1,0 +1,38 @@
+---@class APositioningActor:AActor
+---@field OnHighLight:fun(bHighlight:bool,BaseColor:FLinearColor)
+---@field GetActorMesh:fun():UStaticMeshComponent
+---@field GetCameraTransform:fun():FTransform
+---@field GetSpringArmLength:fun():float
+---@field SetSpringArmLength:fun(Length:float)
+---@field SetPrecisePlacementMode:fun(IsEnter:bool,SnapType:EHomeConstructSnapType)
+---@field GetConstructionHeight:fun():float
+---@field HasEave:fun():bool
+---@field IsMirror:fun():bool
+---@field SetStructureCaseSize:fun(Size:FVector,BasePointLocation:FVector)
+---@field CheckExtendDecoOverlaping:fun(BlockingChannels:ULuaArrayHelper,IgnoredActors:ULuaArrayHelper,Overlaps:ULuaArrayHelper):ULuaArrayHelper
+---@field CheckExtendStructureOverlaping:fun(BlockingChannels:ULuaArrayHelper,IgnoredActors:ULuaArrayHelper,Overlaps:ULuaArrayHelper):ULuaArrayHelper
+---@field CheckExtendOverlaping:fun(BlockingChannels:ULuaArrayHelper,IgnoredActors:ULuaArrayHelper,Overlaps:ULuaArrayHelper):ULuaArrayHelper
+---@field RefreshMainMesh:fun()
+---@field GetTargetMesh:fun():UStaticMeshComponent
+---@field ApplyWallpapers:fun()
+---@field SetWallpapers:fun(InWallpapers:ULuaArrayHelper)
+---@field ToggleEaves:fun(bEave:bool)
+---@field ToggleMirrorExtraMesh:fun(bMirror:bool)
+---@field ToggleMirror:fun(bMirror:bool)
+---@field OnStateChanged:fun(bIsValid:bool)
+---@field CheckConvexOverlaping:fun(BlockingChannels:ULuaArrayHelper,IgnoredActors:ULuaArrayHelper,bMirror:bool,bHasEave:bool):ULuaArrayHelper
+---@field OverlapBox UBoxComponent
+---@field OverlapMesh UStaticMeshComponent
+---@field OverlapMeshMirrored UStaticMeshComponent
+---@field OverlapMeshEaves UStaticMeshComponent
+---@field OverlapMeshMirroredEaves UStaticMeshComponent
+---@field SocketCompatibilityComp USocketCompatibilityComponent
+---@field bUseConvoxCheck bool
+---@field ExtraMeshTag FName
+---@field ExtraMirrorMeshTag FName
+---@field CurrentState bool
+---@field bIsMirror bool
+---@field bHasEave bool
+---@field Wallpapers ULuaArrayHelper
+---@field BuildingID int32
+---@field SceneRoot USceneComponent

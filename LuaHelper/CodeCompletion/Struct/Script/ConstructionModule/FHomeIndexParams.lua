@@ -1,0 +1,3 @@
+---@class FHomeIndexParams
+---@field InstanceID int64
+---@field HomeType EHomeInstanceType

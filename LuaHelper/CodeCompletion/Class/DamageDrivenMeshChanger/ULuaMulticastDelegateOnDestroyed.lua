@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDestroyed
+---@field Add:fun(Callback:fun(LogicAreaLoc:FVector,bDefaultWalkable:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LogicAreaLoc:FVector,bDefaultWalkable:bool),DelegateWrapper:UObject)

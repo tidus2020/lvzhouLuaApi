@@ -1,0 +1,52 @@
+---@class UWeaponLobbyManagerComponent:UActorComponent
+---@field TryResetGripAnimation:fun(bEquiped:bool)
+---@field TrySetOtherHandWeaponMesh:fun(InExtraWeapon:ASTExtraWeapon)
+---@field TryReSetWeaponWithMap:fun(WeaponAvatarComponent:UWeaponAvatarComponent,DataMap:ULuaMapHelper,bReset:bool,Gender:int32)
+---@field TryReSetWeaponWithArray:fun(WeaponAvatarComponent:UWeaponAvatarComponent,DataArray:ULuaArrayHelper,bReset:bool,Gender:int32)
+---@field TryReSetCharacterWithMap:fun(CharacterAvatarComponent:UCharacterAvatarComponent,DataMap:ULuaMapHelper,bReset:bool,Gender:int32)
+---@field TryReSetCharacterWithArray:fun(CharacterAvatarComponent:UCharacterAvatarComponent,DataArray:ULuaArrayHelper,bReset:bool,Gender:int32)
+---@field ForceSetLobbyPawnROLE_SimulatedProxy:fun(InLobbyPawn:ASTExtraLobbyCharacter)
+---@field TryGetAsyncLoadMeshReqID:fun():int32
+---@field TryAddAsyncLoadMeshReqID:fun()
+---@field TryInitSuitSkinAsync:fun(InSuitIndex:int32,InCharacterAvatarComponent:UCharacterAvatarComponent,InWeaponAvatarComponentMain1:UWeaponAvatarComponent,InWeaponAvatarComponentMain2:UWeaponAvatarComponent,InWeaponAvatarComponentPistol:UWeaponAvatarComponent,InWeaponAvatarComponentKnife:UWeaponAvatarComponent,CharacterAvatarItems:ULuaArrayHelper,WeaponMain1AvatarItems:ULuaArrayHelper,WeaponMain1AbilityItems:ULuaArrayHelper,WeaponMain2AvatarItems:ULuaArrayHelper,WeaponMain2AbilityItems:ULuaArrayHelper,WeaponPistolAvatarItems:ULuaArrayHelper,WeaponPistolAbilityItems:ULuaArrayHelper,WeaponKnifeAvatarItems:ULuaArrayHelper,WeaponKnifeAbilityItems:ULuaArrayHelper,WeaponMain1ID:FItemDefineID,WeaponMain2ID:FItemDefineID,WeaponPistolID:FItemDefineID,WeaponKnifeID:FItemDefineID,WeaponMain1BPID:int32,WeaponMain2BPID:int32,WeaponPistolBPID:int32,WeaponKnifeBPID:int32)
+---@field TryFillBackpackSuitSkinData:fun(InSuitSkinData:FSuitSkinData,InWeaponUpgradeIdToSkinBaseIDMap:ULuaMapHelper)
+---@field CleanPendingLoadMeshRequestList:fun(InWeaponAvatarComponent:UWeaponAvatarComponent)
+---@field ForceResetWeaponAvatarComponentbIgnoreOldStreaming:fun(InWeaponAvatarComponent:UWeaponAvatarComponent,NewIgnoreOldStreaming:bool)
+---@field TrySetCharacterAvatarSyncDataForDisplay:fun(InCharacterAvatarComponent:UCharacterAvatarComponent,InDefineID:FItemDefineID,InGender:int32,InSyncOperation:ESyncOperation,InSyncAdditionDataArray:FSyncAdditionDataArray,Slot:int32):bool
+---@field TrySetWeaponAvatarSyncDataForDisplay:fun(InWeaponAvatarComponent:UWeaponAvatarComponent,InDefineID:FItemDefineID,InGender:int32,InSyncOperation:ESyncOperation,InSyncAdditionDataArray:FSyncAdditionDataArray,Slot:int32):bool
+---@field TryGetWeaponAbilityAvatar:fun(InWeaponAbility:int32):FItemDefineID
+---@field TryCheckWeaponAbilityLoaded:fun(InWeaponAbility:int32):int32
+---@field TryCheckWeaponSkinAttachmentsLoaded:fun(InSuitIndex:int32,WeaponSkinID:int32):int32
+---@field GetWeaponSkinBaseID:fun(InWeaponSkinID:int32):int32
+---@field TryGetKillNumScreenSlot:fun(InBackpackKillNumScreenHandle:UBattleItemHandleBase):int32
+---@field TryGetItemAssociation:fun(InItemAssociation:FItemAssociation):UItemHandleBase
+---@field TryGetWeaponSkinkillNumber:fun(WeaponSkin:int32):int32
+---@field TryUnEquipWeapon:fun(InWeapon:ASTExtraWeapon)
+---@field InitPlayerDefaultAvatarMap:fun()
+---@field InitWeaponSkinHistoryKillCounter:fun()
+---@field InitWeaponUpgradeIdToSkinBaseIDMap:fun()
+---@field InitWeaponAttachmentAvatarItems:fun()
+---@field TryAddWeaponAttachmentWithRespond:fun(InWeaponSkinBPID:int32,InSuitIndex:int32,InWeaponItemDefineID:FItemDefineID,InWeaponSlotID:int32,InWeaponAvatarComponent:UWeaponAvatarComponent,WeaponAvatarItems:ULuaArrayHelper,WeaponAbilityItems:ULuaArrayHelper,InAsyncReqID:int32):bool
+---@field GetWeaponAttachment:fun(WeaponSkinBPID:int32,WeaponAttachmentOriginID:int32,SuitIndex:int32):int32
+---@field DoWeapnAttachToBack:fun(Weapon:ASTExtraWeapon,LogicSocket:FName,NeedMeshUpdateFlag:bool)
+---@field CopyWeaponSlotToSocket:fun(SourceWeapon:ASTExtraWeapon,TargetWeapon:ASTExtraWeapon)
+---@field CopyWeaponSockets:fun(SourceWeapon:ASTExtraWeapon,TargetWeapon:ASTExtraWeapon)
+---@field GetBagLevel:fun():int32
+---@field TryReleaseLobbyWeapon:fun(InLobbyWeapon:ASTExtraWeapon,WeaponItemID:int64):bool
+---@field TryGetLobbyWeaponByItemID:fun(WeaponItemID:int64):ASTExtraWeapon
+---@field SetLobbyPawn:fun(InLobbyPawn:ASTExtraLobbyCharacter)
+---@field LoadLobbyWeaponDelegate ULuaMulticastDelegateLoadLobbyWeaponDelegate
+---@field LoadWeaponRequireAttachmentSkinDataDelegate ULuaMulticastDelegateLoadWeaponRequireAttachmentSkinDataDelegate
+---@field LoadCharacterAndWeaponsOnChangeSuitIndexDelegate ULuaMulticastDelegateLoadCharacterAndWeaponsOnChangeSuitIndexDelegate
+---@field WeaponUpgradeIdToSkinBaseIDMap ULuaMapHelper
+---@field WeaponSkinHistoryKillCounter ULuaMapHelper
+---@field HighLevelArmorSubItems ULuaSetHelper
+---@field HighLevelBackpackItems ULuaSetHelper
+---@field Weapons ULuaMapHelper
+---@field WeaponAttachmentItemList FWeaponAttachment
+---@field PlayerDefaultAvatarMap ULuaMapHelper
+---@field PlayerSuitSkinDefaultAvatarMap1 ULuaMapHelper
+---@field PlayerSuitSkinDefaultAvatarMap2 ULuaMapHelper
+---@field PlayerSuitSkinDefaultAvatarMap3 ULuaMapHelper
+---@field PlayerSuitSkinDefaultAvatarMap4 ULuaMapHelper
+---@field LobbyPawn ASTExtraLobbyCharacter

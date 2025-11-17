@@ -1,0 +1,3 @@
+---@class UBuildingWall:UBuildingPart
+---@field TypeOfThisWall ETypeOfWalls
+---@field bCreateWithOneWallMode bool

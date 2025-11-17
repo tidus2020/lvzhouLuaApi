@@ -1,0 +1,3 @@
+---@class FSlotEvaluationPose
+---@field AdditiveType EAdditiveAnimationType
+---@field Weight float

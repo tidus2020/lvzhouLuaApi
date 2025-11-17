@@ -1,0 +1,5 @@
+---@class UBackpackWeaponBulletTrackHandle:UBattleItemHandleBase
+---@field AvailableWeaponIDList ULuaArrayHelper
+---@field ParticleEffectConfig FWeaponVisualBulletClientModeConfigNew
+---@field ParticleEffectConfigMapByID ULuaMapHelper
+---@field BackpackComp UBackpackComponent

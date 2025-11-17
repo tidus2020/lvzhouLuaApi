@@ -1,0 +1,12 @@
+---@class UTextureRenderTarget2D:UTextureRenderTarget
+---@field SizeX int32
+---@field SizeY int32
+---@field ClearColor FLinearColor
+---@field AddressX TextureAddress
+---@field AddressY TextureAddress
+---@field bForceLinearGamma uint8
+---@field bHDR_DEPRECATED uint8
+---@field RenderTargetFormat ETextureRenderTargetFormat
+---@field bGPUSharedFlag uint8
+---@field bAutoGenerateMips uint8
+---@field OverrideFormat EPixelFormat

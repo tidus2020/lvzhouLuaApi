@@ -1,0 +1,9 @@
+---@class FShootWeaponDamageEvent
+---@field AvatarDamagePosition uint8
+---@field ShootID uint32
+---@field AmmoID int32
+---@field ClientHitActorLoc FVector
+---@field ShootMomentMuzzlePos FVector
+---@field WeaponHitPartCoff FWeaponHitPartCoff
+---@field AmmoBreakthrough float
+---@field DamageImpulse float

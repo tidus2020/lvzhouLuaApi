@@ -1,0 +1,2 @@
+---@class UUAEBPCollisionChannelCheckCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

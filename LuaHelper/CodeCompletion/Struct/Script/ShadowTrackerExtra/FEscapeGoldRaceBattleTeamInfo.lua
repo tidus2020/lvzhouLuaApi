@@ -1,0 +1,3 @@
+---@class FEscapeGoldRaceBattleTeamInfo
+---@field TeamID int32
+---@field PlayerInfoList ULuaArrayHelper

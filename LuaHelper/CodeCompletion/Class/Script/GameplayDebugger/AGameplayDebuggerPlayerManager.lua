@@ -1,0 +1,3 @@
+---@class AGameplayDebuggerPlayerManager:AActor
+---@field PlayerData ULuaArrayHelper
+---@field PendingRegistrations ULuaArrayHelper

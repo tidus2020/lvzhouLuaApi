@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnQueryFinishedEvent
+---@field Add:fun(Callback:fun(QueryInstance:UEnvQueryInstanceBlueprintWrapper,QueryStatus:EEnvQueryStatus),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(QueryInstance:UEnvQueryInstanceBlueprintWrapper,QueryStatus:EEnvQueryStatus),DelegateWrapper:UObject)

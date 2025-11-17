@@ -1,0 +1,4 @@
+---@class FTriangleSortSettings
+---@field TriangleSorting ETriangleSortOption
+---@field CustomLeftRightAxis ETriangleSortAxis
+---@field CustomLeftRightBoneName FName

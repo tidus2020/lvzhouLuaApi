@@ -1,0 +1,2 @@
+---@class UBigWorldTaskAction_Composite:UBigWorldTaskAction
+---@field InputNodeIndexList ULuaArrayHelper

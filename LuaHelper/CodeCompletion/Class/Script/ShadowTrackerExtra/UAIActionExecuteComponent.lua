@@ -1,0 +1,66 @@
+---@class UAIActionExecuteComponent:UActorComponent
+---@field SuperPeopleTriggerSkill:fun(SkillUid:int32,SkillType:int32,ActionType:int32,bReportBuilding:bool)
+---@field EndPlantBlastingBomb:fun()
+---@field StartPlantBlastingBomb:fun()
+---@field EndStepMute:fun()
+---@field StartStepMute:fun()
+---@field LogAndReport:fun(Msg:FString,bSuccess:bool,OpType:EInspectedOperation)
+---@field CancelEmote:fun(EmoteID:int32)
+---@field DoEmote:fun(EmoteID:int32,Type:int32,TargetPlayerKey:uint32,bOpenCost:bool)
+---@field FreeCamera:fun(InRotYaw:float,InRotPitch:float,InRotRoll:float,bOn:bool)
+---@field ParachuteFollowCancel:fun()
+---@field ParachuteTransfer:fun(Leader:uint32)
+---@field ParachuteInvite:fun(Follower:uint32)
+---@field ParachuteFollow:fun(Leader:uint32)
+---@field ParachuteStopMove:fun()
+---@field ParachuteStartMove:fun(Forward:float,Right:float)
+---@field OpenParachute:fun()
+---@field FlightMark:fun(X:float,Y:float,Z:float)
+---@field DropPlane:fun()
+---@field Mark:fun(MarkPlayerID:uint32,MarkItemID:uint32,MarkVehicleID:int32,X:float,Y:float,Z:float)
+---@field VehicleUseHorn:fun(bHornOn:bool)
+---@field VehicleChangeSeat:fun(SeatIndex:int32)
+---@field VehicleProbe:fun(bOn:bool)
+---@field VehicleMove:fun(VehicleID:int32,GasOn:float,Turn:float,Up:float,bBrake:bool,bBoosting:bool)
+---@field UseVehicle:fun(VehicleID:int32,bGetOn:bool,bDriver:bool)
+---@field MeleeAttack:fun(bOn:bool)
+---@field DoorSwitch:fun(bOpen:bool)
+---@field SetPeekState:fun(bLeft:bool,bButtonDown:bool)
+---@field CancelRescue:fun()
+---@field RescueOther:fun(PlayerKey:uint32)
+---@field ThrowProjectile:fun(ThrowType:int32,bAim:bool)
+---@field CancelThrow:fun()
+---@field HoldThrownItem:fun(ItemID:int32)
+---@field DropItem:fun(ItemID:int32,Count:int32)
+---@field UseItem:fun(ItemID:int32,WeaponSlot:int32)
+---@field PickupItem:fun(ItemID:int32,UID:int32)
+---@field ReloadWeapon:fun()
+---@field SetWeaponShootType:fun(ShootType:int32)
+---@field SwitchWeapon:fun(WeaponSlot:int32)
+---@field Aim:fun(bAim:bool)
+---@field StopFire:fun()
+---@field StartFire:fun()
+---@field JumpWall:fun()
+---@field Jump:fun()
+---@field SwitchPoseState:fun(InPoseState:int32)
+---@field SetFocus:fun(InYaw:float,InPitch:float,InRoll:float)
+---@field Sprint:fun(bSprint:bool)
+---@field StopMove:fun()
+---@field StartMove:fun(Forward:float,Right:float,Up:float,SwimUpRate:float,bSprint:bool,bQuietStep:bool)
+---@field SearchPickupItemRadius float
+---@field SearchPickupItemMaxBox int32
+---@field SearchPickupItemMaxItems int32
+---@field SearchDoorSwitchRadius int32
+---@field StandPitchRange FVector2D
+---@field CrouchPitchRange FVector2D
+---@field PronePitchRange FVector2D
+---@field FreeFallPitchRange FVector2D
+---@field bUpdatePitchAfterSwitchPose bool
+---@field SearchUseVehicleRadius int32
+---@field DriveVehicleStuckSampleInterval float
+---@field DriveVehicleStuckSampleCount int32
+---@field DriveVehicleStuckCheckDistance float
+---@field DriveVehicleHitTriggerInterval float
+---@field DriveVehicleFreqHitStatInterval float
+---@field DriveVehicleHitStatTimes int32
+---@field OwnerAIC AFakePlayerAIController

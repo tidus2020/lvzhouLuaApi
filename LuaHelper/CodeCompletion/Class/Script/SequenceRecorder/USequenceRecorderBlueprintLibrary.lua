@@ -1,0 +1,1 @@
+---@class USequenceRecorderBlueprintLibrary:UBlueprintFunctionLibrary

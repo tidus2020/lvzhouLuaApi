@@ -1,0 +1,5 @@
+---@class FRCRBuilding
+---@field Transform FTransform
+---@field BoundingExtent FVector
+---@field Center FVector
+---@field DebugName FName

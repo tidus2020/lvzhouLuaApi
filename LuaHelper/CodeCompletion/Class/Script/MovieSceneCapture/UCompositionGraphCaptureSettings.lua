@@ -1,0 +1,6 @@
+---@class UCompositionGraphCaptureSettings:UMovieSceneCaptureProtocolSettings
+---@field IncludeRenderPasses FCompositionGraphCapturePasses
+---@field bCaptureFramesInHDR bool
+---@field HDRCompressionQuality int32
+---@field CaptureGamut EHDRCaptureGamut
+---@field PostProcessingMaterial FSoftObjectPath

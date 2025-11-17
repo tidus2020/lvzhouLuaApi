@@ -1,0 +1,4 @@
+---@class UVideoCaptureSettings:UFrameGrabberProtocolSettings
+---@field bUseCompression bool
+---@field CompressionQuality float
+---@field VideoCodec FString

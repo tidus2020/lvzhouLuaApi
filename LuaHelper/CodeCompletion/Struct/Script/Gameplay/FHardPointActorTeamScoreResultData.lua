@@ -1,0 +1,3 @@
+---@class FHardPointActorTeamScoreResultData
+---@field TeamID int32
+---@field Score int32

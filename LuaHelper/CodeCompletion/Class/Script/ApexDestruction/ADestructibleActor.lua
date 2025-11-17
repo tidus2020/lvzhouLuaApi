@@ -1,0 +1,4 @@
+---@class ADestructibleActor:AActor
+---@field DestructibleComponent UDestructibleComponent
+---@field bAffectNavigation uint8
+---@field OnActorFracture ULuaMulticastDelegateOnActorFracture

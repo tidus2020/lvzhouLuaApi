@@ -1,0 +1,7 @@
+---@class ETaskSubType
+---@field ETST_Specific_area_kill_task int32
+---@field ETST_Dancing_around_box_task int32
+---@field ETST_Dancing_in_area_task int32
+---@field ETST_Dancing_in_position_task int32
+---@field ETST_TeamTogether_in_area_task int32
+---@field ETST_TeamDancing_in_area_task int32

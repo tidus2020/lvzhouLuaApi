@@ -1,0 +1,3 @@
+---@class FCultureStatistics
+---@field CultureName FString
+---@field WordCount uint32

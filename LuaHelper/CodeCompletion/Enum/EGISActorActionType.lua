@@ -1,0 +1,5 @@
+---@class EGISActorActionType
+---@field EGISAAT_TRIGGER int32
+---@field EGISAT_VALID int32
+---@field EGISAT_INVALID int32
+---@field EGISAAT_NONE int32

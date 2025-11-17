@@ -1,0 +1,3 @@
+---@class FPaperFlipbookKeyFrame
+---@field Sprite UPaperSprite
+---@field FrameRun int32

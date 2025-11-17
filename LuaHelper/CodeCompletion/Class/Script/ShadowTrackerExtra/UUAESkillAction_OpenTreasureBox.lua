@@ -1,0 +1,3 @@
+---@class UUAESkillAction_OpenTreasureBox:UUAESkillAction_Activities
+---@field ActivityID int32
+---@field bCalculate bool

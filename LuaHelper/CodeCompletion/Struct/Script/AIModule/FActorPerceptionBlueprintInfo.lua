@@ -1,0 +1,4 @@
+---@class FActorPerceptionBlueprintInfo
+---@field Target AActor
+---@field LastSensedStimuli ULuaArrayHelper
+---@field bIsHostile uint8

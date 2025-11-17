@@ -1,0 +1,10 @@
+---@class FParticleEvent_GenerateInfo
+---@field Type EParticleEventType
+---@field Frequency int32
+---@field ParticleFrequency int32
+---@field FirstTimeOnly uint8
+---@field LastTimeOnly uint8
+---@field UseReflectedImpactVector uint8
+---@field bUseOrbitOffset uint8
+---@field CustomName FName
+---@field ParticleModuleEventsToSendToGame ULuaArrayHelper

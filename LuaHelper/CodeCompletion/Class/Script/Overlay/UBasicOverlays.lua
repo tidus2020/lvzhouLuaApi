@@ -1,0 +1,3 @@
+---@class UBasicOverlays:UOverlays
+---@field Overlays ULuaArrayHelper
+---@field AssetImportData UAssetImportData

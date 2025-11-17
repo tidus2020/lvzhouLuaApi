@@ -1,0 +1,3 @@
+---@class UInterpTrackVectorMaterialParam:UInterpTrackVectorBase
+---@field TargetMaterials ULuaArrayHelper
+---@field ParamName FName

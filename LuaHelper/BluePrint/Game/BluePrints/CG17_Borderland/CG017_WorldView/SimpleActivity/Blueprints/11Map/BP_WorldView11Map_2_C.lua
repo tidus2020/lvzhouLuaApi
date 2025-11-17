@@ -1,0 +1,1 @@
+---@class BP_WorldView11Map_2_C:BP_SimpleActivityBase_C

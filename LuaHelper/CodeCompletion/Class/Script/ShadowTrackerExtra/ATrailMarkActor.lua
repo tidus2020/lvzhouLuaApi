@@ -1,0 +1,24 @@
+---@class ATrailMarkActor:AActor
+---@field IsUpdating:fun():bool
+---@field StopUpdate:fun()
+---@field UpdateInput:fun(NewInput:ULuaArrayHelper)
+---@field MaxQuadNum int32
+---@field MaxQuadLength float
+---@field QuadDirectionAcceptAngle float
+---@field TrailMarkMaterial UMaterialInterface
+---@field DefaultTrailWidth float
+---@field bUseTrailLength bool
+---@field DefaultTrailLength float
+---@field TextureLength float
+---@field USegmentNum int32
+---@field CoordU int32
+---@field SlippingCoordU int32
+---@field BrokenCoordU int32
+---@field bUseAdditionalType bool
+---@field AdditionalTrailWidth float
+---@field AdditionalTextureLength float
+---@field AdditionalCoordU int32
+---@field AdditionalSlippingCoordU int32
+---@field AdditionalBrokenCoordU int32
+---@field bDeferUpdateTrailMark bool
+---@field TrailMesh URuntimeMeshComponent

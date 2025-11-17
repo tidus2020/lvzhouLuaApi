@@ -1,0 +1,7 @@
+---@class FUGCObjectTemplateList
+---@field TemplateType EUGCObjectTemplateType
+---@field TypeName FName
+---@field AssetRootPath FString
+---@field SortPriority int32
+---@field TypeIcon UTexture2D
+---@field TemplateInfos ULuaArrayHelper

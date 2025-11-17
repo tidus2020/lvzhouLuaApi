@@ -1,0 +1,4 @@
+---@class EFocusTurnTargetResult
+---@field Succeeded int32
+---@field Failed int32
+---@field DontMove int32

@@ -1,0 +1,2 @@
+---@class FSignalWaitingData
+---@field Controller APlayerController

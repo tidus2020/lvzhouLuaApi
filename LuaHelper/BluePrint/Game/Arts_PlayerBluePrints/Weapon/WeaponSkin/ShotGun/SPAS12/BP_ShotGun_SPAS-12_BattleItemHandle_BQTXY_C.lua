@@ -1,0 +1,1 @@
+---@class BP_ShotGun_SPAS-12_BattleItemHandle_BQTXY_C:BP_ShotGun_SPAS-12_BattleItemHandle_C

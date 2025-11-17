@@ -1,0 +1,7 @@
+---@class FCombatDroneRewardParam
+---@field PointType ECombatDroneRewardPointType
+---@field ExcellentOperationType EExcellentOperationResultType
+---@field RescueDistance float
+---@field RescueCircleNum int32
+---@field bRecallUseGun bool
+---@field RecallTeammateNum int32

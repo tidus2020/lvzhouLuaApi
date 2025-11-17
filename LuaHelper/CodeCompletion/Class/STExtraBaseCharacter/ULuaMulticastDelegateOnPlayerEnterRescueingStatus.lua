@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerEnterRescueingStatus
+---@field Add:fun(Callback:fun(IsTurnIntoRescueing:bool,IsRescuingSelf:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsTurnIntoRescueing:bool,IsRescuingSelf:bool),DelegateWrapper:UObject)

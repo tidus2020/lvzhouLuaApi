@@ -1,0 +1,3 @@
+---@class USTStrategySpecies_Candidate:USTStrategySpecies
+---@field Supply:fun(ReferencedCount:int32,SpotSpecies:ULuaArrayHelper):ULuaArrayHelper
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)

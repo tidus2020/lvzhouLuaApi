@@ -1,0 +1,4 @@
+---@class UAIOrder_IdleShow:UAIOrder
+---@field IdleIndex int32
+---@field IdleTime float
+---@field MaxTime float

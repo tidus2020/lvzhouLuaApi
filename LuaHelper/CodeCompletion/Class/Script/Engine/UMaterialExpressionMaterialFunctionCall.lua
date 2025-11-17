@@ -1,0 +1,5 @@
+---@class UMaterialExpressionMaterialFunctionCall:UMaterialExpression
+---@field SetMaterialFunction:fun(NewMaterialFunction:UMaterialFunction):bool
+---@field MaterialFunction UMaterialFunction
+---@field FunctionInputs ULuaArrayHelper
+---@field FunctionOutputs ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class UAnimGraphNode_BlendListByEnum:UAnimGraphNode_BlendListBase
+---@field Node FAnimNode_BlendListByEnum
+---@field BoundEnum UEnum
+---@field VisibleEnumEntries ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FLevelInstanceInfo
+---@field LevelName FString
+---@field UniqueName FString
+---@field Trans FTransform

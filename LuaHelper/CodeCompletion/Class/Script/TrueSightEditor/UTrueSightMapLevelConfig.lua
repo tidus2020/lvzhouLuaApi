@@ -1,0 +1,4 @@
+---@class UTrueSightMapLevelConfig:UObject
+---@field GameModeName FString
+---@field DefaultAddLevels ULuaArrayHelper
+---@field LevelConfigs ULuaArrayHelper

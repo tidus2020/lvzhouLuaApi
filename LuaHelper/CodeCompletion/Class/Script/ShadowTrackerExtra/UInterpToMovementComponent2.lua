@@ -1,0 +1,11 @@
+---@class UInterpToMovementComponent2:UInterpToMovementComponent
+---@field IsStopped:fun():bool
+---@field IsWaiting:fun():bool
+---@field GetCurrentTime:fun():float
+---@field Restart:fun(InitialDirection:float,InTime:float,bInWaiting:bool,bInStopped:bool)
+---@field OnMoveDeltaComputedDelegate__DelegateSignature:fun(Sender:UInterpToMovementComponent2,Time:float,Delta:FVector)
+---@field OnInterp2ToStopDelegate__DelegateSignature:fun(Sender:UInterpToMovementComponent2,ImpactResult:FHitResult,Time:float)
+---@field OnInterp2ToStopDelegate ULuaMulticastDelegateOnInterp2ToStopDelegate
+---@field OnMoveDeltaComputedDelegate ULuaMulticastDelegateOnMoveDeltaComputedDelegate
+---@field bReverseOnImpact uint8
+---@field ReplicatedData FInterpToMovementComponent2ReplicatedData

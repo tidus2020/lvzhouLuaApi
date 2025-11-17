@@ -1,0 +1,3 @@
+---@class FRTEActorCacheInfo
+---@field ItemID int32
+---@field Actor AActor

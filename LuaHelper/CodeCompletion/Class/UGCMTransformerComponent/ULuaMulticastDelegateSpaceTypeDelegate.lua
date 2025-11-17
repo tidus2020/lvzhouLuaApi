@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSpaceTypeDelegate
+---@field Add:fun(Callback:fun(Type:ESpaceType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Type:ESpaceType),DelegateWrapper:UObject)

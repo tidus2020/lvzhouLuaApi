@@ -1,0 +1,6 @@
+---@class EShootWeaponState
+---@field SWS_Idle int32
+---@field SWS_NoneIdle int32
+---@field SWS_Shooting int32
+---@field SWS_Reloading int32
+---@field SWS_ReloadDone int32

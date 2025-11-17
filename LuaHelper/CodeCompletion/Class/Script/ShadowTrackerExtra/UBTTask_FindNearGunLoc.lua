@@ -1,0 +1,4 @@
+---@class UBTTask_FindNearGunLoc:UBTTaskNode
+---@field SearchRange float
+---@field SrcBlackboardKey FBlackboardKeySelector
+---@field OutputBlackboardKey FBlackboardKeySelector

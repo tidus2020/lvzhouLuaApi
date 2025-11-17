@@ -1,0 +1,5 @@
+---@class UGameplayTask_AddCustomCameraData:UUAEGameplayTask
+---@field RemoveCustomCameraData:fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,Speed:float)
+---@field AddCustomCameraData fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,CameraData:FCameraOffsetData,CameraDataName:FName,Speed:float,IsGlobal:bool):UGameplayTask_AddCustomCameraData
+---@field AppliedCameraDataName FName
+---@field CacheCharacter ASTExtraBaseCharacter

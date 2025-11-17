@@ -1,0 +1,26 @@
+---@class ASTExtraSimpleCharacterBase:ASTExtraCharacter
+---@field SetNetRelevantType:fun(InType:ENetRelevantType)
+---@field CurrentStatesAdd:fun(state:int32)
+---@field CurrentStatesRemove:fun(state:int32)
+---@field MaxRememberEnemyTimeInSeconds float
+---@field MinTimeLockTarget float
+---@field MinTimeWhenCannotSeeTarget float
+---@field SensedRadius float
+---@field MinTimeLockHeardEnemy float
+---@field HeardRadius float
+---@field DelayHideDuration float
+---@field IsHurting bool
+---@field IsTurning bool
+---@field HurtDir FVector
+---@field HurtDistance float
+---@field HurtResetDefaultTime float
+---@field StateMutuals ULuaArrayHelper
+---@field StateEnterEvent ULuaMulticastDelegateStateEnterEvent
+---@field StateLeaveEvent ULuaMulticastDelegateStateLeaveEvent
+---@field SimpleDamageRepData FSimpleDamageRepData
+---@field randomIndexes ULuaArrayHelper
+---@field AnimListComponent USimpleAnimListBaseComponent
+---@field AnimInstance USTExtraSimpleAnimInstanceBase
+---@field NetRelevantType ENetRelevantType
+---@field DisappearOnDeathLifeSpan float
+---@field OnTakeDamageModify_Override ULuaDelegateOnTakeDamageModify_Override

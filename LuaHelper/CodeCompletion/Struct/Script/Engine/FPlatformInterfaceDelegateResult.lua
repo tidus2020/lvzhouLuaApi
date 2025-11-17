@@ -1,0 +1,3 @@
+---@class FPlatformInterfaceDelegateResult
+---@field bSuccessful bool
+---@field Data FPlatformInterfaceData

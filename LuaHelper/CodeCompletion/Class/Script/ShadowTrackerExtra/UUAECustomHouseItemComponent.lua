@@ -1,0 +1,5 @@
+---@class UUAECustomHouseItemComponent:USceneComponent
+---@field GetSaveData:fun():ULuaArrayHelper
+---@field GameModeClass FString
+---@field ID int32
+---@field SaveDatas ULuaArrayHelper

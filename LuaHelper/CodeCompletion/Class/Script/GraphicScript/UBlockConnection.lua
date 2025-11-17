@@ -1,0 +1,16 @@
+---@class UBlockConnection:UObject
+---@field TargetBlock:fun():UBlock
+---@field OnFailedConnect:fun(OtherConnection:UBlockConnection)
+---@field IsSuperior:fun():bool
+---@field Reconnect:fun(Block:UBlock,InputName:FString):bool
+---@field Connect:fun(OtherConnection:UBlockConnection)
+---@field DisConnect:fun()
+---@field IsConnected:fun():bool
+---@field GetChecks:fun():ULuaArrayHelper
+---@field SetCheck:fun(Checks:ULuaArrayHelper)
+---@field GetSourceBlock:fun():UBlock
+---@field TargetConnection UBlockConnection
+---@field disposed bool
+---@field Location FVector2D
+---@field ConnType EConnectionType
+---@field Check ULuaArrayHelper

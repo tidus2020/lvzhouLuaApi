@@ -1,0 +1,8 @@
+---@class FPickupSetting
+---@field AutoPickupPistol bool
+---@field AutoPickupLevel3Backpack bool
+---@field AutoPickMirror bool
+---@field AutoPickupSideMirror bool
+---@field AutoEquipAim bool
+---@field AutoEquipAimForAKM bool
+---@field AutoPickrelivecard bool

@@ -1,0 +1,2 @@
+---@class FFloatSetter
+---@field Value float

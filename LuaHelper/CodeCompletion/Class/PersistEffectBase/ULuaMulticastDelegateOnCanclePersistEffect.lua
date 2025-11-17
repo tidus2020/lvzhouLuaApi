@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCanclePersistEffect
+---@field Add:fun(Callback:fun(Buff:UPersistEffectBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Buff:UPersistEffectBase),DelegateWrapper:UObject)

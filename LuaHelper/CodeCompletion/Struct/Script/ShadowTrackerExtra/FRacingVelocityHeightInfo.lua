@@ -1,0 +1,4 @@
+---@class FRacingVelocityHeightInfo
+---@field HorizonSpeed float
+---@field VerticalSpeed float
+---@field OffsetHeight float

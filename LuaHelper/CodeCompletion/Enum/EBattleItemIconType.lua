@@ -1,0 +1,4 @@
+---@class EBattleItemIconType
+---@field SmallIcon int32
+---@field BigIcon int32
+---@field WhiteIcon int32

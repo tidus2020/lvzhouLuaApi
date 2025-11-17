@@ -1,0 +1,3 @@
+---@class FGMCommandGroup
+---@field GroupName FString
+---@field GMCommands ULuaArrayHelper

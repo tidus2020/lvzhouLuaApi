@@ -1,0 +1,2 @@
+---@class UEditableGameplayTagQueryExpression_AllTagsMatch:UEditableGameplayTagQueryExpression
+---@field Tags FGameplayTagContainer

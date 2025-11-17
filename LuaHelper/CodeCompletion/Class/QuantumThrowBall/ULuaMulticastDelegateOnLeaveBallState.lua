@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLeaveBallState
+---@field Add:fun(Callback:fun(BallActor:AQuantumThrowBall,BallState:EQuatumBallState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BallActor:AQuantumThrowBall,BallState:EQuatumBallState),DelegateWrapper:UObject)

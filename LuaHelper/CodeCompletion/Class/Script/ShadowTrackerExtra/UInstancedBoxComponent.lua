@@ -1,0 +1,4 @@
+---@class UInstancedBoxComponent:UBoxComponent
+---@field GetInstanceCount:fun():int32
+---@field UpdateInstanceTransform:fun(InstanceIndex:int32,NewInstanceTransform:FTransform,bWorldSpace:bool,bMarkRenderStateDirty:bool,bTeleport:bool):bool
+---@field PerInstanceBoxData ULuaArrayHelper

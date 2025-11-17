@@ -1,0 +1,2 @@
+---@class UPawnAction_Wait:UPawnAction
+---@field TimeToWait float

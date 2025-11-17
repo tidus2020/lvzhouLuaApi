@@ -1,0 +1,2 @@
+---@class FInstanceRecoverData
+---@field InstanceRenderDataMap ULuaMapHelper

@@ -1,0 +1,7 @@
+---@class UAiGmParamContainer:UUserWidget
+---@field ParamWidgets ULuaArrayHelper
+---@field Container UHorizontalBox
+---@field ParamClsMap ULuaMapHelper
+---@field FunctionMetaDataMap ULuaMapHelper
+---@field EnumMetaDataMap ULuaMapHelper
+---@field Function UFunction

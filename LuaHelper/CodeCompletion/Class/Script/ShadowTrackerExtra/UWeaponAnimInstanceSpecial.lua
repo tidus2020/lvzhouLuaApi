@@ -1,0 +1,3 @@
+---@class UWeaponAnimInstanceSpecial:UWeaponAnimInstanceBase
+---@field C_State_Prone bool
+---@field C_State_Crouch bool

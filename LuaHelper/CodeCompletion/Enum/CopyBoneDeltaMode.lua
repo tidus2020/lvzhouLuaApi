@@ -1,0 +1,3 @@
+---@class CopyBoneDeltaMode
+---@field Accumulate int32
+---@field Copy int32

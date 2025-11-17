@@ -1,0 +1,2 @@
+---@class ULevelScriptBlueprint:UBlueprint
+---@field FriendlyName FString

@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegateWithRetValOneParam
+---@field Add:fun(Callback:fun(InString:FString,ReturnValue:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InString:FString,ReturnValue:FString),DelegateWrapper:UObject)

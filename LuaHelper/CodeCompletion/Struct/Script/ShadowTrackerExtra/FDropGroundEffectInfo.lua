@@ -1,0 +1,8 @@
+---@class FDropGroundEffectInfo
+---@field GroundEffectLifeSpan float
+---@field EffectTransform FTransform
+---@field GroundEffect UParticleSystem
+---@field EffectPath FString
+---@field bShowGroundEffect bool
+---@field bUsePickUpSelfEffect bool
+---@field bEffectActive bool

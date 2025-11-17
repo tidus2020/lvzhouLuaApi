@@ -1,0 +1,2 @@
+---@class FTaskActionDetail
+---@field TaskActions ULuaSetHelper

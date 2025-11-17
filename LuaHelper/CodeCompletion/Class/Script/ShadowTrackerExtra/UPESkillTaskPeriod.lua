@@ -1,0 +1,3 @@
+---@class UPESkillTaskPeriod:UPESkillTaskBase
+---@field OnTrigger_BP:fun(Delta:float)
+---@field Interval float

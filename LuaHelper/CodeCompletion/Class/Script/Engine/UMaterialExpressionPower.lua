@@ -1,0 +1,4 @@
+---@class UMaterialExpressionPower:UMaterialExpression
+---@field Base FExpressionInput
+---@field Exponent FExpressionInput
+---@field ConstExponent float

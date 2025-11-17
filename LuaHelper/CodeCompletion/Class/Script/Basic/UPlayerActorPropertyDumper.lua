@@ -1,0 +1,2 @@
+---@class UPlayerActorPropertyDumper:UBlueprintFunctionLibrary
+---@field PropertyBlackList ULuaArrayHelper

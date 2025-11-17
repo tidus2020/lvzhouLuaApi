@@ -1,0 +1,23 @@
+---@class Skill_TangDao_Block_C:AUAESkill
+---@field IsTangDaoEnergyEnough:fun():bool
+---@field IsTangDaoSprintDynamicState:fun():bool
+---@field UserConstructionScript:fun()
+---@field UTSkillAppearance_SoundCue UUTSkillAppearance_SoundCue
+---@field UAEGSLisenterEffectMapForEditor UUAEGSLisenterEffectMapForEditor
+---@field UTSkillEventEffectMapForEditor2 UUTSkillEventEffectMapForEditor
+---@field UTSkillAppearance_AddParticle UUTSkillAppearance_AddParticle
+---@field UAESkillAction_PlayMontage_Pose2 UUAESkillAction_PlayMontage_Pose
+---@field STExtraBuffAction_DisablePawnState USTExtraBuffAction_DisablePawnState
+---@field STExtraBuffAction_AttrModify USTExtraBuffAction_AttrModify
+---@field UAESkillAction_PlayMontage_Pose1 UUAESkillAction_PlayMontage_Pose
+---@field UAESkillAction_SetMoveable UUAESkillAction_SetMoveable
+---@field UAESkillStringEventEffectMapForEditor UUAESkillStringEventEffectMapForEditor
+---@field UTSkillEventEffectMapForEditor1 UUTSkillEventEffectMapForEditor
+---@field UAESkillPhase3 UUAESkillPhase
+---@field UTSkillEventEffectMapForEditor UUTSkillEventEffectMapForEditor
+---@field STExtraBuffAction_SpawnActor USTExtraBuffAction_SpawnActor
+---@field UAESkillAction_PlayMontage_Pose UUAESkillAction_PlayMontage_Pose
+---@field UAESkillPhase2 UUAESkillPhase
+---@field UAESkillPhase1 UUAESkillPhase
+---@field UAESkillPhase UUAESkillPhase
+---@field DefaultSceneRoot USceneComponent

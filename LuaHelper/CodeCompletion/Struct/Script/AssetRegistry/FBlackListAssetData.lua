@@ -1,0 +1,4 @@
+---@class FBlackListAssetData
+---@field StandardPath FName
+---@field FullPath FName
+---@field AssetTags ULuaArrayHelper

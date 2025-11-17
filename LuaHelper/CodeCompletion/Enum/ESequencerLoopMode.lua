@@ -1,0 +1,4 @@
+---@class ESequencerLoopMode
+---@field SLM_NoLoop int32
+---@field SLM_Loop int32
+---@field SLM_LoopSelectionRange int32

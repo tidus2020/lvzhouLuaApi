@@ -1,0 +1,3 @@
+---@class FRotateCalculatorConfig
+---@field CalculatorTemplate UClass
+---@field bDefaultCalculator bool

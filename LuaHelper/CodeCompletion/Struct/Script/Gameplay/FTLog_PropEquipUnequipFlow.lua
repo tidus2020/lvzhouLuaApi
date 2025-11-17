@@ -1,0 +1,6 @@
+---@class FTLog_PropEquipUnequipFlow
+---@field ItemSpesificID int32
+---@field SlotType ETLog_BackpackEquipmentSlotType
+---@field bEquip bool
+---@field TimeStamp int64
+---@field IsFromOthers bool

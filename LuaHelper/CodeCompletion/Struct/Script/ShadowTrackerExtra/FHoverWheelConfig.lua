@@ -1,0 +1,12 @@
+---@class FHoverWheelConfig
+---@field StartOffset FVector
+---@field LengthRelaxed float
+---@field Radius float
+---@field Stiffness float
+---@field Damping float
+---@field ForceScale float
+---@field bUseSegmentedSuspension bool
+---@field SegmentedSuspensionConfigs ULuaArrayHelper
+---@field BoneName FName
+---@field MaxCompress float
+---@field MaxDrop float

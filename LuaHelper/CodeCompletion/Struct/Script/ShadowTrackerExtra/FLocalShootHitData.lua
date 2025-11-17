@@ -1,0 +1,26 @@
+---@class FLocalShootHitData
+---@field ShootID uint32
+---@field ShootingDeviation FVector_NetQuantize
+---@field BulletsBornPosition FVector_NetQuantize
+---@field BulletFlyDistance int32
+---@field BulletDown float
+---@field CurBullet int8
+---@field ShootInterval int32
+---@field BulletFlyTime int32
+---@field BulletShootTime int32
+---@field BulletHitTime int32
+---@field bulletDamageReduceRatio uint8
+---@field ShootingRecoil FVector_NetQuantize
+---@field BulletId FBulletID
+---@field ClientStartTime int64
+---@field MrpcsFlow ULuaArrayHelper
+---@field AutoAimSpeed int32
+---@field AutoAimSpeedRateMax int32
+---@field AutoAimRangeMax int32
+---@field AutoAimRangeRateMax int32
+---@field bHitCharacter bool
+---@field CameraLocation FVector
+---@field CameraRotate FRotator
+---@field BackTrace FVector2D
+---@field VicitimPawnState uint64
+---@field SymbolWord int32

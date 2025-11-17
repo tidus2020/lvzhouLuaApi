@@ -1,0 +1,3 @@
+---@class AUGCSpawnItemBaseActor:AActivityBaseActor
+---@field IsValidItemID:fun(ItemID:int32):bool
+---@field ItemGroupList ULuaArrayHelper

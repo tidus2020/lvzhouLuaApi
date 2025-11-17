@@ -1,0 +1,7 @@
+---@class UGMDataSource_PlayerStart:UGMDataSource
+---@field GetBornIDToActivityPlayerStartsMap:fun():ULuaMapHelper
+---@field GetBornIDToPlayerStartsMap:fun():ULuaMapHelper
+---@field GetPlayerStarts:fun():ULuaArrayHelper
+---@field CachedPlayerStarts ULuaArrayHelper
+---@field BornIDToPlayerStartsMap ULuaMapHelper
+---@field BornIDToActivityPlayerStartsMap ULuaMapHelper

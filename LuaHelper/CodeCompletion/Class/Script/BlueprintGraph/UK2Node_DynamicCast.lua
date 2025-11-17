@@ -1,0 +1,3 @@
+---@class UK2Node_DynamicCast:UK2Node
+---@field TargetType UClass
+---@field bIsPureCast bool

@@ -1,0 +1,12 @@
+---@class UClickButtonWidget:UUAEUserWidget
+---@field GetOwner:fun():AActor
+---@field ResetEndTimeStamp:fun(GlobaBeginStamp:float,GlobalEndStamp:float)
+---@field OnButtonRemove_BP:fun()
+---@field Init_BP:fun(UIInfo:FClickUIInfo)
+---@field OnClickButton ULuaMulticastDelegateOnClickButton
+---@field NotTriggerByInteract bool
+---@field bShowInPCVer bool
+---@field bShowInPrecise bool
+---@field VaildInfo FClick_ValidInfo
+---@field WeakOwner AActor
+---@field UIInfo FClickUIInfo

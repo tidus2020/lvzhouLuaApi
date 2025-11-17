@@ -1,0 +1,4 @@
+---@class FHomeCustomizedDayNightPlan
+---@field WeatherID int32
+---@field StartLinuxTimeStamp int64
+---@field EndLinuxTimeStamp int64

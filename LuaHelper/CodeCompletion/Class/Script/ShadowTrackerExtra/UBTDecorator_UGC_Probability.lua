@@ -1,0 +1,2 @@
+---@class UBTDecorator_UGC_Probability:UBTDecorator
+---@field ExecuteProbability float

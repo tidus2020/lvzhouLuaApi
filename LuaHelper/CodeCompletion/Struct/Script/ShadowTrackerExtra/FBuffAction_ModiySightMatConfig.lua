@@ -1,0 +1,3 @@
+---@class FBuffAction_ModiySightMatConfig
+---@field ScopeID int32
+---@field Type int32

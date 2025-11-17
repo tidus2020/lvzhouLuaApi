@@ -1,0 +1,3 @@
+---@class ULuaDelegatePCCustom_OnTouchMovedEvent
+---@field Add:fun(Callback:fun(Widget:UUAEUserWidget,MyGeometry:FGeometry,MouseEvent:FPointerEvent,ReturnValue:FEventReply),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Widget:UUAEUserWidget,MyGeometry:FGeometry,MouseEvent:FPointerEvent,ReturnValue:FEventReply),DelegateWrapper:UObject)

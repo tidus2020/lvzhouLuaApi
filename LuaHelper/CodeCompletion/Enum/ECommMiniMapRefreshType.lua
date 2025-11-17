@@ -1,0 +1,4 @@
+---@class ECommMiniMapRefreshType
+---@field ArbitraryDataChanged int32
+---@field StateChanged int32
+---@field CustomRefresh int32

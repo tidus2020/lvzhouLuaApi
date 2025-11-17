@@ -1,0 +1,2 @@
+---@class UFPVSeekAndLockCrossHairComponent:USeekAndLockCrossHairComponent
+---@field CustomDrawHUD:fun(HudWidget:UHUDWidgetBase,FrameBoxCenter:FVector2D,FrameBoxLength:float,FrameColor:FLinearColor)

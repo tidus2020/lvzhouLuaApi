@@ -1,0 +1,18 @@
+---@class MobileEditor_SkyBox_Presets_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Construct:fun()
+---@field Button_Mask UButton
+---@field CanvasPanel_2 UCanvasPanel
+---@field CanvasPanel_IPX UCanvasPanel
+---@field CanvasPanel_upload UCanvasPanel
+---@field MotionDetailViewWidget UGCMobileDetailViewWidget_C
+---@field NewButton_Close UNewButton
+---@field NewButton_Confirm UNewButton
+---@field NewButton_Copy UNewButton
+---@field NewButton_Delete UNewButton
+---@field NewButton_Reset UNewButton
+---@field SetAdvanced_HelpTips_UIBP SetAdvanced_HelpTips_UIBP_C
+---@field UGCM_But03_Copy UGCM_But03_UIBP_C
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_But04_UIBP UGCM_But04_UIBP_C
+---@field WidgetSwitcher_Confirm UWidgetSwitcher

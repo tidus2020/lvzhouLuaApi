@@ -1,0 +1,8 @@
+---@class FGameplayDebuggerCategoryConfig
+---@field CategoryName FString
+---@field SlotIdx int32
+---@field ActiveInGame EGameplayDebuggerOverrideMode
+---@field ActiveInSimulate EGameplayDebuggerOverrideMode
+---@field Hidden EGameplayDebuggerOverrideMode
+---@field bOverrideSlotIdx uint8
+---@field InputHandlers ULuaArrayHelper

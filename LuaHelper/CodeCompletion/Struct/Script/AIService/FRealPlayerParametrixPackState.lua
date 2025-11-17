@@ -1,0 +1,27 @@
+---@class FRealPlayerParametrixPackState
+---@field PlayerState FAIStatPlayerState
+---@field SoundState ULuaArrayHelper
+---@field CameraState FAIStatCameraState
+---@field WeaponState ULuaArrayHelper
+---@field BackpackState ULuaArrayHelper
+---@field EquipmentState ULuaArrayHelper
+---@field ProgressBarState FAIStatProgressBarState
+---@field NearbyPlayerState ULuaArrayHelper
+---@field NearbyItemState ULuaArrayHelper
+---@field NearbyObstacleState ULuaArrayHelper
+---@field NearbyThrownState ULuaArrayHelper
+---@field SafetyAreaState FAIStatSafetyAreaState
+---@field GameState FAIStatGameState
+---@field NearbyDoorState ULuaArrayHelper
+---@field RedZoneState FAIStatRedZoneState
+---@field DamageSourceState ULuaArrayHelper
+---@field BulletHoleState ULuaArrayHelper
+---@field VehicleState FAIStatVehicleState
+---@field NearbyVehicleState ULuaArrayHelper
+---@field SpecialZoneState ULuaArrayHelper
+---@field RequestConfig FAIStatRequestConfig
+---@field GiveDamageState ULuaArrayHelper
+---@field MarkMsg ULuaArrayHelper
+---@field RealPlayerLevel int32
+---@field EloScore int32
+---@field EntireMapMark FVector

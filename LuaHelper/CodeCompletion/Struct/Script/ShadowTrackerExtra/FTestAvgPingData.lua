@@ -1,0 +1,8 @@
+---@class FTestAvgPingData
+---@field Type uint8
+---@field bEnableLog bool
+---@field ClientSendIndex int32
+---@field ServerReceiveIndex int32
+---@field ClientSendTime double
+---@field ServerReceiveTime double
+---@field ValueArrays ULuaArrayHelper

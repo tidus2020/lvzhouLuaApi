@@ -1,0 +1,8 @@
+---@class ECommonTlogInterface
+---@field None int32
+---@field StatisticsPersonal int32
+---@field StatisticsGlobal int32
+---@field StatisticsPeriod int32
+---@field StatisticsCustom int32
+---@field CaculateActivityEventFlowExt int32
+---@field Max int32

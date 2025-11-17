@@ -1,0 +1,36 @@
+---@class UUGCMobileMotionMachine:UObject
+---@field PrintState:fun(ActionName:FString)
+---@field GetMotionStatusIndexAtTime:fun(InMotionWorldTime:float):int32
+---@field RecordMotionDynamicStatus:fun(InMotionWorldTime:float,InMotionTransform:FTransform)
+---@field GetLuaModule:fun():FString
+---@field NeedSync:fun():bool
+---@field CheckTransformAtTime:fun(WorldTime:float,Pos:FVector,Rot:FQuat,PosTolerance:float,RotTolerance:float):EUGCMobileMotionCheckResult
+---@field CheckRotAtTime:fun(WorldTime:float,Rot:FQuat,Tolerance:float):EUGCMobileMotionCheckResult
+---@field CheckPosAtTime:fun(WorldTime:float,Pos:FVector,Tolerance:float):EUGCMobileMotionCheckResult
+---@field IsMoving:fun():bool
+---@field GetStartStopFlowDataByIndexName:fun(IndexName:FName,Result:FUGCMobileMotionStartStopFlowData):bool,FUGCMobileMotionStartStopFlowData
+---@field GetInstantaneousDeltaTransform:fun(WorldTime:double,OutInstantaneous:FTransform,OutNextInterval:FTransform):FTransform:FTransform
+---@field HandleAllEvent:fun(WorldTime:double)
+---@field EventResetTransform:fun(Event:uint32):bool
+---@field GetEventType:fun(Event:uint32):EUGCMobileMotionEventActionType
+---@field HandleResetTransformRequest:fun(WorldTime:double)
+---@field ReceiveEvent:fun(Event:uint32):bool
+---@field TickWorldTime:fun(WorldTime:double,DeltaTime:float)
+---@field GetEssentialData:fun(EssentialData:FUGCMobileMotionEssentialData,bContainAutoStart:bool):FUGCMobileMotionEssentialData
+---@field ClientHandleAutoStart:fun(InTime:double)
+---@field SetTimeAndWaitHandleEvent:fun(InTime:double,InWaitHandleEvent:ULuaArrayHelper)
+---@field SetEssentialData:fun(EssentialData:FUGCMobileMotionEssentialData)
+---@field GetTarget:fun():USceneComponent
+---@field Init:fun(Target:USceneComponent,ConfigDataList:ULuaArrayHelper,EnableInterpolation:bool,TickInterval:float,InitWorldTime:double,Transformer:UUGCMobileTransformer,AuxiliaryData:FUGCMobileMotionAuxiliaryData)
+---@field SyncState FUGCMobileMotionSyncState
+---@field MotionTickInterval double
+---@field MotionWorldTime double
+---@field WaitHandleEvent ULuaArrayHelper
+---@field EventSequence int32
+---@field MotionStartStop UUGCMobileMotionStartStop
+---@field MotionKernal UUGCMobileMotionKernel
+---@field DataList ULuaArrayHelper
+---@field IDEventMap ULuaMapHelper
+---@field EventIDMap ULuaMapHelper
+---@field MotionDynamicStatusList ULuaArrayHelper
+---@field CurMotionDynamicStatusIndex int32

@@ -1,0 +1,6 @@
+---@class FAIFollowLocationDebugInfo_Forward
+---@field bValid bool
+---@field ErrorCode int32
+---@field ForwardRay FAIFollowRayDebugInfo
+---@field RunIntoWallRay FAIFollowRayDebugInfo
+---@field VisibleRay FAIFollowRayDebugInfo

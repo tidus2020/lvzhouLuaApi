@@ -1,0 +1,3 @@
+---@class EBlackboardFormationTestLogic
+---@field And int32
+---@field Or int32

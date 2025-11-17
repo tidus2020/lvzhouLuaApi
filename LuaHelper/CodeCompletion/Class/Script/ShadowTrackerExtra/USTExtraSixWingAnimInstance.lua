@@ -1,0 +1,27 @@
+---@class USTExtraSixWingAnimInstance:USTExtraVehicleAnimInstance
+---@field GetVehicleNoPitchTransform:fun(OutPutTransform:FTransform):FTransform
+---@field SixWingMovementComp USTExtraSixWingMovementComp
+---@field KiteMovementComponent USTExtraKiteMovementComponent
+---@field RealAimRotationInterp float
+---@field bDisableOverTurnScopeFlip bool
+---@field bs_ProneMove UBlendSpace
+---@field bs_ProneAimOffset UBlendSpace
+---@field DriverTurn_Left_Start UAnimSequence
+---@field DriverTurn_Left_Loop UAnimSequence
+---@field DriverTurn_Left_End UAnimSequence
+---@field DriverTurn_Right_Start UAnimSequence
+---@field DriverTurn_Right_Loop UAnimSequence
+---@field DriverTurn_Right_End UAnimSequence
+---@field PassengeTurn_Left_Start UAnimSequence
+---@field PassengeTurn_Left_Loop UAnimSequence
+---@field PassengeTurn_Left_End UAnimSequence
+---@field PassengeTurn_Right_Start UAnimSequence
+---@field PassengeTurn_Right_Loop UAnimSequence
+---@field PassengeTurn_Right_End UAnimSequence
+---@field RealAimRotation FRotator
+---@field Item_R_ScopeRealRotation FRotator
+---@field bIsFlip bool
+---@field bIsTurning bool
+---@field bTriggerOverTurnLeft bool
+---@field ScopeAimRotationToAnim FRotator
+---@field ScopeAimRotation FRotator

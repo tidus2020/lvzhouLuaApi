@@ -1,0 +1,2 @@
+---@class FBitMaskContainer
+---@field Array ULuaArrayHelper

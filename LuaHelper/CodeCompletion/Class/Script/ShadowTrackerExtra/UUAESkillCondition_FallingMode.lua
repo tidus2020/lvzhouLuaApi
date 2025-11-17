@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_FallingMode:UUAESkillCondition
+---@field bIsAllowFalling bool

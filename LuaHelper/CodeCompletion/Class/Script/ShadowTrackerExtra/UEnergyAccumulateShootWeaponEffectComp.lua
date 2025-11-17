@@ -1,0 +1,3 @@
+---@class UEnergyAccumulateShootWeaponEffectComp:UShootWeaponEffectComponent
+---@field MaxEnergyShootSound UAkAudioEvent
+---@field EnergyAccComp UEnergyAccumulateShootComponent

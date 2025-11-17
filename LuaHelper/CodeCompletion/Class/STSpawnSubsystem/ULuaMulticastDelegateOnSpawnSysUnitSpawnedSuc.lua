@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpawnSysUnitSpawnedSuc
+---@field Add:fun(Callback:fun(NewUnit:AActor,SpawnParam:FSTSpawnParam,Spawner:ASTSpawnerBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewUnit:AActor,SpawnParam:FSTSpawnParam,Spawner:ASTSpawnerBase),DelegateWrapper:UObject)

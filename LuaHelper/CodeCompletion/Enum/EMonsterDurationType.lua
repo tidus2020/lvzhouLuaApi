@@ -1,0 +1,21 @@
+---@class EMonsterDurationType
+---@field EMonsterBornType_Burrow int32
+---@field EMonsterBornType_Wall int32
+---@field EMonsterBornType_Fall int32
+---@field EMonsterBornType_ProneToStand int32
+---@field EMonsterBornType_Garbage int32
+---@field EMonsterBornType_BreakWall int32
+---@field EMonsterBornType_LyingOnTheGround int32
+---@field EMonsterBornType_FallToGround int32
+---@field EMonsterBornType_FallToGround1 int32
+---@field EMonsterBornType_FallToGround2 int32
+---@field EMonsterBornType_FallToGround3 int32
+---@field EMonsterDeadType_Explosion int32
+---@field EMonsterDeadType_Normal int32
+---@field EMonsterDeadType_Moving int32
+---@field EMonsterDeadType_Climbing int32
+---@field EMonsterDeadType_Melee int32
+---@field EMonsterDeadType_Burning int32
+---@field EMonsterDeadType_GoBack int32
+---@field EMonsterDeadType_Suicide int32
+---@field Default int32

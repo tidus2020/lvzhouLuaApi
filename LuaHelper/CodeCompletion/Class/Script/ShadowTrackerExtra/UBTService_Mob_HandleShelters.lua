@@ -1,0 +1,14 @@
+---@class UBTService_Mob_HandleShelters:UBTService
+---@field ShelterTypes ULuaArrayHelper
+---@field bUseIgnoreShelterInEnemyDistance bool
+---@field IgnoreShelterInEnemyDistance int32
+---@field bUseSweepForVisibility bool
+---@field VisibilitySweepChannel ECollisionChannel
+---@field VisibilityQueryMobilityType EOverrideQueryMobilityType
+---@field VisibilitySweepRadiusScale float
+---@field CheckDistance int32
+---@field CheckDegree float
+---@field TagList ULuaArrayHelper
+---@field WaitTime float
+---@field DeleteTime float
+---@field UsedByPlayerAI bool

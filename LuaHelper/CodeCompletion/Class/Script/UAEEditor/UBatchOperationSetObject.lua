@@ -1,0 +1,8 @@
+---@class UBatchOperationSetObject:UDataAsset
+---@field Filter FBPARFilter
+---@field bEnableSourceControl bool
+---@field bEnableAutoCheckOut bool
+---@field InstanceFilter ULuaArrayHelper
+---@field Searchers ULuaArrayHelper
+---@field Commandlets ULuaArrayHelper
+---@field SearcherObjects ULuaArrayHelper

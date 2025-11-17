@@ -1,0 +1,6 @@
+---@class EBUIStatusFlag
+---@field UIF_None int32
+---@field UIF_AsyncLoading int32
+---@field UIF_Deferred int32
+---@field UIF_Preloading int32
+---@field UIF_PendingShow int32

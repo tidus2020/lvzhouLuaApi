@@ -1,0 +1,3 @@
+---@class FRuntimeFloatCurve
+---@field EditorCurveData FRichCurve
+---@field ExternalCurve UCurveFloat

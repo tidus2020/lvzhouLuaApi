@@ -1,0 +1,4 @@
+---@class FCustomMontageAnimInfo
+---@field ApplyAvatarSlot ULuaArrayHelper
+---@field bApplyToSubAnim uint8
+---@field DisableBoneResolve ULuaArrayHelper

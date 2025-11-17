@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePlayerState_WeaponVoice
+---@field Add:fun(Callback:fun(PS:ASTExtraPlayerState,ParamBool:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PS:ASTExtraPlayerState,ParamBool:bool),DelegateWrapper:UObject)

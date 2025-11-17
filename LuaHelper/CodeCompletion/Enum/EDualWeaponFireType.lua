@@ -1,0 +1,3 @@
+---@class EDualWeaponFireType
+---@field DualWeaponFireType_Right int32
+---@field DualWeaponFireType_Left int32

@@ -1,0 +1,4 @@
+---@class FQuoteData
+---@field Pos FVector2D
+---@field BlockName FString
+---@field GraphName FString

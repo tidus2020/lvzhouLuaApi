@@ -1,0 +1,18 @@
+---@class USTExtraAnimInstance:USTExtraAnimInstanceBase
+---@field DumpAllAnimInstancesInThisWorld:fun()
+---@field DumpAllProperties:fun()
+---@field PostCacheParamList:fun(DeltaSeconds:float)
+---@field SetVelocityZFactor:fun(NewFactor:float)
+---@field CacheAnimVarList:fun(ReturnValue:FPlayerAnimList)
+---@field C_SightAngledRotOffset FRotator
+---@field C_IsObstructed bool
+---@field C_IsPickingUpItem bool
+---@field SwimRotate FRotator
+---@field C_ShouldPauseAnim bool
+---@field C_HoldingShieldAlpha float
+---@field C_FreeFallingStartMontage UAnimMontage
+---@field C_PickUPMontage UAnimMontage
+---@field C_RevivalMontage UAnimMontage
+---@field OwnerAimRotation FRotator
+---@field LastOwnerAimRotation FRotator
+---@field mutexByList ULuaArrayHelper

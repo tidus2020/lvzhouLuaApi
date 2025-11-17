@@ -1,0 +1,1 @@
+---@class UMovieSceneActorReferenceTrack:UMovieScenePropertyTrack

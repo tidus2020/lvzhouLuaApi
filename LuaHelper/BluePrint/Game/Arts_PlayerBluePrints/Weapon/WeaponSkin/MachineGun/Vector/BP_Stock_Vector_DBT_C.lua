@@ -1,0 +1,1 @@
+---@class BP_Stock_Vector_DBT_C:BP_Stock_Vector_C

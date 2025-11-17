@@ -1,0 +1,6 @@
+---@class FWarDogStopRootMotionConfig
+---@field MinStopDistance float
+---@field StopRootMotionConfig ULuaMapHelper
+---@field StopRootMotionConfig_Alert ULuaMapHelper
+---@field StopRootMotionConfig_Alert_Prone FStopCurveRotationConfig
+---@field StopRootMotionConfig_Hide ULuaMapHelper

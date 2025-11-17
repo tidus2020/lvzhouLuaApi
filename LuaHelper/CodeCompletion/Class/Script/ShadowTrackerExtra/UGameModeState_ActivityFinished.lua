@@ -1,0 +1,5 @@
+---@class UGameModeState_ActivityFinished:UGameModeState
+---@field NeedKillAllPlayer bool
+---@field ActivityResultReason FString
+---@field DelayDisconnectNet float
+---@field DisconnectReason FString

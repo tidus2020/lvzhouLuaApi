@@ -1,0 +1,6 @@
+---@class FNode
+---@field Name FName
+---@field ParentName FName
+---@field Transform FTransform
+---@field DisplayName FString
+---@field bAdvanced bool

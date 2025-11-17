@@ -1,0 +1,5 @@
+---@class FWeatherParameterCurves
+---@field DirectionalLight FWeatherParameterCurves_DirectionalLight
+---@field SkyLight FWeatherParameterCurves_SkyLight
+---@field Fog FWeatherParameterCurves_Fog
+---@field Atmosphere FWeatherParameterCurves_Atmosphere

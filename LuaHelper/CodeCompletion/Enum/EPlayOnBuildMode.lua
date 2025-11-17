@@ -1,0 +1,5 @@
+---@class EPlayOnBuildMode
+---@field PlayOnBuild_Always int32
+---@field PlayOnBuild_Never int32
+---@field PlayOnBuild_Default int32
+---@field PlayOnBuild_IfEditorBuiltLocally int32

@@ -1,0 +1,3 @@
+---@class FTeamEnemyUIInfo
+---@field TeamID int32
+---@field SingleUIInfoArray ULuaArrayHelper

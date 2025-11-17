@@ -1,0 +1,1 @@
+---@class FShootTimeInfo_NetQuantize

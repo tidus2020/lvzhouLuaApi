@@ -1,0 +1,2 @@
+---@class UGenLobbyWeaponHandleLogic:UObject
+---@field BlockedBehaviorFeaturesList ULuaArrayHelper

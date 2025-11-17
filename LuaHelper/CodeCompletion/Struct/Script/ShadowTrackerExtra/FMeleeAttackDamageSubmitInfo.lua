@@ -1,0 +1,3 @@
+---@class FMeleeAttackDamageSubmitInfo
+---@field DamageHitInfos ULuaArrayHelper
+---@field HitTime float

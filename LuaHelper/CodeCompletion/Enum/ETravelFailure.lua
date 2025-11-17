@@ -1,0 +1,13 @@
+---@class ETravelFailure
+---@field NoLevel int32
+---@field LoadMapFailure int32
+---@field InvalidURL int32
+---@field PackageMissing int32
+---@field PackageVersion int32
+---@field NoDownload int32
+---@field TravelFailure int32
+---@field CheatCommands int32
+---@field PendingNetGameCreateFailure int32
+---@field CloudSaveFailure int32
+---@field ServerTravelFailure int32
+---@field ClientTravelFailure int32

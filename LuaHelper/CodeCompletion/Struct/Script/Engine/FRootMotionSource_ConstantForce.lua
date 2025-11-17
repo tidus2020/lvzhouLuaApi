@@ -1,0 +1,3 @@
+---@class FRootMotionSource_ConstantForce
+---@field Force FVector
+---@field StrengthOverTime UCurveFloat

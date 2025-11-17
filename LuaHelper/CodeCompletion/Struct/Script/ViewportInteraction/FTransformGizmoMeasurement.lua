@@ -1,0 +1,2 @@
+---@class FTransformGizmoMeasurement
+---@field MeasurementText UTextRenderComponent

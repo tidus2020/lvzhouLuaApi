@@ -1,0 +1,5 @@
+---@class EHomelandDataTag
+---@field EInvalid int32
+---@field EStart int32
+---@field EOperation int32
+---@field EEnd int32

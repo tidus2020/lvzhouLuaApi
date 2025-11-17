@@ -1,0 +1,8 @@
+---@class UBWInteractorHandle:UObject
+---@field GetOwnerComponent:fun():UGameModeBWInteractorComponent
+---@field GetIdipID:fun():int32
+---@field GetRealTime:fun():float
+---@field Disable:fun():bool
+---@field Enable:fun():bool
+---@field DefineID FBWInteractorDefineID
+---@field Owner UGameModeBWInteractorComponent

@@ -1,0 +1,2 @@
+---@class UInterpTrackColorProp:UInterpTrackVectorBase
+---@field PropertyName FName

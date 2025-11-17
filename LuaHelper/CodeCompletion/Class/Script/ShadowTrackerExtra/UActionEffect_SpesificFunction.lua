@@ -1,0 +1,8 @@
+---@class UActionEffect_SpesificFunction:UActionEffect
+---@field ApplyFuncName FName
+---@field ApplyDelayTime float
+---@field UnApplyFuncName FName
+---@field UnApplyDelayTime float
+---@field bServerOnly bool
+---@field ApplyHandle FTimerHandle
+---@field UnApplyHandle FTimerHandle

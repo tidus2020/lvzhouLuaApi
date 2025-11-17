@@ -1,0 +1,1 @@
+---@class BP_Rifle_HoneyBadger_BattleItemHandle_LOPO_Lobby_C:UBackpackWeaponHandle

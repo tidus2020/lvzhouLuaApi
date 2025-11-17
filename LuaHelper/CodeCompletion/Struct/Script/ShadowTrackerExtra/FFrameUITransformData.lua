@@ -1,0 +1,4 @@
+---@class FFrameUITransformData
+---@field Offset FTransform
+---@field BaseSizeX float
+---@field BaseSizeY float

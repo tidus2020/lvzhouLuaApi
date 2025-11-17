@@ -1,0 +1,9 @@
+---@class USTBuffAction_CameraAnim:USTExtraBuffAction
+---@field CameraShakeClass UClass
+---@field CameraShakeScale float
+---@field bImmediatelyStopCameraShake bool
+---@field bAttackerOnlyOnHurtApply bool
+---@field ExecuteCondition UUAESkillCondition
+---@field EditorDescription FString
+---@field CameraShakePlaySpace ECameraAnimPlaySpace
+---@field CameraShakeUserPlaySpaceRot FRotator

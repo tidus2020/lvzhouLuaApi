@@ -1,0 +1,4 @@
+---@class ALuaContext:AActor
+---@field OwningLuaStateWrapper ULuaStateWrapper
+---@field OwningObject UObject
+---@field ScriptContextComponent UScriptContextComponent

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClaimedResourcesChange
+---@field Add:fun(Callback:fun(NewlyClaimed:FGameplayResourceSet,FreshlyReleased:FGameplayResourceSet),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewlyClaimed:FGameplayResourceSet,FreshlyReleased:FGameplayResourceSet),DelegateWrapper:UObject)

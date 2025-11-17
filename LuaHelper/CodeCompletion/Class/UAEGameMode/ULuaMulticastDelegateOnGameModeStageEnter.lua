@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGameModeStageEnter
+---@field Add:fun(Callback:fun(StageType:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(StageType:FString),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ECurveSportLoopType
+---@field CSLT_Normal int32
+---@field CSLT_Reverse int32

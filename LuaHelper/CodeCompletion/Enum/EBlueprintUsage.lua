@@ -1,0 +1,4 @@
+---@class EBlueprintUsage
+---@field NoProperties int32
+---@field DoesNotUseBlueprint int32
+---@field UsesBlueprint int32

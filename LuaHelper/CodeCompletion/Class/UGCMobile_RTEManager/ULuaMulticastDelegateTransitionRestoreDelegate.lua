@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTransitionRestoreDelegate
+---@field Add:fun(Callback:fun(InActors:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InActors:ULuaArrayHelper),DelegateWrapper:UObject)

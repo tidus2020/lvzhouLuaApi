@@ -1,0 +1,1 @@
+---@class UK2Node_CallDataTableFunction:UK2Node_CallFunction

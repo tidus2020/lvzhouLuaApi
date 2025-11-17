@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAlienationDataChangeNew
+---@field Add:fun(Callback:fun(InData:UNetAlienationData,bAdd:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InData:UNetAlienationData,bAdd:bool),DelegateWrapper:UObject)

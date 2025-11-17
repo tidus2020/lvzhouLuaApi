@@ -1,0 +1,30 @@
+---@class UTakeDamageLogicComponent:UActorComponent
+---@field OnDynamicStateLeave:fun(DynamicState:FGameplayTag)
+---@field OnDynamicStateEnter:fun(DynamicState:FGameplayTag)
+---@field HandleShowDamageNumber:fun(Damage:float,DamageFlags:uint8,DamageType:uint8,InstigatorController:AController,DamageTypeTags:ULuaArrayHelper,DamageInstigatorPawn:APawn)
+---@field IsInSameCamp:fun(DamageCauser:AActor):bool
+---@field HurtByBulletAnimCDTime float
+---@field NeedSyncDamageData bool
+---@field DamageSyncFrameFrequency int32
+---@field HurtDir FVector
+---@field HurtDistance float
+---@field HitAnimPlay ULuaMulticastDelegateHitAnimPlay
+---@field OnDeath ULuaMulticastDelegateOnDeath
+---@field TakeDamageLogicInClient ULuaMulticastDelegateTakeDamageLogicInClient
+---@field OnTakeDamage ULuaMulticastDelegateOnTakeDamage
+---@field bShouldHideBulletHitEffect bool
+---@field BulletHitEffectDataAsset UHitEffectDataAsset
+---@field DefaultHitBackMontage UAnimMontage
+---@field HurtEffects UOnHurtEffectsDataAsset
+---@field IsShowDamageNum bool
+---@field bOpenHitFeedback bool
+---@field EnableRagdoll bool
+---@field DelayRemoveDeadBody float
+---@field DamageType2DeadDelayTime ULuaMapHelper
+---@field bHideAllPrimitiveOnDead bool
+---@field bNeedDestroyOnDeath bool
+---@field DisappearOnDeathLifeSpan float
+---@field TakeDamageCalculation UClass
+---@field bOnlySimulateDamageForAttacker bool
+---@field DeathMuteStateTags FGameplayTagContainer
+---@field Owner ACharacter

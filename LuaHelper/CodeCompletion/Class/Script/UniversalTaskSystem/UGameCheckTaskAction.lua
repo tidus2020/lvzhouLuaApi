@@ -1,0 +1,9 @@
+---@class UGameCheckTaskAction:UUniversalTaskNode
+---@field GetViewportClientIndex:fun():int32
+---@field PrintLog:fun(Log:FString)
+---@field OnExecute:fun()
+---@field bControlFlow bool
+---@field NodeOutPinNumber int32
+---@field OutPinNames ULuaArrayHelper
+---@field NodeShowName FString
+---@field NodeCategory FString

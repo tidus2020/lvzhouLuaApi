@@ -1,0 +1,6 @@
+---@class AGalleryConstructionPlatformBase:AActor
+---@field DefaultDistance float
+---@field DefaultComp USceneComponent
+---@field CheckOverlapBoxCollision UBoxComponent
+---@field bNormalPlatform bool
+---@field bIgnoreDisDiffCheck bool

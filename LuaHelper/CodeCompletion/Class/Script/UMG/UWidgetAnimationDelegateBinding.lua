@@ -1,0 +1,2 @@
+---@class UWidgetAnimationDelegateBinding:UDynamicBlueprintBinding
+---@field WidgetAnimationDelegateBindings ULuaArrayHelper

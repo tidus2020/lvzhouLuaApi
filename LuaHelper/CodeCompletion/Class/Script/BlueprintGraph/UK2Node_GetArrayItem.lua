@@ -1,0 +1,2 @@
+---@class UK2Node_GetArrayItem:UK2Node
+---@field bReturnByRefDesired bool

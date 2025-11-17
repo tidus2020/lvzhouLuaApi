@@ -1,0 +1,202 @@
+---@class UBackpackAvatarHandle:UBattleItemHandleBase
+---@field IsDisusingAvatar:fun():bool
+---@field GetMeshAttachTransform:fun():FStructureTransform
+---@field CanForceShowAvatar:fun():bool
+---@field CheckIsUnique:fun(WorldContextObj:UObject):bool
+---@field GetRecvProdConfig:fun(ReturnValue:FBackpackItemCommonRecvProdConfig)
+---@field AddDynamicItemCommonSocket:fun(PendingSocketType:EBackpackItemCommonSocketTypeGlobal,PendingSocketConfigItem:FBackpackItemCommonSocketConfigItem):bool
+---@field BP_GetCharacterItemHandle:fun():UBattleItemHandleBase
+---@field BP_GetSourceWrapperTrans:fun():FTransform
+---@field BP_GetOwningCharacter:fun():ASTExtraBaseCharacter
+---@field BP_GetOwningBackpack:fun():UBackpackComponent
+---@field GetWeaponAnimAdaptValue:fun(InWeaponAvatarBPID:int32,InWeaponAvatarID:int32):float
+---@field RemoveSkills:fun()
+---@field AddAdditionalEffect:fun(AddEffect:bool)
+---@field AddSkills:fun()
+---@field CanAddSkill:fun():bool
+---@field IsDefaultChildItem:fun(InTestItemID:int32):bool
+---@field GetHandlePriority:fun(InIsMale:bool):int32
+---@field GetNon_CutSuffixNamedSectionVisible:fun(InIsMale:bool,InSlotName:FName,InCameraMode:EPlayerCameraMode,Owner:ASTExtraBaseCharacter,InOriginalVisible:bool):bool
+---@field IsAvatarMatCutByCondition fun(InAvatarMatCutCondition:FAvatarMatCutCondition,InOwner:ASTExtraBaseCharacter):bool
+---@field GetNamedSectionOverrideCutVisible:fun(InSlotName:FName,InCameraMode:EPlayerCameraMode,Owner:ASTExtraBaseCharacter,InOriginalVisible:bool):bool
+---@field IsNamedSlotMatCutExclude:fun(InSlotName:FName,InCameraMode:EPlayerCameraMode,Owner:ASTExtraBaseCharacter):bool
+---@field GetReplaceFlags:fun(IsMale:bool):ULuaArrayHelper
+---@field GetAdvancedParentMaterialPaths:fun():ULuaArrayHelper
+---@field GetAnimBPClassPaths:fun():ULuaArrayHelper
+---@field GetParticlePaths:fun(IsMale:bool):ULuaArrayHelper
+---@field GetTwinsAudioPath:fun(IsMale:bool):FString
+---@field GetTwinsEffectPath:fun(IsMale:bool):FString
+---@field GetStaticMesh:fun(IsMale:bool,bUseLod00:bool):FString
+---@field GetSkeletalMesh:fun(IsAutonomous:bool,IsMale:bool,bUseLod00:bool):FString
+---@field IsVirtualAvatarHandle:fun(WorldContextObj:UObject):bool
+---@field CompareCutPriority:fun(AvatarHandle:UBackpackAvatarHandle):bool
+---@field IsForceIgnoreSlotSocket:fun(IsMaleGender:bool):bool
+---@field IsExcludedByMyExcludeSlotFeatureTag:fun(InTestAvatarHandle:UBackpackAvatarHandle):bool
+---@field GetSubSlotID:fun(InIsMale:bool):int32
+---@field GetSlotID:fun():int32
+---@field OnCharacterAttrChangedWithDetailEvent:fun(owner:AActor,attrName:FString,deltaVal:float,resultVal:float)
+---@field GetBackpackComponent:fun():UBackpackComponent
+---@field DoSomethingAfterPickup:fun(Reason:EBattleItemUseReason,ToBackPack:bool)
+---@field CheckCanPickUp:fun(avatarComp:UCharacterAvatarComponent,nowCapcity:int32,Reason:EBattleItemDisuseReason):bool
+---@field DoSomethingBeforeDrop:fun(Reason:EBattleItemDropReason)
+---@field HandleEnable:fun(bEnable:bool):bool
+---@field DeactiveEmotionFeature:fun()
+---@field PostHandleDisuse:fun(Reason:EBattleItemDisuseReason,InDisuseResult:bool)
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field ActiveEmotionFeature:fun()
+---@field PostHandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason,InUseResult:bool)
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field PostHandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason,InPickupResult:bool)
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field CanDealyUse:fun():bool
+---@field ProcessItemFeature:fun(InFeatureTagStr:FString,InFeatureTagInt:int32,InTriggerObj:UObject,InObjParam1:UObject,InObjParam2:UObject)
+---@field SkillsConfig ULuaArrayHelper
+---@field SkillsCoverConfig ULuaArrayHelper
+---@field SpecificSkillsConfig ULuaMapHelper
+---@field EnableLobbyAvatarExtEffect bool
+---@field AttachReceiverProxyTemplate UClass
+---@field AttachProviderProxyTemplate UClass
+---@field ExtraDamageReduceCfg FExtraDamageReduceCfg
+---@field ArmorPartCoverCfg FArmorPartCoverCfg
+---@field RecvProdConfig FBackpackItemCommonRecvProdConfig
+---@field OverrideAnimMap_Lobby ULuaMapHelper
+---@field OverrideAnimMap_Battle ULuaMapHelper
+---@field BodyType int32
+---@field bForceIgnoreBodyTypeDirty bool
+---@field BodyTypeAdaptInfoMap ULuaMapHelper
+---@field bUseLobbyBodyTypeAdaptInfoMap bool
+---@field BodyTypeAdaptInfoMap_Lobby ULuaMapHelper
+---@field MultiAircraftLevel int32
+---@field bAircraftCameraOffset bool
+---@field CameraConfigforTag FTagCameraOff
+---@field slotID EAvatarSlotType
+---@field subSlot EAvatarSubSlot
+---@field bSkipTickPoseWhenAvatarInvisible bool
+---@field bUseFemaleSubSlotFeature bool
+---@field subSlot_Female EAvatarSubSlot
+---@field SlotFeatureTagList ULuaArrayHelper
+---@field ExcludeSlotFeatureTagList ULuaArrayHelper
+---@field avatarVisiblityType EAvatarVisiblityType
+---@field bUseAvatarSwitchLODTickOpt bool
+---@field meshPack FMeshPackage
+---@field replacedMeshPack FMeshPackage
+---@field MultireplacedInfo ULuaArrayHelper
+---@field hiddenFlags ULuaArrayHelper
+---@field femaleHiddenFlags ULuaArrayHelper
+---@field ExcludeEmotionHiddenSlotCollectionList_Male ULuaMapHelper
+---@field ExcludeEmotionHiddenSlotCollectionList_Female ULuaMapHelper
+---@field replaceFlags ULuaArrayHelper
+---@field femaleReplaceFlags ULuaArrayHelper
+---@field ignoreFlags ULuaArrayHelper
+---@field pBackpackComp UBackpackComponent
+---@field itemCapacity int32
+---@field itemOverFlowCapacity int32
+---@field ItemCapacitySuit int32
+---@field ItemCapacitySuitLimit int32
+---@field BagLevel int32
+---@field durability int32
+---@field BodyAttachmentConfig FBodyAttachmentConfig
+---@field hideBoneSlot EAvatarSlotType
+---@field hideBoneName FName
+---@field ExtendHideBoneList ULuaArrayHelper
+---@field hatMeshType EMeshType
+---@field PendantConfigList ULuaArrayHelper
+---@field PendantSpecialConfigMap ULuaMapHelper
+---@field DefaultExtendPendantID int32
+---@field PendantTargetGender uint8
+---@field PendantConfigIndex int32
+---@field PendantSlotForMale EAvatarSlotType
+---@field PendantSocketForMale FName
+---@field PendantSlotForFemale EAvatarSlotType
+---@field PendantSocketForFemale FName
+---@field UseMaleOrFemaleForceIgnoreSlotSocket bool
+---@field ForceIgnoreSlotSocket bool
+---@field FemaleForceIgnoreSlotSocket bool
+---@field ForceUseSkeletalWithSocket bool
+---@field AdditionalItems ULuaArrayHelper
+---@field NotifySoundModifiedItems ULuaArrayHelper
+---@field CharacterAnimListOverrideList ULuaArrayHelper
+---@field CharacterAnimOverrideType ECharacterAnimOverrideType
+---@field ComparePriority FComparePriority
+---@field Priority int32
+---@field bSeparateGenderPriority bool
+---@field Priority_Female int32
+---@field AdditionalDataList ULuaArrayHelper
+---@field MatCutExcludeList ULuaArrayHelper
+---@field MatCutOverrideList FMatCutOverrideData
+---@field ConsiderPawnFactor bool
+---@field bOverrideFPPSkinWeight bool
+---@field FPPArmSkinWeightMap ULuaArrayHelper
+---@field NamedMatSlotCutConfig_Non_CutSuffix_Male FAvatarNamedMatSlotCutConfig
+---@field NamedMatSlotCutConfig_Non_CutSuffix_Female FAvatarNamedMatSlotCutConfig
+---@field SkinWeightProfileConfig FSkinWeightProfileConfig
+---@field SkinWeightProfileConfig_Male FSkinWeightProfileConfig
+---@field bAllowBakeMeshOverride bool
+---@field bUseMasterLOD bool
+---@field bUseAttachParentBound bool
+---@field AvatarScaleCollection FAvatarScaleConfigCollection
+---@field WeaponAnimAdaptValueMap ULuaMapHelper
+---@field bIgnoreAnimHidenByLODFeature bool
+---@field bHandAttachWeaponAdaptForBoneRetarget bool
+---@field bBackAttachWeaponAdaptForBoneRetarget bool
+---@field bBackAttachWeaponAdaptForBoneRetarget_AllWeaponSlotType bool
+---@field BackAdaptWeaponSlotList_OverrideDefault ULuaArrayHelper
+---@field BoneRetargetBackWeaponAdaptInfoMap ULuaMapHelper
+---@field bInverseRetargetAdaptNonEmoteDynamicSequence bool
+---@field ModeAvatarFeatureInverseBoneRetargetAdaptEmoteMap ULuaMapHelper
+---@field NeedAdaptForBoneRetargetWingClothIDSet ULuaSetHelper
+---@field bUseAnimNotifyStateBoneRetargetAdaptFeature bool
+---@field bForceAllAnimNotifyStateBoneRetargetAdaptFeature bool
+---@field bAutoAdaptForBoneRetargetAttachedComp bool
+---@field AdjustSocketAttachedCompInfoCollection_Male ULuaMapHelper
+---@field AdjustSocketAttachedCompInfoCollection_Female ULuaMapHelper
+---@field BackWeaponAdaptUniformOffsetTransforms ULuaMapHelper
+---@field LobbyBackWeaponAdaptUniformOffsetTransforms ULuaMapHelper
+---@field AvatarBehaviorFeatureList_Male ULuaArrayHelper
+---@field AvatarBehaviorFeatureList_Female ULuaArrayHelper
+---@field AvatarBodyTypeVariantParam FAvatarBodyTypeVariantParam
+---@field bModeAvatarFeature bool
+---@field bUseAppearanceGender bool
+---@field AvatarAppearanceGender ECharacterGender
+---@field bIsSuitGenderEnable bool
+---@field SuitGender ECharacterGender
+---@field AdditionalEmotionNewbieGuidePath FString
+---@field HideBoneOverrideConfig ULuaMapHelper
+---@field LobbyAvatarRandomIdleConfigList ULuaArrayHelper
+---@field GenericToSpecialEmoteIdMap ULuaMapHelper
+---@field bEnableBattleResultPosition bool
+---@field BattleResultPosition ULuaMapHelper
+---@field bOnlyCloth bool
+---@field AvatarSuitIdMap ULuaMapHelper
+---@field EnableMeshClip bool
+---@field OwningBackpackComponent_CPP UBackpackComponent
+---@field OwningCharacter_CPP ASTExtraBaseCharacter
+---@field SourceWrapperTrans_CPP FTransform
+---@field CharacterItemHandle_CPP UBattleItemHandleBase
+---@field AttachReceiverProxy UBackpackItemCommonAttachReceiverProxy
+---@field AttachProviderProxy UBackpackItemCommonAttachProviderProxy
+---@field RealRecvProdConfig FBackpackItemCommonRecvProdConfig
+---@field RotateThreshold float
+---@field TranslucentShadowConfig FAvatarMeshFeatureConfig
+---@field CurHandleFlowLightConfig FFlowLightConfig
+---@field TemporalMaterialParameterConfig FTemporalMaterialParameterConfig
+---@field bResetAnimPositionWhenChange bool
+---@field CharacterGripWeaponIdleConfig ULuaArrayHelper
+---@field WingIdleConfig ULuaMapHelper
+---@field AvatarEmoteSettingMale ULuaMapHelper
+---@field AvatarEmoteSettingFemale ULuaMapHelper
+---@field AvatarMvpShowSetting FAvatarMVPShowSetting
+---@field CharacterAvatarActionEffectsDataSettingMale ULuaMapHelper
+---@field OverrideCharacterAvatarActionEffectsManagerClassMale UClass
+---@field CharacterAvatarActionEffectsDataSettingFemale ULuaMapHelper
+---@field OverrideCharacterAvatarActionEffectsManagerClassFemale UClass
+---@field TwinsID int32
+---@field TwinsTipID int32
+---@field TwinsChangeWrongTipID int32
+---@field CharacterAvatarChangeTwinsDataMale FCharacterAvatarChangeTwinsData
+---@field CharacterAvatarChangeTwinsDataFemale FCharacterAvatarChangeTwinsData
+---@field bSkipFashionShowRecoverAlpha bool
+---@field bDonotHiddenWhenHeadLOD2 bool
+---@field bDonotHiddenWhenSimulatedHeadHide bool
+---@field bDisusingAvatar bool

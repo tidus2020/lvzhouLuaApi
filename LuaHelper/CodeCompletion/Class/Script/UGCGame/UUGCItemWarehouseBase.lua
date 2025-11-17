@@ -1,0 +1,26 @@
+---@class UUGCItemWarehouseBase:UObject
+---@field TrySortOutItem:fun()
+---@field IsCellItem:fun(ItemDefineID:FItemDefineID):bool
+---@field ExecuteTransfer_Implementation:fun(OtherTransfer:TScriptInterface,InItemList:ULuaArrayHelper,OutItemList:ULuaArrayHelper)
+---@field CheckCanTransfer_Implementation:fun(OtherTransfer:TScriptInterface,InItemList:ULuaArrayHelper,OutItemList:ULuaArrayHelper):FUGCItemTransferResult
+---@field GetCellCapacityChangeDelegate:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemRemoveDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemUpdateDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemAddDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetItemChangeDelegateV2:fun():ULuaMulticastDelegateReturnValue
+---@field GetAllItemDefineIDsV2:fun():ULuaArrayHelper
+---@field GetItemCountByDefineIDV2:fun(ItemDefineID:FItemDefineID):int32
+---@field RemoveItemByDefineIDV2:fun(ItemDefineID:FItemDefineID,Count:int32):int32
+---@field AddItemV2:fun(ItemID:int32,Count:int32,NewItemDefineIDs:ULuaArrayHelper,AllowMerge:bool):int32,ULuaArrayHelper
+---@field SetCellCapacity:fun(NewCellCapacity:int32):bool
+---@field GetCellCapacity:fun():int32
+---@field Init:fun(CellCapacity:int32)
+---@field ItemChangeDelegate ULuaMulticastDelegateItemChangeDelegate @当仓库物品实例数据发生改变时广播; 广播范围：服务端 & 客户端
+---@field ItemAddDelegate ULuaMulticastDelegateItemAddDelegate @当仓库新增物品实例时广播; 广播范围：服务端 & 客户端
+---@field ItemUpdateDelegate ULuaMulticastDelegateItemUpdateDelegate @当物品实例数据更新时广播; 广播范围：服务端 & 客户端
+---@field ItemRemoveDelegate ULuaMulticastDelegateItemRemoveDelegate @当移除物品实例时广播; 广播范围：服务端 & 客户端
+---@field CellCapacityChangeDelegate ULuaMulticastDelegateCellCapacityChangeDelegate
+---@field CellCapacity int32
+---@field CellCount int32
+---@field ItemDatas ULuaArrayHelper
+---@field OldItemDataMap ULuaMapHelper

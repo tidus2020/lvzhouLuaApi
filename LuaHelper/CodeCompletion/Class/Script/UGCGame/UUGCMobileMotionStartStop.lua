@@ -1,0 +1,16 @@
+---@class UUGCMobileMotionStartStop:UObject
+---@field GetLuaModule:fun():FString
+---@field SetFlowData:fun(InFlowDataList:ULuaArrayHelper)
+---@field GetFlowData:fun():ULuaArrayHelper
+---@field ReciveEvent:fun(WorldTime:double,Event:uint32,StateChangeList:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field GetCareEventSet:fun():ULuaSetHelper
+---@field CareEvent:fun(Event:uint32):bool
+---@field ToNextState:fun():FUGCMobileMotionStateChange
+---@field GetNextStateWorldTime:fun():double
+---@field ResetMotion:fun(ConfigIndex:int32,StateChangeList:ULuaArrayHelper):ULuaArrayHelper
+---@field Init:fun(ConfigDataList:ULuaArrayHelper)
+---@field FlowDataList ULuaArrayHelper
+---@field FixedDataList ULuaArrayHelper
+---@field IndexMap ULuaMapHelper
+---@field CareEventSet ULuaSetHelper
+---@field StateChangeInfoArray ULuaArrayHelper

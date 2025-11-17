@@ -1,0 +1,8 @@
+---@class FMonsterTableRow
+---@field MonsterID int32
+---@field MonsterPath FString
+---@field AttrGroup int32
+---@field DamageExp float
+---@field KillExp float
+---@field MonsterLevel int32
+---@field AICPath FString

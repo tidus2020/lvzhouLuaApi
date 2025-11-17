@@ -1,0 +1,5 @@
+---@class UAssetPreLoadingComponent:UActorComponent
+---@field StartLoad:fun(PC:ASTExtraPlayerController)
+---@field LoadAssetItemFinished:fun(Path:FSoftObjectPath,PC:ASTExtraPlayerController)
+---@field LoadAssetItem:fun(Item:FPreLoadAssetConfigItem,PC:ASTExtraPlayerController)
+---@field PreLoadAssetConfigList ULuaArrayHelper

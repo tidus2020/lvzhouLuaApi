@@ -1,0 +1,3 @@
+---@class UK2Node_DoOnceMultiInput:UK2Node
+---@field NumAdditionalInputs int32
+---@field DataNode UK2Node_TemporaryVariable

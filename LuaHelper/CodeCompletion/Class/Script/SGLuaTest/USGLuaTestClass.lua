@@ -1,0 +1,126 @@
+---@class USGLuaTestClass:UObject
+---@field SaveToFile fun(FileName:FString,DirName:FString,InputContent:FString)
+---@field ToMilliseconds fun(Cycles:int64):float
+---@field Cycles fun():int64
+---@field Cycles64 fun():uint64
+---@field SetScriptMaximumLoopIterations fun(MaximumLoopIterations:int32)
+---@field InitBPRunaway fun()
+---@field DestroySelf:fun()
+---@field TestFuncInInterface:fun(Value:int32):int32
+---@field TestSetStructTMapCall:fun(Value:ULuaMapHelper)
+---@field TestGetStructTMapCall:fun():ULuaMapHelper
+---@field TestSetStructTSetCall:fun(Value:ULuaSetHelper)
+---@field TestGetStructTSetCall:fun():ULuaSetHelper
+---@field TestSetStructTArrayCall:fun(Value:ULuaArrayHelper)
+---@field TestGetStructTArrayCall:fun():ULuaArrayHelper
+---@field TestSetSubClassCall:fun(Value:UClass)
+---@field TestGetSubClassCall:fun():UClass
+---@field TestSetClassCall:fun(Value:UClass)
+---@field TestGetClassCall:fun():UClass
+---@field TestSetUserWidgetCall:fun(Value:UUserWidget)
+---@field TestGetUserWidgetCall:fun():UUserWidget
+---@field TestSetObjectCall:fun(Value:UObject)
+---@field TestGetObjectCall:fun():UObject
+---@field TestPushBackFStruct:fun(Value:FSGLuaTestStruct):FSGLuaTestStruct
+---@field TestSetFStructCall:fun(Value:FSGLuaTestStruct)
+---@field TestGetFStructCall:fun():FSGLuaTestStruct
+---@field TestSetTSetCall:fun(Value:ULuaSetHelper)
+---@field TestGetTSetCall:fun():ULuaSetHelper
+---@field TestSetTMapCall:fun(Value:ULuaMapHelper)
+---@field TestGetTMapCall:fun():ULuaMapHelper
+---@field TestSetTArrayCall:fun(Value:ULuaArrayHelper)
+---@field TestGetTArrayCall:fun():ULuaArrayHelper
+---@field TestSetFNameCall:fun(Value:FName)
+---@field TestGetFNameCall:fun():FName
+---@field TestSetFTextCall:fun(Value:FText)
+---@field TestGetFTextCall:fun():FText
+---@field TestSetFStringCall:fun(Value:FString)
+---@field TestGetFStringCall:fun():FString
+---@field TestSetDoubleCall:fun(Value:double)
+---@field TestGetDoubleCall:fun():double
+---@field TestSetFloatCall:fun(Value:float)
+---@field TestGetFloatCall:fun():float
+---@field TestSetUInt64Call:fun(Value:uint64)
+---@field TestGetUInt64Call:fun():uint64
+---@field TestSetInt64Call:fun(Value:int64)
+---@field TestGetInt64Call:fun():int64
+---@field TestSetUInt32Call:fun(Value:uint32)
+---@field TestGetUInt32Call:fun():uint32
+---@field TestSetInt32Call:fun(Value:int32)
+---@field TestGetInt32Call:fun():int32
+---@field TestSetUInt16Call:fun(Value:uint16)
+---@field TestGetUInt16Call:fun():uint16
+---@field TestSetInt16Call:fun(Value:int16)
+---@field TestGetInt16Call:fun():int16
+---@field TestSetUInt8Call:fun(Value:uint8)
+---@field TestGetUInt8Call:fun():uint8
+---@field TestSetInt8Call:fun(Value:int8)
+---@field TestGetInt8Call:fun():int8
+---@field TestSetEnumUInt32Call:fun(Value:ESGLuaTestEnumUInt32)
+---@field TestGetEnumUInt32Call:fun():ESGLuaTestEnumUInt32
+---@field TestSetEnumCall:fun(Value:ESGLuaTestEnumUInt8)
+---@field TestGetEnumCall:fun():ESGLuaTestEnumUInt8
+---@field TestSetEnumAsByteCall:fun(Value:ESGLuaTestEnum)
+---@field TestGetEnumAsByteCall:fun():ESGLuaTestEnum
+---@field TestSetBoolCall:fun(Value:bool)
+---@field TestGetBoolCall:fun():bool
+---@field TestEmptyCall:fun()
+---@field TestStaticCall fun()
+---@field RunUnitTestInLua:fun(ImplCtx:FString):FString
+---@field RunUnitTestInBP:fun(ImplCtx:FString):FString
+---@field RunUnitTestInCpp:fun(ImplCtx:FString):FString
+---@field RunUnitTest:fun(ImplCtx:FString):FSGLuaUnitTestReturn
+---@field RunPerformanceTestSimple:fun()
+---@field RunPerformanceTest:fun(Tag:int32)
+---@field Init:fun()
+---@field LoopCount int32
+---@field CppTimes ULuaMapHelper
+---@field TestCppObj USGLuaTestClass
+---@field TestCppObjBP USGLuaTestClass
+---@field CallContext FString
+---@field CppPerfObjInCpp USGLuaTestClass
+---@field CppPerfObjInBP USGLuaTestClass
+---@field CppPerfObjInLua USGLuaTestClass
+---@field CppPerfObjInLuaInst USGLuaTestClass
+---@field CppPerfObjNoLuaInst USGLuaTestClass
+---@field CppPerfObjInLuaMixClass USGLuaTestClass
+---@field CppPerfObjInLuaMixInst USGLuaTestClass
+---@field BoolVar bool
+---@field BoolUInt8Var uint8
+---@field BoolUInt16Var uint8
+---@field BoolUInt32Var uint8
+---@field EnumAsByteVar ESGLuaTestEnum
+---@field EnumVar ESGLuaTestEnumUInt8
+---@field EnumUInt32Var ESGLuaTestEnumUInt32
+---@field Int8Var int8
+---@field UInt8Var uint8
+---@field Int16Var int16
+---@field UInt16Var uint16
+---@field Int32Var int32
+---@field UInt32Var uint32
+---@field Int64Var int64
+---@field UInt64Var uint64
+---@field IntVar int32
+---@field SignedVar int32
+---@field UnSignedVar uint32
+---@field FloatVar float
+---@field DoubleVar double
+---@field FStringVar FString
+---@field FTextVar FText
+---@field FNameVar FName
+---@field TArrayVar ULuaArrayHelper
+---@field TMapVar ULuaMapHelper
+---@field TSetVar ULuaSetHelper
+---@field FStructVar FSGLuaTestStruct
+---@field FVectorVar FVector
+---@field FSoftObjectPathVar FSoftObjectPath
+---@field FSoftClassPathVar FSoftClassPath
+---@field UObjectPointerVar UObject
+---@field UMGObjectPointerVar UUserWidget
+---@field UClassPointerVar UClass
+---@field TLazyObjectPtrVar UObject
+---@field TSoftObjectPtrVar UObject
+---@field TWeakObjectPtrVar USGLuaTestClass
+---@field TScriptInterfaceVar TScriptInterface
+---@field TSubclassOfVar UClass
+---@field TSubUMGClassOfVar UClass

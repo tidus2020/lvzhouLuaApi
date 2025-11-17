@@ -1,0 +1,13 @@
+---@class UAESpawnSubsystem:USTSpawnSubsystem
+---@field GetAllBossID:fun():ULuaArrayHelper
+---@field KillAllMonster:fun()
+---@field GetAITotalNumByTag:fun(TagID:int32,Difficulty:int32,InNianAISpawnParamTableName:FString):int32
+---@field ReceiveEscapeRandomEvent:fun(EventID:int32)
+---@field InitUnit:fun(AIPawn:APawn,Configs:ULuaArrayHelper)
+---@field CleanQueue:fun()
+---@field EnQueue:fun(SpawnParam:FSTSpawnParam,Spawner:ASTSpawnerBase):FSTSpawnParam
+---@field RegisterSpawner:fun(Spawner:ASTSpawnerBase)
+---@field OnCustomSpawnPreCheck ULuaDelegateOnCustomSpawnPreCheck
+---@field EscapeRandomEventDelegate ULuaMulticastDelegateEscapeRandomEventDelegate
+---@field bPopQueAfterCustomPreCheckFailed uint8
+---@field UnitsNumberThreshold ULuaMapHelper

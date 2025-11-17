@@ -1,0 +1,3 @@
+---@class FCharacterOverrideAttrData
+---@field AttrName FString
+---@field AttrValue float

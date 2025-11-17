@@ -1,0 +1,7 @@
+---@class ARacingCheckPoint:AActor
+---@field ObserveControllers ULuaMapHelper
+---@field TrackTag FName
+---@field CheckPointArea FCheckPointArea
+---@field NextCheckPoints ULuaArrayHelper
+---@field PrevCheckPoint ARacingCheckPoint
+---@field RacingCheckPointVis URacingCheckPointVis

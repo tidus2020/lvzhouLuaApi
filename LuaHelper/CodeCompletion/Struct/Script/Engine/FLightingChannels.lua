@@ -1,0 +1,4 @@
+---@class FLightingChannels
+---@field bChannel0 uint8
+---@field bChannel1 uint8
+---@field bChannel2 uint8

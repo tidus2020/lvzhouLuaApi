@@ -1,0 +1,5 @@
+---@class EBTFlowAbortMode
+---@field None int32
+---@field LowerPriority int32
+---@field Self int32
+---@field Both int32

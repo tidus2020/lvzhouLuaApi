@@ -1,0 +1,1 @@
+---@class UWeaponFlowGraphNode_Event:UWeaponFlowGraphNode_State

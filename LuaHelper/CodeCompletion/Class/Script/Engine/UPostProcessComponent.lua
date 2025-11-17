@@ -1,0 +1,9 @@
+---@class UPostProcessComponent:USceneComponent
+---@field AddWeatherCompTag:fun()
+---@field AddOrUpdateBlendable:fun(InBlendableObject:TScriptInterface,InWeight:float)
+---@field Settings FPostProcessSettings
+---@field Priority float
+---@field BlendRadius float
+---@field BlendWeight float
+---@field bEnabled uint8
+---@field bUnbound uint8

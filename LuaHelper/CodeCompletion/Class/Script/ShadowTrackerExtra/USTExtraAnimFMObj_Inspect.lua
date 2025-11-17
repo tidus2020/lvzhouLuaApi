@@ -1,0 +1,5 @@
+---@class USTExtraAnimFMObj_Inspect:UAnimFunctionModule_ObjInstance
+---@field b_UseDynamicStateInInspect bool
+---@field InspectGameplayTag FGameplayTag
+---@field b_IsInspectingWeapon bool
+---@field OwnerCharacter ASTExtraBaseCharacter

@@ -1,0 +1,4 @@
+---@class FWeaponAvatarMeshConfigCollection
+---@field bUseDeviceLevelNumberSelector bool
+---@field bUseRoleAndQualityAsAssistSelector bool
+---@field MeshConfigList ULuaArrayHelper

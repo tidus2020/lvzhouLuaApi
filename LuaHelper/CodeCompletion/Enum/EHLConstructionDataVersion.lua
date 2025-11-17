@@ -1,0 +1,4 @@
+---@class EHLConstructionDataVersion
+---@field ECDV_Initial int32
+---@field VersionPlusOne int32
+---@field LatestVersion int32

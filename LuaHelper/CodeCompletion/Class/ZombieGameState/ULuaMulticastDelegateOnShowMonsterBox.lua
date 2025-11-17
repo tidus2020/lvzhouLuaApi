@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShowMonsterBox
+---@field Add:fun(Callback:fun(MonsterBoxIndex:int32,MonsterBoxLocation:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MonsterBoxIndex:int32,MonsterBoxLocation:FVector),DelegateWrapper:UObject)

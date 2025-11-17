@@ -1,0 +1,8 @@
+---@class FPlayerMoveAnalysisSaveMoveData
+---@field bValidNewMove bool
+---@field NewMove FPlayerMoveAnalysisSaveMove
+---@field bValidOldMove bool
+---@field OldMove FPlayerMoveAnalysisSaveMove
+---@field bValidPendingMove bool
+---@field PendingMove FPlayerMoveAnalysisSaveMove
+---@field SendClientTime int64

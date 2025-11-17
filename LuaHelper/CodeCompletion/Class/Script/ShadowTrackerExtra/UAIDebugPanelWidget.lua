@@ -1,0 +1,3 @@
+---@class UAIDebugPanelWidget:UUserWidget
+---@field SetOptions:fun(Options:ULuaArrayHelper)
+---@field AISelector UComboBoxString

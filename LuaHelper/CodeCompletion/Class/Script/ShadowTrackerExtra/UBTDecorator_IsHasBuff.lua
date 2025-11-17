@@ -1,0 +1,2 @@
+---@class UBTDecorator_IsHasBuff:UBTDecorator
+---@field BuffName FName

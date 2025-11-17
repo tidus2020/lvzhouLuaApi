@@ -1,0 +1,7 @@
+---@class UDynamicTextRenderComponent:UTextRenderComponent
+---@field CursorConfig FCursorConfigData
+---@field TextConfig FTextConfigData
+---@field ScalerArg float
+---@field ScalerLen float
+---@field SimpleCalculcateUV bool
+---@field RunSound UAkAudioEvent

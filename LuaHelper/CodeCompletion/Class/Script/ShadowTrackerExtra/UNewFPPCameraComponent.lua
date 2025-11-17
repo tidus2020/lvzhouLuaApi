@@ -1,0 +1,29 @@
+---@class UNewFPPCameraComponent:UCameraComponent
+---@field GetNonObstacleRelativeLoc:fun(StartRelativeLoc:FVector,EndRelativeLoc:FVector,Owner:ASTExtraBaseCharacter):FVector
+---@field GetWorldFinalRot:fun(InRotator:FRotator):FRotator
+---@field ResetFieldOfView:fun()
+---@field SetOriginFieldOfView:fun(InFOV:float)
+---@field SetFreeCameraDeltaRot:fun(rot:FRotator,IsShouldAdditiveDeltaRot:bool):FRotator
+---@field OnPostTickFlush:fun(DeltaSeconds:float)
+---@field BeginPlay:fun()
+---@field LimitFreeRotationDelegate__DelegateSignature:fun(NewFPPCamera:UNewFPPCameraComponent,FreeCameraDeltaRotation:FRotator):FRotator
+---@field SpringComponent UNewFPPSpringArmComponent
+---@field FreeCameraDeltaRot FRotator
+---@field bIsFreeCamera bool
+---@field FreeCameraLocOffsetCurve UCurveVector
+---@field UpperArmAreaCheckDetails ULuaArrayHelper
+---@field InterpolateDesiredRotationValue float
+---@field TryFindVaildCameraViewInterval float
+---@field FreeCameraOffsetRadius float
+---@field FreeCameraOffsetRadiusMap ULuaMapHelper
+---@field ProbeRadius float
+---@field DrawDebugGraphics bool
+---@field DrawDebugGraphicsOffset FVector
+---@field bEnableFreeCamera bool
+---@field bLimitPitchAndYaw bool
+---@field YawLimit float
+---@field PitchLimit float
+---@field OriginFieldOfView float
+---@field ModifyFreeCameraRotation ULuaDelegateModifyFreeCameraRotation
+---@field CameraRotatorOffset FRotator
+---@field bActiveCameraRotatorOffset bool

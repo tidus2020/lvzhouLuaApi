@@ -1,0 +1,3 @@
+---@class FUGCCommonItemType
+---@field Type int32
+---@field SubType int32

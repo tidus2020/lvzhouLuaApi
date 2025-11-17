@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPostNotifyBulletNearTargetDelegate
+---@field Add:fun(Callback:fun(bIsNear:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsNear:bool),DelegateWrapper:UObject)

@@ -1,0 +1,10 @@
+---@class UAttrModifyInterface:UInterface
+---@field SetAttrValue:fun(AttrName:FString,NewVal:float,Reason:int32)
+---@field AddAttrValue:fun(AttrName:FString,AddVal:float,Reason:int32)
+---@field GetAttributeValuePercentage:fun(AttrName:FString):float
+---@field GetAttributeValueMin:fun(AttrName:FString):float
+---@field GetAttributeValueMax:fun(AttrName:FString):float
+---@field GetAttributeValue:fun(AttrName:FString):float
+---@field SetAttributeGroup:fun(InGroup:int32,InRegister:bool)
+---@field GetAttrModifyRelevantActors:fun():ULuaArrayHelper
+---@field GetAttrModifyComponent:fun():UAttrModifyComponent

@@ -1,0 +1,3 @@
+---@class eBattleFieldMode
+---@field Breakthrough int32
+---@field ConquestMode int32

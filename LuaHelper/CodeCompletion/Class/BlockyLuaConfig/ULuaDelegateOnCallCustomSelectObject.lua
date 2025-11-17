@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnCallCustomSelectObject
+---@field Add:fun(Callback:fun(CustomClickType:FString,Desc:UObjectDesc,followers:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CustomClickType:FString,Desc:UObjectDesc,followers:ULuaArrayHelper),DelegateWrapper:UObject)

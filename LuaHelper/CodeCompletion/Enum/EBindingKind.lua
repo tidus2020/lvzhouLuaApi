@@ -1,0 +1,3 @@
+---@class EBindingKind
+---@field Function int32
+---@field Property int32

@@ -1,0 +1,3 @@
+---@class UBTTask_UGC_Wait:UBTTaskNode
+---@field WaitTime float
+---@field RandomDeviation float

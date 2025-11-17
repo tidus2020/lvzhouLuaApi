@@ -1,0 +1,2 @@
+---@class UEventDataCollectionKeys_TeamDataChanged:UEventDataCollectionKeys
+---@field GetAliveTeamCount fun(ReturnValue:FString)

@@ -1,0 +1,3 @@
+---@class ESourceBusChannels
+---@field Mono int32
+---@field Stereo int32

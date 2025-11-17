@@ -1,0 +1,4 @@
+---@class FWaterDropItemData
+---@field HostActor AActor
+---@field DropLocation FVector
+---@field DropID int32

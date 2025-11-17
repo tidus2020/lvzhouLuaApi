@@ -1,0 +1,2 @@
+---@class UUAESkillPickerFilter_IgnoreNotBlockCollisionResponses:UUTSkillPickerFilter
+---@field TargetCollisionChannel ECollisionChannel

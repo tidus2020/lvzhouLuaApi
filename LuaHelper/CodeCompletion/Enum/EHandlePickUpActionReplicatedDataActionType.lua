@@ -1,0 +1,5 @@
+---@class EHandlePickUpActionReplicatedDataActionType
+---@field EHandlePickUpActionReplicatedDataActionType_None int32
+---@field EHandlePickUpActionReplicatedDataActionType_PickUpWeapon int32
+---@field EHandlePickUpActionReplicatedDataActionType_PickUpPlayerEquipment int32
+---@field EHandlePickUpActionReplicatedDataActionType_PutDownlayerEquipment int32

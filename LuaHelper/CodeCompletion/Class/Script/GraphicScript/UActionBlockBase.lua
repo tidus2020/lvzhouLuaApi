@@ -1,0 +1,3 @@
+---@class UActionBlockBase:UBlock
+---@field ActionName FString
+---@field BlockDisplay FString

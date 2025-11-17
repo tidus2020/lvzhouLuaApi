@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerHitFireBtnDelegate
+---@field Add:fun(Callback:fun(isRightBtn:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(isRightBtn:bool),DelegateWrapper:UObject)

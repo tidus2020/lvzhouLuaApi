@@ -1,0 +1,3 @@
+---@class UUAESkillAction_ShowPrompt:UUAESkillAction
+---@field ShowPrompt bool
+---@field PromptID int32

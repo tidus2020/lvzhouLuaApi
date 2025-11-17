@@ -1,0 +1,4 @@
+---@class BeamModifierType
+---@field PEB2MT_Source int32
+---@field PEB2MT_Target int32
+---@field PEB2MT_MAX int32

@@ -1,0 +1,115 @@
+---@class USplineComponent:UPrimitiveComponent
+---@field FindTransformClosestToWorldLocation:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace,bUseScale:bool):FTransform
+---@field FindScaleClosestToWorldLocation:fun(WorldLocation:FVector):FVector
+---@field FindRollClosestToWorldLocation:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace):float
+---@field FindRightVectorClosestToWorldLocation:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field FindUpVectorClosestToWorldLocation:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field FindRotationClosestToWorldLocation:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace):FRotator
+---@field FindTangentClosestToWorldLocation:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field FindDirectionClosestToWorldLocation:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field FindLocationClosestToWorldLocation:fun(WorldLocation:FVector,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field FindInputKeyClosestToWorldLocation:fun(WorldLocation:FVector):float
+---@field GetScaleAtTime:fun(Time:float,bUseConstantVelocity:bool):FVector
+---@field GetRollAtTime:fun(Time:float,CoordinateSpace:ESplineCoordinateSpace,bUseConstantVelocity:bool):float
+---@field GetTransformAtTime:fun(Time:float,CoordinateSpace:ESplineCoordinateSpace,bUseConstantVelocity:bool,bUseScale:bool):FTransform
+---@field GetRightVectorAtTime:fun(Time:float,CoordinateSpace:ESplineCoordinateSpace,bUseConstantVelocity:bool):FVector
+---@field GetUpVectorAtTime:fun(Time:float,CoordinateSpace:ESplineCoordinateSpace,bUseConstantVelocity:bool):FVector
+---@field GetWorldRotationAtTime:fun(Time:float,bUseConstantVelocity:bool):FRotator
+---@field GetRotationAtTime:fun(Time:float,CoordinateSpace:ESplineCoordinateSpace,bUseConstantVelocity:bool):FRotator
+---@field GetTangentAtTime:fun(Time:float,CoordinateSpace:ESplineCoordinateSpace,bUseConstantVelocity:bool):FVector
+---@field GetWorldDirectionAtTime:fun(Time:float,bUseConstantVelocity:bool):FVector
+---@field GetDirectionAtTime:fun(Time:float,CoordinateSpace:ESplineCoordinateSpace,bUseConstantVelocity:bool):FVector
+---@field GetWorldLocationAtTime:fun(Time:float,bUseConstantVelocity:bool):FVector
+---@field GetLocationAtTime:fun(Time:float,CoordinateSpace:ESplineCoordinateSpace,bUseConstantVelocity:bool):FVector
+---@field GetTransformAtDistanceAlongSpline:fun(Distance:float,CoordinateSpace:ESplineCoordinateSpace,bUseScale:bool):FTransform
+---@field GetScaleAtDistanceAlongSpline:fun(Distance:float):FVector
+---@field GetRollAtDistanceAlongSpline:fun(Distance:float,CoordinateSpace:ESplineCoordinateSpace):float
+---@field GetRightVectorAtDistanceAlongSpline:fun(Distance:float,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetUpVectorAtDistanceAlongSpline:fun(Distance:float,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetWorldRotationAtDistanceAlongSpline:fun(Distance:float):FRotator
+---@field GetRotationAtDistanceAlongSpline:fun(Distance:float,CoordinateSpace:ESplineCoordinateSpace):FRotator
+---@field GetWorldTangentAtDistanceAlongSpline:fun(Distance:float):FVector
+---@field GetTangentAtDistanceAlongSpline:fun(Distance:float,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetWorldDirectionAtDistanceAlongSpline:fun(Distance:float):FVector
+---@field GetDirectionAtDistanceAlongSpline:fun(Distance:float,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetWorldLocationAtDistanceAlongSpline:fun(Distance:float):FVector
+---@field GetLocationAtDistanceAlongSpline:fun(Distance:float,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetTimeAtDistanceAlongSpline:fun(Distance:float):float
+---@field GetInputKeyAtDistanceAlongSpline:fun(Distance:float):float
+---@field GetDefaultUpVector:fun(CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field SetDefaultUpVector:fun(UpVector:FVector,CoordinateSpace:ESplineCoordinateSpace)
+---@field GetSplineLength:fun():float
+---@field GetDistanceAlongSplineAtSplinePoint:fun(PointIndex:int32):float
+---@field GetLocalLocationAndTangentAtSplinePoint:fun(PointIndex:int32,LocalLocation:FVector,LocalTangent:FVector):FVector:FVector
+---@field GetLocationAndTangentAtSplinePoint:fun(PointIndex:int32,Location:FVector,Tangent:FVector,CoordinateSpace:ESplineCoordinateSpace):FVector:FVector
+---@field GetTransformAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace,bUseScale:bool):FTransform
+---@field GetScaleAtSplinePoint:fun(PointIndex:int32):FVector
+---@field GetRollAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace):float
+---@field GetRightVectorAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetUpVectorAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetRotationAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace):FRotator
+---@field GetLeaveTangentAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetArriveTangentAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetTangentAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetDirectionAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetWorldLocationAtSplinePoint:fun(PointIndex:int32):FVector
+---@field GetLocationAtSplinePoint:fun(PointIndex:int32,CoordinateSpace:ESplineCoordinateSpace):FVector
+---@field GetNumberOfSplinePoints:fun():int32
+---@field SetSplinePointType:fun(PointIndex:int32,Type:ESplinePointType,bUpdateSpline:bool)
+---@field GetSplinePointType:fun(PointIndex:int32):ESplinePointType
+---@field SetUpVectorAtSplinePoint:fun(PointIndex:int32,InUpVector:FVector,CoordinateSpace:ESplineCoordinateSpace,bUpdateSpline:bool)
+---@field SetTangentsAtSplinePoint:fun(PointIndex:int32,InArriveTangent:FVector,InLeaveTangent:FVector,CoordinateSpace:ESplineCoordinateSpace,bUpdateSpline:bool)
+---@field SetTangentAtSplinePoint:fun(PointIndex:int32,InTangent:FVector,CoordinateSpace:ESplineCoordinateSpace,bUpdateSpline:bool)
+---@field SetWorldLocationAtSplinePoint:fun(PointIndex:int32,InLocation:FVector)
+---@field SetLocationAtSplinePoint:fun(PointIndex:int32,InLocation:FVector,CoordinateSpace:ESplineCoordinateSpace,bUpdateSpline:bool)
+---@field SetSplineLocalPoints:fun(Points:ULuaArrayHelper)
+---@field SetSplineWorldPoints:fun(Points:ULuaArrayHelper)
+---@field SetSplinePoints:fun(Points:ULuaArrayHelper,CoordinateSpace:ESplineCoordinateSpace,bUpdateSpline:bool)
+---@field AddSplineLocalPoint:fun(Position:FVector)
+---@field AddSplineWorldPoint:fun(Position:FVector)
+---@field RemoveSplinePoint:fun(Index:int32,bUpdateSpline:bool)
+---@field AddSplinePointAtIndex:fun(Position:FVector,Index:int32,CoordinateSpace:ESplineCoordinateSpace,bUpdateSpline:bool)
+---@field AddSplinePoint:fun(Position:FVector,CoordinateSpace:ESplineCoordinateSpace,bUpdateSpline:bool)
+---@field AddPoints:fun(Points:ULuaArrayHelper,bUpdateSpline:bool)
+---@field AddPoint:fun(Point:FSplinePoint,bUpdateSpline:bool)
+---@field ClearSplinePoints:fun(bUpdateSpline:bool)
+---@field IsClosedLoop:fun():bool
+---@field SetClosedLoopAtPosition:fun(bInClosedLoop:bool,Key:float,bUpdateSpline:bool)
+---@field SetClosedLoop:fun(bInClosedLoop:bool,bUpdateSpline:bool)
+---@field SetDrawDebug:fun(bShow:bool)
+---@field EditorNormalizeSplineTangent:fun()
+---@field EditorSnapToGround:fun()
+---@field SetSelectedSplineSegmentColor:fun(SegmentColor:FLinearColor)
+---@field SetUnselectedSplineSegmentColor:fun(SegmentColor:FLinearColor)
+---@field GetDistanceAlongSplineAtSplineInputKey:fun(InKey:float):float
+---@field UpdateSpline:fun()
+---@field SplineCurves FSplineCurves
+---@field SplineInfo_DEPRECATED FInterpCurveVector
+---@field SplineRotInfo_DEPRECATED FInterpCurveQuat
+---@field SplineScaleInfo_DEPRECATED FInterpCurveVector
+---@field SplineReparamTable_DEPRECATED FInterpCurveFloat
+---@field bAllowSplineEditingPerInstance_DEPRECATED bool
+---@field ReparamStepsPerSegment int32
+---@field Duration float
+---@field bStationaryEndpoints bool
+---@field bSplineHasBeenEdited bool
+---@field bModifiedByConstructionScript bool
+---@field bInputSplinePointsToConstructionScript bool
+---@field bDrawDebug bool
+---@field bClosedLoop bool
+---@field bLoopPositionOverride bool
+---@field LoopPosition float
+---@field DefaultUpVector FVector
+---@field bUseConfigRotation bool
+---@field bUseConfigRotationXY bool
+---@field EditorUnselectedSplineSegmentColor FLinearColor
+---@field EditorSelectedSplineSegmentColor FLinearColor
+---@field bAllowDiscontinuousSpline bool
+---@field bShouldVisualizeScale bool
+---@field ScaleVisualizationWidth float
+---@field PostionModifyer USplineComponentEditorModifer
+---@field SelectedIndexs ULuaSetHelper
+---@field SnappingType ESplineSnappingType
+---@field SnapInterval float
+---@field SnapTopDownRange FVector2D
+---@field TraceLength float

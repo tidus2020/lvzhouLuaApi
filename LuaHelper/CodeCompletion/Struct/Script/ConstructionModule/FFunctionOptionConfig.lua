@@ -1,0 +1,9 @@
+---@class FFunctionOptionConfig
+---@field bUseLuaFuntion bool
+---@field LuaTriggerFunctionName FString
+---@field TriggerFunction FName
+---@field bExcuteClient bool
+---@field bPersistent bool
+---@field Priority int32
+---@field Icon FSoftObjectPath
+---@field HighlightIcon FSoftObjectPath

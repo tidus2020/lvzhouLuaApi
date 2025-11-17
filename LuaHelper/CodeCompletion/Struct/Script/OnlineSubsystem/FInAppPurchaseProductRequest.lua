@@ -1,0 +1,3 @@
+---@class FInAppPurchaseProductRequest
+---@field ProductIdentifier FString
+---@field bIsConsumable bool

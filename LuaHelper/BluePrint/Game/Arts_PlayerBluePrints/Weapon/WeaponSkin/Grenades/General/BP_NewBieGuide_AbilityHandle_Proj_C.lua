@@ -1,0 +1,1 @@
+---@class BP_NewBieGuide_AbilityHandle_Proj_C:UBackpackWeaponNewbieGuideAbilityHandle

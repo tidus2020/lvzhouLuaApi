@@ -1,0 +1,9 @@
+---@class UComparePlayerTraceCondition:UCompareBaseCondition
+---@field bRayTrace bool
+---@field TraceRadiusOffset float
+---@field TraceDisanceOffset float
+---@field ChannelList ULuaArrayHelper
+---@field bTargetClassIsIgnore bool
+---@field TargetClass ULuaArrayHelper
+---@field ParamList ULuaArrayHelper
+---@field TraceHitInfoList ULuaArrayHelper

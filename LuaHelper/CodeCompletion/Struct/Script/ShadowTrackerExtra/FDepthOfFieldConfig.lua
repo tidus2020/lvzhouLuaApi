@@ -1,0 +1,19 @@
+---@class FDepthOfFieldConfig
+---@field DepthOfFieldName FName
+---@field DepthOfFieldMethod EDepthOfFieldMethod
+---@field bMobileHQGaussian uint8
+---@field DepthOfFieldFocalDistance float
+---@field DepthOfFieldNearTransitionRegion float
+---@field DepthOfFieldFarTransitionRegion float
+---@field DepthOfFieldScale float
+---@field DepthOfFieldNearBlurSize float
+---@field DepthOfFieldFarBlurSize float
+---@field bOverride_DepthOfFieldMethod uint8
+---@field bOverride_MobileHQGaussian uint8
+---@field bOverride_DepthOfFieldFocalDistance uint8
+---@field bOverride_DepthOfFieldNearTransitionRegion uint8
+---@field bOverride_DepthOfFieldFarTransitionRegion uint8
+---@field bOverride_DepthOfFieldScale uint8
+---@field bOverride_DepthOfFieldNearBlurSize uint8
+---@field bOverride_DepthOfFieldFarBlurSize uint8
+---@field Priority int32

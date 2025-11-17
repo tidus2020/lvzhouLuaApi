@@ -1,0 +1,4 @@
+---@class AUAETriggerArea:AActor
+---@field DescTag FName
+---@field Enter_EventsList ULuaArrayHelper
+---@field Leave_EventsList ULuaArrayHelper

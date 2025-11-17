@@ -1,0 +1,2 @@
+---@class FWeaponMatParamList
+---@field MatParamList ULuaArrayHelper

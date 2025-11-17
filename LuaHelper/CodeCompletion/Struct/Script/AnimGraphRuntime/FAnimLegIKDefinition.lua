@@ -1,0 +1,8 @@
+---@class FAnimLegIKDefinition
+---@field IKFootBone FBoneReference
+---@field FKFootBone FBoneReference
+---@field NumBonesInLimb int32
+---@field FootBoneForwardAxis EAxis
+---@field bEnableRotationLimit bool
+---@field MinRotationAngle float
+---@field bEnableKneeTwistCorrection bool

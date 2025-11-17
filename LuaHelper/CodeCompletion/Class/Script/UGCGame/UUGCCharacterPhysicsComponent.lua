@@ -1,0 +1,37 @@
+---@class UUGCCharacterPhysicsComponent:UActorComponent
+---@field GetSimulatePhysicsType:fun():ESimulatePhysicsType
+---@field SetEnabled:fun(InEnabled:bool)
+---@field SetCharacterMovementActive:fun(_bIsActive:bool)
+---@field SetSimulatePhysics:fun(bInEnabled:bool)
+---@field ActivatePhysics:fun()
+---@field FindGround:fun():bool
+---@field IsOnGround:fun():bool
+---@field GetTouchGroundVelocity:fun():FVector
+---@field GetVelocity:fun():FVector
+---@field StopImpulseSimulate:fun():bool
+---@field StartImpulseSimulateIgnorBlock:fun(DesPos:FVector,InVelocity:FVector,InIgnorBlockTime:float):bool
+---@field StartImpulseSimulate:fun(InVelocity:FVector,PreventPenetration:bool):bool
+---@field StopSkillSimulate:fun():bool
+---@field StartSkillSimulate:fun(InVelocity:FVector,PreventPenetration:bool):bool
+---@field AddVelocity:fun(InVelocity:FVector)
+---@field SetVelocity:fun(InVelocity:FVector,SimulateType:ESimulatePhysicsType)
+---@field bEnabled bool
+---@field VelocityDampingOnGround float
+---@field VelocityDampingInMidAir float
+---@field StepHeight float
+---@field StepHeightCapsuleRadiusFactor float
+---@field TestPassWallCapsuleHeightScaleForSkill float
+---@field MaxVelocityForSimulation float
+---@field VehicleHitFeedBack float
+---@field VehicleImpluseScale float
+---@field HorizontalVelocitySquaredForSimulate float
+---@field ResetSimulatePreventPenetrationTime float
+---@field LinkJumpVelocityAngle int32
+---@field LinkJumpVelocityValue int32
+---@field OnSimpleCharacterPhysicsStopped ULuaMulticastDelegateOnSimpleCharacterPhysicsStopped
+---@field bPreventPenetration bool
+---@field FindGroundTraceType ECustomQueryMobilityType
+---@field bSimulateConstraintOnNavMesh bool
+---@field SimulateFilterClass UClass
+---@field SimulateProjectNavExtend FVector
+---@field CharacterMovement UCharacterMovementComponent

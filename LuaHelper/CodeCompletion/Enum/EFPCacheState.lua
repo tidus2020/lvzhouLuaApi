@@ -1,0 +1,4 @@
+---@class EFPCacheState
+---@field Auto int32
+---@field ForceCache int32
+---@field ForceRedraw int32

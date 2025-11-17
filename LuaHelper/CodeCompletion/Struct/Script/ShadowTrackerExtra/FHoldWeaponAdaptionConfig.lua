@@ -1,0 +1,3 @@
+---@class FHoldWeaponAdaptionConfig
+---@field DefaultAdaptionConfig FHoldWeaponBoneAdaption
+---@field PawnStateAdaptionConfig ULuaArrayHelper

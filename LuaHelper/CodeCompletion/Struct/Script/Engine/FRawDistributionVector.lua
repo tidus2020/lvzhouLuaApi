@@ -1,0 +1,6 @@
+---@class FRawDistributionVector
+---@field MinValue float
+---@field MaxValue float
+---@field MinValueVec FVector
+---@field MaxValueVec FVector
+---@field Distribution UDistributionVector

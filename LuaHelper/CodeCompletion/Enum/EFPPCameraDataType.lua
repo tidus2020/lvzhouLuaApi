@@ -1,0 +1,5 @@
+---@class EFPPCameraDataType
+---@field EFPPCameraType_InVehicle int32
+---@field EFPPCameraType_Shoveling int32
+---@field EFPPCameraType_PopKartAccelerate int32
+---@field EFPPCameraType_Max int32

@@ -1,0 +1,12 @@
+---@class USTTankVehicleAnimInstance:USTVehicleAnimInstance
+---@field WheelPerimeter float
+---@field WheelRadius float
+---@field Turrent AVehicleShootWeapon
+---@field TurrentAnimInstance UVehWeaponAnimInstanceBase
+---@field LeftTrackRotator FRotator
+---@field RightTrackRotator FRotator
+---@field TurretSocketName FName
+---@field TurrentPitch float
+---@field TurrentYaw float
+---@field Tank ASTExtraTankVehicle
+---@field SecondaryWeaponsInfoConfigs ULuaArrayHelper

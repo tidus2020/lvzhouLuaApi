@@ -1,0 +1,13 @@
+---@class APeacefullZoneVolume:ATriggerSphere
+---@field CheckLeaveOutPlayer:fun()
+---@field IsPlayerInVolume:fun(InPlayerKey:uint32):bool
+---@field OnTriggerExit:fun(OverlappedActor:AActor,Other:AActor)
+---@field OnTriggerEnter:fun(OverlappedActor:AActor,Other:AActor)
+---@field PlayersInVolume ULuaArrayHelper
+---@field IgnoreCharacterClass ULuaArrayHelper
+---@field EnterMsgID int32
+---@field LeaveMsgID int32
+---@field IsInvincible bool
+---@field CheckLeaveOutTime float
+---@field CheckLeaveOutDistanceScale float
+---@field LifeTime float

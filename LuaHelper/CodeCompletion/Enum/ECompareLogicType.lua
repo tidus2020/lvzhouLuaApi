@@ -1,0 +1,9 @@
+---@class ECompareLogicType
+---@field Equal int32
+---@field NearlyEqual int32
+---@field NotEqual int32
+---@field NotNearlyEqual int32
+---@field Greater int32
+---@field GreaterEqual int32
+---@field Less int32
+---@field LessEqual int32

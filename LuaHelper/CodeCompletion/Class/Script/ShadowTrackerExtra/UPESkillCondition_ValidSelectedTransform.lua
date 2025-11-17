@@ -1,0 +1,3 @@
+---@class UPESkillCondition_ValidSelectedTransform:UPESkillConditionBase
+---@field CheckCondition:fun():bool
+---@field TransformCondition EPESkillTransformConditionType

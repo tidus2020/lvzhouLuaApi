@@ -1,0 +1,4 @@
+---@class FAnimationTransitionRule
+---@field RuleToExecute FName
+---@field TransitionReturnVal bool
+---@field TransitionIndex int32

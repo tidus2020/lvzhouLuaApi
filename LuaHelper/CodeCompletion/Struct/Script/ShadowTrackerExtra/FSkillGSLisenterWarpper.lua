@@ -1,0 +1,2 @@
+---@class FSkillGSLisenterWarpper
+---@field ListenerBase UGSListenerBase

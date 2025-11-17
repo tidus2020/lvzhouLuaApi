@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCircleStateChangedDelegate
+---@field Add:fun(Callback:fun(CircleIndex:int32,MaxCircleIndex:int32,CircleStatus:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CircleIndex:int32,MaxCircleIndex:int32,CircleStatus:uint8),DelegateWrapper:UObject)

@@ -1,0 +1,7 @@
+---@class FUniversalTaskGraphNodeClassData
+---@field AssetName FString
+---@field GeneratedClassPackage FString
+---@field ClassName FString
+---@field Category FText
+---@field DisplayName FString
+---@field DisplayCategory FString

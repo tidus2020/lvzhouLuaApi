@@ -1,0 +1,14 @@
+---@class UAmphibiousFollowVehicleComponent:UFollowVehicleBaseComponent
+---@field GetCurrentConsumeFuel:fun(LinVelKMH:float,StratagyArray:ULuaArrayHelper,DeltaTime:float):float,ULuaArrayHelper
+---@field GetOwnerAmphibiousVehicle:fun():ASTExtraAmphibiousVehicle
+---@field GetMovementComp4W:fun():USTExtraVehicleMovementComponent4W
+---@field LandModifyVelocityFollowVehicleCalculatorTemplate UClass
+---@field LandModifyVelocityFollowVehicleCalculator UModifyVelocityFollowVehicleCalculator
+---@field WaterModifyVelocityFollowVehicleCalculatorTemplate UClass
+---@field WaterModifyVelocityFollowVehicleCalculator UModifyVelocityFollowVehicleCalculator
+---@field ShouldHandBrakeSpeedThreshold float
+---@field LandFollowConsumeFuelStratagy ULuaArrayHelper
+---@field WaterFollowConsumeFuelStratagy ULuaArrayHelper
+---@field MovementComp4W USTExtraVehicleMovementComponent4W
+---@field OwnerAmphibiousVehicle ASTExtraAmphibiousVehicle
+---@field TargetFollowSpeed float

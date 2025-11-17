@@ -1,0 +1,7 @@
+---@class UCustomAlignTimeComponent:UActorComponent
+---@field ServerWorldTime fun(WorldContextObject:UObject):float
+---@field GetServerWorldTime:fun():double
+---@field EnableAutoTick:fun(Enable:bool)
+---@field KeepTickTime float
+---@field AutoTick int32
+---@field EndTickTime float

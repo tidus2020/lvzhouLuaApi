@@ -1,0 +1,2 @@
+---@class UUNGCondition_MotorgliderFly:USTNewbieGuideConditionBase
+---@field SpeedInKm float

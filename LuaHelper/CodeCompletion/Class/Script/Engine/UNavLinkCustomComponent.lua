@@ -1,0 +1,17 @@
+---@class UNavLinkCustomComponent:UNavRelevantComponent
+---@field NavLinkUserId uint32
+---@field EnabledAreaClass UClass
+---@field DisabledAreaClass UClass
+---@field LinkRelativeStart FVector
+---@field LinkRelativeEnd FVector
+---@field LinkDirection ENavLinkDirection
+---@field bLinkEnabled uint8
+---@field bNotifyWhenEnabled uint8
+---@field bNotifyWhenDisabled uint8
+---@field bCreateBoxObstacle uint8
+---@field ObstacleOffset FVector
+---@field ObstacleExtent FVector
+---@field ObstacleAreaClass UClass
+---@field BroadcastRadius float
+---@field BroadcastInterval float
+---@field BroadcastChannel ECollisionChannel

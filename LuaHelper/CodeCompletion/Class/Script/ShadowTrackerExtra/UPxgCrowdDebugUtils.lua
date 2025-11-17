@@ -1,0 +1,3 @@
+---@class UPxgCrowdDebugUtils:UActorComponent
+---@field RPC_FramePrimitives:fun(Timestamp:float,Primitives:FFrameDebugPrimitives)
+---@field FramePrimitives FFrameDebugPrimitives

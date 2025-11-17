@@ -1,0 +1,5 @@
+---@class ETrackActiveCondition
+---@field ETAC_Always int32
+---@field ETAC_GoreEnabled int32
+---@field ETAC_GoreDisabled int32
+---@field ETAC_MAX int32

@@ -1,0 +1,4 @@
+---@class FExpandableAreaStyle
+---@field CollapsedImage FSlateBrush
+---@field ExpandedImage FSlateBrush
+---@field RolloutAnimationSeconds float

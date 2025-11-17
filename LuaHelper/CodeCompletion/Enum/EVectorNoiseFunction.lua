@@ -1,0 +1,7 @@
+---@class EVectorNoiseFunction
+---@field VNF_CellnoiseALU int32
+---@field VNF_VectorALU int32
+---@field VNF_GradientALU int32
+---@field VNF_CurlALU int32
+---@field VNF_VoronoiALU int32
+---@field VNF_MAX int32

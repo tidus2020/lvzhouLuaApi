@@ -1,0 +1,3 @@
+---@class EUGCHatredType
+---@field Sense int32
+---@field Damage int32

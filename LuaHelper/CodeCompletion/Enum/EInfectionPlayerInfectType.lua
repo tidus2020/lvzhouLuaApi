@@ -1,0 +1,19 @@
+---@class EInfectionPlayerInfectType
+---@field InvalidInfectType int32
+---@field Human int32
+---@field Superman int32
+---@field InfectedMan int32
+---@field AdvancedInfectedMan int32
+---@field SpeedInfected int32
+---@field InvisInfected int32
+---@field HookInfected int32
+---@field PowerAdvInfected int32
+---@field FrozenAdvInfected int32
+---@field PowerSuperMan int32
+---@field DragonSuperMan int32
+---@field Faker int32
+---@field ForgingIron int32
+---@field Enchanting int32
+---@field IronFist int32
+---@field Phoenix int32
+---@field Titan int32

@@ -1,0 +1,7 @@
+---@class UUAESkillAction_ApplyPersistEffect:UUAESkillActionBP
+---@field OnUnApplyPersistEffect:fun(PersistEffect:UPersistEffectBase,Reason:EPersistEffectUnApplyReason)
+---@field TargetPicker UUAESkillPicker
+---@field PersistEffectClass UClass
+---@field bWhetherStopEffectAfterStopSkill bool
+---@field bWhetherStopEffectAfterPhaseStop bool
+---@field FailAction UUTSkillAction

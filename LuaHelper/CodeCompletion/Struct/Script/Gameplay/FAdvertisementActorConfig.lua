@@ -1,0 +1,9 @@
+---@class FAdvertisementActorConfig
+---@field Id int32
+---@field ResPath FString
+---@field HttpImgPath FString
+---@field Loc FVector
+---@field Rot FRotator
+---@field Scale FVector
+---@field HideWhenFighting bool
+---@field bAdvertisementOnlyVisibleToObserver bool

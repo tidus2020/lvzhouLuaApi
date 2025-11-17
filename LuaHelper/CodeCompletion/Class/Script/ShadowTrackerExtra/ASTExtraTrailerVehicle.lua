@@ -1,0 +1,33 @@
+---@class ASTExtraTrailerVehicle:ASTExtraWheeledVehicle
+---@field UpdateHookAndTransform:fun(TrailerExtraParams:FTrailerServerMoveDataInfo)
+---@field OnRep_ParentVehicle:fun(OldParentVehicle:ASTExtraVehicleBase)
+---@field BreakHook:fun()
+---@field ConnectVehicle:fun(InParentVehicle:ASTExtraVehicleBase)
+---@field ShowDisConnectBtn:fun(playercontroller:ASTExtraPlayerController):bool
+---@field ShowConnectBtn:fun(playercontroller:ASTExtraPlayerController):bool
+---@field HookComstraint UPhysicsConstraintComponent
+---@field CanHookDistanceSqr float
+---@field TickHookPointInterval float
+---@field ParentVehicle ASTExtraVehicleBase
+---@field bUseVehicleConstraintLinkComp bool
+---@field VehicleConstraintLinkComp UVehicleConstraintLinkComponent
+---@field VehicleHookMesh UStaticMeshComponent
+---@field HarnessTailSocketName FName
+---@field HarnessHeadSocketName FName
+---@field HardLinkLength float
+---@field bUseTrailerSelfSync bool
+---@field fFrontWheelAxleAngle float
+---@field vFLeftWheelOffset FVector
+---@field vFRightWheelOffset FVector
+---@field fFrontWheelRaidus float
+---@field bTickUpdateConnect bool
+---@field bConnectedWhenBorn bool
+---@field TickTryConnectBornInterval float
+---@field BornCheckOverlapBox FVector
+---@field fPlayLowSpeedEffect float
+---@field fPlayHighSpeedEffect float
+---@field VehicleHighSpeedEffect FName
+---@field VehicleLowSpeedEffect FName
+---@field VehicleJumpEffect FName
+---@field VehicleConnect1Effect FName
+---@field VehicleConnect2Effect FName

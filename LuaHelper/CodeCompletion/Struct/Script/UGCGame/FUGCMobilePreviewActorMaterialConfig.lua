@@ -1,0 +1,3 @@
+---@class FUGCMobilePreviewActorMaterialConfig
+---@field NormalRootMaterial UMaterialInterface
+---@field DitherMaterial UMaterialInterface

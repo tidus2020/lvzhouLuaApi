@@ -1,0 +1,2 @@
+---@class FDirectoryPath
+---@field Path FString

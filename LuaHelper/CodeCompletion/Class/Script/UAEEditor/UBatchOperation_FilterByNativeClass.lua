@@ -1,0 +1,2 @@
+---@class UBatchOperation_FilterByNativeClass:UBatchOperationARFilter
+---@field NativeClass UClass

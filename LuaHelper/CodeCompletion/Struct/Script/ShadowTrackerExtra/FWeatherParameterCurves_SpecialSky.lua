@@ -1,0 +1,5 @@
+---@class FWeatherParameterCurves_SpecialSky
+---@field SpecialSkyBasicBlendColor UCurveLinearColor
+---@field SpecialSkyBrightness UCurveFloat
+---@field SpecialSkyColor UCurveLinearColor
+---@field SpecialSkyRotation UCurveFloat

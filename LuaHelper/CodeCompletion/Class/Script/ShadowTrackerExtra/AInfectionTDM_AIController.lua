@@ -1,0 +1,1 @@
+---@class AInfectionTDM_AIController:ANewFakePlayerAIController

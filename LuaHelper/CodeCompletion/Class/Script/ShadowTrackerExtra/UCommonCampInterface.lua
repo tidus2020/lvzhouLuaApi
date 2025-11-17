@@ -1,0 +1,4 @@
+---@class UCommonCampInterface:UInterface
+---@field GetCampRelationWithActor:fun(Actor:AActor):ECampRelation
+---@field GetCampRelationWithCampID:fun(CampID:int32):ECampRelation
+---@field GetCampID:fun():int32

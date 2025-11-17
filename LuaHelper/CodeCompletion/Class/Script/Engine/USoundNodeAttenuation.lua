@@ -1,0 +1,4 @@
+---@class USoundNodeAttenuation:USoundNode
+---@field AttenuationSettings USoundAttenuation
+---@field AttenuationOverrides FSoundAttenuationSettings
+---@field bOverrideAttenuation uint8

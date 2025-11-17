@@ -1,0 +1,1 @@
+---@class UReferenceViewerSchema:UEdGraphSchema

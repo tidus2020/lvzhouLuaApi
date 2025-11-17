@@ -1,0 +1,3 @@
+---@class FPlayerDoneDataArrayWrapper
+---@field DoneCount int32
+---@field TypeID int32

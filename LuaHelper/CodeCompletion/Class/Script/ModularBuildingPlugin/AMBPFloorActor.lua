@@ -1,0 +1,20 @@
+---@class AMBPFloorActor:AActor
+---@field BuildingWalls ULuaArrayHelper
+---@field BuildingFloors ULuaArrayHelper
+---@field ThisGrid FGridX
+---@field GridScale float
+---@field GridX int32
+---@field GridY int32
+---@field SelectGridRad int32
+---@field Grid_StaticMesh UStaticMesh
+---@field OuterMaterial FMaterialStruct
+---@field InnerMaterial FMaterialStruct
+---@field SelecetSpawnParam UInstancedStaticMeshComponent
+---@field RotationForNewBuildingFloors FRotator
+---@field ChangeFloorActorLocation FVector
+---@field HeightOfGrid float
+---@field DeferredDeleteWalls ULuaArrayHelper
+---@field DeferredDeleteFloors ULuaArrayHelper
+---@field bOneWallMode bool
+---@field bFloorUnderGridCell bool
+---@field SelectedBuildingMode EBuildingMode

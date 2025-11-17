@@ -1,0 +1,8 @@
+---@class UUAESkillPicker_DistanceForInfectionTDM:UUAESkillPicker
+---@field DistMax float
+---@field DistMin float
+---@field TargetClass UClass
+---@field bIsInfectedMan bool
+---@field bIsHuman bool
+---@field MaxTargetsNum int32
+---@field bIncludeSelf bool

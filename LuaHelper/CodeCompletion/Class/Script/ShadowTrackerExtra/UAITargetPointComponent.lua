@@ -1,0 +1,12 @@
+---@class UAITargetPointComponent:UActorComponent
+---@field ShowConfigInfo:fun()
+---@field IsOverlapWithActor:fun(OverlapActor:AActor):bool
+---@field DebugTargetPointInfo:fun(PointType:FString)
+---@field GetProjectAttackPoint:fun(PointType:FString,ToProjectPoint:FVector,AttackerPoint:FVector):FVector
+---@field ReleaseTargetPoint:fun(PointType:FString,AIActor:AActor)
+---@field SelectTargetPoint:fun(PointType:FString,AIActor:AActor,NextPoint:bool):FVector
+---@field TargetPointMap ULuaMapHelper
+---@field OverlapComponentSelector FActorComponentSelector
+---@field CacheTargetPointMap ULuaMapHelper
+---@field OverlapComponentBox UBoxComponent
+---@field CacahePlayerInRange ULuaSetHelper

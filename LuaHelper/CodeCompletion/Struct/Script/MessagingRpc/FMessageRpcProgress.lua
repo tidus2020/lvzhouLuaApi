@@ -1,0 +1,4 @@
+---@class FMessageRpcProgress
+---@field Completion float
+---@field CallId FGuid
+---@field StatusText FString

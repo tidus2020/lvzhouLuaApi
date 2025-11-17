@@ -1,0 +1,2 @@
+---@class UAutoFetchAndReimportOption:UObject
+---@field bAutoReimportAfterFetch bool

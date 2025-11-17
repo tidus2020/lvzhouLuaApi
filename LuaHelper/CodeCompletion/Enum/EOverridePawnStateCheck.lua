@@ -1,0 +1,4 @@
+---@class EOverridePawnStateCheck
+---@field OverridePawnStateCheck_False int32
+---@field OverridePawnStateCheck_True int32
+---@field OverridePawnStateCheck_Skip int32

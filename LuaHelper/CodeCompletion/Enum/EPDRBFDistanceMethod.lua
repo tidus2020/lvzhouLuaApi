@@ -1,0 +1,7 @@
+---@class EPDRBFDistanceMethod
+---@field Euclidean int32
+---@field Quaternion int32
+---@field SwingAngle int32
+---@field TwistAngle int32
+---@field DefaultMethod int32
+---@field DirectionVector int32

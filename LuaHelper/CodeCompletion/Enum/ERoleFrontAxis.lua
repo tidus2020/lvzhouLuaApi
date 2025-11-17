@@ -1,0 +1,3 @@
+---@class ERoleFrontAxis
+---@field ERoleFrontAxis_X int32
+---@field ERoleFrontAxis_Y int32

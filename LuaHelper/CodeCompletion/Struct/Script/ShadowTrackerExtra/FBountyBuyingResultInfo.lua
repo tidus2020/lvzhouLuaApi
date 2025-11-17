@@ -1,0 +1,6 @@
+---@class FBountyBuyingResultInfo
+---@field ItemID int32
+---@field FinalBuyingCount int32
+---@field BuyingResult EBountyBuyingResultType
+---@field BountyBeforeBuying int32
+---@field BountyAfterBuying int32

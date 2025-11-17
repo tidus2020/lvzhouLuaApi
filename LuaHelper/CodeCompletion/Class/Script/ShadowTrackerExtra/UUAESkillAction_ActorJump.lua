@@ -1,0 +1,15 @@
+---@class UUAESkillAction_ActorJump:UUAESkillAction
+---@field OnActorLanded:fun(InHitResult:FHitResult)
+---@field HandleOnActorHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field DamagePicker UUAESkillPicker
+---@field Speed float
+---@field bShouldFollowTarget bool
+---@field JumpStartOffsetZ int32
+---@field JumpHighThreshold int32
+---@field bShouldCheckOverlap bool
+---@field MinDistanceFromTarget float
+---@field OverrideGravityZScale float
+---@field JumpSpeedRange FVector2D
+---@field JumpSpeedInterval float
+---@field OffsetOfTargetDir float
+---@field MaxPercentOffsetOfTargetDir float

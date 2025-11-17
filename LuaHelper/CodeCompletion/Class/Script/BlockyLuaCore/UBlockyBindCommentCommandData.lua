@@ -1,0 +1,3 @@
+---@class UBlockyBindCommentCommandData:UBlockyCommandData
+---@field Position FBlockPoint
+---@field CommentBlock UCommentBlock

@@ -1,0 +1,4 @@
+---@class USTExtraGameMagnitudeCalculation_Recovery_Moba:USTExtraGameMagnitudeCalculation_Recovery
+---@field LogFinalRecover:fun(Context:FGameMagnitudeContext,HeroHpRecoveryScale:float,HeroHpRecoveryReduceScale:float,FinalRecoveryValue:float)
+---@field LogCategory FName
+---@field HealthRecoverAttrSet UMobaHealthRecoverAttrSetDataAsset

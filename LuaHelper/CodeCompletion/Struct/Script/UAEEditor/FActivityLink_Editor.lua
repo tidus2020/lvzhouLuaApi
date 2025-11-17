@@ -1,0 +1,2 @@
+---@class FActivityLink_Editor
+---@field ShadowActivityLink FActivityLink

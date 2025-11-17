@@ -1,0 +1,3 @@
+---@class FInt32Interval
+---@field Min int32
+---@field Max int32

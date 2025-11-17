@@ -1,0 +1,3 @@
+---@class ENewWorldTaskNodeControlType
+---@field CTL_None int32
+---@field CTL_TraceButton int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNotifyIDIPStateChanged
+---@field Add:fun(Callback:fun(EnableIDSet:ULuaSetHelper,DisableSet:ULuaSetHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EnableIDSet:ULuaSetHelper,DisableSet:ULuaSetHelper),DelegateWrapper:UObject)

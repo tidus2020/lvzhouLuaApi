@@ -1,0 +1,5 @@
+---@class FBountyIncreaseStageItem
+---@field StageStartTime float
+---@field StageEndTime float
+---@field IncreaseStepInterval float
+---@field IncreaseCount int32

@@ -1,0 +1,1 @@
+---@class UWTACAggregateInterface:UInterface

@@ -1,0 +1,7 @@
+---@class FBakedStateExitTransition
+---@field CanTakeDelegateIndex int32
+---@field CustomResultNodeIndex int32
+---@field TransitionIndex int32
+---@field bDesiredTransitionReturnValue bool
+---@field bAutomaticRemainingTimeRule bool
+---@field PoseEvaluatorLinks ULuaArrayHelper

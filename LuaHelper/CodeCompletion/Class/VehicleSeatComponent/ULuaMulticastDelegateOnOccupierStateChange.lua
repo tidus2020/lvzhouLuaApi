@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOccupierStateChange
+---@field Add:fun(Callback:fun(LeaveOccupiers:ULuaArrayHelper,NowOccupiers:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LeaveOccupiers:ULuaArrayHelper,NowOccupiers:ULuaArrayHelper),DelegateWrapper:UObject)

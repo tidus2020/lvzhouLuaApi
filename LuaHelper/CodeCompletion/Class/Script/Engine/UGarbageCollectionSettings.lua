@@ -1,0 +1,17 @@
+---@class UGarbageCollectionSettings:UDeveloperSettings
+---@field TimeBetweenPurgingPendingKillObjects float
+---@field FlushStreamingOnGC uint8
+---@field AllowParallelGC uint8
+---@field IncrementalBeginDestroyEnabled uint8
+---@field CreateGCClusters uint8
+---@field ForbidCDOBeInCluster uint8
+---@field MergeGCClusters uint8
+---@field ActorClusteringEnabled uint8
+---@field BlueprintClusteringEnabled uint8
+---@field UseDisregardForGCOnDedicatedServers uint8
+---@field NumRetriesBeforeForcingGC int32
+---@field MinActorNumForActorCluster int32
+---@field MaxObjectsNotConsideredByGC int32
+---@field SizeOfPermanentObjectPool int32
+---@field MaxObjectsInGame int32
+---@field MaxObjectsInEditor int32

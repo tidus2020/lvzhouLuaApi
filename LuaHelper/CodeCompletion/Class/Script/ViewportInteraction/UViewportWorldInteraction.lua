@@ -1,0 +1,10 @@
+---@class UViewportWorldInteraction:UEditorWorldExtension
+---@field Interactors ULuaArrayHelper
+---@field ViewportTransformer UViewportTransformer
+---@field TransformGizmoActor ABaseTransformGizmo
+---@field SnapGridActor AActor
+---@field SnapGridMeshComponent UStaticMeshComponent
+---@field SnapGridMID UMaterialInstanceDynamic
+---@field DefaultMouseCursorInteractor UMouseCursorInteractor
+---@field ActorsToExcludeFromHitTest ULuaArrayHelper
+---@field AssetContainer UViewportInteractionAssetContainer

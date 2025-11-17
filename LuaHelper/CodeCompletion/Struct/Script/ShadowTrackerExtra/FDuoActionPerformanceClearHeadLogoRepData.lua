@@ -1,0 +1,4 @@
+---@class FDuoActionPerformanceClearHeadLogoRepData
+---@field WhoBeCleared ASTExtraBaseCharacter
+---@field WhereClear ASTExtraBaseCharacter
+---@field HeadLogoID int32

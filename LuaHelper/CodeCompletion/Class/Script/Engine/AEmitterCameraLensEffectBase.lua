@@ -1,0 +1,10 @@
+---@class AEmitterCameraLensEffectBase:AEmitter
+---@field PS_CameraEffect UParticleSystem
+---@field PS_CameraEffectNonExtremeContent_DEPRECATED UParticleSystem
+---@field BaseCamera APlayerCameraManager
+---@field RelativeTransform FTransform
+---@field BaseFOV float
+---@field bAllowMultipleInstances uint8
+---@field bResetWhenRetriggered uint8
+---@field EmittersToTreatAsSame ULuaArrayHelper
+---@field DistFromCamera_DEPRECATED float

@@ -1,0 +1,9 @@
+---@class FAnimNode_SequenceEvaluator
+---@field Sequence UAnimSequenceBase
+---@field ExplicitTime float
+---@field ExplicitTimeType ESequenceEvalTimeType
+---@field bShouldLoop bool
+---@field bTeleportToExplicitTime bool
+---@field StartPosition float
+---@field ReinitializationBehavior ESequenceEvalReinit
+---@field bReinitialized bool

@@ -1,0 +1,1 @@
+---@class UAnimNotifyState_TimedParticleEffect_AnimBPType:UAnimNotifyState_TimedParticleEffect

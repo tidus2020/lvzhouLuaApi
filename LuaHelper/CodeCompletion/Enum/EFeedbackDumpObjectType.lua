@@ -1,0 +1,6 @@
+---@class EFeedbackDumpObjectType
+---@field ObjectType_Pawn int32
+---@field ObjectType_TeammatePawn int32
+---@field ObjectType_EnemyPawn int32
+---@field ObjectType_PlayerController int32
+---@field ObjectType_PlayerState int32

@@ -1,0 +1,2 @@
+---@class FNegativePack
+---@field InSkeletalMeshComponents ULuaArrayHelper

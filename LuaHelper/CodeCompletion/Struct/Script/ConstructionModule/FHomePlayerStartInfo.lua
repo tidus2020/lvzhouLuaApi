@@ -1,0 +1,3 @@
+---@class FHomePlayerStartInfo
+---@field Transform FTransform
+---@field InstancedPlayerStart APlayerStart

@@ -1,0 +1,4 @@
+---@class EAnimationViewportCameraFollowMode
+---@field None int32
+---@field Bounds int32
+---@field Bone int32

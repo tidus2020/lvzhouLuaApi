@@ -1,0 +1,3 @@
+---@class EPlayModeLocations
+---@field PlayLocation_CurrentCameraLocation int32
+---@field PlayLocation_DefaultPlayerStart int32

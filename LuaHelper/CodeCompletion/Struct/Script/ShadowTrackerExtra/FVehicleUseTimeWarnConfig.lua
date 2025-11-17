@@ -1,0 +1,3 @@
+---@class FVehicleUseTimeWarnConfig
+---@field WarnTime float
+---@field WarnTips int32

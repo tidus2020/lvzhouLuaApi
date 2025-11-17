@@ -1,0 +1,16 @@
+---@class USTExtraSCA_SpingArmMoveToCustom:USightActionLerpNode
+---@field UpdateFirstViewDestinTransform:fun(SightScopeMgr:USTextraSightScopeMgr)
+---@field Event_LeaveNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float)
+---@field Event_EnterNode:fun(NodeOwner:USightScopeMgr,DeltaTime:float)
+---@field SetWeaponAttachMesh:fun(InMesh:UMeshComponent,InSocketName:FName)
+---@field WeaponAttachMesh UMeshComponent
+---@field WeaponAttachMeshSocketName FName
+---@field bCameraMoveUseWeaponStartSocket bool
+---@field bIsFirstViewScope bool
+---@field bGetSocketTransformUseComSpace bool
+---@field CachePawnMesh USkeletalMeshComponent
+---@field bFirstViewScopeUseFixedRotator bool
+---@field FirstViewScopeFixedRotator FRotator
+---@field HandWeaponBoneName FName
+---@field HandWeaponBoneFlag FName
+---@field HandWeaponBoneFlagNoAnim FName

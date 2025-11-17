@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePostUpdateTempertatureEffect
+---@field Add:fun(Callback:fun(param:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(param:float),DelegateWrapper:UObject)

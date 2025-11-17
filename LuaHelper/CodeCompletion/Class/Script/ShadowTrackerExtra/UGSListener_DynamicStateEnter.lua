@@ -1,0 +1,2 @@
+---@class UGSListener_DynamicStateEnter:USTNewbieGuideSuccessListenerBase
+---@field OnDynamicStateEnter:fun(State:FGameplayTag)

@@ -1,0 +1,2 @@
+---@class FWS_AkEventParams
+---@field AKEvent UAkAudioEvent

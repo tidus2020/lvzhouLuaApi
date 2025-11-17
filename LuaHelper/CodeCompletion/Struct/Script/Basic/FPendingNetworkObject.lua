@@ -1,0 +1,2 @@
+---@class FPendingNetworkObject
+---@field Actor AActor

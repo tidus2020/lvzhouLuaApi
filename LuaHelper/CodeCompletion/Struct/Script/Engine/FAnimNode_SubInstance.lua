@@ -1,0 +1,22 @@
+---@class FAnimNode_SubInstance
+---@field InPose FPoseLink
+---@field InPoses ULuaArrayHelper
+---@field SubInstanceSlotName FName
+---@field InstanceClass UClass
+---@field bNeedCacheSubInstance bool
+---@field MaxCacheSubInstanceCount int32
+---@field bResetToAdditivePose bool
+---@field InstanceToRun UAnimInstance
+---@field BlendOutInstanceDatas ULuaArrayHelper
+---@field InstanceProperties ULuaArrayHelper
+---@field SubInstanceProperties ULuaArrayHelper
+---@field SourcePropertyNames ULuaArrayHelper
+---@field DestPropertyNames ULuaArrayHelper
+---@field PosInertialization FAnimNode_SubAnimInertialization
+---@field bBlendSubAnim bool
+---@field NewAnimBlendTime float
+---@field bKeepUpdateOldSubInstanes bool
+---@field bUpdateWhenNotRelevant bool
+---@field NotRelevantUpdateConditions ULuaArrayHelper
+---@field bAlwaysUpdateInputNode bool
+---@field bResetInertializationWhenReactive bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHitBackStart
+---@field Add:fun(Callback:fun(HitBackDir:FVector,HitBackCfg:FOnHurtEffect_HitBack),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HitBackDir:FVector,HitBackCfg:FOnHurtEffect_HitBack),DelegateWrapper:UObject)

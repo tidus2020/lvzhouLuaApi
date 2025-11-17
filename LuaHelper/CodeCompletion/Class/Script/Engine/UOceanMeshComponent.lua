@@ -1,0 +1,5 @@
+---@class UOceanMeshComponent:UMeshComponent
+---@field OceanMaterial UMaterialInterface
+---@field ProjectorMaxWaveSize float
+---@field Lod0size int32
+---@field ShapeUniformValue ULuaArrayHelper

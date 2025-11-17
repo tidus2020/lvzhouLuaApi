@@ -1,0 +1,19 @@
+---@class BP_PlayerPawn_UGCMobileBase_C:BP_UGCPlayerPawn_C
+---@field GetLuaModule:fun():FString
+---@field DestroyCampmateInfo:fun()
+---@field CreateCampmateInfo:fun()
+---@field LuaRecycled:fun()
+---@field DestroyHealthBar:fun()
+---@field CreateHealthBar:fun()
+---@field SetSkillActive:fun(SkillTemplate:UClass,Active:bool)
+---@field RegisterCustomMovement:fun()
+---@field SetLagCameraData:fun(InEnable:bool)
+---@field IsSkipSpawnDeadTombBox:fun(EventInstigater:AController):bool
+---@field UserConstructionScript:fun()
+---@field BPOnRespawned:fun()
+---@field MustGoDie:fun()
+---@field BPOnRecycled:fun()
+---@field bSpawnTombBox bool
+---@field MobileCameraOffsetData FCameraOffsetData
+---@field HealthBarWidgetID int32
+---@field CampInfoWidgetID int32

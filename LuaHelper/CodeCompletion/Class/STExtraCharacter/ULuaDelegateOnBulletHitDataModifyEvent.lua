@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnBulletHitDataModifyEvent
+---@field Add:fun(Callback:fun(DamageCauser:AActor,BulletHitInfo:FBulletHitInfoUploadData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageCauser:AActor,BulletHitInfo:FBulletHitInfoUploadData),DelegateWrapper:UObject)

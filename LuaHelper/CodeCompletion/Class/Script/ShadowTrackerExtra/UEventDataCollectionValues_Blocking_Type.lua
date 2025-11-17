@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_Blocking_Type:UEventDataCollectionValues
+---@field GetNonBlocking fun(ReturnValue:FString)
+---@field GetBlocking fun(ReturnValue:FString)

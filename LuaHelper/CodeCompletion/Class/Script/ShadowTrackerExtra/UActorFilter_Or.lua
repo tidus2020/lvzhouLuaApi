@@ -1,0 +1,2 @@
+---@class UActorFilter_Or:UActorFilter
+---@field Filters ULuaArrayHelper

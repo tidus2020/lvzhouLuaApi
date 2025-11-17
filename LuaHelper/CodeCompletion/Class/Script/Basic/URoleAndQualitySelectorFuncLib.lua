@@ -1,0 +1,6 @@
+---@class URoleAndQualitySelectorFuncLib:UBlueprintFunctionLibrary
+---@field IsSelectedByNet fun(InRoleAndQualitySelector:FRoleAndQualitySelector,InIsAutonomouse:bool,InIsTeammate:bool):bool
+---@field IsSelectedByRole fun(InRoleAndQualitySelector:FRoleAndQualitySelector,InRole:ESelectorConditionRole):bool
+---@field IsSelectedByRoleAndTCQuality fun(InRoleAndQualitySelector:FRoleAndQualitySelector,InRole:ESelectorConditionRole):bool
+---@field IsSelectedByRoleAndQuality fun(InRoleAndQualitySelector:FRoleAndQualitySelector,InRole:ESelectorConditionRole,InQuality:int32):bool
+---@field GetConditionRole fun(InIsAutonomous:bool,InIsTeammate:bool):ESelectorConditionRole

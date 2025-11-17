@@ -1,0 +1,86 @@
+---@class UBackpackEmoteHandle:UBattleItemHandleBase
+---@field GetEmoteResource:fun(sex:int32,islongscreen:int32,devicelevel:int32):ULuaSetHelper
+---@field NotifyPlayEmoteCancel:fun():bool
+---@field PlayEmoteParticle:fun():bool
+---@field GetBackpackComponent:fun():UBackpackComponent
+---@field CheckCanPickUp:fun(avatarComp:UCharacterAvatarComponent,nowCapcity:int32):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field EmoteType EEmoteType
+---@field bLobbyUseAnimIgnoreEffectAsset bool
+---@field AnimAsset UAnimationAsset
+---@field AnimIgnoreEffectAsset UAnimationAsset
+---@field BubbleAsset UParticleSystem
+---@field HoloLobby UParticleSystem
+---@field BubbleScale FVector
+---@field BubbleShowTime float
+---@field bLoopAnimation bool
+---@field bSyncLoad bool
+---@field isHaveContinuousEffect bool
+---@field bNotInterruptByMove bool
+---@field bIsScaleActorAtStart bool
+---@field ScaleActorTimeAtStart float
+---@field bSetSlotAnimInvisibleAtStart bool
+---@field SlotAnimInvisibleTimeAtStart float
+---@field bNeedResolveDragArtifact bool
+---@field ResolveDragArtifactTime float
+---@field bOpenLobbyReset bool
+---@field BoundScale float
+---@field bAvoidParticleEffectRepeat bool
+---@field bIsResetTransform bool
+---@field bShouldFaceFront bool
+---@field bStartWithCustomTransform bool
+---@field OriginTransform FTransform
+---@field bOnLobbyRest bool
+---@field bLobbyResetForbidAvatarMontage bool
+---@field AnimAssetByTags ULuaArrayHelper
+---@field BlendTime float
+---@field StopTransitionOutTime float
+---@field bEnableTransitionAnimInSpecialLocomotion bool
+---@field AvatarIDMap ULuaMapHelper
+---@field NewMultiAvatarIDMap ULuaMapHelper
+---@field DelayUpdateAvatarAlphaTime float
+---@field SeqConfig ULuaArrayHelper
+---@field LobbyEnterEmoteAnimAssetList ULuaArrayHelper
+---@field LobbyLeaveEmoteAnimAssetList ULuaArrayHelper
+---@field MultiAnimDatas ULuaArrayHelper
+---@field GenderMultiAnimDatas ULuaArrayHelper
+---@field SlotAnimDatas ULuaArrayHelper
+---@field ExtraPartAnimData ULuaMapHelper
+---@field HideAllSceneLight bool
+---@field EmoteSoundStartEvent UAkAudioEvent
+---@field EmoteSoundInterruptEvent UAkAudioEvent
+---@field MVPAvatarDisplayParam FMVPAvatarDisplayParam
+---@field EmoteColBox FVector
+---@field EmoteColOffset FVector
+---@field bOpenHitInterruptColBox bool
+---@field HitInterruptColBox FVector
+---@field HitInterruptColOffset FVector
+---@field PairEmoteID int32
+---@field PairEmoteMoveColBoxSize FVector2D
+---@field PairEmotePositionOffset FVector
+---@field PairRange float
+---@field PairAngleRange float
+---@field AirCraftLocationOffset FTransform
+---@field MainSocket FName
+---@field AirCraftAnim UAnimationAsset
+---@field ParaglidingData ULuaArrayHelper
+---@field WeaponAnimAsset UAnimationAsset
+---@field WeaponParticle UParticleSystem
+---@field SocketForParticle FName
+---@field OffsetTrans FTransform
+---@field bEnableRedEmoteUpgrade bool
+---@field DuoActionPerformanceLobbyConfig FDuoActionPerformanceLobbyConfig
+---@field DuoActionPerformanceCommonConfig FDuoActionPerformanceCommonConfig
+---@field DuoActionPerformanceBattleConfig FDuoActionPerformanceBattleConfig
+---@field BindingCameraName FString
+---@field LongScreenCameraName FString
+---@field ShortScreenCameraName FString
+---@field BindingActorName FString
+---@field SkillsConfigs ULuaArrayHelper
+---@field SpecificSkillsConfig ULuaMapHelper
+---@field BuildID int32
+---@field BlackBoardName FName
+---@field bSkipCloseWeapon bool

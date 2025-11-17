@@ -1,0 +1,3 @@
+---@class UAnimalDeliverConfiguration:UObject
+---@field TeamDeliverStrategies ULuaArrayHelper
+---@field IndividualDeliverStrategies ULuaArrayHelper

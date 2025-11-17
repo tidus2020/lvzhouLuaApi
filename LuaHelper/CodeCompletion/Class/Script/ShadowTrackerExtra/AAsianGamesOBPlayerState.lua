@@ -1,0 +1,4 @@
+---@class AAsianGamesOBPlayerState:ASTExtraOBState
+---@field OnTeamChangeStage:fun(TeamChangeStageInfo:FTeamChangeStageInfo)
+---@field Receive_ClientRPC_TeamChangeStage:fun(TeamChangeStageInfo:FTeamChangeStageInfo)
+---@field ClientRPC_TeamChangeStage:fun(TeamChangeStageInfo:FTeamChangeStageInfo)

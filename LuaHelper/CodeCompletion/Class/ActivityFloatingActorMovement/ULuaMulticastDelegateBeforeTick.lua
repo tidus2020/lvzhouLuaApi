@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateBeforeTick
+---@field Add:fun(Callback:fun(Time:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Time:float),DelegateWrapper:UObject)

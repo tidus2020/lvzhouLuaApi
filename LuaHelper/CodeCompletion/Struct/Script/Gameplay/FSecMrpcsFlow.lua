@@ -1,0 +1,13 @@
+---@class FSecMrpcsFlow
+---@field GameSvrId FString
+---@field dtEventTime int64
+---@field GameAppID FString
+---@field OpenID FString
+---@field PlatID int8
+---@field AreaID int8
+---@field ZoneID FString
+---@field BattleID uint64
+---@field UserName FString
+---@field SvrRoleID uint64
+---@field SecMrpcsFlowID uint8
+---@field MrpcsFlowStr FString

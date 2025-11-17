@@ -1,0 +1,32 @@
+---@class AJukebox:AUAERegionActor
+---@field BPPlayPlayerAnimation:fun(Character:ASTExtraBaseCharacter)
+---@field BPSetBrokenOpenMesh:fun()
+---@field BPSetBrokenCloseMesh:fun()
+---@field BPOpenAnimation:fun()
+---@field BPCloseAnimation:fun()
+---@field BPStopAkAudioEvent:fun(bPlayAnimation:bool)
+---@field BPPlayAkAudioEvent:fun(AkAudioEvent:UAkAudioEvent,bPlayAnimation:bool)
+---@field ClientStopAkAudioEvent:fun(bPlayAnimation:bool,PlayerKey:FString)
+---@field ClientPlayAkAudioEvent:fun(Idx:int32,bPlayAnimation:bool,PlayerKey:FString)
+---@field OnRep_CurrentHealth:fun()
+---@field OnRep_JukeboxStatus:fun()
+---@field OnClick:fun()
+---@field DefaultRoot USceneComponent
+---@field BoxId int32
+---@field Status EJukeboxStatus
+---@field TotalDamage float
+---@field TotalHealth float
+---@field BrokenHealthPercentMin float
+---@field OperateBoxDistanceMin float
+---@field ButtonCfg FButtonCfg
+---@field AkAudioCfg FAkAudioCfg
+---@field AngleCfg FOpAngleCfg
+---@field BoxCoverRollMax float
+---@field TickCoverRelativeLocRotRatio float
+---@field UseOperateAngleControl bool
+---@field OperateAngleMin float
+---@field OperateAngleMax float
+---@field TickFrequenceTime float
+---@field BrokenEffect UParticleSystem
+---@field BoxCoverOriginalRoll float
+---@field JukeboxCover UBoxComponent

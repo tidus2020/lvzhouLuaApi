@@ -1,0 +1,12 @@
+---@class UMaterialGraphSchema:UEdGraphSchema
+---@field PC_Mask FString
+---@field PC_Required FString
+---@field PC_Optional FString
+---@field PC_MaterialInput FString
+---@field PSC_Red FString
+---@field PSC_Green FString
+---@field PSC_Blue FString
+---@field PSC_Alpha FString
+---@field ActivePinColor FLinearColor
+---@field InactivePinColor FLinearColor
+---@field AlphaPinColor FLinearColor

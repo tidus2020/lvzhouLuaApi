@@ -1,0 +1,1 @@
+---@class USAUCondition_IsNearDeath:USubAnimUpdateCondition

@@ -1,0 +1,12 @@
+---@class UAnimFunctionModule_ObjInstanceBP:UAnimFunctionModule_ObjInstance
+---@field GetOwnerAnimInstanceBP:fun():UAnimInstanceBase
+---@field OnRecycledBP:fun(AnimInstance:UAnimInstanceBase)
+---@field PostUpdateAnimationBP:fun(AnimInstance:UAnimInstanceBase,DeltaSeconds:float)
+---@field UpdateAnimationAssetBP:fun(AnimInstance:UAnimInstanceBase,UpdateEventFlag:int32,bForce:bool)
+---@field PreUpdateAnimationBP:fun(AnimInstance:UAnimInstanceBase,DeltaSeconds:float)
+---@field NeedUpdateBP:fun(AnimInstance:UAnimInstanceBase):bool
+---@field UnInitParamBP:fun(AnimInstance:UAnimInstanceBase)
+---@field InitParamBP:fun(AnimInstance:UAnimInstanceBase)
+---@field SetEnableBP:fun(InEnable:bool)
+---@field UnInitModuleBP:fun(AnimInstance:UAnimInstanceBase)
+---@field InitModuleBP:fun(AnimInstance:UAnimInstanceBase)

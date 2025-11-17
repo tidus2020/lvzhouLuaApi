@@ -1,0 +1,3 @@
+---@class UFakePossessInterface:UInterface
+---@field QuitPossessWithDetach:fun(PC:AController,Reason:EUnPossessReason)
+---@field QuitPossess:fun(PC:AController,Reason:EUnPossessReason)

@@ -1,0 +1,3 @@
+---@class UBigWorldBackpackUGCItem:UBackpackVirtualItem
+---@field GetExpireTime fun(TypeSpecificID:int32):int32
+---@field GetWrapperItemPlaceTab:fun(ItemInterface:TScriptInterface):FItemPlaceTab

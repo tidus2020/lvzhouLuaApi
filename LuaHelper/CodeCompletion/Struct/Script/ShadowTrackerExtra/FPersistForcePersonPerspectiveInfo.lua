@@ -1,0 +1,5 @@
+---@class FPersistForcePersonPerspectiveInfo
+---@field PersonPerspectiveInfoDataArray ULuaArrayHelper
+---@field PrevPersonPerspectiveInfoDataArray ULuaArrayHelper
+---@field CustomCameraTypeName FName
+---@field bEnableCustomCameraType bool

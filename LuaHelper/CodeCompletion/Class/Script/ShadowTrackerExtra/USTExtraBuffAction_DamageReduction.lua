@@ -1,0 +1,3 @@
+---@class USTExtraBuffAction_DamageReduction:USTExtraBuffAction
+---@field DamageReductionRules ULuaArrayHelper
+---@field bRecoverAfterUndo bool

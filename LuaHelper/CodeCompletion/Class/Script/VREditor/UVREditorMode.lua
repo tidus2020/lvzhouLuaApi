@@ -1,0 +1,10 @@
+---@class UVREditorMode:UEditorWorldExtension
+---@field AvatarActor AVREditorAvatarActor
+---@field UISystem UVREditorUISystem
+---@field TeleportActor AVREditorTeleporter
+---@field AutoScalerSystem UVREditorAutoScaler
+---@field WorldInteraction UViewportWorldInteraction
+---@field PlacementSystem UVREditorPlacement
+---@field LeftHandInteractor UVREditorMotionControllerInteractor
+---@field RightHandInteractor UVREditorMotionControllerInteractor
+---@field AssetContainer UVREditorAssetContainer

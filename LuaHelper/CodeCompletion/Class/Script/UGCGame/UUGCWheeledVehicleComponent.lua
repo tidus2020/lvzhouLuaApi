@@ -1,0 +1,17 @@
+---@class UUGCWheeledVehicleComponent:UUGCVehicleComponent
+---@field SetBoostModifier:fun(AttrName:FName,Value:float)
+---@field OwnerWheeledVehicle ASTExtraBaseWheeledVehicle
+---@field MovementComponent USTExtraBaseWheeledMovementComponent
+---@field bUseEngineAdvancedConfig bool
+---@field EngineTemplateConfig UUGCWheeledVehicleEngineDataAsset
+---@field EngineAdvancedConfig FUGCWheeledVehicleEngineData
+---@field bUseTurnAdvancedConfig bool
+---@field TurnTemplateConfig UUGCWheeledVehicleTurnDataAsset
+---@field TurnAdvancedConfig FUGCWheeledVehicleTurnData
+---@field bUseTireAdvancedConfig bool
+---@field TireTemplateConfig UUGCWheeledVehicleTireDataAsset
+---@field TireAdvancedConfig FUGCWheeledVehicleTireData
+---@field bUseDifferentialAdvancedConfig bool
+---@field DifferentialTemplateConfig UUGCWheeledVehicleDifferential4WDataAsset
+---@field DifferentialConfig FVehicleDifferential4WData
+---@field MiscellaneousAdvancedConfig FUGCWheeledVehicleMiscellaneousData

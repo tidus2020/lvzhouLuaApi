@@ -1,0 +1,3 @@
+---@class UBasicJumpMonitor:UBasicMonitorBase
+---@field JumpHeightScaleThreshold float
+---@field JumpHeightThreshold float

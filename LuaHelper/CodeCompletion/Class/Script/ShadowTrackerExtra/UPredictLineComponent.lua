@@ -1,0 +1,36 @@
+---@class UPredictLineComponent:USplineComponent
+---@field SetHideEndPointFx:fun(InbHideEndPointFx:bool)
+---@field IsBlockAtEnd:fun():bool
+---@field GetPredictLinePointsNum:fun():int32
+---@field SetPredictLineRotation:fun(NewRotation:FRotator)
+---@field SetPredictLineColor:fun(NewColor:FLinearColor)
+---@field SetPredictActorTemplate:fun(InActorTemplate:UClass)
+---@field SetPredictParams:fun(InStartPoint:FVector,InVelocity:FVector,bOnlyTest:bool)
+---@field bEnabled bool
+---@field PredictActorTemplate UClass
+---@field MeshTemplate UStaticMesh
+---@field PredictEndPointFX UParticleSystem
+---@field PredictEndPointScaleCurve UCurveFloat
+---@field MeshTemplatePtr UStaticMesh
+---@field PredictEndPointFXPtr UParticleSystem
+---@field PredictEndPointScaleCurvePtr UCurveFloat
+---@field PredictProjectilePathParams FPredictProjectilePathParams
+---@field MaxSegmentCount int32
+---@field SegmentLength float
+---@field DistanceEffectSegmentLength float
+---@field InitNewSplineMeshDelegate ULuaMulticastDelegateInitNewSplineMeshDelegate
+---@field Param_StartPointLocation FPredictLineMaterialParams
+---@field Param_EndPointLocation FPredictLineMaterialParams
+---@field Param_EndPointFalloff FPredictLineMaterialParams
+---@field Param_PredictLineColor FPredictLineMaterialParams
+---@field PredictLineColor FLinearColor
+---@field RotationOfCollision FRotator
+---@field CollisionShapeBP FCollisionShapeBP
+---@field SweepIgnoredActorClasses ULuaArrayHelper
+---@field bAttachPredictEndFXRotation bool
+---@field bLockUnVisible bool
+---@field PredictResult FPredictProjectilePathResult
+---@field CachedSplineMeshes ULuaArrayHelper
+---@field RedrawCounter int32
+---@field EndPointPSC UParticleSystemComponent
+---@field bHideEndPointFx bool

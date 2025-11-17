@@ -1,0 +1,38 @@
+---@class UUGCBackpackWeaponHandle:UBackpackWeaponHandle
+---@field GetAvailableWeaponAttachmentWithRuntimeTable:fun():ULuaArrayHelper
+---@field GetEquippedItemBySlotName:fun(SlotName:FName):FItemDefineID
+---@field CopyWeaponProperties:fun(SourceHandle:UBackpackWeaponHandle)
+---@field CustomMesh FCustomItemHandleMeshConfig
+---@field ItemID int32
+---@field ItemName FString
+---@field MaxNumberOfStacks int32
+---@field IconTexture FSoftObjectPath
+---@field WhiteIconTexture FSoftObjectPath
+---@field BigIconTexture FSoftObjectPath
+---@field CanUse bool
+---@field CanDrop bool
+---@field CanRemove bool
+---@field ItemDetail FString
+---@field PickupDetail FString
+---@field Tags ULuaArrayHelper
+---@field ItemQuality int32
+---@field CustomizedType FString
+---@field PickupWrapperMesh FSoftObjectPath
+---@field TransformOffset FTransform
+---@field ShouldPersist bool
+---@field UnitWeightConfig float
+---@field WeightforOrder int32
+---@field ClassesTags ULuaMapHelper
+---@field bAutoTryEquip bool
+---@field Slots ULuaArrayHelper
+---@field PickUpSound FString
+---@field PickUpBank FString
+---@field DropSound FString
+---@field DropBank FString
+---@field EquipSound FString
+---@field EquipBank FString
+---@field UnEquipSound FString
+---@field UnEquipBank FString
+---@field DeadDropItemType EDeadDropItemType
+---@field bIsAttributeOverride bool
+---@field WeaponAttachments ULuaArrayHelper

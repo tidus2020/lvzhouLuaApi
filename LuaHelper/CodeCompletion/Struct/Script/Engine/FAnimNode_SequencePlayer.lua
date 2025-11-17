@@ -1,0 +1,24 @@
+---@class FAnimNode_SequencePlayer
+---@field Sequence UAnimSequenceBase
+---@field bLoopAnimation bool
+---@field bCheckNeedInitializeSupFirst bool
+---@field PlayRate float
+---@field StartPosition float
+---@field ReversePlayRate bool
+---@field bResetPlayTimeWhenReactivate bool
+---@field bForceResetPlayTime bool
+---@field CheckReactivateFrameCounterSubValue int32
+---@field bShouldReinitPose bool
+---@field ReInitPose FBonesTransfromsWithFPP
+---@field bResetToAdditivePose bool
+---@field EnableSequenceBlend bool
+---@field SequenceBlendOutTime float
+---@field SequenceBlendBySyncGroup bool
+---@field SequenceBlendResetNewTimeAccumulator bool
+---@field SequenceBlendOutWeightScale float
+---@field SequenceBlendOutWhenRelevant bool
+---@field SequenceBlendOutTime_Counter float
+---@field SequenceBlendOutTime_Alpha float
+---@field SequenceBlendOutWeight float
+---@field LastSequence UAnimSequenceBase
+---@field BlendOutPlayers_Cache ULuaArrayHelper

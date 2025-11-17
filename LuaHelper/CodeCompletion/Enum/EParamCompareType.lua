@@ -1,0 +1,8 @@
+---@class EParamCompareType
+---@field Equal int32
+---@field NotEqual int32
+---@field LessThan int32
+---@field LargeThan int32
+---@field EqualLessThan int32
+---@field EqualLargeThan int32
+---@field IsMultipleOf int32

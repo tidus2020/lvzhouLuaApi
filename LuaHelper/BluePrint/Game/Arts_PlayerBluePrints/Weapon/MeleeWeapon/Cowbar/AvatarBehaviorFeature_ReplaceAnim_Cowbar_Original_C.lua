@@ -1,0 +1,1 @@
+---@class AvatarBehaviorFeature_ReplaceAnim_Cowbar_Original_C:UAvatarBehaviorFeature_ReplaceAnim

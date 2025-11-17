@@ -1,0 +1,1 @@
+---@class FOnHurtEffect_Base

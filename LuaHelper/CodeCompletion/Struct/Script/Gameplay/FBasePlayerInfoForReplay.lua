@@ -1,0 +1,4 @@
+---@class FBasePlayerInfoForReplay
+---@field UID uint64
+---@field PlayerName FString
+---@field PlayerOpenID FString

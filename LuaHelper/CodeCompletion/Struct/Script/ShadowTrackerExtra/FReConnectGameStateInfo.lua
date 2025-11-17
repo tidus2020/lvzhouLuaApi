@@ -1,0 +1,6 @@
+---@class FReConnectGameStateInfo
+---@field AirAttackStatus EAirAttackInfo
+---@field AirAttackArea FVector
+---@field AirAttackWave int32
+---@field PlayerNumOnPlane int32
+---@field AirAttackMode EAirAttackMode

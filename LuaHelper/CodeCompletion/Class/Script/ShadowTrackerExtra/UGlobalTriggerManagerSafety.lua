@@ -1,0 +1,5 @@
+---@class UGlobalTriggerManagerSafety:UObject
+---@field OnPreGarbageCollect:fun()
+---@field OnGameStateDestroy:fun(World:UWorld)
+---@field DestroyManager:fun()
+---@field ZoneList ULuaArrayHelper

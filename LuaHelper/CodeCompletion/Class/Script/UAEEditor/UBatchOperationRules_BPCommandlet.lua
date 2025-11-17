@@ -1,0 +1,2 @@
+---@class UBatchOperationRules_BPCommandlet:UBatchOperationCommandlet
+---@field RunCommandlet_Action:fun(ProcessingObj:UObject):bool

@@ -1,0 +1,33 @@
+---@class DriftComponent_C:UVehicleDriftComponent
+---@field GetExtraUIPath:fun():FString
+---@field GoToDriftOrDragDriftState:fun()
+---@field OnDriftStopEvent:fun()
+---@field OnRep_NIOSyncData:fun()
+---@field TickDriftEffect:fun(DeltaTime:float)
+---@field CalculateDriftScore:fun(DeltaTime:float)
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field OnDriftStartEvent:fun()
+---@field TickNIODriftEffect:fun(DeltaTime:float)
+---@field SyncVehiclePhysicsStateToServer:fun()
+---@field ReceiveBeginPlay:fun()
+---@field VehicleDriftStateChange:fun()
+---@field OnAfterOverrideVehiclePhyX:fun()
+---@field bEnableCameraEffect bool
+---@field CameraEffectTime float
+---@field ExtraCameraYaw float
+---@field SingleDriftYaw float
+---@field DampDriftYaw float
+---@field CameraEffectRecoverTime float
+---@field UIPath FString
+---@field SlipAngelScore float
+---@field NewVar_0 float
+---@field NewVar_1 float
+---@field RotatorOnDriftStart FRotator
+---@field UIPath_0 FString
+---@field CameraSlipAngelRange FVector2D
+---@field CameraYawRange FVector2D
+---@field DriftCameraEffect FName
+---@field DriftCameraTargetOffset_X float
+---@field DriftCameraTargetOffset_Y float
+---@field EnableCameraOffset bool
+---@field LastSlipAngel float

@@ -1,0 +1,6 @@
+---@class UFC_HeroLogicManager:UFeatureCustomModule
+---@field GetCurrentHeroLogicModule:fun():UHeroLogicModuleBase
+---@field ResetHeroLogicModule:fun()
+---@field SetupHeroLogicModuleByID:fun(HeroID:int32)
+---@field HeroLogicModuleMap ULuaMapHelper
+---@field CachedHeroLogicModules ULuaArrayHelper

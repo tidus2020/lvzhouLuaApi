@@ -1,0 +1,3 @@
+---@class FSightFanInfo
+---@field Radius float
+---@field Angle float

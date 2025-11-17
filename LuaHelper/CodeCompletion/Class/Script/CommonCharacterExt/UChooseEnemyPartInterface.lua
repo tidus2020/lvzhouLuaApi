@@ -1,0 +1,2 @@
+---@class UChooseEnemyPartInterface:UInterface
+---@field GetCurrAttackTarget:fun():AActor

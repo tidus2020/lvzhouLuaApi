@@ -1,0 +1,4 @@
+---@class UPixUIExternalInterface:UInterface
+---@field OnWidgetLoad:fun(fstrWidgetPath:FString,fstrWidgetTag:FString):UWidget
+---@field OnSlateBrushLoad:fun(fstrBrushPath:FString):UPixUIBrushWrapper
+---@field OnFileLoad:fun(fstrFilePath:FString,callDelegate:ULuaDelegatecallDelegate):bool

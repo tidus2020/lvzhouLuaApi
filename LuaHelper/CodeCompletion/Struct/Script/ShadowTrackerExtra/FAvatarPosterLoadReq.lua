@@ -1,0 +1,7 @@
+---@class FAvatarPosterLoadReq
+---@field bValidTask bool
+---@field ReqID int32
+---@field PosterInfo FAvatarPosterInfo
+---@field PosterDisplayMeta FAvatarPosterDisplayMeta
+---@field LoadingHandleRefList ULuaArrayHelper
+---@field NetHandleChildItemList ULuaArrayHelper

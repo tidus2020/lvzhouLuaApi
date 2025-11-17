@@ -1,0 +1,2 @@
+---@class UBTService_Mob_AutoDestroy:UBTService
+---@field CheckRadius float

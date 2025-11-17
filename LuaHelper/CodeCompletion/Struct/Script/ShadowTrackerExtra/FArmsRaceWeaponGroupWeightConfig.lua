@@ -1,0 +1,4 @@
+---@class FArmsRaceWeaponGroupWeightConfig
+---@field GroupID int32
+---@field Weight int32
+---@field SpecialGroup bool

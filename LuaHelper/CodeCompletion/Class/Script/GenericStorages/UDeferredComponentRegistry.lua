@@ -1,0 +1,4 @@
+---@class UDeferredComponentRegistry:UBlueprintFunctionLibrary
+---@field EnableAdd fun(bNewEnabled:bool)
+---@field AddDeferredComponent fun(Class:UClass,ComponentClass:UClass,bPersistent:bool,Mode:uint8)
+---@field AddDeferredComponents fun(Class:UClass,RegDatas:ULuaSetHelper,bPersistent:bool,Mode:uint8)

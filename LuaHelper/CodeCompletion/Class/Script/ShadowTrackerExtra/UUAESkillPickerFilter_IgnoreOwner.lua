@@ -1,0 +1,1 @@
+---@class UUAESkillPickerFilter_IgnoreOwner:UUTSkillPickerFilter

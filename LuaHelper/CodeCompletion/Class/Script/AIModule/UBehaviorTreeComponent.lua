@@ -1,0 +1,6 @@
+---@class UBehaviorTreeComponent:UBrainComponent
+---@field GetUGCMobBTDebugInfo:fun(OutTreeInfo:FUGCMobBTDebugInfo,OutBlackBoardInfo:ULuaArrayHelper):FUGCMobBTDebugInfo:ULuaArrayHelper
+---@field SetDynamicSubtree:fun(InjectTag:FGameplayTag,BehaviorAsset:UBehaviorTree)
+---@field AddCooldownTagDuration:fun(CooldownTag:FGameplayTag,CooldownDuration:float,bAddToExistingDuration:bool)
+---@field GetTagCooldownEndTime:fun(CooldownTag:FGameplayTag):float
+---@field NodeInstances ULuaArrayHelper

@@ -1,0 +1,21 @@
+---@class UUGCMobileEventActionHelper:UBlueprintFunctionLibrary
+---@field GetClusterNameFromBPPropertyHandle fun(InBPPropertyHandle:FUGCMobileBPPropertyHandle):FName
+---@field GetEventFromCluster fun(InEventCluster:UUGCMobileEventCluster,Index:int32):UUGCMobileEventWrapper
+---@field GetActionFromBPPropertyHandle fun(InBPPropertyHandle:FUGCMobileBPPropertyHandle):UUGCMobileActionWrapper
+---@field GetEventFromBPPropertyHandle fun(InBPPropertyHandle:FUGCMobileBPPropertyHandle):UUGCMobileEventWrapper
+---@field IsActionBoundToEvent fun(InEvent:UUGCMobileEventWrapper,InAction:UUGCMobileActionWrapper):bool
+---@field UnbindEventAction fun(InEvent:UUGCMobileEventWrapper,InAction:UUGCMobileActionWrapper)
+---@field BindEventAction fun(InEvent:UUGCMobileEventWrapper,InAction:UUGCMobileActionWrapper)
+---@field GetActionsRelatedToEvent fun(InEvent:UUGCMobileEventWrapper):ULuaArrayHelper
+---@field GetEventsRelatedToAction fun(InAction:UUGCMobileActionWrapper):ULuaArrayHelper
+---@field GetBindableEventsOfAction fun(InAction:UUGCMobileActionWrapper):ULuaArrayHelper
+---@field GetBindableActionsOfEvent fun(InEvent:UUGCMobileEventWrapper):ULuaArrayHelper
+---@field GetActionInfosFromObject fun(InObject:UObject,OutPropertyNames:ULuaArrayHelper,OutWrappers:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field GetEventInfosFromObject fun(InObject:UObject,OutPropertyNames:ULuaArrayHelper,OutWrappers:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field GetEventClusterOfObject fun(InObject:UObject):UUGCMobileEventCluster
+---@field GetNamedEventOfObject fun(InObject:UObject,EventName:FString):UUGCMobileEventWrapper
+---@field GetActionsOfObject fun(InObject:UObject):ULuaArrayHelper
+---@field GetEventsOfObject fun(InObject:UObject):ULuaArrayHelper
+---@field GetActions fun(InObject:UObject):ULuaArrayHelper
+---@field GetEvents fun(InObject:UObject):ULuaArrayHelper
+---@field GetEventActionManager fun(WorldContextObject:UObject):UUGCMobileEventActionManager

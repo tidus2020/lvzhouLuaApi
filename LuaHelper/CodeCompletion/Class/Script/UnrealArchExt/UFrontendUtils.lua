@@ -1,0 +1,48 @@
+---@class UFrontendUtils:UObject
+---@field HideAllOtherPanelExceptOwnThisWidget:fun(Widget:UWidget,hide:bool)
+---@field IsPopping:fun():bool
+---@field PopAllExcept:fun(ManagerName:FName)
+---@field PopAllPushedUI:fun()
+---@field IsPushedPanel:fun(ManagerName:FName):bool
+---@field GetUIStackTopDstTag:fun():FString
+---@field GetUIStackTopSrcTag:fun():FString
+---@field GetUIStackTop:fun():FString
+---@field GetPushedUICount:fun():int32
+---@field GetGlobalUIContainer:fun(ContainerName:FName):UUAEWidgetContainer
+---@field GlobalUIEventDispatcher_GetDelegateIsBound:fun(DelegateNum:FString):bool
+---@field GetGlobalUIEventDispatcher:fun():UObject
+---@field ClearLobbyAsset:fun()
+---@field GetSceneMatChangeableMeshByIdx:fun(meshName:FName):AActor
+---@field RegisterSceneMatChangeableMesh:fun(meshName:FName,mesh:AActor)
+---@field SetSceneSkyLightProperty:fun(sceneLightName:FName,targetTrans:FTransform,intensity:float,color:FLinearColor)
+---@field RegisterSceneSkyLight:fun(sceneLightName:FName,light:ASkyLight)
+---@field SetScenePointLightProperty:fun(sceneLightName:FName,targetTrans:FTransform,intensity:float,color:FLinearColor,inverseSquareFalloff:int32,radius:float)
+---@field RegisterScenePointLight:fun(sceneLightName:FName,light:APointLight)
+---@field SetSceneDirectionalLightProperty:fun(sceneLightName:FName,targetTrans:FTransform,intensity:float,color:FLinearColor,channel:FLightingChannels)
+---@field RegisterSceneDirectionalLight:fun(sceneLightName:FName,light:ADirectionalLight)
+---@field GetCurrentSceneCamera:fun():ACameraActor
+---@field IsSameCamera:fun(targetTrans:FTransform,ProjectionMode:ECameraProjectionMode,Fov:float):bool
+---@field OnAllSceneCamerasRegistered:fun()
+---@field UnRegisterSceneCamera:fun(SceneCameraName:FName,SceneCamera:ACameraActor)
+---@field RegisterSceneCamera:fun(SceneCameraName:FName,SceneCamera:ACameraActor)
+---@field SwitchSceneCameraToTransform:fun(targetTrans:FTransform,ProjectionMode:ECameraProjectionMode,Fov:float,BlendTime:float,bForce:bool,bSameCameraGroup:bool)
+---@field SwitchSceneCamera:fun(SceneCameraName:FName,BlendTime:float,bForce:bool)
+---@field GetOwningFrontendHUD:fun():UFrontendHUD
+---@field OwningFrontendHUD UFrontendHUD
+---@field CurrentSceneCameraName FName
+---@field SceneCameraList ULuaArrayHelper
+---@field SceneCameraMap ULuaMapHelper
+---@field SceneDirectionalLightList ULuaArrayHelper
+---@field SceneDirectionalLightMap ULuaMapHelper
+---@field ScenePointLightList ULuaArrayHelper
+---@field ScenePointLightMap ULuaMapHelper
+---@field SceneSkyLightMap ULuaMapHelper
+---@field SceneMatChangeableMeshMap ULuaMapHelper
+---@field GlobalUIEventDispatcherClassName FString
+---@field GlobalUIEventDispatcherClass UClass
+---@field GlobalUIEventDispatcher UObject
+---@field GlobalUIContainerClassName FString
+---@field GlobalUIContainerNames ULuaArrayHelper
+---@field GlobalUIContainers ULuaMapHelper
+---@field GlobalPushUIContainers ULuaArrayHelper
+---@field GlobalPushUIRelations ULuaMapHelper

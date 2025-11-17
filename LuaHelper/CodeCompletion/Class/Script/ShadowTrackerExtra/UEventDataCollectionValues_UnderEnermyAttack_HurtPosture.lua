@@ -1,0 +1,1 @@
+---@class UEventDataCollectionValues_UnderEnermyAttack_HurtPosture:UEventDataCollectionValues_UnderEnermyAttack_BeHurtPosture

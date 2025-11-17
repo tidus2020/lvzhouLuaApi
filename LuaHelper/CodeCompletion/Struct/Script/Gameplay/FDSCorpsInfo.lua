@@ -1,0 +1,5 @@
+---@class FDSCorpsInfo
+---@field CorpsID uint64
+---@field CorpsName FString
+---@field Icon int32
+---@field SegmentLevel int32

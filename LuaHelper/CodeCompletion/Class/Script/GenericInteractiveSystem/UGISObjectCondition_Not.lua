@@ -1,0 +1,2 @@
+---@class UGISObjectCondition_Not:UGISObjectCondition
+---@field Cond UGISObjectCondition

@@ -1,0 +1,4 @@
+---@class USTExtraBalloonAnimInstance:UAnimInstance
+---@field PowerForce FVector
+---@field LinearVelocity FVector
+---@field OwnerRotation FRotator

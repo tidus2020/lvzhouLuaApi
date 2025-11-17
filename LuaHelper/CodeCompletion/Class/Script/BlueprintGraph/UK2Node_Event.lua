@@ -1,0 +1,8 @@
+---@class UK2Node_Event:UK2Node_EditablePinBase
+---@field EventSignatureName_DEPRECATED FName
+---@field EventSignatureClass_DEPRECATED UClass
+---@field EventReference FMemberReference
+---@field bOverrideFunction uint8
+---@field bInternalEvent uint8
+---@field CustomFunctionName FName
+---@field FunctionFlags uint32

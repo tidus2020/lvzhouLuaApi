@@ -1,0 +1,2 @@
+---@class UCreateSubDefineFunction:UExeSequencerBase
+---@field IconBrush UBrushData

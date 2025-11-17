@@ -1,0 +1,3 @@
+---@class FGalaxyFaceMakeupScalarParamBounds
+---@field Min float
+---@field Max float

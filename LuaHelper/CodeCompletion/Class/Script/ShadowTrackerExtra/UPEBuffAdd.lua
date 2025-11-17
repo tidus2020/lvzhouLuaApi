@@ -1,0 +1,2 @@
+---@class UPEBuffAdd:UPEBuffEffectBase
+---@field BuffAddConfig FPEBuffAddConfig

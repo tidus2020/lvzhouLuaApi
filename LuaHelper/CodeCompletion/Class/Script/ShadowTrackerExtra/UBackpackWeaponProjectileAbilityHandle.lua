@@ -1,0 +1,3 @@
+---@class UBackpackWeaponProjectileAbilityHandle:UBackpackWeaponAbilityHandle
+---@field ModifyProjectile:fun(InProjectile:AActor)
+---@field ReceiveModifyProjectile:fun(InProjectile:AActor)

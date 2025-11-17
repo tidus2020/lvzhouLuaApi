@@ -1,0 +1,10 @@
+---@class FTeamChangeStageInfo
+---@field TeamID int32
+---@field CompletedTime float
+---@field AccCompletedTime float
+---@field NewStage ACheckPointActor
+---@field OldStage ACheckPointActor
+---@field NewScoreStage ACheckPointActor
+---@field StageProgress int32
+---@field StageTotal int32
+---@field Stage int32

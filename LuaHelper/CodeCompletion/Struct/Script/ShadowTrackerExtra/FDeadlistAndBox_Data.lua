@@ -1,0 +1,9 @@
+---@class FDeadlistAndBox_Data
+---@field GIndex int32
+---@field ListFadeInAnim FString
+---@field KillListBGURL FString
+---@field KillListWeaponIconURL FString
+---@field BGTransparency int32
+---@field RIndex int32
+---@field BIndex int32
+---@field bUseCustomColor bool

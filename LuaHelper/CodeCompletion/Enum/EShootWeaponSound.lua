@@ -1,0 +1,6 @@
+---@class EShootWeaponSound
+---@field LoadBulletSound int32
+---@field ChangeMagazineSound int32
+---@field MagINSound int32
+---@field MagOUTSound int32
+---@field PullBoltSound int32

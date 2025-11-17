@@ -1,0 +1,4 @@
+---@class UMovieSceneMediaSection:UMovieSceneSection
+---@field Proxy FString
+---@field MediaSource UMediaSource
+---@field ThumbnailReferenceOffset float

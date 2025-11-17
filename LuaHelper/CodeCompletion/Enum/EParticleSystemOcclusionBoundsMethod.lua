@@ -1,0 +1,4 @@
+---@class EParticleSystemOcclusionBoundsMethod
+---@field EPSOBM_None int32
+---@field EPSOBM_ParticleBounds int32
+---@field EPSOBM_CustomBounds int32

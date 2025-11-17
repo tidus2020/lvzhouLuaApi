@@ -1,0 +1,3 @@
+---@class FBulletID
+---@field PelletID uint8
+---@field DataID uint8

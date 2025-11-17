@@ -1,0 +1,5 @@
+---@class AUGCPlayerCharacterAvatarDisplay:AActor
+---@field SceneRoot USceneComponent
+---@field DisplayCharacterAvatar UUGCDisplayCharacterAvatarComponent
+---@field CharacterAvatarDisplayProxy UUGCCharacterAvatarDisplayProxyComponent
+---@field SkeletalMesh USkeletalMeshComponent

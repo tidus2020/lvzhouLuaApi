@@ -1,0 +1,6 @@
+---@class UAiServiceSinglePerson:UUserWidget
+---@field MyInfo UTextBlock
+---@field Limit FVector4
+---@field UIOffset FVector2D
+---@field WidgetAlign FVector2D
+---@field LocationOffset FVector

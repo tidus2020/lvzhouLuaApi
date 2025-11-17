@@ -1,0 +1,1 @@
+---@class BP_Grenade_Weapon_BattleItemHandle_MagicDance_20_01_C:BattleItemHandle_Grenade_C

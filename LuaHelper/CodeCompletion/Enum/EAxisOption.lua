@@ -1,0 +1,8 @@
+---@class EAxisOption
+---@field X int32
+---@field Y int32
+---@field Z int32
+---@field X_Neg int32
+---@field Y_Neg int32
+---@field Z_Neg int32
+---@field Custom int32

@@ -1,0 +1,7 @@
+---@class URevivalCardItemHandle:UBattleItemHandleBase
+---@field TimerUseSelf:fun()
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field DroperPlayerKey uint32
+---@field DroperPlayerName FString
+---@field pBackpackComp UBackpackComponent

@@ -1,0 +1,17 @@
+---@class UOBPlayer_WearInfo:UObject
+---@field GetPrepareWearHelmet:fun():int32
+---@field GetPrepareWearBackpack:fun():int32
+---@field GetPrepareVehicle:fun():int32
+---@field TryMatchWeaponSkinForItem:fun(WeaponItemID:int32,MatchedSkin:int32):bool,int32
+---@field TryMatchAvatarPendantForItem:fun(AvatarItemID:int32,MatchedPendant:int32):bool,int32
+---@field TryMatchAvatarSkinForItem:fun(AvatarItemID:int32,MatchedSkin:int32):bool,int32
+---@field ExtractLobbyBattlePrepareWearWeapon fun(LobbyBattlePrepareWearWeaponInfoList:ULuaArrayHelper,InTarget:UObject):int32
+---@field ExtractOBPlayerWearInfo fun(InOBPlayerInfo:FPlayerOBInfo):UOBPlayer_WearInfo
+---@field OBAvatarWearInfo FCharacterAvatar_WearInfo
+---@field BattlePrepareWearWeaponPendantList ULuaArrayHelper
+---@field BattlePrepareWearWeaponSkinList ULuaArrayHelper
+---@field BattlePrepareWearWeapon int32
+---@field BattlePrepareWearBackpackPendantList ULuaArrayHelper
+---@field BattlePrepareWearBackpack int32
+---@field BattlePrepareWearHelmet int32
+---@field BattlePrepareVehicle int32

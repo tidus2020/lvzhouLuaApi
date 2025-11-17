@@ -1,0 +1,7 @@
+---@class USourceControlHelpers:UObject
+---@field CopyFileUnderSourceControl fun(InDestFile:FString,InSourceFile:FString,InFileDescription:FText,OutFailReason:FText):bool,FText
+---@field MarkFileForAdd fun(InFile:FString):bool
+---@field CheckOutFile fun(InFile:FString):bool
+---@field AbsoluteFilenames fun(InFileNames:ULuaArrayHelper):ULuaArrayHelper
+---@field PackageFilenames fun(InPackageNames:ULuaArrayHelper):ULuaArrayHelper
+---@field PackageFilename fun(InPackageName:FString):FString

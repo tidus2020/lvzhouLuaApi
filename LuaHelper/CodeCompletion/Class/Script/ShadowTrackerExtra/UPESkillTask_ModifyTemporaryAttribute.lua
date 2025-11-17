@@ -1,0 +1,3 @@
+---@class UPESkillTask_ModifyTemporaryAttribute:UPESkillTaskBase
+---@field CalculatorClass UClass
+---@field AttrItems ULuaArrayHelper

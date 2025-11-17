@@ -1,0 +1,4 @@
+---@class FReplayParser_AirLineAttachInfo
+---@field EventTime float
+---@field FlightGUID FString
+---@field PlayerUIDs FString

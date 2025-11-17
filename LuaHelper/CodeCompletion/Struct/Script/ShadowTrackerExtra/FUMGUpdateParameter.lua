@@ -1,0 +1,4 @@
+---@class FUMGUpdateParameter
+---@field UMGClassPath FSoftClassPath
+---@field Tag FString
+---@field CachedUMG ULuaArrayHelper

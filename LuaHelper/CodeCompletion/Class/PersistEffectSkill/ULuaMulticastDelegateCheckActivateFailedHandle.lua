@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCheckActivateFailedHandle
+---@field Add:fun(Callback:fun(Reason:EPESkillActivatableReason),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Reason:EPESkillActivatableReason),DelegateWrapper:UObject)

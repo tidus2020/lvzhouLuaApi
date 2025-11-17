@@ -1,0 +1,18 @@
+---@class ELifetimeCondition
+---@field COND_None int32
+---@field COND_InitialOnly int32
+---@field COND_OwnerOnly int32
+---@field COND_SkipOwner int32
+---@field COND_SimulatedOnly int32
+---@field COND_AutonomousOnly int32
+---@field COND_SimulatedOrPhysics int32
+---@field COND_InitialOrOwner int32
+---@field COND_Custom int32
+---@field COND_ReplayOrOwner int32
+---@field COND_ReplayOnly int32
+---@field COND_SimulatedOnlyNoReplay int32
+---@field COND_SimulatedOrPhysicsNoReplay int32
+---@field COND_SimulatedOrReplay int32
+---@field COND_SimulatedOrReplayOrOwner int32
+---@field COND_SkipReplay int32
+---@field COND_Max int32

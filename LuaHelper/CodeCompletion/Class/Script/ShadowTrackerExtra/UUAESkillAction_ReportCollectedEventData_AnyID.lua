@@ -1,0 +1,2 @@
+---@class UUAESkillAction_ReportCollectedEventData_AnyID:UUAESkillAction_ReportCollectedEventData
+---@field AnyCollectedEventDataEventId uint8

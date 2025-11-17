@@ -1,0 +1,3 @@
+---@class FComponentReference
+---@field OtherActor AActor
+---@field ComponentProperty FName

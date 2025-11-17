@@ -1,0 +1,3 @@
+---@class FGlobalEventInfo
+---@field GlobalCD float
+---@field PlayLastTime float

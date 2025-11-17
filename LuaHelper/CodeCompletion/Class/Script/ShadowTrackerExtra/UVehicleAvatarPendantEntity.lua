@@ -1,0 +1,16 @@
+---@class UVehicleAvatarPendantEntity:UVehicleAvatarEntity
+---@field CheckCustomLicencePlateNameAndNumRender:fun()
+---@field OnVehicleBroken:fun()
+---@field ApplyMaterial:fun()
+---@field ApplyAnimation:fun()
+---@field CreateAndApplyResource:fun(SoftPath:FSoftObjectPath):bool,FSoftObjectPath
+---@field EnterRenderPipeline:fun()
+---@field RenderEntity:fun(SoftPath:FSoftObjectPath):FSoftObjectPath
+---@field UpdateVisibility:fun()
+---@field GetMeshType:fun(SelfMesh:USkeletalMesh):EMeshType
+---@field ClearEquipmentLogic:fun(PutDefault:bool)
+---@field EnterLogicPipeline:fun()
+---@field PutOnEquipmentLogic:fun(ItemHandle:UBattleItemHandleBase):bool
+---@field Init:fun(InSlotID:int32,InSubSlotID:int32,AvatarComp:UAvatarComponent)
+---@field VehicleCustomLicensePlateName FString
+---@field VehicleCustomLicensePlateNum FString

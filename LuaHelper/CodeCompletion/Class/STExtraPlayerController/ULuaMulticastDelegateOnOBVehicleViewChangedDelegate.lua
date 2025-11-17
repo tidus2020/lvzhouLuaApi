@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOBVehicleViewChangedDelegate
+---@field Add:fun(Callback:fun(bOpen:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bOpen:bool),DelegateWrapper:UObject)

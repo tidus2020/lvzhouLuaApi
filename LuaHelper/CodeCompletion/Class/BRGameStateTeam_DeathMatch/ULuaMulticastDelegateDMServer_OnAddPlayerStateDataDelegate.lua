@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDMServer_OnAddPlayerStateDataDelegate
+---@field Add:fun(Callback:fun(PlayerData:FDeathMatchPlayerStateData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerData:FDeathMatchPlayerStateData),DelegateWrapper:UObject)

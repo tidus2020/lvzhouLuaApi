@@ -1,0 +1,8 @@
+---@class FCachedAkResource
+---@field SoundPtr UAkAudioEvent
+---@field AkPlayID int32
+---@field bContinuous bool
+---@field bSoundUseSwitch bool
+---@field SwitchGroup FString
+---@field SwitchState FString
+---@field OpenParachuteParticleType EOpenParachuteParticleType

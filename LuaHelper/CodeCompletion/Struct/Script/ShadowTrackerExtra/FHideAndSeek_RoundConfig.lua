@@ -1,0 +1,6 @@
+---@class FHideAndSeek_RoundConfig
+---@field TotalRound int32
+---@field SelectCampTime float
+---@field HidingTime float
+---@field HuntingTime float
+---@field RoundSwitchTime float

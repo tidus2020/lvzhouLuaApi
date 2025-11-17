@@ -1,0 +1,4 @@
+---@class UAddonGraphNode_Base:UK2Node
+---@field Sources ULuaArrayHelper
+---@field bCreateBlueprintReadableProperty bool
+---@field SourceNodeIds ULuaArrayHelper

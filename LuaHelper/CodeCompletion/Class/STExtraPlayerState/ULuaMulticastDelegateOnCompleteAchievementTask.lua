@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCompleteAchievementTask
+---@field Add:fun(Callback:fun(PlayerState:ASTExtraPlayerState,Achievement:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerState:ASTExtraPlayerState,Achievement:int32),DelegateWrapper:UObject)

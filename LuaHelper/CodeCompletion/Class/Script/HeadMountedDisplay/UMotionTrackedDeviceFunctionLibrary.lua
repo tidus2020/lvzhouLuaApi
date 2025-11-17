@@ -1,0 +1,13 @@
+---@class UMotionTrackedDeviceFunctionLibrary:UBlueprintFunctionLibrary
+---@field DisableMotionTrackingOfControllersForPlayer fun(PlayerIndex:int32)
+---@field DisableMotionTrackingOfAllControllers fun()
+---@field DisableMotionTrackingForComponent fun(MotionControllerComponent:UMotionControllerComponent)
+---@field DisableMotionTrackingOfDevice fun(PlayerIndex:int32,Hand:EControllerHand)
+---@field EnableMotionTrackingForComponent fun(MotionControllerComponent:UMotionControllerComponent):bool
+---@field EnableMotionTrackingOfDevice fun(PlayerIndex:int32,Hand:EControllerHand):bool
+---@field IsMotionTrackingEnabledForComponent fun(MotionControllerComponent:UMotionControllerComponent):bool
+---@field IsMotionTrackingEnabledForDevice fun(PlayerIndex:int32,Hand:EControllerHand):bool
+---@field GetMotionTrackingEnabledControllerCount fun():int32
+---@field GetMaximumMotionTrackedControllerCount fun():int32
+---@field SetIsControllerMotionTrackingEnabledByDefault fun(Enable:bool)
+---@field IsMotionTrackedDeviceCountManagementNecessary fun():bool

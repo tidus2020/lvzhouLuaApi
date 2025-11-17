@@ -1,0 +1,3 @@
+---@class ULuaDelegatePlayerEnterAreaDelegate
+---@field Add:fun(Callback:fun(AreaActor:AIntroGuideAreaActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AreaActor:AIntroGuideAreaActor),DelegateWrapper:UObject)

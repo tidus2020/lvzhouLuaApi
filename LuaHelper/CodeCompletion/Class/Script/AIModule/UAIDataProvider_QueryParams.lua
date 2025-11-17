@@ -1,0 +1,5 @@
+---@class UAIDataProvider_QueryParams:UAIDataProvider
+---@field ParamName FName
+---@field FloatValue float
+---@field IntValue int32
+---@field BoolValue bool

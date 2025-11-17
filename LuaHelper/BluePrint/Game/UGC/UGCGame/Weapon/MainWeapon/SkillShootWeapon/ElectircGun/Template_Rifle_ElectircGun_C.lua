@@ -1,0 +1,2 @@
+---@class Template_Rifle_ElectircGun_C:UGCBackpackShootWeaponHandle_BP_C
+---@field UGC_TemplateSaveItemID:fun():int32

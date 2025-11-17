@@ -1,0 +1,2 @@
+---@class FAiServiceStatView
+---@field AIModelLevel int32

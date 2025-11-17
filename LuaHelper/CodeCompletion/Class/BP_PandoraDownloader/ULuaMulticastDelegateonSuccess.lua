@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateonSuccess
+---@field Add:fun(Callback:fun(progress:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(progress:int32),DelegateWrapper:UObject)

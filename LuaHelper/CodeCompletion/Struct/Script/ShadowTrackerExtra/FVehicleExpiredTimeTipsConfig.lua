@@ -1,0 +1,3 @@
+---@class FVehicleExpiredTimeTipsConfig
+---@field WarnTime float
+---@field WarnTips int32

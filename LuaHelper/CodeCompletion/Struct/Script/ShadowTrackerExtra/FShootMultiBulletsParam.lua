@@ -1,0 +1,4 @@
+---@class FShootMultiBulletsParam
+---@field LaunchBulletPos FVector
+---@field LaunchBulletRot FRotator
+---@field ShootID uint32

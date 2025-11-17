@@ -1,0 +1,9 @@
+---@class UCommonTriggerDelegateMgr:UBlueprintFunctionLibrary
+---@field IsOverlappingActor fun(Actor:AActor,ListenerName:FName):AActor
+---@field RemoveReceiver fun(Object:UObject,ImmediateCheckActor:AActor,ListenerName:FString)
+---@field AddReceiver fun(Object:UObject,BeginFuncName:FString,EndFuncName:FString,ImmediateCheckActor:AActor,ListenerName:FString,bOnlyCheckObjectSelf:bool)
+---@field AddListener fun(Actor:UObject,Component:UObject,ListenerName:FString,CustomCheckFunc:FString)
+---@field ReleaseInstance fun()
+---@field GetInstance fun():UCommonTriggerDelegateMgr
+---@field ListenerRelationMap ULuaMapHelper
+---@field ReceiverRelationMap ULuaMapHelper

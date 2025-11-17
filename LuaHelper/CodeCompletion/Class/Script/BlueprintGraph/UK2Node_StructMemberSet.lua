@@ -1,0 +1,2 @@
+---@class UK2Node_StructMemberSet:UK2Node_StructOperation
+---@field ShowPinForProperties ULuaArrayHelper

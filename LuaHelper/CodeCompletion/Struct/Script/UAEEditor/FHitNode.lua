@@ -1,0 +1,2 @@
+---@class FHitNode
+---@field HitActor AActor

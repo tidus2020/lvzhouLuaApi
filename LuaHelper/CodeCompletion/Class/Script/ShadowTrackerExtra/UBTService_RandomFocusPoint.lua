@@ -1,0 +1,8 @@
+---@class UBTService_RandomFocusPoint:UBTService
+---@field AngleLimit FVector2D
+---@field TimeLimit float
+---@field FocusDistance float
+---@field bSetOnce bool
+---@field bClearFocusIfSetOnce bool
+---@field FocusPriority EAINewFocusPriority
+---@field bClearFocusOnCeaseRelevant bool

@@ -1,0 +1,2 @@
+---@class FAnimNode_PoseHandler
+---@field PoseAsset UPoseAsset

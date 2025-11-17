@@ -1,0 +1,4 @@
+---@class FStatColorMapping
+---@field StatName FString
+---@field ColorMap ULuaArrayHelper
+---@field DisableBlend uint8

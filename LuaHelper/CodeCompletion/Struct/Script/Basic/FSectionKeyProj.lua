@@ -1,0 +1,5 @@
+---@class FSectionKeyProj
+---@field Section FString
+---@field Key FString
+---@field value int32
+---@field result FString

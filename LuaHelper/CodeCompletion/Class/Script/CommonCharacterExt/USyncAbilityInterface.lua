@@ -1,0 +1,1 @@
+---@class USyncAbilityInterface:UInterface

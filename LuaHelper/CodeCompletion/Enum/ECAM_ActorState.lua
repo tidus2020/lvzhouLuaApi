@@ -1,0 +1,5 @@
+---@class ECAM_ActorState
+---@field CAM_None int32
+---@field CAM_Relevant int32
+---@field CAM_NotRelevant int32
+---@field CAM_WatingRemove int32

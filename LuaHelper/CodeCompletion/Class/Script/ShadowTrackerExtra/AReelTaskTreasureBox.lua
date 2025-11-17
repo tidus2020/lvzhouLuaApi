@@ -1,0 +1,4 @@
+---@class AReelTaskTreasureBox:AActor
+---@field CheckIsSelf:fun(PlayerKey:int64):bool
+---@field SetPlayerController:fun(PC:APlayerController)
+---@field PlayerKeyList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNotifyServerClientMuzzlePosAndShootDirHandle
+---@field Add:fun(Callback:fun(MuzzlePos:FVector,ShootDir:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MuzzlePos:FVector,ShootDir:FVector),DelegateWrapper:UObject)

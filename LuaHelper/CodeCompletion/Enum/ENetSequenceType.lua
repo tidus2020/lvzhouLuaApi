@@ -1,0 +1,5 @@
+---@class ENetSequenceType
+---@field None int32
+---@field OpenChannel int32
+---@field ReplicateProperty int32
+---@field CallRemoteFunction int32

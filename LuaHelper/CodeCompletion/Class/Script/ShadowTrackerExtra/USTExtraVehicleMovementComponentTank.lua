@@ -1,0 +1,26 @@
+---@class USTExtraVehicleMovementComponentTank:USTExtraBaseTankMovementComponent
+---@field OnRep_VehicleSlipConfigWrapper:fun()
+---@field OnExpoldeStopWheel:fun()
+---@field ForceWheelsRotate:fun(RotationSpeed:float)
+---@field GetWheelContactMaterial:fun(index:int32):UPhysicalMaterial
+---@field CheckWheelInAir:fun(index:int32):bool
+---@field SetEngineInputScale:fun(InScale:float)
+---@field SetRightTrackInputScale:fun(InScale:float)
+---@field SetLeftTrackInputScale:fun(InScale:float)
+---@field SetWheelToeAngle:fun(WheelIndex:int32,Angle:float)
+---@field SetWheelCentreOffset:fun(WheelIndex:int32,Offset:FVector)
+---@field MoveWheelShapeHeight:fun(Height:float)
+---@field GetDisToLand:fun():float
+---@field GetNumWheelsNotInAir:fun():int32
+---@field ShowDebugTurnAroundCircle:fun(Center:FVector,Radius:float)
+---@field RecreateWheel:fun()
+---@field GetRightTrackSpeed:fun():float
+---@field GetLeftTrackSpeed:fun():float
+---@field TrackDestroiedInputScale float
+---@field EngineDestroiedInputScale float
+---@field VehicleOwner ASTExtraVehicleBase
+---@field mapCachedWheelData ULuaMapHelper
+---@field CacheWheelsNotInAir int32
+---@field ExtraOptBoneNames ULuaArrayHelper
+---@field ServerInitForceSleepPhysicsDelay float
+---@field ClientInitForceSleepPhysicsDelay float

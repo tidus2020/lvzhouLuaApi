@@ -1,0 +1,10 @@
+---@class FDestructibleParametersFlag
+---@field bAccumulateDamage uint8
+---@field bAssetDefinedSupport uint8
+---@field bWorldSupport uint8
+---@field bDebrisTimeout uint8
+---@field bDebrisMaxSeparation uint8
+---@field bCrumbleSmallestChunks uint8
+---@field bAccurateRaycasts uint8
+---@field bUseValidBounds uint8
+---@field bFormExtendedStructures uint8

@@ -1,0 +1,21 @@
+---@class UHomeGameplayStatics:UBlueprintFunctionLibrary
+---@field ReceivedDynamicLevels fun(WorldContextObject:UObject,HomeID:int64,DynamicLevelNames:ULuaArrayHelper)
+---@field IsTrustClientMovementEnabled fun():bool
+---@field AssignHomeNetPriorityOverrideForActor fun(Actor:AActor):bool
+---@field IsLandscapeReady fun(WorldContextObject:UObject,Location:FVector):bool
+---@field CheckHomeInstanceExist fun(HomeID:uint64,WorldContextObject:UObject):bool
+---@field CheckPlayerInHomeByUID fun(UID:int64,WorldContextObject:UObject):bool
+---@field GetPlayerUIDs fun(HomeIndex:FHomeIndexParams,WorldContextObject:UObject):ULuaArrayHelper
+---@field GetPlayerControllers fun(HomeIndex:FHomeIndexParams,WorldContextObject:UObject):ULuaArrayHelper
+---@field GetActorsOfClass fun(HomeIndex:FHomeIndexParams,WorldContextObject:UObject,ActorClass:UClass):ULuaArrayHelper
+---@field SpawnActorByPlayerController fun(PC:APlayerController,WorldContextObject:UObject,ActorClass:UClass,Location:FVector,Rotation:FRotator,Scale3D:FVector,Owner:AActor,SpawnCollisionHandlingOverride:ESpawnActorCollisionHandlingMethod,ActorName:FString):AActor
+---@field SpawnActorByPlayerKey fun(PlayerKey:int32,WorldContextObject:UObject,ActorClass:UClass,Location:FVector,Rotation:FRotator,Scale3D:FVector,Owner:AActor,SpawnCollisionHandlingOverride:ESpawnActorCollisionHandlingMethod,ActorName:FString):AActor
+---@field SpawnActorAbsolute fun(HomeIndex:FHomeIndexParams,WorldContextObject:UObject,ActorClass:UClass,AbsoluteLocation:FVector,Rotation:FRotator,Scale3D:FVector,Owner:AActor,SpawnCollisionHandlingOverride:ESpawnActorCollisionHandlingMethod,ActorName:FString):AActor
+---@field SpawnActor fun(HomeIndex:FHomeIndexParams,WorldContextObject:UObject,ActorClass:UClass,Location:FVector,Rotation:FRotator,Scale3D:FVector,Owner:AActor,SpawnCollisionHandlingOverride:ESpawnActorCollisionHandlingMethod,ActorName:FString):AActor
+---@field GetHomelandRootLocationByPC fun(PC:APlayerController,WorldContextObject:UObject,OutLocation:FVector):bool,FVector
+---@field GetHomelandRootLocation fun(HomeIndex:FHomeIndexParams,WorldContextObject:UObject,OutLocation:FVector):bool,FVector
+---@field GetHomeIndexByLevelInstanceName fun(WorldContextObject:UObject,InName:FString):FHomeIndexParams
+---@field GetHomeIndexOfLevelInstanceActor fun(InActor:AActor):FHomeIndexParams
+---@field GetHomeIndexOfActor fun(InActor:AActor):FHomeIndexParams
+---@field GetGameModeActor fun(WorldContextObject:UObject,HomeIndex:FHomeIndexParams):AHomeGameModeActor
+---@field GetGameModeActorMgr fun(WorldContextObject:UObject):UHomeGameModeActorMgrBase

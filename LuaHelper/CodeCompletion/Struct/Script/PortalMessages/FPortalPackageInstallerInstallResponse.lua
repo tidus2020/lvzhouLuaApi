@@ -1,0 +1,2 @@
+---@class FPortalPackageInstallerInstallResponse
+---@field Result bool

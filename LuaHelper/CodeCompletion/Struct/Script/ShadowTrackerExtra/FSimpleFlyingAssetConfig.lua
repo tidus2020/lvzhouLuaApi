@@ -1,0 +1,18 @@
+---@class FSimpleFlyingAssetConfig
+---@field MaxSpeedCurve UCurveFloat
+---@field MaxSpeedForwardCurve UCurveFloat
+---@field MaxSpeedBackwardCurve UCurveFloat
+---@field VelocityZCurve UCurveFloat
+---@field bClearVelocityOnExit bool
+---@field SpecifyDir FVector
+---@field InitVelocity FVector
+---@field bOverrideXYVelocity bool
+---@field bOverrideZVelocity bool
+---@field AirControl float
+---@field FluidFriction float
+---@field GravityZ float
+---@field TerminalVelocity float
+---@field HorizonalAccFactor float
+---@field MaxAdditiveSpeed float
+---@field DirType ECustomSimpleFlyingDirType
+---@field bNeedResetTime bool

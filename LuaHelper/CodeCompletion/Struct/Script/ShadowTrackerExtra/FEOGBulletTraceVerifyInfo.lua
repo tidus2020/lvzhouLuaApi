@@ -1,0 +1,11 @@
+---@class FEOGBulletTraceVerifyInfo
+---@field ShooterPlayer ASTExtraBaseCharacter
+---@field VictimPlayer ASTExtraBaseCharacter
+---@field ShootWeapon ASTExtraShootWeapon
+---@field bHasTriggeredDelayVerify bool
+---@field bDelayVerify bool
+---@field TargetDisDS float
+---@field ShooterCurrentStates uint64
+---@field bIsShooterWeakNetwork bool
+---@field bDSSkipClientMove bool
+---@field bClientDSDisLagWarning bool

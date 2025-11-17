@@ -1,0 +1,9 @@
+---@class UGCloudMidasCallbackInterface:UInterface
+---@field OnMidasLauchMpInfoCallBack_Other:fun(resultCode:int32,resultString:FString)
+---@field OnMidasPayCallBack_Other:fun(info:FAPPayResponseInfo)
+---@field OnMidasPayNeedLogin_Other:fun()
+---@field OnMidasInitCallback_Other:fun(resultString:FString)
+---@field OnMidasLauchMpInfoCallBack:fun(resultCode:int32,resultString:FString)
+---@field OnMidasPayCallBack:fun(info:FAPPayResponseInfo)
+---@field OnMidasPayNeedLogin:fun()
+---@field OnMidasInitCallback:fun(resultString:FString)

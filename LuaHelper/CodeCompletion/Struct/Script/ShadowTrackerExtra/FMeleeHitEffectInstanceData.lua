@@ -1,0 +1,2 @@
+---@class FMeleeHitEffectInstanceData
+---@field WeaponID uint8

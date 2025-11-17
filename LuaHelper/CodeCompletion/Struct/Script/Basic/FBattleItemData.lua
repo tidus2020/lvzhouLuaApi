@@ -1,0 +1,10 @@
+---@class FBattleItemData
+---@field Count int32
+---@field bEquipping bool
+---@field bCanBeClientHandle bool
+---@field AdditionalData ULuaArrayHelper
+---@field FeatureData FBattleItemFeatureData
+---@field TimeLimitData FBattleItemTimeLimitData
+---@field Associations ULuaArrayHelper
+---@field ExpireTime int32
+---@field IsNew uint8

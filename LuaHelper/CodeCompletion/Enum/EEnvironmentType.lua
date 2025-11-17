@@ -1,0 +1,7 @@
+---@class EEnvironmentType
+---@field None int32
+---@field Rainy int32
+---@field Snowy int32
+---@field Blizzard int32
+---@field SandStorm int32
+---@field Max int32

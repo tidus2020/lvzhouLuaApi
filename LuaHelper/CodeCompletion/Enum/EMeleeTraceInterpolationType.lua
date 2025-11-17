@@ -1,0 +1,3 @@
+---@class EMeleeTraceInterpolationType
+---@field ByAngleAndTimeRange int32
+---@field ByAngle int32

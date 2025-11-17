@@ -1,0 +1,6 @@
+---@class FObjectsForCreating
+---@field MainObject FObjectProperties
+---@field LeftObject FObjectProperties
+---@field RightObject FObjectProperties
+---@field SelectedCells ULuaArrayHelper
+---@field bSelectOneCell bool

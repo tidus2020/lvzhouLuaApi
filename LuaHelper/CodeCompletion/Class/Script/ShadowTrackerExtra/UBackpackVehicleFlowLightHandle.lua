@@ -1,0 +1,3 @@
+---@class UBackpackVehicleFlowLightHandle:UBackpackVehicleAbilityHandle
+---@field ModifyFocusTarget:fun():bool
+---@field FlowLightIndex int32

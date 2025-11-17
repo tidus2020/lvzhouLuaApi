@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNotifyValidModeListChange
+---@field Add:fun(Callback:fun(EntranceManagerComponent:UEntranceManagerComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EntranceManagerComponent:UEntranceManagerComponent),DelegateWrapper:UObject)

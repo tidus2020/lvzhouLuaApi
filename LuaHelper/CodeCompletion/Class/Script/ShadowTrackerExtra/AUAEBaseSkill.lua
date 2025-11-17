@@ -1,0 +1,4 @@
+---@class AUAEBaseSkill:AUTSkill
+---@field OnEvent:fun(comp:UUTSkillManagerComponent,TheEventType:UTSkillEventType,PhaseIndex:int32):bool
+---@field OnSkillCustomEvent ULuaMulticastDelegateOnSkillCustomEvent
+---@field OnSkillCustomStrEvent ULuaMulticastDelegateOnSkillCustomStrEvent

@@ -1,0 +1,3 @@
+---@class EUGCMobileArchiveType
+---@field Local int32
+---@field Cloud int32

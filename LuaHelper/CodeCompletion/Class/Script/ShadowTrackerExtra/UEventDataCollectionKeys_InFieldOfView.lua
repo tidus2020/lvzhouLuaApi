@@ -1,0 +1,12 @@
+---@class UEventDataCollectionKeys_InFieldOfView:UEventDataCollectionKeys
+---@field GetNumOfPlayerInTargetVehicle fun(ReturnValue:FString)
+---@field GetTargetPawnStates fun(ReturnValue:FString)
+---@field GetCurrentFieldOfViewNotificationStatus fun(ReturnValue:FString)
+---@field GetOldFieldOfViewNotificationStatus fun(ReturnValue:FString)
+---@field GetUniqueIdentifier fun(ReturnValue:FString)
+---@field GetTargetUId fun(ReturnValue:FString)
+---@field GetTargetWorldLocation fun(ReturnValue:FString)
+---@field GetMyWorldLocation fun(ReturnValue:FString)
+---@field GetMaximumScreenLocation fun(ReturnValue:FString)
+---@field GetMinimalScreenLocation fun(ReturnValue:FString)
+---@field GetFieldOfViewTargetCategory fun(ReturnValue:FString)

@@ -1,0 +1,8 @@
+---@class FRandomPlayerSequenceEntry
+---@field Sequence UAnimSequenceBase
+---@field ChanceToPlay float
+---@field MinLoopCount int32
+---@field MaxLoopCount int32
+---@field MinPlayRate float
+---@field MaxPlayRate float
+---@field BlendIn FAlphaBlend

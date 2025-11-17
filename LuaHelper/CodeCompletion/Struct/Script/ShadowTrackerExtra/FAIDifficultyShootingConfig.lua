@@ -1,0 +1,4 @@
+---@class FAIDifficultyShootingConfig
+---@field WeaponShotType EAIWeaponShootType
+---@field DeviationScale float
+---@field RandomShootFreqRange FVector2D

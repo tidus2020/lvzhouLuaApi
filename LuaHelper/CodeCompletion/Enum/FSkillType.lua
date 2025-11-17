@@ -1,0 +1,4 @@
+---@class FSkillType
+---@field None int32
+---@field Medicine int32
+---@field Damage int32

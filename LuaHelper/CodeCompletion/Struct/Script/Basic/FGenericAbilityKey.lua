@@ -1,0 +1,4 @@
+---@class FGenericAbilityKey
+---@field GAID int32
+---@field GAInstanceID uint64
+---@field RandomBaseValue float

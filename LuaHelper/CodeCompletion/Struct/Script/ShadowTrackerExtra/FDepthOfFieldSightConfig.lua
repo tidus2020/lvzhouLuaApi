@@ -1,0 +1,10 @@
+---@class FDepthOfFieldSightConfig
+---@field DepthOfFieldMethod EDepthOfFieldMethod
+---@field bMobileHQGaussian uint8
+---@field DepthOfFieldFocalDistance float
+---@field DepthOfFieldNearTransitionRegion float
+---@field DepthOfFieldFarTransitionRegion float
+---@field DepthOfFieldScale float
+---@field DepthOfFieldNearBlurSize float
+---@field DepthOfFieldFarBlurSize float
+---@field Priority int32

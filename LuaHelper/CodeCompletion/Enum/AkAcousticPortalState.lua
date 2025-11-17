@@ -1,0 +1,3 @@
+---@class AkAcousticPortalState
+---@field Closed int32
+---@field Open int32

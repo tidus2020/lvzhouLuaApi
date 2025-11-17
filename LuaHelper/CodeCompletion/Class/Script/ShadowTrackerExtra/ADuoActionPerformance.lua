@@ -1,0 +1,38 @@
+---@class ADuoActionPerformance:AActivityBaseActor
+---@field BP_ServerCloseDuoActionPerformancePhotoUI:fun(InPlayerKey:int64,bFromUI:bool)
+---@field CanDirectPlayEmoteWhenInterruptDuoActionPerformance:fun():bool
+---@field BP_InterruptDuoActionPerformance:fun()
+---@field InterruptDuoActionPerformance:fun()
+---@field PrintDuoActionPerformanceRestorTransformRepData:fun():FString
+---@field PrintDuoActionPerformanceClearHeadLogoRepData:fun():FString
+---@field PrintDuoActionPerformanceRepData:fun():FString
+---@field BP_ClearCustomData:fun()
+---@field IsActiveDuoActionPerformance:fun():bool
+---@field BP_OnRep_RecoverTeamAssemble:fun()
+---@field OnRep_RecoverTeamAssemble:fun()
+---@field BP_OnRep_ActiveDuoActionPerformance:fun()
+---@field OnRep_ActiveDuoActionPerformance:fun()
+---@field BP_OnRep_DuoActionPerformanceRestorTransformRepData:fun()
+---@field OnRep_DuoActionPerformanceRestorTransformRepData:fun()
+---@field BP_OnRep_DuoActionPerformanceClearHeadLogoRepData:fun()
+---@field OnRep_DuoActionPerformanceClearHeadLogoRepData:fun()
+---@field BP_ActiveDuoActionPerformance:fun()
+---@field ActiveDuoActionPerformance:fun()
+---@field BP_ClearData:fun()
+---@field BP_OnRep_DuoActionPerformanceRepData:fun()
+---@field OnRep_DuoActionPerformanceRepData:fun()
+---@field ClearData:fun()
+---@field bActiveDuoActionPerformance bool
+---@field bCanShowInvitingAndHoldingButton bool
+---@field ActiveID int32
+---@field InviterPlayerKey int64
+---@field InviteePlayerKey int64
+---@field InviterPlayer ASTExtraBaseCharacter
+---@field InviteePlayer ASTExtraBaseCharacter
+---@field EmoteID int32
+---@field DuoActionPerformanceRepData FDuoActionPerformanceRepData
+---@field DuoActionPerformanceClearHeadLogoRepData FDuoActionPerformanceClearHeadLogoRepData
+---@field DuoActionPerformanceRestorTransformRepData FDuoActionPerformanceRestorTransformRepData
+---@field bRecoverTeamAssemble bool
+---@field bLeavingNormal bool
+---@field DuoActionPerformanceBattleConfigCopy FDuoActionPerformanceBattleConfigCopy

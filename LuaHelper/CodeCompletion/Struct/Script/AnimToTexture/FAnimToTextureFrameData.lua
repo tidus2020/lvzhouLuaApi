@@ -1,0 +1,3 @@
+---@class FAnimToTextureFrameData
+---@field Frame float
+---@field PrevFrame float

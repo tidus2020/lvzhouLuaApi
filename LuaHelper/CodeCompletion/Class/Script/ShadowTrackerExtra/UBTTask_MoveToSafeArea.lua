@@ -1,0 +1,4 @@
+---@class UBTTask_MoveToSafeArea:UBTTask_MagicMove
+---@field RadiusScale float
+---@field AddedCost float
+---@field CircleOffset float

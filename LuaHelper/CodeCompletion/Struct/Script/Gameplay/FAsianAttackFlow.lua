@@ -1,0 +1,22 @@
+---@class FAsianAttackFlow
+---@field ClientStartTime uint32
+---@field TrackNum uint32
+---@field Username FString
+---@field RoleID uint64
+---@field WeaponID int32
+---@field GunPartsType FString
+---@field SightType uint32
+---@field HitPositionX uint32
+---@field HitPositionY uint32
+---@field HitPositionZ uint32
+---@field HPStart uint32
+---@field HPEnd uint32
+---@field CriticalRatio uint32
+---@field HitTime uint32
+---@field TargetType uint32
+---@field ShootPositionX uint32
+---@field ShootPositionY uint32
+---@field ShootPositionZ uint32
+---@field Distance uint32
+---@field TeamID uint32
+---@field ShootGrade int32

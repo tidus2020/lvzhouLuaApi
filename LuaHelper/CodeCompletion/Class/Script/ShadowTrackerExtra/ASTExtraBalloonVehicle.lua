@@ -1,0 +1,14 @@
+---@class ASTExtraBalloonVehicle:ASTExtraAircraftVehicleBase
+---@field OnMusicEnabledChanged:fun(bEnabled:bool)
+---@field OnRep_bMusicEnabled:fun()
+---@field ReqChangeMusicEnabled:fun(NewEnabled:bool)
+---@field ChangeMusicEnabled:fun()
+---@field SetPlayerCameraOffsetData:fun(Alpha:float)
+---@field OnClientBalloonRecycled:fun()
+---@field OnClientBalloonCreated:fun()
+---@field NotifyBalloonRecycled:fun()
+---@field NotifyBalloonCreated:fun()
+---@field Sfx_WindLoop UAkAudioEvent
+---@field Sfx_MusicLoop UAkAudioEvent
+---@field BalloonMusicSfxLoop FSTExtraVehicleSfxLoop
+---@field bMusicEnabled bool

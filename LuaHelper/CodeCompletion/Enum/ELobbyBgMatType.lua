@@ -1,0 +1,7 @@
+---@class ELobbyBgMatType
+---@field ELBS int32
+---@field EMarketAppearance int32
+---@field EMarketParachute int32
+---@field EMarketWeapon int32
+---@field ESeasonPass int32
+---@field ELobbyBgMat_Max int32

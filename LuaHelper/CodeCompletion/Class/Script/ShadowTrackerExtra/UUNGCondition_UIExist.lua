@@ -1,0 +1,2 @@
+---@class UUNGCondition_UIExist:USTNewbieGuideConditionBase
+---@field ConditionUI FUIExistCondition

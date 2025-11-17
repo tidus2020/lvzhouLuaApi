@@ -1,0 +1,6 @@
+---@class UPESkillCondition_EventCounter:UPESkillConditionBase
+---@field TargetCount FFloatGetter
+---@field StepValue FFloatGetter
+---@field TimeThreshold FFloatGetter
+---@field bResetOnTrigger bool
+---@field bEnableDebugLog bool

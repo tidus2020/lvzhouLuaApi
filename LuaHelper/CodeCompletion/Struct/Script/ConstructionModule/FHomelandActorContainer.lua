@@ -1,0 +1,3 @@
+---@class FHomelandActorContainer
+---@field ListImpl FHomelandActorList
+---@field ClustersImpl FHomelandActorClusters

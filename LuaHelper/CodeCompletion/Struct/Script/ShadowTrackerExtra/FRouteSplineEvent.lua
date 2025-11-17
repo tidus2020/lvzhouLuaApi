@@ -1,0 +1,5 @@
+---@class FRouteSplineEvent
+---@field SplinePointIndex int32
+---@field EventHandlerName FName
+---@field bTriggeredOnServer uint8
+---@field bTriggeredOnClient uint8

@@ -1,0 +1,7 @@
+---@class UUGCGamePartPlayerComponentInterface:UInterface
+---@field ReceiveInitializeOnClient:fun()
+---@field ReceivePlayerExit:fun()
+---@field ReceivePlayerEnter:fun()
+---@field GetGlobalActor:fun():AActor @获取该GamePart对应的GlobalActor
+---@field GetPlayerPawn:fun():ASTExtraPlayerCharacter @获取PlayerPawn
+---@field GetPlayerController:fun():ASTExtraPlayerController @获取PlayerController

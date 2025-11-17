@@ -1,0 +1,3 @@
+---@class UUNGCondition_IsOnTagVehicle:USTNewbieGuideConditionBase
+---@field bIsDriver bool
+---@field TagVehicleClass ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class FDeathMatchBattleResultData
+---@field SubModeType EDeathMatchSubModeType
+---@field TeamResultDatas ULuaArrayHelper
+---@field PlayerNumber int32
+---@field RealPlayerNumber int32
+---@field PlayTime int32

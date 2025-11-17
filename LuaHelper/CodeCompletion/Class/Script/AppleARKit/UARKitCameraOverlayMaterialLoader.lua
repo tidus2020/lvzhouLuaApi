@@ -1,0 +1,2 @@
+---@class UARKitCameraOverlayMaterialLoader:UObject
+---@field DefaultCameraOverlayMaterial UMaterialInterface

@@ -1,0 +1,16 @@
+---@class UAvatarStrategy_Entity_Player:UAvatarStrategy
+---@field IsForceIgnoreSlotSocket:fun(InCAC:UCharacterAvatarComponent,InAE:UAvatarEntity,InBackpackHandle:UBattleItemHandleBase,OutIsForceIgnoreSlotSokcet:bool):bool
+---@field PreprocessingEntityMeshData:fun(InAC:UAvatarComponent,InAE:UAvatarEntity,InBackpackHandle:UBattleItemHandleBase):bool
+---@field PreprocessingEntityLoadedHandle:fun(InAC:UAvatarComponent,InAE:UAvatarEntity,InBackpackHandle:UBattleItemHandleBase):bool
+---@field PostApplyAnimInstance:fun(InCAC:UCharacterAvatarComponent,InAE:UAvatarEntity):bool
+---@field ApplyAvatarRenderConfig:fun(InCAC:UCharacterAvatarComponent,InAE:UAvatarEntity):bool
+---@field GetRawMeshTypeByMeshPack:fun(InCAC:UCharacterAvatarComponent,InAE:UAvatarEntity,InMeshPack:FMeshPackage,OutMeshType:EMeshType):bool
+---@field GetAnimBPPath:fun(InCAC:UCharacterAvatarComponent,InAE:UAvatarEntity,InMeshPack:FMeshPackage,OutAssetRef:FSoftObjectPath):bool
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)
+---@field bOverride_GetAnimBPPath bool
+---@field bOverride_GetRawMeshTypeByMeshPack bool
+---@field bOverride_ApplyAvatarRenderConfig bool
+---@field bOverride_PostApplyAnimInstance bool
+---@field bOverride_PreprocessingEntityLoadedHandle bool
+---@field bOverride_PreprocessingEntityMeshData bool

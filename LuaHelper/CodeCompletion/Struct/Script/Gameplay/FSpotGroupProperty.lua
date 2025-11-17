@@ -1,0 +1,4 @@
+---@class FSpotGroupProperty
+---@field SpotGroupType ESpotGroupType
+---@field SpotGroupPercent int32
+---@field SpotTypeProperties ULuaArrayHelper

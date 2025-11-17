@@ -1,0 +1,9 @@
+---@class UAnimClassData:UObject
+---@field BakedStateMachines ULuaArrayHelper
+---@field TargetSkeleton USkeleton
+---@field AnimNotifies ULuaArrayHelper
+---@field RootAnimNodeIndex int32
+---@field OrderedSavedPoseIndices ULuaArrayHelper
+---@field RootAnimNodeProperty UStructProperty
+---@field AnimNodeProperties ULuaArrayHelper
+---@field SyncGroupNames ULuaArrayHelper

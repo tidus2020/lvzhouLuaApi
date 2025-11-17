@@ -1,0 +1,41 @@
+---@class APVEMissle:APVEProjectileBase
+---@field OnRescueFinishSuccessfully:fun(PC:ASTExtraPlayerController,RescueWho:ASTExtraBaseCharacter)
+---@field GetFirstController:fun():APlayerController
+---@field IsOwnerViewedToController:fun():bool
+---@field OpenPlayerPawnCollision:fun()
+---@field ResetPos:fun(TargetPos:FVector)
+---@field OnClientHitCharacter:fun(HitResult:FHitResult)
+---@field ClientHitCharacter:fun(HitResult:FHitResult)
+---@field CheckClientHitCharacter:fun(HitResult:FHitResult):bool
+---@field HitPawnWhenNotSeeking:fun(HitResult:FHitResult)
+---@field HitPawnWhenSeeking:fun(HitResult:FHitResult)
+---@field SeekingTarget:fun(DeltaTime:float)
+---@field AdjustmentSpeed float
+---@field bIsSeekingNow bool
+---@field bUseGravity bool
+---@field bSyncingLocation bool
+---@field SyncLocation FVector
+---@field SyncInterval float
+---@field SyncSpeed float
+---@field RotateSpeed float
+---@field RotatePitch float
+---@field BulletGravity UCurveFloat
+---@field CrouchOffset FVector
+---@field DyingOffset FVector
+---@field RootComp UPrimitiveComponent
+---@field OpenCollisionTime float
+---@field SeekingHitChannel ECollisionChannel
+---@field NotSeekingHitChannel ECollisionChannel
+---@field CachedSyncDeltaTime float
+---@field LiveTime float
+---@field OpenCollisionChannels ULuaArrayHelper
+---@field CloseCollisionChannels ULuaArrayHelper
+---@field AuthorOpenCollisionChannels ULuaArrayHelper
+---@field bEnableHitTick bool
+---@field CheckClientHitDistance float
+---@field CheckServerHitDistance float
+---@field HasHitCharacterSuccess bool
+---@field IsShouldBounceCollisionChannel ECollisionChannel
+---@field IsNotShouldBounceCollisionChannel ECollisionChannel
+---@field bUseCompReplicatorOpt bool
+---@field planeActor AActor

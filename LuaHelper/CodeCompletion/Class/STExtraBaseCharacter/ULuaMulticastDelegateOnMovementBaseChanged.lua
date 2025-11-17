@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMovementBaseChanged
+---@field Add:fun(Callback:fun(Character:ACharacter,NewMovementBase:UPrimitiveComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ACharacter,NewMovementBase:UPrimitiveComponent),DelegateWrapper:UObject)

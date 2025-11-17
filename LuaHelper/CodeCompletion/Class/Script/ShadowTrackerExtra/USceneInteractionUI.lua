@@ -1,0 +1,7 @@
+---@class USceneInteractionUI:UUAEUserWidget
+---@field AddToUI:fun(WidgetName:FString,OuterName:FString,bUseContains:bool,LogicManager:FName):bool
+---@field ShowTips:fun(TextID:int32)
+---@field SetShowText:fun(TitleID:int32,TextID:int32,ActiveIndex:int32,TexturePath:FSoftObjectPath)
+---@field HideInteractionUI:fun()
+---@field ShowInteractionUI:fun()
+---@field OnSceneInteractionUIClose ULuaMulticastDelegateOnSceneInteractionUIClose

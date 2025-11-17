@@ -1,0 +1,3 @@
+---@class FAkEventTableRow
+---@field ID int32
+---@field AkEvent UAkAudioEvent

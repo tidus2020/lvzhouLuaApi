@@ -1,0 +1,3 @@
+---@class FPersistSubAnimInfo
+---@field SubAnimInfoDataArray ULuaArrayHelper
+---@field PrevSubAnimInfoDataArray ULuaArrayHelper

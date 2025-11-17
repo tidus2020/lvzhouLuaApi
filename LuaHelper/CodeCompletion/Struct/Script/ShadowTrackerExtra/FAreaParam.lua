@@ -1,0 +1,3 @@
+---@class FAreaParam
+---@field AreaAnchors ULuaArrayHelper
+---@field BattleTextID int32

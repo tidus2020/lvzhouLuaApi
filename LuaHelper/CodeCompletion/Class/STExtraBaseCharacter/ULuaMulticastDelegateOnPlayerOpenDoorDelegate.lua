@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerOpenDoorDelegate
+---@field Add:fun(Callback:fun(Door:APUBGDoor,DoorState:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Door:APUBGDoor,DoorState:int32),DelegateWrapper:UObject)

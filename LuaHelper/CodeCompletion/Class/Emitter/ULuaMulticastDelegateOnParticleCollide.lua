@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnParticleCollide
+---@field Add:fun(Callback:fun(EventName:FName,EmitterTime:float,ParticleTime:int32,Location:FVector,Velocity:FVector,Direction:FVector,Normal:FVector,BoneName:FName,PhysMat:UPhysicalMaterial),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventName:FName,EmitterTime:float,ParticleTime:int32,Location:FVector,Velocity:FVector,Direction:FVector,Normal:FVector,BoneName:FName,PhysMat:UPhysicalMaterial),DelegateWrapper:UObject)

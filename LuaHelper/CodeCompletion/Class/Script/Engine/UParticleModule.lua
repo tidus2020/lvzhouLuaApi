@@ -1,0 +1,15 @@
+---@class UParticleModule:UObject
+---@field bSpawnModule uint8
+---@field bUpdateModule uint8
+---@field bFinalUpdateModule uint8
+---@field bUpdateForGPUEmitter uint8
+---@field bCurvesAsColor uint8
+---@field b3DDrawMode uint8
+---@field bSupported3DDrawMode uint8
+---@field bEnabled uint8
+---@field bEditable uint8
+---@field LODDuplicate uint8
+---@field bSupportsRandomSeed uint8
+---@field bRequiresLoopingNotification uint8
+---@field LODValidity uint8
+---@field ModuleEditorColor FColor

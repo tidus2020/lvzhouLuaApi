@@ -1,0 +1,24 @@
+---@class UOceanFFTComponent:UActorComponent
+---@field Update:fun(DeltaTime:float)
+---@field DisTexture UTextureRenderTarget2D
+---@field NormalMapTexture UTextureRenderTarget2D
+---@field FFTGridSize int32
+---@field WaveAmplitude float
+---@field FetchLength float
+---@field WaveSwell float
+---@field WindSpeed FVector2D
+---@field SamplePatch FVector2D
+---@field WaveSpeed float
+---@field XYDisplaceFactor float
+---@field JacobianFactor float
+---@field FoamDissipationSpeed float
+---@field FoamFalloffSpeed float
+---@field FoamGenerationAmount float
+---@field FoamGenerationThreshold float
+---@field DisplaceTextureArray ULuaArrayHelper
+---@field NormalTextureArray ULuaArrayHelper
+---@field Frameinterval int32
+---@field FrameNum int32
+---@field UpdateNeeded bool
+---@field DisRTArray ULuaArrayHelper
+---@field NormalRTArray ULuaArrayHelper

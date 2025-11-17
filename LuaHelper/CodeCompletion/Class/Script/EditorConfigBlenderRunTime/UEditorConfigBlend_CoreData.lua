@@ -1,0 +1,4 @@
+---@class UEditorConfigBlend_CoreData:UObject
+---@field MetaData UEditorConfigBlenderAttributeSet
+---@field LinkClass ULuaMapHelper
+---@field LinkTable ULuaMapHelper

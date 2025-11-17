@@ -1,0 +1,7 @@
+---@class USubUVAnimation:UObject
+---@field SubUVTexture UTexture2D
+---@field SubImages_Horizontal int32
+---@field SubImages_Vertical int32
+---@field BoundingMode ESubUVBoundingVertexCount
+---@field OpacitySourceMode EOpacitySourceMode
+---@field AlphaThreshold float

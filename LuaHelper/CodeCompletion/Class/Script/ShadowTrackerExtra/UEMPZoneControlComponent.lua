@@ -1,0 +1,26 @@
+---@class UEMPZoneControlComponent:UTimerRegistComponent
+---@field ForceSpawnEMPZone:fun(Loc:FVector):bool
+---@field TryToSpawnEMPZone:fun():bool
+---@field MapOriginal FVector
+---@field MapRadius float
+---@field FlightHeight float
+---@field SeaLevelHeight float
+---@field TryFindSpotMaxTimes int32
+---@field TryFindSpotInRange_RingtawMaxTimes int32
+---@field ZoneGenerateType EEMPZoneGenerateType
+---@field MinSpawnNum int32
+---@field MaxSpawnNum int32
+---@field WaveCount int32
+---@field EMPZoneCfg FEMPZoneCfg
+---@field EMPZoneEXCfg ULuaArrayHelper
+---@field EMPZoneClass UClass
+---@field AllEMPActor ULuaArrayHelper
+---@field EMPZoneDisForCheck float
+---@field BisMustInMap bool
+---@field WarningTipsID int32
+---@field WarningTipsExStr FString
+---@field ZoneActiveTipsID int32
+---@field ZoneActiveTipsExStr FString
+---@field ZoneDestroyTipsID int32
+---@field ZoneDestroyTipsExStr FString
+---@field TipsBisIgnoreSpecator bool

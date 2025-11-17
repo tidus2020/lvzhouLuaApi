@@ -1,0 +1,30 @@
+---@class UGeneralPartHitComponent:UPartHitComponentBase
+---@field RefreshByStateChange:fun(StateComp:TScriptInterface,State:FGameplayTag)
+---@field GetCurHitPartJugementType:fun():EHitPartJugementType
+---@field UpdateAllInstanceBodyTransform:fun(Type:int32)
+---@field RefreshWorldBoxCollision:fun(Countdown:float)
+---@field ResetData:fun()
+---@field GetHitBoxByState:fun(InPoseState:ESTEPoseState):UPrimitiveComponent
+---@field CalcHitBodyType:fun(hitPos:FVector,Projvec:FVector,centerPos:FVector,bodyDef:FBodyTypeDef):EAvatarDamagePosition
+---@field GetHitBodyTypeByHitPos:fun(InHitPos:FVector):EAvatarDamagePosition
+---@field GetHitBodyTypeByBoneName:fun(InBoneName:FString):EAvatarDamagePosition
+---@field GetHitBodyType:fun(InHitPos:FVector,InImpactVec:FVector,InBoneName:FString):EAvatarDamagePosition
+---@field UpdatePoseCollisionShapes:fun(PoseState:ESTEPoseState)
+---@field CloseBodyBulletCollision:fun()
+---@field InitBodyHitBox:fun()
+---@field ownerCharacter ACharacter
+---@field UpdateHitBoxDeltaTime float
+---@field bActivePartHit bool
+---@field LastPartHitRefreshBoxCollisionFrameNum uint64
+---@field TagToPoseMap ULuaMapHelper
+---@field HitBoxTagMapData ULuaMapHelper
+---@field UseLessHitBoxData FHitBoxTagInfo
+---@field HitBoxList ULuaArrayHelper
+---@field NewHitBodyPosMap ULuaMapHelper
+---@field PawnCollisionCountdown float
+---@field IsRefreshPawnCollision bool
+---@field BoxCollisionCountdown float
+---@field IsRefreshBoxCollision bool
+---@field bDebugDrawHitPos bool
+---@field ClientHitPartJudgment EHitPartJugementType
+---@field DSHitPartJudgment EHitPartJugementType

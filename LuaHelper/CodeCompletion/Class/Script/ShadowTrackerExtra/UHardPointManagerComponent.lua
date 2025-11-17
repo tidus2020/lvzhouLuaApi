@@ -1,0 +1,14 @@
+---@class UHardPointManagerComponent:UActorComponent
+---@field BindHardPointSwitchConfigEndEvent:fun(Object:UObject,FunctionName:FName)
+---@field BindActivatedHardPointEndEvent:fun(Object:UObject,FunctionName:FName)
+---@field BindActivateNewHardPointEvent:fun(Object:UObject,FunctionName:FName)
+---@field BindWaitActivateHardPointEvent:fun(Object:UObject,FunctionName:FName)
+---@field GetHardPointList:fun():ULuaArrayHelper
+---@field GetCurrentActivatedHardPoint:fun():AHardPointActor
+---@field GetCurrentActivatedHardPointIndex:fun():int32
+---@field OnHardPointActivateStateChange:fun(HardPointActor:AHardPointActor,IsActivate:bool)
+---@field StopHardPointManager:fun()
+---@field StartHardPointManager:fun()
+---@field HardPointSwitchConfigDataList ULuaArrayHelper
+---@field HardPointMap ULuaMapHelper
+---@field CurrentActivatedHardPoint AHardPointActor

@@ -1,0 +1,4 @@
+---@class FLevelSequenceBindingReference
+---@field PackageName_DEPRECATED FString
+---@field ExternalObjectPath FSoftObjectPath
+---@field ObjectPath FString

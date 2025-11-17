@@ -1,0 +1,1 @@
+---@class BP_Other_DP28_BattleItemHandle_Skin27_Lobby_C:UBackpackWeaponHandle

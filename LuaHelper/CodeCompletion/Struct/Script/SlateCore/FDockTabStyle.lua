@@ -1,0 +1,13 @@
+---@class FDockTabStyle
+---@field CloseButtonStyle FButtonStyle
+---@field NormalBrush FSlateBrush
+---@field ActiveBrush FSlateBrush
+---@field ColorOverlayTabBrush FSlateBrush
+---@field ColorOverlayIconBrush FSlateBrush
+---@field ForegroundBrush FSlateBrush
+---@field HoveredBrush FSlateBrush
+---@field ContentAreaBrush FSlateBrush
+---@field TabWellBrush FSlateBrush
+---@field TabPadding FMargin
+---@field OverlapWidth float
+---@field FlashColor FSlateColor

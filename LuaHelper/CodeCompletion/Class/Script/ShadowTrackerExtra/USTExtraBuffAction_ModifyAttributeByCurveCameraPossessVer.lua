@@ -1,0 +1,7 @@
+---@class USTExtraBuffAction_ModifyAttributeByCurveCameraPossessVer:USTExtraBuffAction
+---@field Curve UCurveFloat
+---@field bModifiyAutoRemovedOnDetached bool
+---@field bExclusiveAuthority bool
+---@field ModifyOperator EAttrOperator
+---@field LoadedCurve UCurveFloat
+---@field DynamicModify FCameraModifyData

@@ -1,0 +1,4 @@
+---@class FTriggerLevelNeedRepInfo
+---@field LevelBox FBox
+---@field PackageName FName
+---@field TriggerLevelIndex FTriggerLevelIndex

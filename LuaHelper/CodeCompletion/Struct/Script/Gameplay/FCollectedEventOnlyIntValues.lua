@@ -1,0 +1,2 @@
+---@class FCollectedEventOnlyIntValues
+---@field IntValues ULuaArrayHelper

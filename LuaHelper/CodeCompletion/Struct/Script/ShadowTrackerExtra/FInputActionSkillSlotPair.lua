@@ -1,0 +1,3 @@
+---@class FInputActionSkillSlotPair
+---@field InputAction FGameplayTag
+---@field SkillSlot FGameplayTag

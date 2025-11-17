@@ -1,0 +1,4 @@
+---@class FAdditionProperty
+---@field PropertyName FName
+---@field PropertyType EAdditionPropertyType
+---@field FloatValue float

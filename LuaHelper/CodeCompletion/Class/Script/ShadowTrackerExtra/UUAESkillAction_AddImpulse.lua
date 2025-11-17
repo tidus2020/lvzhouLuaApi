@@ -1,0 +1,15 @@
+---@class UUAESkillAction_AddImpulse:UUAESkillAction
+---@field DamagePicker UUAESkillPicker
+---@field ImpulsePower float
+---@field Rad float
+---@field bSetVelocity bool
+---@field FallOffSetup ERadialImpulseFalloff
+---@field bConstantImpulseZ bool
+---@field ImpulsePowerZ float
+---@field bUseRadialForce bool
+---@field bFromGroundZero bool
+---@field OffsetZ float
+---@field bDoCameraShakeWhenAddImpulse bool
+---@field CameraShakeTemplate UClass
+---@field CameraShakeScale float
+---@field CameraShakePlaySpace ECameraAnimPlaySpace

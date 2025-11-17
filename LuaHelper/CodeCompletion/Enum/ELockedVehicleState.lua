@@ -1,0 +1,5 @@
+---@class ELockedVehicleState
+---@field ELockedVehicle int32
+---@field EUnLockedVehicle int32
+---@field ElockedVehicleOnlyOwnerDrive int32
+---@field ELockedVehicleStrangerOnlyPassenger int32

@@ -1,0 +1,2 @@
+---@class Buff_Commander_C:UPersistEffectBuff
+---@field GetLuaModule:fun():FString

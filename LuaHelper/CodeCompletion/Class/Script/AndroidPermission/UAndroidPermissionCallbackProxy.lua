@@ -1,0 +1,2 @@
+---@class UAndroidPermissionCallbackProxy:UObject
+---@field OnPermissionsGrantedDynamicDelegate ULuaMulticastDelegateOnPermissionsGrantedDynamicDelegate

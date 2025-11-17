@@ -1,0 +1,2 @@
+---@class FOptionalUIFilterItem
+---@field UILuaName FString

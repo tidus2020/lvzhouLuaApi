@@ -1,0 +1,5 @@
+---@class UCustomValue:UVarBase
+---@field Config UCustomConfig
+---@field ConfigName FGuid
+---@field BrushBGSelected UBrushData
+---@field BrushBG UBrushData

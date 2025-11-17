@@ -1,0 +1,4 @@
+---@class EKawaiiSimulationSpace
+---@field WorldSpace int32
+---@field ComponentSpace int32
+---@field BaseBoneSpace int32

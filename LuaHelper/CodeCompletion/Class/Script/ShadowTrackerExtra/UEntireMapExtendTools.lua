@@ -1,0 +1,3 @@
+---@class UEntireMapExtendTools:UUAEUserWidget
+---@field IsEnableNewExUI:fun(Index:int32):bool
+---@field ExtendToolsTabConfigList ULuaArrayHelper

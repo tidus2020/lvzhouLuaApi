@@ -1,0 +1,11 @@
+---@class FAnimNode_Fabrik
+---@field EffectorTransform FTransform
+---@field EffectorTransformSpace EBoneControlSpace
+---@field EffectorTransformBone_DEPRECATED FBoneReference
+---@field EffectorTarget FBoneSocketTarget
+---@field EffectorRotationSource EBoneRotationSource
+---@field TipBone FBoneReference
+---@field RootBone FBoneReference
+---@field Precision float
+---@field MaxIterations int32
+---@field bEnableDebugDraw bool

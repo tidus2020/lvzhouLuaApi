@@ -1,0 +1,4 @@
+---@class FRequestResponseKillThanksContext
+---@field Result int32
+---@field TombBox AActor
+---@field UID FString

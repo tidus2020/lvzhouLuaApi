@@ -1,0 +1,5 @@
+---@class FGameModeAddonInfo
+---@field AddonId int32
+---@field AddonName FString
+---@field AddonDescription FString
+---@field AddonPath FString

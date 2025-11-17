@@ -1,0 +1,6 @@
+---@class UCustomMovementSequence:UCustomMovementBase
+---@field PhysCustom:fun(deltaTime:float,Iterations:int32)
+---@field TestMoveCurve UCurveVector
+---@field ServerSequenceTrustThreshold float
+---@field SimulateAllowableSeqPositionError float
+---@field SimulateAllowableDistanceError float

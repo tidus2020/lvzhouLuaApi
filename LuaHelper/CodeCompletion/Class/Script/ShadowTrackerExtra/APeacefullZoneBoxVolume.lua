@@ -1,0 +1,9 @@
+---@class APeacefullZoneBoxVolume:AGlobalTriggerVolumeSafety
+---@field PlayersInVolume ULuaArrayHelper
+---@field IgnoreCharacterClass ULuaArrayHelper
+---@field EnterMsgID int32
+---@field LeaveMsgID int32
+---@field IsInvincible bool
+---@field CheckLeaveOutTime float
+---@field CheckLeaveOutDistanceScale float
+---@field LifeTime float

@@ -1,0 +1,3 @@
+---@class FAnimNode_BlendListById
+---@field BlendIdList ULuaArrayHelper
+---@field ActiveIdValue int32

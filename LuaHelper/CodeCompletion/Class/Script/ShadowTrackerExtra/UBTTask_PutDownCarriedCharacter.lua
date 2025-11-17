@@ -1,0 +1,5 @@
+---@class UBTTask_PutDownCarriedCharacter:UBTTaskNode
+---@field OwnerPawnKey FBlackboardKeySelector
+---@field CarryObjectKey FBlackboardKeySelector
+---@field PutDownLocationKey FBlackboardKeySelector
+---@field IsCarryingObjectKey FBlackboardKeySelector

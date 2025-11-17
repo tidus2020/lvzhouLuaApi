@@ -1,0 +1,2 @@
+---@class FUnconvertedDependencyRecord
+---@field GeneratedWrapperPath FString

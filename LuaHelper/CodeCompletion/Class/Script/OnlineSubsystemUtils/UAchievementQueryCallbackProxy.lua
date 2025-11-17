@@ -1,0 +1,5 @@
+---@class UAchievementQueryCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field CacheAchievementDescriptions fun(WorldContextObject:UObject,PlayerController:APlayerController):UAchievementQueryCallbackProxy
+---@field CacheAchievements fun(WorldContextObject:UObject,PlayerController:APlayerController):UAchievementQueryCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

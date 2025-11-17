@@ -1,0 +1,4 @@
+---@class FShootBlockCacheItem
+---@field TraceStart FVector
+---@field TraceEnd FVector
+---@field ImpactPoint FVector

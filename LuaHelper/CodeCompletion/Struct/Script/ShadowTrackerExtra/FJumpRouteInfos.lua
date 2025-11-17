@@ -1,0 +1,4 @@
+---@class FJumpRouteInfos
+---@field Chance float
+---@field RouteBPMap ULuaMapHelper
+---@field Route FString

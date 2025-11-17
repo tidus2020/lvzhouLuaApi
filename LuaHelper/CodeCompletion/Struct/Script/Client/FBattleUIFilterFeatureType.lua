@@ -1,0 +1,2 @@
+---@class FBattleUIFilterFeatureType
+---@field FilterFeatureType ESubSystemType

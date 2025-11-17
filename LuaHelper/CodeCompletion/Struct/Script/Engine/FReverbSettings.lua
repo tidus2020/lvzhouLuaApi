@@ -1,0 +1,6 @@
+---@class FReverbSettings
+---@field bApplyReverb uint8
+---@field ReverbType_DEPRECATED ReverbPreset
+---@field ReverbEffect UReverbEffect
+---@field Volume float
+---@field FadeTime float

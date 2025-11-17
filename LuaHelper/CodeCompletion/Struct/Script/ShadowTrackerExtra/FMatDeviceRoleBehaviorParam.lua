@@ -1,0 +1,2 @@
+---@class FMatDeviceRoleBehaviorParam
+---@field MatSelectorList ULuaArrayHelper

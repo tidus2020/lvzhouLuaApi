@@ -1,0 +1,4 @@
+---@class EElevatorStatus
+---@field EElevatorStatus_Wait int32
+---@field EElevatorStatus_Up int32
+---@field EElevatorStatus_Down int32

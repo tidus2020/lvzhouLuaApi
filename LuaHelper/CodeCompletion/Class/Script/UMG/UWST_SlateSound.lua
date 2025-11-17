@@ -1,0 +1,2 @@
+---@class UWST_SlateSound:UWigetSkinType
+---@field Value FSlateSound

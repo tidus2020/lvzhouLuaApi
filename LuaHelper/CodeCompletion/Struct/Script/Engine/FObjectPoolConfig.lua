@@ -1,0 +1,7 @@
+---@class FObjectPoolConfig
+---@field ObjectClassName FName
+---@field ObjectClassFullPath FString
+---@field MaxObjectNum int32
+---@field MinObjectNum int32
+---@field CleanupTimeout int32
+---@field AllocateObjectGapTimeOverride float

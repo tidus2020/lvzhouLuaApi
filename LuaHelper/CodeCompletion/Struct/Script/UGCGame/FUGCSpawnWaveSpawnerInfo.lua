@@ -1,0 +1,4 @@
+---@class FUGCSpawnWaveSpawnerInfo
+---@field Spawner AUGCMobSpawner
+---@field bOverrideMobConfig bool
+---@field MobConfig FUGCMobSpawnerMobConfig

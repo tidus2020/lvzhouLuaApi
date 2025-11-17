@@ -1,0 +1,11 @@
+---@class FWeaponCrossHairHitPerformData
+---@field DefaultShowHitTime float
+---@field DamageRangeMin float
+---@field DamageRangeMax float
+---@field DamageScaleSpreadMin float
+---@field DamageScaleSpreadMax float
+---@field CurDamageScaleMin float
+---@field CurDamageScaleMax float
+---@field CurDamageScaleDecreaseSpeed float
+---@field ShowHitCrosshairLeftTime float
+---@field CurDamageScale float

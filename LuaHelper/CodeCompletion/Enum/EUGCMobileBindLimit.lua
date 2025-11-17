@@ -1,0 +1,5 @@
+---@class EUGCMobileBindLimit
+---@field NOLIMIT int32
+---@field ONLYCHILD int32
+---@field ONLYPARENT int32
+---@field LIMIT int32

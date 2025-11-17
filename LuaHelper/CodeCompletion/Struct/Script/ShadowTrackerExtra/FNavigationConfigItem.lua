@@ -1,0 +1,3 @@
+---@class FNavigationConfigItem
+---@field AgentType int32
+---@field NavigationFilterClass UClass

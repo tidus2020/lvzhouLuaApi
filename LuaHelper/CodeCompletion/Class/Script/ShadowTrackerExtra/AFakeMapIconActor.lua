@@ -1,0 +1,2 @@
+---@class AFakeMapIconActor:AActor
+---@field IconList ULuaArrayHelper

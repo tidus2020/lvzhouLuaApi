@@ -1,0 +1,2 @@
+---@class UBTTaskNode_ForceSuccess:UBTTaskNode
+---@field IsForceSuccess bool

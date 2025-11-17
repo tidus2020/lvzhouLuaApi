@@ -1,0 +1,5 @@
+---@class FWeaponAvatarMeshConfig
+---@field DeviceLevelNumber int32
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field SkeletalMeshConfig FWeaponAvatarSkeletalMeshConfig
+---@field StaticMeshConfig FWeaponAvatarStaticMeshConfig

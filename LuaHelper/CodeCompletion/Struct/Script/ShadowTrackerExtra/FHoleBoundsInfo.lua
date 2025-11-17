@@ -1,0 +1,4 @@
+---@class FHoleBoundsInfo
+---@field HoleBoundsOrigin FVector
+---@field HoleBoundsRadius float
+---@field LandscapeComps ULuaArrayHelper

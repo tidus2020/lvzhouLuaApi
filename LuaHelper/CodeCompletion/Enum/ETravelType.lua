@@ -1,0 +1,5 @@
+---@class ETravelType
+---@field TRAVEL_Absolute int32
+---@field TRAVEL_Partial int32
+---@field TRAVEL_Relative int32
+---@field TRAVEL_MAX int32

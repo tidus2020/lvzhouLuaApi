@@ -1,0 +1,11 @@
+---@class FBPARFilter
+---@field PackageNames ULuaArrayHelper
+---@field PackagePaths ULuaArrayHelper
+---@field ObjectPaths ULuaArrayHelper
+---@field FolderPaths ULuaArrayHelper
+---@field ClassNames ULuaArrayHelper
+---@field TagsAndValues ULuaArrayHelper
+---@field RecursiveClassesExclusionSet ULuaSetHelper
+---@field bRecursivePaths bool
+---@field bRecursiveClasses bool
+---@field bIncludeOnlyOnDiskAssets bool

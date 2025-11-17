@@ -1,0 +1,7 @@
+---@class ALobbyLogoChgActor:AActor
+---@field SetupMeshComponent:fun(MeshComp:UStaticMeshComponent):UStaticMeshComponent
+---@field SetLogoMeshLocation:fun(InLocation:FVector)
+---@field GetLogoMeshLocation:fun():FVector
+---@field ChangeLogoToName:fun(Name:FString)
+---@field CurMeshComponent UStaticMeshComponent
+---@field LogoWaitToChangeList ULuaArrayHelper

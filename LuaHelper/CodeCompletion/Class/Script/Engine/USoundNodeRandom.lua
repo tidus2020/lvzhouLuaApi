@@ -1,0 +1,7 @@
+---@class USoundNodeRandom:USoundNode
+---@field Weights ULuaArrayHelper
+---@field PreselectAtLevelLoad int32
+---@field bRandomizeWithoutReplacement uint8
+---@field HasBeenUsed ULuaArrayHelper
+---@field NumRandomUsed int32
+---@field PIEHiddenNodes ULuaArrayHelper

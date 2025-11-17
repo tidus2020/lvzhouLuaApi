@@ -1,0 +1,2 @@
+---@class FSTExtraAnimFM_SubAnimMapReplacer_Parachute
+---@field CurrentAnimTypeConfig FWeaponAnimTypeConfig

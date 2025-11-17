@@ -1,0 +1,3 @@
+---@class FBattleItemTimeLimitData
+---@field TimeStart float
+---@field TimeEnd float

@@ -1,0 +1,41 @@
+---@class AHomeGameModeActor:AActor
+---@field OnLevelPostInit__DelegateSignature:fun(Level:ULevel)
+---@field SyncLevelInstance:fun(InLevelInfo:FLevelInstanceInfo,bActive:bool)
+---@field IsLocalLevelInstance:fun(LevelInstanceName:FString):bool
+---@field GetLevelInstanceName fun(HomeIndex:FHomeIndexParams,LevelName:FString):FString
+---@field GetLocalLevelInstanceName:fun(LevelName:FString):FString
+---@field SetupDefaultLevelInstances:fun()
+---@field OnRep_NPC_LocationList:fun()
+---@field GetPlayerUIDsDesc:fun():FString
+---@field GetPlayerUIDs:fun(ReturnValue:ULuaArrayHelper)
+---@field OnRep_PlayerUIDs:fun()
+---@field GetHomeIndex:fun():FHomeIndexParams
+---@field ToString:fun():FString
+---@field RandomlySelectPlayerStartTransform:fun():FTransform
+---@field LuaLogout:fun(PlayerController:ASTExtraPlayerController)
+---@field LuaLogin:fun(PlayerController:ASTExtraPlayerController)
+---@field IsDynamicLoadLevel:fun(InLevelName:FString):bool
+---@field ReceivedDynamicLevels:fun(DynamicLevelNames:ULuaArrayHelper)
+---@field OnActorEndPlay:fun(Actor:AActor,EndPlayReason:EEndPlayReason)
+---@field AddActor:fun(Actor:AActor,PositionPolicy:EHomelandAddActorPositionPolicy)
+---@field SpawnActor:fun(ActorClass:UClass,InLocation:FVector,InRotation:FRotator,InScale3D:FVector,InOwner:AActor,SpawnCollisionHandlingOverride:ESpawnActorCollisionHandlingMethod,SpawnPositionPolicy:EHomelandAddActorPositionPolicy,ActorName:FString):AActor
+---@field OnPlayerControllerEndPlay:fun(Actor:AActor,EndPlayReason:EEndPlayReason)
+---@field Logout:fun(PlayerController:ASTExtraPlayerController)
+---@field Login:fun(PlayerController:ASTExtraPlayerController)
+---@field FindPlayerStart:fun():APlayerStart
+---@field PlayerControllers ULuaSetHelper
+---@field ActorContainer FHomelandActorContainer
+---@field WatchList ULuaArrayHelper
+---@field bOnlyUseLuaLogin bool
+---@field bOnlyUseLuaLogout bool
+---@field NPC_LocationList ULuaArrayHelper
+---@field PlayerUIDs ULuaArrayHelper
+---@field PlayerStartList ULuaArrayHelper
+---@field ChildActorRepCallbackObjects ULuaArrayHelper
+---@field LevelInstanceSync ULevelInstanceSyncComponent
+---@field DefaultLoadLevels ULuaArrayHelper
+---@field DynamicLoadLevels ULuaArrayHelper
+---@field ClientDefaultUnloadType EHomeInstanceType
+---@field LocalInstanceLevelInfos ULuaArrayHelper
+---@field LevelPostInit ULuaMulticastDelegateLevelPostInit
+---@field PendingInitLevelNames ULuaArrayHelper

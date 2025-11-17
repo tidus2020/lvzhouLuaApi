@@ -1,0 +1,2 @@
+---@class FSeeker_DetectInstanceStruct
+---@field CachedPlayerHadBeenDetected ULuaArrayHelper

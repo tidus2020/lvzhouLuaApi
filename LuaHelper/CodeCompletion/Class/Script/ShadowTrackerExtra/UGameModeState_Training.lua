@@ -1,0 +1,8 @@
+---@class UGameModeState_Training:UGameModeState
+---@field AboutToOverTime float
+---@field AboutToOverMsgID int32
+---@field PlayerExitTime float
+---@field PostLoginMsgDelay float
+---@field PostLoginMsgID int32
+---@field StateOverMsg FString
+---@field IsStarShow bool

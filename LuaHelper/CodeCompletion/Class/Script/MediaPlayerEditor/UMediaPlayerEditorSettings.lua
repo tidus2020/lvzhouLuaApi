@@ -1,0 +1,4 @@
+---@class UMediaPlayerEditorSettings:UObject
+---@field DesiredPlayerName FName
+---@field ShowTextOverlays bool
+---@field ViewportScale EMediaPlayerEditorScale

@@ -1,0 +1,15 @@
+---@class FSurfelRayTracingSettings
+---@field bAllowSurfelRayTracing uint8
+---@field SurfelVoxelSize FVector
+---@field SurfelHierarchyDimension FIntVector
+---@field IrradianceVolumeCellSize FVector
+---@field IrradianceVolumeDimension FIntVector
+---@field IrradianceVolumeMipLevels uint32
+---@field IrradianceMipScale FVector4
+---@field IrradianceVolumeOffset FVector
+---@field IrradianceVolumeCellDim int32
+---@field SurfelInjectSingleSize int32
+---@field SurfelInjectSingleDistance float
+---@field SurfelPoolInitScale int32
+---@field bSupportEmissive uint8
+---@field bSupportTOD uint8

@@ -1,0 +1,5 @@
+---@class ELoginPlatform
+---@field ELoginPlatform_NONE int32
+---@field ELoginPlatform_Wechat int32
+---@field ELoginPlatform_QQ int32
+---@field ELoginPlatform_Guest int32

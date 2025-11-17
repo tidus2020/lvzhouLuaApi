@@ -1,0 +1,3 @@
+---@class FJavaSurfaceViewDevice
+---@field Manufacturer FString
+---@field Model FString

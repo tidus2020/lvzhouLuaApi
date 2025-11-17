@@ -1,0 +1,5 @@
+---@class FSplineBaseData
+---@field InstigatorActor AActor
+---@field SplineComponent USplineComponent
+---@field HeadMeshComponent UStaticMeshComponent
+---@field SplineMeshComponents ULuaArrayHelper

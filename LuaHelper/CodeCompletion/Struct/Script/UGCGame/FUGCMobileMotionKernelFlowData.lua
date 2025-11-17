@@ -1,0 +1,4 @@
+---@class FUGCMobileMotionKernelFlowData
+---@field RelativeLocation FVector
+---@field RelativeRotation FQuat
+---@field RelativeScale FVector

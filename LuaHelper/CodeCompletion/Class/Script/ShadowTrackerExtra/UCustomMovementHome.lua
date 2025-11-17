@@ -1,0 +1,8 @@
+---@class UCustomMovementHome:UCustomMovementFlying
+---@field GetLateralFriction:fun():float
+---@field ShouldLand:fun():bool
+---@field GetAccelerationZ:fun(DeltaTime:float):float
+---@field GetFallingAcceleration:fun(deltaTime:float):FVector
+---@field GetMaxHorizontalSpeed:fun():float
+---@field VerticalFriction float
+---@field HorizontalFrictionCurve UCurveFloat

@@ -1,0 +1,19 @@
+---@class UUGCMotionComponent:UActorComponent
+---@field ResetMotion:fun(ConfigID:int32) @ 重置特定运动器;生效范围S;@param ConfigID 运动器索引，默认参数-1(所有运动器)
+---@field PauseMotion:fun(ConfigID:int32) @ 停止特定运动器;生效范围S;@param ConfigID 运动器索引，默认参数-1(所有运动器)
+---@field StartMotion:fun(ConfigID:int32) @ 开始运行特定运动器;生效范围S;@param ConfigID 运动器索引，默认参数-1(所有运动器)
+---@field StartPlayMotionMachine:fun(bForceStart:bool)
+---@field IsMoving:fun():bool
+---@field Moveable:fun():bool
+---@field ConfigDataList ULuaArrayHelper
+---@field RunningDataList ULuaArrayHelper
+---@field SyncData_Net FUGCMobileMotionSyncData_Net
+---@field MotionMachineList ULuaArrayHelper
+---@field SimpleEditorTest bool
+---@field bIsSimulating bool
+---@field bMotionAuthority bool
+---@field bInitRunData bool
+---@field SyncDataVersionTime double
+---@field bStarted bool
+---@field LastRepWorldTime float
+---@field Transformer UUGCTransformer

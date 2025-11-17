@@ -1,0 +1,22 @@
+---@class AHardPointSubarea:AActor
+---@field RefreshVertexsInfo:fun()
+---@field ShowAIConifgInfo:fun()
+---@field DrawDebugInfo:fun()
+---@field OnPlayerRealExit:fun(Exiting:APlayerController)
+---@field OnHardPointActivateStateChange:fun(HardPointActor:AHardPointActor,IsActivate:bool)
+---@field OnBoxCollisionEndOverlap:fun(OverlappedComp:UPrimitiveComponent,Other:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32)
+---@field OnBoxCollisionBeginOverlap:fun(OverlappedComp:UPrimitiveComponent,Other:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,SweepResult:FHitResult)
+---@field OnPlayerDeathInBoxCollision:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OnPlayerLeaveBoxCollision:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OnPlayerEnterBoxCollision:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field BoxCollision UBoxComponent
+---@field MaxAINumInSubArea int32
+---@field SceneCom USceneComponent
+---@field RegionWeight float
+---@field Type EHardPoinRegionType
+---@field AIWayPointDepth int32
+---@field Vertexs ULuaArrayHelper
+---@field TargetPoints ULuaArrayHelper
+---@field HardPointActiveTimeStamp float
+---@field FirstActiveDuration float
+---@field InBoxCollisionPlayers ULuaArrayHelper

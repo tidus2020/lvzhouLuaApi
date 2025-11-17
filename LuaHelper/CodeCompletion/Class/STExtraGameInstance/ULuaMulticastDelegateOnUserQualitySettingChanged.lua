@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUserQualitySettingChanged
+---@field Add:fun(Callback:fun(UserQualitySettingLevel:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UserQualitySettingLevel:int32),DelegateWrapper:UObject)

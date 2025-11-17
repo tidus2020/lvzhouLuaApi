@@ -1,0 +1,3 @@
+---@class FNamedEmitterMaterial
+---@field Name FName
+---@field Material UMaterialInterface

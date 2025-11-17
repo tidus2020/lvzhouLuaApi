@@ -1,0 +1,5 @@
+---@class FZombieExtraInfoLog
+---@field PlayerCountOnActivation int32
+---@field PlayerCountOnDeactivation int32
+---@field ActivationStatus int32
+---@field BossKillCount int32

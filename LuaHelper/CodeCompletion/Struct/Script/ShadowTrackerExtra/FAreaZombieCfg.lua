@@ -1,0 +1,5 @@
+---@class FAreaZombieCfg
+---@field TotalZombeForOnePlayer int32
+---@field UseLiveZombieRatioWeightControl bool
+---@field LiveZombieRatioWeightMap ULuaMapHelper
+---@field PlayerControllerList ULuaArrayHelper

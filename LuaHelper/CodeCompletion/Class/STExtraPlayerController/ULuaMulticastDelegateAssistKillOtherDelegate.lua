@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAssistKillOtherDelegate
+---@field Add:fun(Callback:fun(EventInstigator:AController,Assists:int32,KillPlayerKey:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventInstigator:AController,Assists:int32,KillPlayerKey:int32),DelegateWrapper:UObject)

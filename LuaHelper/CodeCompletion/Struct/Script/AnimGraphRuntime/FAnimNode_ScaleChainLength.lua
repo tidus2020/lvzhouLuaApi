@@ -1,0 +1,11 @@
+---@class FAnimNode_ScaleChainLength
+---@field InputPose FPoseLink
+---@field DefaultChainLength float
+---@field ChainStartBone FBoneReference
+---@field ChainEndBone FBoneReference
+---@field ChainInitialLength EScaleChainInitialLength
+---@field TargetLocation FVector
+---@field Alpha float
+---@field ActualAlpha float
+---@field AlphaScaleBias FInputScaleBias
+---@field bBoneIndicesCached bool

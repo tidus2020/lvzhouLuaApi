@@ -1,0 +1,4 @@
+---@class FRenderStyleParameterInMaps
+---@field DynamicStyleName ERenderDynamicStyle
+---@field PostProcessParams ULuaArrayHelper
+---@field ACESParams FACESParameter

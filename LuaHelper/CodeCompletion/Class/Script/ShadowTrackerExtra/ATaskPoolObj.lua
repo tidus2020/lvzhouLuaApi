@@ -1,0 +1,3 @@
+---@class ATaskPoolObj:ATaskPoolObjBase
+---@field GetTaskParamsFromDataTableBlueprint:fun(InTaskID:int32,IntParams:ULuaArrayHelper,StringParams:ULuaArrayHelper):bool,ULuaArrayHelper,ULuaArrayHelper
+---@field TableParamCache ULuaMapHelper

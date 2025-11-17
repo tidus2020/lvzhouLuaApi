@@ -1,0 +1,6 @@
+---@class EBlockObjType
+---@field CONNECTION_CHECKER int32
+---@field EVENT int32
+---@field FIELD int32
+---@field INPUT int32
+---@field RENDERER int32

@@ -1,0 +1,11 @@
+---@class UMultiBillBoardComponent:UPrimitiveComponent
+---@field CreateMultiBillboardComponent fun(WorldContextObject:UObject,MultiBillboardClass:UClass):UMultiBillBoardComponent
+---@field SetBillboardUV:fun(ID:int32,UV0:FVector2D,UV1:FVector2D)
+---@field ClearAllBillBoards:fun()
+---@field RemoveBillboard:fun(ID:int32)
+---@field K2_AddBillBoard:fun(NewLocation:FVector,UV0:FVector2D,UV1:FVector2D):int32
+---@field AddElement:fun(Material:UMaterialInterface,DistanceToOpacityCurve:UCurveFloat,bSizeIsInScreenSpace:bool,BaseSizeX:float,BaseSizeY:float,DistanceToSizeCurve:UCurveFloat)
+---@field SetElements:fun(NewElements:ULuaArrayHelper)
+---@field GetElements:fun(ReturnValue:ULuaArrayHelper)
+---@field Elements ULuaArrayHelper
+---@field BillboardDatas ULuaArrayHelper

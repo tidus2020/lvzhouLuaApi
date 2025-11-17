@@ -1,0 +1,5 @@
+---@class FSPCR_RefPoseSqueezeOutFeature
+---@field bUseFeature bool
+---@field SqueezeOutAlpha float
+---@field SqueezeOutBaseBone FBoneReference
+---@field RefKeyBoneList ULuaArrayHelper

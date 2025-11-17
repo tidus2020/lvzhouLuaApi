@@ -1,0 +1,3 @@
+---@class FWeaponSyncData
+---@field ShootID uint32
+---@field ClipID uint32

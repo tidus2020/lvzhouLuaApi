@@ -1,0 +1,19 @@
+---@class UCharaterAvatarMaterialEffectManager:UAvatarMaterialEffectManager
+---@field CurrentPlayEmoteChange:fun(EmoteID:int32,EmoteMontage:UAnimMontage,SelfRef:ASTExtraBaseCharacter,IsEmoteLooping:bool)
+---@field IsCurRegisterStateNeedTickUpdateState:fun():bool
+---@field GetEnumStateFromStateID:fun(InStateID:int32,InData:FCharaterAvatarMaterialEffectState)
+---@field GetSpecialStateIDFromCharacterAvatarState:fun(InState:ECharacterAvatarState,InID:int32):int32
+---@field GetStateIDFromCharacterAvatarState:fun(InState:ECharacterAvatarState):int32
+---@field GetStateIDFromPawnState:fun(InState:EPawnState):int32
+---@field TickUpdateState:fun()
+---@field TryStopTickUpdateState:fun()
+---@field TryStartTickUpdateState:fun()
+---@field TickUpdateStateInterval float
+---@field MinRunSpeed float
+---@field UpdateStateTimerHandle FTimerHandle
+---@field IsUpdateStateTickStart bool
+---@field CharacterAvatarStateOffset int32
+---@field PawnStateWeight ULuaMapHelper
+---@field ForceUpdatePawnState ULuaArrayHelper
+---@field SpecialCharacterAvatarMaterialEffectConfig ULuaMapHelper
+---@field CharacterAvatarStateWeight ULuaMapHelper

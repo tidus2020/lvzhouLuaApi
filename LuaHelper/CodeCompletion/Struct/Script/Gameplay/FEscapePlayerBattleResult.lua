@@ -1,0 +1,4 @@
+---@class FEscapePlayerBattleResult
+---@field InCome int64
+---@field bWin bool
+---@field LeftEscapeTime float

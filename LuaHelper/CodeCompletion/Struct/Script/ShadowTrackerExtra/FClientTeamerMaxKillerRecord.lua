@@ -1,0 +1,3 @@
+---@class FClientTeamerMaxKillerRecord
+---@field PlayerName FString
+---@field bIsKiller bool

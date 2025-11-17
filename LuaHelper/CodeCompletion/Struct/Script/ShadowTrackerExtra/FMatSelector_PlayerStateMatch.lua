@@ -1,0 +1,14 @@
+---@class FMatSelector_PlayerStateMatch
+---@field bUseAsPureStateMatch bool
+---@field MatSlotName FName
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field bMapHighQualityMat_NormalMat bool
+---@field NormalMatResourceReference UMaterialInterface
+---@field bMapHighQualityMat_StateMat bool
+---@field StateMatResourceReference UMaterialInterface
+---@field bMatchAllCondition bool
+---@field MatchBuffList ULuaArrayHelper
+---@field BuffFastShapeParamMap ULuaMapHelper
+---@field MatchBuffParamList ULuaArrayHelper
+---@field MatchStateList ULuaArrayHelper
+---@field bIsEnterWater bool

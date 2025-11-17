@@ -1,0 +1,1 @@
+---@class BP_Other_RPG7_TDM_C:BP_Other_RPG7_C

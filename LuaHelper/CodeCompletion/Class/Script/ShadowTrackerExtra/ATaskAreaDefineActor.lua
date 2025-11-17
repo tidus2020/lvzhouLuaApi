@@ -1,0 +1,6 @@
+---@class ATaskAreaDefineActor:AActor
+---@field TaskAreaDatas ULuaArrayHelper
+---@field TaskAreaType ETaskTriggerAreaType
+---@field TaskAreaAnchors ULuaArrayHelper
+---@field PlayerLocation FVector
+---@field Points ULuaArrayHelper

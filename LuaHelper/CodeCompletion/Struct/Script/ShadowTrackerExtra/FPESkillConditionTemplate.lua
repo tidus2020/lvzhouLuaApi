@@ -1,0 +1,2 @@
+---@class FPESkillConditionTemplate
+---@field pCondition UPESkillConditionBase

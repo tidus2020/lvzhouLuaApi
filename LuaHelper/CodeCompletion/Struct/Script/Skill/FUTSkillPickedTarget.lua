@@ -1,0 +1,12 @@
+---@class FUTSkillPickedTarget
+---@field Target AActor
+---@field TargetComponent UPrimitiveComponent
+---@field IsHeadShot bool
+---@field HitPos uint8
+---@field BoneName FName
+---@field HitEnvLocation FVector
+---@field HitPoint FVector
+---@field AttackDirection FVector_NetQuantize
+---@field hitPhysMatType EPhysicalSurface
+---@field IgnoreTakeDamage bool
+---@field DisToScreenCenter float

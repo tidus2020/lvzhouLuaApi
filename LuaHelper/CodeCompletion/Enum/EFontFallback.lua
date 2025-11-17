@@ -1,0 +1,5 @@
+---@class EFontFallback
+---@field FF_NoFallback int32
+---@field FF_LocalizedFallback int32
+---@field FF_LastResortFallback int32
+---@field FF_Max int32

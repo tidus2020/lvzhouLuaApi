@@ -1,0 +1,1 @@
+---@class UGlobalVariableBlock_Set:UBlock

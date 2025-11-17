@@ -1,0 +1,11 @@
+---@class UBlockySelectFromSceneWidget:UUAEUserWidget
+---@field SetObjectDesc:fun(Value:UObjectDesc)
+---@field SetImageShowIcon:fun(Image:UImage):bool
+---@field CallSelectScenePreset:fun()
+---@field SetPreset:fun(Value:UPresetDesc)
+---@field LinkedSlotHost UBlockBase
+---@field HostWidget UBlockyGraphData
+---@field PresetDesc UPresetDesc
+---@field OtherPresetDescs ULuaArrayHelper
+---@field DefaultShowName FText
+---@field ObjectDesc UObjectDesc

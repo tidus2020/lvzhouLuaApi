@@ -1,0 +1,2 @@
+---@class UMetaDataSettings:UObject
+---@field MetaDataKeys ULuaArrayHelper

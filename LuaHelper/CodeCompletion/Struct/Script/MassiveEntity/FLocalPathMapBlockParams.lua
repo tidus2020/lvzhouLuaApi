@@ -1,0 +1,4 @@
+---@class FLocalPathMapBlockParams
+---@field CellSize float
+---@field Width float
+---@field Height float

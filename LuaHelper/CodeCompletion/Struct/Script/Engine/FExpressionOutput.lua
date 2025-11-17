@@ -1,0 +1,7 @@
+---@class FExpressionOutput
+---@field OutputName FString
+---@field Mask int32
+---@field MaskR int32
+---@field MaskG int32
+---@field MaskB int32
+---@field MaskA int32

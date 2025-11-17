@@ -1,0 +1,3 @@
+---@class ECharacterMeshClipType
+---@field PlaneClip int32
+---@field SphereClip int32

@@ -1,0 +1,3 @@
+---@class EPEConditionCompareType
+---@field PEConditionCompareType_AND int32
+---@field PEConditionCompareType_OR int32

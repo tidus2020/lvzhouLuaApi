@@ -1,0 +1,122 @@
+---@class UHLStructure:UObject
+---@field InternalPlaceBlueprint:fun(InAssetID:int32,QuadIndex:FIntVector,FaceIdx:uint8,bMirror:bool,bHasEave:bool,Wallpapers:ULuaArrayHelper,RealInstanceID:int32):UHLComponent,FIntVector,ULuaArrayHelper
+---@field DoesContainBlueprintData:fun(BlueprintCode:FString):bool
+---@field IsPendingConfirmedPlacementConnectedToGround:fun():bool
+---@field ExtractComponentsFromBlueprintCode:fun(Code:FString,InComponents:ULuaArrayHelper):ULuaArrayHelper
+---@field ExtractComponnetsFromBuildingIndex:fun(BuildingIndexes:ULuaArrayHelper,InComponents:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field ExtractComponentsFromBlueprintData:fun(BlueprintDataContainer:UHLBuildingDataBase,InComponents:ULuaArrayHelper):ULuaArrayHelper
+---@field CheckSerialization:fun()
+---@field IsComponentInConnectedBuildings:fun(InConnectedBuildings:ULuaArrayHelper,InstanceID:int32):bool
+---@field AddComponentToConnectedBuilding:fun(BuildComponents:FConnectedBuilding,InstanceID:int32):FConnectedBuilding
+---@field InternalSetComponentInstanceID:fun(Component:UHLComponent,InInstanceID:int32,ComponentID:int32)
+---@field LogDataByInstanceIDList:fun(InstanceIDList:ULuaArrayHelper)
+---@field LogAllData:fun()
+---@field MarkComponentExcludedQuery:fun(Comp:UHLComponent,bSetting:bool)
+---@field MarkComponentPendingKill:fun(Comp:UHLComponent,bSetting:bool)
+---@field InternalOnComponentDestroyed:fun(Comp:UHLComponent)
+---@field InternalOnComponentPlaced:fun(Comp:UHLComponent)
+---@field CreateShapeComponent:fun(Transform:FHLTransform,Owner:AActor,RootComponent:USceneComponent)
+---@field CreateShapeActorImp:fun(Center:FVector,ShapeTransforms:ULuaArrayHelper):AActor
+---@field CreateShapeActor:fun(Comp:UHLComponent):bool
+---@field SetSpecificSimulator:fun(InAssetID:int32,QuadIndex:FIntVector,FaceIdx:uint8,bMirror:bool,bHasEave:bool,Height:float,Wallpapers:ULuaArrayHelper):UHLSimulator,ULuaArrayHelper
+---@field SetSimulator:fun(InAssetID:int32,FaceIdx:uint8,Height:float):UHLSimulator
+---@field CollectConnections:fun(To:UHLComponent)
+---@field CancelSimulatedReplace:fun(ID:FHLID)
+---@field ConfirmSimulatedReplace:fun(ID:FHLID)
+---@field CancelSimulatedModify:fun(ID:FHLID)
+---@field ConfirmSimulatedModify:fun(ID:FHLID)
+---@field CancelSimulatedDelete:fun(ID:FHLID)
+---@field ConfirmSimulatedDelete:fun(ID:FHLID)
+---@field CancelSimulatedPlace:fun(ID:FHLID)
+---@field CancelAllSimulatedPlace:fun()
+---@field ConfirmSimulatedPlace:fun(ID:FHLID,NewInstanceID:int32)
+---@field InternalSimulateReplace:fun(Comp:UHLComponent,NewAssetID:int32,Wallpapers:ULuaArrayHelper,bCheck:bool,bCheckPending:bool,bMirror:bool):EHLErrorCode,ULuaArrayHelper
+---@field InternalSimulateModify:fun(ToRotate:UHLComponent,QuadIndex:FIntVector,FaceIdx:uint8,Height:float,bCheckPending:bool,Wallpapers:ULuaArrayHelper,bHasEave:bool,bMirror:bool):EHLErrorCode,ULuaArrayHelper
+---@field InternalSimulateMutiDelete:fun(ToDeletes:ULuaArrayHelper,OutCodes:ULuaArrayHelper):bool,ULuaArrayHelper,ULuaArrayHelper
+---@field InternalSimulateDelete:fun(ToDelete:UHLComponent,bCheck:bool,bCheckPending:bool):EHLErrorCode
+---@field InternalSimulatePlace:fun(InSimulator:UHLSimulator,OutComponentID:int32,bCheck:bool,bCheckPending:bool):EHLErrorCode,int32
+---@field InternalModify:fun(ToRotate:UHLComponent,QuadIndex:FIntVector,FaceIdx:uint8,Wallpapers:ULuaArrayHelper,bHasEave:bool,bMirror:bool):ULuaArrayHelper
+---@field InternalDelete:fun(ToDelete:UHLComponent)
+---@field InternalPlace:fun(InSimulator:UHLSimulator):UHLComponent
+---@field ConflictWithExisting:fun(InSimulator:UHLSimulator,Postion:FVector):bool
+---@field InternalCanReplace:fun(Comp:UHLComponent,NewAssetID:int32,bCheckPending:bool,bMirror:bool):EHLErrorCode
+---@field InternalCanModify:fun(ToRotate:UHLComponent,QuadIndex:FIntVector,FaceIdx:uint8,Height:float,bCheckPending:bool,Wallpapers:ULuaArrayHelper,bHasEave:bool,bMirror:bool):EHLErrorCode,ULuaArrayHelper
+---@field InternalCanMutiDelete:fun(ComponentList:ULuaArrayHelper,OutCodes:ULuaArrayHelper):bool,ULuaArrayHelper,ULuaArrayHelper
+---@field InternalCanDelete:fun(ToDelete:UHLComponent,bCheckPending:bool):EHLErrorCode
+---@field InternalCanPlace:fun(InSimulator:UHLSimulator,bCheckPending:bool,bOperationCreate:bool):EHLErrorCode
+---@field CheckIfSameBuildingID:fun(InRealInstanceID:int32,InBuildingID:int32):EHLErrorCode
+---@field ResetArrayWithCode:fun(CodeArray:ULuaArrayHelper,Code:EHLErrorCode):ULuaArrayHelper
+---@field IsPositionOccupied:fun(InHashPos:FPosInt32Hash,AdsorptionType:int32,OutOccupiedInstanceIDList:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field Component2ID:fun(Comp:UHLComponent):int32
+---@field ID2Component:fun(ID:FHLID):UHLComponent
+---@field IsBatchOperationPermited:fun(PlacePos:FVector,BatchNum:int32):bool
+---@field GetSphereAdsorptionSocket:fun(SphereCenter:FVector,AdsorptionType:int32,PlaceInstanceID:int32,PlaceBuildingID:int32,OutPos:FVector,OutOffsetYaw:int32,OutIsComplementary:bool,OutComplementaryAngle:float):bool,FVector,int32,bool,float
+---@field CheckComplementary:fun(InstanceID:int32,Socket:FVector,BuildingID:int32,AdsorptionType:int32,OutComplementaryBuildingID:int32):bool,int32
+---@field RefreshAdsorptionOccupied:fun()
+---@field IsAdsorptionSocketAvailable:fun(Socket:FVector,BuildingID:int32,AdsorptionType:int32,InstanceID:int32):bool
+---@field ReplaceAdsorption:fun(InstanceID:int32,Sockets:ULuaArrayHelper)
+---@field DeleteAdsorption:fun(InstanceID:int32,AdsorptionType:int32,PlacePos:FVector)
+---@field ModifyAdsorption:fun(InstanceID:int32,AdsorptionType:int32,OldPos:FVector,PlacePos:FVector,Sockets:ULuaArrayHelper)
+---@field PlaceAdsorption:fun(InstanceID:int32,AdsorptionType:int32,PlacePos:FVector,Sockets:ULuaArrayHelper)
+---@field InitHomeAreaAdsorption:fun(AdsorptionData:ULuaArrayHelper)
+---@field GetAdsorptionSocket:fun(AdsorptionType:int32,InstanceID:int32,TracePos:FVector,PlaceInstanceID:int32,PlaceBuildingID:int32,OutPos:FVector,OutOffsetYaw:int32,OutIsComplementary:bool,OutComplementaryAngle:float):bool,FVector,int32,bool,float
+---@field GetBlueprintGenerateInfo:fun(BuildingIndexs:ULuaArrayHelper):ULuaArrayHelper
+---@field GetConnectedBuilding:fun(Index:int32):FConnectedBuilding
+---@field ResetConnectedBuildings:fun()
+---@field GetConnectedBuildingsByKeys:fun(Keys:ULuaArrayHelper):ULuaArrayHelper
+---@field GetConnectedBuildings:fun():ULuaArrayHelper
+---@field TestGetBlueprintPreviewDataSource:fun():ULuaArrayHelper
+---@field GetTempComponent:fun(InInstanceID:int32):UHLComponent
+---@field ResetTempInstanceID:fun()
+---@field GetChildsListRecursively:fun(InstanceID:int32,InChildsList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetChildsList:fun(InstanceID:int32,InChildsList:ULuaArrayHelper):ULuaArrayHelper
+---@field PendingWaitingConfirmed:fun():bool
+---@field SimulateReplace:fun(ID:FHLID,NewAssetID:int32,Wallpapers:ULuaArrayHelper,bCheck:bool,bCheckPending:bool):EHLErrorCode,ULuaArrayHelper
+---@field CanReplace:fun(ComponentID:FHLID,NewAssetID:int32,bCheckPending:bool,bMirror:bool):EHLErrorCode
+---@field SimulateModify:fun(ID:FHLID,QuadIndex:FIntVector,Yaw:int32,Rotation:int32,Height:float,Wallpapers:ULuaArrayHelper,bCheckPending:bool,bHasEave:bool,bMirror:bool):EHLErrorCode,ULuaArrayHelper
+---@field CanModify:fun(ComponentID:FHLID,QuadIndex:FIntVector,Yaw:int32,Rotation:int32,Height:float,Wallpapers:ULuaArrayHelper,bCheckPending:bool,bHasEave:bool,bMirror:bool):EHLErrorCode,ULuaArrayHelper
+---@field SimulateDelete:fun(ID:FHLID,bCheck:bool,bCheckPending:bool):EHLErrorCode
+---@field CanDelete:fun(ComponentID:FHLID,bCheck:bool,bCheckPending:bool):EHLErrorCode
+---@field SimulatePlace:fun(InAssetID:int32,QuadIndex:FIntVector,Yaw:int32,bMirror:bool,bHasEave:bool,Height:float,OutComponentID:int32,Wallpapers:ULuaArrayHelper,bCheck:bool,bCheckPending:bool):EHLErrorCode,int32,ULuaArrayHelper
+---@field CanPlace:fun(InAssetID:int32,QuadIndex:FIntVector,Yaw:int32,Height:float,Wallpapers:ULuaArrayHelper,bCheckPending:bool,bOperationCreate:bool,bHasEave:bool,bMirror:bool):EHLErrorCode,ULuaArrayHelper
+---@field ReplyToSimulation:fun(ID:FHLID,Op:EPostOperationType,bSuccess:bool,ConstructData:FConstructData,Extra:int32):FConstructData
+---@field GenerateBuildingLocally:fun()
+---@field PostInitGData:fun(ObserverHomeActor:AObserverHomeActor)
+---@field GetComponentInstanceIDsByBuildingID:fun(BuildingID:int32):ULuaArrayHelper
+---@field GetWallpaperSectionIDByAssetID:fun(InstanceID:int32,InAssetID:int32):ULuaArrayHelper
+---@field GetComponentInstanceIDsByWallpaperID:fun(InWallpaperAssetID:int32):ULuaArrayHelper
+---@field GetComponentWallpaperIdList:fun(InWallpaperIdList:ULuaMapHelper):ULuaMapHelper
+---@field GetComponentBuildingIdList:fun(InBuildingIdList:ULuaMapHelper):ULuaMapHelper
+---@field GetComponentNum:fun():int32
+---@field GetComponentByInstanceID:fun(InstanceID:int32):UHLComponent
+---@field IsComponentWithInstanceIDValid:fun(InInstanceID:int32):bool
+---@field SetComponentInstanceID:fun(ComponentID:int32,InInstanceID:int32)
+---@field GetTempComponentTileIndex:fun(InInstanceID:int32):int32
+---@field GetComponentTileIndex:fun(InInstanceID:int32):int32
+---@field Release:fun()
+---@field InitForBlueprintConstruction:fun(InWorld:UWorld,InHomelandData:UHomelandData)
+---@field Init:fun(InWorld:UWorld,InConstrain:UHLConstrain,InHomelandData:UHomelandData,InAnchor:FVector,InHomeRotate:float)
+---@field OnComponentPlaced ULuaMulticastDelegateOnComponentPlaced
+---@field OnComponentDestroyed ULuaMulticastDelegateOnComponentDestroyed
+---@field BuildingDataContainer UHLBuildingDataBase
+---@field CollectedBlueprintData ULuaMapHelper
+---@field HomelandDataManager UHomelandDataManager
+---@field Compatibility UHLSocketCompatibility
+---@field Simulator UHLSimulator
+---@field Adsorption UHLAdsorption
+---@field LastSimulateAssetID int32
+---@field Instance2Component ULuaMapHelper
+---@field TempInstance2Component ULuaMapHelper
+---@field ConnectedBuildings ULuaArrayHelper
+---@field OverlapExcludedActors ULuaArrayHelper
+---@field World UWorld
+---@field WorldParallelismID int64
+---@field PendingConfirmedPlacement ULuaArrayHelper
+---@field PendingConfirmedDeletion ULuaArrayHelper
+---@field PendingConfirmedModification ULuaMapHelper
+---@field PreModifyMap ULuaMapHelper
+---@field PendingConfirmedReplacement ULuaArrayHelper
+---@field IConstrain UHLConstrain
+---@field HomelandData UHomelandData
+---@field Anchor FVector
+---@field HomeRotate float

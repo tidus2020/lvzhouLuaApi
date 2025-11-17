@@ -1,0 +1,6 @@
+---@class FTimedStaticMesh_DeviceMeshSelectorCollection
+---@field bUseNumberSelector bool
+---@field DeviceLevelMeshSelectorList ULuaArrayHelper
+---@field LobbyDeviceLevelActorSelectorList ULuaArrayHelper
+---@field DeviceQualityMeshSelectorList ULuaArrayHelper
+---@field LobbyDeviceQualityMeshSelectorList ULuaArrayHelper

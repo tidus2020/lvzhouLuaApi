@@ -1,0 +1,3 @@
+---@class USpotGroupLocSceneComponent:USceneComponent
+---@field GroupType ESpotGroupType
+---@field SpotProbability int32

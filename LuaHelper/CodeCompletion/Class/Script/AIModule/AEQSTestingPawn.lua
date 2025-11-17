@@ -1,0 +1,14 @@
+---@class AEQSTestingPawn:ACharacter
+---@field QueryTemplate UEnvQuery
+---@field QueryParams ULuaArrayHelper
+---@field QueryConfig ULuaArrayHelper
+---@field TimeLimitPerStep float
+---@field StepToDebugDraw int32
+---@field HighlightMode EEnvQueryHightlightMode
+---@field bDrawLabels uint8
+---@field bDrawFailedItems uint8
+---@field bReRunQueryOnlyOnFinishedMove uint8
+---@field bShouldBeVisibleInGame uint8
+---@field bTickDuringGame uint8
+---@field QueryingMode EEnvQueryRunMode
+---@field EdRenderComp UEQSRenderingComponent

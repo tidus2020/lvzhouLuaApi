@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBlueprintConstructionValidationComplete
+---@field Add:fun(Callback:fun(InOutConstructData:ULuaArrayHelper,OperatorUID:int64,HomeID:int64,BlueprintCode:FString,nSeqId:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InOutConstructData:ULuaArrayHelper,OperatorUID:int64,HomeID:int64,BlueprintCode:FString,nSeqId:int32),DelegateWrapper:UObject)

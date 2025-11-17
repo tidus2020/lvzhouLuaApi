@@ -1,0 +1,3 @@
+---@class UWTBpCollector:UObject
+---@field TestTargets ULuaArrayHelper
+---@field TestProgress ULuaArrayHelper

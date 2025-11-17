@@ -1,0 +1,10 @@
+---@class UAutoResetControlRotationComp:UActorComponent
+---@field HandlePawnGetOff:fun(Pawn:AActor)
+---@field HandlePawnGetOn:fun(Pawn:AActor)
+---@field LerpSpeed float
+---@field AutoResetDelay float
+---@field RotationOffset FRotator
+---@field CurPawn ASTExtraBaseCharacter
+---@field bCheckFaceRotation bool
+---@field bDisableFaceRotation bool
+---@field CurPC ASTExtraPlayerController

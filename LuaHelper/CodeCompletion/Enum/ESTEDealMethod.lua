@@ -1,0 +1,3 @@
+---@class ESTEDealMethod
+---@field Enter int32
+---@field Leave int32

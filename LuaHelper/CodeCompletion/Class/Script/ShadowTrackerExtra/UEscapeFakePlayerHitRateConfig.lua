@@ -1,0 +1,4 @@
+---@class UEscapeFakePlayerHitRateConfig:UDataAsset
+---@field AIAttackPlayerDynamicDamageLevelConfig ULuaArrayHelper
+---@field AIAttackAIDynamicDamageLevelConfig ULuaArrayHelper
+---@field AIAttackPlayerDynamicDamageHPCfg ULuaArrayHelper

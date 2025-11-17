@@ -1,0 +1,6 @@
+---@class FWidgetItemInitInfo
+---@field ItemIndex int32
+---@field IntParam int32
+---@field FloatParam float
+---@field BoolParam bool
+---@field StringParam FString

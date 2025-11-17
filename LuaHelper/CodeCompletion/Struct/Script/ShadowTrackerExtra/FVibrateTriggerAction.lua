@@ -1,0 +1,6 @@
+---@class FVibrateTriggerAction
+---@field VibrateAmplitude int32
+---@field TriggerMainItem FVibrateTriggerMainItem
+---@field TriggerSubItemList ULuaArrayHelper
+---@field TriggerEventType EVibrateTriggerEventType
+---@field TriggerActionType EVibrateTriggerActionType

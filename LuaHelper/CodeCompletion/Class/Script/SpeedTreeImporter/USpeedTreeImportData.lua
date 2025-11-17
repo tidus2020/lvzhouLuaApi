@@ -1,0 +1,15 @@
+---@class USpeedTreeImportData:UAssetImportData
+---@field TreeScale float
+---@field ImportGeometryType EImportGeometryType
+---@field LODType EImportLODType
+---@field IncludeCollision uint8
+---@field MakeMaterialsCheck uint8
+---@field IncludeNormalMapCheck uint8
+---@field IncludeDetailMapCheck uint8
+---@field IncludeSpecularMapCheck uint8
+---@field IncludeBranchSeamSmoothing uint8
+---@field IncludeSpeedTreeAO uint8
+---@field IncludeColorAdjustment uint8
+---@field IncludeVertexProcessingCheck uint8
+---@field IncludeWindCheck uint8
+---@field IncludeSmoothLODCheck uint8

@@ -1,0 +1,4 @@
+---@class FReplaceTextureURLCfg
+---@field URL FString
+---@field Id int32
+---@field bOnlyVisibleToObserver bool

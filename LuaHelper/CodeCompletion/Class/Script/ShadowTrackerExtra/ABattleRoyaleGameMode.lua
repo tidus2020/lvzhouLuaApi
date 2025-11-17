@@ -1,0 +1,33 @@
+---@class ABattleRoyaleGameMode:ABattleRoyaleGameModeBase
+---@field OnIDIPTriggerEnableEvent:fun(EnableTriggersName:ULuaArrayHelper)
+---@field UnInitCrowdManager:fun()
+---@field InitCrowdManager:fun()
+---@field NotifyGameModeInit:fun()
+---@field OnGameModeEnterFlying ULuaMulticastDelegateOnGameModeEnterFlying
+---@field OnGameModeExitFlying ULuaMulticastDelegateOnGameModeExitFlying
+---@field bIsOpenNavlinkAbility bool
+---@field bDoOpenRadarAbility bool
+---@field bShowVehicleSetting_Helicopter bool
+---@field bShowVehicleSetting_UAV bool
+---@field StartReadyCountDownPlayerNum int32
+---@field bEnableAutoParachute bool
+---@field bEnableManualParachute bool
+---@field CharacterNetCullDistanceSquared float
+---@field CharacterParachuteNetCullDistanceSquared float
+---@field WeaponNetCullDistanceSquared float
+---@field VehicleNetCullDistanceSquared float
+---@field NavDataPath FString
+---@field NavLinkDataPath FString
+---@field SecondaryNavDataPath FString
+---@field LogicAreaDataPath FString
+---@field HurtGoblinScore int32
+---@field KillGoblinScore int32
+---@field DeleverTargetScore int32
+---@field NotMeetGoblinScore int32
+---@field DragOnGroundDownTraceDistance float
+---@field DragOnGroundUpTraceDistance float
+---@field bServerOpenCrowdManager bool
+---@field TaskConfigComponent UTaskConfigComponent
+---@field PxgCrowdManager UPxgCrowdManagerComponent
+---@field bReplacePistolWhenPickUpMainWeapon bool
+---@field bTeamRelevant bool

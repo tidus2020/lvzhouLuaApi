@@ -1,0 +1,3 @@
+---@class ERankListSortType
+---@field LargeValuePrefer int32 @ 排行榜排序类型枚举
+---@field SmallValuePrefer int32 @ 排行榜排序类型枚举

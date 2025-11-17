@@ -1,0 +1,4 @@
+---@class FReportIDCardPickUpFlow
+---@field RoleID uint64
+---@field PickerUID uint64
+---@field RemainingCountDown int32

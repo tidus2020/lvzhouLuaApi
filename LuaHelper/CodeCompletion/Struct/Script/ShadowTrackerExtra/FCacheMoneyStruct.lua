@@ -1,0 +1,3 @@
+---@class FCacheMoneyStruct
+---@field CacheType int32
+---@field MoneyNum int32

@@ -1,0 +1,4 @@
+---@class EGrassScaling
+---@field Uniform int32
+---@field Free int32
+---@field LockXY int32

@@ -1,0 +1,2 @@
+---@class UPendingTaskCache:UObject
+---@field HangUpTasks ULuaMapHelper

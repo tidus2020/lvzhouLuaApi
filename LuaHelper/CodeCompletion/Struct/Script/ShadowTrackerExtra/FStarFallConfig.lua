@@ -1,0 +1,9 @@
+---@class FStarFallConfig
+---@field DirectionNum int32
+---@field StarNum int32
+---@field RoundTime float
+---@field YawOffset float
+---@field DisOffset float
+---@field TimeOffset float
+---@field MoveSpeedFactor float
+---@field MoveCurve UCurveVector

@@ -1,0 +1,10 @@
+---@class UFbxTextureImportData:UFbxAssetImportData
+---@field bInvertNormalMaps uint8
+---@field MaterialSearchLocation EMaterialSearchLocation
+---@field BaseMaterialName FSoftObjectPath
+---@field BaseColorName FString
+---@field BaseDiffuseTextureName FString
+---@field BaseNormalTextureName FString
+---@field BaseEmissiveColorName FString
+---@field BaseEmmisiveTextureName FString
+---@field BaseSpecularTextureName FString

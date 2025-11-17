@@ -1,0 +1,24 @@
+---@class UGCPlayerFightingInfo
+---@field UID FString
+---@field Score int32
+---@field Kill int32
+---@field Death int32
+---@field KAD FString
+---@field Alive bool
+---@field Round_Kill int32
+---@field Round_Death int32
+---@field Name FString
+---@field Round_TerminusScore int32
+---@field Dying bool
+---@field SavePointUUID int32
+---@field Round_AttackDamage int32
+---@field Round_AliveTime int32
+---@field GameTerminusScore int32
+---@field EscapeTime int32
+---@field Round_TerminusArriveTime int32
+---@field Round_Score int32
+---@field Total_AttackDamage int32
+---@field Total_AfforDamage int32
+---@field Total_ArriveRoundTimes int32
+---@field Total_MinTerminusArriveTime int32
+---@field IsAI bool

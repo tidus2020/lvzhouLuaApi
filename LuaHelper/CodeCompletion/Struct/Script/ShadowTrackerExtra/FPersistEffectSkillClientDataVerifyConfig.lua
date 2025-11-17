@@ -1,0 +1,4 @@
+---@class FPersistEffectSkillClientDataVerifyConfig
+---@field ClientMuzzlePosToPawnDisVerifyThreshold float
+---@field ClientMuzzlePosToPawnDisVerifyThreshold_Movebase float
+---@field ClientTargetAimPosDirToControlDirVerifyThreshold float

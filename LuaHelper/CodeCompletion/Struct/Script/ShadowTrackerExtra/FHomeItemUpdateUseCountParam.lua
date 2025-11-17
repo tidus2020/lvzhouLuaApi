@@ -1,0 +1,3 @@
+---@class FHomeItemUpdateUseCountParam
+---@field ID FHomeItemID
+---@field UseCount int32

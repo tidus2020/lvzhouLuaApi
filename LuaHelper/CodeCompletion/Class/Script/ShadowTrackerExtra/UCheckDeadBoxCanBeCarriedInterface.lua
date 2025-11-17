@@ -1,0 +1,4 @@
+---@class UCheckDeadBoxCanBeCarriedInterface:UInterface
+---@field GetCanCarriedCDTime:fun(CrarryCharacter:ASTExtraBaseCharacter):float
+---@field HasCarriedCDTime:fun(CrarryCharacter:ASTExtraBaseCharacter):bool
+---@field CheckCanBeCarried:fun(CrarryCharacter:ASTExtraBaseCharacter):bool

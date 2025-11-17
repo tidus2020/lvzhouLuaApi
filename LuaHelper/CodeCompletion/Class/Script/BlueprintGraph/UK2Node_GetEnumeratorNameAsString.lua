@@ -1,0 +1,1 @@
+---@class UK2Node_GetEnumeratorNameAsString:UK2Node_GetEnumeratorName

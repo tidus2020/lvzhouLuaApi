@@ -1,0 +1,8 @@
+---@class ESimulateAddBuffRole
+---@field AddBuffRole_None int32
+---@field AddBuffRole_All int32
+---@field AddBuffRole_Self int32
+---@field AddBuffRole_ExceptSelf int32
+---@field AddBuffRole_Causer int32
+---@field AddBuffRole_Firend int32
+---@field AddBuffRole_Enermy int32

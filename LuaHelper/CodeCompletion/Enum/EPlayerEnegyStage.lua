@@ -1,0 +1,6 @@
+---@class EPlayerEnegyStage
+---@field PES_None int32
+---@field PES_Stage1 int32
+---@field PES_Stage2 int32
+---@field PES_Stage3 int32
+---@field PES_Stage4 int32

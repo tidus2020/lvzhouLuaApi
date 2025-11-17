@@ -1,0 +1,4 @@
+---@class FUGCMEnumInt32SerializerConfig
+---@field LowerBound int32
+---@field UpperBound int32
+---@field BitCount uint8

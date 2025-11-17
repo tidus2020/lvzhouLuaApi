@@ -1,0 +1,5 @@
+---@class FSquadConfig
+---@field Desc FString
+---@field Units ULuaArrayHelper
+---@field SquadInitConfig ULuaArrayHelper
+---@field SuggestNumber FString

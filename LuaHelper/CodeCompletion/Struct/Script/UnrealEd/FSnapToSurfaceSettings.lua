@@ -1,0 +1,4 @@
+---@class FSnapToSurfaceSettings
+---@field bEnabled bool
+---@field SnapOffsetExtent float
+---@field bSnapRotation bool

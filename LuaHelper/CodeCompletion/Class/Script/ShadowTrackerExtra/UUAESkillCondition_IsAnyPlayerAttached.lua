@@ -1,0 +1,5 @@
+---@class UUAESkillCondition_IsAnyPlayerAttached:UUAESkillCondition
+---@field Range float
+---@field ActorTag FName
+---@field ActorClass UClass
+---@field CheckAttachedPlayerNum int32

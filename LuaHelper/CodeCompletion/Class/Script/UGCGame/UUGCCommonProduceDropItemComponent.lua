@@ -1,0 +1,33 @@
+---@class UUGCCommonProduceDropItemComponent:UCommonProduceDropItemBaseComponent
+---@field GetIsObjEditorItemV2:fun(ItemID:int32):bool
+---@field GetItemClass:fun(ItemID:int32):UClass
+---@field InitDropItemPerformance_BP:fun(TrailParticleTemplateList:ULuaMapHelper,GroundParticleTemplateList:ULuaMapHelper):ULuaMapHelper:ULuaMapHelper
+---@field InitDropItemList_BP:fun(ItemDataList:ULuaArrayHelper,ProduceID:int32,ProduceGroupID:int32):ULuaArrayHelper
+---@field GetDropItemStrategySelector:fun():FUGCDropItemStrategySelector
+---@field AddExDropitemToStrategyByMap:fun(ExDropItemMap:ULuaMapHelper)
+---@field AddExDropitemToStrategy:fun(AddItemDataList:FPickUpItemDataList,GenerateItemEntityType:EGenerateItemEntityType)
+---@field AddDroppedCountToHistory:fun(HistoryKey:int64,Category:EDropItemCategory,DroppedCount:int32)
+---@field CheckDropItemHistory:fun(HistoryKey:int64,Category:EDropItemCategory):bool
+---@field GetDropIDByHistoryConfig:fun(Category:EDropItemCategory):int32
+---@field AddPerformanceItem:fun(PerformanceInfo:FDropItemPerformanceInfo)
+---@field DoDropItemStrategy:fun(DeltaTime:float,InNum:int32)
+---@field SetCustomDropBoxName:fun(BoxName:FString)
+---@field SetDynamicCenterOffset:fun(InDynamicCenterOffset:FVector) @ 动态设置掉落圆环偏移;生效范围：服务器;@param InDynamicCenterOffset 偏移量
+---@field UGCMSetDropItemConfig:fun(InConfigItem:ULuaArrayHelper,EntityType:EUGCGenerateItemEntityType)
+---@field SetGeneratorType:fun(SelectType:EUGCDropItemListGeneratorType) @动态修改掉落物列表生成方式; 生效范围：服务器; @param SelectType 生成方式
+---@field ClearDropConfig:fun(SelectType:EUGCDropItemListGeneratorType) @动态清空配置，蓝图或读表; 生效范围：服务器; @param SelectType 需要清空的配置
+---@field AddDropConfig:fun(InProduceID:int32,ProduceGroupID:int32,ConfigItem:ULuaArrayHelper,EntityType:EUGCGenerateItemEntityType) @动态添加掉落，按照选择类型添加; 生效范围：服务器; @param InProduceID 需要添加的掉落方案ID，如果不需要添加读表配置方案请传参-1; @param ProduceGroupID 需要添加的掉落方案组ID，如果不需要添加读表配置方案请传参-1; @param ConfigItem 需要添加的掉落物蓝图配置; @param EntityType 掉落物类型
+---@field SetProduceIDConfig:fun(InProduceID:int32,ProduceGroupID:int32,EntityType:EUGCGenerateItemEntityType,ConfigID:int32) @动态设置掉落串，会强制将掉落物列表生成方式改为读表; 生效范围：服务器; @param InProduceID 需要动态修改的掉落方案ID; @param ProduceGroupID 需要动态修改的掉落方案组ID; @param EntityType 掉落物类型; @param ConfigID 需要修改的配置项索引，索引无效时修改失败
+---@field SetBluePrintDropItemConfig:fun(ConfigItem:ULuaArrayHelper,EntityType:EUGCGenerateItemEntityType,ConfigID:int32) @动态设置掉落物组，会强制将掉落物列表生成方式改为蓝图配置; 生效范围：服务器; @param ConfigItem 需要动态修改的掉落物蓝图配置; @param EntityType 掉落物类型; @param ConfigID 需要修改的配置项索引，索引无效时修改失败
+---@field GetDropItemListByProduceID:fun(DropItemActor:AActor,OverrideProduceID:int32,DropItemList:ULuaMapHelper)
+---@field StartDrop:fun(DropItemActor:AActor,Killer:AController,TraceIgnoreActors:ULuaArrayHelper,AttachComponent:USceneComponent) @按照配置进行一次掉落行为; 生效范围：服务器; @param DropItemActor 需要掉落物资的Actor，一般为配置掉落物组件的Actor本身; @param Killer 击杀者或交互者，当掉落物类型为直接进入背包时或者掉落方向为面相玩家时必须，其他时候可以为Null; @param TraceIgnoreActors 掉落检测射线忽略的Actor数组
+---@field StartDropBase:fun(DropItemActor:AActor,Killer:AController,TraceIgnoreActors:ULuaArrayHelper)
+---@field StepTime int32 @ 每波掉落次数
+---@field StepGap float @每波掉落间隔
+---@field DelayDropTime float @ 起始掉落延迟
+---@field OnDropItem ULuaMulticastDelegateOnDropItem
+---@field OnDropIDList ULuaMulticastDelegateOnDropIDList
+---@field OnDropItemToBackpack ULuaMulticastDelegateOnDropItemToBackpack
+---@field StrategySelector FUGCDropItemStrategySelector @ 掉落方案配置
+---@field DropItemContexts ULuaArrayHelper
+---@field DropItemHistory FDropItemHistory

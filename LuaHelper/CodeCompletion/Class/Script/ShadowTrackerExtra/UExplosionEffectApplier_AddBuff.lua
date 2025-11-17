@@ -1,0 +1,2 @@
+---@class UExplosionEffectApplier_AddBuff:UExplosionEffectApplier
+---@field BuffApplyFunction FBuffApplierFunctionWrapper

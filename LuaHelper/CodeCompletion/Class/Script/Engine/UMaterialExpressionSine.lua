@@ -1,0 +1,3 @@
+---@class UMaterialExpressionSine:UMaterialExpression
+---@field Input FExpressionInput
+---@field Period float

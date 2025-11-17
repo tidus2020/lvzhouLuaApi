@@ -1,0 +1,2 @@
+---@class UObjectPositionWidgetTargetInterface:UInterface
+---@field GetCustomTargetPosition:fun():FVector

@@ -1,0 +1,6 @@
+---@class FAutomationWorkerRunTests
+---@field ExecutionCount uint32
+---@field RoleIndex int32
+---@field TestName FString
+---@field BeautifiedTestName FString
+---@field bSendAnalytics bool

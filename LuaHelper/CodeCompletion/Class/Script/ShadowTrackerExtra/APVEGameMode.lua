@@ -1,0 +1,3 @@
+---@class APVEGameMode:ASTExtraGameFramework
+---@field OnInstigatedDamage:fun(Damage:float,DamageType:UDamageType,EventInstigator:AController,DamagedActor:AActor,DamageCauser:AActor,DamageFlags:EDamageEventFlags)
+---@field GetAIDifficulty:fun():int32

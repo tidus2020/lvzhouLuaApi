@@ -1,0 +1,3 @@
+---@class ESimplygonProcessingMode
+---@field Fast int32
+---@field Accurate int32

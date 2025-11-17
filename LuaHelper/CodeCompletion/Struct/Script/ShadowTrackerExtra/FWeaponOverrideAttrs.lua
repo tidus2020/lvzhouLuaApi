@@ -1,0 +1,9 @@
+---@class FWeaponOverrideAttrs
+---@field GameModeOverride_DeviationMoveModifier float
+---@field GameModeOverride_DeviationStanceJumpModifier float
+---@field GameModeOverride_MeleeDamageAmountModifier float
+---@field GameModeOverride_GrenadeDamageRadiusModifier float
+---@field GameModeOverride_GrenadeDamageAmountModifier float
+---@field GameModeOverride_GunsDamageAmountModifier float
+---@field GameModeOverride_WeaponAimInTimeModifier float
+---@field GameModeOverride_AllReloadTimeModifier float

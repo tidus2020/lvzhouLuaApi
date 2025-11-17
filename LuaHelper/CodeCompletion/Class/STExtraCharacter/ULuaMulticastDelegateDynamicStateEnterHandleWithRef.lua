@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDynamicStateEnterHandleWithRef
+---@field Add:fun(Callback:fun(SelfRef:ASTExtraCharacter,state:FGameplayTag),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfRef:ASTExtraCharacter,state:FGameplayTag),DelegateWrapper:UObject)

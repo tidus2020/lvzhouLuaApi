@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegate
+---@field Add:fun(Callback:fun(AttrRichTextString:FString,AttrOwner:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AttrRichTextString:FString,AttrOwner:AActor),DelegateWrapper:UObject)

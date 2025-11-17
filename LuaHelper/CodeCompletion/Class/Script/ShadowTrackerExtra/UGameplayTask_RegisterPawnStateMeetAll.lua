@@ -1,0 +1,5 @@
+---@class UGameplayTask_RegisterPawnStateMeetAll:UUAEGameplayTask
+---@field RegisterPawnStateMeetAll fun(TaskOwner:UObject,Character:ASTExtraCharacter,PawnStateList:ULuaArrayHelper):UGameplayTask_RegisterPawnStateMeetAll
+---@field RegistPawnStateDelegate__DelegateSignature:fun(State:EPawnState)
+---@field OnMeetEvent ULuaMulticastDelegateOnMeetEvent
+---@field Character ASTExtraCharacter

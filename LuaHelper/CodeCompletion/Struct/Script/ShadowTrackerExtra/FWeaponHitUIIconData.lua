@@ -1,0 +1,8 @@
+---@class FWeaponHitUIIconData
+---@field bShowRealHitPoint bool
+---@field CheckHitInterval float
+---@field CheckHitHighfrequencyInterval float
+---@field CheckHitDistance float
+---@field CheckHitIgnoreDistance float
+---@field RayObjectTypes ULuaArrayHelper
+---@field HitPointIconData FWeaponCrossHairIconData

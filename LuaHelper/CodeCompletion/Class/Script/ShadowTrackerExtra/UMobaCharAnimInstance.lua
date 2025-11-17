@@ -1,0 +1,10 @@
+---@class UMobaCharAnimInstance:UAnimInstanceBase
+---@field TriggerForceUpdateFireLoopPlayRate:fun()
+---@field OnPawnDead:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field HandlePlayerAnimMontagePlayDelegate:fun(MontageToPlay:UAnimMontage,bWantsPlay:bool,PlayRate:float,StartSection:FName,MontagePlayType:EMainCharMontagePlayType,StartPosition:float,PlayDirectly:bool)
+---@field GetCharAnimListComp:fun():UUAECharStateTagAnimListComp
+---@field CharAnimListCompTagName FName
+---@field CacheCharAnimationComponent UUAECharStateTagAnimListComp
+---@field C_OwnerCharacter ASTExtraBaseCharacter
+---@field bNotMobaHeroAvatar bool
+---@field OnFireLoopForceUpdatePlayRate ULuaMulticastDelegateOnFireLoopForceUpdatePlayRate

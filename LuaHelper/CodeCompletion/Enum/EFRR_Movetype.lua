@@ -1,0 +1,4 @@
+---@class EFRR_Movetype
+---@field BASED_MOVE int32
+---@field NORMAL_MOVE int32
+---@field INVALID_MOVE int32

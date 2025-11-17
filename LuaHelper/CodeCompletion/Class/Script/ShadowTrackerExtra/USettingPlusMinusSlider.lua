@@ -1,0 +1,4 @@
+---@class USettingPlusMinusSlider:UUAEUserWidget
+---@field relatedSettingKey FString
+---@field MaxPickCount int32
+---@field MinPickCount int32

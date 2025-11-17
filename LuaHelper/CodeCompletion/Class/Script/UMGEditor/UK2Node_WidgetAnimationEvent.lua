@@ -1,0 +1,5 @@
+---@class UK2Node_WidgetAnimationEvent:UK2Node_Event
+---@field Action EWidgetAnimationEvent
+---@field AnimationPropertyName FName
+---@field UserTag FName
+---@field SourceWidgetBlueprint UWidgetBlueprint

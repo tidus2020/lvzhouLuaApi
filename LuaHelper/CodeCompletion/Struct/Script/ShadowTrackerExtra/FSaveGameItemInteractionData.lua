@@ -1,0 +1,4 @@
+---@class FSaveGameItemInteractionData
+---@field CenterOffsetX float
+---@field CenterOffsetY float
+---@field InteractionNum uint16

@@ -1,0 +1,10 @@
+---@class UMediaTexture:UTexture
+---@field ResetFirstFrame:fun()
+---@field GetWidth:fun():int32
+---@field GetHeight:fun():int32
+---@field GetAspectRatio:fun():float
+---@field AddressX TextureAddress
+---@field AddressY TextureAddress
+---@field AutoClear bool
+---@field ClearColor FLinearColor
+---@field MediaPlayer UMediaPlayer

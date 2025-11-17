@@ -1,0 +1,9 @@
+---@class FVehicleTransmissionData
+---@field bUseGearAutoBox bool
+---@field GearSwitchTime float
+---@field GearAutoBoxLatency float
+---@field FinalRatio float
+---@field ForwardGears ULuaArrayHelper
+---@field ReverseGearRatio float
+---@field NeutralGearUpRatio float
+---@field ClutchStrength float

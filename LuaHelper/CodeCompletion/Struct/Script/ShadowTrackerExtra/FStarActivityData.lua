@@ -1,0 +1,2 @@
+---@class FStarActivityData
+---@field StarButtonUI UUserWidget

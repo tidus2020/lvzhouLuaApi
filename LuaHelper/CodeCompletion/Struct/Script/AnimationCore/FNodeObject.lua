@@ -1,0 +1,3 @@
+---@class FNodeObject
+---@field Name FName
+---@field ParentName FName

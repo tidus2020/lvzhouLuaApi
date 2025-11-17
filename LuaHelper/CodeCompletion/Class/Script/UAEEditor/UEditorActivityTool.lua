@@ -1,0 +1,4 @@
+---@class UEditorActivityTool:UDataAsset
+---@field SetScanTowerBounds:fun()
+---@field ScanTowerActorClass UClass
+---@field PackageName FName

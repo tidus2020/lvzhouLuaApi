@@ -1,0 +1,7 @@
+---@class FBatchedLine
+---@field Start FVector
+---@field End FVector
+---@field Color FLinearColor
+---@field Thickness float
+---@field RemainingLifeTime float
+---@field DepthPriority uint8

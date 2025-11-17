@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMonsterPostTakeDamage
+---@field Add:fun(Callback:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,ExFinalDamage:float,IsHeadShot:bool,DamageHitPosition:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,ExFinalDamage:float,IsHeadShot:bool,DamageHitPosition:uint8),DelegateWrapper:UObject)

@@ -1,0 +1,15 @@
+---@class UClientCharacterAvatarDataBuilderComponent:UActorComponent
+---@field ParseCharacterAvatarAdditionalItems:fun(CurrentItemHandleList:ULuaArrayHelper,CurrentAsyncLoadMeshReqID:int32)
+---@field OnAvatarAsyncLoadingFinished:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field OnItemHandleListLoaded:fun(CurrentItemHandleList:ULuaArrayHelper,CurrentAsyncLoadMeshReqID:int32)
+---@field CreateItemHandleListData:fun(CharacterAvatarItemIDList:ULuaArrayHelper,bIsBeginLoad:bool)
+---@field RefreshConfigClientAvatarData:fun()
+---@field Init:fun(InAvatarComponent:UCharacterAvatarComponent)
+---@field ClientAvatarSyncData ULuaArrayHelper
+---@field CharacterAvatarItemIDList ULuaArrayHelper
+---@field Gender EGender
+---@field AvatarSyncData ULuaArrayHelper
+---@field OnAvatarDataLoaded ULuaMulticastDelegateOnAvatarDataLoaded
+---@field OnItemListLoaded ULuaDelegateOnItemListLoaded
+---@field AvatarComponent UCharacterAvatarComponent
+---@field ItemHandleList ULuaArrayHelper

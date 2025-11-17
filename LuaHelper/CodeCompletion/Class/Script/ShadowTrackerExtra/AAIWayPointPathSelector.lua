@@ -1,0 +1,4 @@
+---@class AAIWayPointPathSelector:AAIWayPointPathSelectorBase
+---@field SelectorType UAIWayPointPathSelectorTypeBase
+---@field OnAIWayPointPathSelectorSelectedNewPath ULuaMulticastDelegateOnAIWayPointPathSelectorSelectedNewPath
+---@field CurrentSelectedAIWayPointActor AAIWayPointActor

@@ -1,0 +1,4 @@
+---@class UDelayWeaponStateBase:UWeaponStateBase
+---@field DelayFinished:fun()
+---@field DelayTime float
+---@field bDelayFinished bool

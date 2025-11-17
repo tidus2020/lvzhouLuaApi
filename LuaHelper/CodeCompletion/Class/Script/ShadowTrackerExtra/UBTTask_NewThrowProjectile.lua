@@ -1,0 +1,17 @@
+---@class UBTTask_NewThrowProjectile:UBTTaskNode
+---@field InTargetBlackboardKey FBlackboardKeySelector
+---@field InProjectileID int32
+---@field InThrowMode EThrowGrenadeMode
+---@field bTracePath bool
+---@field bHoldStateFocusTarget bool
+---@field InMinRandomRadius float
+---@field InMaxRandomRadius float
+---@field InMaxRandIterTimes uint8
+---@field InTraceFloorChannel ECollisionChannel
+---@field InTargetFloorHeightOffset float
+---@field InValidTargetLocZOffset float
+---@field InSwitchWeaponTime float
+---@field InRandomTimeBeforeThrow FVector2D
+---@field InRandomTimeHold FVector2D
+---@field InRandomTimeAfterThrow FVector2D
+---@field bRestoreWeaponOnFinished bool

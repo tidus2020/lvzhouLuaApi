@@ -1,0 +1,7 @@
+---@class EThumbnailPrimType
+---@field TPT_None int32
+---@field TPT_Sphere int32
+---@field TPT_Cube int32
+---@field TPT_Plane int32
+---@field TPT_Cylinder int32
+---@field TPT_MAX int32

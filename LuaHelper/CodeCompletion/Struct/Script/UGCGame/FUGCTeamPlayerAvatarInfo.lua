@@ -1,0 +1,2 @@
+---@class FUGCTeamPlayerAvatarInfo
+---@field PlayerAvatarList ULuaArrayHelper

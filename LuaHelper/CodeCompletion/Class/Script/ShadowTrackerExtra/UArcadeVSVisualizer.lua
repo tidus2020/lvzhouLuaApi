@@ -1,0 +1,17 @@
+---@class UArcadeVSVisualizer:UActorComponent
+---@field _enabled bool
+---@field _debugMaterial UMaterialInterface
+---@field _useDebugMaterial bool
+---@field _lifeTime float
+---@field _forceScalingFactor float
+---@field _arrowLength int32
+---@field _arrowThickness int32
+---@field _suspensionLineWidth int32
+---@field _drawCenterOfMass bool
+---@field _drawTractionOffset bool
+---@field _drawSuspensionRayCasts bool
+---@field _drawAcceleration bool
+---@field _drawLinearVelocity bool
+---@field _drawAdherence bool
+---@field _vehicle UArcadeVehicleMovement
+---@field _rootCpt UPrimitiveComponent

@@ -1,0 +1,10 @@
+---@class UWeapon3DUISubEntity:UAvatarEntity
+---@field HandleLoadAttached3DUIFinished:fun(InAsyncID:int32)
+---@field HandleLoad3DUIFinished:fun()
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field InitUIWidget:fun()
+---@field SetupEntity:fun(OwnerWeapon:ASTExtraWeapon,HandleBase:UBattleItemHandleBase)
+---@field UAEWidgetList ULuaArrayHelper
+---@field OwnerWeapon ASTExtraWeapon
+---@field AttachSocketName FName
+---@field bIsAttached bool

@@ -1,0 +1,2 @@
+---@class UBTService_Mob_HandlePathHeight:UBTService
+---@field TargetActorBlackBoardKey FBlackboardKeySelector

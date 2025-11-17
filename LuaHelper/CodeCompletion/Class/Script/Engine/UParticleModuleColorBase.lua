@@ -1,0 +1,3 @@
+---@class UParticleModuleColorBase:UParticleModule
+---@field bOverrideColorHDR uint8
+---@field bOverrideAlphaHDR uint8

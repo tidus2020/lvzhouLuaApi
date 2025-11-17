@@ -1,0 +1,2 @@
+---@class UGameModeStateFightingWar:UGameModeStateFightingTeam
+---@field RespawnTime float

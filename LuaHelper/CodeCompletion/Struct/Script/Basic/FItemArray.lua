@@ -1,0 +1,2 @@
+---@class FItemArray
+---@field Items ULuaArrayHelper

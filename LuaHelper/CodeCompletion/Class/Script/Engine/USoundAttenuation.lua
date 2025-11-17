@@ -1,0 +1,2 @@
+---@class USoundAttenuation:UObject
+---@field Attenuation FSoundAttenuationSettings

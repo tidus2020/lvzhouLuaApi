@@ -1,0 +1,7 @@
+---@class ULevelEventCenter:UObject
+---@field BusinessLibraryClass UClass
+---@field BusinessFunctionCache ULuaMapHelper
+---@field FunctionWhiteList ULuaArrayHelper
+---@field TriggerEvents ULuaMapHelper
+---@field EventListeners ULuaMapHelper
+---@field EventRecursionCounts ULuaMapHelper

@@ -1,0 +1,10 @@
+---@class FLandscapeSplineMeshEntry
+---@field Mesh UStaticMesh
+---@field MaterialOverrides ULuaArrayHelper
+---@field bCenterH uint8
+---@field CenterAdjust FVector2D
+---@field bScaleToWidth uint8
+---@field Scale FVector
+---@field Orientation_DEPRECATED LandscapeSplineMeshOrientation
+---@field ForwardAxis ESplineMeshAxis
+---@field UpAxis ESplineMeshAxis

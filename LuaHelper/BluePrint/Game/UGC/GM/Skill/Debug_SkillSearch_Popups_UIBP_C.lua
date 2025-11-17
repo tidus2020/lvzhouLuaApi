@@ -1,0 +1,12 @@
+---@class Debug_SkillSearch_Popups_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Button_CloseUI UNewButton
+---@field CanvasPanel_NoSearch UCanvasPanel
+---@field CanvasPanel_TabSearch UCanvasPanel
+---@field EditableText_Search UMultiLineEditableText
+---@field NewButton_Cancel UNewButton
+---@field NewButton_TabSearch UNewButton
+---@field ReuseList2_BuffLabel ReuseList2_C
+---@field TextBlock_Title UTextBlock
+---@field UGCM_EmptyTips_UIBP UGCM_EmptyTips_UIBP_C
+---@field WidgetSwitcher_Type UWidgetSwitcher

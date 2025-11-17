@@ -1,0 +1,4 @@
+---@class S_UGCMGeneralWeapon
+---@field MaxBulletNumInOneClip int32
+---@field ReloadTime float
+---@field BaseImpactDamage float

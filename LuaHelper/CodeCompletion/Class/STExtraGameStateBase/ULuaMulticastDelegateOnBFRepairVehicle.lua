@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBFRepairVehicle
+---@field Add:fun(Callback:fun(InVehicle:ASTExtraVehicleBase,_player_control:ASTExtraPlayerController,HP:float,repairType:ESRePairVehicle),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InVehicle:ASTExtraVehicleBase,_player_control:ASTExtraPlayerController,HP:float,repairType:ESRePairVehicle),DelegateWrapper:UObject)

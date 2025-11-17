@@ -1,0 +1,13 @@
+---@class FNewbieGuideUIInfo
+---@field NewbieGuideUIType ENewbieGuideUIType
+---@field Conditions ULuaArrayHelper
+---@field isMountUIDynamic bool
+---@field MountName FString
+---@field MountOuterName FString
+---@field LayoutData FAnchorData
+---@field LogicManagerNames FName
+---@field bAutoSize bool
+---@field ZOrder int32
+---@field PCUIInfo FPCNewbieGuideUIInfo
+---@field UIWidget UWidget
+---@field UIWidgetClass UClass

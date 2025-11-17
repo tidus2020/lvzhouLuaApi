@@ -1,0 +1,110 @@
+---@class ASTExtraBallVehicle:ASTExtraVehicleBase
+---@field OnRep_IDIPWaterMaxHorizonVel:fun()
+---@field SetIDIP_WaterMaxHorizonVel:fun(NewWaterMaxHorizonVel:float)
+---@field OnRep_IDIPJumpHorizonVel:fun()
+---@field SetIDIP_JumpHorizonVel:fun(NewJumpHorizonVel:float)
+---@field OnRep_IDIPJumpMaxHorizonVel:fun()
+---@field SetIDIP_JumpMaxHorizonVel:fun(NewJumpMaxHorizonVel:float)
+---@field OnRep_IDIPJumpUpVel:fun()
+---@field SetIDIP_JumpUpVel:fun(NewJumpUpVel:float)
+---@field OnRep_IDIPLowEnergyThreshold:fun()
+---@field SetIDIP_LowEnergyThreshold:fun(NewLowEnergyThreshold:float)
+---@field OnRep_IDIPEachRecoverEnergy:fun()
+---@field SetIDIP_EachRecoverEnergy:fun(NewEachRecoverEnergy:float)
+---@field OnRep_IDIPJumpCostEnergy:fun()
+---@field SetIDIP_JumpCostEnergy:fun(NewJumpCostEnergy:float)
+---@field GetGameDurationTime:fun():float
+---@field HandlePlayerEnterVehicleOnServer:fun(Player:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field PostCppTick:fun(DeltaTime:float)
+---@field BP_OnEntryOrExitWater:fun(bIsEntryWater:bool,CurrentVel:FVector)
+---@field OnPlayerExitVehicleClient:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnPlayerExitVehicleServer:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field BallVehicleAcceleration:fun():bool
+---@field GetVehicleCOMLocation:fun():FVector
+---@field GetMovementInfoStr:fun():FString
+---@field HandleOnVehicleHealthStateChanged:fun(InVehicleHealthState:ESTExtraVehicleHealthState)
+---@field IsInServerAuthorizeNewInternal:fun():bool
+---@field OnPlayLandEffect:fun(OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field UpdateEffect:fun(DeltaTime:float)
+---@field GetRotationInputDir:fun():FVector
+---@field GetForwardSpeed:fun():float
+---@field OnBoostJump:fun()
+---@field RspBoostJump:fun()
+---@field ReqServerBoostJump:fun()
+---@field OnHitOther:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field BallMovement USTExtraBallMovementComponent
+---@field FloatingBallMovement USTExtraFloatingBallMovementComponent
+---@field AirVehicleComponent UAirVehicleComponent
+---@field bAmphibiousBall bool
+---@field bAmphibiousBallUseBallMovementUpdateAnim bool
+---@field bNeedShowWaterEffect bool
+---@field InWaterMoveEffectName FName
+---@field InWaterMoveEffectScaleParam FName
+---@field WaterEffectVelocityRange FVector2D
+---@field WaterEffectScaleRange FVector2D
+---@field WaterEffectScalingSpeed float
+---@field Sfx_WaterLoop UAkAudioEvent
+---@field bCanBoostJumpInWater bool
+---@field Sfx_BoostJump_InWater UAkAudioEvent
+---@field bAirCompCheckRelativeWaterAltitude bool
+---@field bEnableBlueprintPostCppTick bool
+---@field InWaterSfxLoop FSTExtraVehicleSfxLoop
+---@field bRecoverCharacterHP bool
+---@field fRecoverHPTimer float
+---@field fRecoverHP float
+---@field fRecoverHPTime float
+---@field SeatRotUseVelocityRot bool
+---@field CameraComponent UCameraComponent
+---@field BoostImpulse FVector
+---@field BoostCD float
+---@field BoostCDTimer float
+---@field Sfx_BoostJump UAkAudioEvent
+---@field BallRadius float
+---@field PlayDustEffectVelSqr float
+---@field PlayLandEffectNormalZ float
+---@field PlayLandEffectImpulse float
+---@field bShowDamagedEffect bool
+---@field ExplodeEffectName FName
+---@field bDeleteDestroyedVehicle bool
+---@field DeleteVehicleDuration float
+---@field CanVehicleApplyImpulseToHitPlayer bool
+---@field ApplyImpulseSpeed float
+---@field DetectHitPlayerInterval float
+---@field PlayerObjectTypes ULuaArrayHelper
+---@field VehicleHitPlayerCD float
+---@field DetectBallRadius float
+---@field PushCharacterStrength float
+---@field PushCharacterUpStrength float
+---@field CacheBodyCOM FVector
+---@field Sfx_ThrowSpawn UAkAudioEvent
+---@field bAddBufferWhenExplode bool
+---@field CharacterBuffNameWhenExplode FName
+---@field bDsUpdateAnimationParams bool
+---@field bUseControlLookRotationYaw bool
+---@field bNeedUpdateBBCarIDIPParam bool
+---@field bEnableTipsAfterExpireTime bool
+---@field ExpireEnterNotifyTime float
+---@field ExpireEnterNotifyID int32
+---@field ExpiredTimeList ULuaArrayHelper
+---@field LastOverlapPlayerTickKey ULuaArrayHelper
+---@field HitPlayerCDMap ULuaMapHelper
+---@field PhysicsBallRotation FRotator
+---@field CacheAnimVelocity FVector
+---@field CacheAnimVelocityMinSpeed float
+---@field fSeatRotChangeSpeed float
+---@field bCurrentInWater bool
+---@field bHasPlayedWaterSlideSound bool
+---@field bCurWaterEffectEnabled bool
+---@field CurWaterEffectScaleValue float
+---@field LastCheckExpiredTime float
+---@field IDIP_BBCar_HP float
+---@field IDIP_BBCar_FuelMax float
+---@field IDIP_BBCar_InitFuel float
+---@field IDIP_BBCar_FuelFactor float
+---@field IDIP_BBCar_JumpCostEnergy float
+---@field IDIP_BBCar_EachRecoverEnergy float
+---@field IDIP_BBCar_LowEnergyThreshold float
+---@field IDIP_BBCar_JumpUpVel float
+---@field IDIP_BBCar_JumpMaxHorizonVel float
+---@field IDIP_BBCar_JumpHorizonVel float
+---@field IDIP_BBCar_WaterMaxHorizonVel float

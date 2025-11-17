@@ -1,0 +1,4 @@
+---@class FAnimSyncMarker
+---@field MarkerName FName
+---@field Time float
+---@field TrackIndex int32

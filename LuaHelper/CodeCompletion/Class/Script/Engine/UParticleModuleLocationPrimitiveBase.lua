@@ -1,0 +1,11 @@
+---@class UParticleModuleLocationPrimitiveBase:UParticleModuleLocationBase
+---@field Positive_X uint8
+---@field Positive_Y uint8
+---@field Positive_Z uint8
+---@field Negative_X uint8
+---@field Negative_Y uint8
+---@field Negative_Z uint8
+---@field SurfaceOnly uint8
+---@field Velocity uint8
+---@field VelocityScale FRawDistributionFloat
+---@field StartLocation FRawDistributionVector

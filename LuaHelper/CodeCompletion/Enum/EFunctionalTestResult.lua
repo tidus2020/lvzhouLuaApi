@@ -1,0 +1,7 @@
+---@class EFunctionalTestResult
+---@field Default int32
+---@field Invalid int32
+---@field Error int32
+---@field Running int32
+---@field Failed int32
+---@field Succeeded int32

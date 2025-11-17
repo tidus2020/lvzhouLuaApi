@@ -1,0 +1,3 @@
+---@class FTimedStaticMesh_DeviceLevelMeshSelector
+---@field DeviceLevelNumber int32
+---@field MeshTemplate UStaticMesh

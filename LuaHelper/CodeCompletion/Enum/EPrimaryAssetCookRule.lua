@@ -1,0 +1,5 @@
+---@class EPrimaryAssetCookRule
+---@field Unknown int32
+---@field NeverCook int32
+---@field DevelopmentCook int32
+---@field AlwaysCook int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSpawnActorDelegate
+---@field Add:fun(Callback:fun(InActor:AActor,IsRelife:bool,InstanceID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InActor:AActor,IsRelife:bool,InstanceID:int32),DelegateWrapper:UObject)

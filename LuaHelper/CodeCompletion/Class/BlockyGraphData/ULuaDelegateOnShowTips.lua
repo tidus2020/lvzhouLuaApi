@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnShowTips
+---@field Add:fun(Callback:fun(Tips:FText),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Tips:FText),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class FActorSequenceObjectReferences
+---@field Array ULuaArrayHelper

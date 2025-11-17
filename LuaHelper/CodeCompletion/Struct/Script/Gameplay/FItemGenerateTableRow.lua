@@ -1,0 +1,5 @@
+---@class FItemGenerateTableRow
+---@field ID int32
+---@field Value FString
+---@field Catetory FString
+---@field AllGenerateSpawnDatas ULuaArrayHelper

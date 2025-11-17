@@ -1,0 +1,2 @@
+---@class FMontageSectionsPlayInfo
+---@field LoopCount int32

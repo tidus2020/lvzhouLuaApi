@@ -1,0 +1,2 @@
+---@class FMeshSectionInfoMap
+---@field Map ULuaMapHelper

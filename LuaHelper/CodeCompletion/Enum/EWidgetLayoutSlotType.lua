@@ -1,0 +1,4 @@
+---@class EWidgetLayoutSlotType
+---@field MainUISlot_High int32
+---@field MainUISlot_Low int32
+---@field MainUISlot_Middle int32

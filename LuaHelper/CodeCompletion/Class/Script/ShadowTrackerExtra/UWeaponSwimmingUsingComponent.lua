@@ -1,0 +1,13 @@
+---@class UWeaponSwimmingUsingComponent:UWeaponLogicBaseComponent
+---@field TryRemoveAnimListNextTick:fun()
+---@field DebugAddChildListAndRemoveNextTick:fun()
+---@field SetupSwimmingAnimChildList:fun(bAdd:bool)
+---@field GetSwimmingAnimListComp:fun():UUAECharAnimListCompBase
+---@field GetOwnerBaseCharacter:fun():ASTExtraBaseCharacter
+---@field GetOwnerShootWeapon:fun():ASTExtraShootWeapon
+---@field PawnStateOverriderClass UClass
+---@field SwimmingAnimListCompClass UClass
+---@field SwimmingAnimLayer EAnimLayerType
+---@field PawnStateOverrider UPawnStateOverrider_SwimmingUsingWeapon
+---@field OwnerCharacter ASTExtraCharacter
+---@field SwimmingAnimListComp UUAECharAnimListCompBase

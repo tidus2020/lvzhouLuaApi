@@ -1,0 +1,41 @@
+---@class UGameModeActorMgr:UGameModeBaseComponent
+---@field CalculateGameTotalTime:fun()
+---@field CalculateLocationCount:fun():int32
+---@field LuaGameStopJoin:fun()
+---@field LuaOnGameOver:fun()
+---@field GetLobbyMaxPlayersCount:fun():int32
+---@field GetLobbyPlayerSceneIndexList:fun(UID:int64):ULuaArrayHelper
+---@field NotifyDestoryGameModeActor:fun(GameModeActor:AGameModeActor)
+---@field OnPlayerRealExit:fun(PC:ASTExtraPlayerController)
+---@field AddPlayer:fun(PC:ASTExtraPlayerController)
+---@field FindPlayerStartTransform:fun(Actor:AGameModeActor,Trans:FTransform):bool,FTransform
+---@field FindPlayerStart:fun(Actor:AGameModeActor):APlayerStart
+---@field SpawnGameModeActor:fun(Idx:int32):AGameModeActor
+---@field NeedGotoNextScene:fun(TeamID:int32):bool
+---@field GetNextSceneIndex:fun(TeamID:int32):int32
+---@field GoToNextScene:fun(TeamID:int32):bool
+---@field GetPlayerStartOnDynamicActor:fun(Controller:APlayerController):AActor
+---@field CanNewPlayerLogin:fun(PlayerID:FPlayerID,ErrorMessage:FString):bool,FString
+---@field Init:fun()
+---@field MultiplePlayerAreaDistance int32
+---@field XNum int32
+---@field YNum int32
+---@field GameModeActorPathList ULuaArrayHelper
+---@field MaxPlayer int32
+---@field GameStopJoinTimeout int32
+---@field GoToNextSceneResultUITimeout int32
+---@field UseRecycleLocation bool
+---@field bInitUseCDO bool
+---@field GameTotalTime int32
+---@field GameModeActorClass ULuaArrayHelper
+---@field MultiplePlayerAreaIndex int32
+---@field GameModeActorInfoList ULuaArrayHelper
+---@field GameTimeout bool
+---@field UseGameStopJoin bool
+---@field UseGameOver bool
+---@field IsSingle bool
+---@field GameModeActorRecycleLocationList ULuaArrayHelper
+---@field SceneGameTotalTimeList ULuaArrayHelper
+---@field LeftTotalLocation int32
+---@field WithArtist bool
+---@field TickFreq float

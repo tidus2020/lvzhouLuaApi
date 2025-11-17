@@ -1,0 +1,14 @@
+---@class UCameraModifier:UObject
+---@field EnableModifier:fun()
+---@field DisableModifier:fun(bImmediate:bool)
+---@field GetViewTarget:fun():AActor
+---@field IsDisabled:fun():bool
+---@field BlueprintModifyPostProcess:fun(DeltaTime:float,PostProcessBlendWeight:float,PostProcessSettings:FPostProcessSettings):float:FPostProcessSettings
+---@field BlueprintModifyCamera:fun(DeltaTime:float,ViewLocation:FVector,ViewRotation:FRotator,FOV:float,NewViewLocation:FVector,NewViewRotation:FRotator,NewFOV:float):FVector:FRotator:float
+---@field bDebug uint8
+---@field bExclusive uint8
+---@field Priority uint8
+---@field CameraOwner APlayerCameraManager
+---@field AlphaInTime float
+---@field AlphaOutTime float
+---@field Alpha float

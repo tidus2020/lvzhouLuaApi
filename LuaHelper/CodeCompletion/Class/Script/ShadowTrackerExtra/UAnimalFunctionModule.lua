@@ -1,0 +1,1 @@
+---@class UAnimalFunctionModule:UAnimFunctionModule_ObjInstanceBP

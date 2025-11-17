@@ -1,0 +1,3 @@
+---@class FLaserAimingOffsetData
+---@field ActorTemplate UClass
+---@field ActorOffset FVector

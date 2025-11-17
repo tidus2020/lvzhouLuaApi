@@ -1,0 +1,6 @@
+---@class FLostTomb_MapDetail
+---@field SizeXY FVector2D
+---@field MapRowCol FIntPoint
+---@field LimitPathNum int32
+---@field ForceLimit ULuaMapHelper
+---@field MapDataList ULuaArrayHelper

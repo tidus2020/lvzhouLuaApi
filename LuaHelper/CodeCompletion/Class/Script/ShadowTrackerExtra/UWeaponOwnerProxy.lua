@@ -1,0 +1,15 @@
+---@class UWeaponOwnerProxy:UObject
+---@field HandleFireShot:fun()
+---@field HandlePlayerSwitchCameraMode:fun(Mode:EPlayerCameraMode)
+---@field HandlePlayerChangePose:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field GetOwnerSTExtraPlayerCharacter:fun():ASTExtraBaseCharacter
+---@field GetOwnerSTExtraPlayerController:fun():ASTExtraPlayerController
+---@field GetOwnerPlayerController:fun():APlayerController
+---@field GetOwnerController:fun():AController
+---@field GetOwnerPawn:fun():APawn
+---@field GetOwnerActor:fun():AActor
+---@field OnWeaponStopFireDelegate__DelegateSignature:fun()
+---@field OwnerActor AActor
+---@field OwnerPawn APawn
+---@field OwnerController AController
+---@field BindedWeapon ASTExtraWeapon

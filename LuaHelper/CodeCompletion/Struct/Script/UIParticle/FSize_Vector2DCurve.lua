@@ -1,0 +1,3 @@
+---@class FSize_Vector2DCurve
+---@field Min FUIParticleProperty
+---@field Max FUIParticleProperty

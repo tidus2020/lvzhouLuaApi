@@ -1,0 +1,2 @@
+---@class UUAESkillAction_HideUI:UUAESkillAction
+---@field UIData FSkillAction_HideUIData

@@ -1,0 +1,3 @@
+---@class EAirAttackMode
+---@field Normal int32
+---@field Black int32

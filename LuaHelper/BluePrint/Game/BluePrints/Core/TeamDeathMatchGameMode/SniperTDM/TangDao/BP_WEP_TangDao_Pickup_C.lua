@@ -1,0 +1,4 @@
+---@class BP_WEP_TangDao_Pickup_C:APickUpWrapperActor
+---@field UserConstructionScript:fun()
+---@field ParticleSystem UParticleSystemComponent
+---@field StaticMesh UStaticMeshComponent

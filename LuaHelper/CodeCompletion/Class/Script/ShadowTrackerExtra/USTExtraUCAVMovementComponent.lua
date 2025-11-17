@@ -1,0 +1,10 @@
+---@class USTExtraUCAVMovementComponent:UPawnMovementComponent
+---@field NewtonFixedRate float
+---@field TorqueFixedRate float
+---@field OffGravityRate float
+---@field ForwardMaxAcceleration float
+---@field VerticalMaxAcceleration float
+---@field upInputRate float
+---@field forWardInputRate float
+---@field ownerUCAV ASTExtraUCAV
+---@field vehicleSpringArm UVehicleSpringArmComponent

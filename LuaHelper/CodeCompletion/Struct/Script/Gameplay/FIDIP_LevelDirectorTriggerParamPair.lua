@@ -1,0 +1,3 @@
+---@class FIDIP_LevelDirectorTriggerParamPair
+---@field ActionIndex int32
+---@field ParamPairs ULuaArrayHelper

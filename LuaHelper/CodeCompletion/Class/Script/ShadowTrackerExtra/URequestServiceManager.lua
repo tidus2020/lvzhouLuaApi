@@ -1,0 +1,1 @@
+---@class URequestServiceManager:UObject

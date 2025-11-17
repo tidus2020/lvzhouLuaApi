@@ -1,0 +1,13 @@
+---@class USTExtraAnimFMObj_MoveState:UAnimFunctionModule_ObjInstance
+---@field StateMachineName FName
+---@field StandStateName FName
+---@field CrouchStateName FName
+---@field ProneStateName FName
+---@field OnlySpectator bool
+---@field EnableSyncSwitchPose bool
+---@field StandToCrouchStateName FName
+---@field StandToProneStateName FName
+---@field CrouchToStandStateName FName
+---@field CrouchToProneStateName FName
+---@field ProneToStandStateName FName
+---@field ProneToCrouchStateName FName

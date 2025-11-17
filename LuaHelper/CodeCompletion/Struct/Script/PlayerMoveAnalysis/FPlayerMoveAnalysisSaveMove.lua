@@ -1,0 +1,15 @@
+---@class FPlayerMoveAnalysisSaveMove
+---@field bPressedJump uint8
+---@field bWantsToCrouch uint8
+---@field bForceMaxAccel uint8
+---@field SavedControlRotation FRotator
+---@field EndBase UPrimitiveComponent
+---@field EndBoneName FString
+---@field SavedLocation FVector
+---@field SavedRotation FRotator
+---@field SavedRelativeLocation FVector
+---@field TimeStamp float
+---@field Acceleration FVector
+---@field SavedVelocity FVector
+---@field MovementMode uint8
+---@field CompressedFlags uint8

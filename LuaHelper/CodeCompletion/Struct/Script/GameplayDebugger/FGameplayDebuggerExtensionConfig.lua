@@ -1,0 +1,4 @@
+---@class FGameplayDebuggerExtensionConfig
+---@field ExtensionName FString
+---@field UseExtension EGameplayDebuggerOverrideMode
+---@field InputHandlers ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UEdGraphSchema_BehaviorTreeDecorator:UEdGraphSchema
+---@field PC_Boolean FString

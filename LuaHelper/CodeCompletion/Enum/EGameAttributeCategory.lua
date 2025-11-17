@@ -1,0 +1,5 @@
+---@class EGameAttributeCategory
+---@field Undefined int32
+---@field Character int32
+---@field Weapon int32
+---@field Vehicle int32

@@ -1,0 +1,3 @@
+---@class FRCRConvexMesh
+---@field Transform FTransform
+---@field DebugName FName

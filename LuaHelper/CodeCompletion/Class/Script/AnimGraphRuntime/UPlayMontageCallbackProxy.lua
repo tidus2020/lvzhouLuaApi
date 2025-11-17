@@ -1,0 +1,7 @@
+---@class UPlayMontageCallbackProxy:UObject
+---@field CreateProxyObjectForPlayMontage fun(InSkeletalMeshComponent:USkeletalMeshComponent,MontageToPlay:UAnimMontage,PlayRate:float,StartingPosition:float,StartingSection:FName):UPlayMontageCallbackProxy
+---@field OnCompleted ULuaMulticastDelegateOnCompleted
+---@field OnBlendOut ULuaMulticastDelegateOnBlendOut
+---@field OnInterrupted ULuaMulticastDelegateOnInterrupted
+---@field OnNotifyBegin ULuaMulticastDelegateOnNotifyBegin
+---@field OnNotifyEnd ULuaMulticastDelegateOnNotifyEnd

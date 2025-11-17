@@ -1,0 +1,6 @@
+---@class FUGCMMapSerializationContext
+---@field World UWorld
+---@field WorldOffset FVector
+---@field ActorsForSerialize ULuaArrayHelper
+---@field VersionControl UUGCMSerializationVersionControl
+---@field SerializeHelper UUGCMSerializeHelper

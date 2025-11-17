@@ -1,0 +1,7 @@
+---@class FDriftInput
+---@field SteerInput float
+---@field BrakeInput float
+---@field CurrentDriftState EVehicleDriftState
+---@field MinSpeedOnDrift float
+---@field CurSlipAngel float
+---@field CurDriftDir float

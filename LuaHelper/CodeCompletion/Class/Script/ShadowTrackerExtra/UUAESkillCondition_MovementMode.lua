@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_MovementMode:UUAESkillCondition
+---@field MovementModeArray ULuaArrayHelper
+---@field CustomMovementModeList ULuaArrayHelper

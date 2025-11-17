@@ -1,0 +1,1 @@
+---@class UAIStateReportCondition_AI:UAIStateReportCondition

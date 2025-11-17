@@ -1,0 +1,4 @@
+---@class FReportActivityEvent
+---@field PlayerKey int64
+---@field EventID int32
+---@field EventState int32

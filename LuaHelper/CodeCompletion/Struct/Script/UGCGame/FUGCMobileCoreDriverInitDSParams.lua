@@ -1,0 +1,4 @@
+---@class FUGCMobileCoreDriverInitDSParams
+---@field BaseInfo FUGCMobileProgramBaseInfo
+---@field SavedUGCData FString
+---@field UGCDataAssetOverride UUGCMobilePersistentDataAsset

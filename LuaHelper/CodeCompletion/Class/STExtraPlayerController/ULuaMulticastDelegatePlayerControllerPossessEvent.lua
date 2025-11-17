@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePlayerControllerPossessEvent
+---@field Add:fun(Callback:fun(PossessedPawn:APawn),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PossessedPawn:APawn),DelegateWrapper:UObject)

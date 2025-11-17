@@ -1,0 +1,5 @@
+---@class FGLauncherChannelInfo
+---@field ProductName FString
+---@field SdkSecret FString
+---@field Channel FString
+---@field MidasOfferId FString

@@ -1,0 +1,17 @@
+---@class FHitPerformData
+---@field IconList ULuaArrayHelper
+---@field DefaultSpread float
+---@field SpreadMax float
+---@field AddSpreadScale float
+---@field SpreadDecreaseSpeed float
+---@field DefaultOffset float
+---@field DefaultAlpha float
+---@field AlphaDecreaseSpeed float
+---@field IsHeadShot uint8
+---@field HitBodyDrawColor FLinearColor
+---@field HitHeadDrawColor FLinearColor
+---@field HitToDeathDrawColor FLinearColor
+---@field HeadShotSound UAkAudioEvent
+---@field BodyShotSound UAkAudioEvent
+---@field DeadlyShotSound UAkAudioEvent
+---@field CurCrosshairSpread float

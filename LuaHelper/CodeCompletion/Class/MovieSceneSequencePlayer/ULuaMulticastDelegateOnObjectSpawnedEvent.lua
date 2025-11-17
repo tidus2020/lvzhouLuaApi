@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnObjectSpawnedEvent
+---@field Add:fun(Callback:fun(InObject:UObject,InBindingID:FGuid,InSequenceID:FMovieSceneSequenceID),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InObject:UObject,InBindingID:FGuid,InSequenceID:FMovieSceneSequenceID),DelegateWrapper:UObject)

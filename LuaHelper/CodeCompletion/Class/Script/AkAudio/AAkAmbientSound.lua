@@ -1,0 +1,7 @@
+---@class AAkAmbientSound:AActor
+---@field StopAmbientSound:fun()
+---@field StartAmbientSound:fun()
+---@field AkAudioEvent_DEPRECATED UAkAudioEvent
+---@field AkComponent UAkComponent
+---@field StopWhenOwnerIsDestroyed bool
+---@field AutoPost bool

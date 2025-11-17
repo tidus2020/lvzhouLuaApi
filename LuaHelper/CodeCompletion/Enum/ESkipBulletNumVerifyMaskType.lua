@@ -1,0 +1,3 @@
+---@class ESkipBulletNumVerifyMaskType
+---@field ESkipBulletNumVerifyMaskType_Addon int32
+---@field ESkipBulletNumVerifyMaskType_VMax int32

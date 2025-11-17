@@ -1,0 +1,1 @@
+---@class UAT_ExampleNode_Vehicle:UAT_ExampleNodeBase

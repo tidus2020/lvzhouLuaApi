@@ -1,0 +1,2 @@
+---@class FSwimParams
+---@field SwimSpeedMax float

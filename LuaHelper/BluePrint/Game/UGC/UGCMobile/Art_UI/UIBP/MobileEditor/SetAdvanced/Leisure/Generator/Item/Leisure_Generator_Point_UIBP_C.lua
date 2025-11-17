@@ -1,0 +1,13 @@
+---@class Leisure_Generator_Point_UIBP_C:UUGCMobilePropertyWidget
+---@field GetLuaModule:fun():FString
+---@field CanvasPanel_Delete UCanvasPanel
+---@field CanvasPanel_Select UCanvasPanel
+---@field Generator_AddSubtract_Item2_UIBP Generator_AddSubtract_Item2_UIBP_C
+---@field Image_ShapIcon UImage
+---@field NewButton_Delete UNewButton
+---@field NewButton_Jump UNewButton
+---@field NewButton_ShapIcon UNewButton
+---@field SetAdvanced_InputUpperLimit_Item2_UIBP SetAdvanced_InputUpperLimit_Item2_UIBP_C
+---@field Spacer_Rule USpacer
+---@field TextBlock_GeneratorPoint UTextBlock
+---@field WidgetSwitcher_Rule UWidgetSwitcher

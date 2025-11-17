@@ -1,0 +1,2 @@
+---@class UPartTypeSocket:USkeletalMeshSocket
+---@field PartType uint8

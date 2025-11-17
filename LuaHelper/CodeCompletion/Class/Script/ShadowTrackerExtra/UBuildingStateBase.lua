@@ -1,0 +1,2 @@
+---@class UBuildingStateBase:UActorStateBase
+---@field OwnerBuild ASTBuildingActorAIBase

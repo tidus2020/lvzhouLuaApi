@@ -1,0 +1,7 @@
+---@class EFeatureSetType
+---@field None int32
+---@field DedicateServer int32
+---@field Autonomous int32
+---@field Simulate_Team int32
+---@field Simulate_NonTeam int32
+---@field Max int32

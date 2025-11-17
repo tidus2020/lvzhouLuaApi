@@ -1,0 +1,10 @@
+---@class FAvatarRandomIdleWeightAnimConfig
+---@field Weight float
+---@field NormalizedWeight float
+---@field Slot2IdleMap ULuaMapHelper
+---@field bUseSameWingIdle bool
+---@field NormalWingIdle UAnimationAsset
+---@field SlotWingIdleAnimConfig ULuaMapHelper
+---@field StrongRefForIdleSeqMap ULuaMapHelper
+---@field NormalWingIdleRef UAnimSequence
+---@field WingIdleRefMap ULuaMapHelper

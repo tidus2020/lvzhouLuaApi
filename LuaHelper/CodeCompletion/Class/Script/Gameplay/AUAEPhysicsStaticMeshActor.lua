@@ -1,0 +1,10 @@
+---@class AUAEPhysicsStaticMeshActor:AUAEPhysicsBaseActor
+---@field ActiveUpperPhysics:fun()
+---@field GetPhysActive:fun():bool
+---@field SetPhysActive:fun(bActive:bool)
+---@field AddForceAtLocation:fun(Force:FVector,Location:FVector,BoneName:FName)
+---@field AddForce:fun(Force:FVector,BoneName:FName,bAccelChange:bool)
+---@field AddImpulseAtLocation:fun(Impulse:FVector,Location:FVector,BoneName:FName)
+---@field AddImpulse:fun(Impulse:FVector,BoneName:FName,bVelChange:bool)
+---@field StaticMeshComponent UStaticMeshComponent
+---@field CustomStaticMeshComponent UCustomStaticMeshComponent

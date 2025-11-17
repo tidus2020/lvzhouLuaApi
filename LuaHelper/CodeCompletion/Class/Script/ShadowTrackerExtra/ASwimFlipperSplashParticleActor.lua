@@ -1,0 +1,6 @@
+---@class ASwimFlipperSplashParticleActor:AActor
+---@field UpdateSplashParticleVisibility:fun()
+---@field IsNeedShowSplashParticle:fun():bool
+---@field ShowSplashParticleMaxDepth float
+---@field bMustNoneZSpeed bool
+---@field SplashParticleSystem UParticleSystem

@@ -1,0 +1,15 @@
+---@class UBTTask_SeekFlyPoint:UBTTaskNode
+---@field BBKeyTargetEnemy FBlackboardKeySelector
+---@field BBKeyFoundFlyPoint FBlackboardKeySelector
+---@field ChooseFlyPointCenterLocType ESeekFlyPointCenterLocType
+---@field ChooseFlyPointHorizontalRadiusRange FVector2D
+---@field ChooseFlyPointHeightRange FVector2D
+---@field HorizontalAngleType ESeekFlyPointHorizontalAngleType
+---@field ChooseFlyPointAngleRange FVector2D
+---@field AcceptableMinMoveDistance float
+---@field AcceptableMinVerticalAngle float
+---@field MaxSearchTimes int32
+---@field bDoNavmeshProjectTest bool
+---@field FilterClass UClass
+---@field bFirstInChooseAsBornLocation bool
+---@field FlyToLastPointWhenFailed bool

@@ -1,0 +1,2 @@
+---@class UK2Node_BaseMCDelegate:UK2Node
+---@field DelegateReference FMemberReference

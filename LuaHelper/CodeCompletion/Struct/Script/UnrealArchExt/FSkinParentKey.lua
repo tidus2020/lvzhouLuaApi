@@ -1,0 +1,4 @@
+---@class FSkinParentKey
+---@field ParantName FString
+---@field ChildSkinMatchingKey int32
+---@field ParantBPPath FString

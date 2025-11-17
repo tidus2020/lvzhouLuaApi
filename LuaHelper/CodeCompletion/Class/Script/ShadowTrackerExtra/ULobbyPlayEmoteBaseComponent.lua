@@ -1,0 +1,10 @@
+---@class ULobbyPlayEmoteBaseComponent:UActorComponent
+---@field CheckIsInLobby:fun():bool
+---@field GetEmoteHandle:fun(ItemID:int32):UBackpackLobbyEmoteBaseHandle
+---@field PreTransform FTransform
+---@field OwnerPSC UParticleSystemComponent
+---@field CurDeviceLevel int32
+---@field CurDeviceGrade int32
+---@field CurEmoteID int32
+---@field CurEmotePathList ULuaArrayHelper
+---@field CurEmoteAnimList ULuaArrayHelper

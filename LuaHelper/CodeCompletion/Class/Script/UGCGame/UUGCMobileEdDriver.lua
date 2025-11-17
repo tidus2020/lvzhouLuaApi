@@ -1,0 +1,26 @@
+---@class UUGCMobileEdDriver:UUGCMobileCoreDriver
+---@field GetEditorDataMgr:fun():AActor
+---@field SetEditorDataMgr:fun(InEditorDataMgr:AActor)
+---@field HandleShutdownWarning:fun()
+---@field BroadcastShutdownWarning:fun()
+---@field PreparePreviewExt:fun()
+---@field OnPlayerControllerPossess:fun(PossessedPawn:APawn)
+---@field NeedUserChallenge:fun():bool
+---@field RequestUserChallenge:fun()
+---@field StopPreview:fun()
+---@field NotifyRequestEndPreviewResult:fun(Result:EUGCMobileRequestEndPreviewResult)
+---@field RequestEndPreview:fun(Params:FUGCMobileEndPreviewParams)
+---@field StartPreview:fun()
+---@field NotifyRequestPreviewResult:fun(Result:EUGCMobileRequestPreviewResult)
+---@field GiveUpPreview:fun()
+---@field PreparePreview:fun()
+---@field RequestPreview:fun(Params:FUGCMobilePreviewParams)
+---@field EditorOperator ASTExtraPlayerController
+---@field NetBridge UUGCMobileNetBridgeComponent
+---@field EditorStatus EUGCMobileEditorStatus
+---@field CachedPreviewParams FUGCMobilePreviewParams
+---@field CachedEndPreviewParams FUGCMobileEndPreviewParams
+---@field UGCMConfigOverrider UUGCMConfigOverrider
+---@field bShouldCloseDS bool
+---@field CloseDSTimer float
+---@field EditorDataMgr AActor

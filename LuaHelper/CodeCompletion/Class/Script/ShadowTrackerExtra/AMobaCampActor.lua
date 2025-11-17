@@ -1,0 +1,11 @@
+---@class AMobaCampActor:ACampActor
+---@field OnRep_EnemyMonsters:fun()
+---@field OnRep_EnemyMinions:fun()
+---@field OnRep_EnemyHeroes:fun()
+---@field EnemyHeroes ULuaArrayHelper
+---@field EnemyHeroesRepDelegate ULuaMulticastDelegateEnemyHeroesRepDelegate
+---@field EnemyMinions ULuaArrayHelper
+---@field EnemyMinionsRepDelegate ULuaMulticastDelegateEnemyMinionsRepDelegate
+---@field EnemyMonsters ULuaArrayHelper
+---@field EnemyMonstersRepDelegate ULuaMulticastDelegateEnemyMonstersRepDelegate
+---@field MobaVFComp UMobaVisualFieldComponent

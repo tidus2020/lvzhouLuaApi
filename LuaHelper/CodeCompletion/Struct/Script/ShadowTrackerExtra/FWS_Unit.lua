@@ -1,0 +1,4 @@
+---@class FWS_Unit
+---@field Type EWS_UnitType
+---@field KeyFrame FWS_KeyFrame
+---@field Link FWS_Link

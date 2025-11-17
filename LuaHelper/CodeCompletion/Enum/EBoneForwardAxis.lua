@@ -1,0 +1,7 @@
+---@class EBoneForwardAxis
+---@field X_Positive int32
+---@field X_Negative int32
+---@field Y_Positive int32
+---@field Y_Negative int32
+---@field Z_Positive int32
+---@field Z_Negative int32

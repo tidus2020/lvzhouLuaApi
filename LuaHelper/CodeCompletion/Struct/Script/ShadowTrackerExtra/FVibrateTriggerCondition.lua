@@ -1,0 +1,5 @@
+---@class FVibrateTriggerCondition
+---@field bOnlyMatchMainItemType bool
+---@field TriggerMainItem FVibrateTriggerMainItem
+---@field TriggerSubItemList ULuaArrayHelper
+---@field TriggerEventType EVibrateTriggerEventType

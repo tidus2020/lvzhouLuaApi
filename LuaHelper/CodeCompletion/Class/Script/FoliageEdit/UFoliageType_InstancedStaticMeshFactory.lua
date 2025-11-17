@@ -1,0 +1,1 @@
+---@class UFoliageType_InstancedStaticMeshFactory:UFactory

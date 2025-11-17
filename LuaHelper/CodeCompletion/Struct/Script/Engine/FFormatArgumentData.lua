@@ -1,0 +1,7 @@
+---@class FFormatArgumentData
+---@field ArgumentName FString
+---@field ArgumentValueType EFormatArgumentType
+---@field ArgumentValue FText
+---@field ArgumentValueInt int32
+---@field ArgumentValueFloat float
+---@field ArgumentValueGender ETextGender

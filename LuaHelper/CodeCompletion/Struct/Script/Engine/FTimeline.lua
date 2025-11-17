@@ -1,0 +1,17 @@
+---@class FTimeline
+---@field LengthMode ETimelineLengthMode
+---@field Length float
+---@field bLooping uint8
+---@field bReversePlayback uint8
+---@field bPlaying uint8
+---@field PlayRate float
+---@field Position float
+---@field Events ULuaArrayHelper
+---@field InterpVectors ULuaArrayHelper
+---@field InterpFloats ULuaArrayHelper
+---@field InterpLinearColors ULuaArrayHelper
+---@field TimelinePostUpdateFunc ULuaDelegateTimelinePostUpdateFunc
+---@field TimelineFinishedFunc ULuaDelegateTimelineFinishedFunc
+---@field PropertySetObject UObject
+---@field DirectionPropertyName FName
+---@field DirectionProperty UProperty

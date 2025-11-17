@@ -1,0 +1,4 @@
+---@class FUGCBattleItemAttachData
+---@field AttachParentInstanceID FItemDefineID
+---@field AttachSlotIndex int32
+---@field AttachChildren ULuaArrayHelper

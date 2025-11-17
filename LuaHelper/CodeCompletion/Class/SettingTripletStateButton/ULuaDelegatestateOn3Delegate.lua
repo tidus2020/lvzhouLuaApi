@@ -1,0 +1,3 @@
+---@class ULuaDelegatestateOn3Delegate
+---@field Add:fun(Callback:fun(ReturnValue:UWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:UWidget),DelegateWrapper:UObject)

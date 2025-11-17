@@ -1,0 +1,7 @@
+---@class FMovieSceneSubtitleTagsKeyValue
+---@field Key ESubtitleKeyType
+---@field Animation ESubtitleKeyAnimationType
+---@field Anchor ESubtitleKeyAnchorType
+---@field RichText ESubtitleRichTextType
+---@field CustomUI FSoftObjectPath
+---@field Background UTexture2D

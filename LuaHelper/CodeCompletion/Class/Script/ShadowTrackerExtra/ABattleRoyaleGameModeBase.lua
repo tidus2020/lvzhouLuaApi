@@ -1,0 +1,238 @@
+---@class ABattleRoyaleGameModeBase:ASTExtraGameMode
+---@field CreateCheatCommandComponentForRoom:fun()
+---@field CacheWrapperClassByID:fun(ID:int32,WrapperClass:UClass)
+---@field FindWrapperClassByID:fun(ID:int32):UClass
+---@field CollectWeatherLevelData:fun()
+---@field CollectLevelDataInDS:fun(BisForceRefresh:bool)
+---@field CollectAllDSLevelsToFile:fun(bforceRefresh:bool)
+---@field CollectDynamicLevelName:fun()
+---@field CollectNormaLevelName:fun()
+---@field CollectTriggerLevelNameByTriggerObject:fun()
+---@field EnterOrLeaveCustomGamePhase:fun(NewGamePhase:FString,bEnter:bool)
+---@field CalcDynamicRank:fun(VictimCharacter:AUAECharacter,DamageEvent:FDamageEvent,bIsWinner:bool)
+---@field InitReadyStateEnterStateTime:fun()
+---@field SetReadyStateTime:fun(Time:int32)
+---@field LuaReceiveDamage:fun(Damage:float,DamageType:int32,DamageEvent:FDamageEvent,EventInstigator:AController,VictimController:AController,DamageCauser:AActor)
+---@field ModifyDamage_BP:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,VictimController:AController,DamageCauser:AActor):float
+---@field GetReadyStateTime:fun():int32
+---@field GenerateItemsExec:fun(BackpackComponent:UBackpackComponent,GenerateItemConfig:URespawnItemConfig)
+---@field GenerateItems:fun(BackpackComponent:UBackpackComponent,GenerateItemConfig:URespawnItemConfig)
+---@field FilterGenerateAIItems:fun(AIController:AFakePlayerAIController,GenerateItemConfig:URespawnItemConfig):URespawnItemConfig
+---@field FilterGeneratePlayerItems:fun(PlayerController:ASTExtraPlayerController,GenerateItemConfig:URespawnItemConfig):URespawnItemConfig
+---@field GenerateAIItems:fun(AIController:AFakePlayerAIController,GenerateItemConfig:URespawnItemConfig)
+---@field GeneratePlayerItems:fun(PlayerController:ASTExtraPlayerController,GenerateItemConfig:URespawnItemConfig)
+---@field GenerateItemsForAllPlayers:fun(CurPlaneData:FPlaneData)
+---@field InitlializeDefaultGeneratePlayerItemConfig:fun()
+---@field GetTeamSightSenseComponent:fun():UTeamSightSenseComponent
+---@field GetMLAITrainingStateComponent:fun(bCreateIfNull:bool):UMLAITrainingStateComponent
+---@field GetAIGridLocationManagerComponent:fun():UAIGridLocationManagerComponent
+---@field GetAIWorldSoundManagerComponent:fun():UAIWorldSoundManagerComponent
+---@field GetCircleMgrComponent:fun():UCircleMgrComponent
+---@field GetAIWorldVolume:fun():AAIWorldVolume
+---@field NotifyNewAIPlayerEnter:fun(PlayerKey:uint32)
+---@field GetGameModeType:fun():EGameModeType
+---@field AllowReconnectionWhenDead:fun():bool
+---@field CheckRevivalSaveItemLimit:fun(InTargetItem:UItemHandleBase,InTargetBackpack:UBackpackComponent,OutLimitedItemCount:int32):bool,int32
+---@field CheckDropItemLimit:fun(OutItemDataList:ULuaArrayHelper):ULuaArrayHelper
+---@field InitWorldActiveRange:fun()
+---@field SetPlayerNumPerTeam:fun(NewValue:int32)
+---@field ToggleInfiniteBullets:fun(Value:bool)
+---@field GetGlobalOverrideClass:fun(InComponentClass:UClass):UClass
+---@field GetShouldSendTeamBattleResultBatch:fun():bool
+---@field IsAutoUseTeamAssembleDisplayData:fun():bool
+---@field IsEnableTeamAssembleDisplay:fun():bool
+---@field GetSeasonPlane:fun():FString
+---@field CalculateGameTerminatorInfo:fun()
+---@field RespawnPlayer:fun(PlayerKey:uint32,bAI:bool)
+---@field SetFightingStateTime:fun(StateTime:float)
+---@field GetCurGameModeState:fun():FName
+---@field HandleGameEnd:fun()
+---@field CheckGameEnd:fun():bool
+---@field HandlePlayerKilledWithRevive:fun(Killer:AController,VictimPlayer:AController,VictimPawn:APawn,KillerKey:uint32)
+---@field HandlePlayerKilled:fun(Killer:AController,VictimPlayer:AController,VictimPawn:APawn,DamageType:UDamageType)
+---@field GetPlayerBattleResultReason:fun(PlayerKey:uint32):FString
+---@field CheckOutBound:fun(DeltaTime:float)
+---@field CheckAliveCharacters:fun(DeltaTime:float)
+---@field TickGameModeState:fun(DeltaTime:float)
+---@field GetCurPlaneRouteData:fun():FGameModeParam
+---@field SetStateLeftTime:fun(LeftTime:int32)
+---@field CheckNoHumanExist:fun():bool
+---@field OnStartCurFlight:fun()
+---@field SetOneFlight:fun(InTotalPlayers:ULuaArrayHelper,InTotalAIs:ULuaArrayHelper)
+---@field CheckAnyBodyOutBound:fun()
+---@field IsGuidNewMode:fun():bool
+---@field IsSingleMode:fun():bool
+---@field OnAirDropBoxEmpty:fun(boxId:int32)
+---@field OnAirDropBoxLanded:fun(boxId:int32,pos:FVector)
+---@field GetAIControllerClass:fun(bSuperTeamAI:bool,AIType:int32):UClass
+---@field SetGameModeStateTime:fun(State:FString,Time:int32)
+---@field GetCurrentState:fun():UGameModeState
+---@field OnGameEnterFinish:fun()
+---@field OnGameEnterFight:fun()
+---@field GotoFinishedState:fun()
+---@field GotoFightingState:fun()
+---@field GotoReadyState:fun()
+---@field GotoActiveState:fun()
+---@field ChangeStateGM:fun(TargetGameModeState:FName)
+---@field InitialGameModeState:fun()
+---@field ConfigOverWriteValue:fun()
+---@field InitGlobalConfig:fun()
+---@field IsFeatureSupportedCDO:fun(SubSystemType:ESubSystemType):bool
+---@field FireGameTimerEvents:fun()
+---@field GameTimerEvents ULuaArrayHelper
+---@field GameModeType EGameModeType
+---@field PickupBoxConfigDataAsset UItemsBoxConfigDataAsset
+---@field AIControllerClass UClass
+---@field NewAIControllerClass UClass
+---@field SuperTeamAIControllerClass UClass
+---@field AIFriendlyCampConfig ULuaArrayHelper
+---@field LevelDirectorClass UClass
+---@field LevelDirector AUAELevelDirector
+---@field MaxNoConsiderActorNum int32
+---@field MaxDestoryActorNumPerFrame int32
+---@field PlayerNumPerTeam int32
+---@field EscapeHelicopterClassTag FString
+---@field GameModeDisplayName FString
+---@field bCreationMode bool
+---@field bSimulateClientEnableOBBulletTrackEffect bool
+---@field bAutonomousClientEnableOBBulletTrackEffect bool
+---@field OverrideWeaponBulletTrackEffectConfigHandleTemplate UClass
+---@field bInitWeaponDelayDataRep bool
+---@field CircleSpeedMultiplicator float
+---@field bForbidAutoAimAt bool
+---@field bForbidAutoOpendoor bool
+---@field bForbitAudioVisual bool
+---@field bForbitAutoPick bool
+---@field bForbidAirAttack bool
+---@field bForbitHurtEffect bool
+---@field bForbitInvalidTeammateHurt bool
+---@field bGunSamePriority bool
+---@field bForbitFallingDamage bool
+---@field bUseFootPrint bool
+---@field bForbitCharacterAttrModify bool
+---@field bLimitedCloth bool
+---@field BattleVoice bool
+---@field bEnableCarringFunction bool
+---@field bEnableCarringDeadBoxFunction bool
+---@field bRemoveVehicleBecauseDestory bool
+---@field bSupportOBTransform bool
+---@field bEnableFatalDamageRPCOp bool
+---@field bEnableAIShootMultiPellets bool
+---@field GameModeConfigPath FString
+---@field bIsAutoReloadWeaponGameMode bool
+---@field bIsPickUpFillBulletGameMode bool
+---@field iCheatIndexBeforeInit int32
+---@field bCanEditPlaneRouteData bool
+---@field CurPlaneRouteData FGameModeParam
+---@field bEnableMultiPlane bool
+---@field MultiPlaneRouteData ULuaArrayHelper
+---@field BornLocation FVector
+---@field BornRadius float
+---@field LastCircleCountToDestroyActorOnServer uint8
+---@field LastCircleCountToDestroyActorOnServerConfig uint8
+---@field MaxDynamicLoadingWorldPlayer int32
+---@field MaxDynamicLoadingWorldPlayerConfig int32
+---@field bOpenWarModeSwitch bool
+---@field MaxAIAllowJumpRadius float
+---@field HorizontalFlyDistanceAfterOpenParachute float
+---@field EditorGuidMode bool
+---@field GameModeDataAsset UGameModeDataAsset
+---@field bHasMobs bool
+---@field bDetailVehicleTlog bool
+---@field bVehicleDataPerCircleTlog bool
+---@field bVehicleExplosionMustDieInVehicle bool
+---@field VehicleExplosionBaseDamageRate float
+---@field bImmediatelySpawnAI bool
+---@field bRespawnAIPosWithTeam bool
+---@field NearDeathRestoredOriginHealth float
+---@field NearDeathDecreateBreathRate float
+---@field RescueOtherRestoreDuration float
+---@field RescueSelfCircleLimit int32
+---@field GameModeAIDataAsset UGamemodeAIDataAsset
+---@field GameModeAIDataAssetSoftPtr UGamemodeAIDataAsset
+---@field ChosenPlayerStartBuildingGroup AActor
+---@field SignalHPRecoverCDMax float
+---@field SignalHPRecoverSpeed float
+---@field ResetSignalHP_FatalDamage float
+---@field ResetSignalHP_Rescued float
+---@field SignalHPApplyExtraDamageConfigMap ULuaMapHelper
+---@field IsShowDeadBox bool
+---@field bUseParachuteAnimCache bool
+---@field bDropDeadBoxWrappersToGround bool
+---@field DropDeadBoxWrappersToGroundBlackList ULuaArrayHelper
+---@field DropDeadBoxWrappersToGroundBlackList_ItemType ULuaArrayHelper
+---@field DropDeadBoxWrappersToGroundWhiteList_ItemType ULuaArrayHelper
+---@field DropDeadBoxWrappersBlackList ULuaArrayHelper
+---@field DropDeadBoxWrappersBlackList_ItemType ULuaArrayHelper
+---@field DropDeadBoxWrappersWhiteList_ItemType ULuaArrayHelper
+---@field DropDeadBoxWrappersToGroundGridStep float
+---@field bEnableWeaponAttachmentBindDropToWeaponWrapper bool
+---@field bForceAutoUseWeaponAttachmentIgnoreGenericGameSetting bool
+---@field bEnableCacheWrapperClass bool
+---@field bEnableAliveNumChangeByRevive bool
+---@field DeadDropItemLimitInfoCollection FDeadDropItemLimitInfoCollection
+---@field RevivalSaveItemLimitInfoCollection FRevivalSaveItemLimitInfoCollection
+---@field DropListWithTag ULuaArrayHelper
+---@field ReserveListWithTag ULuaArrayHelper
+---@field MaxNotidyBanPlayerLoginTimes int32
+---@field MaxWatcherRadioTimes int32
+---@field OutBoundDamage float
+---@field CurrentState UGameModeState
+---@field AllGameModeStates ULuaArrayHelper
+---@field GameModeStateActive UGameModeState
+---@field GameModeStateReady UGameModeState
+---@field GameModeStateFighting UGameModeState
+---@field GameModeStateFinished UGameModeState
+---@field MyMapName FString
+---@field bInitGlobalConfig bool
+---@field IsCanBuild bool
+---@field IsCanBecomeZombie bool
+---@field IsShowDeadBoxGreenLight bool
+---@field IsShowDeadBoxGreenSmoke bool
+---@field IsWeaponFPPOffsetInTDMode bool
+---@field FirstCheckedNoPlayer bool
+---@field CacheWrapperClassMap ULuaMapHelper
+---@field MatchGoal int32
+---@field ChickenDinnerNum int32
+---@field CurPolicyDecisionRelevantUpdateInterval float
+---@field AIGroupManagerComp UAIGroupManagerComponent
+---@field AnimalTeleportComp UAnimalTeleportComponent
+---@field FortressComp UFortressComponent
+---@field AIWorldVolume AAIWorldVolume
+---@field IsSkipNearDeath bool
+---@field RegisterWorldLevelProbe UWorldLevelProbeComponent
+---@field AIActingComp UAIActingComponent
+---@field CircleMgrComponent UCircleMgrComponent
+---@field RegisterMonsterProbe UMonsterProbeComponent
+---@field AIWorldSoundManagerComp UAIWorldSoundManagerComponent
+---@field AIGridLocMgrComp UAIGridLocationManagerComponent
+---@field MLAITrainingStateComp UMLAITrainingStateComponent
+---@field AIFindEnemyBySenseComp UAIFindEnemyBySenseComponent
+---@field TeamSightSenseComponent UTeamSightSenseComponent
+---@field PlayerRespawnComponent UPlayerRespawnComponent
+---@field DefaultGeneratePlayerItemConfig URespawnItemConfig
+---@field bShouldGenerateItemWhenStart bool
+---@field RespawnItemConfigList ULuaArrayHelper
+---@field bSetAllWeaponBulletToMaxOnBorn bool
+---@field GameModeParms FGameModeParms
+---@field GMGeneralConfigData FGMGeneralConfigData
+---@field OnKillEventDetailedData ULuaMulticastDelegateOnKillEventDetailedData
+---@field OnSpawnTombBox ULuaMulticastDelegateOnSpawnTombBox
+---@field ClientSettingBaseOnGameMode FClientSettingBaseOnGameMode
+---@field SeasonPlanes ULuaArrayHelper
+---@field bTakeDamageWhenOutBound bool
+---@field KillerPlayerKey uint32
+---@field VictimPlayerKey uint32
+---@field LastBattleResultPlayer uint32
+---@field LastPlayerGamePlayingTime int32
+---@field bIsGameEnded bool
+---@field bIsEnableTeamAssembleDisplay bool
+---@field ActivateCharmSystem bool
+---@field WeaponSystemConfigDataIns UGameModeWeaponConfigBase
+---@field GoToFightingStateDelegate ULuaMulticastDelegateGoToFightingStateDelegate
+---@field OnGameEventChangeDelegate ULuaMulticastDelegateOnGameEventChangeDelegate
+---@field PlayerSealClassPath FString
+---@field EagleWatchPlayerSeal AActor
+---@field bForceDisableSpecialEffectEmoteFollowPlay bool
+---@field BisSavedLevelToFileInServer bool
+---@field CollectActiveLevel ULuaArrayHelper

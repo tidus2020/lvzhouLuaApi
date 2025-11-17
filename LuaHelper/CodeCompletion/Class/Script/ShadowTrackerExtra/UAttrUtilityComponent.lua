@@ -1,0 +1,12 @@
+---@class UAttrUtilityComponent:UActorComponent
+---@field FormatAttrValue:fun(Value:float,AttrName:FString):FString
+---@field ParseAttrRichTextData:fun(Context:FAttrRichTextRequestContext):bool
+---@field RequestAttrRichTextData:fun(TargetCharacter:ACharacter,RequestRawData:FString,Delegate:ULuaDelegateDelegate)
+---@field NotifyClientRequestData:fun(AttrValueList:ULuaArrayHelper,RequestID:int64)
+---@field RequestCharacterAttrValue:fun(TargetCharacter:ACharacter,AttrMsgList:ULuaArrayHelper,RequestID:int64)
+---@field RequestAttrValueAsyncBySimpleConfig:fun(TargetCharacter:ACharacter,AttrMsgSimpleList:ULuaArrayHelper,Delegate:ULuaDelegateDelegate)
+---@field RequestAttrValueAsync:fun(TargetCharacter:ACharacter,AttrMsgList:ULuaArrayHelper,Delegate:ULuaDelegateDelegate)
+---@field GetOwnerCharacter:fun():ACharacter
+---@field GetOwnerController:fun():AController
+---@field AttrRequestDelegates ULuaMapHelper
+---@field AttrRichTextRequestDelegates ULuaMapHelper

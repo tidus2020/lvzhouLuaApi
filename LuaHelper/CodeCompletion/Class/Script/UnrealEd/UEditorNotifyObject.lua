@@ -1,0 +1,2 @@
+---@class UEditorNotifyObject:UEditorAnimBaseObj
+---@field Event FAnimNotifyEvent

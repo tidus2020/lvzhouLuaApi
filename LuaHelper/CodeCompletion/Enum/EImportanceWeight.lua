@@ -1,0 +1,6 @@
+---@class EImportanceWeight
+---@field Luminance int32
+---@field Red int32
+---@field Green int32
+---@field Blue int32
+---@field Alpha int32

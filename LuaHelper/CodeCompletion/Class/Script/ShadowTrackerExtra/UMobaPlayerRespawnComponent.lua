@@ -1,0 +1,2 @@
+---@class UMobaPlayerRespawnComponent:UPlayerRespawnComponent
+---@field RespawnPlayer_Internal:fun(PlayerKey:uint32)

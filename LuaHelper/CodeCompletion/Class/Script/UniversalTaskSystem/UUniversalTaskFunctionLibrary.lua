@@ -1,0 +1,23 @@
+---@class UUniversalTaskFunctionLibrary:UBlueprintFunctionLibrary
+---@field SetParameterAsRotator fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:FRotator)
+---@field SetParameterAsVector fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:FVector)
+---@field SetParameterAsName fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:FName)
+---@field SetParameterAsString fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:FString)
+---@field SetParameterAsBool fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:bool)
+---@field SetParameterAsFloat fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:float)
+---@field SetParameterAsInt fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:int32)
+---@field SetParameterAsEnum fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:uint8)
+---@field SetParameterAsClass fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:UClass)
+---@field SetParameterAsObject fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector,Value:UObject)
+---@field GetParameterAsRotator fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):FRotator
+---@field GetParameterAsVector fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):FVector
+---@field GetParameterAsName fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):FName
+---@field GetParameterAsString fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):FString
+---@field GetParameterAsBool fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):bool
+---@field GetParameterAsFloat fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):float
+---@field GetParameterAsInt fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):int32
+---@field GetParameterAsEnum fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):uint8
+---@field GetParameterAsClass fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):UClass
+---@field GetParameterAsActor fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):AActor
+---@field GetParameterAsObject fun(NodeOwner:UUniversalTaskNode,Key:FTaskBlackboardKeySelector):UObject
+---@field GetOwner fun(NodeOwner:UUniversalTaskNode):UUniversalTask

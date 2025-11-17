@@ -1,0 +1,9 @@
+---@class FSymBoneCustomData
+---@field LBoneName FName
+---@field RBoneName FName
+---@field LPositionValue FVector
+---@field RPositionValue FVector
+---@field LRotationValue FVector
+---@field RRotationValue FVector
+---@field LScaleValue FVector
+---@field RScaleValue FVector

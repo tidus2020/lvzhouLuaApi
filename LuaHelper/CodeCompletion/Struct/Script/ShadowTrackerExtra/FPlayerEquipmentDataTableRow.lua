@@ -1,0 +1,5 @@
+---@class FPlayerEquipmentDataTableRow
+---@field PlayerEquipmentID int32
+---@field Type EPlayerEquipmentSlotType
+---@field DamageMultiplyAdditionalRate float
+---@field bIsAvata bool

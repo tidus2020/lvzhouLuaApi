@@ -1,0 +1,3 @@
+---@class UUAESkillAction_ActiveSkill:UUAESkillAction
+---@field bIsCastSkill bool
+---@field bIsSetSkillActive bool

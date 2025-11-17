@@ -1,0 +1,2 @@
+---@class UUAECheckPickUpWrapperOverrideMaterialCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

@@ -1,0 +1,37 @@
+---@class ASTExtraMotorgliderVehicle:ASTExtraWheeledVehicle
+---@field OnUpdateEffects:fun()
+---@field GetForwardSpeed:fun():float
+---@field ClientExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field MoveMotorgliderUp:fun(rate:float)
+---@field MoveMotorgliderRight:fun(rate:float)
+---@field MoveMotorgliderForward:fun(rate:float)
+---@field IsFastRotorActive:fun():bool
+---@field OnRep_VehicleEngineOn:fun()
+---@field CanLeaveVehilce:fun():bool
+---@field SetRollInput:fun(input:float)
+---@field SetThrottleInput:fun(input:float)
+---@field SetPitchInput:fun(input:float)
+---@field FlyComponent UMotorgliderFlyComponent
+---@field PersistenceTimeDriver float
+---@field PersistenceTimeNoDriver float
+---@field EnginOnMinHP float
+---@field SetEngineAlreadyOnWhenSpeedIsLarge bool
+---@field bVehicleEngineOn bool
+---@field HitImpluseStopEngineThreshold float
+---@field bNotAllowLeaveVehicleWhenFlyHigh bool
+---@field MaxLeaveVehicleHeight float
+---@field CanNotLeveVehicleTips int32
+---@field GetInputDirReturnCustomInput bool
+---@field FastRotorEffectName FName
+---@field ViewYawLimit FVector2D
+---@field LastRotorDamageCheckTime float
+---@field RotorDamageConfig FRotorDamageConfig
+---@field VehicleRotorDamageTypeClass UClass
+---@field WindSfxLoop FSTExtraVehicleSfxLoop
+---@field PropellerSfxLoop FSTExtraVehicleSfxLoop
+---@field Play_Vehicles_Wind UAkAudioEvent
+---@field Play_Vehicles_Propeller UAkAudioEvent
+---@field MoveMotorgliderRightRate float
+---@field MoveMotorgliderForwardRate float
+---@field bEnableVehicleBaseInput bool
+---@field PropellerBladesBoneName FName

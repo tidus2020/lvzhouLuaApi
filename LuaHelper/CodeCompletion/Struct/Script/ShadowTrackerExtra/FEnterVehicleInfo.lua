@@ -1,0 +1,6 @@
+---@class FEnterVehicleInfo
+---@field fFirstEnterVehicletime float
+---@field fFirstLeaveVehicletime float
+---@field FirstVehicleType ESTExtraVehicleType
+---@field nEnterVehicleTimes int32
+---@field bTlogReportSecondLeaveVehicle bool

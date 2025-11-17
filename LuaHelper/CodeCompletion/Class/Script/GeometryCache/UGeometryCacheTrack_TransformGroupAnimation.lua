@@ -1,0 +1,2 @@
+---@class UGeometryCacheTrack_TransformGroupAnimation:UGeometryCacheTrack
+---@field SetMesh:fun(NewMeshData:FGeometryCacheMeshData)

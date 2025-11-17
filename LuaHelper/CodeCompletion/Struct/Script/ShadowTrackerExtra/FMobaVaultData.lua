@@ -1,0 +1,12 @@
+---@class FMobaVaultData
+---@field ForwardBlockDist float
+---@field BlockHeight float
+---@field bNeedClimbStage bool
+---@field ClimbToHeightFromTop float
+---@field ClimbStageMontageName FString
+---@field ClimbStageUpwardCurve UCurveFloat
+---@field VaultStageMontageName FString
+---@field VaultStageUpwardCurve UCurveFloat
+---@field VaultStageFowardCurve UCurveFloat
+---@field bForceStartSync bool
+---@field VaultTime float

@@ -1,0 +1,8 @@
+---@class UGISButtonManager:UObject
+---@field GetAllGISButtonInstances fun(WorldContextObject:UObject):ULuaArrayHelper
+---@field DisposeButtonByTypeAndInstanceID fun(WorldContextObject:UObject,InInstanceID:int32,InTypeID:int32,bSendClickEvent:bool,bIsTypeID:bool)
+---@field DisposeButtonByID fun(WorldContextObject:UObject,InButtonInstanceID:int32,GISInstanceID:int32,bSendClickEvent:bool)
+---@field GetButtonByIDAndMount fun(WorldContextObject:UObject,InParam:FGISButtonCreationParam,OutButtonID:int32):UGISButton,int32
+---@field GetButtonByID fun(WorldContextObject:UObject,InInstanceID:int32,InTypeID:int32,bUseSameButton:bool,InController:APlayerController,ButtonTemplate:UClass):UGISButton
+---@field GetInstance fun(WorldContextObject:UObject):UGISButtonManager
+---@field PendingButtonToAdd ULuaMapHelper

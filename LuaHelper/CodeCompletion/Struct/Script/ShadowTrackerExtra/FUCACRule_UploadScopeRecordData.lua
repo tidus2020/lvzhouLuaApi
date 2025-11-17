@@ -1,0 +1,6 @@
+---@class FUCACRule_UploadScopeRecordData
+---@field ScopeTimeTotalTime float
+---@field ScopeTimeAimTotalTime float
+---@field ScopeMoveCounter int32
+---@field ScopeMoveToCharacterCounter int32
+---@field bScopeAimedCharacter bool

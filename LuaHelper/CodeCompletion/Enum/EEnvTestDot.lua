@@ -1,0 +1,3 @@
+---@class EEnvTestDot
+---@field Dot3D int32
+---@field Dot2D int32

@@ -1,0 +1,3 @@
+---@class ENetRelevantZCompareMode
+---@field NRZCM_Greater int32
+---@field NRZCM_LessThan int32

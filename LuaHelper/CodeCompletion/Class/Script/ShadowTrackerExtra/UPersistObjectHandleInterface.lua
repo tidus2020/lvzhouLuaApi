@@ -1,0 +1,4 @@
+---@class UPersistObjectHandleInterface:UInterface
+---@field OnStopUse:fun(PC:ASTExtraPlayerController)
+---@field OnStartUse:fun(PC:ASTExtraPlayerController)
+---@field SetPersistHandle:fun(Handle:UBackpackPersistObjectHandle)

@@ -1,0 +1,3 @@
+---@class FRuntimeMeshCollisionSection
+---@field VertexBuffer ULuaArrayHelper
+---@field IndexBuffer ULuaArrayHelper

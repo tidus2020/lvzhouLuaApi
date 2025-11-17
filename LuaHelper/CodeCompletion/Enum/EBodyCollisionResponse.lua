@@ -1,0 +1,3 @@
+---@class EBodyCollisionResponse
+---@field BodyCollision_Enabled int32
+---@field BodyCollision_Disabled int32

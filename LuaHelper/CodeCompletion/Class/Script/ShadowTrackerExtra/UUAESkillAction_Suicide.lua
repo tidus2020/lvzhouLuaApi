@@ -1,0 +1,2 @@
+---@class UUAESkillAction_Suicide:UUAESkillAction
+---@field KilledReasonType KilledReason

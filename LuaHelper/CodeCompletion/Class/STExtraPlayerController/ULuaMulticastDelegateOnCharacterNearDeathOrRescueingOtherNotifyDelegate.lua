@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterNearDeathOrRescueingOtherNotifyDelegate
+---@field Add:fun(Callback:fun(IsNearDeath:bool,IsRescueingOther:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsNearDeath:bool,IsRescueingOther:bool),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FTrainingStatisticsItem_Int64
+---@field ItemName FString
+---@field ItemValue uint64

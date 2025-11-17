@@ -1,0 +1,7 @@
+---@class USoundFactory:UFactory
+---@field bAutoCreateCue uint8
+---@field bIncludeAttenuationNode uint8
+---@field bIncludeLoopingNode uint8
+---@field bIncludeModulatorNode uint8
+---@field CueVolume float
+---@field CuePackageSuffix FString

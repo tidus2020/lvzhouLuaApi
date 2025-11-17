@@ -1,0 +1,3 @@
+---@class FCrawlData
+---@field CrawlFlag bool
+---@field TempTime float

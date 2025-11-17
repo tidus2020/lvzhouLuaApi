@@ -1,0 +1,9 @@
+---@class FBattleSceneAvatarDisplayInfo
+---@field PlayerName FString
+---@field PlayerUIDStr FString
+---@field PlayerGender int32
+---@field bIsMVP bool
+---@field EquipedAvatarList ULuaArrayHelper
+---@field EquipedWeaponList ULuaArrayHelper
+---@field EquipedWeaponAttachmentSkinList ULuaArrayHelper
+---@field DisplayAnimMontage UAnimMontage

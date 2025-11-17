@@ -1,0 +1,5 @@
+---@class FMapShootLineInfo
+---@field LineDistance3D float
+---@field LineAngle float
+---@field BeginLocation FVector
+---@field EndLocation FVector

@@ -1,0 +1,23 @@
+---@class UKismetRenderingLibrary:UBlueprintFunctionLibrary
+---@field RecordForAllAttachments fun(WorldContextObject:UObject,PrimitiveComponent:UPrimitiveComponent,ChangeRecords:ULuaArrayHelper):ULuaArrayHelper
+---@field ResetShadowForAllAttachments fun(WorldContextObject:UObject,PrimitiveComponent:UPrimitiveComponent,ChangeRecords:ULuaArrayHelper):ULuaArrayHelper
+---@field SetupTPPShadowForAllAttachments fun(WorldContextObject:UObject,PrimitiveComponent:UPrimitiveComponent,ChangeRecords:ULuaArrayHelper):ULuaArrayHelper
+---@field SetupFPPShadowForAllAttachments fun(WorldContextObject:UObject,PrimitiveComponent:UPrimitiveComponent,ChangeRecords:ULuaArrayHelper):ULuaArrayHelper
+---@field SetCastInsetShadowForAllAttachments fun(WorldContextObject:UObject,PrimitiveComponent:UPrimitiveComponent,bCastInsetShadow:bool,bLightAttachmentsAsGroup:bool)
+---@field NeedsToSwitchVerticalAxis fun():bool
+---@field ReadRenderTargetRawUV fun(WorldContextObject:UObject,TextureRenderTarget:UTextureRenderTarget2D,U:float,V:float):FLinearColor
+---@field ReadRenderTargetRawPixel fun(WorldContextObject:UObject,TextureRenderTarget:UTextureRenderTarget2D,X:int32,Y:int32):FLinearColor
+---@field BreakSkinWeightInfo fun(InWeight:FSkelMeshSkinWeightInfo,Bone0:int32,Weight0:uint8,Bone1:int32,Weight1:uint8,Bone2:int32,Weight2:uint8,Bone3:int32,Weight3:uint8):int32:uint8:int32:uint8:int32:uint8:int32:uint8
+---@field MakeSkinWeightInfo fun(Bone0:int32,Weight0:uint8,Bone1:int32,Weight1:uint8,Bone2:int32,Weight2:uint8,Bone3:int32,Weight3:uint8):FSkelMeshSkinWeightInfo
+---@field EndDrawCanvasToRenderTarget fun(WorldContextObject:UObject,Context:FDrawToRenderTargetContext)
+---@field BeginDrawCanvasToRenderTarget fun(WorldContextObject:UObject,TextureRenderTarget:UTextureRenderTarget2D,Canvas:UCanvas,Size:FVector2D,Context:FDrawToRenderTargetContext):UCanvas:FVector2D:FDrawToRenderTargetContext
+---@field ExportTexture2D fun(WorldContextObject:UObject,Texture:UTexture2D,FilePath:FString,FileName:FString)
+---@field ExportRenderTarget fun(WorldContextObject:UObject,TextureRenderTarget:UTextureRenderTarget2D,FilePath:FString,FileName:FString)
+---@field ConvertRenderTargetToTexture2DEditorOnly fun(WorldContextObject:UObject,RenderTarget:UTextureRenderTarget2D,Texture:UTexture2D)
+---@field RenderTargetCreateStaticTexture2DEditorOnly fun(RenderTarget:UTextureRenderTarget2D,Name:FString,CompressionSettings:TextureCompressionSettings,MipSettings:TextureMipGenSettings):UTexture2D
+---@field DrawMaterialToRenderTarget fun(WorldContextObject:UObject,TextureRenderTarget:UTextureRenderTarget2D,Material:UMaterialInterface)
+---@field ReleaseRenderTarget2D fun(TextureRenderTarget:UTextureRenderTarget2D)
+---@field CreateRenderTarget2DWithFilter fun(WorldContextObject:UObject,Width:int32,Height:int32,Format:ETextureRenderTargetFormat,Filter:TextureFilter):UTextureRenderTarget2D
+---@field CreateRenderTarget2DExt fun(WorldContextObject:UObject,Width:int32,Height:int32,Format:ETextureRenderTargetFormat,ClearColor:FLinearColor):UTextureRenderTarget2D
+---@field CreateRenderTarget2D fun(WorldContextObject:UObject,Width:int32,Height:int32,Format:ETextureRenderTargetFormat):UTextureRenderTarget2D
+---@field ClearRenderTarget2D fun(WorldContextObject:UObject,TextureRenderTarget:UTextureRenderTarget2D,ClearColor:FLinearColor)

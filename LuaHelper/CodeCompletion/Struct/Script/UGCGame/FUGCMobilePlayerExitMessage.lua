@@ -1,0 +1,2 @@
+---@class FUGCMobilePlayerExitMessage
+---@field Controller AController

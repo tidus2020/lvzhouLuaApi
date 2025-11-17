@@ -1,0 +1,4 @@
+---@class EPEPersonPerspectiveType
+---@field PEPersonPerspectiveType_None int32
+---@field PEPersonPerspectiveType_TPP int32
+---@field PEPersonPerspectiveType_FPP int32

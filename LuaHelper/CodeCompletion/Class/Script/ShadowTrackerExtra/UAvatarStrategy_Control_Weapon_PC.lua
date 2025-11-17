@@ -1,0 +1,3 @@
+---@class UAvatarStrategy_Control_Weapon_PC:UAvatarStrategy_Control_Weapon
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)

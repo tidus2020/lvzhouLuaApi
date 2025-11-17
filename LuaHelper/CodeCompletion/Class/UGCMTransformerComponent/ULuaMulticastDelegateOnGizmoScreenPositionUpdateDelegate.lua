@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGizmoScreenPositionUpdateDelegate
+---@field Add:fun(Callback:fun(ScreenPos:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ScreenPos:FVector2D),DelegateWrapper:UObject)

@@ -1,0 +1,11 @@
+---@class EPeaceMemorySubType
+---@field EPMST_None int32
+---@field EPMST_TripleKill int32
+---@field EPMST_QuadraKill int32
+---@field EPMST_PentaKill int32
+---@field EPMST_TotalKill int32
+---@field EPMST_SnipeHead int32
+---@field EPMST_AntitankGrenadeBoom int32
+---@field EPMST_WinGame int32
+---@field EPMST_ClockIn int32
+---@field EPMST_Max int32

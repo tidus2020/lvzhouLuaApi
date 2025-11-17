@@ -1,0 +1,3 @@
+---@class FVehicleUpgradeData
+---@field Level int32
+---@field Attrs ULuaMapHelper

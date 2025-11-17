@@ -1,0 +1,7 @@
+---@class UGameplayTask_SetCharMaterial:UUAEGameplayTask
+---@field PostEquipNewWeapon:fun(InWeapon:ASTExtraWeapon)
+---@field GameplayTask_SetCharMaterial fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,Material:UMaterialInterface,IncludeChildren:bool):UGameplayTask_SetCharMaterial
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field OwnerMaterial UMaterialInterface
+---@field IncludeChildren bool
+---@field CacheChildren ULuaSetHelper

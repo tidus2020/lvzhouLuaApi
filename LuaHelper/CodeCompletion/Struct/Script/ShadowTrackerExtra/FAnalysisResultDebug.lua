@@ -1,0 +1,17 @@
+---@class FAnalysisResultDebug
+---@field DistanceRelation int32
+---@field RelativeSpeedRelation int32
+---@field FollowerSpeedRelation int32
+---@field OwnerSpeedRelation int32
+---@field FollowerMoveStatus int32
+---@field FollowerMoveStatusValid bool
+---@field FollowerSpeedType int32
+---@field FollowerSpeedValue float
+---@field FollowerSpeedTime float
+---@field bFollowerStop bool
+---@field FollowerStopSpeedType int32
+---@field OwnerMoveStatus int32
+---@field OutOfFollowerSightDurationTime float
+---@field DistanceToFollowLocation float
+---@field DistanceToFollowLocation_UnModified float
+---@field FollowPointLocation FVector

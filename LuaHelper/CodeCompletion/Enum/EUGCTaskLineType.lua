@@ -1,0 +1,3 @@
+---@class EUGCTaskLineType
+---@field LevelTaskLine int32 @ 任务线类型枚举
+---@field PercentTaskLine int32 @ 任务线类型枚举

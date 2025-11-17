@@ -1,0 +1,3 @@
+---@class FBounds
+---@field Origin FVector
+---@field Extents FVector

@@ -1,0 +1,2 @@
+---@class FActorComponentSelector
+---@field ComponentName FName

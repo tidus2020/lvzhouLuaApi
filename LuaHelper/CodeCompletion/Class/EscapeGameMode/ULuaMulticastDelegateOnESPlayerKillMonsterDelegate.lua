@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnESPlayerKillMonsterDelegate
+---@field Add:fun(Callback:fun(PlayerController:ASTExtraPlayerController,MonsterID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerController:ASTExtraPlayerController,MonsterID:int32),DelegateWrapper:UObject)

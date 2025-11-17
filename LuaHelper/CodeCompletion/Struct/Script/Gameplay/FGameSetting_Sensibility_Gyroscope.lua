@@ -1,0 +1,9 @@
+---@class FGameSetting_Sensibility_Gyroscope
+---@field GyroscopeSenNoneSniper float
+---@field GyroscopeSenNoneSniperFP float
+---@field GyroscopeSenRedDotSniper float
+---@field GyroscopeSen2XSniper float
+---@field GyroscopeSen3XSniper float
+---@field GyroscopeSen4XSniper float
+---@field GyroscopeSen6XSniper float
+---@field GyroscopeSen8XSniper float

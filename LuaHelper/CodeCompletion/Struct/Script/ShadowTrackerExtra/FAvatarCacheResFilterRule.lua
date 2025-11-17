@@ -1,0 +1,3 @@
+---@class FAvatarCacheResFilterRule
+---@field DefaultIgnoreSlotIdList FAvatarCacheResFilterRuleItem
+---@field SpecificGameModeIDRule ULuaMapHelper

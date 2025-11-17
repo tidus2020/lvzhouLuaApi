@@ -1,0 +1,3 @@
+---@class FThrowReplaceAnimAdditive
+---@field AnimAdditiveTPPMap ULuaMapHelper
+---@field AnimAdditiveFPPMap ULuaMapHelper

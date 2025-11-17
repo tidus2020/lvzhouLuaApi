@@ -1,0 +1,3 @@
+---@class FCommonBackpackInfo
+---@field ClassicBackpackInterface TScriptInterface
+---@field CommonBackpackInterface TScriptInterface

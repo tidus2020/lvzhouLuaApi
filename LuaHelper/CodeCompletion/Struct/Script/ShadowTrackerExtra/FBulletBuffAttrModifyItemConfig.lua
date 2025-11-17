@@ -1,0 +1,4 @@
+---@class FBulletBuffAttrModifyItemConfig
+---@field WeaponIDList ULuaArrayHelper
+---@field WeaponTypeList ULuaArrayHelper
+---@field SpeedScaleAttrModifyByBuffLayer ULuaArrayHelper

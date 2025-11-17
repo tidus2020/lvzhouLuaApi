@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_IsSkillActive:UUAESkillCondition
+---@field SkillClassName FString
+---@field EqualSkillActive bool

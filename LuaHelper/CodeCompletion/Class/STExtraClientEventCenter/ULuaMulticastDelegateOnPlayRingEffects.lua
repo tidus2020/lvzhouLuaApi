@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayRingEffects
+---@field Add:fun(Callback:fun(ItemID:int32,bPlay:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemID:int32,bPlay:bool),DelegateWrapper:UObject)

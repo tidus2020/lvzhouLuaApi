@@ -1,0 +1,2 @@
+---@class UUAEMeshValidatorCommandlet:UCommandlet
+---@field NumToCheck int32

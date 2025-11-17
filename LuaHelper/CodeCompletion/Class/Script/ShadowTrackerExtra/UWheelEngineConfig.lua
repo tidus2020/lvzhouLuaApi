@@ -1,0 +1,12 @@
+---@class UWheelEngineConfig:UObject
+---@field ApplyEngineConfigEvent:fun(WheeledVehicle:ASTExtraWheeledVehicle)
+---@field ApplyEngineConfig:fun(WheeledVehicle:ASTExtraWheeledVehicle)
+---@field EngineSetup FVehicleEngineData
+---@field SteeringCurve FRuntimeFloatCurve
+---@field SteeringInputRate FVehicleInputRate
+---@field Mass float
+---@field DragCoefficient float
+---@field ChassisWidth float
+---@field ChassisHeight float
+---@field NeedOpenPhysxLock bool
+---@field FuelConsumeFactor float

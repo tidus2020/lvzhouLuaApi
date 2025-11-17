@@ -1,0 +1,4 @@
+---@class ECharaHorseAnimListType
+---@field ECharaHorseAnimListType_TPP int32
+---@field ECharaHorseAnimListType_Grenade int32
+---@field ECharaHorseAnimListType_Max int32

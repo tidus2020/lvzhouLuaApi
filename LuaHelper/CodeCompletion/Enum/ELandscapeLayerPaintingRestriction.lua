@@ -1,0 +1,5 @@
+---@class ELandscapeLayerPaintingRestriction
+---@field None int32
+---@field UseMaxLayers int32
+---@field ExistingOnly int32
+---@field UseComponentWhitelist int32

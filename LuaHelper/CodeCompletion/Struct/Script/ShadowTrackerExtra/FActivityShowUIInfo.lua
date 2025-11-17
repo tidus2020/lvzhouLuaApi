@@ -1,0 +1,3 @@
+---@class FActivityShowUIInfo
+---@field ShowUIIndex int32
+---@field bShow bool

@@ -1,0 +1,6 @@
+---@class FAT_RegionalDivision
+---@field AreaNumber int32
+---@field Center FVector
+---@field Radius float
+---@field AreaCapOfPlayer int32
+---@field AreaCapOfCircle int32

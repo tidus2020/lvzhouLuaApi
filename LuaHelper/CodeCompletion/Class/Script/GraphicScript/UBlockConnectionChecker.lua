@@ -1,0 +1,5 @@
+---@class UBlockConnectionChecker:UInterface
+---@field DoTypeChecks:fun(A:UBlockConnection,B:UBlockConnection):bool
+---@field DoSafetyChecks:fun(A:UBlockConnection,B:UBlockConnection):EConnectionCheckState
+---@field CanConnectWithReason:fun(A:UBlockConnection,B:UBlockConnection,IsDrag:bool,Distance:int32):EConnectionCheckState
+---@field CanConnect:fun(A:UBlockConnection,B:UBlockConnection,IsDrag:bool,Distance:int32):bool

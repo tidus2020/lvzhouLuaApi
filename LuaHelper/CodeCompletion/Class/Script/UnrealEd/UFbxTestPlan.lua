@@ -1,0 +1,7 @@
+---@class UFbxTestPlan:UObject
+---@field TestPlanName FString
+---@field Action EFBXTestPlanActionType
+---@field LODIndex int32
+---@field bDeleteFolderAssets bool
+---@field ExpectedResult ULuaArrayHelper
+---@field ImportUI UFbxImportUI

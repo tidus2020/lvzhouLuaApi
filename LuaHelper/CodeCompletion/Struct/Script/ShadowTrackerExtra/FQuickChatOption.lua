@@ -1,0 +1,3 @@
+---@class FQuickChatOption
+---@field chatTextID int32
+---@field audioEvent1 UAkAudioEvent

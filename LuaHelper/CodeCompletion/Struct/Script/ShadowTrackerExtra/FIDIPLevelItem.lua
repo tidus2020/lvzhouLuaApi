@@ -1,0 +1,8 @@
+---@class FIDIPLevelItem
+---@field LevelID int32
+---@field bOpened bool
+---@field StartTimeStr FString
+---@field EndTimeStr FString
+---@field StartTime FDateTime
+---@field EndTime FDateTime
+---@field LevelPath FString

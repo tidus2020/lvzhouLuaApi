@@ -1,0 +1,19 @@
+---@class ASTExtraSnowLeopardVehicle:ASTExtraMyriapodVehicle
+---@field ClimbEnd_Failed:fun():bool
+---@field ClimbEnd_Succeed:fun():bool
+---@field PhysClimb_TopMove:fun(SurHit:FHitResult):bool
+---@field PhysClimb_ClimbingAndCatchTop:fun(UpHit:FHitResult):bool
+---@field CalWallHeight:fun(SurHit:FHitResult,WallHeightInfo:FHitResult):FHitResult
+---@field TryClimb:fun(SurHit:FHitResult):bool
+---@field Climb:fun():bool
+---@field Jump:fun()
+---@field SnowLeopardMovement USTExtraSnowLeopardVehMovementCom
+---@field SnowVehicleSpringArm UVehicleSpringArmComponent
+---@field ModifyCameraLengthSpeedThreshold float
+---@field WalkCameraLength float
+---@field RunCameraLength float
+---@field CameraSwitchTime float
+---@field WalkSocketOffset FVector
+---@field RunSocketOffset FVector
+---@field SmallMoveBoxComponent UBoxComponent
+---@field CameraArmCurve UCurveFloat

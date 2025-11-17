@@ -1,0 +1,2 @@
+---@class UMovieScene3DTransformSectionRecorderSettings:UObject
+---@field bRecordTransforms bool

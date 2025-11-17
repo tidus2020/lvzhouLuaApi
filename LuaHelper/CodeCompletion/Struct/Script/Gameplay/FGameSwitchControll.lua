@@ -1,0 +1,3 @@
+---@class FGameSwitchControll
+---@field ID int32
+---@field SwitchValue int32

@@ -1,0 +1,4 @@
+---@class FWS_BGMHandle
+---@field AkEvent UAkAudioEvent
+---@field AkEventID int32
+---@field AkSwitchState FName

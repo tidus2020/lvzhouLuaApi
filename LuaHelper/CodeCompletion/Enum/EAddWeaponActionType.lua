@@ -1,0 +1,7 @@
+---@class EAddWeaponActionType
+---@field WeaponPhaseAction int32
+---@field WeaponPhaseEvent int32
+---@field WeaponPicker int32
+---@field WeaponPreviousEvent int32
+---@field WeaponHurtApperance int32
+---@field WeaponSpecificAction int32

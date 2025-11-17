@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAirDropStartDelegate
+---@field Add:fun(Callback:fun(AirdropID:int32,BoxFallingPositionArray:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AirdropID:int32,BoxFallingPositionArray:ULuaArrayHelper),DelegateWrapper:UObject)

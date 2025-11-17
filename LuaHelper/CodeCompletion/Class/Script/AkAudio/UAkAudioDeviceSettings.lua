@@ -1,0 +1,23 @@
+---@class UAkAudioDeviceSettings:UObject
+---@field InitConfig:fun()
+---@field PCDefaultPoolSize int32
+---@field PCEngineDefaultPoolSize int32
+---@field SuperHighDefaultPoolSize int32
+---@field SuperHighEngineDefaultPoolSize int32
+---@field HighDefaultPoolSize int32
+---@field HighEngineDefaultPoolSize int32
+---@field LowDefaultPoolSize int32
+---@field LowEngineDefaultPoolSize int32
+---@field DefaultCommandQueueSize int32
+---@field bEnableSilence bool
+---@field bEnableSuspend bool
+---@field bEnableUGCBankMgrLoading bool
+---@field bCompatibleCG14BankLoading bool
+---@field bUseFixSize bool
+---@field bEnableFixSize bool
+---@field bRepairAddDir bool
+---@field bEnhanceHRTF bool
+---@field bEnableSoundRenderRuntimeSwitch bool
+---@field bEnableEndpointSwitch bool
+---@field bEnableWindowsMMNotification bool
+---@field MixerInputBusNames ULuaArrayHelper

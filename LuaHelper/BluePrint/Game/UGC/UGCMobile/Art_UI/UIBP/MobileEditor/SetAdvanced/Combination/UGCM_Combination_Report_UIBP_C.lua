@@ -1,0 +1,13 @@
+---@class UGCM_Combination_Report_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnTouchStarted:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field NewButton_Close UButton
+---@field NewButton_Report UNewButton
+---@field ReuseList2_ReportType ReuseList2_C
+---@field TextBlock_CombinationName UTextBlock
+---@field TextBlock_Release UTextBlock
+---@field TextBlock_Title UTextBlock
+---@field TextBox_ReportDes UMultiLineEditableTextBox
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_Common_PopupBG_UIBP UGCM_Common_PopupBG_UIBP_C
+---@field UGCM_Message_PopupsBG_UIBP UGCM_Message_PopupsBG_UIBP_C

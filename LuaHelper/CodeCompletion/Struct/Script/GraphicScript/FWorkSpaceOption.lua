@@ -1,0 +1,3 @@
+---@class FWorkSpaceOption
+---@field MaxBlocks int32
+---@field MaxInstance ULuaMapHelper

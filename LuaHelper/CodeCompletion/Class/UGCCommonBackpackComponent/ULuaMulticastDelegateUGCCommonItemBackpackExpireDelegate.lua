@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUGCCommonItemBackpackExpireDelegate
+---@field Add:fun(Callback:fun(ItemList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemList:ULuaArrayHelper),DelegateWrapper:UObject)

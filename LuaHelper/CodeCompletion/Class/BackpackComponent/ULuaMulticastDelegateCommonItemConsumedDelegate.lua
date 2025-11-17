@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCommonItemConsumedDelegate
+---@field Add:fun(Callback:fun(DefineID:int32,Count:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DefineID:int32,Count:int32),DelegateWrapper:UObject)

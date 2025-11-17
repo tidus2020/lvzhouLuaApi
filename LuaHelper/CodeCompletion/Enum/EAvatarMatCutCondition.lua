@@ -1,0 +1,18 @@
+---@class EAvatarMatCutCondition
+---@field Normal_EmptyHanded int32
+---@field Normal_MeleeWeapon int32
+---@field Normal_ThrowWeapon int32
+---@field Normal_ShootWeapon int32
+---@field Driver_EmptyHanded int32
+---@field Driver_MeleeWeapon int32
+---@field Driver_ThrowWeapon int32
+---@field Driver_ShootWeapon int32
+---@field Passenger_EmptyHanded int32
+---@field Passenger_MeleeWeapon int32
+---@field Passenger_ThrowWeapon int32
+---@field Passenger_ShootWeapon int32
+---@field Passenger_Lean_EmptyHanded int32
+---@field Passenger_Lean_MeleeWeapon int32
+---@field Passenger_Lean_ThrowWeapon int32
+---@field Passenger_Lean_ShootWeapon int32
+---@field AllCut int32

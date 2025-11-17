@@ -1,0 +1,3 @@
+---@class FMovieSceneSequenceCachedSignature
+---@field Sequence UMovieSceneSequence
+---@field CachedSignature FGuid

@@ -1,0 +1,16 @@
+---@class UDynamicObstacleAvoidanceComponent:UMovementComponent
+---@field CleanUp:fun()
+---@field RegisterCrowdAgent:fun()
+---@field bUseRVO bool
+---@field AvoidanceWeight float
+---@field bCustomOriginRelativeLocation bool
+---@field OriginRelativeLocation FVector
+---@field bCustomAvoidanceCapsule bool
+---@field AvoidanceRadius float
+---@field AvoidanceHalfHeight float
+---@field AvoidanceGroup FNavAvoidanceMask
+---@field GroupsToAvoid FNavAvoidanceMask
+---@field GroupsToIgnore FNavAvoidanceMask
+---@field ActorOwner AActor
+---@field AvoidanceUID int32
+---@field bAutoRegist bool

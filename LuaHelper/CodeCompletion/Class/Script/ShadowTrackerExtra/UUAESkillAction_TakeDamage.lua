@@ -1,0 +1,17 @@
+---@class UUAESkillAction_TakeDamage:UUAESkillAction
+---@field DamageAmount float
+---@field DamageAmountHeadshot float
+---@field HitRate float
+---@field bIsCheckBackAttack bool
+---@field BackDamageCoefficient float
+---@field BackAttackAngle float
+---@field VictimBuffName FName
+---@field SpecificItemID int32
+---@field ItemType int32
+---@field SubDamageType EMeleeDamageSubType
+---@field PreSetDamageTypeTags ULuaArrayHelper
+---@field bSkipIsInFight bool
+---@field DamagePicker UUAESkillPicker
+---@field bGetOwnerController bool
+---@field DamageTypeClass UClass
+---@field PreTakeDamageActionList ULuaArrayHelper

@@ -1,0 +1,9 @@
+---@class UMLAITrainingStateComponent:UActorComponent
+---@field PrintLog:fun(Msg:FString)
+---@field EndRequestAIState:fun()
+---@field IsRequestAIState:fun():bool
+---@field SendAIState:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field StopStateWorker:fun()
+---@field InitStateWorker:fun(CollectPoint:float,SendInterval:float,SleepTime:float,ThreadPriority:int32)
+---@field bBeginRequestAIState bool
+---@field bEndRequestAIState bool

@@ -1,0 +1,2 @@
+---@class FSequenceRecorderActorFilter
+---@field ActorClassesToRecord ULuaArrayHelper

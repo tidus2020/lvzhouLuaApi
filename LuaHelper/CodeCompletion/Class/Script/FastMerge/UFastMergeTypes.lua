@@ -1,0 +1,4 @@
+---@class UFastMergeTypes:UObject
+---@field MinGroupCount int32
+---@field MinClusterCount int32
+---@field MaxGroupDistance float

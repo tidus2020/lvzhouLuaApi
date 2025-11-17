@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSimpleCharacterPhysicsStopped
+---@field Add:fun(Callback:fun(SimulatePhysicsType:ESimulatePhysicsType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SimulatePhysicsType:ESimulatePhysicsType),DelegateWrapper:UObject)

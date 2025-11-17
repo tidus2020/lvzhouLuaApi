@@ -1,0 +1,2 @@
+---@class UInternationalizationSettingsModel:UObject
+---@field DisplayTimezone ETimezoneSetting

@@ -1,0 +1,26 @@
+---@class BP_PlayerPawn_TeamScrimmage_C:BP_PlayerPawn_C
+---@field GetLuaModule:fun():FString
+---@field IsSkipSpawnDeadTombBox:fun(EventInstigater:AController):bool
+---@field IsSmooth:fun():bool
+---@field AddScore:fun(Score:int32)
+---@field Init:fun()
+---@field UserConstructionScript:fun()
+---@field OnLanded:fun(Hit:FHitResult)
+---@field BPDie:fun(KillingDamage:float,EventInstigator:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageEvent:FDamageEvent,IsClient:bool,IsPointDamage:bool,IsHeadShotDamage:bool,damageTypeID:int32)
+---@field ReceiveAddRadialImpulse:fun(Origin:FVector,Radius:float,Strength:float,DamageTypeClass:UClass,bLinearFalloff:bool,bVelChange:bool)
+---@field ReceivePossessed:fun(NewController:AController)
+---@field ReceiveUnpossessed:fun(OldController:AController)
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field MVPEffect UParticleSystemComponent
+---@field DisablePawnState ULuaArrayHelper
+---@field ItemConfigClass UClass
+---@field ScorePosUIInstanceID int32
+---@field UpwardImpulseScale float
+---@field TransformEffect UParticleSystem
+---@field LevelUPEffect UParticleSystem
+---@field PreDeathAnim UAnimMontage
+---@field AddScoreEffect UParticleSystem
+---@field HealthGrowValue int32
+---@field BGMSound UAkAudioEvent
+---@field ExitAreaSound UAkAudioEvent
+---@field FPPProtectTime float

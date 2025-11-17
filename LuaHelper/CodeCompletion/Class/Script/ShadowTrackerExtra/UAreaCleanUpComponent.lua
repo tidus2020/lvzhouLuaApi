@@ -1,0 +1,16 @@
+---@class UAreaCleanUpComponent:UActorComponent
+---@field GetLuaModule:fun():FString
+---@field SetTeleportPositionList:fun(ActorType:EAreaCleanupActorType,PositionList:ULuaArrayHelper)
+---@field StopDrag:fun()
+---@field StartDrag:fun()
+---@field NeedCleanAreaSelector FActorComponentSelector
+---@field bIsBlock bool
+---@field CleanupActorTypes ULuaSetHelper
+---@field OnDragFailed ULuaMulticastDelegateOnDragFailed
+---@field OnDragSuccess ULuaMulticastDelegateOnDragSuccess
+---@field TeleportCharacterPositionList ULuaArrayHelper
+---@field TeleportVehiclePositionList ULuaArrayHelper
+---@field NeedCleanAreaCache UPrimitiveComponent
+---@field bSetupInvinsibleWall bool
+---@field STExtraBaseCharacterClass UClass
+---@field STExtraVehicleBaseClass UClass

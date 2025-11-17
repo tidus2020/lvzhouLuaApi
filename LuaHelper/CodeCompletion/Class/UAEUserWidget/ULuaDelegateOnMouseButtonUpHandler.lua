@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnMouseButtonUpHandler
+---@field Add:fun(Callback:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent,ReturnValue:FEventReply),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MyGeometry:FGeometry,MouseEvent:FPointerEvent,ReturnValue:FEventReply),DelegateWrapper:UObject)

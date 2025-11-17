@@ -1,0 +1,4 @@
+---@class FParticleSystemDeviceRoleSelector
+---@field ParticleSystemResourceReference UParticleSystem
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field PlayerCameraMode EPlayerCameraMode

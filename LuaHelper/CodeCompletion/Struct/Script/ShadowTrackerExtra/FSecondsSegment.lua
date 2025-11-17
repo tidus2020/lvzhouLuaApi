@@ -1,0 +1,3 @@
+---@class FSecondsSegment
+---@field BeginSeconds float
+---@field EndSeconds float

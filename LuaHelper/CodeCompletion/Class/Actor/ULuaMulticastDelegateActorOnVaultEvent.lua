@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateActorOnVaultEvent
+---@field Add:fun(Callback:fun(Character:AActor,HitLocation:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:AActor,HitLocation:FVector),DelegateWrapper:UObject)

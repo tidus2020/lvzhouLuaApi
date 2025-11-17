@@ -1,0 +1,4 @@
+---@class EWeaponBaseNotifyCheckType
+---@field NotCheck int32
+---@field CheckAll int32
+---@field CheckShootWeapon int32

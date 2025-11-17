@@ -1,0 +1,1 @@
+---@class UWeakObjectProperty:UObjectPropertyBase

@@ -1,0 +1,2 @@
+---@class FFlowLightMaterialListStruct
+---@field MaterialList ULuaArrayHelper

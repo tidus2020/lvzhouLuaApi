@@ -1,0 +1,2 @@
+---@class UWST_Bool:UWigetSkinType
+---@field Value bool

@@ -1,0 +1,6 @@
+---@class EMouseCaptureMode
+---@field NoCapture int32
+---@field CapturePermanently int32
+---@field CapturePermanently_IncludingInitialMouseDown int32
+---@field CaptureDuringMouseDown int32
+---@field CaptureDuringRightMouseDown int32

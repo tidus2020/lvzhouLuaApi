@@ -1,0 +1,12 @@
+---@class UUGCItemEquipmentInterface:UInterface
+---@field OnSwapEquipSlot:fun(OldSlotName:FName,NewSlotName:FName) @当被交换到新装备槽位
+---@field CanSwapEquipSlot:fun(OldSlotName:FName,NewSlotName:FName):bool @能否交换到新装备槽位
+---@field OnUnEquip:fun() @当被解除装备
+---@field OnEquip:fun() @当被装备
+---@field CanEquip:fun():bool @能否装备
+---@field OnSlotChange:fun(EquipTarget:TScriptInterface,OldSlot:FName,NewSlot:FName)
+---@field CanChangeSlot:fun(EquipTarget:TScriptInterface,OldSlot:FName,NewSlot:FName):bool
+---@field OnDetach:fun(ParentDefineID:FItemDefineID,SlotName:FName) @当从 Parent 物品上解除 Attach; 如果 Parent 为空物品，说明是被从背包装备槽位解除装备
+---@field OnAttach:fun(ParentDefineID:FItemDefineID,SlotName:FName) @当 Attach 到 Parent 物品上; 如果 Parent 为空物品，说明是被 Attach 到背包装备槽位
+---@field CanAttach:fun(ParentDefineID:FItemDefineID,SlotName:FName):bool @能否 Attach 到 Parent 物品上; 如果 Parent 为空物品，说明将被 Attach 到背包装备槽位
+---@field IsAutoTryEquip:fun():bool

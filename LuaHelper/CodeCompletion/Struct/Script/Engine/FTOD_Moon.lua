@@ -1,0 +1,10 @@
+---@class FTOD_Moon
+---@field MoonColor FLinearColor
+---@field MoonHaloColor FLinearColor
+---@field MoonHaloSmooth float
+---@field MoonRadius_Halo float
+---@field MoonRimLightIntensity float
+---@field MoonSize float
+---@field MoonDis_DEPRECATED float
+---@field MoonScale_DEPRECATED float
+---@field UseMoon_DEPRECATED bool

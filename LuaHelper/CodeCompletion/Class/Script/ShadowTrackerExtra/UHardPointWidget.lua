@@ -1,0 +1,14 @@
+---@class UHardPointWidget:UUAEUserWidget
+---@field BP_UpdateHardpointName:fun(PointName:FString)
+---@field BP_UpdateTime:fun(Time:float)
+---@field BP_UpdateState:fun(State:EHardPointOccupyState,IsEnemy:bool)
+---@field GetOccupiedTeamId:fun():int32
+---@field OnOwnedIdChanged:fun(HardPointActor:AHardPointActor,CurrentOwnedTeamID:int32)
+---@field OnActorStateChanged:fun(HardPointActor:AHardPointActor,OccupyState:EHardPointOccupyState)
+---@field OnRemainTimeChanged:fun(HardPointActor:AHardPointActor,RemainActivateTime:int32)
+---@field OnCurrentPointChanged:fun(HardPoint:AHardPointActor)
+---@field InitializeWidget:fun()
+---@field CanvasPanel UCanvasPanelSlot
+---@field ArrowImage UCanvasPanel
+---@field Limit FVector4
+---@field UIOffset FVector2D

@@ -1,0 +1,5 @@
+---@class EStereoLayerType
+---@field SLT_WorldLocked int32
+---@field SLT_TrackerLocked int32
+---@field SLT_FaceLocked int32
+---@field SLT_MAX int32

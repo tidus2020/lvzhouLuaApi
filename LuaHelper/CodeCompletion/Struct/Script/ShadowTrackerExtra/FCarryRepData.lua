@@ -1,0 +1,5 @@
+---@class FCarryRepData
+---@field CarringState ECarringState
+---@field bIsCarrier bool
+---@field PutDownLocOffset FVector
+---@field Dirty uint8

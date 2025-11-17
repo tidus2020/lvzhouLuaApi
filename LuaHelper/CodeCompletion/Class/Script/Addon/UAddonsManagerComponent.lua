@@ -1,0 +1,34 @@
+---@class UAddonsManagerComponent:UActorComponent
+---@field OnTakeAnyDamage:fun(Victim:AActor,Damage:float,DamageTypeCDO:UDamageType,DamageCauser:AActor,DamageTypeID:uint8,Phase:EDamageModifyPhase):float
+---@field OnInstigateAnyDamage:fun(Victim:AActor,Damage:float,DamageTypeCDO:UDamageType,DamageCauser:AActor,DamageTypeID:uint8,Phase:EDamageModifyPhase):float
+---@field GetPlayerCharacter:fun():ASTExtraPlayerCharacter
+---@field GetBaseCharacter:fun():ASTExtraBaseCharacter
+---@field GetExtraCharacter:fun():ASTExtraCharacter
+---@field GetCharacter:fun():ACharacter
+---@field GetPawn:fun():APawn
+---@field GetAIController:fun():AAIController
+---@field GetPlayerController:fun():ASTExtraPlayerController
+---@field GetController:fun():AController
+---@field GetItemContainerInterface:fun():TScriptInterface
+---@field SetAddonTickInterval:fun(AddonID:int32,NewInterval:float)
+---@field SetAddonTickEnabled:fun(AddonID:int32,bNewEnabled:bool)
+---@field HasAddon:fun(AddonID:int32):bool
+---@field RemoveAllAddons:fun()
+---@field RemoveAddon:fun(AddonID:int32)
+---@field AddAddon:fun(AddonID:int32)
+---@field Addons ULuaArrayHelper
+---@field TickableAddons ULuaArrayHelper
+---@field ReplicatedAddons ULuaArrayHelper
+---@field AddonDebuggerInfo FAddonReplicatedDebugInfoList
+---@field CachedItemContainer TScriptInterface
+---@field ControllerOwner AController
+---@field PCOwner ASTExtraPlayerController
+---@field AICOwner AAIController
+---@field PawnOwner APawn
+---@field CharacterOwner ACharacter
+---@field ExtraCharacterOwner ASTExtraCharacter
+---@field BaseCharacterOwner ASTExtraBaseCharacter
+---@field PlayerCharacterOwner ASTExtraPlayerCharacter
+---@field PendingAddList ULuaArrayHelper
+---@field ClientPendingAddList ULuaArrayHelper
+---@field ParamterCollections ULuaArrayHelper

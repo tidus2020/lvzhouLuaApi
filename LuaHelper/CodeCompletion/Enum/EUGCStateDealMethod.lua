@@ -1,0 +1,3 @@
+---@class EUGCStateDealMethod
+---@field Enter int32
+---@field Leave int32

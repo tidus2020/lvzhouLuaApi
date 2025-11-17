@@ -1,0 +1,26 @@
+---@class BP_UGCMobileGeometry_C:BP_UGCMobileDecorationBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field UpdateCustomMaterialParamColor:fun(DefaultParam:FUGCMaterialGeometryDefaultParam,Reset:bool)
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction
+---@field Metallicity float
+---@field Roughness float
+---@field Transparency float
+---@field Emissive float
+---@field GradientDiraction uint8
+---@field GradientCenter float
+---@field GradientLevel float
+---@field TexUVScale float
+---@field TexOffsetU float
+---@field TexOffsetV float
+---@field TexRotate float
+---@field FlowSpeed float
+---@field FlowDistance float
+---@field RimLight float
+---@field HasMetallicity bool
+---@field HasEmissive bool
+---@field HasGradient bool
+---@field HasTexChange bool
+---@field HasFlow bool
+---@field HasRimLight bool

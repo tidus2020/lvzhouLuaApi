@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarMatEffectStateChange
+---@field Add:fun(Callback:fun(SlotID:int32,NamePair:FAvatarMaterialNamePair,PreState:int32,CurState:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SlotID:int32,NamePair:FAvatarMaterialNamePair,PreState:int32,CurState:int32),DelegateWrapper:UObject)

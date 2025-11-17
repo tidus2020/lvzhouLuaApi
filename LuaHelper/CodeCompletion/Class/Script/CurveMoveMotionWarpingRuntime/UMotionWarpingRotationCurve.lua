@@ -1,0 +1,2 @@
+---@class UMotionWarpingRotationCurve:UCurveLinearColor
+---@field ExtraInfo FMotionWarpingCurveExtraInfo

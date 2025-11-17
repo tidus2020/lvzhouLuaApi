@@ -1,0 +1,3 @@
+---@class UAsianGamesGameModeStateReady:UGameModeStateReady
+---@field StartCountDown:fun()
+---@field CountDownTime int32

@@ -1,0 +1,2 @@
+---@class BackPack_Fenge_UIBP_C:UUAEUserWidget
+---@field Image_fenge UImage

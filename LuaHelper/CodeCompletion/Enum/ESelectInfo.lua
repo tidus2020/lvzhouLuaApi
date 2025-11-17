@@ -1,0 +1,5 @@
+---@class ESelectInfo
+---@field OnKeyPress int32
+---@field OnNavigation int32
+---@field OnMouseClick int32
+---@field Direct int32

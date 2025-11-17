@@ -1,0 +1,4 @@
+---@class UAIWayPointPathSelectorTypeBase:UObject
+---@field GetCurrentIndexOfSelectedPath:fun():int32
+---@field GetBestWayPoint:fun():AAIWayPointActor
+---@field AIWayPointPathSelector AAIWayPointPathSelector

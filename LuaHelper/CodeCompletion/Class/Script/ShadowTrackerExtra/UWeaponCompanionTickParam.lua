@@ -1,0 +1,2 @@
+---@class UWeaponCompanionTickParam:UObject
+---@field DeltaTime float

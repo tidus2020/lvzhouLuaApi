@@ -1,0 +1,4 @@
+---@class UUAESkillAction_CallAirAttack:UUAESkillAction
+---@field FlightHeight float
+---@field SeaLevelHeight float
+---@field AirAttackConfig FAirAttackConfig

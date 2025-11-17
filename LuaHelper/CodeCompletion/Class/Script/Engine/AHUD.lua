@@ -1,0 +1,43 @@
+---@class AHUD:AActor
+---@field GetOwningPawn:fun():APawn
+---@field GetOwningPlayerController:fun():APlayerController
+---@field AddHitBox:fun(Position:FVector2D,Size:FVector2D,InName:FName,bConsumesInput:bool,Priority:int32)
+---@field GetActorsInSelectionRectangle:fun(ClassFilter:UClass,FirstPoint:FVector2D,SecondPoint:FVector2D,OutActors:ULuaArrayHelper,bIncludeNonCollidingComponents:bool,bActorMustBeFullyEnclosed:bool):ULuaArrayHelper
+---@field Deproject:fun(ScreenX:float,ScreenY:float,WorldPosition:FVector,WorldDirection:FVector):FVector:FVector
+---@field Project:fun(Location:FVector):FVector
+---@field DrawMaterialTriangle:fun(Material:UMaterialInterface,V0_Pos:FVector2D,V1_Pos:FVector2D,V2_Pos:FVector2D,V0_UV:FVector2D,V1_UV:FVector2D,V2_UV:FVector2D,V0_Color:FLinearColor,V1_Color:FLinearColor,V2_Color:FLinearColor)
+---@field DrawMaterialSimple:fun(Material:UMaterialInterface,ScreenX:float,ScreenY:float,ScreenW:float,ScreenH:float,Scale:float,bScalePosition:bool)
+---@field DrawMaterial:fun(Material:UMaterialInterface,ScreenX:float,ScreenY:float,ScreenW:float,ScreenH:float,MaterialU:float,MaterialV:float,MaterialUWidth:float,MaterialVHeight:float,Scale:float,bScalePosition:bool,Rotation:float,RotPivot:FVector2D)
+---@field DrawTextureSimple:fun(Texture:UTexture,ScreenX:float,ScreenY:float,Scale:float,bScalePosition:bool)
+---@field DrawTexture:fun(Texture:UTexture,ScreenX:float,ScreenY:float,ScreenW:float,ScreenH:float,TextureU:float,TextureV:float,TextureUWidth:float,TextureVHeight:float,TintColor:FLinearColor,BlendMode:EBlendMode,Scale:float,bScalePosition:bool,Rotation:float,RotPivot:FVector2D)
+---@field DrawRect:fun(RectColor:FLinearColor,ScreenX:float,ScreenY:float,ScreenW:float,ScreenH:float)
+---@field DrawLine:fun(StartScreenX:float,StartScreenY:float,EndScreenX:float,EndScreenY:float,LineColor:FLinearColor,LineThickness:float)
+---@field DrawText:fun(Text:FString,TextColor:FLinearColor,ScreenX:float,ScreenY:float,Font:UFont,Scale:float,bScalePosition:bool)
+---@field GetTextSize:fun(Text:FString,OutWidth:float,OutHeight:float,Font:UFont,Scale:float):float:float
+---@field ReceiveHitBoxEndCursorOver:fun(BoxName:FName)
+---@field ReceiveHitBoxBeginCursorOver:fun(BoxName:FName)
+---@field ReceiveHitBoxRelease:fun(BoxName:FName)
+---@field ReceiveHitBoxClick:fun(BoxName:FName)
+---@field ReceiveDrawHUD:fun(SizeX:int32,SizeY:int32)
+---@field RemoveDebugText:fun(SrcActor:AActor,bLeaveDurationText:bool)
+---@field RemoveAllDebugStrings:fun()
+---@field AddDebugText:fun(DebugText:FString,SrcActor:AActor,Duration:float,Offset:FVector,DesiredOffset:FVector,TextColor:FColor,bSkipOverwriteCheck:bool,bAbsoluteLocation:bool,bKeepAttachedToActor:bool,InFont:UFont,FontScale:float,bDrawShadow:bool)
+---@field ShowDebugForReticleTargetToggle:fun(DesiredClass:UClass)
+---@field ShowDebugToggleSubCategory:fun(Category:FName)
+---@field ShowDebug:fun(DebugType:FName)
+---@field ShowHUD:fun()
+---@field PlayerOwner APlayerController
+---@field bLostFocusPaused uint8
+---@field bShowHUD uint8
+---@field bShowDebugInfo uint8
+---@field bShowHitBoxDebugInfo uint8
+---@field bShowOverlays uint8
+---@field bEnableDebugTextShadow uint8
+---@field PostRenderedActors ULuaArrayHelper
+---@field DebugDisplay ULuaArrayHelper
+---@field ToggledDebugCategories ULuaArrayHelper
+---@field Canvas UCanvas
+---@field DebugCanvas UCanvas
+---@field DebugTextList ULuaArrayHelper
+---@field ShowDebugTargetDesiredClass UClass
+---@field ShowDebugTargetActor AActor

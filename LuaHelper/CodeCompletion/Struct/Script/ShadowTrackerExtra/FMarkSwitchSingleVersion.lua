@@ -1,0 +1,3 @@
+---@class FMarkSwitchSingleVersion
+---@field VersionID int32
+---@field ModeSwitchDescriptions ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FRecoverSwitch
+---@field BackupStruct UScriptStruct

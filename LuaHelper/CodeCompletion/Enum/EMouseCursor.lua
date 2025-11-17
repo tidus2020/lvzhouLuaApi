@@ -1,0 +1,15 @@
+---@class EMouseCursor
+---@field None int32
+---@field Default int32
+---@field TextEditBeam int32
+---@field ResizeLeftRight int32
+---@field ResizeUpDown int32
+---@field ResizeSouthEast int32
+---@field ResizeSouthWest int32
+---@field CardinalCross int32
+---@field Crosshairs int32
+---@field Hand int32
+---@field GrabHand int32
+---@field GrabHandClosed int32
+---@field SlashedCircle int32
+---@field EyeDropper int32

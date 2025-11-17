@@ -1,0 +1,2 @@
+---@class UMaterialGraphNode:UMaterialGraphNode_Base
+---@field MaterialExpression UMaterialExpression

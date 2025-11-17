@@ -1,0 +1,3 @@
+---@class FTrailMarkActorBlock
+---@field WorkingList ULuaArrayHelper
+---@field AssignableList ULuaArrayHelper

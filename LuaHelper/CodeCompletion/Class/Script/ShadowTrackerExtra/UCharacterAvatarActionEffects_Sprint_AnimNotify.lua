@@ -1,0 +1,1 @@
+---@class UCharacterAvatarActionEffects_Sprint_AnimNotify:UAvatarActionEffects_AnimNotify

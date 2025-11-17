@@ -1,0 +1,4 @@
+---@class EHomeConstructSnapType
+---@field SnapWall int32
+---@field SnapTop int32
+---@field SnapGround int32

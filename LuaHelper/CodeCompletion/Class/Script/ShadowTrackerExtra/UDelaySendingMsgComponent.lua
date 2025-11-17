@@ -1,0 +1,9 @@
+---@class UDelaySendingMsgComponent:UActorComponent
+---@field SetUIMsgByDelayEventName:fun(EventName:FName,UIMsg:FString)
+---@field CanEventExecuteImmediately:fun(EventName:FName):bool
+---@field MyPC ASTExtraPlayerController
+---@field DelayEvent ULuaMapHelper
+---@field CheckSendingAllowedDelta float
+---@field CoolDownCD FEventCD
+---@field DelaySendingMsgDelegate ULuaMulticastDelegateDelaySendingMsgDelegate
+---@field bOpenDelayComponent bool

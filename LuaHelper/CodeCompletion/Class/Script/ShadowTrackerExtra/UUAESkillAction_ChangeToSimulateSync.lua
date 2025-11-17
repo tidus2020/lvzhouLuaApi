@@ -1,0 +1,5 @@
+---@class UUAESkillAction_ChangeToSimulateSync:UUAESkillAction
+---@field bStopChracterMovement bool
+---@field bClearVelocity bool
+---@field bRevertWhenUndo bool
+---@field bRevertWhenReset bool

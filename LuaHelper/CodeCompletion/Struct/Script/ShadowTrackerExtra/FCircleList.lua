@@ -1,0 +1,2 @@
+---@class FCircleList
+---@field CircleList ULuaArrayHelper

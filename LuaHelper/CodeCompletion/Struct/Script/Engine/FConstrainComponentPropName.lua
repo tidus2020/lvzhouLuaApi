@@ -1,0 +1,2 @@
+---@class FConstrainComponentPropName
+---@field ComponentName FName

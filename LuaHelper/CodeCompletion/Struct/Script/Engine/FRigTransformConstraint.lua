@@ -1,0 +1,4 @@
+---@class FRigTransformConstraint
+---@field TranformType EConstraintTransform
+---@field ParentSpace FName
+---@field Weight float

@@ -1,0 +1,2 @@
+---@class UVREditorInteractor:UViewportInteractor
+---@field VRMode UVREditorMode

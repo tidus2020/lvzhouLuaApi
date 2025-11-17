@@ -1,0 +1,4 @@
+---@class EWrapperMeshLoadType
+---@field None int32
+---@field SoftMeshLoad int32
+---@field StaticMeshLoad int32

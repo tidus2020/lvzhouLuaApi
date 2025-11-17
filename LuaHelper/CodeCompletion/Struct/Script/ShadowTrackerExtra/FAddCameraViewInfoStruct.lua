@@ -1,0 +1,2 @@
+---@class FAddCameraViewInfoStruct
+---@field CurFOVCurve UCurveFloat

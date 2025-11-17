@@ -1,0 +1,22 @@
+---@class UParachutingWidget:UUAEUserWidget
+---@field AirborneAltitude float
+---@field AltitudeBarLength float
+---@field ParachuteBarLength float
+---@field AltitudeBarYPosition float
+---@field HeightAndSpeedBoxXPosition float
+---@field SpeedText FString
+---@field HeightAndSpeedBox UHorizontalBox
+---@field HeightAndSpeedBoxPanelSlot UCanvasPanelSlot
+---@field ParachuteBarImage UImage
+---@field HeightBarImage UImage
+---@field AirbornePawn ACharacter
+---@field AirborneController ASTExtraPlayerController
+---@field HeightAndSpeedBoxPosition FVector2D
+---@field ParachuteBarCanvasSlot UCanvasPanelSlot
+---@field HeightBarCanvasSlot UCanvasPanelSlot
+---@field OnSpeedValueChangeDelegate ULuaMulticastDelegateOnSpeedValueChangeDelegate
+---@field bUseAccelerationUpdating bool
+---@field UpdateAccleratingThreshold float
+---@field CalAcceleratingPeriod float
+---@field bUseMultiFramePastUpdate bool
+---@field UpdateSpeedTextFrameThreshold int32

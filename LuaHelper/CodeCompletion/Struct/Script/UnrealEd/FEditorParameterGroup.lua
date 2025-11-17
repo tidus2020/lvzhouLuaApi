@@ -1,0 +1,4 @@
+---@class FEditorParameterGroup
+---@field GroupName FName
+---@field Parameters ULuaArrayHelper
+---@field GroupSortPriority int32

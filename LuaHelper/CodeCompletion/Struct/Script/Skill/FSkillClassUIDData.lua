@@ -1,0 +1,3 @@
+---@class FSkillClassUIDData
+---@field SkillClassName FName
+---@field SkillUID int32

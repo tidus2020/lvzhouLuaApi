@@ -1,0 +1,18 @@
+---@class AEMPSeekAndLockRPGBullet:ASeekAndLockRPGBullet
+---@field OnEMPEffectActor:fun(EffectedActor:AActor,InstigatorController:AController)
+---@field GetEMPLockTarget:fun():AActor
+---@field SeverLaunch:fun(InInstigator:AActor,Transform:FTransform,LockTarget:AActor)
+---@field InitSpeed float
+---@field ShootDirectFlyTime float
+---@field TurnDirectionRadSpeed float
+---@field ExistDuartion float
+---@field SearchPeriod float
+---@field PickTargetBoxSphereBounds FBoxSphereBounds
+---@field bPickTargetUseBoxOrSphere bool
+---@field BuffAffectRadius float
+---@field EMPEffectBuffsToCharacter ULuaArrayHelper
+---@field EMPEffectBuffsToVehicle ULuaArrayHelper
+---@field ScreenIndicatorUIConfig FScreenIndicatorUIConfig
+---@field bShowDebugInfo bool
+---@field EMPLockTarget AActor
+---@field CandidateVehicles ULuaArrayHelper

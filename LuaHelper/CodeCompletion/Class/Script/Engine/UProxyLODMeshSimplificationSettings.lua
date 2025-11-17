@@ -1,0 +1,2 @@
+---@class UProxyLODMeshSimplificationSettings:UDeveloperSettings
+---@field ProxyLODMeshReductionModuleName FName

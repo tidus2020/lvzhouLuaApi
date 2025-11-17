@@ -1,0 +1,1 @@
+---@class UBRGameModeStateActive_DeathMatch:UGameModeStateActive

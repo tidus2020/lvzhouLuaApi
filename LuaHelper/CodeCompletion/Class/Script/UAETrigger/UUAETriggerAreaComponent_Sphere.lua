@@ -1,0 +1,1 @@
+---@class UUAETriggerAreaComponent_Sphere:UUAETriggerAreaComponent

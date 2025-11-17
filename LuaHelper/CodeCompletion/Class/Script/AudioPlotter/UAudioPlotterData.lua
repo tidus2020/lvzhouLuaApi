@@ -1,0 +1,2 @@
+---@class UAudioPlotterData:UObject
+---@field PointActors ULuaArrayHelper

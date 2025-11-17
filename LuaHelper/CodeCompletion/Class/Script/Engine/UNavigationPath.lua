@@ -1,0 +1,12 @@
+---@class UNavigationPath:UObject
+---@field IsStringPulled:fun():bool
+---@field IsValid:fun():bool
+---@field IsPartial:fun():bool
+---@field GetPathCost:fun():float
+---@field GetPathLength:fun():float
+---@field EnableRecalculationOnInvalidation:fun(DoRecalculation:ENavigationOptionFlag)
+---@field EnableDebugDrawing:fun(bShouldDrawDebugData:bool,PathColor:FLinearColor)
+---@field GetDebugString:fun():FString
+---@field PathUpdatedNotifier ULuaMulticastDelegatePathUpdatedNotifier
+---@field PathPoints ULuaArrayHelper
+---@field RecalculateOnInvalidation ENavigationOptionFlag

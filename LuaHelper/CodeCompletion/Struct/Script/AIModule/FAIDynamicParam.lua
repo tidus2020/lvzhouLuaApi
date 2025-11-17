@@ -1,0 +1,5 @@
+---@class FAIDynamicParam
+---@field ParamName FName
+---@field ParamType EAIParamType
+---@field Value float
+---@field BBKey FBlackboardKeySelector

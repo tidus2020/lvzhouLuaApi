@@ -1,0 +1,4 @@
+---@class ESimpleFindEnemyType
+---@field EnemyType_Player int32
+---@field EnemyType_FakePlayer int32
+---@field EnemyType_Monster int32

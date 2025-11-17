@@ -1,0 +1,4 @@
+---@class FPVESelfData
+---@field ZombieKillFlow ULuaArrayHelper
+---@field DamageFromMonsterAmount float
+---@field SurvivalSeconds int32

@@ -1,0 +1,6 @@
+---@class ABattleRoyaleGameModeEscape:ABattleRoyaleGameModeZombie
+---@field SetUpTimerTips:fun(Params:FGameModeStateChangedParams)
+---@field FlareLocSyncInterval float
+---@field TimerTips ULuaArrayHelper
+---@field ZombieWaveComponent UZombieWaveComponent
+---@field MonsterTreasureBoxProbeComponent UMonsterTreasureBoxProbeComponent

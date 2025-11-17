@@ -1,0 +1,2 @@
+---@class FEdGraphSchemaAction_K2ViewNode
+---@field NodePtr UK2Node

@@ -1,0 +1,5 @@
+---@class FBigWorldSubWorldInfo
+---@field SubWorldId FString
+---@field MountId FString
+---@field JobId int64
+---@field MountedPaks ULuaArrayHelper

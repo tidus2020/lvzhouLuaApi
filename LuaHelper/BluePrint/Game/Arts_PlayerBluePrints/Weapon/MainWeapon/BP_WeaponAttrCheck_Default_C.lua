@@ -1,0 +1,1 @@
+---@class BP_WeaponAttrCheck_Default_C:UWeaponAttrCheckTool

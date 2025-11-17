@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_DefaultScreenAppearance:USTExtraBuffAction_ScreenAppearanceBase
+---@field DefaultAppearanceName FName

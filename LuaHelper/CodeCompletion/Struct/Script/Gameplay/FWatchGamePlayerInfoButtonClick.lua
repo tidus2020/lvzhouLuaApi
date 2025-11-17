@@ -1,0 +1,3 @@
+---@class FWatchGamePlayerInfoButtonClick
+---@field WatchPlayer_UID uint64
+---@field WatchedPlayer_UID uint64

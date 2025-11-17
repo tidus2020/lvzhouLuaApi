@@ -1,0 +1,3 @@
+---@class FHardPoint_PlayerScoreData
+---@field PlayerKey uint32
+---@field OccupyScore int32

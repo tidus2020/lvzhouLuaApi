@@ -1,0 +1,3 @@
+---@class ECurveMoveMotionWarpingType
+---@field SIMPLE_WARP int32
+---@field SKEW_WARP int32

@@ -1,0 +1,12 @@
+---@class ARSSManager:AActor
+---@field CharacterScreenSizes ULuaArrayHelper
+---@field VehicleScreenSizes ULuaArrayHelper
+---@field WeaponScreenSizes ULuaArrayHelper
+---@field WaitSecondBeforeFreeze float
+---@field WaitFramesBeforeFreeze int32
+---@field MaxWaitFrameWhenBoneRefresh int32
+---@field WaitFramesBeforeNegativeTick int32
+---@field NegativePackMap ULuaMapHelper
+---@field AvatarAllBolckedDataTable UUAEDataTable
+---@field AvatarPartlyBolckedDataTable UUAEDataTable
+---@field InSolidficationPacksSet ULuaSetHelper

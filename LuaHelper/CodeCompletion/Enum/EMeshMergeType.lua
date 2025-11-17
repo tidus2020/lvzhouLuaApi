@@ -1,0 +1,3 @@
+---@class EMeshMergeType
+---@field MeshMergeType_Default int32
+---@field MeshMergeType_MergeActor int32

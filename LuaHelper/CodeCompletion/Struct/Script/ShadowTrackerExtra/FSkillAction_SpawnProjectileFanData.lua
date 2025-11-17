@@ -1,0 +1,4 @@
+---@class FSkillAction_SpawnProjectileFanData
+---@field FanRadius float
+---@field FanAngle float
+---@field ProjectileNum float

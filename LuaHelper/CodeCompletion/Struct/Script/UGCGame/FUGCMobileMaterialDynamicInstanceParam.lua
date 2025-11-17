@@ -1,0 +1,6 @@
+---@class FUGCMobileMaterialDynamicInstanceParam
+---@field Colors ULuaArrayHelper
+---@field UVScale float
+---@field Roughness float
+---@field MetallicEmissive float
+---@field Opacity float

@@ -1,0 +1,2 @@
+---@class USoundNodeSoundClass:USoundNode
+---@field SoundClassOverride USoundClass

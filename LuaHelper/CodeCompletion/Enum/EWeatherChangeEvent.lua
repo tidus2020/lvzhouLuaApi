@@ -1,0 +1,5 @@
+---@class EWeatherChangeEvent
+---@field EWeatherChangeEvent_StartEnter int32
+---@field EWeatherChangeEvent_Staturated int32
+---@field EWeatherChangeEvent_StartQuit int32
+---@field EWeatherChangeEvent_Quit int32

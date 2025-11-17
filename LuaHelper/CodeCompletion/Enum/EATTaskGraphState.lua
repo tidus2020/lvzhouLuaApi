@@ -1,0 +1,4 @@
+---@class EATTaskGraphState
+---@field EATTaskGraphsState_Init int32
+---@field EATTaskGraphsState_Process int32
+---@field EATTaskGraphsState_End int32

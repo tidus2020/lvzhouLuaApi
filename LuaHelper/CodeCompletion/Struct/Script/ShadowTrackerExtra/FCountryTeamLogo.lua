@@ -1,0 +1,8 @@
+---@class FCountryTeamLogo
+---@field TeamNo int32
+---@field TeamName FString
+---@field ShortTeamName FString
+---@field MinTeamLogoPath FString
+---@field MiddleTeamLogoPath FString
+---@field MaxTeamLogoPath FString
+---@field TeamColor FColor

@@ -1,0 +1,5 @@
+---@class EUGCHPBarShowMode
+---@field Always int32
+---@field TakeDamage int32
+---@field BeAimAt int32
+---@field LockPlayer int32

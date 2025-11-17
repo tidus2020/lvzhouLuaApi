@@ -1,0 +1,4 @@
+---@class UTrueTypeFontFactory:UTextureFactory
+---@field ImportOptions UFontImportOptions
+---@field bPropertiesConfigured bool
+---@field bFontSelected bool

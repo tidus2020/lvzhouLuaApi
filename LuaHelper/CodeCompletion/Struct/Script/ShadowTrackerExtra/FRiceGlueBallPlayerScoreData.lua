@@ -1,0 +1,3 @@
+---@class FRiceGlueBallPlayerScoreData
+---@field PlayerCharacter ASTExtraBaseCharacter
+---@field Score int32

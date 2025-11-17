@@ -1,0 +1,3 @@
+---@class FItemTagList_TabRes
+---@field TagListID int32
+---@field TagList FString

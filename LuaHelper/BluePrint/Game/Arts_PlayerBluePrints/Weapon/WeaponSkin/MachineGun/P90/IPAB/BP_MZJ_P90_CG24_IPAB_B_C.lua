@@ -1,0 +1,1 @@
+---@class BP_MZJ_P90_CG24_IPAB_B_C:BP_MZJ_P90_CG17_C

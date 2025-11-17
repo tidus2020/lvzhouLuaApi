@@ -1,0 +1,3 @@
+---@class ATestBeaconClient:AOnlineBeaconClient
+---@field ServerPong:fun()
+---@field ClientPing:fun()

@@ -1,0 +1,4 @@
+---@class UBTTask_BlueprintBase:UBTTaskNode
+---@field AIOwner AAIController
+---@field ActorOwner AActor
+---@field bShowPropertyDetails uint8

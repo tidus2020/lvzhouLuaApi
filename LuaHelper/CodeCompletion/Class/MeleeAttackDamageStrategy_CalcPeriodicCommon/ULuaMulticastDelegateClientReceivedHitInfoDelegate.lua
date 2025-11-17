@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateClientReceivedHitInfoDelegate
+---@field Add:fun(Callback:fun(DamageStrategy:UMeleeAttackDamageStrategyBase,HitResults:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageStrategy:UMeleeAttackDamageStrategyBase,HitResults:ULuaArrayHelper),DelegateWrapper:UObject)

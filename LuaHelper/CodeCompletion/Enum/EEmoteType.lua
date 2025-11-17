@@ -1,0 +1,4 @@
+---@class EEmoteType
+---@field AnimationEmote int32
+---@field SkillEmote int32
+---@field PairEmote int32

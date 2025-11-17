@@ -1,0 +1,3 @@
+---@class FTotalDamageReport
+---@field GameNumber FString
+---@field TotalDamageRecord ULuaArrayHelper

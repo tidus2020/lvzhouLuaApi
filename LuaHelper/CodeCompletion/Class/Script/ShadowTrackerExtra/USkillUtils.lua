@@ -1,0 +1,11 @@
+---@class USkillUtils:UObject
+---@field ReadIntFromSkillBlackBoard fun(InOwnerSkillManager:UUTSkillManagerComponent,InSkill:UUTSkillBaseWidget,Selector:FUAEBlackboardKeySelector,DefaultVal:int32):int32
+---@field WriteIntToSkillBlackBoard fun(InOwnerSkillManager:UUTSkillManagerComponent,InSkill:UUTSkillBaseWidget,InValue:int32,Selector:FUAEBlackboardKeySelector,CreateIfNotExists:bool)
+---@field DamageEventFactory fun(damageType:EDamageType):FSTPointDamageEvent
+---@field QuickFireEvent_TerminateShrinkCircle fun(Actor:AActor,TerminatorTag:FString)
+---@field QuickFireEvent_SpawnActorAtLocation fun(Actor:AActor,loc:FVector,ExtraInfoTag:FString)
+---@field QuickFireEvent_UseItem fun(Actor:AActor,ID:int32,loc:FVector,playerKey:FString)
+---@field GetPlayerController fun(OwnerPawn:AActor):ASTExtraPlayerController
+---@field GetMeshCompFromCharacter fun(pChar:AActor,MeshTagName:FName):UMeshComponent
+---@field GetParticleComps fun(UserActor:AActor,ParticleTagName:FName,OutParArr:ULuaArrayHelper):ULuaArrayHelper
+---@field IsCurUseGrenade fun(pChar:ASTExtraBaseCharacter):bool

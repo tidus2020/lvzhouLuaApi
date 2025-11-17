@@ -1,0 +1,4 @@
+---@class FAnimUpdateRateOptimizationAdapterParam
+---@field DisableUpdateRateOptimizationRangeSquared float
+---@field DisableUpdateRateOptimizationLOD int32
+---@field AdapterUpdateInterval float

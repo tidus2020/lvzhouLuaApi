@@ -1,0 +1,5 @@
+---@class EHomeAvatarDisplayType
+---@field EAvatar int32
+---@field EVehicle int32
+---@field EBoat int32
+---@field EWeapon int32

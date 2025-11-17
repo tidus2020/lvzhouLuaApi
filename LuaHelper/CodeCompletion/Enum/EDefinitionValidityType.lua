@@ -1,0 +1,8 @@
+---@class EDefinitionValidityType
+---@field IsValid int32
+---@field RangeError int32
+---@field AttrNameEmpty int32
+---@field CommentEmpty int32
+---@field AttrNameNumeric int32
+---@field ContainsIllegal int32
+---@field InvalidValueType int32

@@ -1,0 +1,8 @@
+---@class UUAESkillAction_AddArmLengthAdditiveOffset:UUAESkillAction
+---@field CameraDataName FName
+---@field bEnable bool
+---@field bLerpAdditive bool
+---@field AdditiveOffset float
+---@field AdditiveOffsetCurve UCurveFloat
+---@field OperateType ECameraDataOperateType
+---@field bResetRecover bool

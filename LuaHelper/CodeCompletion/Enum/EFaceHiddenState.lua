@@ -1,0 +1,4 @@
+---@class EFaceHiddenState
+---@field Show_SuitHead int32
+---@field Show_Default int32
+---@field Show_Baked int32

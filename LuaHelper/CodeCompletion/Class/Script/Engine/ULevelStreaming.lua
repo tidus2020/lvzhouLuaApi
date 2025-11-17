@@ -1,0 +1,36 @@
+---@class ULevelStreaming:UObject
+---@field GetLevelScriptActor:fun():ALevelScriptActor
+---@field CreateInstance:fun(UniqueInstanceName:FString):ULevelStreaming
+---@field IsStreamingStatePending:fun():bool
+---@field IsLevelLoaded:fun():bool
+---@field IsLevelVisible:fun():bool
+---@field GetLoadedLevel:fun():ULevel
+---@field GetWorldAssetPackageFName:fun():FName
+---@field PackageName_DEPRECATED FName
+---@field WorldAsset UWorld
+---@field PackageNameToLoad FName
+---@field LODPackageNames ULuaArrayHelper
+---@field LevelTransform FTransform
+---@field LevelStreamingInfo FLevelLoadConditionInfo
+---@field bShouldBeVisibleInEditor uint8
+---@field bLocked uint8
+---@field bShouldBeLoaded uint8
+---@field bShouldBeVisible uint8
+---@field bIsStatic uint8
+---@field bShouldBlockOnLoad uint8
+---@field LevelLODIndex int32
+---@field bDisableDistanceStreaming uint8
+---@field bDrawOnLevelStatusMap uint8
+---@field DrawColor_DEPRECATED FColor
+---@field LevelColor FLinearColor
+---@field EditorStreamingVolumes ULuaArrayHelper
+---@field MinTimeBetweenVolumeUnloadRequests float
+---@field Keywords ULuaArrayHelper
+---@field OnLevelLoaded ULuaMulticastDelegateOnLevelLoaded
+---@field OnLevelUnloaded ULuaMulticastDelegateOnLevelUnloaded
+---@field OnLevelShown ULuaMulticastDelegateOnLevelShown
+---@field OnLevelHidden ULuaMulticastDelegateOnLevelHidden
+---@field LoadedLevel ULevel
+---@field PendingUnloadLevel ULevel
+---@field UnloadingLevels ULuaArrayHelper
+---@field FolderPath FName

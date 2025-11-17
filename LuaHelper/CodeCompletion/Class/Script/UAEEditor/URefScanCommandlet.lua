@@ -1,0 +1,4 @@
+---@class URefScanCommandlet:UCommandlet
+---@field InPakConfigListFile FString
+---@field InParsedConfigFile FString
+---@field bOpenDebug bool

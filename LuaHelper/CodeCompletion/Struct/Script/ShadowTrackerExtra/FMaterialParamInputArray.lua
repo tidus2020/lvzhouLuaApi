@@ -1,0 +1,3 @@
+---@class FMaterialParamInputArray
+---@field ParamInputItem ULuaArrayHelper
+---@field TargetActor AActor

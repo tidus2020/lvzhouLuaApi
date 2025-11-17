@@ -1,0 +1,21 @@
+---@class UGenerator:UObject
+---@field SetEmptyDefaultValue fun(Str:FString,DefaultValue:FString):FString
+---@field AddContinueLabel fun(Branch:FString,InIndent:FString):FString
+---@field CommentCode:fun(Code:FString):FString
+---@field GetFunctionName:fun(DesiredName:FString):FString
+---@field ProvideFunction:fun(DesiredName:FString,Code:FString):FString
+---@field AddReservedWord:fun(InWord:FString)
+---@field AddLoopTrap:fun(Branch:FString,InBlock:UBlock):FString,FString
+---@field StatementToCode:fun(InBlock:UBlock,Name:FString):FString
+---@field BlockToCode:fun(InBlock:UBlock,Opt_ThisOnly:bool):FBlockCode
+---@field ValueToCode:fun(InBlock:UBlock,Name:FString,OuterOrder:ELuaOrder):FString
+---@field WorkspaceToCode:fun(WorkSpace:UWorkSpace):FString
+---@field INFINITE_LOOP_TRAP FString
+---@field NameDB UNameDB
+---@field INDENT FString
+---@field STATEMENT_PREFIX FString
+---@field STATEMENT_SUFFIX FString
+---@field IsInitialized bool
+---@field FUNCTION_NAME_PLACEHOLDER_ FString
+---@field Definitions ULuaMapHelper
+---@field FunctionNames_ ULuaMapHelper

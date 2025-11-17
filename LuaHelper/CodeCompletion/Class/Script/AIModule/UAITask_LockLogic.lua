@@ -1,0 +1,1 @@
+---@class UAITask_LockLogic:UAITask

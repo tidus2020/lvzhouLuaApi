@@ -1,0 +1,12 @@
+---@class UBackpackLobbyEmoteBaseHandle:UBattleItemHandleBase
+---@field GetSeqAsset:fun(devicelevel:int32):ULevelSequence
+---@field GetAnimAsset:fun():UAnimationAsset
+---@field GetEmoteResource:fun(sex:int32,islongscreen:int32,devicelevel:int32):ULuaSetHelper
+---@field AnimAsset UAnimationAsset
+---@field bLoopAnimation bool
+---@field bSyncLoad bool
+---@field bIsResetTransform bool
+---@field OriginTransform FTransform
+---@field SequenceLoopCOunt int32
+---@field SeqConfig ULuaArrayHelper
+---@field BoundScale float

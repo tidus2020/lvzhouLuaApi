@@ -1,0 +1,3 @@
+---@class EAreaTagPossessorType
+---@field PossessorType_None int32
+---@field PossessorType_Spot int32

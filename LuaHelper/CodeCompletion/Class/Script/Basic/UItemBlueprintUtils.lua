@@ -1,0 +1,26 @@
+---@class UItemBlueprintUtils:UObject
+---@field GetItemMaxQuality:fun():int32
+---@field GetBPTableNameByItemID:fun(DefineID:FItemDefineID):FString
+---@field RemoveComponentByClass fun(TargetActor:AActor,TemplateClass:UClass)
+---@field AddComponentByClass fun(TargetActor:AActor,TemplateClass:UClass):UActorComponent
+---@field CommonHasTag:fun(ItemID:int32,TagName:FName):bool
+---@field IsVirtualItemType:fun(ItemType:int32):bool
+---@field IsVirtualItemID:fun(ItemID:int32):bool
+---@field InitItemTag:fun()
+---@field GetItemTag:fun(itemID:int32,TagName:FName):FTagOneItem
+---@field HasTagMain:fun(itemID:int32,TagName:FName):bool
+---@field HasTagSub:fun(itemID:int32,TagName:FName):bool
+---@field HasTag:fun(itemID:int32,TagName:FName):bool
+---@field VirtualItemType int32
+---@field ItemTypeMap ULuaMapHelper
+---@field ItemTag ULuaMapHelper
+---@field ItemWeight ULuaMapHelper
+---@field ItemDescName FString
+---@field ItemTableName FString
+---@field ItemTagTableName FString
+---@field EmoteBPTableName FString
+---@field AttachTableName FString
+---@field UGCItemTableName FString
+---@field UGCVirtualItemTableName FString
+---@field LobbyAvatarExtEffectTableName FString
+---@field GenericAbilityBPTableName FString

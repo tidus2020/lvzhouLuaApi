@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateHomelandMasterPlayerEnter
+---@field Add:fun(Callback:fun(UID:uint64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UID:uint64),DelegateWrapper:UObject)

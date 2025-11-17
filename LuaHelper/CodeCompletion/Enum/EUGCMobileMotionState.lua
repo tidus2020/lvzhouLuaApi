@@ -1,0 +1,4 @@
+---@class EUGCMobileMotionState
+---@field Forward int32
+---@field PauseBack int32
+---@field Pause int32

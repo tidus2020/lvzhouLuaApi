@@ -1,0 +1,8 @@
+---@class USsfStaticMeshImportData:USsfMeshImportData
+---@field StaticMeshLODGroup FName
+---@field bRemoveDegenerates uint8
+---@field bBuildAdjacencyBuffer uint8
+---@field bBuildReversedIndexBuffer uint8
+---@field bGenerateLightmapUVs uint8
+---@field bUseHighPrecisionTangentBasis uint8
+---@field bAutoGenerateCollision uint8

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDelegateOnLoaded
+---@field Add:fun(Callback:fun(url:FString,ErrorCode:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(url:FString,ErrorCode:int32),DelegateWrapper:UObject)

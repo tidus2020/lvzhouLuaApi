@@ -1,0 +1,3 @@
+---@class FWeaponAttrModifyConfig
+---@field ModifyConfigID FString
+---@field WeaponAttrModifiers ULuaArrayHelper

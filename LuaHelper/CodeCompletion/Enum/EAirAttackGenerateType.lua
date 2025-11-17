@@ -1,0 +1,5 @@
+---@class EAirAttackGenerateType
+---@field None int32
+---@field Ringtaw int32
+---@field Outsider int32
+---@field RandomExcludeNone int32

@@ -1,0 +1,5 @@
+---@class FShooterDSCacheData
+---@field ShootID uint32
+---@field ImpactPoint FVector
+---@field KillerShootTimeMoveRepFrameID uint8
+---@field ShootPackageDelayTime float

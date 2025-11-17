@@ -1,0 +1,3 @@
+---@class UUAELuaCheckCommandlet:UCommandlet
+---@field LuaDirList ULuaArrayHelper
+---@field EntryFile FString

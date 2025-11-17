@@ -1,0 +1,3 @@
+---@class UShootVictimAntiCheatAsset:UObject
+---@field BoneGeoms ULuaMapHelper
+---@field OrigPath FString

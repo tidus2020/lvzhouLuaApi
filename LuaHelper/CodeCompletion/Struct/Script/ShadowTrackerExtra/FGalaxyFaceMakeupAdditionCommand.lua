@@ -1,0 +1,3 @@
+---@class FGalaxyFaceMakeupAdditionCommand
+---@field MakeupCommand FString
+---@field MakeupAdditionCommands ULuaArrayHelper

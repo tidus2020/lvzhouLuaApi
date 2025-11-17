@@ -1,0 +1,3 @@
+---@class FDropItemPositionGenerator_CustomFunction
+---@field CustomFunction FDIPG_FunctionName
+---@field bFillWithLastElement bool

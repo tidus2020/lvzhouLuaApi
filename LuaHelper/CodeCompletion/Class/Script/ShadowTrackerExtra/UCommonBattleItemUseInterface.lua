@@ -1,0 +1,4 @@
+---@class UCommonBattleItemUseInterface:UInterface
+---@field OnDisuseV2:fun() @当物品被取消使用; 与 UseItem 对应，用于清理状态; 应当支持多次调用，不产生额外副作用，移除物品时自动调用; 可重载并自定义; DS 被调用
+---@field OnUseV2:fun() @当物品被使用; 可重载并自定义; DS 被调用
+---@field CanUseV2:fun():bool @能否使用物品; 可重载并自定义; DS 被调用;; @return物品是否能够被使用

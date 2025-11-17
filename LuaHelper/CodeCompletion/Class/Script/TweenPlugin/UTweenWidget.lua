@@ -1,0 +1,13 @@
+---@class UTweenWidget:UTweenBase
+---@field DoFadeByCurve fun(TweenName:FString,DurTime:float,Widget:UWidget,End:float,Curve:UCurveFloat,PlayMode:ETweenPlayMode):UTweenWidget
+---@field DoFade fun(TweenName:FString,DurTime:float,Widget:UWidget,End:float,EaseType:EEaseType,PlayMode:ETweenPlayMode):UTweenWidget
+---@field DoLocalScaleByCurve fun(TweenName:FString,DurTime:float,Widget:UWidget,End:FVector2D,Curve:UCurveFloat,PlayMode:ETweenPlayMode):UTweenWidget
+---@field DoLocalScale fun(TweenName:FString,DurTime:float,Widget:UWidget,End:FVector2D,EaseType:EEaseType,PlayMode:ETweenPlayMode):UTweenWidget
+---@field DoLocalAngleByCurve fun(TweenName:FString,DurTime:float,Widget:UWidget,End:float,Curve:UCurveFloat,PlayMode:ETweenPlayMode):UTweenWidget
+---@field DoLocalAngle fun(TweenName:FString,DurTime:float,Widget:UWidget,End:float,EaseType:EEaseType,PlayMode:ETweenPlayMode):UTweenWidget
+---@field DoLocalMoveByCurve fun(TweenName:FString,DurTime:float,Widget:UWidget,End:FVector2D,Curve:UCurveFloat,PlayMode:ETweenPlayMode):UTweenWidget
+---@field DoLocalMove fun(TweenName:FString,DurTime:float,Widget:UWidget,End:FVector2D,EaseType:EEaseType,PlayMode:ETweenPlayMode):UTweenWidget
+---@field OnStart ULuaMulticastDelegateOnStart
+---@field OnUpdate ULuaMulticastDelegateOnUpdate
+---@field OnComplete ULuaMulticastDelegateOnComplete
+---@field OnPause ULuaMulticastDelegateOnPause

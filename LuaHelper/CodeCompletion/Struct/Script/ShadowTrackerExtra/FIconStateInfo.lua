@@ -1,0 +1,3 @@
+---@class FIconStateInfo
+---@field HasProgressBar bool
+---@field SkillIconStateMap ULuaMapHelper

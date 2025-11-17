@@ -1,0 +1,2 @@
+---@class UTriggerAction_OverrideProduceID:UTriggerAction
+---@field OverrideProduceIDConfigInfos ULuaArrayHelper

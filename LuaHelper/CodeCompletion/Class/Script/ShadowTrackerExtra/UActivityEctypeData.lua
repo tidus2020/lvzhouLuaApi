@@ -1,0 +1,24 @@
+---@class UActivityEctypeData:URepViaPCNetAlienationData
+---@field GetChangeStateDelegate:fun():ULuaMulticastDelegateReturnValue
+---@field BP_PreDestroy:fun()
+---@field OnRep_CurrentActorStateIndex:fun()
+---@field RestoreState:fun(PC:ASTExtraPlayerController)
+---@field JumpToState:fun(StateName:FName,EnterTime:float,bPause:bool)
+---@field GetCurrentStateTime:fun():float
+---@field GetCurrentStateName:fun():FName
+---@field ReciveQuit:fun(PC:ASTExtraPlayerController,Reason:EActivityEctypeQuitReason)
+---@field ReciveJoin:fun(PC:ASTExtraPlayerController)
+---@field GetTimeStamp:fun():float
+---@field GetMasterComp:fun():UActivityEctypeSystemComponent
+---@field GetMasterActor:fun():AActor
+---@field GetPC:fun():ULuaArrayHelper
+---@field ReceiveEndPlay:fun()
+---@field ReciveBeginPlay:fun()
+---@field IsRelativeFor:fun(PC:ASTExtraPlayerController):bool
+---@field RepInfo FFActivityStateEctypeRep
+---@field OnActivityActorChangeState ULuaMulticastDelegateOnActivityActorChangeState
+---@field ServeEnterSequenceTime float
+---@field LocalRepInfo FFActivityStateEctypeRep
+---@field Value FRegistPossessValue
+---@field Master UActivityEctypeSystemComponent
+---@field EctypePCs ULuaArrayHelper

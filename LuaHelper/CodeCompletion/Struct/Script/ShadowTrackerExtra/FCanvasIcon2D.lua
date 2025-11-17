@@ -1,0 +1,6 @@
+---@class FCanvasIcon2D
+---@field Texture UTexture2D
+---@field U float
+---@field V float
+---@field UL float
+---@field VL float

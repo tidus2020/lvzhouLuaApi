@@ -1,0 +1,2 @@
+---@class FAddonNodeActionFunctionCallFunctionSelector
+---@field FuncName FName

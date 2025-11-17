@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShouldHideChanged
+---@field Add:fun(Callback:fun(ShouldHide:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ShouldHide:bool),DelegateWrapper:UObject)

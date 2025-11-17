@@ -1,0 +1,4 @@
+---@class AVehicleAssetCheckTool:AActor
+---@field PropertyQuery:fun()
+---@field ResultFilePath FString
+---@field VehicleSkinTable UUAEDataTable

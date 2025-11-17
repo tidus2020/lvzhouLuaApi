@@ -1,0 +1,16 @@
+---@class UPESkillWidget:UUAEUserWidget
+---@field GetSkillIcon:fun():FSoftObjectPath @获取技能图标; 生效范围C; @return 技能图标
+---@field GetSkillDetail:fun():FString @获取技能描述; 生效范围C; @return 技能描述
+---@field GetSkillName:fun():FName @获取技能名字; 生效范围C; @return 技能名字
+---@field RefreshSkillUI:fun() @刷新当前UI绑定的控件的内容; 生效范围C
+---@field BindImageAndTextForSkillNameAndIcon:fun(IconImage:UImage,NameText:UTextBlock,DescribeText:UTextBlock) @绑定用于显示技能图标、名字、描述的控件; 生效范围C; @param IconImage 图标控件; @param NameText 名字控件; @param DescribeText 描述控件
+---@field GetCurrentSkill:fun():UPersistEffectSkill @获取当前绑定的技能; 生效范围C; @return 当前绑定的技能
+---@field BindToSlot:fun(Comp:UPersistBaseComponent,SlotName:FGameplayTag) @将技能绑定到指定PE组件的指定Slot上; 生效范围C; @param Comp 绑定的组件; @param SlotName 绑定的槽位
+---@field GetLuaModule:fun():FString
+---@field BoundIconImage UImage
+---@field BoundNameText UTextBlock
+---@field BoundDescribeText UTextBlock
+---@field PESkillSlot FGameplayTag
+---@field bAutoBindToLocalPCCharacter bool
+---@field OwnerSkill UPersistEffectSkill
+---@field BindComponent UPersistBaseComponent

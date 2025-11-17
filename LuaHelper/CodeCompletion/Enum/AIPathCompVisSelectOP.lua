@@ -1,0 +1,4 @@
+---@class AIPathCompVisSelectOP
+---@field AIPathCompVisSelectOP_None int32
+---@field AIPathCompVisSelectOP_SelectNextNode int32
+---@field AIPathCompVisSelectOP_UnselectNextNode int32

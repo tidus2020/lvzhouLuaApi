@@ -1,0 +1,19 @@
+---@class UGCM_CoverArchive_Popups_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Image_0 UImage
+---@field NewButton_Cancel UNewButton
+---@field NewButton_Close UNewButton
+---@field NewButton_Cover UNewButton
+---@field SizeBox_Cancel USizeBox
+---@field SizeBox_OK USizeBox
+---@field Text_cancel UTextBlock
+---@field Text_ok UTextBlock
+---@field TextBlock_Tips UTextBlock
+---@field TextBlock_Title UTextBlock
+---@field UGCM_But04_UIBP UGCM_But04_UIBP_C
+---@field UGCM_But04_UIBP_0 UGCM_But04_UIBP_C
+---@field UGCM_Common_PopupBG_UIBP UGCM_Common_PopupBG_UIBP_C
+---@field UGCM_CoverArchive_Item_01 UGCM_CoverArchive_Item_UIBP_C
+---@field UGCM_CoverArchive_Item_02 UGCM_CoverArchive_Item_UIBP_C
+---@field UGCM_Message_PopupsBG2_UIBP UGCM_Message_PopupsBG2_UIBP_C
+---@field WidgetSwitcher_Cover UWidgetSwitcher

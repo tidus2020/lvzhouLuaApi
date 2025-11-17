@@ -1,0 +1,6 @@
+---@class EConstructRuleType
+---@field ECRT_POSITIONING int32
+---@field ECRT_VALIDATING int32
+---@field ECRT_DATA int32
+---@field ECRT_BATCH_POSITIONING int32
+---@field ECRT_MAX int32

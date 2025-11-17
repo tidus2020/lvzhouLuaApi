@@ -1,0 +1,32 @@
+---@class AInfectionTDM_GameState:ABRGameStateTeam_DeathMatch
+---@field LuaRemovePlayerStateData:fun(PlayerKey:int64)
+---@field LuaUpdatePlayerBattleData:fun(PlayerBattleData:FTDMPlayerBattleData)
+---@field LuaAddPlayerStateData:fun(PlayerStateData:FDeathMatchPlayerStateData)
+---@field LuaOnKilled:fun(Killer:AController,Victim:AController,DamageEvent:FDamageEvent)
+---@field LuaTick:fun()
+---@field FindOneSameCampPlayer:fun(MyPlayerKey:int64,MyCampType:EInfectionCampType):int64
+---@field GetCampPlayerCount:fun(CampType:EInfectionCampType):int32
+---@field GetCampPlayerStateList:fun(OutList:ULuaArrayHelper,CampType:EInfectionCampType):ULuaArrayHelper
+---@field BroadcastBGMState:fun(StateName:FString)
+---@field LuaAddPlayerRoundScore:fun(PlayerController:AController,AddScore:int32,bIsAssist:bool)
+---@field LuaTlogAddAssitTimes:fun(Assister:AController)
+---@field LuaSendAssistKillScore:fun(AssisterKey:int32,AssistType:int32,ScoreReasonID:int32):int32
+---@field LuaCalAssistKillScore:fun(AssistType:int32,ScoreReasonID:int32):int32,int32
+---@field LuaSendPlayerKillScore:fun(KillerPlayerKey:int32,VictimerPlayerKey:int32,KillerType:int32,VictimerType:int32,DamageType:int32,DamagePosition:int32,ScoreReasonID:int32,HeadShotID:int32)
+---@field LuaCalPlayerKillScore:fun(KillerType:int32,VictimerType:int32,DamageType:int32,DamagePosition:int32,ScoreReasonID:int32,HeadShotID:int32):int32,int32,int32
+---@field OnKilled_Implementation:fun(Killer:AController,Victim:AController,DamageEvent:FDamageEvent)
+---@field InfectionTDMStateDelegate__DelegateSignature:fun(StateName:FString)
+---@field InfectionTDMStateChanged ULuaMulticastDelegateInfectionTDMStateChanged
+---@field BGMState FString
+---@field LuaTickFreq float
+---@field MaxRage float
+---@field RageAddTimeByHumanKill float
+---@field RageAddTimeByHumanCount float
+---@field RageAddRateByHumanCount float
+---@field RageAddTimeBySuperKill float
+---@field RageAddTimeBySuperCount float
+---@field RageAddRateBySuperCount float
+---@field RageAddTimeByInfecCount float
+---@field RageAddRateByDamage float
+---@field HumanCampTypeMap ULuaArrayHelper
+---@field InfectedCampTypeMap ULuaArrayHelper

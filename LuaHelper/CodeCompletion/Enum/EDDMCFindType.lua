@@ -1,0 +1,5 @@
+---@class EDDMCFindType
+---@field DDMCFT_ALL int32
+---@field DDMCFT_RPC int32
+---@field DDMCFT_REP int32
+---@field DDMCFT_NONE int32

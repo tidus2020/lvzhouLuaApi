@@ -1,0 +1,6 @@
+---@class ShinyCard_ZZDH_Item_UIBP_C:UUAEUserWidget
+---@field PreConstruct:fun(IsDesignTime:bool)
+---@field DX_Loop UWidgetAnimation
+---@field Image_BG UImage
+---@field Image_CardFrame UImage
+---@field MaskBox_14 UMaskBox

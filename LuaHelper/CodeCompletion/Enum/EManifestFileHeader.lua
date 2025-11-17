@@ -1,0 +1,3 @@
+---@class EManifestFileHeader
+---@field STORED_RAW int32
+---@field STORED_COMPRESSED int32

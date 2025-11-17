@@ -1,0 +1,5 @@
+---@class FNavigationSegmentLink
+---@field LeftStart FVector
+---@field LeftEnd FVector
+---@field RightStart FVector
+---@field RightEnd FVector

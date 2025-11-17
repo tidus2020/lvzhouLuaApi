@@ -1,0 +1,3 @@
+---@class ULuaDelegatePCShowTipsDelegate
+---@field Add:fun(Callback:fun(Widget:UUAEUserWidget,TipsID:int32,TipConfig:FAdvancedTipConfig),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Widget:UUAEUserWidget,TipsID:int32,TipConfig:FAdvancedTipConfig),DelegateWrapper:UObject)

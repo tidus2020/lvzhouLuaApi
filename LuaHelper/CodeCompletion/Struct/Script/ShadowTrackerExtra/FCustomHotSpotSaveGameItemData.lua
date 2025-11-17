@@ -1,0 +1,2 @@
+---@class FCustomHotSpotSaveGameItemData
+---@field PositionInteractionDataList ULuaArrayHelper

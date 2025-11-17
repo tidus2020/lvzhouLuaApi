@@ -1,0 +1,2 @@
+---@class FSTPointDamageEvent
+---@field ItemID int32

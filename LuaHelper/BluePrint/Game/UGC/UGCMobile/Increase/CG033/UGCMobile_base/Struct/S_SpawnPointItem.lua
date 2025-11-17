@@ -1,0 +1,4 @@
+---@class S_SpawnPointItem
+---@field SpawnPointActorUID int32
+---@field SpawnRate int32
+---@field SpawnPriority int32

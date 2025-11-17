@@ -1,0 +1,6 @@
+---@class FLinkStyleResPC_TabRes
+---@field StyleName FString
+---@field FontPath FString
+---@field FontSize int32
+---@field FontColor FString
+---@field UnderLine bool

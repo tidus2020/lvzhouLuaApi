@@ -1,0 +1,4 @@
+---@class UUAESkillAction_ChangeMovSpeed:UUAESkillAction
+---@field RealDoAction_Internal:fun():bool
+---@field UndoAction_Internal:fun()
+---@field DestSpeedPercentage float

@@ -1,0 +1,2 @@
+---@class UVirtualJoystickResource:UObject
+---@field BrushList ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FAiModelContact
+---@field ShooterUID uint64
+---@field VictimUID uint64
+---@field AiTypeFlag uint16

@@ -1,0 +1,4 @@
+---@class FESPEvtRound
+---@field bTriggered bool
+---@field TriggerTime float
+---@field EvtHandles ULuaArrayHelper

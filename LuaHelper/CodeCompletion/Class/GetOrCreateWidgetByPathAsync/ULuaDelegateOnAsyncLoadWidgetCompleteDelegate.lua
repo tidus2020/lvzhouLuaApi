@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnAsyncLoadWidgetCompleteDelegate
+---@field Add:fun(Callback:fun(Widget:UUserWidget,WidgetClass:UClass),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Widget:UUserWidget,WidgetClass:UClass),DelegateWrapper:UObject)

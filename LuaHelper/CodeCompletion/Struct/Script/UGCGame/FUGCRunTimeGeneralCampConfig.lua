@@ -1,0 +1,10 @@
+---@class FUGCRunTimeGeneralCampConfig
+---@field UGCPlayerSpawnPointSelectionMethod EUGCPlayerSpawnPointSelectionMethod
+---@field UGCPlayerRespawnPointSelectionMethod EUGCPlayerRespawnPointSelectionMethod
+---@field DesignateRespawnLocation FVector
+---@field DesignatedSpawnLocation FVector
+---@field DesignatedPlayerStartID uint8
+---@field bIsRandomPlayerStartIDWithMultiChoise bool
+---@field bIsPlayerDirectlyDie bool
+---@field CampPlayerStartInfos ULuaMapHelper
+---@field DeadDropType EUGCDeadDropType

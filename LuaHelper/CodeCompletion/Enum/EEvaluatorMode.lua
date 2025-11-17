@@ -1,0 +1,4 @@
+---@class EEvaluatorMode
+---@field EM_Standard int32
+---@field EM_Freeze int32
+---@field EM_DelayedFreeze int32

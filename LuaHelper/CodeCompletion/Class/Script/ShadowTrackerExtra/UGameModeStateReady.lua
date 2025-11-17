@@ -1,0 +1,8 @@
+---@class UGameModeStateReady:UGameModeState
+---@field GetIsStopJoin:fun():bool
+---@field StopJoin:fun()
+---@field AutoGroupParachuteTeamTime float
+---@field StopJoinTime float
+---@field ForceStartCountDownTime float
+---@field bCanSendStopJoin bool
+---@field bShouldStartReadyCountDown bool

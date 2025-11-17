@@ -1,0 +1,5 @@
+---@class FGameEMPZoneData
+---@field EffectRadius float
+---@field EMPLoc FVector
+---@field ZoneState EEMPZoneState
+---@field Index int32

@@ -1,0 +1,10 @@
+---@class UCableCarShaftControllerComp:UActorComponent
+---@field ServerRunCableCar:fun()
+---@field EndCableCarShaft AActor
+---@field CableCarClass UClass
+---@field CableCarStartOffset FVector
+---@field EndCableCarShaftLocation FVector
+---@field DescentHeight float
+---@field SpawnTimeAfterCableCarRun float
+---@field SpawnedCableCarControllerComps ULuaArrayHelper
+---@field ErrorCableCarData FCableCarData

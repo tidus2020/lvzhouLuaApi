@@ -1,0 +1,5 @@
+---@class UTileMapBlueprintLibrary:UBlueprintFunctionLibrary
+---@field MakeTile fun(TileIndex:int32,TileSet:UPaperTileSet,bFlipH:bool,bFlipV:bool,bFlipD:bool):FPaperTileInfo
+---@field BreakTile fun(Tile:FPaperTileInfo,TileIndex:int32,TileSet:UPaperTileSet,bFlipH:bool,bFlipV:bool,bFlipD:bool):int32:UPaperTileSet:bool:bool:bool
+---@field GetTileTransform fun(Tile:FPaperTileInfo):FTransform
+---@field GetTileUserData fun(Tile:FPaperTileInfo):FName

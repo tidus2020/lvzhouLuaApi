@@ -1,0 +1,4 @@
+---@class EAndroidAntVerbosity
+---@field Quiet int32
+---@field Normal int32
+---@field Verbose int32

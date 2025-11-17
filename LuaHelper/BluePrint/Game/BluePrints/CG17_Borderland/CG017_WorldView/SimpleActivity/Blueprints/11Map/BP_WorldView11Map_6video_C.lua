@@ -1,0 +1,3 @@
+---@class BP_WorldView11Map_6video_C:BP_SimpleActivityBase_C
+---@field UserConstructionScript:fun()
+---@field ActorSequence UActorSequenceComponent

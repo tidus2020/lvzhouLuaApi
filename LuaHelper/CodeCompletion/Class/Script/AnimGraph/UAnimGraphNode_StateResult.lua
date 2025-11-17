@@ -1,0 +1,1 @@
+---@class UAnimGraphNode_StateResult:UAnimGraphNode_Root

@@ -1,0 +1,4 @@
+---@class FReplayParser_DanceFlow
+---@field EventTime float
+---@field UID int64
+---@field EmoteID int32

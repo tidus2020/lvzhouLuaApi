@@ -1,0 +1,4 @@
+---@class ENavCostDisplay
+---@field TotalCost int32
+---@field HeuristicOnly int32
+---@field RealCostOnly int32

@@ -1,0 +1,8 @@
+---@class USimpleConstructionScript:UObject
+---@field RootNodes ULuaArrayHelper
+---@field AllNodes ULuaArrayHelper
+---@field NodesRemovedInCompile ULuaArrayHelper
+---@field AllNodesIncludeEditorOnly ULuaArrayHelper
+---@field DefaultSceneRootNode USCS_Node
+---@field RootNode_DEPRECATED USCS_Node
+---@field ActorComponentNodes_DEPRECATED ULuaArrayHelper

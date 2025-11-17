@@ -1,0 +1,3 @@
+---@class FItemSocket_LostTomb_TabRes
+---@field ID int32
+---@field SocketList_a ULuaArrayHelper

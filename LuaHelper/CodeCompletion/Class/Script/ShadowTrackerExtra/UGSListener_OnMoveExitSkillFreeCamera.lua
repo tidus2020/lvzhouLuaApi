@@ -1,0 +1,2 @@
+---@class UGSListener_OnMoveExitSkillFreeCamera:UGSListenerBase
+---@field OnEnableMoveExitSkillFreeCamera:fun()

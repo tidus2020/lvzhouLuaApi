@@ -1,0 +1,6 @@
+---@class EPosUIShowType
+---@field All int32
+---@field MyTeam int32
+---@field OtherTeam int32
+---@field Observer int32
+---@field NotObserver int32

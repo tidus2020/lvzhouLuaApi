@@ -1,0 +1,17 @@
+---@class FMaterialInstanceBasePropertyOverrides
+---@field bOverride_OpacityMaskClipValue bool
+---@field bOverride_BlendMode bool
+---@field bOverride_ShadingModel bool
+---@field bOverride_DitheredLODTransition bool
+---@field bOverride_ForceOpaqueLevelPointIndirectLighting bool
+---@field bOverride_CastDynamicShadowAsMasked bool
+---@field bOverride_TwoSided bool
+---@field bOverride_ShadingRate bool
+---@field OpacityMaskClipValue float
+---@field BlendMode EBlendMode
+---@field ShadingModel EMaterialShadingModel
+---@field TwoSided uint8
+---@field DitheredLODTransition uint8
+---@field ForceOpaqueLevelPointIndirectLighting uint8
+---@field bCastDynamicShadowAsMasked uint8
+---@field ShadingRate EMaterialShadingRate

@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_Event:UAddonGraphNode_Base
+---@field Actions ULuaArrayHelper

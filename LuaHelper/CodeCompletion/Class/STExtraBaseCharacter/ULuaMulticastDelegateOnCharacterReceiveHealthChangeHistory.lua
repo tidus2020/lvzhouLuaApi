@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterReceiveHealthChangeHistory
+---@field Add:fun(Callback:fun(HealthChangeHistory:ULuaArrayHelper,bUseCache:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HealthChangeHistory:ULuaArrayHelper,bUseCache:bool),DelegateWrapper:UObject)

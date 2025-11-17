@@ -1,0 +1,3 @@
+---@class UTaskManagerGamePartConfig:UUGCGamePartConfig
+---@field TaskLineConfigList ULuaArrayHelper
+---@field TaskConfigList ULuaArrayHelper

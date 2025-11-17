@@ -1,0 +1,2 @@
+---@class FArcadeVehiclePostPhysxTick
+---@field Target UArcadeVehicleMovement

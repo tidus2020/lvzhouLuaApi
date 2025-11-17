@@ -1,0 +1,8 @@
+---@class UKismetProceduralMeshLibrary:UBlueprintFunctionLibrary
+---@field SliceProceduralMesh fun(InProcMesh:UProceduralMeshComponent,PlanePosition:FVector,PlaneNormal:FVector,bCreateOtherHalf:bool,OutOtherHalfProcMesh:UProceduralMeshComponent,CapOption:EProcMeshSliceCapOption,CapMaterial:UMaterialInterface):UProceduralMeshComponent
+---@field CopyProceduralMeshFromStaticMeshComponent fun(StaticMeshComponent:UStaticMeshComponent,LODIndex:int32,ProcMeshComponent:UProceduralMeshComponent,bCreateCollision:bool)
+---@field GetSectionFromStaticMesh fun(InMesh:UStaticMesh,LODIndex:int32,SectionIndex:int32,Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,Normals:ULuaArrayHelper,UVs:ULuaArrayHelper,Tangents:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper
+---@field CreateGridMeshTriangles fun(NumX:int32,NumY:int32,bWinding:bool,Triangles:ULuaArrayHelper):ULuaArrayHelper
+---@field ConvertQuadToTriangles fun(Triangles:ULuaArrayHelper,Vert0:int32,Vert1:int32,Vert2:int32,Vert3:int32)
+---@field CalculateTangentsForMesh fun(Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,UVs:ULuaArrayHelper,Normals:ULuaArrayHelper,Tangents:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field GenerateBoxMesh fun(BoxRadius:FVector,Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,Normals:ULuaArrayHelper,UVs:ULuaArrayHelper,Tangents:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper:ULuaArrayHelper

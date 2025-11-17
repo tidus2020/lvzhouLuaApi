@@ -1,0 +1,49 @@
+---@class UAnimInstanceBase:UAnimInstance
+---@field GetOwnerSimpleCharacter:fun():ASTExtraSimpleCharacter
+---@field GetOwnerBaseCharacter:fun():ASTExtraBaseCharacter
+---@field GetOwnerCharacter:fun():ASTExtraCharacter
+---@field GetNativeSubAnimInstanceReplaceType:fun():ESubAnimMapReplaceType
+---@field ForceUnInitFunctionModule:fun()
+---@field ForceInitFunctionModule:fun()
+---@field UpdateDirtyFunctionModule_Add:fun(DeltaSeconds:float)
+---@field UpdateDirtyFunctionModule_Remove:fun(DeltaSeconds:float)
+---@field UpdateDirtyFunctionModule:fun(DeltaSeconds:float)
+---@field ForceRemoveDirtyFunctionModule:fun()
+---@field RecycleFunctionModule:fun()
+---@field EmptyRemoveFMList:fun()
+---@field EmptyAddFMList:fun()
+---@field EmptyFMList:fun()
+---@field EmptyFunctionModule:fun()
+---@field ClearFunctionModule:fun()
+---@field CollectFunctionModule:fun()
+---@field PostUpdateFuntionModule:fun(DeltaSeconds:float)
+---@field UpdateFuntionModule_Async:fun(DeltaSeconds:float)
+---@field UpdateAnimInstanceAnimList:fun(bUpdate:bool)
+---@field PostUpdateFuntionModule_Process:fun(DeltaSeconds:float,bSyncUpdate:bool)
+---@field UpdateFuntionModule:fun(DeltaSeconds:float)
+---@field UpdateFuntionModuleByName:fun(DeltaSeconds:float,FunctionModuleName:FString,bSyncUpdate:bool)
+---@field UnInitFunctionModule:fun()
+---@field InitFunctionModule:fun()
+---@field HandleUpdateAnimAssetEvent:fun(UpdateAnimAssetEvent:EUpdateAnimAssetEvent)
+---@field SetParentAnimInstance:fun(InParentAnimInstance:UAnimInstance)
+---@field OnRecycled_BP:fun()
+---@field OnRespawned_BP:fun()
+---@field StopAllMontagesIncludeSub:fun(BlendOut:float)
+---@field UpdateWhenOnlyTickMontage_BP:fun(DeltaSeconds:float)
+---@field UpdateWhenOnlyTickMontage:fun(DeltaSeconds:float)
+---@field LastUpdateTime float
+---@field LastUpdateDeltaTime float
+---@field bUpdateWhenNotRender bool
+---@field UpdateAnimConditions ULuaArrayHelper
+---@field FunctionModuleWhenNotRender ULuaArrayHelper
+---@field OnMontageStoppedEvent ULuaMulticastDelegateOnMontageStoppedEvent
+---@field IsSyncGroupRoot_Toggle bool
+---@field IsFunctionModuleRoot bool
+---@field bNeedPostUpdateFMProcess bool
+---@field C_Character ASTExtraCharacter
+---@field C_BaseCharacter ASTExtraBaseCharacter
+---@field C_SimpleCharacter ASTExtraSimpleCharacter
+---@field AnimRefMap ULuaMapHelper
+---@field DebugActorWithUAEAnimlistComp UClass
+---@field bNeedUpdateAnimation bool
+---@field bUpdateMontageWhenNotUpdate bool

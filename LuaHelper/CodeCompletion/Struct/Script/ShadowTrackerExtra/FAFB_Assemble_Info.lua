@@ -1,0 +1,8 @@
+---@class FAFB_Assemble_Info
+---@field bAssembleRestricted bool
+---@field bClearingMaster bool
+---@field MasterID int32
+---@field AssembleRestrictedAvatarIDList ULuaArrayHelper
+---@field DynamicEquipedRestrictedSlotList ULuaArrayHelper
+---@field AssembleRestrictedSlotList ULuaArrayHelper
+---@field DefaultRestrictedSlotItemMap ULuaMapHelper

@@ -1,0 +1,7 @@
+---@class FSpawnWeaponAdditionalData
+---@field bAutoUseWhenGet bool
+---@field bAutoSwitchWhenUse bool
+---@field SpesificLogicGrenadeSlot FName
+---@field bDataRepLock bool
+---@field SwitchWeaponFlag int32
+---@field BulletTrackSkinConfig FWeaponVisualBulletClientModeConfigNew

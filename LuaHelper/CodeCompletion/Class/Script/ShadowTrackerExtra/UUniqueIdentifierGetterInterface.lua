@@ -1,0 +1,2 @@
+---@class UUniqueIdentifierGetterInterface:UInterface
+---@field GetUniqueIdentifier:fun(Context:UObject):FString

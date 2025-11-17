@@ -1,0 +1,2 @@
+---@class AAkVolumeSound:AVolume
+---@field AkAudioEvent UAkAudioEvent

@@ -1,0 +1,7 @@
+---@class FPlatformInterfaceData
+---@field DataName FName
+---@field Type EPlatformInterfaceDataType
+---@field IntValue int32
+---@field FloatValue float
+---@field StringValue FString
+---@field ObjectValue UObject

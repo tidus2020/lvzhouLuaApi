@@ -1,0 +1,6 @@
+---@class UPlaneReplaceInterface:UInterface
+---@field ReplacePlaneClient:fun(Plane:AActor)
+---@field ReplacePlaneServer:fun(Plane:AActor)
+---@field TickCheck:fun()
+---@field IfNeedReplace:fun():bool
+---@field ReplacePlane:fun()

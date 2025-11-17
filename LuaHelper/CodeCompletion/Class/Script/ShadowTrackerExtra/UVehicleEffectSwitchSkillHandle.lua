@@ -1,0 +1,21 @@
+---@class UVehicleEffectSwitchSkillHandle:UVehicleSkillBaseHandle
+---@field GetCurCD:fun():float
+---@field GetCurInCD:fun():bool
+---@field MultiChangeEffectIndex:fun(EffectIndex:int32)
+---@field SetCurEffectIndex:fun(NewIndex:int32)
+---@field ReqChangeEffectIndex:fun()
+---@field CheckShouldShowEffect:fun():bool
+---@field CheckCanChangeEffectIndex:fun():bool
+---@field BPOnRep_CurEffectIndex:fun()
+---@field OnRep_CurEffectIndex:fun()
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,PreSeatType:ESTExtraVehicleSeatType,PreSeatIdx:int32,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field HandleOnSeatDetached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field HandleOnSeatAttached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field OnVehicleAvatarAsyncLoadingFinished:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field HandleOnApplyVehicleSkillHandle:fun(VehicleBase:ASTExtraVehicleBase)
+---@field EffectsList ULuaArrayHelper
+---@field Sfx_SwitchEffect UAkAudioEvent
+---@field CurEffectIndex int32
+---@field LastEffectIndex int32
+---@field SwitchEffectCD float
+---@field ButtonBrush FButtonStyle

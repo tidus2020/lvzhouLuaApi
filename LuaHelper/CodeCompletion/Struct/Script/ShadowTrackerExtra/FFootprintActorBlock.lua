@@ -1,0 +1,3 @@
+---@class FFootprintActorBlock
+---@field TeamFootprintInstanceActorMap ULuaMapHelper
+---@field OthersFootprintInstanceActor AFootprintInstanceActor

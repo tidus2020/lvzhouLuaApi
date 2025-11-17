@@ -1,0 +1,3 @@
+---@class EConstructionMode
+---@field Eye int32
+---@field Finger int32

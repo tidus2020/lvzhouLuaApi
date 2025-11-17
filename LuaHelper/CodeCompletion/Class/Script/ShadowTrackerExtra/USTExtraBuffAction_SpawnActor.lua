@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_SpawnActor:USTExtraBuffAction
+---@field SpawnActorData FSkillAction_SpawnActorCreateData

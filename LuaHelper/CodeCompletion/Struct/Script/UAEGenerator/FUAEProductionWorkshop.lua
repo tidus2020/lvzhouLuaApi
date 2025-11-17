@@ -1,0 +1,4 @@
+---@class FUAEProductionWorkshop
+---@field WorkshopTitle FName
+---@field ProductionStrategy UUAEProductionStrategy
+---@field ProductionLine UUAEProductionLine

@@ -1,0 +1,9 @@
+---@class FHomelandBaseInfo
+---@field HomeID int64
+---@field NickName FString
+---@field Level int32
+---@field Luxury int32
+---@field VisitorsCount int32
+---@field LikesCount int32
+---@field WelcomeWord FString
+---@field CatName ULuaArrayHelper

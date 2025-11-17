@@ -1,0 +1,5 @@
+---@class EBurnTireDifferentialType
+---@field None int32
+---@field FourWheelDriver int32
+---@field FrontDrive int32
+---@field RearDrive int32

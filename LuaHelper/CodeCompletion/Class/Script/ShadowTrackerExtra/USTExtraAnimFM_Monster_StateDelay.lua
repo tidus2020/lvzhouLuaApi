@@ -1,0 +1,5 @@
+---@class USTExtraAnimFM_Monster_StateDelay:UAnimFunctionModule_ObjInstanceBP
+---@field GetIsInBattleBP:fun(AnimInstance:UAnimInstanceBase):bool
+---@field ToBattleDelayTime float
+---@field ToIdleDelayTime float
+---@field bIsInBattleWithDelay bool

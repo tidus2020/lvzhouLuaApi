@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePostUpdateCameraDynamicDelegate
+---@field Add:fun(Callback:fun(CameraManager:ASTPlayerCameraManager,Location:FVector,Rotation:FRotator),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CameraManager:ASTPlayerCameraManager,Location:FVector,Rotation:FRotator),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class FWingPlaneCaller
+---@field PlayerKey uint32
+---@field EffectsIDs ULuaArrayHelper
+---@field EffectsFuleCount int32
+---@field EffectsFreeFuelCount int32

@@ -1,0 +1,10 @@
+---@class USTExtraAnimFMObj_WeaponShield:UAnimFunctionModule_ObjInstance
+---@field b_Should_Shield_Special_Switch bool
+---@field b_Crouch_Switch bool
+---@field f_BlendWeight_SwitchWeapon_LeftHand float
+---@field f_BlendWeight_SwitchWeapon_RightHand float
+---@field f_BlendWeight_SwitchWeapon_Spine float
+---@field b_ShouldPlaySwitchWeapon bool
+---@field b_LastEQSwitchWeapon bool
+---@field AfterFinishSwitchPlayTimeRemain float
+---@field f_SwitchAnimAdditionTimeFromBackpackToIdleAsAddtional float

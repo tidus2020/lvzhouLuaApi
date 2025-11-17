@@ -1,0 +1,20 @@
+---@class UKismetArrayLibrary:UBlueprintFunctionLibrary
+---@field Array_IsValidIndex fun(TargetArray:ULuaArrayHelper,IndexToTest:int32):bool
+---@field SetArrayPropertyByName fun(Object:UObject,PropertyName:FName,Value:ULuaArrayHelper)
+---@field FilterArray fun(TargetArray:ULuaArrayHelper,FilterClass:UClass,FilteredArray:ULuaArrayHelper):ULuaArrayHelper
+---@field Array_Contains fun(TargetArray:ULuaArrayHelper,ItemToFind:int32):bool
+---@field Array_Find fun(TargetArray:ULuaArrayHelper,ItemToFind:int32):int32
+---@field Array_Swap fun(TargetArray:ULuaArrayHelper,FirstIndex:int32,SecondIndex:int32)
+---@field Array_Set fun(TargetArray:ULuaArrayHelper,Index:int32,Item:int32,bSizeToFit:bool)
+---@field Array_Get fun(TargetArray:ULuaArrayHelper,Index:int32,Item:int32):int32
+---@field Array_LastIndex fun(TargetArray:ULuaArrayHelper):int32
+---@field Array_Length fun(TargetArray:ULuaArrayHelper):int32
+---@field Array_Resize fun(TargetArray:ULuaArrayHelper,Size:int32)
+---@field Array_Clear fun(TargetArray:ULuaArrayHelper)
+---@field Array_RemoveItem fun(TargetArray:ULuaArrayHelper,Item:int32):bool
+---@field Array_Remove fun(TargetArray:ULuaArrayHelper,IndexToRemove:int32)
+---@field Array_Insert fun(TargetArray:ULuaArrayHelper,NewItem:int32,Index:int32)
+---@field Array_Append fun(TargetArray:ULuaArrayHelper,SourceArray:ULuaArrayHelper)
+---@field Array_Shuffle fun(TargetArray:ULuaArrayHelper)
+---@field Array_AddUnique fun(TargetArray:ULuaArrayHelper,NewItem:int32):int32
+---@field Array_Add fun(TargetArray:ULuaArrayHelper,NewItem:int32):int32

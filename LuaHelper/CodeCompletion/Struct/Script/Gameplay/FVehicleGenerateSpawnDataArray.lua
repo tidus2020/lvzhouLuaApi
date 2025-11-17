@@ -1,0 +1,3 @@
+---@class FVehicleGenerateSpawnDataArray
+---@field Catetory FString
+---@field AllGenerateSpawnDatas ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FCrowdAvoidanceSamplingPattern
+---@field Angles ULuaArrayHelper
+---@field Radii ULuaArrayHelper

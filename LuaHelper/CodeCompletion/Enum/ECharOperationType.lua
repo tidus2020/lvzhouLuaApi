@@ -1,0 +1,5 @@
+---@class ECharOperationType
+---@field OpMove int32
+---@field OpSprint int32
+---@field OpJump int32
+---@field OpInvalidEnum int32

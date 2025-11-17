@@ -1,0 +1,7 @@
+---@class EUAESkillCondition_BlackboardValueComparison
+---@field Equal int32
+---@field NotEqual int32
+---@field Less int32
+---@field Greater int32
+---@field LessEqual int32
+---@field GreaterEqual int32

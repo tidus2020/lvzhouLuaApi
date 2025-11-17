@@ -1,0 +1,4 @@
+---@class AWerewolfPipeline:AActor
+---@field CheckTransmitPosAvailableEx:fun(TransmitPos:FVector):bool
+---@field CheckTransmitPosAvailable:fun(Player:ASTExtraBaseCharacter,TransmitPos:FVector):bool
+---@field TransmitPosList ULuaArrayHelper

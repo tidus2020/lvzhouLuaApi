@@ -1,0 +1,7 @@
+---@class FCompilerNativizationOptions
+---@field PlatformName FName
+---@field ServerOnlyPlatform bool
+---@field ClientOnlyPlatform bool
+---@field ExcludedModules ULuaArrayHelper
+---@field ExcludedAssets ULuaSetHelper
+---@field ExcludedFolderPaths ULuaArrayHelper

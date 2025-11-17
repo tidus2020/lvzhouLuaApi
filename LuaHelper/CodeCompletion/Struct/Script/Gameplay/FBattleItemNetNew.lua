@@ -1,0 +1,12 @@
+---@class FBattleItemNetNew
+---@field DefineIDNet FItemDefineIDNet
+---@field Count int32
+---@field bEquipping bool
+---@field bCanBeClientHandle bool
+---@field AdditionalData ULuaArrayHelper
+---@field TimeLimitData FBattleItemTimeLimitData
+---@field AssociationsNet ULuaArrayHelper
+---@field Associations ULuaArrayHelper
+---@field ExpireTime int32
+---@field IsNew uint8
+---@field AdditionProperties ULuaArrayHelper

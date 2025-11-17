@@ -1,0 +1,13 @@
+---@class UUAESkillAction_CalculateCurveRotationParams:UUAESkillAction
+---@field bDoCalculateOnlyOnServer bool
+---@field bUseDataAssetRotationConfig bool
+---@field CurveRotationAdaptDataAssetClass UClass
+---@field bOpenCurveRootMotionMinAngleOverride bool
+---@field CurveRootMotionMinAngleOverrideValue float
+---@field RotationAssetConfig ULuaArrayHelper
+---@field CurveRootMotionMinAngle float
+---@field InRotateTargetLocationKey FUAEBlackboardKeySelector
+---@field InRotateTargetLocationKeyType EUAEBlackboardType
+---@field OutNeedRotateKey FUAEBlackboardKeySelector
+---@field OutRotationCurveNameKey FUAEBlackboardKeySelector
+---@field OutRotationAngleKey FUAEBlackboardKeySelector

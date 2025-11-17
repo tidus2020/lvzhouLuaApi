@@ -1,0 +1,3 @@
+---@class UAnimGraphNode_Base:UK2Node
+---@field ShowPinForProperties ULuaArrayHelper
+---@field BlueprintUsage EBlueprintUsage

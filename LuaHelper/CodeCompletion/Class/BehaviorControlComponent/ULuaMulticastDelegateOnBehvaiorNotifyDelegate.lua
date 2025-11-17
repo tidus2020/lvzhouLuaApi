@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBehvaiorNotifyDelegate
+---@field Add:fun(Callback:fun(InMessage:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InMessage:FString),DelegateWrapper:UObject)

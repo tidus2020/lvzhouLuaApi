@@ -1,0 +1,9 @@
+---@class FClassRedirect
+---@field ObjectName FName
+---@field OldClassName FName
+---@field NewClassName FName
+---@field OldSubobjName FName
+---@field NewSubobjName FName
+---@field NewClassClass FName
+---@field NewClassPackage FName
+---@field InstanceOnly bool

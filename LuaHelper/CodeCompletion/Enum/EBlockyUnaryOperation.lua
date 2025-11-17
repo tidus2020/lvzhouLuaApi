@@ -1,0 +1,4 @@
+---@class EBlockyUnaryOperation
+---@field EBUO_Negative int32
+---@field EBUO_BooleanNot int32
+---@field EBUO_BitwiseNot int32

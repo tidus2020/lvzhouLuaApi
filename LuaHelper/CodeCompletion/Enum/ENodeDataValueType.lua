@@ -1,0 +1,4 @@
+---@class ENodeDataValueType
+---@field Float int32
+---@field Integer int32
+---@field CustomData int32

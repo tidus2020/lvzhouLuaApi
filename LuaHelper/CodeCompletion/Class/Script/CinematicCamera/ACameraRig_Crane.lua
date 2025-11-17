@@ -1,0 +1,14 @@
+---@class ACameraRig_Crane:AActor
+---@field CranePitch float
+---@field CraneYaw float
+---@field CraneArmLength float
+---@field bLockMountPitch bool
+---@field bLockMountYaw bool
+---@field TransformComponent USceneComponent
+---@field CraneYawControl USceneComponent
+---@field CranePitchControl USceneComponent
+---@field CraneCameraMount USceneComponent
+---@field PreviewMesh_CraneArm UStaticMeshComponent
+---@field PreviewMesh_CraneBase UStaticMeshComponent
+---@field PreviewMesh_CraneMount UStaticMeshComponent
+---@field PreviewMesh_CraneCounterWeight UStaticMeshComponent

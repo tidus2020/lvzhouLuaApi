@@ -1,0 +1,2 @@
+---@class UUGCMobileActorPhysicsInterface:UInterface
+---@field GetActorBox:fun():FBox

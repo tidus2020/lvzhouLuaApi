@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnObservedPlayerDamageAmountChanged
+---@field Add:fun(Callback:fun(DamageAmount:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageAmount:float),DelegateWrapper:UObject)

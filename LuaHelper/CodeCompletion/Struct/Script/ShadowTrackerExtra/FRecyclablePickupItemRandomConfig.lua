@@ -1,0 +1,4 @@
+---@class FRecyclablePickupItemRandomConfig
+---@field RecyclablePickupItemTemplate UClass
+---@field RecyclablePickupItemSocketOffset FVector
+---@field TermWeight int32

@@ -1,0 +1,5 @@
+---@class FSleighRushInfo
+---@field bInRushMode bool
+---@field RushStartTime float
+---@field RushTotalTime float
+---@field RushFactor float

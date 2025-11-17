@@ -1,0 +1,4 @@
+---@class FUGC_ACCharacterEnum
+---@field UGC_None int32
+---@field UGC_HumanPlayer int32
+---@field UGC_HumanMonster int32

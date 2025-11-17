@@ -1,0 +1,6 @@
+---@class EGameplayTaskState
+---@field Uninitialized int32
+---@field AwaitingActivation int32
+---@field Paused int32
+---@field Active int32
+---@field Finished int32

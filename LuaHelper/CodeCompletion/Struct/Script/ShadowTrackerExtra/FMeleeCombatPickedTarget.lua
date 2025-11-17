@@ -1,0 +1,10 @@
+---@class FMeleeCombatPickedTarget
+---@field Target AActor
+---@field TargetComponent UPrimitiveComponent
+---@field IsHeadShot bool
+---@field HitPos uint8
+---@field BoneName FName
+---@field HitEnvLocation FVector
+---@field HitPhysMatType EPhysicalSurface
+---@field bIgnoreTakeDamage bool
+---@field DisToScreenCenter float

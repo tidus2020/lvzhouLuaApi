@@ -1,0 +1,6 @@
+---@class ALandscape:ALandscapeProxy
+---@field BuildLandscapeStaticMesh:fun()
+---@field Platform EMyLandscapePlatfromConfiguration
+---@field PCConfig FMyLandscapeConfigurationParams
+---@field MobileConfig FMyLandscapeConfigurationParams
+---@field bUseLandscapeDeform bool

@@ -1,0 +1,4 @@
+---@class FForeignControlPointData
+---@field ModificationKey FGuid
+---@field MeshComponent UControlPointMeshComponent
+---@field Identifier ULandscapeSplineControlPoint

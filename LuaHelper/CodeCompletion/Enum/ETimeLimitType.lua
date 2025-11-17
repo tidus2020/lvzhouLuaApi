@@ -1,0 +1,4 @@
+---@class ETimeLimitType
+---@field NoTimeLimit int32
+---@field TimeSecond int32
+---@field CircleNum int32

@@ -1,0 +1,2 @@
+---@class UBackpackWeaponHitEffectHanle:UBackpackWeaponAbilityHandle
+---@field HitEffectSetting FWeaponAbilityHitEffectSetting

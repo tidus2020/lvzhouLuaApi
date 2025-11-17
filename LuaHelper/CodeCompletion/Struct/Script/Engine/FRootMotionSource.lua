@@ -1,0 +1,14 @@
+---@class FRootMotionSource
+---@field Priority uint16
+---@field LocalID uint16
+---@field AccumulateMode ERootMotionAccumulateMode
+---@field InstanceName FName
+---@field StartTime float
+---@field CurrentTime float
+---@field PreviousTime float
+---@field Duration float
+---@field Status FRootMotionSourceStatus
+---@field Settings FRootMotionSourceSettings
+---@field bInLocalSpace bool
+---@field RootMotionParams FRootMotionMovementParams
+---@field FinishVelocityParams FRootMotionFinishVelocitySettings

@@ -1,0 +1,23 @@
+---@class CG033_InfoCenter_CommentItem_UIBP_C:UUAEUserWidget
+---@field Button_BG UButton
+---@field CanvasPanel_3 UCanvasPanel
+---@field CanvasPanel_BG UCanvasPanel
+---@field CanvasPanel_Comment UCanvasPanel
+---@field CanvasPanel_DetailsGroup UCanvasPanel
+---@field CanvasPanel_Map UCanvasPanel
+---@field CanvasPanel_MessageType UCanvasPanel
+---@field CanvasPanel_New UCanvasPanel
+---@field CanvasPanel_Reply UCanvasPanel
+---@field Common_Avatar_BP Common_Avatar_BP_C
+---@field HorizontalBox_LikeAndComment UHorizontalBox
+---@field Image_36 UImage
+---@field ImageEx_Map UImageEx
+---@field NewButton_Comment UNewButton
+---@field Text_GameName UTextBlock
+---@field TextBlock_CommentNum UTextBlock
+---@field TextBlock_Message_Type UTextBlock
+---@field TextBlock_PlayerName UTextBlock
+---@field TextBlock_Time UTextBlock
+---@field UTRichTextBlock_Comment UUTRichTextBlock
+---@field UTRichTextBlock_Details UUTRichTextBlock
+---@field VerticalBox_CommentList UVerticalBox

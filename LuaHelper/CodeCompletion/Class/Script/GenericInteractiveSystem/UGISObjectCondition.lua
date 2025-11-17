@@ -1,0 +1,3 @@
+---@class UGISObjectCondition:UGISObjectBase
+---@field CheckCondition:fun(CurrentInteractingActor:AActor,OwnerActor:AActor):bool
+---@field Pass:fun(Params:ULuaArrayHelper,InComponentBase:UActorComponent,InInteractingActor:AActor):bool

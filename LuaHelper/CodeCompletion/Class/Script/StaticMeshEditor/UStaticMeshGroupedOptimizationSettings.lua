@@ -1,0 +1,2 @@
+---@class UStaticMeshGroupedOptimizationSettings:UObject
+---@field OptimizationSettings FGroupedStaticMeshOptimizationSettings

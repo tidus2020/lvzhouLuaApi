@@ -1,0 +1,2 @@
+---@class URecordData_SwitchWeapon:URecordData
+---@field KeyFrame ULuaArrayHelper

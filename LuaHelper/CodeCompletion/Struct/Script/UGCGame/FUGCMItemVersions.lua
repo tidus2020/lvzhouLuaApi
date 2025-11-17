@@ -1,0 +1,3 @@
+---@class FUGCMItemVersions
+---@field ItemId int32
+---@field Versions ULuaArrayHelper

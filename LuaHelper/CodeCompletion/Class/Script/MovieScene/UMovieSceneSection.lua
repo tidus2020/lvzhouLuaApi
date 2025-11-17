@@ -1,0 +1,13 @@
+---@class UMovieSceneSection:UMovieSceneSignedObject
+---@field EvalOptions FMovieSceneSectionEvalOptions
+---@field Easing FMovieSceneEasingSettings
+---@field StartTime float
+---@field EndTime float
+---@field RowIndex int32
+---@field OverlapPriority int32
+---@field bIsActive uint8
+---@field bIsLocked uint8
+---@field bIsInfinite uint8
+---@field PreRollTime float
+---@field PostRollTime float
+---@field BlendType FOptionalMovieSceneBlendType

@@ -1,0 +1,6 @@
+---@class FDropItemPositionGenerator_NineGrid
+---@field GridSize float
+---@field StartOffset FVector
+---@field CenterOffset FVector
+---@field ZRange FVector2D
+---@field DynamicCenterOffset FVector

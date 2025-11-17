@@ -1,0 +1,9 @@
+---@class UBTService_WheeledVehicleSetAvoidanceInputs:UBTService_BlackboardBase
+---@field bOnlyRunWhenVehiclesInRange bool
+---@field MaxVehicleRangeSquared float
+---@field MaxAvoidanceSteering float
+---@field MinAvoidanceSteering float
+---@field AvoidanceTraceSettings FAvoidanceBoxTraceSettings
+---@field ObjectTypesAvoidanceMap ULuaMapHelper
+---@field AvoidanceSteeringInputKey FBlackboardKeySelector
+---@field VehicleAIManager ASTExtraVehicleAIManager

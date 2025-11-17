@@ -1,0 +1,3 @@
+---@class FBackpackItemCommonRecvProdConfig_Prod
+---@field AttachTypeGlobal EBackpackItemCommonAttachTypeGlobal
+---@field AttrModifyList ULuaArrayHelper

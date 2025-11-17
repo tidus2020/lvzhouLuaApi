@@ -1,0 +1,10 @@
+---@class UObjectPropertyCompareBase:UActorComponent
+---@field GetDefaultActionCompareNode:fun(InClass:UClass):UCompareBaseActionNode
+---@field GetDefaultConditionCompareNode:fun(InClass:UClass):UCompareBaseCondition
+---@field ReportCompareResult:fun(NodeID:int32,InType:FString,DetailStr:FString,InReportToBugly:bool)
+---@field CreateNodeID:fun():int32
+---@field NodeBeginID int32
+---@field CustomConditionList ULuaArrayHelper
+---@field CompareContainerExList ULuaArrayHelper
+---@field DefaultConditionInstanceList ULuaArrayHelper
+---@field DefaultActionInstanceList ULuaArrayHelper

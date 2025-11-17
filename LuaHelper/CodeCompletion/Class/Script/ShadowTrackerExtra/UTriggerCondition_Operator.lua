@@ -1,0 +1,3 @@
+---@class UTriggerCondition_Operator:UTriggerCondition_Task
+---@field AddChildCondition:fun(NewChildCond:UTriggerCondition)
+---@field ChildConditions ULuaArrayHelper

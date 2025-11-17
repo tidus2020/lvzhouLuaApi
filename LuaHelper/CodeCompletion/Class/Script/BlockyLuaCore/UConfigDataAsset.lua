@@ -1,0 +1,12 @@
+---@class UConfigDataAsset:UDataAsset
+---@field SaveToAsset:fun(PackageName:FString)
+---@field AllType FString
+---@field TextureRectParam FString
+---@field Function FString
+---@field FunctionList ULuaArrayHelper
+---@field Variable FString
+---@field Sequence FString
+---@field Preset FString
+---@field PresetMap ULuaMapHelper
+---@field TranslateString FString
+---@field ModeList ULuaArrayHelper

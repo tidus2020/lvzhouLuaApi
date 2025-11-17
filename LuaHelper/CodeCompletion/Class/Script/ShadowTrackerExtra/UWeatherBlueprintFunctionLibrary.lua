@@ -1,0 +1,9 @@
+---@class UWeatherBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetClientDynamicWeatherStatus fun(WorldContextObject:UObject):EWeatherStatusType
+---@field GetWeatherSequenceAssets fun(KeyWord:FString):ULuaArrayHelper
+---@field GetNewWorldDSWeatherTime fun(WorldContextObject:UObject):float
+---@field GetNewWorldDSWeatherType fun(WorldContextObject:UObject):EWeatherSequenceType
+---@field EnableParticleEffect fun(Character:ASTExtraPlayerCharacter)
+---@field DisableParticleEffect fun(Character:ASTExtraPlayerCharacter)
+---@field Client_PreviewWeather fun(WorldContextObject:UObject,WeatherIndex:int32,LerpValue:float)
+---@field FindDynamicWeatherExMgr fun(WorldContextObject:UObject):ADynamicWeatherExMgr

@@ -1,0 +1,2 @@
+---@class FDeadDropItemLimitInfoCollection
+---@field DeadDropItemLimitList ULuaArrayHelper

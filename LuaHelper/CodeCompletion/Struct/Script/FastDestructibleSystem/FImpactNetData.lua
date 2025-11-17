@@ -1,0 +1,8 @@
+---@class FImpactNetData
+---@field ImpactInstanceID int32
+---@field Impulse float
+---@field ImpactType EFastImpactType
+---@field SourceWeaponID int32
+---@field ImpactDir FVector_NetQuantizeNormal
+---@field ImpactPos FVector_NetQuantize10
+---@field ExtraImpluse FVector_NetQuantize10

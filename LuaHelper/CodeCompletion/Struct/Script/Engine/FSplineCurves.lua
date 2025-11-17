@@ -1,0 +1,5 @@
+---@class FSplineCurves
+---@field Position FInterpCurveVector
+---@field Rotation FInterpCurveQuat
+---@field Scale FInterpCurveVector
+---@field ReparamTable FInterpCurveFloat

@@ -1,0 +1,3 @@
+---@class FNavMeshRegionReplacePathConfig
+---@field NavMeshReplacePathKey FString
+---@field NavMeshReplacePath ULuaArrayHelper

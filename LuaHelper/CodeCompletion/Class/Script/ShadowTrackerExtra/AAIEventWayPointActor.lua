@@ -1,0 +1,4 @@
+---@class AAIEventWayPointActor:AAIWayPointActor
+---@field GetAllAIEventWayPointActors fun():ULuaArrayHelper
+---@field Events FWayPointEvents
+---@field bRotatePawnOnReached bool

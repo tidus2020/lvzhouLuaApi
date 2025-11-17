@@ -1,0 +1,3 @@
+---@class FZombieWaveInfo
+---@field ZombieWaveLocation FVector
+---@field ZombieWaveIndex int32

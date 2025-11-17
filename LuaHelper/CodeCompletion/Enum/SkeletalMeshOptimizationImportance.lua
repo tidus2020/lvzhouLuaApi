@@ -1,0 +1,8 @@
+---@class SkeletalMeshOptimizationImportance
+---@field SMOI_Off int32
+---@field SMOI_Lowest int32
+---@field SMOI_Low int32
+---@field SMOI_Normal int32
+---@field SMOI_High int32
+---@field SMOI_Highest int32
+---@field SMOI_MAX int32

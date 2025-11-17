@@ -1,0 +1,3 @@
+---@class FSingleMarkInfo
+---@field MarkState EUIMarkState
+---@field pWidget UMapUIMarkBaseWidget

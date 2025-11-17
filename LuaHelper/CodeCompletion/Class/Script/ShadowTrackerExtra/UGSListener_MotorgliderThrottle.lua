@@ -1,0 +1,12 @@
+---@class UGSListener_MotorgliderThrottle:USTNewbieGuideSuccessListenerBase
+---@field OnLeaveVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnButtonRelease:fun()
+---@field OnButtonClick:fun()
+---@field OuterName FString
+---@field WidgetName FString
+---@field bUseContains bool
+---@field LogicManger FName
+---@field LeaveAsSuccess bool
+---@field CurGuideIndex int32
+---@field BindClickEvent bool
+---@field BindReleaseEvent bool

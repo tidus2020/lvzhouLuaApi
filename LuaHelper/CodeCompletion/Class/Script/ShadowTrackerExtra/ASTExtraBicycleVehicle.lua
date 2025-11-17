@@ -1,0 +1,38 @@
+---@class ASTExtraBicycleVehicle:ASTExtraWheeledVehicle
+---@field CanAssignVehiclePer:fun():bool
+---@field Server_SetVehicleWantsToJump:fun(InNewWantsToJump:bool)
+---@field Multi_PlayJump:fun()
+---@field Server_VehicleJump:fun(InBuffer:float,InLean:float)
+---@field TryPlayJumpEffects:fun()
+---@field OnStopVehicleJump:fun()
+---@field OnStartVehicleJump:fun()
+---@field AddSprintMash:fun()
+---@field ResetSprint:fun()
+---@field SendToServerClientInitOK:fun()
+---@field bLimitThrottleInAir bool
+---@field AirThrottleLimit float
+---@field bIsUsingBoost bool
+---@field bIsUsingSprint bool
+---@field SprintSettings FBicycleSprintSettings
+---@field SprintData FBicycleSprintData
+---@field JumpSettings FBicycleJumpSettings
+---@field PedalSettings FBicyclePedalSettings
+---@field AudioSettings FBicycleAudioSettings
+---@field BoostGauge float
+---@field JumpData FBicycleJumpData
+---@field bShouldProcessContact bool
+---@field bHasContact bool
+---@field bHasAllContact bool
+---@field LastFrameContactAlphaUnclamped float
+---@field ContactAlphaUnclamped float
+---@field ContactAlpha float
+---@field ContactAlpha_RiseRate float
+---@field ContactAlpha_FallRate float
+---@field ContactAlpha_LowerClamp float
+---@field ContactAlpha_MapPitchIn FVector2D
+---@field ContactAlpha_MapRollIn FVector2D
+---@field ContactAlphaRemoteMultiplier float
+---@field MotorbikeComp UVehicleMotorbikeComponent
+---@field RollConstraintComp UPhysicsConstraintComponent
+---@field PedalReferenceWheelIndex int32
+---@field bCanCanAssignBicyclePer bool

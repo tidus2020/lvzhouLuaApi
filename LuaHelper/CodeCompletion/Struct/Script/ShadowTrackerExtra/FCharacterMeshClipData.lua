@@ -1,0 +1,5 @@
+---@class FCharacterMeshClipData
+---@field ClipType ECharacterMeshClipType
+---@field Plane FPlane
+---@field SphereCenter FVector
+---@field SphereRadius float

@@ -1,0 +1,2 @@
+---@class FSoundCueGraphSchemaAction_NewNode
+---@field SoundNodeClass UClass

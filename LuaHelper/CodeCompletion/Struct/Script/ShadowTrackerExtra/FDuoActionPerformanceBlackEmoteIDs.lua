@@ -1,0 +1,2 @@
+---@class FDuoActionPerformanceBlackEmoteIDs
+---@field EmoteIDs ULuaArrayHelper

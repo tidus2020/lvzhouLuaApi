@@ -1,0 +1,10 @@
+---@class AEffectParamAdjustActor:AActor
+---@field TickIntervalOverride float
+---@field DynamicMat UMaterialInstanceDynamic
+---@field EffectAdjustType EEffectAdjustType
+---@field MinShowDistance float
+---@field MaxShowDistance float
+---@field StartAdjustDistance float
+---@field ScaleDefaultStart float
+---@field ScaleDefaultEnd float
+---@field ParamName FName

@@ -1,0 +1,4 @@
+---@class UGlobalRevivalCardHandle:UBattleItemHandleBase
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field RevivalTimes int32
+---@field RevivalComponentClass UClass

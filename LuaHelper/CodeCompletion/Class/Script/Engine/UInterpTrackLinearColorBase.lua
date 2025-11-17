@@ -1,0 +1,3 @@
+---@class UInterpTrackLinearColorBase:UInterpTrack
+---@field LinearColorTrack FInterpCurveLinearColor
+---@field CurveTension float

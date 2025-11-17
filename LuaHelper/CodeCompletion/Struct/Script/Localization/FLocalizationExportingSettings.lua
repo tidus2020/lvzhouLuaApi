@@ -1,0 +1,4 @@
+---@class FLocalizationExportingSettings
+---@field CollapseMode ELocalizedTextCollapseMode
+---@field ShouldPersistCommentsOnExport bool
+---@field ShouldAddSourceLocationsAsComments bool

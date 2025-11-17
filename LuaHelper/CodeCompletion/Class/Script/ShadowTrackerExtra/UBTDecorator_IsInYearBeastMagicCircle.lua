@@ -1,0 +1,3 @@
+---@class UBTDecorator_IsInYearBeastMagicCircle:UBTDecorator
+---@field TestDistanceRange FVector2D
+---@field OutYearBeastMagicCircle FBlackboardKeySelector

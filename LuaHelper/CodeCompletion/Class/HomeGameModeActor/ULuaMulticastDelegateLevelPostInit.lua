@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLevelPostInit
+---@field Add:fun(Callback:fun(Level:ULevel),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Level:ULevel),DelegateWrapper:UObject)

@@ -1,0 +1,8 @@
+---@class ETagLogParamType
+---@field LogInfoCPP int32
+---@field UObject int32
+---@field String int32
+---@field Integer int32
+---@field Float int32
+---@field Bool int32
+---@field Struct int32

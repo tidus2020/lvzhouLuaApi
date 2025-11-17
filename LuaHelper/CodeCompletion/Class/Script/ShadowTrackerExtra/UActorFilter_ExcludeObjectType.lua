@@ -1,0 +1,2 @@
+---@class UActorFilter_ExcludeObjectType:UActorFilter
+---@field ObjectType ECollisionChannel

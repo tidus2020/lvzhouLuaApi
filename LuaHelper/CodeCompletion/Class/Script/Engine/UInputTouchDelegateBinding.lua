@@ -1,0 +1,2 @@
+---@class UInputTouchDelegateBinding:UInputDelegateBinding
+---@field InputTouchDelegateBindings ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FEffectBulletOverrideData
+---@field bEnableConfig bool
+---@field OverrideConfigIndex int32
+---@field CreateEffectIntervalNum int32

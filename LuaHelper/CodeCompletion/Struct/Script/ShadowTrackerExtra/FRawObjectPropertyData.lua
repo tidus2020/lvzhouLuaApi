@@ -1,0 +1,3 @@
+---@class FRawObjectPropertyData
+---@field TargetObject UObject
+---@field PropPtr UProperty

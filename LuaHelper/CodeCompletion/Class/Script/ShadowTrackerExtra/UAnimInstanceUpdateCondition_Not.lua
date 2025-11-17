@@ -1,0 +1,2 @@
+---@class UAnimInstanceUpdateCondition_Not:UAnimInstanceUpdateCondition
+---@field SubCondition UAnimInstanceUpdateCondition

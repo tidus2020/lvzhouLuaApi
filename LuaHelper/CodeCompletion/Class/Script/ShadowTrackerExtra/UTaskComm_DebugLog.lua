@@ -1,0 +1,3 @@
+---@class UTaskComm_DebugLog:UUniversalTaskActionNode
+---@field TargetTaskID int32
+---@field LogString FString

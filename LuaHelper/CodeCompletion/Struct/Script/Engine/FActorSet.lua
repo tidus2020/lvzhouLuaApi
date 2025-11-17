@@ -1,0 +1,2 @@
+---@class FActorSet
+---@field Actors ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class ECompareAngleType
+---@field EAngleGreater int32
+---@field EAngleLess int32
+---@field EAngleEequal int32

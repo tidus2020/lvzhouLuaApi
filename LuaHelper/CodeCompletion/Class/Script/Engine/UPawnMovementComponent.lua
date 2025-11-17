@@ -1,0 +1,9 @@
+---@class UPawnMovementComponent:UNavMovementComponent
+---@field K2_GetInputVector:fun():FVector
+---@field GetPawnOwner:fun():APawn
+---@field IsMoveInputIgnored:fun():bool
+---@field ConsumeInputVector:fun():FVector
+---@field GetLastInputVector:fun():FVector
+---@field GetPendingInputVector:fun():FVector
+---@field AddInputVector:fun(WorldVector:FVector,bForce:bool)
+---@field PawnOwner APawn

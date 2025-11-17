@@ -1,0 +1,5 @@
+---@class UFreeControlCameraComponent:UCameraComponent
+---@field SetController:fun(InController:ASTExtraPlayerController)
+---@field YawMin float
+---@field YawMax float
+---@field Owner ASTExtraPlayerController

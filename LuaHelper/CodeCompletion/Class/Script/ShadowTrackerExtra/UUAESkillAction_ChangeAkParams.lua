@@ -1,0 +1,6 @@
+---@class UUAESkillAction_ChangeAkParams:UUAESkillAction
+---@field AKSwitchParams ULuaArrayHelper
+---@field AKRTPCParams ULuaArrayHelper
+---@field bUpdateAkPos bool
+---@field bResetClear bool
+---@field bUndoClear bool

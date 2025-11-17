@@ -1,0 +1,51 @@
+---@class MobileEditor_SetColor_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnTouchStarted:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field GetCurrentSelectedColorStr:fun():FText
+---@field GetCurrentSelectedColorRGB:fun():FLinearColor
+---@field OnResetColor__DelegateSignature:fun()
+---@field OnClickButtonSure__DelegateSignature:fun(InRGBColor:FLinearColor)
+---@field NewColorBeSelectedByDrag__DelegateSignature:fun()
+---@field NewColorBeSelectedByClick__DelegateSignature:fun(InColorHSV:FLinearColor)
+---@field NewColorBeSelected__DelegateSignature:fun(InColorHSV:FLinearColor)
+---@field CanvasPanel_Empty UCanvasPanel
+---@field CanvasPanel_Recent UCanvasPanel
+---@field CanvasPanel_SaveColor UCanvasPanel
+---@field CanvasPanel_Swatches UCanvasPanel
+---@field CanvasPanel_Type UCanvasPanel
+---@field ColorPalette UCanvasPanel
+---@field ColorPicker_Palette UColorPicker
+---@field ColorPicker_Slider UColorSlider
+---@field ColorSlider_SliderSaturation UColorSlider
+---@field EditableText_NumColor UEditableText
+---@field Image_Color UImage
+---@field NewButton_Close UNewButton
+---@field NewButton_Color UNewButton
+---@field NewButton_ColorSet UNewButton
+---@field NewButton_Del UNewButton
+---@field NewButton_Mask UNewButton
+---@field NewButton_MyColor UNewButton
+---@field NewButton_Recommend UNewButton
+---@field NewButton_Reset UNewButton
+---@field NewButton_SaveColor UNewButton
+---@field NewButton_Sure UNewButton
+---@field Switcher_ColorSet UWidgetSwitcher
+---@field Switcher_MyColor UWidgetSwitcher
+---@field Switcher_Recommend UWidgetSwitcher
+---@field TextBlock_EmptyTips UTextBlock
+---@field TextBlock_NoColor UTextBlock
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_But04_UIBP UGCM_But04_UIBP_C
+---@field UIContent_Color UCanvasPanel
+---@field WidgetSwitcher_But UWidgetSwitcher
+---@field WidgetSwitcher_Swatches UWidgetSwitcher
+---@field WrapGroupBox_Custom UWrapGroupBox
+---@field WrapGroupBox_Recent UWrapGroupBox
+---@field WrapGroupBox_Swatches UWrapGroupBox
+---@field CurrentSelectedColor FLinearColor
+---@field NewColorBeSelected ULuaMulticastDelegate
+---@field NewColorBeSelectedByClick ULuaMulticastDelegate
+---@field NewColorBeSelectedByDrag ULuaMulticastDelegate
+---@field OnClickButtonSure ULuaMulticastDelegate
+---@field RecommendColorList ULuaArrayHelper
+---@field OnResetColor ULuaMulticastDelegate

@@ -1,0 +1,313 @@
+---@class UPrimitiveComponent:USceneComponent
+---@field IsComponentDeviceQualityEnough:fun():bool
+---@field IsComponentRenderQualityEnough:fun():bool
+---@field CanCharacterStepUp:fun(Pawn:APawn):bool
+---@field SetCullDistance:fun(NewCullDistance:float,EnableIncrease:bool)
+---@field GetPhysMaterial:fun(Item:int32):UPhysicalMaterial
+---@field SetPhysMaterialOverride:fun(NewPhysMaterial:UPhysicalMaterial)
+---@field SetCollisionResponseToAllChannels:fun(NewResponse:ECollisionResponse)
+---@field SetCollisionResponseToChannel:fun(Channel:ECollisionChannel,NewResponse:ECollisionResponse)
+---@field IsAnyRigidBodyAwake:fun():bool
+---@field ScaleByMomentOfInertia:fun(InputVector:FVector,BoneName:FName):FVector
+---@field GetInertiaTensor:fun(BoneName:FName):FVector
+---@field GetMass:fun():float
+---@field SetMassOverrideInKg:fun(BoneName:FName,MassInKg:float,bOverrideMass:bool)
+---@field SetAllMassScale:fun(InMassScale:float)
+---@field GetMassScale:fun(BoneName:FName):float
+---@field SetMassScale:fun(BoneName:FName,InMassScale:float)
+---@field GetAngularDamping:fun():float
+---@field SetAngularDamping:fun(InDamping:float)
+---@field GetLinearDamping:fun():float
+---@field SetLinearDamping:fun(InDamping:float)
+---@field IsGravityEnabled:fun():bool
+---@field SetEnableGravity:fun(bGravityEnabled:bool)
+---@field WakeAllRigidBodies:fun()
+---@field SetAllPhysicsAngularVelocityInRadians:fun(NewAngVel:FVector,bAddToCurrent:bool)
+---@field SetAllPhysicsAngularVelocityInDegrees:fun(NewAngVel:FVector,bAddToCurrent:bool)
+---@field SetAllPhysicsAngularVelocity:fun(NewAngVel:FVector,bAddToCurrent:bool)
+---@field GetCollisionObjectType:fun():ECollisionChannel
+---@field GetCollisionResponseToChannel:fun(Channel:ECollisionChannel):ECollisionResponse
+---@field K2_IsPhysicsCollisionEnabled:fun():bool
+---@field K2_IsQueryCollisionEnabled:fun():bool
+---@field K2_IsCollisionEnabled:fun():bool
+---@field GetCollisionEnabled:fun():ECollisionEnabled
+---@field GetClosestPointOnCollision:fun(Point:FVector,OutPointOnBody:FVector,BoneName:FName):float,FVector
+---@field GetNumMaterials:fun():int32
+---@field SetTranslucentDepthWriteInTwoPass:fun(bNewTranslucentDepthWriteInTwoPass:bool)
+---@field SetTranslucentDepthWrite:fun(bNewTranslucentDepthWrite:bool)
+---@field SetTwoPassTranslucent:fun(bNewTwoPassTranslucent:bool)
+---@field SetTppLayer:fun(InIsTppLayer:bool)
+---@field SetFppLayer:fun(InIsFppLayer:bool)
+---@field SetScopeInfoLocal:fun(InLocalTranslation:FVector,InLocalRotation:FRotator,InScopeRadius:float)
+---@field SetActiveScope:fun(InIsActiveScope:bool)
+---@field IsActiveScope:fun():bool
+---@field SetForceDynamic:fun(InForceDynamic:bool)
+---@field IsForceDynamic:fun():bool
+---@field SetForceIBL:fun(InForceIBL:bool)
+---@field SetRenderInMono:fun(bValue:bool)
+---@field IsRenderInMainPass:fun():bool
+---@field SetRenderInMainPass:fun(bValue:bool,LockKey:FName)
+---@field SetCustomDepthStencilWriteMask:fun(WriteMaskBit:ERendererStencilMask)
+---@field SetCustomDepthStencilValue:fun(Value:int32)
+---@field SetRenderCustomDepth:fun(bValue:bool)
+---@field K2_LineTraceComponent:fun(TraceStart:FVector,TraceEnd:FVector,bTraceComplex:bool,bShowTrace:bool,HitLocation:FVector,HitNormal:FVector,BoneName:FName,OutHit:FHitResult):bool,FVector,FVector,FName,FHitResult
+---@field SetCollisionObjectType:fun(Channel:ECollisionChannel)
+---@field GetCollisionProfileName:fun():FName
+---@field SetCollisionProfileName:fun(InCollisionProfileName:FName)
+---@field SetCollisionEnabled:fun(NewType:ECollisionEnabled)
+---@field SetReceivesDecals:fun(bNewReceivesDecals:bool)
+---@field SetTranslucentSortPriority:fun(NewTranslucentSortPriority:int32)
+---@field SetSingleSampleShadowFromStationaryLights:fun(bNewSingleSampleShadowFromStationaryLights:bool)
+---@field SetCastPhotonShadow:fun(bNewCastPhotonShadow:bool)
+---@field SetLightAttachmentsAsGroup:fun(bInLightAttachmentsAsGroup:bool)
+---@field SetCastInsetShadow:fun(bInCastInsetShadow:bool)
+---@field SetCastShadow:fun(NewCastShadow:bool)
+---@field SetReveiceShadow:fun(NewReveiceShadow:bool)
+---@field SetOccludedDyeingColor:fun(InColor:FLinearColor)
+---@field SetVisibleDyeingColor:fun(InColor:FLinearColor)
+---@field SetDrawDyeingMode:fun(InDrawDyeingMode:EDrawDyeingMode)
+---@field SetDrawDyeing:fun(bNewDrawOutline:bool)
+---@field OverrideHighlightColor:fun(bOverride:bool,InHighlightColor:FLinearColor)
+---@field SetHighlightCanBeOccluded:fun(bInCanBeOccluded:bool)
+---@field SetDrawHighlight:fun(bNewDrawHighlight:bool)
+---@field SetIdeaOutlineOcclusionHighlight_UGC:fun(bOcclusionHighlight:bool)
+---@field SetIdeaOutline_UGC:fun(bDrawOutline:bool)
+---@field SetIdeaOutlineOcclusionColor:fun(InOcclusionColor:FLinearColor)
+---@field OverrideIdeaOutlineThickness:fun(bOverride:bool,InThickness:float)
+---@field OverrideIdeaOutlineColor:fun(bOverride:bool,InOutlineColor:FLinearColor)
+---@field SetIdeaOutlineNewUseBackFace:fun(bUseBackFace:bool)
+---@field SetIdeaOverrideOutlineAndOcclusion:fun(bOutlineAndOcclusion:bool)
+---@field SetDisableWriteDepthForOcclusionHighlight:fun(bDisable:bool)
+---@field SetIdeaOutlineOcclusionHighlight:fun(bOcclusionHighlight:bool)
+---@field SetIdeaOutlineNew:fun(bNew:bool)
+---@field SetIdeaOutlineUseNormalInVertexColor:fun(bNewUseNormalInVertexColor:bool)
+---@field SetDrawIdeaOutline:fun(bNewDrawOutline:bool)
+---@field SetOnlyOwnerSee:fun(bNewOnlyOwnerSee:bool)
+---@field SetOwnerNoSee:fun(bNewOwnerNoSee:bool)
+---@field SetNotifyRigidBodyCollision:fun(bNewNotifyRigidBodyCollision:bool)
+---@field PutRigidBodyToSleep:fun(BoneName:FName)
+---@field WakeRigidBody:fun(BoneName:FName)
+---@field SetCenterOfMass:fun(CenterOfMassOffset:FVector,BoneName:FName)
+---@field GetCenterOfMass:fun(BoneName:FName):FVector
+---@field GetPhysicsAngularVelocityInRadians_AssumesLocked:fun(BoneName:FName):FVector
+---@field GetPhysicsAngularVelocityInRadians:fun(BoneName:FName):FVector
+---@field GetPhysicsAngularVelocityInDegrees_AssumesLocked:fun(BoneName:FName):FVector
+---@field GetPhysicsAngularVelocityInDegrees:fun(BoneName:FName):FVector
+---@field GetPhysicsAngularVelocity_AssumesLocked:fun(BoneName:FName):FVector
+---@field GetPhysicsAngularVelocity:fun(BoneName:FName):FVector
+---@field SetPhysicsMaxAngularVelocityInRadians:fun(NewMaxAngVel:float,bAddToCurrent:bool,BoneName:FName)
+---@field SetPhysicsMaxAngularVelocityInDegrees:fun(NewMaxAngVel:float,bAddToCurrent:bool,BoneName:FName)
+---@field SetPhysicsMaxAngularVelocity:fun(NewMaxAngVel:float,bAddToCurrent:bool,BoneName:FName)
+---@field SetPhysicsAngularVelocityInDegrees:fun(NewAngVel:FVector,bAddToCurrent:bool,BoneName:FName)
+---@field SetPhysicsAngularVelocityInRadians:fun(NewAngVel:FVector,bAddToCurrent:bool,BoneName:FName)
+---@field SetPhysicsAngularVelocity:fun(NewAngVel:FVector,bAddToCurrent:bool,BoneName:FName)
+---@field SetAllPhysicsLinearVelocity:fun(NewVel:FVector,bAddToCurrent:bool)
+---@field GetPhysicsLinearVelocityAtPoint:fun(Point:FVector,BoneName:FName):FVector
+---@field GetPhysicsLinearVelocity_AssumesLocked:fun(BoneName:FName):FVector
+---@field GetPhysicsLinearVelocity:fun(BoneName:FName):FVector
+---@field SetPhysicsLinearVelocity:fun(NewVel:FVector,bAddToCurrent:bool,BoneName:FName)
+---@field AddTorqueInDegrees_AssumesLocked:fun(Torque:FVector,BoneName:FName,bAccelChange:bool)
+---@field AddTorqueInDegrees:fun(Torque:FVector,BoneName:FName,bAccelChange:bool)
+---@field AddTorqueInRadians_AssumesLocked:fun(Torque:FVector,BoneName:FName,bAccelChange:bool)
+---@field AddTorqueInRadians:fun(Torque:FVector,BoneName:FName,bAccelChange:bool)
+---@field AddTorque:fun(Torque:FVector,BoneName:FName,bAccelChange:bool)
+---@field AddRadialForce:fun(Origin:FVector,Radius:float,Strength:float,Falloff:ERadialImpulseFalloff,bAccelChange:bool)
+---@field AddForceAtLocationLocal:fun(Force:FVector,Location:FVector,BoneName:FName)
+---@field AddForceAtLocation_AssumesLocked:fun(Force:FVector,Location:FVector,BoneName:FName)
+---@field AddForceAtLocation:fun(Force:FVector,Location:FVector,BoneName:FName)
+---@field AddForce_AssumesLocked:fun(Force:FVector,BoneName:FName,bAccelChange:bool)
+---@field AddForce:fun(Force:FVector,BoneName:FName,bAccelChange:bool)
+---@field AddRadialImpulse:fun(Origin:FVector,Radius:float,Strength:float,Falloff:ERadialImpulseFalloff,bVelChange:bool)
+---@field AddImpulseAtLocation:fun(Impulse:FVector,Location:FVector,BoneName:FName)
+---@field AddAngularImpulseInDegrees:fun(Impulse:FVector,BoneName:FName,bVelChange:bool)
+---@field AddAngularImpulseInRadians:fun(Impulse:FVector,BoneName:FName,bVelChange:bool)
+---@field AddAngularImpulse:fun(Impulse:FVector,BoneName:FName,bVelChange:bool)
+---@field AddImpulse:fun(Impulse:FVector,BoneName:FName,bVelChange:bool)
+---@field SetConstraintMode:fun(ConstraintMode:EDOFMode)
+---@field SetLockedAxis:fun(LockedAxis:EDOFMode)
+---@field SetSimulatePhysics:fun(bSimulate:bool)
+---@field SetWalkableSlopeOverride:fun(NewOverride:FWalkableSlopeOverride)
+---@field GetWalkableSlopeOverride:fun(ReturnValue:FWalkableSlopeOverride)
+---@field GetMaterialFromCollisionFaceIndex:fun(FaceIndex:int32,SectionIndex:int32):UMaterialInterface,int32
+---@field CreateDynamicMaterialInstance:fun(ElementIndex:int32,SourceMaterial:UMaterialInterface):UMaterialInstanceDynamic
+---@field CreateAndSetMaterialInstanceDynamicFromMaterial:fun(ElementIndex:int32,Parent:UMaterialInterface):UMaterialInstanceDynamic
+---@field CreateAndSetMaterialInstanceDynamic:fun(ElementIndex:int32):UMaterialInstanceDynamic
+---@field SetMaterialByName:fun(MaterialSlotName:FName,Material:UMaterialInterface)
+---@field SetMaterial:fun(ElementIndex:int32,Material:UMaterialInterface)
+---@field GetMaterial:fun(ElementIndex:int32):UMaterialInterface
+---@field GetBoundsScale:fun():float
+---@field SetBoundsScale:fun(NewBoundsScale:float)
+---@field GetOverlappingComponents:fun(InOverlappingComponents:ULuaArrayHelper):ULuaArrayHelper
+---@field GetOverlappingActors:fun(OverlappingActors:ULuaArrayHelper,ClassFilter:UClass):ULuaArrayHelper
+---@field IsOverlappingActor:fun(Other:AActor):bool
+---@field IsOverlappingComponent:fun(OtherComp:UPrimitiveComponent):bool
+---@field ClearMoveIgnoreComponents:fun()
+---@field CopyArrayOfMoveIgnoreComponents:fun():ULuaArrayHelper
+---@field IgnoreComponentWhenMoving:fun(Component:UPrimitiveComponent,bShouldIgnore:bool)
+---@field ClearMoveIgnoreActors:fun()
+---@field CopyArrayOfMoveIgnoreActors:fun():ULuaArrayHelper
+---@field IgnoreActorWhenMoving:fun(Actor:AActor,bShouldIgnore:bool)
+---@field SetLightingChannels:fun(bChannel0Open:bool,bChannel1Open:bool,bChannel2Open:bool)
+---@field ExpectedQualityLimit FExpectedQuality
+---@field bFixedLODDistanceFactorSwitch uint8
+---@field CullingScreenSize float
+---@field MinDrawDistance float
+---@field LDMaxDrawDistance float
+---@field CachedMaxDrawDistance float
+---@field DepthPriorityGroup ESceneDepthPriorityGroup
+---@field ViewOwnerDepthPriorityGroup ESceneDepthPriorityGroup
+---@field IndirectLightingCacheQuality EIndirectLightingCacheQuality
+---@field LightmapType ELightmapType
+---@field bEnableAutoLODGeneration uint8
+---@field bUseMaxLODAsImposter uint8
+---@field ExcludeForSpecificHLODLevels ULuaArrayHelper
+---@field OverrideQueryMobilityType EOverrideQueryMobilityType
+---@field bUseAsPVSOC uint8
+---@field bUseDynamicPVS uint8
+---@field FramePredictionCacheState EFPCacheState
+---@field StaticSceneCacheState EFPCacheState
+---@field bForceInjectToHierarchicalSurfel uint8
+---@field bForceUseStaticMovability uint8
+---@field bAffectSurfelGIWhenHidden uint8
+---@field bBulletCanBreakThrough uint8
+---@field bAlwaysCreatePhysicsState uint8
+---@field bGenerateOverlapEvents uint8
+---@field bUpdateOverlapEventsWhenMove uint8
+---@field bForceUpdateOverlapEventsWhenMove uint8
+---@field bUseSingleSweep uint8
+---@field bMultiBodyOverlap uint8
+---@field bCheckAsyncSceneOnMove uint8
+---@field bTraceComplexOnMove uint8
+---@field bReturnMaterialOnMove uint8
+---@field bUseViewOwnerDepthPriorityGroup uint8
+---@field bAllowCullDistanceVolume uint8
+---@field bHasMotionBlurVelocityMeshes uint8
+---@field bVisibleInReflectionCaptures uint8
+---@field bRejectReflectionCapture uint8
+---@field bRenderInMainPass uint8
+---@field HiddenInMainPassLocks ULuaArrayHelper
+---@field bRenderInMono uint8
+---@field bReceivesDecals uint8
+---@field bOwnerNoSee uint8
+---@field bOnlyOwnerSee uint8
+---@field bTreatAsBackgroundForOcclusion uint8
+---@field bDrawIdeaOutline uint8
+---@field bIdeaOutlineUseNormalInVertexColor uint8
+---@field bIdeaOutlineNew uint8
+---@field bIdeaOutlineOcclusionHighlight uint8
+---@field bDisableWriteDepthForOcclusionHighlight uint8
+---@field bIdeaOutlineNewUseBackFace uint8
+---@field bIdeaOverrideOutlineAndOcclusion uint8
+---@field IdeaOutlineOcclusionColor FLinearColor
+---@field bOverrideIdeaOutlineColor uint8
+---@field bOverrideIdeaOutlineThickness uint8
+---@field IdeaOutlineThickness float
+---@field IdeaOutlineColor FLinearColor
+---@field bDrawHighlight uint8
+---@field bHighlightCanBeOccluded uint8
+---@field bOverrideHighlightColor uint8
+---@field HighlightColor FLinearColor
+---@field DrawDyeingMode EDrawDyeingMode
+---@field VisibleDyeingColor FLinearColor
+---@field OccludedDyeingColor FLinearColor
+---@field bDrawDyeing uint8
+---@field bUseAsEarlyZ uint8
+---@field bIsVisibilityGridProxy uint8
+---@field bRenderInTwoPass uint8
+---@field bTwoPassTranslucent uint8
+---@field bTranslucentDepthWrite uint8
+---@field bTranslucentDepthWriteInTwoPass uint8
+---@field bForceIBL uint8
+---@field bForceDynamic uint8
+---@field ActiveScopeStatus int32
+---@field ScopeLocalTranslation FVector
+---@field ScopeLocalRotation FRotator
+---@field ScopeRadius float
+---@field bIsFppLayer uint8
+---@field bIsTppLayer uint8
+---@field bUseAsOccluder uint8
+---@field bOnlyAsOccluder uint8
+---@field bSelectable uint8
+---@field bForceMipStreaming uint8
+---@field bHasPerInstanceHitProxies uint8
+---@field bRecieveShadow uint8
+---@field CastShadow uint8
+---@field bAffectDynamicIndirectLighting uint8
+---@field bAffectDistanceFieldLighting uint8
+---@field bCastDynamicShadow uint8
+---@field bCastStaticShadow uint8
+---@field bCastVolumetricTranslucentShadow uint8
+---@field bSelfShadowOnly uint8
+---@field bCastFarShadow uint8
+---@field bCastInDoorShadow uint8
+---@field bCastInsetShadow uint8
+---@field bCastTranslucentShadowAsMask uint8
+---@field bCastPhotonShadow uint8
+---@field bCastPhotonPerObjectShadow uint8
+---@field bNearCascade uint8
+---@field bCastCinematicShadow uint8
+---@field bCastHiddenShadow uint8
+---@field bCastShadowAsTwoSided uint8
+---@field bLightAsIfStatic_DEPRECATED uint8
+---@field bLightAttachmentsAsGroup uint8
+---@field bReceiveCombinedCSMAndStaticShadowsFromStationaryLights uint8
+---@field bReceiveLandscapeShadows uint8
+---@field bSingleSampleShadowFromStationaryLights uint8
+---@field bIgnoreRadialImpulse uint8
+---@field bIgnoreRadialForce uint8
+---@field bApplyImpulseOnDamage uint8
+---@field bReplicatePhysicsToAutonomousProxy uint8
+---@field bCorrectPXTrans uint8
+---@field bCorrectPXTransUsingRemovePhysTargetFunction uint8
+---@field AlwaysLoadOnClient uint8
+---@field AlwaysLoadOnServer uint8
+---@field bUseEditorCompositing uint8
+---@field bRenderCustomDepth uint8
+---@field bUpdateTransformUseTeleportPhysics uint8
+---@field bUseAsyncCompilePSO uint8
+---@field bIgnoreOtherCanBeOverlap uint8
+---@field bMoveMultiPenetratingIgnoreFlag uint8
+---@field bHasCustomNavigableGeometry EHasCustomNavigableGeometry
+---@field CanBeCharacterBase_DEPRECATED ECanBeCharacterBase
+---@field CanCharacterStepUpOn ECanBeCharacterBase
+---@field JumpOffVelocityFactor float
+---@field LightingChannels FLightingChannels
+---@field IndoorOutdoorMask EIndoorOutdoorMask
+---@field CustomDepthStencilWriteMask ERendererStencilMask
+---@field CustomDepthStencilValue int32
+---@field TranslucencySortPriority int32
+---@field VisibilityId int32
+---@field PVSHandlerID int32
+---@field NumInstanceVisibilityVolumes int32
+---@field LpvBiasMultiplier float
+---@field bCoastline uint8
+---@field bForceSyncPSO uint8
+---@field OverrideCylinderMaxDrawHeight float
+---@field bCanSeparateParticleRendering bool
+---@field bDisableDynamicInstancing bool
+---@field BoundsScale float
+---@field OCBoundsScale float
+---@field OCBoundsExtent int32
+---@field LastSubmitTime float
+---@field LastRenderTime float
+---@field LastRenderTimeOnScreen float
+---@field MoveIgnoreActors ULuaArrayHelper
+---@field TouchAsBlockActors ULuaArrayHelper
+---@field MoveIgnoreComponents ULuaArrayHelper
+---@field BodyInstance FBodyInstance
+---@field OnComponentHit ULuaMulticastDelegateOnComponentHit
+---@field OnComponentBeginOverlap ULuaMulticastDelegateOnComponentBeginOverlap
+---@field OnComponentEndOverlap ULuaMulticastDelegateOnComponentEndOverlap
+---@field OnComponentWake ULuaMulticastDelegateOnComponentWake
+---@field OnComponentSleep ULuaMulticastDelegateOnComponentSleep
+---@field OnComponentCollisionSettingsChangedEvent ULuaMulticastDelegateOnComponentCollisionSettingsChangedEvent
+---@field OnBeginCursorOver ULuaMulticastDelegateOnBeginCursorOver
+---@field OnEndCursorOver ULuaMulticastDelegateOnEndCursorOver
+---@field OnClicked ULuaMulticastDelegateOnClicked
+---@field OnReleased ULuaMulticastDelegateOnReleased
+---@field OnInputTouchBegin ULuaMulticastDelegateOnInputTouchBegin
+---@field OnInputTouchEnd ULuaMulticastDelegateOnInputTouchEnd
+---@field OnInputTouchEnter ULuaMulticastDelegateOnInputTouchEnter
+---@field OnInputTouchLeave ULuaMulticastDelegateOnInputTouchLeave
+---@field LODParentPrimitive UPrimitiveComponent
+---@field PostPhysicsComponentTick FPrimitiveComponentPostPhysicsTickFunction

@@ -1,0 +1,273 @@
+---@class USTextraSightScopeMgr:USightScopeMgr
+---@field GetMaterialSocketName:fun():FString
+---@field BP_OnAngleChange:fun(InType:uint8,IsOnlyTurn:bool,InstanceID:int64)
+---@field BP_OnWeaponHandleChange:fun(InWeapon:ASTExtraWeapon,SocketType:EWeaponAttachmentSocketType,IsEquipped:bool)
+---@field BP_OnSwitchWeapon:fun(InOldWeapon:ASTExtraShootWeapon,InNewWeapon:ASTExtraShootWeapon)
+---@field BP_UninitNodeMgr:fun()
+---@field BP_InitNodeMgr:fun()
+---@field SetEnableScopeDepthOfField:fun(InEnable:bool)
+---@field UpdateCustomSightDefaultZoomValue:fun(InScopeID:int32,InValue:float,InAdd:bool)
+---@field SetSightMeshTranslucencySortPriority:fun(InRestore:bool,InValue:int32)
+---@field GetIsSightScopeFunctionState:fun(InState:ESightScopeFunctionState):bool
+---@field SetSizeCullingFactorAndSendToServer:fun(InFOV:float,InCameraMode:EPlayerCameraMode)
+---@field UpdateNewFPPMeshRenderMainPassEnable:fun(InAble:bool,InForce:bool)
+---@field UpdateSightMaterialToNewFPPParam:fun(InIsAngle:bool)
+---@field GetIsIgnoreCustomMaterialWeapon:fun(InWeapon:ASTExtraShootWeapon):bool
+---@field GetIsValidCustomMaterialSightType:fun(InSightType:ESightType):bool
+---@field GetEnableCustomMaterial:fun():bool
+---@field GetForwardSightTypeCustomMaterialIndex:fun(InSightType:ESightType):int32
+---@field GetNextSightTypeCustomMaterialIndex:fun(InSightType:ESightType):int32
+---@field GetSightTypeCustomMaterialIndex:fun(InSightType:ESightType):int32
+---@field SetSightTypeCustomMaterialToForward:fun(InSightType:ESightType)
+---@field SetSightTypeCustomMaterialToNext:fun(InSightType:ESightType)
+---@field UpdateSightTypeCustomMaterial:fun(InSightType:ESightType,InMaterialIndex:int32)
+---@field UpdateWeaponDestinAngle:fun()
+---@field UpdateMeshLastRenderTime:fun()
+---@field GetADSDeviationFactor:fun(InAlpha:float,InCurve:UCurveFloat):float
+---@field UpdateDepthOfFieldEnable:fun(InEnable:bool,InAlpha:float)
+---@field UpdateAngleRotation:fun(InDeltaTime:float)
+---@field UpdateFirstViewAngleRotationMotion:fun(InImmediate:bool)
+---@field SetFirstViewAngleRotationMotion:fun(InAngle:bool,InImmediate:bool)
+---@field UpdateSightCircleInfo:fun(InIsAngle:bool,InOpen:bool,InAlpha:float)
+---@field GetSightCircleInfo:fun(InIsAngle:bool,OutCenter:FVector,OutRadius:float):UMeshComponent,FVector,float
+---@field GetSightMaterialCameraSocketWorldLocation:fun(OutLocation:FVector):bool,FVector
+---@field GetSightMaterialCrossHairWorldLocation:fun(OutLocation:FVector):bool,FVector
+---@field UpdateSightMaterialCrossHairDistance:fun(InRestore:bool,InAngle:bool)
+---@field GetSightMaterialCrossHairDistance:fun(InIsAngle:bool):float
+---@field UpdateSightCrossHairMeshAndCrossHairDistance:fun()
+---@field GetIsUseMeshFOV:fun(InGetCache:bool):bool
+---@field GetComponentMaterialInterface:fun(InMaterialIndex:int32,InComponent:UMeshComponent):UMaterialInterface
+---@field GetComponentSocketRelativeTransform:fun(InSocketName:FName,InComponent:USceneComponent):FTransform
+---@field GetTwoComponentRelativeTransform:fun(InSocketName:FName,InChild:USceneComponent,InParent:USceneComponent,InToSpace:FTransform):FTransform
+---@field UpdateCacheIsFirstViewScopeWeapon:fun()
+---@field UpdateCacheEnableFirstViewScopeNode:fun()
+---@field SetForceFirstViewScope:fun(InSet:bool)
+---@field GetIsSprintToFirstScope:fun():bool
+---@field GetIsTPPToFirstScope:fun():bool
+---@field GetIsFirstViewScopingAuto:fun():bool
+---@field GetIsFirstViewScopingCache:fun():bool
+---@field IsFirstViewScope:fun():bool
+---@field OnHandleSwitchHandleDelayScope:fun()
+---@field SetHiddenSightCrosshair:fun(InHidden:bool)
+---@field GetGameStateReloadID:fun(InSrcID:int32):int32
+---@field UpdateLoadMeshTime:fun()
+---@field CanReportErrorLoadMeshTime:fun():bool
+---@field HasExistReportType:fun(InType:FName):bool
+---@field ReportErrorMsg:fun(InType:FName,InMsg:FString)
+---@field GetActiveScopeImmediateLastTime:fun():bool
+---@field SetActiveScopeImmediateLastTime:fun(InActive:bool)
+---@field GetScopeImmediateLastTime:fun():float
+---@field SetScopeImmediateLastTime:fun(InLastTime:float)
+---@field GetUseScopeImmediateLastTime:fun():bool
+---@field GetCurrentPlayAnimIndex:fun(InIsWeapon:bool):EScopeMeshAnimType
+---@field OnPlayerHandFolded:fun(InHandleResult:bool)
+---@field HandleScopeMeshLoaded:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnHandleEntitySightTypeChange:fun()
+---@field OnHandleAttachmentIDChange:fun(IDListAdd:ULuaArrayHelper,IDListRemove:ULuaArrayHelper)
+---@field OnWeaponHandleChange:fun(InWeapon:ASTExtraWeapon,SocketType:EWeaponAttachmentSocketType,IsEquipped:bool)
+---@field SwitchCurrentWeapon:fun(InNewWeapon:ASTExtraShootWeapon,InForceNotSetScope:bool)
+---@field OnHandleWeaponDestroy:fun(InActor:AActor,EndPlayReason:EEndPlayReason)
+---@field OnSwitchWeapon:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field OnAngleChange:fun(InType:uint8,IsOnlyTurn:bool,InstanceID:int64)
+---@field OnLoadSightMaterial:fun(InMatInfo:FLoadMaterialInfo)
+---@field LoadOrSetMaterial:fun(InMatInfo:FLoadMaterialInfo)
+---@field ResetSightToDefault:fun(isAngle:bool)
+---@field SetSightToConfigMaterial:fun(isAngle:bool,ignoreScopping:bool)
+---@field GetScopeMatTableKey:fun(Weapon:ASTExtraShootWeapon,SocketType:EWeaponAttachmentSocketType,OutIsUseDefaultColor:bool,OutDefaultColorID:int32,OutUseCostomColor:bool,OutCustomColor:FLinearColor):FString,bool,int32,bool,FLinearColor
+---@field GetSightLerpAlpha:fun(IsLinearAlpha:bool):float
+---@field GetLerpRate:fun():float
+---@field IsRPGScopeIn:fun():bool
+---@field IsNotAngledSightSwitchType:fun():bool
+---@field IsCurWeaponAttachedAngledSight:fun():bool
+---@field SwitchCameraMode:fun(mode:EPlayerCameraMode,IsUseLerpFPP:bool)
+---@field ScopeOutSpeedChange:fun(RateX:float,RateY:float)
+---@field ScopeInSpeedChange:fun(RateX:float,RateY:float)
+---@field ScopingChange:fun(InValue:bool)
+---@field GetParentID:fun(InID:int32):int32
+---@field GetSightIDConsiderParent:fun(InWeapon:ASTExtraShootWeapon,InIsAngle:bool):int32
+---@field IsSightType:fun(InSightType:ESightType):bool
+---@field IsSightID:fun(InSightID:int32,InIsAngle:bool):bool
+---@field IsZoomScope:fun(InScopeID:int32):bool
+---@field HaveUseWeaponSight:fun():bool
+---@field HaveSight:fun(isAngle:bool,ConsiderWeaponSight:bool):bool
+---@field HaveAngledSight:fun(ConsiderWeaponSight:bool):bool
+---@field IsRecordWeaponSightAngleState:fun(InWeapon:ASTExtraShootWeapon):bool
+---@field IsWeaponNormalState:fun(InWeapon:ASTExtraShootWeapon):bool
+---@field IsWeaponAngleState:fun(InWeapon:ASTExtraShootWeapon):bool
+---@field IsUseWeaponSight:fun():bool
+---@field IsNormalSight:fun():bool
+---@field IsAngledSightFast:fun():bool
+---@field IsAngledSight:fun():bool
+---@field GetWeaponSightType:fun():EWeaponSightType
+---@field SwitchScopeMeshAnim:fun(type:EScopeMeshAnimType,forceUpdate:bool,InIsWeaponSight:bool)
+---@field UpdateScopeAimCameraSocketName:fun()
+---@field GetScopeAimCameraSocketName:fun():FName
+---@field ApplyDollyZoomParam:fun(param:FSightZoomParam,InNeedCache:bool)
+---@field GetScopeZoomKey:fun(WeaponID:int32,ScopeID:int32):FName
+---@field HandleSightIDToSightID:fun(InIsAngle:bool,InHandleID:int32):int32
+---@field GetSightID:fun(InIsAngle:bool,InUseHandle:bool):int32
+---@field GetSightType:fun(InIsAngle:bool,InUseHandle:bool):ESightType
+---@field GetDestinWeaponHandle:fun(InWeapon:ASTExtraShootWeapon,InSocketType:EWeaponAttachmentSocketType):UItemHandleBase
+---@field GetWeaponHandle:fun(InSocketType:EWeaponAttachmentSocketType):UItemHandleBase
+---@field GetSightHandle:fun(IsAngled:bool):UBackpackWeaponAttachHandle
+---@field GetScopeZoomParamWithFOV:fun(IsAngled:bool,InFov:float):FSightZoomParam
+---@field GetSightZoomParamWithFOV:fun(InCurFOV:float,InBaseFov:float):FSightZoomParam
+---@field GetRealSightZoomParam:fun():FSightZoomParam
+---@field GetCurrentWeaponDestinFOV:fun(IsAngle:bool):float
+---@field GetSightDestinFOV:fun(InWeaponID:int32,InScopeID:int32,InZoomValue:float):float
+---@field GetCurrentWeaponSightZoom:fun(IsAngle:bool):float
+---@field GetSightZoom:fun(InWeaponID:int32,InScopeID:int32,ConsiderSpectatorAndReplaying:bool):float
+---@field UpdateCurrentWeaponSightZoom:fun(IsAngle:bool,InZoomValue:float)
+---@field UpdateSightZoom:fun(InWeaponID:int32,InScopeID:int32,InZoomValue:float,ConsiderSpectatorAndReplaying:bool)
+---@field UpdateSpectatorOrReplayingSightZoom:fun(InZoomValue:float)
+---@field UpdateSpectatorOrReplayingSightZoomCurPawn:fun()
+---@field GetFirstViewCamera:fun():UCameraComponent
+---@field GetFirstViewSpringArm:fun():USpringArmComponent
+---@field GetScopeCamera:fun():UCameraComponent
+---@field GetScopeSpringArm:fun():USpringArmComponent
+---@field GetScopeCameraAttachTargetByType:fun(SocketType:EWeaponAttachmentSocketType,IncludeMasterGun:bool):UMeshComponent
+---@field GetScopeCameraAttachTarget:fun(IsAngled:bool,IncludeMasterGun:bool):UMeshComponent
+---@field GetCurShootWeaponAuto:fun():ASTExtraShootWeapon
+---@field GetCurShootWeapon:fun(UseCache:bool):ASTExtraShootWeapon
+---@field GetOwnerFPPControllerComponent:fun():UNewFPPControllerComponent
+---@field GetOwnerController:fun():ASTExtraPlayerController
+---@field GetOwnerPawn:fun():ASTExtraBaseCharacter
+---@field OnPlayerRecycled:fun(InRecycledActor:AActor,bPersistentPool:bool)
+---@field OnHandlePlayerRecycled:fun(InRecycledActor:AActor)
+---@field OnHandleRepIsSpectating:fun(InIsSpectating:bool)
+---@field OnHandleReplayFinishLoading:fun()
+---@field OnHandleReplayResetViewTarget:fun()
+---@field OnHandleViewTargetChange:fun()
+---@field OnHandleRepCharacter:fun(RepCharacter:ASTExtraBaseCharacter)
+---@field BindPawn:fun(NewPawn:ASTExtraBaseCharacter)
+---@field OnWeaponReload:fun()
+---@field PostScope:fun(IsIn:bool)
+---@field PreScope:fun(IsIn:bool)
+---@field UpdateWeaponSightNodeContainer:fun(CleanAllNode:bool,InForceNotSetScope:bool,InForceUseDefault:bool)
+---@field SetSightScope:fun(IsIn:bool,ImmediateOut:bool)
+---@field UninitNodeMgr:fun()
+---@field InitNodeMgr:fun()
+---@field bAllMeshChangeBroadcast bool
+---@field CurCameraSocketNameSSC FName
+---@field ScopeAimCameraSocketNameSSC FName
+---@field FirstPersonCameraSocketName FName
+---@field CameraStartSocketNameSSC FName
+---@field SightModifyAttrName FString
+---@field IsInPawnRecycled bool
+---@field IsScopingSwitchWeapon bool
+---@field IsCheckScopeEnable bool
+---@field IsRecycledScopeOut bool
+---@field AngleDoNotScaleSpringArm bool
+---@field UseAngleSightDefaultScopeID bool
+---@field AngleSightDefaultScopeID int32
+---@field LoadMaterialAsync bool
+---@field DefaultMaterialSocketName FString
+---@field CustomMaterialSocketName ULuaMapHelper
+---@field MaterialParamColorName FName
+---@field MaterialParamColorIntensityName FName
+---@field CustomColorIndex int32
+---@field CustomColorIntensityMap ULuaMapHelper
+---@field DefaultSightMaterialCrossHairDistance float
+---@field MaterialCrossHairDistanceName FName
+---@field MaterialDirShiftScaleName FName
+---@field MaterialDirShiftScaleTableKey FString
+---@field SightCircleCenterName FName
+---@field bIfCircleCenterNotUseCameraName bool
+---@field DefaultSightCircleRadius float
+---@field CurrentSightMaterialCrossHairDistance float
+---@field CurrentSightMaterialCrossHairPoint FVector
+---@field CurrentSightMaterialCameraSocketPoint FVector4
+---@field SightMaterialCrossHairMesh UMeshComponent
+---@field SightCrossHairMesh UMeshComponent
+---@field SightCircleMesh UMeshComponent
+---@field SightMeshTranslucencySortPriority UMeshComponent
+---@field DefaultTranslucencySortPriority int32
+---@field TranslucencySortPrioritySightTypeList ULuaArrayHelper
+---@field CustomSightMaterialTag FName
+---@field SightTypeCustomMaterialMap ULuaMapHelper
+---@field SightTypeCustomMaterialIgnoreWeaponList ULuaArrayHelper
+---@field bUseTableDefaultSightFOV bool
+---@field DefaultFOV float
+---@field DefaultZoomValue float
+---@field CustomSightDefaultZoomValueMap ULuaMapHelper
+---@field AngledSightID int32
+---@field SwitchWeaponCheckAngle bool
+---@field NearClipCameraAimMode int32
+---@field ScopeNearClipCameraAimModeSightIDMap ULuaMapHelper
+---@field OwnerPawn ASTExtraBaseCharacter
+---@field OwnerController ASTExtraPlayerController
+---@field OwnerFPPControllerComponent UNewFPPControllerComponent
+---@field CurCacheWeapon ASTExtraShootWeapon
+---@field CurrentBindEventWeapon ASTExtraShootWeapon
+---@field ScopeZoomFovCurveMap ULuaMapHelper
+---@field IsAngleBackup bool
+---@field WeaponSightTypeBackup EWeaponSightType
+---@field ScopeIDBackup int32
+---@field OnScopeZoomChangeDelegate ULuaMulticastDelegateOnScopeZoomChangeDelegate
+---@field OnAngleChangeDelegate ULuaMulticastDelegateOnAngleChangeDelegate
+---@field OnSightMeshChange ULuaMulticastDelegateOnSightMeshChange
+---@field OnSwitchWeapoen ULuaMulticastDelegateOnSwitchWeapoen
+---@field OnWeaponItemHandleChange ULuaMulticastDelegateOnWeaponItemHandleChange
+---@field OnSightScopeChange ULuaMulticastDelegateOnSightScopeChange
+---@field OnHandFoldChangeDelegate ULuaMulticastDelegateOnHandFoldChangeDelegate
+---@field OnScopeStateChange ULuaMulticastDelegateOnScopeStateChange
+---@field OnPreScopeStateChange ULuaMulticastDelegateOnPreScopeStateChange
+---@field OnScopeFadeStateChange ULuaMulticastDelegateOnScopeFadeStateChange
+---@field OnSightIDChange ULuaMulticastDelegateOnSightIDChange
+---@field OnSightTypeChange ULuaMulticastDelegateOnSightTypeChange
+---@field OnEntitySightTypeChange ULuaMulticastDelegateOnEntitySightTypeChange
+---@field OrnamentInfoTable UUAEDataTable
+---@field WeaponScopeFovTable UUAEDataTable
+---@field ScopeGlassMatTable UUAEDataTable
+---@field WeaponScopeMaterialTable UUAEDataTable
+---@field NewFPPMaterialParamTable UUAEDataTable
+---@field DefaultMaterial UMaterialInterface
+---@field DefaultColorMap ULuaMapHelper
+---@field LoadAngleMatInfo FLoadMaterialInfo
+---@field LoadMatInfo FLoadMaterialInfo
+---@field WeaponSightZoomMap ULuaMapHelper
+---@field SpectatorOrReplayingSightZoomValue float
+---@field ScopeImmediateLastTime float
+---@field CanScopeImmediateLastTime float
+---@field bActiveScopeImmediateLastTime bool
+---@field LastLoadMeshTime float
+---@field ReportHistoryMap ULuaMapHelper
+---@field ScopeOpenSightType ESightType
+---@field bHiddenSightCrosshair bool
+---@field HistoryWeaponHandleMap ULuaMapHelper
+---@field SwitchHandleDelayScopeTimerHandle FTimerHandle
+---@field WeaponAttachIDListLast ULuaArrayHelper
+---@field bIsForceFirstViewScope bool
+---@field bIsCheckFPPFirstViewScope bool
+---@field bCacheEnableFirstViewScopeNode bool
+---@field bCacheEnableFirstViewScopeWeapon bool
+---@field bCacheIsTPPToFirstViewScopeWeapon bool
+---@field bIsUseMeshFOV bool
+---@field bIsTPPToFirstScope bool
+---@field bIsSprintToFirstScope bool
+---@field Location_AnimOffsetScale float
+---@field Rotation_AnimOffsetScale float
+---@field bIsCachedZoomParam bool
+---@field FirstViewCacheZoomParam FSightZoomParam
+---@field FirstViewCurrentZoomParam FSightZoomParam
+---@field FirstViewAngleRotation float
+---@field FirstViewAngleAlpha float
+---@field FirstViewLastAngleRotation float
+---@field IsTickAngleRotation bool
+---@field IsToAngle bool
+---@field TickAngleRotationTime float
+---@field TickAngleRotationSpeed float
+---@field TickAngleRotationCurrentTime float
+---@field TickAngleDestinRotation FRotator
+---@field IsInOutAngleCurve bool
+---@field TickAngleRotationCurve UCurveFloat
+---@field UseDefaultDepthOfFieldConfig bool
+---@field EnableScopeDepthOfField bool
+---@field SightDepthOfFieldConfigMap ULuaMapHelper
+---@field DefaultDepthOfFieldConfig FDepthOfFieldSightConfig
+---@field DepthOfFieldName FName
+---@field DisableNewFPPFlag FName
+---@field NewFPPShotLerpDeviationCurve UCurveFloat
+---@field bNeedScopeUpdateLastRenderTime bool
+---@field NewFPPMeshDisableRenderMainPassList ULuaArrayHelper
+---@field CanNotFadeOutDynamicStateList ULuaArrayHelper

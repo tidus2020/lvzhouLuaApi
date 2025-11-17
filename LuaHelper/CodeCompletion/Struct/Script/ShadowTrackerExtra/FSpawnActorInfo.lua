@@ -1,0 +1,4 @@
+---@class FSpawnActorInfo
+---@field BPPath FString
+---@field Loc FVector
+---@field Rot FRotator

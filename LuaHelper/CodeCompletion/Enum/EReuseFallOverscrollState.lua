@@ -1,0 +1,4 @@
+---@class EReuseFallOverscrollState
+---@field RFOS_None int32
+---@field RFOS_Top int32
+---@field RFOS_Bottom int32

@@ -1,0 +1,9 @@
+---@class FOBTransformAnimParam
+---@field DEFAULT_TURN_RESET_TIME float
+---@field bCanShowOff bool
+---@field bShowOffInterupt bool
+---@field ShowOffID int32
+---@field bIsFalling bool
+---@field bIsTurning bool
+---@field bIsTurnLeft bool
+---@field MoveVelocity FVector

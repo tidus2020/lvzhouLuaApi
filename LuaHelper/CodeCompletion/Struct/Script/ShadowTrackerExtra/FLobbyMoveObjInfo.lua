@@ -1,0 +1,4 @@
+---@class FLobbyMoveObjInfo
+---@field ClassOfMovingActor UObject
+---@field ClassOfActor FString
+---@field MoveToTransform FTransform

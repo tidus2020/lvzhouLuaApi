@@ -1,0 +1,8 @@
+---@class UOBModePlayerHeadList:UPlayerListWidgetBase
+---@field OnPlayerPorpChanged:fun(character:ASTExtraBaseCharacter)
+---@field DynamicSortPlayerHeadWidget:fun()
+---@field CreateHeadItem:fun(PlayerName:FString,HeadItem:FHeadItem):FHeadItem
+---@field GetHeadItem:fun(PlayerName:FString,TeamID:int32,bIsWithCreate:bool):UOBModePositionWidget
+---@field RefreshOnePlayerHead:fun(character:ASTExtraBaseCharacter,show:bool)
+---@field OBHeadList ULuaMapHelper
+---@field bEnableWidgetDynamicZOrder bool

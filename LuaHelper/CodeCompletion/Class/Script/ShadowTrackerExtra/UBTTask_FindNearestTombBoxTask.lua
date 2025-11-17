@@ -1,0 +1,8 @@
+---@class UBTTask_FindNearestTombBoxTask:UBTTask_BlackboardBase
+---@field PlayerBackpackSearchRadius float
+---@field AirDropSearchRadius float
+---@field MonsterTreasureSearchRadius float
+---@field MonsterTreasureRadius float
+---@field AirDropBoxRadius float
+---@field MaxPainFindInBlueCircle float
+---@field IgnorePickTags ULuaArrayHelper

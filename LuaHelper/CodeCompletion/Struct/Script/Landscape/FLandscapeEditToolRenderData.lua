@@ -1,0 +1,9 @@
+---@class FLandscapeEditToolRenderData
+---@field ToolMaterial UMaterialInterface
+---@field GizmoMaterial UMaterialInterface
+---@field SelectedType int32
+---@field DebugChannelR int32
+---@field DebugChannelG int32
+---@field DebugChannelB int32
+---@field DebugChannelA int32
+---@field DataTexture UTexture2D

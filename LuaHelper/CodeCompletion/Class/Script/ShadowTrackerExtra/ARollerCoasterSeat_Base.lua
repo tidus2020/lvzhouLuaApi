@@ -1,0 +1,2 @@
+---@class ARollerCoasterSeat_Base:AActivityBaseActor
+---@field SetEnableWorldComposition2DLoading:fun(bSet:bool)

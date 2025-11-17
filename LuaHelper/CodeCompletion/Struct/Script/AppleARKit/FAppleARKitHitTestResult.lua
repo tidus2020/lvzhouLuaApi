@@ -1,0 +1,5 @@
+---@class FAppleARKitHitTestResult
+---@field Type EAppleARKitHitTestResultType
+---@field Distance float
+---@field Transform FTransform
+---@field Anchor UAppleARKitAnchor

@@ -1,0 +1,6 @@
+---@class FEmoteAvatarMatParam
+---@field MatParamName FString
+---@field bUseFloatCurve bool
+---@field ValueFloatCurve UCurveFloat
+---@field ValueLinearColorCurve UCurveLinearColor
+---@field DynamicMatInst UMaterialInstanceDynamic

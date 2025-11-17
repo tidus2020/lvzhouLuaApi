@@ -1,0 +1,4 @@
+---@class FMaterialParameterInfo
+---@field Name FName
+---@field bCanCollectedForCustomData bool
+---@field CustomDataIndex int32

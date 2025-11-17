@@ -1,0 +1,1 @@
+---@class BattleItemHandle_BP_Parachute1_SNPK_C:BattleItemHandle_AvatarBP_C

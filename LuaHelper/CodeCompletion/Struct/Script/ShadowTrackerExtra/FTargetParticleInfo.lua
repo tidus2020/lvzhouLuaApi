@@ -1,0 +1,5 @@
+---@class FTargetParticleInfo
+---@field Particle UParticleSystem
+---@field ParticleSocketName FName
+---@field ParticleOffestLocation FVector
+---@field ParticleOffestRotation FRotator

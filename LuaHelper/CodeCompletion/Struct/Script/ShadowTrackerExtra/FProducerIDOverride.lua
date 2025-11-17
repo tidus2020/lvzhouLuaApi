@@ -1,0 +1,3 @@
+---@class FProducerIDOverride
+---@field SourceProducerID int32
+---@field TargetProducerIDList ULuaArrayHelper

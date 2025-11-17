@@ -1,0 +1,2 @@
+---@class AEliteProjectile_SpikeTrap:AEliteProjectile
+---@field SpikeTrapActor UClass

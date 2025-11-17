@@ -1,0 +1,6 @@
+---@class ESnowBoardAirStunt
+---@field ESBAS_None int32
+---@field ESBAS_Stunt0 int32
+---@field ESBAS_Stunt1 int32
+---@field ESBAS_Stunt2 int32
+---@field ESBAS_Stunt3 int32

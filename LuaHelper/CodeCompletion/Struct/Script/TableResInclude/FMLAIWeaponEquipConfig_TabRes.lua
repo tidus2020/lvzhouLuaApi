@@ -1,0 +1,8 @@
+---@class FMLAIWeaponEquipConfig_TabRes
+---@field ID int32
+---@field ItemCategory int32
+---@field ItemID int32
+---@field ItemNum int32
+---@field ItemWeight int32
+---@field ItemWeightTargetMissCategory int32
+---@field MLAIModeID_a ULuaArrayHelper

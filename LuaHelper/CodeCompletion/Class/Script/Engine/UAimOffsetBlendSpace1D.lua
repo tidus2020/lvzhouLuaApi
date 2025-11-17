@@ -1,0 +1,1 @@
+---@class UAimOffsetBlendSpace1D:UBlendSpace1D

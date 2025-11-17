@@ -1,0 +1,4 @@
+---@class FPlaneTypes
+---@field SeasonIdx int32
+---@field ModeTypes ULuaArrayHelper
+---@field PlaneClassFullPath FString

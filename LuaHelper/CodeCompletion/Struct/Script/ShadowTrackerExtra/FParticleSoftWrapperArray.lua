@@ -1,0 +1,3 @@
+---@class FParticleSoftWrapperArray
+---@field WrapperArray ULuaArrayHelper
+---@field bIsLogicalActive bool

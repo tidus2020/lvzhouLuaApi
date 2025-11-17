@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_MicSpeakerState:UEventDataCollectionKeys
+---@field GetSpeaker fun(ReturnValue:FString)
+---@field GetMic fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

@@ -1,0 +1,3 @@
+---@class FAutoMovePoseDetailWrapper
+---@field AutoMoveRotList ULuaMapHelper
+---@field AutoMoveExtendList ULuaMapHelper

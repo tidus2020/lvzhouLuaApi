@@ -1,0 +1,11 @@
+---@class UBRPlayerIDIPData:UPlayerIDIPData
+---@field BroadcastDataLoad:fun(UID:FString,bIsPersist:bool,IDIPKey:int32)
+---@field BindDelegate_Implementation:fun(InOwner:UNetAlienationDataComponent)
+---@field UpdateData_BR fun(PC:ASTExtraPlayerController,IDIPKey:int32,param:int32)
+---@field GetOrAddData_BR fun(PC:ASTExtraPlayerController,IDIPKey:int32,param:int32,bIsReady:bool):int32:bool
+---@field CollectPersistKey:fun()
+---@field OnPlayerPostLogin:fun(PC:APlayerController)
+---@field GetLuaModule:fun():FString
+---@field OnDataLoadDelegate__DelegateSignature:fun(UID:FString,bIsPersist:bool,IDIPKey:int32)
+---@field PersistKey ULuaArrayHelper
+---@field OnDataLoadDelegate ULuaMulticastDelegateOnDataLoadDelegate

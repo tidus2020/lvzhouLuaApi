@@ -1,0 +1,11 @@
+---@class UShapeShiftAnimInstance:UAnimInstance
+---@field IdleAnime UAnimSequence
+---@field LocomotionAnim UBlendSpace
+---@field JumpAnim UAnimSequence
+---@field FallingAnim UAnimSequence
+---@field LandingAnim UAnimSequence
+---@field IsMove bool
+---@field IsJump bool
+---@field IsFalling bool
+---@field WalkToFalling bool
+---@field OwnerMoveVelocity FVector

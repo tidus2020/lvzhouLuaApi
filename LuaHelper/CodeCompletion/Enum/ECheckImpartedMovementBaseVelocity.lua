@@ -1,0 +1,7 @@
+---@class ECheckImpartedMovementBaseVelocity
+---@field CheckImpartedMovementBaseVelocity_No int32
+---@field CheckImpartedMovementBaseVelocity_Add int32
+---@field CheckImpartedMovementBaseVelocity_AddHasUpperLimit int32
+---@field CheckImpartedMovementBaseVelocity_AddHasZLowerLimit int32
+---@field CheckImpartedMovementBaseVelocity_AddHasUpperAndZLowerLimit int32
+---@field CheckImpartedMovementBaseVelocity_Max int32

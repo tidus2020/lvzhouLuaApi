@@ -1,0 +1,10 @@
+---@class FGiftFanPickerData
+---@field Radius float
+---@field HightDiff float
+---@field Angle float
+---@field IsShowDebugFan bool
+---@field bEnableTrace bool
+---@field LowerTraceRatio float
+---@field SweepSingleSize float
+---@field MinAcceptRadius float
+---@field NeedReceiverFaceGiver bool

@@ -1,0 +1,9 @@
+---@class UControllerGetter:UObject
+---@field OnRemoveNewPC:fun(NewPC:APlayerController)
+---@field OnAddNewPC:fun(NewPC:APlayerController)
+---@field ReturnPC:fun(InUseID:int32)
+---@field FindPCWithUseID:fun(InUseID:int32):APlayerController
+---@field RequsetPCWithUseID:fun(OutPC:APlayerController,InUseID:int32):int32,APlayerController
+---@field ControllerList ULuaArrayHelper
+---@field PCToID ULuaMapHelper
+---@field IDToPC ULuaMapHelper

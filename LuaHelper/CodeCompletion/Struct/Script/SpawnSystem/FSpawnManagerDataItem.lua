@@ -1,0 +1,7 @@
+---@class FSpawnManagerDataItem
+---@field SpawnerID int32
+---@field MonsterID ULuaArrayHelper
+---@field AttrID ULuaArrayHelper
+---@field SpotID ULuaArrayHelper
+---@field SpawnNum int32
+---@field DataArr ULuaMapHelper

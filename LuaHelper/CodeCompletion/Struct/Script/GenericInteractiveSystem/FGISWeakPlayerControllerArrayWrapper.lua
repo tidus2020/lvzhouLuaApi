@@ -1,0 +1,2 @@
+---@class FGISWeakPlayerControllerArrayWrapper
+---@field PCArray ULuaArrayHelper

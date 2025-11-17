@@ -1,0 +1,4 @@
+---@class UPESkillTask_Lua:UPESkillTaskPeriod
+---@field ActivateFunction FBindFunctionSelector
+---@field DeactivateFunction FBindFunctionSelector
+---@field TriggerFunction FBindFunctionSelector

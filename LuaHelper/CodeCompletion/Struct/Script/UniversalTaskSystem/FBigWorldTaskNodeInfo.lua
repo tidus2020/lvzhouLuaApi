@@ -1,0 +1,6 @@
+---@class FBigWorldTaskNodeInfo
+---@field NodeID int32
+---@field CurrentProgress int32
+---@field TargetProgress int32
+---@field ProgressState EBigWorldTaskNodeState
+---@field NodeState EBigWorldTaskNodeState

@@ -1,0 +1,13 @@
+---@class UBTTask_MoveAround:UBTTask_BlackboardBase
+---@field MoveRadius float
+---@field RotationSpeed float
+---@field MoveType EAIMovePose
+---@field WaitTimeRange FVector2D
+---@field ExecutionDuration FVector2D
+---@field AcceptRadius float
+---@field bIncludeNeighborVerts bool
+---@field bSetFocus bool
+---@field bCanMoveWhenNoTarget bool
+---@field DirectionAngleRange FVector2D
+---@field MoveTargetDistRange FVector2D
+---@field EnemyBlackboardKey FBlackboardKeySelector

@@ -1,0 +1,2 @@
+---@class UDamageableTagInterface:UInterface
+---@field GetDamageTag:fun():int32

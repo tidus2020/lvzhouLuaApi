@@ -1,0 +1,2 @@
+---@class UBlockyBlockListItemObject_Preset:UBlockyBlockListItemObject
+---@field SourcePreset UPresetDesc

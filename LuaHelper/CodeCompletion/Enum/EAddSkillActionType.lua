@@ -1,0 +1,7 @@
+---@class EAddSkillActionType
+---@field SkillPhaseAction int32
+---@field SkillPhaseEvent int32
+---@field SkillPicker int32
+---@field SkillPreviousEvent int32
+---@field SkillHurtApperance int32
+---@field SkillSpecificAction int32

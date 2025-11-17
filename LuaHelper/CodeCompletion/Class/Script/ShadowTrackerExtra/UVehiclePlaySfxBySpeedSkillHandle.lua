@@ -1,0 +1,10 @@
+---@class UVehiclePlaySfxBySpeedSkillHandle:UVehicleSkillBaseHandle
+---@field HandleNewSfxIndex:fun(NewSfxIndex:int32)
+---@field CheckShouldPlaySfx:fun():int32
+---@field SfxConfigList ULuaArrayHelper
+---@field PlaySfxCD float
+---@field StopTickWhenEngineStop bool
+---@field CheckInterval float
+---@field CheckTimer float
+---@field ClientCDTimer float
+---@field CurSfxIndex int32

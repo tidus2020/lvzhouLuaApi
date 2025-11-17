@@ -1,0 +1,2 @@
+---@class ULocalizationTargetSet:UObject
+---@field TargetObjects ULuaArrayHelper

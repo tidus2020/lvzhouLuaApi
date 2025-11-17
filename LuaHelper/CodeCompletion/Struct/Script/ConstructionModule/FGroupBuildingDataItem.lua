@@ -1,0 +1,4 @@
+---@class FGroupBuildingDataItem
+---@field InstanceId int32
+---@field BuildingId int32
+---@field ParentInstanceId int32

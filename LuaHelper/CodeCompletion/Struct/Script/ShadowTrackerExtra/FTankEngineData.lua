@@ -1,0 +1,7 @@
+---@class FTankEngineData
+---@field TorqueCurve FRuntimeFloatCurve
+---@field MaxRPM float
+---@field MOI float
+---@field DampingRateFullThrottle float
+---@field DampingRateZeroThrottleClutchEngaged float
+---@field DampingRateZeroThrottleClutchDisengaged float

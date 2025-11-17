@@ -1,0 +1,2 @@
+---@class FHomeDepotItemDataList
+---@field ItemDataList ULuaArrayHelper

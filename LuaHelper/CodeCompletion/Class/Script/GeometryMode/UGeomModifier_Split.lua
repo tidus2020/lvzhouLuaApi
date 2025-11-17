@@ -1,0 +1,1 @@
+---@class UGeomModifier_Split:UGeomModifier_Edit

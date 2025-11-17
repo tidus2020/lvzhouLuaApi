@@ -1,0 +1,15 @@
+---@class FGameModePlayerExtraParams
+---@field UID uint64
+---@field LiveID FString
+---@field LiveType int32
+---@field LimitItemList ULuaArrayHelper
+---@field AreaID int8
+---@field PlatID int8
+---@field OSType int32
+---@field HomeID uint64
+---@field HomeCoinList ULuaArrayHelper
+---@field StoreID uint64
+---@field PickGambleAirdropExpireTS int64
+---@field KoiHouseMakeWishesTimes int32
+---@field HomeRelation int32
+---@field HomeTimeLimitItemWhite bool

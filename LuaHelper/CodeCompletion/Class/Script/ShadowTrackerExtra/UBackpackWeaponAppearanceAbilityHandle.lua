@@ -1,0 +1,4 @@
+---@class UBackpackWeaponAppearanceAbilityHandle:UBackpackWeaponAbilityHandle
+---@field ParticleEffect UParticleSystem
+---@field ParticleEffectAttachSocket FName
+---@field ParticleEffectAttachTransform FTransform

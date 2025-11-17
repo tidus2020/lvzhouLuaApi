@@ -1,0 +1,3 @@
+---@class FAreaTagSpotDetail
+---@field GroupSpotNum int32
+---@field SpotTypeDetail ULuaMapHelper

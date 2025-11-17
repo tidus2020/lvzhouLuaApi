@@ -1,0 +1,3 @@
+---@class FCheckMoveInputStateUseSixteenDir
+---@field MaxAllowCheatMoveTimes int32
+---@field CheckCountInterval int32

@@ -1,0 +1,6 @@
+---@class FReplayParser_SuperPeopleChip
+---@field EventTime float
+---@field UID int64
+---@field Chip1ID int32
+---@field Chip2ID int32
+---@field Chip3ID int32

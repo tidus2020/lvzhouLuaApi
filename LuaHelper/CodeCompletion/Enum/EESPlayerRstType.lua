@@ -1,0 +1,6 @@
+---@class EESPlayerRstType
+---@field LobbyItem int32
+---@field War_equips int32
+---@field Drop_equips int32
+---@field Insure_equips int32
+---@field Talent_equips int32

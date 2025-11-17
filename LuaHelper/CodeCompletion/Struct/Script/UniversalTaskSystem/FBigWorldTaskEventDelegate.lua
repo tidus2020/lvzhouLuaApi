@@ -1,0 +1,2 @@
+---@class FBigWorldTaskEventDelegate
+---@field CommonEventList ULuaArrayHelper

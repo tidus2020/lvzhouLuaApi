@@ -1,0 +1,9 @@
+---@class FAKEventInfoForComponent
+---@field AkCompName FString
+---@field PlayingEventMapping ULuaMapHelper
+---@field ComponentRTPCMapping ULuaMapHelper
+---@field ComponentSwitchMapping ULuaMapHelper
+---@field ObjectForCompLocation FVector
+---@field AttachChain ULuaArrayHelper
+---@field OwnerActorNameChain ULuaArrayHelper
+---@field WeakAkPtr UAkComponent

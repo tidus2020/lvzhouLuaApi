@@ -1,0 +1,8 @@
+---@class APyHUD:AHUD
+---@field CallPythonHUDMethodString:fun(method_name:FString,args:FString):FString
+---@field CallPythonHUDMethodBool:fun(method_name:FString,args:FString):bool
+---@field CallPythonHUDMethod:fun(method_name:FString,args:FString)
+---@field PythonModule FString
+---@field PythonClass FString
+---@field PythonTickForceDisabled bool
+---@field PythonDisableAutoBinding bool

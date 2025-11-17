@@ -1,0 +1,2 @@
+---@class USlateBrushAsset:UObject
+---@field Brush FSlateBrush

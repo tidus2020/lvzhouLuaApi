@@ -1,0 +1,4 @@
+---@class FActivityScanTowerPlayerData
+---@field Location FVector
+---@field PlayerKey int32
+---@field TeamID int32

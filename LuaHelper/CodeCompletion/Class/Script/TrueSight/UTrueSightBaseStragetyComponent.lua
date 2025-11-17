@@ -1,0 +1,13 @@
+---@class UTrueSightBaseStragetyComponent:UActorComponent
+---@field DataTypes ULuaArrayHelper
+---@field AgentHeightExtend float
+---@field AgentRadiusExtend float
+---@field MaxHorizonalSweepCnt int32
+---@field MinHorizonalSweepCnt int32
+---@field bEnableDebug bool
+---@field bDebugVisible bool
+---@field bDebugDrawAnglesWhenInvisible bool
+---@field bDebugDrawAnglesWhenVisible bool
+---@field bDebugDrawSweepAngles bool
+---@field bDebugDrawNearGrids bool
+---@field bDebugTraceLines bool

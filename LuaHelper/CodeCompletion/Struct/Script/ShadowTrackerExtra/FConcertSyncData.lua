@@ -1,0 +1,2 @@
+---@class FConcertSyncData
+---@field SyncData FConcertSendSyncData

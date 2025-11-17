@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateItemStroeAreaChangeDelegate
+---@field Add:fun(Callback:fun(DefineID:FItemDefineID,InItemStoreArea:EItemStoreArea,Count:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DefineID:FItemDefineID,InItemStoreArea:EItemStoreArea,Count:int32),DelegateWrapper:UObject)

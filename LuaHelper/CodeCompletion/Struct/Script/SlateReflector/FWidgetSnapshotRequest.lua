@@ -1,0 +1,3 @@
+---@class FWidgetSnapshotRequest
+---@field TargetInstanceId FGuid
+---@field SnapshotRequestId FGuid

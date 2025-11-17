@@ -1,0 +1,4 @@
+---@class ERootMotionSourceStatusFlags
+---@field Prepared int32
+---@field Finished int32
+---@field MarkedForRemoval int32

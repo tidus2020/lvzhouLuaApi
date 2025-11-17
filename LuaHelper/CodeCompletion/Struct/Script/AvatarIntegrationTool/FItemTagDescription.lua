@@ -1,0 +1,5 @@
+---@class FItemTagDescription
+---@field TagId int32
+---@field TagName FString
+---@field TagValue int32
+---@field TagComment FString

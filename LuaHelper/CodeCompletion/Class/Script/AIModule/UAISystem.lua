@@ -1,0 +1,22 @@
+---@class UAISystem:UAISystemBase
+---@field AILoggingVerbose:fun()
+---@field AIIgnorePlayers:fun()
+---@field PerceptionSystemClassName FSoftClassPath
+---@field HotSpotManagerClassName FSoftClassPath
+---@field NavLocalGridManagerClassName FSoftClassPath
+---@field AcceptanceRadius float
+---@field PathfollowingRegularPathPointAcceptanceRadius float
+---@field PathfollowingNavLinkAcceptanceRadius float
+---@field bFinishMoveOnGoalOverlap bool
+---@field bAcceptPartialPaths bool
+---@field bAllowStrafing bool
+---@field bEnableBTAITasks bool
+---@field bAllowControllersAsEQSQuerier bool
+---@field bEnableDebuggerPlugin bool
+---@field DefaultSightCollisionChannel ECollisionChannel
+---@field BehaviorTreeManager UBehaviorTreeManager
+---@field EnvironmentQueryManager UEnvQueryManager
+---@field PerceptionSystem UAIPerceptionSystem
+---@field AllProxyObjects ULuaArrayHelper
+---@field HotSpotManager UAIHotSpotManager
+---@field NavLocalGrids UNavLocalGridManager

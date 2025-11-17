@@ -1,0 +1,2 @@
+---@class FAIDataProviderBoolValue
+---@field DefaultValue bool

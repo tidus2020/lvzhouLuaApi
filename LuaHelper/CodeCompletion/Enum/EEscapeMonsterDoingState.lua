@@ -1,0 +1,4 @@
+---@class EEscapeMonsterDoingState
+---@field Before int32
+---@field Doing int32
+---@field After int32

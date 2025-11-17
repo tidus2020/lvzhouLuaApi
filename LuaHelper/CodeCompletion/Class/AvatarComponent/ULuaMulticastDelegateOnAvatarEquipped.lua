@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarEquipped
+---@field Add:fun(Callback:fun(SlotType:int32,IsEquipped:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SlotType:int32,IsEquipped:bool),DelegateWrapper:UObject)

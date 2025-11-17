@@ -1,0 +1,25 @@
+---@class UMobaCharFMObj_Accumulate:UAnimFunctionModule_ObjInstance
+---@field HandlePlayerWeaponStateChanged:fun(NewState:EFreshWeaponStateType)
+---@field AccumulateAnimSeq UAnimSequence
+---@field AccumulateAnimSeqNew UAnimSequence
+---@field AccumulateFireEndAnimSeq UAnimSequence
+---@field bAccumulateAnimSeqChange bool
+---@field AccumulateAnimSeqChangeTimer float
+---@field AccumulateAnimSeqChangeTimerCounter float
+---@field AccumulateRealtime float
+---@field bAccumulateRealTimeMax bool
+---@field AccumulateRate float
+---@field bAccumulateRate bool
+---@field bAccumulateRateMax bool
+---@field bHasAccumulateRate bool
+---@field bBlendOutAccumulateRate bool
+---@field bShouldPlayAccumulateFireEndAnim bool
+---@field BlendInSpeed float
+---@field BlendOutSpeed float
+---@field BlendOutRealSpeed float
+---@field BlendOutDelayTime float
+---@field BlendOutDelayTime_Counter float
+---@field CacheWeapon ASTExtraShootWeapon
+---@field CacheAccumulateShoot UEnergyAccumulateShootComponent
+---@field CacheAccumulateState UBowAccumulateEnergyState
+---@field CacheAccumulateRate float

@@ -1,0 +1,3 @@
+---@class FExposedNode_Operand
+---@field DirectValue FString
+---@field SourcePropertyPath ULuaArrayHelper

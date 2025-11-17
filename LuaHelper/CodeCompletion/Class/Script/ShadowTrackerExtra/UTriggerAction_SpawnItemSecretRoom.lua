@@ -1,0 +1,5 @@
+---@class UTriggerAction_SpawnItemSecretRoom:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field ActionTag FString
+---@field bTraceGround bool
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils

@@ -1,0 +1,4 @@
+---@class UUAESkillSubAction:UObject
+---@field UpdateSubAction:fun(DeltaSeconds:float)
+---@field UndoSubAction:fun(ownerPawn:AActor)
+---@field DoSubAction:fun(ownerPawn:AActor):bool

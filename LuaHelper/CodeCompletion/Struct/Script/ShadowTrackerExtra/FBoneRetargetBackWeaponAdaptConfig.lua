@@ -1,0 +1,5 @@
+---@class FBoneRetargetBackWeaponAdaptConfig
+---@field BackWeaponAdaptInfo_NoBag FBoneRetargetBackWeaponAdaptInfo
+---@field BackWeaponAdaptInfo_Lv1Bag FBoneRetargetBackWeaponAdaptInfo
+---@field BackWeaponAdaptInfo_Lv2Bag FBoneRetargetBackWeaponAdaptInfo
+---@field BackWeaponAdaptInfo_Lv3Bag FBoneRetargetBackWeaponAdaptInfo

@@ -1,0 +1,3 @@
+---@class FItemTypeParamInfo
+---@field InfoName FString
+---@field Weight int32

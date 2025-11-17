@@ -1,0 +1,10 @@
+---@class FConcertLevelSoftConfig
+---@field IsLoop bool
+---@field LoopCount int32
+---@field DelayStart float
+---@field LevelSequence ULevelSequence
+---@field LevelSequenceDS ULevelSequence
+---@field bEnableActivity bool
+---@field bSpawnActorAttachToPlayer bool
+---@field bDestroySpawnActorOnFinish bool
+---@field PlayRate float

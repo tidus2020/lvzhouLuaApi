@@ -1,0 +1,8 @@
+---@class ANetContainerActor:AUAERegionActor
+---@field AddSubActorToNetContainer:fun(Actor:AActor)
+---@field UnRegistActor:fun(Actor:AActor)
+---@field RegistActor:fun(Actor:AActor)
+---@field bAutoFit bool
+---@field bSureLarge bool
+---@field SubActors ULuaArrayHelper
+---@field ContainsSphere USphereComponent

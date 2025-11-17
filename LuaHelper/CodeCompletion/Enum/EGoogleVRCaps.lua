@@ -1,0 +1,4 @@
+---@class EGoogleVRCaps
+---@field Cardboard int32
+---@field Daydream33 int32
+---@field Daydream63 int32

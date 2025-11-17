@@ -1,0 +1,9 @@
+---@class EParticleUVFlipMode
+---@field None int32
+---@field FlipUV int32
+---@field FlipUOnly int32
+---@field FlipVOnly int32
+---@field RandomFlipUV int32
+---@field RandomFlipUOnly int32
+---@field RandomFlipVOnly int32
+---@field RandomFlipUVIndependent int32

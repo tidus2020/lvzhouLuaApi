@@ -1,0 +1,20 @@
+---@class UCommMiniMapItemBase:UUAEUserWidget
+---@field GetOwnerMiniMapScale:fun():float
+---@field GetOwnerMiniMapSize:fun():float
+---@field GetOwnerMiniMapType:fun():ECommMiniMapType
+---@field GetLastOriginalCoordination:fun():FVector
+---@field SetOriginalCoordination:fun(Coord:FVector)
+---@field ConvertToMapLocation:fun(LocationInLevel:FVector):FVector2D
+---@field OnUpdateMiniMapCenterActorInfo:fun(RealTimeInfo:FActorTypeItemInfo)
+---@field OnUpdateEventInfo:fun(EventInfo:FCustomEventInfo)
+---@field OnMiniMapResize:fun(AdjustSize:FVector2D,ScaleFactor:float,LastCoordination:FVector)
+---@field UpdateWidgetItemLine:fun(RefreshType:ECommMiniMapRefreshType,RealTimeInfo:FLineTypeItemInfo)
+---@field UpdateWidgetItemCircle:fun(RefreshType:ECommMiniMapRefreshType,RealTimeInfo:FCircleTypeItemInfo)
+---@field UpdateWidgetItemActor:fun(RefreshType:ECommMiniMapRefreshType,RealTimeInfo:FActorTypeItemInfo)
+---@field InitializeCanvasSetting:fun(ParentSlot:UCanvasPanelSlot,InitMapSize:FVector2D)
+---@field InitializeWidgetItem:fun(InitInfo:FWidgetItemInitInfo)
+---@field LayerType ECommMiniMapItemLayerType
+---@field IsNeedPostCenterActorInfo bool
+---@field IsScaleSelfAdaptive bool
+---@field OwnerMiniMap UCommMiniMapBase
+---@field CacheCoordination FVector

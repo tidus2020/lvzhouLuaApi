@@ -1,0 +1,47 @@
+---@class UOBTypeUISource:UObject
+---@field FetchSpecifiedAreaIDByCache:fun(PlayerLocation:FVector,BattleTextID:int32):int32,int32
+---@field IsInSpecifiedArea:fun(PlayerLocation:FVector,outAreaAnchorsStr:FString,InMapName:FString,InTargetName:FString,BattleTextID:int32,AreaID:int32):bool
+---@field UpdateMapShootLine:fun(InDeltaTime:float)
+---@field UpdateEntireMapTeamLogos:fun()
+---@field GetKillerPlayerInfoInOBByName:fun(InPlayerName:FString):FPlayerInfoInOB
+---@field GetPlayerInfoInObByName:fun(InPlayerName:FString):FPlayerInfoInOB
+---@field GetAllMultiItemList:fun():ULuaArrayHelper
+---@field GetMultiItemFromItemList:fun(ItemSpecifiedID:ULuaArrayHelper):ULuaArrayHelper
+---@field GetWhiteCircleDistance:fun():int32
+---@field SetCurAirDropID:fun(inDropID:int32)
+---@field GetAirDropBoxList:fun():ULuaArrayHelper
+---@field SetAvatarCaptureInfo:fun(info:AAvatarCapture)
+---@field GetAvatarCaptureInfo:fun():AAvatarCapture
+---@field GetTotalPlayerList_SortedByTeamID:fun():ULuaArrayHelper
+---@field GetSameTeamPlayerList:fun():ULuaArrayHelper
+---@field GetNearPlayerList:fun():ULuaArrayHelper
+---@field IsEnableSignalBar:fun():bool
+---@field SetFreeViewUpRate:fun(rate:float)
+---@field GetFreeViewUpRate:fun():float
+---@field IsCurrentSpectatorFreeView:fun():bool
+---@field GetAliveTeamNum:fun():int32
+---@field GetTeamInfoInOBMap:fun():ULuaMapHelper
+---@field GetCurViewerOBData:fun():FObservedData
+---@field GetTotalPlayerList:fun():ULuaArrayHelper
+---@field GetRouteSegmentList:fun():ULuaMapHelper
+---@field IsReady:fun():bool
+---@field GetIsFreeViewCamera:fun():bool
+---@field ChangeFreeViewCamera:fun()
+---@field ChangeViewerTeam:fun(TeamId:int32)
+---@field ChangeViewerCharacter:fun(inPlayerName:FString)
+---@field GetViewerController:fun():ASTExtraPlayerController
+---@field GetViewerPawn:fun():APawn
+---@field CurGameState ASTExtraGameStateBase
+---@field CurrentMaxTeamID int32
+---@field TeamLogoInfoMap ULuaMapHelper
+---@field bBuildForWindows bool
+---@field ShootLineFilterRadius int32
+---@field ShootLineUpdateTimeRate float
+---@field MapShootLines ULuaArrayHelper
+---@field MapBeHitPlayerNames ULuaArrayHelper
+---@field AreaParamCache ULuaMapHelper
+---@field LastAreaID int32
+---@field RefreshMCPlayerListDelegate ULuaMulticastDelegateRefreshMCPlayerListDelegate
+---@field RefreshTeamDistanceWarningDelegate ULuaMulticastDelegateRefreshTeamDistanceWarningDelegate
+---@field TeamOrder ULuaArrayHelper
+---@field MapDistanceWarningTeams ULuaArrayHelper

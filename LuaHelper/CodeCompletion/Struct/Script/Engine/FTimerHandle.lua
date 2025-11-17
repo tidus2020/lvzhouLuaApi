@@ -1,0 +1,2 @@
+---@class FTimerHandle
+---@field Handle uint64

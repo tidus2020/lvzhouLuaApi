@@ -1,0 +1,27 @@
+---@class ULobbyUtils:UBlueprintFunctionLibrary
+---@field CreateHandleByPath fun(InHandlePath:FString,bForceLoad:bool):UBattleItemHandleBase
+---@field ScanHandleByPath fun(GameRelativePath:FString,NoGameRelativePath:FString,PathHead:FString,FilterString:FString):ULuaArrayHelper
+---@field GetLobbySceneMgr fun():ALobbySceneMgr
+---@field SetLobbySceneMgr fun(InActor:ALobbySceneMgr)
+---@field GetCurrentLobbyCamera fun(WorldContextObject:UObject):ACameraActor
+---@field GetScreenType fun():UDeviceScreenType
+---@field GetViewportSize fun():FVector2D
+---@field GetDeviceGrade fun():int32
+---@field GetPathFromSoftObjectPtrWithoutBPInstance fun(InSoftObjPtr:UObject):FString
+---@field GetPathFromSoftObjectPtr fun(InSoftObjPtr:UObject):FString
+---@field GetPackageDependencies fun(PackagePath:FName):ULuaMapHelper
+---@field GetObjectInfo fun(ObjName2PackagePathMap:ULuaMapHelper,bIsExclusiveLoadTime:bool,bIncludeDependcies:bool,bMemIncludeDepencies:bool):ULuaMapHelper
+---@field GetParticleCompRefMat fun(InParticleComp:UParticleSystemComponent):ULuaMapHelper
+---@field GetParticleCompRefMesh fun(InParticleComp:UParticleSystemComponent):ULuaMapHelper
+---@field GetMeshTranslucentMaterialNum fun(InMesh:UObject):int32
+---@field GetMeshDrawCallNum fun(InMesh:UObject):int32
+---@field GetMeshFaceNum fun(InMesh:UObject,LODIndex:int32):int32
+---@field GetMeshBoneTrans fun(InMesh:UObject)
+---@field GetMeshBoneNum fun(InMesh:UObject):int32
+---@field TryLoad_BP fun(InPath:FString):UObject
+---@field ReactivatePSCWithoutBPInstance fun(InPSC:UParticleSystemComponent):bool
+---@field ReactivatePSC fun(InPSC:UParticleSystemComponent):bool
+---@field SetSeqPlayerAnimPositionWithoutBPInstance fun(InAnimIns:UAnimInstance,NodeTag:FName,Position:float,bNeedTriggerNotifyEnd:bool)
+---@field SetSeqPlayerAnimPosition fun(InAnimIns:UAnimInstance,NodeTag:FName,Position:float,bNeedTriggerNotifyEnd:bool)
+---@field ClearBPInstance fun()
+---@field GetBPInstance fun():ULobbyBlueprintUtils

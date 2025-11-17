@@ -1,0 +1,5 @@
+---@class FAIWarningNotifyConfig
+---@field CharType EAIWarningNotifyCharType
+---@field Radius float
+---@field WarnedBySetBBKey FName
+---@field WarningLocBBKey FName

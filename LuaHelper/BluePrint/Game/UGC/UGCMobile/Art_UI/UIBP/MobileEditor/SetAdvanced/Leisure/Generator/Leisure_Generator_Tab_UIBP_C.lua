@@ -1,0 +1,13 @@
+---@class Leisure_Generator_Tab_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnTouchStarted:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field CanvasPanel_EditCombination UCanvasPanel
+---@field CanvasPanel_Null UCanvasPanel
+---@field DX_Chicken DX_Chicken_C
+---@field NewButton_Add UNewButton
+---@field NewButton_Clear UNewButton
+---@field TextBlock_Null UTextBlock
+---@field TextBlock_Select UTextBlock
+---@field UGC_ReuseList2_Item UGC_ReuseList2_C
+---@field WidgetSwitcher_Add UWidgetSwitcher
+---@field WidgetSwitcher_Style UWidgetSwitcher

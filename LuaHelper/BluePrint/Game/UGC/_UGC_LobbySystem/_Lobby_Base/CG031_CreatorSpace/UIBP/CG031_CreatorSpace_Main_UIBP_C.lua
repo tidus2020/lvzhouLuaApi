@@ -1,0 +1,19 @@
+---@class CG031_CreatorSpace_Main_UIBP_C:UUAEUserWidget
+---@field Construct:fun()
+---@field CanvasPanel_FeedBackTips UCanvasPanel
+---@field CanvasPanel_Space UCanvasPanel
+---@field CanvasPanel_Tips UCanvasPanel
+---@field DX_Chicken DX_Chicken_C
+---@field Image_RedPoint_Feedback UImage
+---@field InfoPanel CG031_CreatorSpace_PlayerMessage_Item_UIBP_C
+---@field Lobby_GiftBoxTips_Creative Lobby_GiftBoxTips_UIBP_C
+---@field NewButton_Close UNewButton
+---@field NewButton_CreativeAchievement UNewButton
+---@field NewButton_CreatorCollege UNewButton
+---@field NewButton_Feedback UNewButton
+---@field NewButton_Help UNewButton
+---@field NewButton_Preview UNewButton
+---@field ReuseList_CreateActivity ReuseList2_C
+---@field ScaleBox_IPX UScaleBox
+---@field TextBlock_FeedbackNum UTextBlock
+---@field WidgetSwitcher_CreateActivity UWidgetSwitcher

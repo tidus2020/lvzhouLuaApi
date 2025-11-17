@@ -1,0 +1,6 @@
+---@class UK2Node_Tunnel:UK2Node_EditablePinBase
+---@field OutputSourceNode UK2Node_Tunnel
+---@field InputSinkNode UK2Node_Tunnel
+---@field bCanHaveInputs uint8
+---@field bCanHaveOutputs uint8
+---@field MetaData FKismetUserDeclaredFunctionMetadata

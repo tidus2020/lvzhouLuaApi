@@ -1,0 +1,15 @@
+---@class UAIWorldSoundManagerComponent:UActorComponent
+---@field SoundConfig ULuaMapHelper
+---@field MLAISoundConfig ULuaMapHelper
+---@field HearSoundCharacterTypes ULuaArrayHelper
+---@field ProjectileTagToSoundType ULuaMapHelper
+---@field bAIHearSoundForState bool
+---@field bAISenseBulletHole bool
+---@field AISenseBulletHoleRadius float
+---@field bAIRecordHistorySoundSource bool
+---@field AIRecordHistorySoundSourceDuartion float
+---@field AIRecordHistorySoundSourceNum int32
+---@field bHearNearDeathPlayer bool
+---@field AIRecordSoundSourcePlayer FString
+---@field AIRecordSoundType FString
+---@field AIRecordSoundTimestamp FString

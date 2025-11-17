@@ -1,0 +1,5 @@
+---@class ULuaSingleDelegate:UObject
+---@field Execute:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field UnBind:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Bind:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field PlaceHolderFunction:fun()

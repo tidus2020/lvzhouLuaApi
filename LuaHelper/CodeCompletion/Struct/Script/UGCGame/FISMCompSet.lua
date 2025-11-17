@@ -1,0 +1,2 @@
+---@class FISMCompSet
+---@field ISMComps ULuaArrayHelper

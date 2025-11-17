@@ -1,0 +1,116 @@
+---@class UVehicleDamageComponent:UVehicleComponent
+---@field UnregisterLocalIgnoredActor:fun(ActorToIgnore:AActor)
+---@field RegisterLocalIgnoredActor:fun(ActorToIgnore:AActor)
+---@field GetLastHitServerWorldTimeSeconds_Movable:fun():float
+---@field GetLastHitServerWorldTimeSeconds:fun():float
+---@field SetExplosionDamageFalloff:fun(InValue:float)
+---@field GetExplosionDamageFalloff:fun():float
+---@field SetExplosionRadiusOuter:fun(InValue:float)
+---@field GetExplosionRadiusOuter:fun():float
+---@field SetExplosionRadiusInner:fun(InValue:float)
+---@field GetExplosionRadiusInner:fun():float
+---@field SetExplosionMinimumDamage:fun(InValue:float)
+---@field GetExplosionMinimumDamage:fun():float
+---@field SetExplosionBaseDamage:fun(InValue:float)
+---@field GetExplosionBaseDamage:fun():float
+---@field GetEnableNewHitCharacterConfig:fun():bool
+---@field SetHitDamagePassengerMaxHP:fun(InHitDamagePassengerMaxHP:float)
+---@field GetHitDamagePassengerMaxHP:fun():float
+---@field SetImpactAbsorptionPassenger:fun(InImpactAbsorptionPassenger:float)
+---@field GetImpactAbsorptionPassenger:fun():float
+---@field SetImpactAbsorption:fun(InImpactAbsorption:float)
+---@field GetImpactAbsorption:fun():float
+---@field VehicleHitCharacterDamageCurve UCurveFloat
+---@field fDamageToMyriapodFlag float
+---@field LaunchVelocityFactorOnHitCharacter float
+---@field MaxLaunchVelocityFactorOnHitCharacter float
+---@field bUseNewImpulseForDamage bool
+---@field NewImpulseUseRootBoneMass bool
+---@field NewImpulse FVector
+---@field ImpactModifier float
+---@field ImpactAbsorption float
+---@field ImpactAbsorptionPassenger float
+---@field ImpactModifierUpsideDown float
+---@field ImpactAbsorptionUpsideDown float
+---@field ImpactAbsorptionPassengerUpsideDown float
+---@field HitIgnoreImpulseThreshold float
+---@field HitImpulseMaxThreshold float
+---@field HitIgnoreClasses ULuaArrayHelper
+---@field PushCharacterSides bool
+---@field ApplyImpulseWhenNoDamage bool
+---@field PushCharacterForwardVectorStrength float
+---@field PushCharacterRightVectorStrength float
+---@field PushCharacterTopVectorStrength float
+---@field ApplyImpluseSpeed float
+---@field VehicleImpluseCharacterTimes ULuaMapHelper
+---@field VehicleImpluseCharacterCooldownTime float
+---@field HitCharacterDamageCD FTimeCoolDown
+---@field HitDamageSelfCD FTimeCoolDown
+---@field HitDamageSelfMaxFactor float
+---@field HitDamagePassengerMaxHP float
+---@field bApplyDamageToCharacter bool
+---@field AllowedMaxHitDistanceSqAtServer float
+---@field VehicleDamageTypeClass UClass
+---@field bCheckHitValidInAliveHit bool
+---@field fShouldCauseDamageToHorseSpeed float
+---@field bUseCustomIgnoreTag bool
+---@field CustomIgnoreTagName FName
+---@field bUseNewHitCharacterConfig bool
+---@field PushCharacterLeaveMinSpeed float
+---@field HitCharacterMinSpeed float
+---@field HitCharacterSpeedFactor float
+---@field HitCharacterMaxSpeedLimit float
+---@field bAddHitSidePush bool
+---@field HitSidePushVelocity float
+---@field HitUpOverrideVelocity float
+---@field bAlwaysPushTeammateLeave bool
+---@field bEnableHitTeammateFallingProtect bool
+---@field bForceDoNotKnockOffTeammate bool
+---@field LastDriverToInstigatorTime float
+---@field LastDriverToInstigatorVelocityInKMH float
+---@field ExplosionBaseDamage float
+---@field ExplosionMinimumDamage float
+---@field ExplosionRadiusInner float
+---@field ExplosionRadiusOuter float
+---@field ExplosionDamageFalloff float
+---@field ExplosionBaseMomentumMag float
+---@field ExplosionDamageType UClass
+---@field ExplosionLandscapeDeformRadius float
+---@field ExplosionLandscapeDeformMaxDepth float
+---@field bServerDoVehicleExplosion bool
+---@field OnlyBreakWindowThroughDriver bool
+---@field ImpluseAHorseMinSpeed float
+---@field VehicleDamageCharacterTimes ULuaMapHelper
+---@field bProcessVehicleDamageCharacterOnCooldown bool
+---@field VehicleDamageCharacterCooldownTime float
+---@field VehicleDamageMobTimes ULuaMapHelper
+---@field bProcessVehicleDamageMobOnCooldown bool
+---@field VehicleDamageMobCooldownTime float
+---@field bDamageStandingOnCharacter bool
+---@field PushCharacterOnVehicleTimes ULuaMapHelper
+---@field HitStoneVelocityDamp float
+---@field bEnabledMobHitTest bool
+---@field HitMobDamageCurve UCurveFloat
+---@field HitMobVelocityCurve UCurveFloat
+---@field MobObjectTypes ULuaArrayHelper
+---@field MaxAllowedMobHitDistanceSq float
+---@field bUseProciseHitTest bool
+---@field TestHitMobInterval float
+---@field HitMobFeedBackBase float
+---@field HitMobOwnFeedBack float
+---@field PlayHitMobFXInternal float
+---@field PlayHitMobSpeedThreshold float
+---@field PushCharacterUpVehicleSpeed float
+---@field VehiclePushUpZOffset float
+---@field LeaveCharacterSpeedRate float
+---@field MaxLeaveCharacterSpeed float
+---@field bEnableLeaveCharacterOnVehicle bool
+---@field PushCharacterOnVehicleCD float
+---@field LastOverlapTickKey ULuaArrayHelper
+---@field CustomImpulseHitTimes ULuaMapHelper
+---@field bProcessCustomImpulseHitsOnCooldown bool
+---@field bOnlyPlayerCustomImpulseHitsOnCooldown bool
+---@field CustomImpulseCooldownTime float
+---@field CustomImpulseComponentMap ULuaMapHelper
+---@field mFilter FVehicleCustomImpulseFilter
+---@field LocalMobTestIgnoredActor ULuaSetHelper

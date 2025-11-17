@@ -1,0 +1,3 @@
+---@class FRollbackNetStartupActorInfo
+---@field Archetype UObject
+---@field Level ULevel

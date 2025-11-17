@@ -1,0 +1,3 @@
+---@class UBTDecorator_IsInSafetyCircle:UBTDecorator
+---@field CheckTargetBlackboardKey FBlackboardKeySelector
+---@field IsCheackByCircleType EInSafetyCircleType

@@ -1,0 +1,5 @@
+---@class FAnimNode_TransitionPoseEvaluator
+---@field DataSource EEvaluatorDataSource
+---@field EvaluatorMode EEvaluatorMode
+---@field FramesToCachePose int32
+---@field CacheFramesRemaining int32

@@ -1,0 +1,6 @@
+---@class FScreenAppearanceCfg
+---@field UseScreenAppearance bool
+---@field ScreenAppearanceName FString
+---@field ParticleType EScreenParticleEffectType
+---@field ScreenAppearanceConcentration float
+---@field ShaderName FName

@@ -1,0 +1,1 @@
+---@class BP_Rifle_M417_BattleItemHandle_DTSB_C:BP_Rifle_M417_BattleItemHandle_C

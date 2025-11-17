@@ -1,0 +1,6 @@
+---@class AEventEnemyBase:ASTExtraSimpleCharacter
+---@field SetPlayerController:fun(STExtraBaseCharacter:ASTExtraBaseCharacter)
+---@field DebugStringOffset FVector
+---@field DebugTextDelay float
+---@field UseNetRelevantForOwner bool
+---@field OwnPC ASTExtraPlayerController

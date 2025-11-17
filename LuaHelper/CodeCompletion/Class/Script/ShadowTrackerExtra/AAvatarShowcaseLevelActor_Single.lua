@@ -1,0 +1,7 @@
+---@class AAvatarShowcaseLevelActor_Single:AAvatarShowcaseLevelActor
+---@field PoseIndex int32
+---@field LastPoseIndex int32
+---@field UpdatePoseInterval float
+---@field RenderTextures ULuaArrayHelper
+---@field RenderTargetIndex int32
+---@field OnPoseChangeEvent ULuaMulticastDelegateOnPoseChangeEvent

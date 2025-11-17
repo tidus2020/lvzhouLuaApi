@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCDStateChangeHandle
+---@field Add:fun(Callback:fun(IsTrue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsTrue:bool),DelegateWrapper:UObject)

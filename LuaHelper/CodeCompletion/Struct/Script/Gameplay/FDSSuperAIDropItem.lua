@@ -1,0 +1,3 @@
+---@class FDSSuperAIDropItem
+---@field uid uint64
+---@field ailv int8

@@ -1,0 +1,1 @@
+---@class UTargetSelectCondition_BlueprintBase:UTargetSelectConditionBase

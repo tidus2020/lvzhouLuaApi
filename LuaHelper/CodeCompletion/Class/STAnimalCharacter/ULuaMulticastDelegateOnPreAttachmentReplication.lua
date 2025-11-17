@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPreAttachmentReplication
+---@field Add:fun(Callback:fun(AttachParent:AActor,AttachParent_Direct:AActor,AttachComponent:USceneComponent,AttachSocket:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AttachParent:AActor,AttachParent_Direct:AActor,AttachComponent:USceneComponent,AttachSocket:FName),DelegateWrapper:UObject)

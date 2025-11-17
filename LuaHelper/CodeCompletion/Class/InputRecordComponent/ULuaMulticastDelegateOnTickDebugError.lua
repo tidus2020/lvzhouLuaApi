@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTickDebugError
+---@field Add:fun(Callback:fun(ErrorMessage:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ErrorMessage:FString),DelegateWrapper:UObject)

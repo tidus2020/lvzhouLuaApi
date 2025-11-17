@@ -1,0 +1,6 @@
+---@class FLostTomb_MiniMapConfig
+---@field MiniMapTexture ULuaArrayHelper
+---@field MapCenter ULuaArrayHelper
+---@field MiniMapSize ULuaArrayHelper
+---@field EntireMapScale ULuaArrayHelper
+---@field MiniMapScale ULuaArrayHelper

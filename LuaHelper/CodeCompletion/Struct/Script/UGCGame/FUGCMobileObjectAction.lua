@@ -1,0 +1,3 @@
+---@class FUGCMobileObjectAction
+---@field DisplayName FName
+---@field FunctionName FString

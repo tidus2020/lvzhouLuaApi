@@ -1,0 +1,7 @@
+---@class AIntroGuideAreaActor:AActor
+---@field InitGuideArea:fun(NewGuideID:int32,NewStepID:int32,TriggerNew:bool)
+---@field TriggerGuide:fun()
+---@field GuideID int32
+---@field StepID int32
+---@field IsTriggerNewGuide bool
+---@field PlayerEnterAreaDelegate ULuaDelegatePlayerEnterAreaDelegate

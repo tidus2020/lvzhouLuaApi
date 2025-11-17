@@ -1,0 +1,6 @@
+---@class UBTTask_UseVehicle_HostAI:UBTTaskNode
+---@field BForceEnter FCustomBlackboardProperty_Bool
+---@field BDriver FCustomBlackboardProperty_Bool
+---@field BGetOn FCustomBlackboardProperty_Bool
+---@field TargetVehicle FBlackboardKeySelector
+---@field TargetCharacter FBlackboardKeySelector

@@ -1,0 +1,8 @@
+---@class FAnimNode_CJFootPlacement
+---@field IKFootRootBone FBoneReference
+---@field PelvisBone FBoneReference
+---@field PelvisSettings FCJFootPlacementPelvisSettings
+---@field LegDefinitions ULuaArrayHelper
+---@field PlantSettings FCJFootPlacementPlantSettings
+---@field InterpolationSettings FCJFootPlacementInterpolationSettings
+---@field TraceSettings FCJFootPlacementTraceSettings

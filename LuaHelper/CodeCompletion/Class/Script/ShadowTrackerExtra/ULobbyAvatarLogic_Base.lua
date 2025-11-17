@@ -1,0 +1,6 @@
+---@class ULobbyAvatarLogic_Base:UObject
+---@field Received_Release:fun(bClearOwnerCharacter:bool)
+---@field Received_Init:fun(InOwnerCharacter:ASTExtraLobbyCharacter)
+---@field Release:fun(bClearOwnerCharacter:bool)
+---@field Init:fun(InOwnerCharacter:ASTExtraLobbyCharacter)
+---@field OwnerCharacter ASTExtraLobbyCharacter

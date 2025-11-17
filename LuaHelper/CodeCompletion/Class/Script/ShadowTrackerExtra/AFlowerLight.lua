@@ -1,0 +1,12 @@
+---@class AFlowerLight:AActor
+---@field MoveDest FVector
+---@field MoveStart FVector
+---@field MoveTime float
+---@field TotalTimeSpend float
+---@field MidautumnRabbit ASTAnimal_Rabbit
+---@field RabbitSpawnTime float
+---@field RabbitMoveTime float
+---@field RabbitMoveDest FVector
+---@field RabbitMoveStart FVector
+---@field AutumnRabbit UClass
+---@field RabbitSpawned bool

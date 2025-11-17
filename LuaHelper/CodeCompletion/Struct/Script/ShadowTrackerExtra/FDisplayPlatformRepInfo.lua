@@ -1,0 +1,13 @@
+---@class FDisplayPlatformRepInfo
+---@field PlayerName FString
+---@field PlayerGender int32
+---@field CharmValue int32
+---@field CharmLevel int32
+---@field VehicleAvatarAbilityID int32
+---@field bAlreadyCloseVehicleCapsuleCollision bool
+---@field TipID int32
+---@field VehicleName FString
+---@field PlayerUID FString
+---@field AvatarWearList ULuaArrayHelper
+---@field CharacterComponentGender int32
+---@field bIsCanDrive bool

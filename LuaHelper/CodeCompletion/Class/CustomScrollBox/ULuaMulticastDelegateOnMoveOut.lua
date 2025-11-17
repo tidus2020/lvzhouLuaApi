@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMoveOut
+---@field Add:fun(Callback:fun(bMoveOut:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bMoveOut:bool),DelegateWrapper:UObject)

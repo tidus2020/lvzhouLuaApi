@@ -1,0 +1,22 @@
+---@class USuspiciousInfoHelper:UBlueprintFunctionLibrary
+---@field GetSkynetRecords fun(uid:uint64,OutSafePolicyFlow:ULuaArrayHelper):ULuaArrayHelper
+---@field AddSkynetRecord fun(uid:uint64,scheme:FGameplayTag)
+---@field Dump fun()
+---@field AddPlayerPunishCount fun(uid:uint64,scheme:FGameplayTag)
+---@field ParseIgnoreGameModeIDList fun(IgnoreGamemodeIDStr:FString):ULuaArrayHelper
+---@field SetExtremelyRestrictPlayer fun(uid:uint64)
+---@field SetRestrictPlayer fun(uid:uint64)
+---@field SetReportSkynetType fun(scheme:FGameplayTag,ReportType:int32)
+---@field SetThresholdExtremelyRestrict fun(scheme:FGameplayTag,bIsExtremelyRestrict:bool)
+---@field SetThresholdAutoSetRestrict fun(scheme:FGameplayTag,bInAutoSetRestrict:bool)
+---@field SetThresholdCommonVal fun(scheme:FGameplayTag,value:float,restr:bool)
+---@field SetThreshold fun(scheme:FGameplayTag,ThresholdType:ESuspiciousInfoThresholdType,value:float)
+---@field ProcessSchemeInfo fun(scheme:FString,value:float)
+---@field RemovePlayer fun(uid:uint64)
+---@field StartRecording fun()
+---@field GetPlayerSuspiciousInfo fun(uid:uint64,OutPlayerPunishInfo:FPlayerPunishInfo):bool,FPlayerPunishInfo
+---@field IsReachPunishThreshold fun(uid:uint64,scheme:FGameplayTag):int32
+---@field IsExtremelySuspicious fun(uid:uint64):bool
+---@field IsHighlySuspicious fun(uid:uint64):bool
+---@field GetValue fun(scheme:FGameplayTag,restr:bool):float
+---@field Report fun(uid:uint64,scheme:FGameplayTag):bool

@@ -1,0 +1,2 @@
+---@class FAnimNode_CJPoseHandler
+---@field PoseAsset UPoseAsset

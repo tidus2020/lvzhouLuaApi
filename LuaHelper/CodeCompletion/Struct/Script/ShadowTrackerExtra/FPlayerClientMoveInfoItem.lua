@@ -1,0 +1,11 @@
+---@class FPlayerClientMoveInfoItem
+---@field bEnableCriticalVerify bool
+---@field bIsValidMove bool
+---@field bIsSuccessMove bool
+---@field ClientLocation FVector
+---@field ClientOldLocation FVector
+---@field ClientControlRotation FRotator
+---@field ClientCameraRotation FRotator
+---@field ClientLastFrameControlRotation FRotator
+---@field bIsHandFold bool
+---@field bGunADS bool

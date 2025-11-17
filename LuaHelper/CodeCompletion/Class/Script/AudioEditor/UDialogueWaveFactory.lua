@@ -1,0 +1,5 @@
+---@class UDialogueWaveFactory:UFactory
+---@field InitialSoundWave USoundWave
+---@field InitialSpeakerVoice UDialogueVoice
+---@field HasSetInitialTargetVoice bool
+---@field InitialTargetVoices ULuaArrayHelper

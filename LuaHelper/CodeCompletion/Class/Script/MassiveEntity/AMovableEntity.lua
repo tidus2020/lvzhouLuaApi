@@ -1,0 +1,47 @@
+---@class AMovableEntity:ACharacter
+---@field OnRep_EntityInfo:fun()
+---@field GetSimulatedVelocity:fun():FVector
+---@field BPOnRecycled:fun()
+---@field BPOnRespawned:fun()
+---@field BP_HandleEntityStateChange:fun(OldState:uint8,NewState:uint8)
+---@field OnStopAttack:fun()
+---@field OnStartAttack:fun(Target:AActor)
+---@field OrderAttack:fun(InTargetLocation:FVector)
+---@field OrderFaceTo:fun(InTargetDirection:FVector,InTimeLimit:float)
+---@field OrderStopMove:fun()
+---@field OrderMoveTo:fun(InTargetLocation:FVector)
+---@field MoveDrivenMode eMoveDrivenMode
+---@field Radius float
+---@field Height float
+---@field Channel eFilterChannel
+---@field TraceEnemyRadius float
+---@field AttackEnemyRadius float
+---@field bUseRadiusRange bool
+---@field AttackEnemyRadiusRange FVector2D
+---@field AttackEnemyRadiusVariance float
+---@field AttackEnemyRadiusDelta float
+---@field EntityTpye eEntityTpye
+---@field IsUseDtCrowdMove bool
+---@field RotationSpeed float
+---@field MaxMoveSpeed float
+---@field StopMoveRadius float
+---@field FollowPathReachRadius float
+---@field FollowPathForwardLookDistance float
+---@field LocalPathForwardLookDistance float
+---@field QueryNeighborRadius float
+---@field QueryBoundaryRadius float
+---@field IsAvoidNeighborAgent bool
+---@field IsCheckBlocked bool
+---@field AvoidanceParams FSteerAvoidanceParams
+---@field CollisionParams FCollisionParams
+---@field SeparationWeight float
+---@field AlignmentWeight float
+---@field PathFollowWeight float
+---@field TimeCollisionWithObstacle float
+---@field TimeCollisionWithNeighor float
+---@field AvoidObstacleWeight float
+---@field AvoidNeighborWeight float
+---@field ReplicateEntityInfo FReplicateEntityInfo
+---@field CrowdMoveType eCrowdMoveType
+---@field EntityMovementComponent UEntityMovementComponent
+---@field MoveGoalActor AMoveTarget

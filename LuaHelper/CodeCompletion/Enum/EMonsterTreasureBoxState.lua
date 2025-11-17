@@ -1,0 +1,10 @@
+---@class EMonsterTreasureBoxState
+---@field None int32
+---@field Spawned int32
+---@field Standby int32
+---@field Started int32
+---@field Broken int32
+---@field CountdownFinished int32
+---@field AnimationFinished int32
+---@field Stopped int32
+---@field GoDown int32

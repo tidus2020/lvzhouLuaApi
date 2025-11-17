@@ -1,0 +1,8 @@
+---@class UUGCCommonItemWrapper:UObject
+---@field SetItemData:fun(ItemData:FUGCCommonItemData)
+---@field GetItemWeight:fun():int32
+---@field GetItemIsNew:fun():bool
+---@field GetItemIsExpired:fun():bool
+---@field GetItemExpireTime:fun():int32
+---@field GetItemAddTime:fun():int32
+---@field GetItemInstanceId:fun():int64

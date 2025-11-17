@@ -1,0 +1,1 @@
+---@class UGameTableCheck_UniqueField:UGameTableCheck_FieldCheckBase

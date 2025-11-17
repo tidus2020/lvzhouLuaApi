@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateEnemyHeroesRepDelegate
+---@field Add:fun(Callback:fun(Sender:AMobaCampActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:AMobaCampActor),DelegateWrapper:UObject)

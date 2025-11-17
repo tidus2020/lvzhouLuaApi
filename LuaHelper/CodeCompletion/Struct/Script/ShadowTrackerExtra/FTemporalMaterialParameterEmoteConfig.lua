@@ -1,0 +1,3 @@
+---@class FTemporalMaterialParameterEmoteConfig
+---@field EmoteId int32
+---@field SpecificEmoteMatConfigArray ULuaArrayHelper

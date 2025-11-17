@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_ComponentToLocalSpace:UAnimGraphNode_Base
+---@field Node FAnimNode_ConvertComponentToLocalSpace

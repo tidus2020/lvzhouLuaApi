@@ -1,0 +1,5 @@
+---@class UEnvQueryGenerator_ActorsOfClass:UEnvQueryGenerator
+---@field SearchedActorClass UClass
+---@field GenerateOnlyActorsInRadius FAIDataProviderBoolValue
+---@field SearchRadius FAIDataProviderFloatValue
+---@field SearchCenter UClass

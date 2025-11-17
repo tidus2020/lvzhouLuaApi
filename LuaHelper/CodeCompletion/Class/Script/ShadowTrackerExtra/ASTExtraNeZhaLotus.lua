@@ -1,0 +1,56 @@
+---@class ASTExtraNeZhaLotus:ASTExtraAircraftVehicleBase
+---@field GetObFreeCamera:fun():FRotator
+---@field GetObSmartCamera:fun():FRotator
+---@field TickOBSmartCamearInputEvent:fun(DeltaTime:float)
+---@field SyncSmartCameraInputUnReliable:fun(Input:FRotator,bFreeCamera:bool)
+---@field SyncSmartCameraInput:fun(Input:FRotator,bFreeCamera:bool)
+---@field OnRep_FreeCameraInput:fun()
+---@field OnRep_SmartCameraInput:fun()
+---@field OnRep_ModeCanEnableChangeSeat:fun()
+---@field UpdatePlayerInput:fun()
+---@field ModifyExtraSpecialBodyCollision:fun()
+---@field GetMoveUpInput:fun():float
+---@field GetCurMovement:fun():UNezhaLotusFloatingActorMovement
+---@field InitDriver:fun()
+---@field SynSimulateMoveToServer:fun()
+---@field GetSimulateViewRot:fun():FRotator
+---@field OnRep_SimulateTargetViewRot:fun()
+---@field SyncSimulateViewRotByPassenger:fun(SimulatePassengerViewRot:FRotator,bFreeCamera:bool)
+---@field SyncTargetViewRot:fun(CurViewRot:FRotator)
+---@field UpdateViewRot:fun(DeltaTime:float)
+---@field SimulateTargetViewRot FRotator
+---@field bEnableUpdateViewRot bool
+---@field bEnableSyncTargetViewRot bool
+---@field bUseSimulateLookRot bool
+---@field bGunADSUseCameraRot bool
+---@field bCanForceSyncRot bool
+---@field bServerSetControlRotationOnVehicleUnreliable bool
+---@field bEnableSimulateSyncRot bool
+---@field bEnableSimulateResetPreviousDesiredRot bool
+---@field bCanPassengerShouldPossesVehicle bool
+---@field bCheckViewTarget bool
+---@field bForceSyncRotThreshold float
+---@field LeaveFreeCameraCD float
+---@field bEnableSetOwner bool
+---@field LeaveFreeCameraCounter float
+---@field bEnableSimulateClientSyncInput bool
+---@field bHasInitDriver bool
+---@field NezhaLotusFloatingActorMovement UNezhaLotusFloatingActorMovement
+---@field Sfx_LotusUPEvent UAkAudioEvent
+---@field Sfx_LotusDownEvent UAkAudioEvent
+---@field UpPlayEventID int32
+---@field DownPlayEventID int32
+---@field bIgnorePostNetReceiveOnLocalControl bool
+---@field bIgnorePostNetReceive bool
+---@field bOnPostNetReceiveUseLocalRot bool
+---@field ExtraSpecialCollisionDataList ULuaArrayHelper
+---@field SpecialModifyCollisionList ULuaArrayHelper
+---@field NeZhaLotusLifeTime float
+---@field bModeCanEnableChangeSeat bool
+---@field CantCantChangeSeatModeIDList ULuaArrayHelper
+---@field SmartCameraInput FRotator
+---@field FreeCameraInput FRotator
+---@field CurSmartCameraInput FRotator
+---@field CurFreeCameraInput FRotator
+---@field LerpSmartCameraInputSpeed float
+---@field LerpFreeSmartCameraInputSpeed float

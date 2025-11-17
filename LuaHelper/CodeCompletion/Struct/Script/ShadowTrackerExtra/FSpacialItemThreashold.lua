@@ -1,0 +1,4 @@
+---@class FSpacialItemThreashold
+---@field GlobalCoolDownInterval float
+---@field GlobalExecuteCountThreshold int32
+---@field SpacialItemGroupList ULuaArrayHelper

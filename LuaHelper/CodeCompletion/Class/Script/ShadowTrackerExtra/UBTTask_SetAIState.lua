@@ -1,0 +1,7 @@
+---@class UBTTask_SetAIState:UBTTaskNode
+---@field DealMethod EDealMethod
+---@field bIsAnimalState bool
+---@field AIState EPawnState
+---@field AnimalState EAnimalState
+---@field bAutoLeaveState bool
+---@field StateTime float

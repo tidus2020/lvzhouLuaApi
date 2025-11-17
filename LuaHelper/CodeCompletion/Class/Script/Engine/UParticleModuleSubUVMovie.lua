@@ -1,0 +1,5 @@
+---@class UParticleModuleSubUVMovie:UParticleModuleSubUV
+---@field bUseEmitterTime uint8
+---@field FrameRate FRawDistributionFloat
+---@field StartingFrame int32
+---@field bUseSmallImageIndex uint8

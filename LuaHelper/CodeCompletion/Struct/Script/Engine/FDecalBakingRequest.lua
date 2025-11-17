@@ -1,0 +1,4 @@
+---@class FDecalBakingRequest
+---@field Mesh UObject
+---@field DecalParams ULuaArrayHelper
+---@field RenderTarget UTextureRenderTarget2D

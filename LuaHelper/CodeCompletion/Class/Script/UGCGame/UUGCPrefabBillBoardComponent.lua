@@ -1,0 +1,23 @@
+---@class UUGCPrefabBillBoardComponent:UPrimitiveComponent
+---@field GetMeshComp:fun():UStaticMeshComponent
+---@field SetMyParticleSystem:fun()
+---@field SetMyStaticMesh:fun()
+---@field SetSpriteAndUV:fun(NewSprite:UTexture2D,NewU:int32,NewUL:int32,NewV:int32,NewVL:int32)
+---@field SetUV:fun(NewU:int32,NewUL:int32,NewV:int32,NewVL:int32)
+---@field SetSprite:fun(NewSprite:UTexture2D)
+---@field Sprite UTexture2D
+---@field MyMesh UStaticMesh
+---@field Particle UParticleSystem
+---@field bIsScreenSizeScaled uint8
+---@field ScreenSize float
+---@field U float
+---@field UL float
+---@field V float
+---@field VL float
+---@field BoxCollision UBoxComponent
+---@field MeshComp UStaticMeshComponent
+---@field ParticleComp UParticleSystemComponent
+---@field bMeshVisibleInGame bool
+---@field bSpriteVisibleInGame bool
+---@field CollisionDisplayCheckPrefabBillBoard FName
+---@field CollisionDisplayCheckParticle FName

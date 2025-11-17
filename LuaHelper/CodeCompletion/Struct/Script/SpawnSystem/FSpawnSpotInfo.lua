@@ -1,0 +1,10 @@
+---@class FSpawnSpotInfo
+---@field Transform FTransform
+---@field SpecieSquadIndex int32
+---@field SpecieUnitIndex int32
+---@field SpotID FString
+---@field SpotInitConfig ULuaArrayHelper
+---@field SpotUnitConfig FUnitConfig
+---@field MaxAliveAINum int32
+---@field MaxAINum int32
+---@field SpotWeight int32

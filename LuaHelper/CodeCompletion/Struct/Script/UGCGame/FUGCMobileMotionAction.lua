@@ -1,0 +1,3 @@
+---@class FUGCMobileMotionAction
+---@field MotionActionName FName
+---@field MotionActionIndex int32

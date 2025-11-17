@@ -1,0 +1,4 @@
+---@class EMVVMExecutionMode
+---@field Immediate int32
+---@field Delayed int32
+---@field Tick int32

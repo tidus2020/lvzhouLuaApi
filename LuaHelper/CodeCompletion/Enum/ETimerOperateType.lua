@@ -1,0 +1,5 @@
+---@class ETimerOperateType
+---@field Start int32
+---@field Pause int32
+---@field Stop int32
+---@field Reset int32

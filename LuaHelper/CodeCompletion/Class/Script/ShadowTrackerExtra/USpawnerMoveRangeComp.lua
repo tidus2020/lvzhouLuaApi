@@ -1,0 +1,14 @@
+---@class USpawnerMoveRangeComp:UActorComponent
+---@field ClearOverlapInfo:fun()
+---@field ClientPlayAudio:fun(Player:ASTExtraBaseCharacter,BankName:FString,EventName:FString)
+---@field IsInMoveRange:fun(CheckLoc:FVector):bool
+---@field EnterSoundBank FString
+---@field LeaveSoundBank FString
+---@field EnterSoundEventName FString
+---@field LeaveSoundEventName FString
+---@field PlaySoundCD float
+---@field EnterTipsID int32
+---@field StopOverlap bool
+---@field OwnerSpawner AAESpawner
+---@field InSpawnerPlayers ULuaArrayHelper
+---@field BoxComponents ULuaArrayHelper

@@ -1,0 +1,24 @@
+---@class ASTExtraLobbyGalaxyCharacter:ASTExtraLobbyCharacter
+---@field AnimInst_EmoteEnd:fun()
+---@field AnimInst_EmoteStart:fun()
+---@field AnimInst_UpdateMouthAnim:fun(IsPinchMouth:bool)
+---@field AnimInst_UpdateWinkAnim:fun(IsPinchEyes:bool)
+---@field AnimInst_SetGender:fun(gender:int32)
+---@field ChangeSkinColor:fun(SkinColor:FLinearColor,SkinRoughness:float)
+---@field InitAvatarComp:fun()
+---@field SetHairTwoPass:fun()
+---@field SetFaceMaskMaterialVectorParameter:fun(Value:FLinearColor,ParameterName:FString,idx:int32)
+---@field SetFaceMaskMaterialScalarParameter:fun(Value:float,ParameterName:FString,idx:int32)
+---@field SetLobbyAnimGender:fun(gender:ELobbyCharacterAnimType)
+---@field ChangeMaskByType:fun(MaskType:EGalaxyFaceMaskType)
+---@field GetSoftRefObj:fun(AssetRef:FSoftObjectPath):UObject,FSoftObjectPath
+---@field InitMaskMesh:fun()
+---@field MaleMaskSkMesh_Detail USkeletalMesh
+---@field FemaleMakSkMesh_Detail USkeletalMesh
+---@field MaleMaskSkMesh_Rough USkeletalMesh
+---@field FemaleMakSkMesh_Rough USkeletalMesh
+---@field MaskMeshMat_Detail UMaterialInterface
+---@field MaskMeshMat_Rough UMaterialInterface
+---@field FaceMaskMesh USkeletalMeshComponent
+---@field AvatarComp UCharacterAvatarComponent
+---@field CurMaskType EGalaxyFaceMaskType

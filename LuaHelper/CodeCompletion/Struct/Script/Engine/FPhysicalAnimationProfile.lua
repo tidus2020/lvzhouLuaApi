@@ -1,0 +1,3 @@
+---@class FPhysicalAnimationProfile
+---@field ProfileName FName
+---@field PhysicalAnimationData FPhysicalAnimationData

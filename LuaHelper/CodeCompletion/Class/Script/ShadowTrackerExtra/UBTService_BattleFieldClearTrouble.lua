@@ -1,0 +1,9 @@
+---@class UBTService_BattleFieldClearTrouble:UBTService
+---@field bZeroSpeedTest bool
+---@field TargetEnemyKey FBlackboardKeySelector
+---@field TroubleTestRadius float
+---@field TroubleTraceOffset float
+---@field UnreachablePointsToBeInTrouble uint32
+---@field TestPathFilterClass UClass
+---@field TeleportRadius float
+---@field TeleportLineTraceOffset float

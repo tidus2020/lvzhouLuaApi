@@ -1,0 +1,3 @@
+---@class FAIStatNearbyMobState
+---@field PlayerState FAIStatPlayerState
+---@field bVisible bool

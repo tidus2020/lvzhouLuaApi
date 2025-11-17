@@ -1,0 +1,10 @@
+---@class FUGCObjectTemplateInfo
+---@field Category FString
+---@field TemplateName FString
+---@field ToolTip FString
+---@field Thumbnail UTexture2D
+---@field TemplateClassPath FSoftClassPath
+---@field TemplateObjectPath FSoftObjectPath
+---@field bCustomTemplate bool
+---@field CreateMethod ETemplateCreateMethod
+---@field bDisplayInTemplate bool

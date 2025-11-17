@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChatacterPreScopeStateChangeDelegate
+---@field Add:fun(Callback:fun(bIsScope:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsScope:bool),DelegateWrapper:UObject)

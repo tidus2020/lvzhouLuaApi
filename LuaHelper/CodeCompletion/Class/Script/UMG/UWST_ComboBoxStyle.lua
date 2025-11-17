@@ -1,0 +1,2 @@
+---@class UWST_ComboBoxStyle:UWigetSkinType
+---@field Value FComboBoxStyle

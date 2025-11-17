@@ -1,0 +1,7 @@
+---@class FCheatCommandResultInfo
+---@field CommandType ECheatCommandType
+---@field ResultType ECheatCommandResultType
+---@field Remain_CoolingDownTime float
+---@field Remain_GlobalCoolingDownTime float
+---@field Remain_ExecuteCountThreshold int32
+---@field Remain_GlobalExecuteCountThreshold int32

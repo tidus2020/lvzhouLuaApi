@@ -1,0 +1,2 @@
+---@class FCookItemGeneratorSpotInputs
+---@field Inputs ULuaArrayHelper

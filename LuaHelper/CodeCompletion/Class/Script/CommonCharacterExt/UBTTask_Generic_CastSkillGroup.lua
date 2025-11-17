@@ -1,0 +1,2 @@
+---@class UBTTask_Generic_CastSkillGroup:UBTTaskNode
+---@field Skill1GroupInfo ULuaArrayHelper

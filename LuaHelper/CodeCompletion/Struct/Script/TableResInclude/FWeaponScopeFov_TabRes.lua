@@ -1,0 +1,4 @@
+---@class FWeaponScopeFov_TabRes
+---@field ScopeGroupID FString
+---@field ScopeFov_f float
+---@field AimedAngle int32

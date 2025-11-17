@@ -1,0 +1,6 @@
+---@class UBrushComponent:UPrimitiveComponent
+---@field SetMeshCollisionProvider:fun(Mesh:UStaticMesh)
+---@field Brush UModel
+---@field BrushBodySetup UBodySetup
+---@field PrePivot_DEPRECATED FVector
+---@field MeshCollisionProvider UStaticMesh

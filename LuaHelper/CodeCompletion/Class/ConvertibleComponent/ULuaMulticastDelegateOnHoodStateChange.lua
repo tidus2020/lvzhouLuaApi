@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHoodStateChange
+---@field Add:fun(Callback:fun(HoodStateWrapper:FHoodStateWrapper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HoodStateWrapper:FHoodStateWrapper),DelegateWrapper:UObject)

@@ -1,0 +1,20 @@
+---@class FMinimalViewInfo
+---@field Location FVector
+---@field LocationLocalSpace FVector
+---@field Rotation FRotator
+---@field ViewTag FName
+---@field FOV float
+---@field bUseFirstPersonParameters uint8
+---@field FirstPersonFOV float
+---@field FirstPersonScale float
+---@field FirstPersonScaleParameters FVector
+---@field OrthoWidth float
+---@field OrthoNearClipPlane float
+---@field OrthoFarClipPlane float
+---@field AspectRatio float
+---@field bConstrainAspectRatio uint8
+---@field bUseFieldOfViewForLOD uint8
+---@field ProjectionMode ECameraProjectionMode
+---@field PostProcessBlendWeight float
+---@field PostProcessSettings FPostProcessSettings
+---@field OffCenterProjectionOffset FVector2D

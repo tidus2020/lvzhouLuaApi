@@ -1,0 +1,2 @@
+---@class UDecoCheckRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

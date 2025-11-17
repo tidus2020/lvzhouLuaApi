@@ -1,0 +1,4 @@
+---@class UDeviceScreenType
+---@field ScreenType_Short int32
+---@field ScreenType_Normal int32
+---@field ScreenType_Long int32

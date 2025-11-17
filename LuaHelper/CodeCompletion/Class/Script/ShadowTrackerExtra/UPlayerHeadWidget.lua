@@ -1,0 +1,21 @@
+---@class UPlayerHeadWidget:UUAEUserWidget
+---@field GetEagleWatchReplaceName:fun():FString
+---@field SetupUIParam:fun(inCharacter:ASTExtraPlayerCharacter)
+---@field SetupUIInBP:fun(WidgetType:EPlayerHeadType)
+---@field pRootPanel UCanvasPanel
+---@field pRootPanelSlot UCanvasPanelSlot
+---@field pPlayerNameText UTextBlock
+---@field pReplayDistance UTextBlock
+---@field CurPlayerCharacter ASTExtraPlayerCharacter
+---@field PlayerController ASTExtraPlayerController
+---@field RightOffset int32
+---@field UIOffset FVector2D
+---@field UIOffset_ForName FVector2D
+---@field UIOffset_ForDistance FVector2D
+---@field UILimit FVector4
+---@field UILimit_ForName FVector4
+---@field UILimit_ForDistance FVector4
+---@field LocOffset FVector
+---@field LocOffset_ForName FVector
+---@field LocOffset_ForDistance FVector
+---@field ParentReplayWidget UReplayWidgetComplete

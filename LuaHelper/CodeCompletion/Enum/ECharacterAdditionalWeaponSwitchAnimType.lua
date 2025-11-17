@@ -1,0 +1,14 @@
+---@class ECharacterAdditionalWeaponSwitchAnimType
+---@field ECharAdditionalWeaponSwitchAnim_Equip_SwitchBoth int32
+---@field ECharAdditionalWeaponSwitchAnim_Equip_SwitchMain int32
+---@field ECharAdditionalWeaponSwitchAnim_Equip_SwitchAdditional int32
+---@field ECharAdditionalWeaponSwitchAnim_UnEquip_SwitchBoth int32
+---@field ECharAdditionalWeaponSwitchAnim_UnEquip_SwitchMain int32
+---@field ECharAdditionalWeaponSwitchAnim_UnEquip_SwitchAdditional int32
+---@field ECharAdditionalWeaponSwitchAnim_Equip_SwitchBoth_Moving int32
+---@field ECharAdditionalWeaponSwitchAnim_Equip_SwitchMain_Moving int32
+---@field ECharAdditionalWeaponSwitchAnim_Equip_SwitchAdditional_Moving int32
+---@field ECharAdditionalWeaponSwitchAnim_UnEquip_SwitchBoth_Moving int32
+---@field ECharAdditionalWeaponSwitchAnim_UnEquip_SwitchMain_Moving int32
+---@field ECharAdditionalWeaponSwitchAnim_UnEquip_SwitchAdditional_Moving int32
+---@field ECharAdditionalWeaponSwitchAnim_Max int32

@@ -1,0 +1,2 @@
+---@class USlateDataSheet:UObject
+---@field DataTexture UTexture2D

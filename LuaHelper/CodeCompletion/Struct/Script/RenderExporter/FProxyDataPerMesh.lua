@@ -1,0 +1,2 @@
+---@class FProxyDataPerMesh
+---@field DataPerGroup ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSettingsChanged
+---@field Add:fun(Callback:fun(Setting:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Setting:FString),DelegateWrapper:UObject)

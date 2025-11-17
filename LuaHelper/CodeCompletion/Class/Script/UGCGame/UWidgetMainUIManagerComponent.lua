@@ -1,0 +1,3 @@
+---@class UWidgetMainUIManagerComponent:UActorComponent
+---@field ApplyAllCustomizeChange:fun()
+---@field WidgetMainUI UUserWidgetUI

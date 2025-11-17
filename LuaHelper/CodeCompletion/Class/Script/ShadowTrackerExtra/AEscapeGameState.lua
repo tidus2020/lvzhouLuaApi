@@ -1,0 +1,48 @@
+---@class AEscapeGameState:ASTExtraGameStateBase
+---@field OnEscapeSubTaskEndDelegate__DelegateSignature:fun(SubTaskID:int32)
+---@field OnEscapeSubTaskBeginDelegate__DelegateSignature:fun(SubTaskID:int32)
+---@field OnEscapeItemModifiersGeneratorFinishInitDelegate__DelegateSignature:fun()
+---@field HasTriggeredBloodDiamond:fun():bool
+---@field IsItemFlagAsMonsterReward:fun(UniqueID:int64,PlayerKey:int64):bool,int64
+---@field FlagMonsterRewardItem:fun(PlayerKey:int64,UniqueID:int64)
+---@field GetEscapeGameType:fun():EEscapeGameType
+---@field IsSameTeam:fun(UID1:FString,UID2:FString):bool
+---@field CheckBackpackItemIsEquipping:fun(Character:ASTExtraPlayerCharacter,Index:int32):bool
+---@field GetHandleWhenEquipArmorBySlotID:fun(InTargetCharacter:ASTExtraBaseCharacter,InSlotID:int32,InArmorBackpackAvatarHandle:UBackpackAvatarHandle):UBackpackAvatarHandle
+---@field IsEquippedWithAdvancedArmor:fun(InTargetCharacter:ASTExtraBaseCharacter):bool
+---@field RePutOnParentItemHandle:fun(Character:ASTExtraPlayerCharacter,SlotID:int32):bool
+---@field FlagItemForBringBack:fun(ItemId:FItemDefineID,UidStr:FString,TeamId:int32)
+---@field FindOrGetItemFlagForBringBack:fun(ItemId:FItemDefineID,UidStr:FString):bool,FString
+---@field CheckAvatarDisplayCondition:fun(Character:ASTExtraPlayerCharacter)
+---@field HandleAvatarAdditionalData:fun(Character:ASTExtraPlayerCharacter,InBackpackAvatarHandle:UBackpackAvatarHandle)
+---@field HandleAvatarDisplayCondition:fun(Character:ASTExtraPlayerCharacter,InBackpackAvatarHandle:UBackpackAvatarHandle)
+---@field GetItemAttrModifyString:fun(ItemID:int32,OutStr:FString):FString
+---@field CustomCircleInfo:fun(BlueCircle:FVector,WhiteCircle:FVector)
+---@field ServerHandlePrePlayerExit:fun(UAEController:AUAEPlayerController)
+---@field BroadcastCountDownEvent:fun()
+---@field OnEscapeGameCountDownEvent:fun()
+---@field OnRep_GameModeID:fun()
+---@field EscapeItemExtTableName FString
+---@field EscapeMultiEquipTableName FString
+---@field EscapeMultiLevelWeaponTableName FString
+---@field EscapeItemSlotTableName FString
+---@field EscapeSlotInfoTableName FString
+---@field OneShotReduceDurability float
+---@field PlayerExitFightingGameWeaponDurabilityReduceScale float
+---@field bIsAdvanceMode bool
+---@field bIsTutorialMode bool
+---@field bIsGoldRaceBattle bool
+---@field bIsPeakMode bool
+---@field bTriggerBloodDiamond bool
+---@field EscapeGameType EEscapeGameType
+---@field TnmPassScore int32
+---@field RespawnInvincibleTime float
+---@field RespawnPlayerTime float
+---@field FlagedItemsForBringBack ULuaArrayHelper
+---@field MonsterRewardItems ULuaArrayHelper
+---@field EscapeTeamInfoList ULuaArrayHelper
+---@field SlotToOriginID ULuaMapHelper
+---@field EScapeArmorItemIDGreaterThan3Level ULuaArrayHelper
+---@field OnEscapeItemModifiersGeneratorFinishInit ULuaMulticastDelegateOnEscapeItemModifiersGeneratorFinishInit
+---@field OnEscapeSubTaskBeginDelegate ULuaMulticastDelegateOnEscapeSubTaskBeginDelegate
+---@field OnEscapeSubTaskEndDelegate ULuaMulticastDelegateOnEscapeSubTaskEndDelegate

@@ -1,0 +1,6 @@
+---@class UTriggerEvent_Implementable:UTriggerEvent
+---@field RelevantListenerLua ULuaMapHelper
+---@field EventName FString
+---@field Params ULuaArrayHelper
+---@field CachedAreaEventFunc UFunction
+---@field EventFuncListener ULuaMapHelper

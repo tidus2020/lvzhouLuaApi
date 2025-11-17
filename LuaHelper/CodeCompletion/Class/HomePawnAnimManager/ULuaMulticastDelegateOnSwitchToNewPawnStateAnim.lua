@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSwitchToNewPawnStateAnim
+---@field Add:fun(Callback:fun(NewPawnState:EHomePawnState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewPawnState:EHomePawnState),DelegateWrapper:UObject)

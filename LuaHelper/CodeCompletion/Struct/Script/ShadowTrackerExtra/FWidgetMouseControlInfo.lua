@@ -1,0 +1,5 @@
+---@class FWidgetMouseControlInfo
+---@field Widget UWidget
+---@field UserWidget UUAEUserWidget
+---@field bDelayHideMouseCursor bool
+---@field DelayTime float

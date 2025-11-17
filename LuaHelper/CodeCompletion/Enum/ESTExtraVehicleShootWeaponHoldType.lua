@@ -1,0 +1,4 @@
+---@class ESTExtraVehicleShootWeaponHoldType
+---@field VSWT_FirstWeapon int32
+---@field VSWT_SecondaryWeapon int32
+---@field VSWT_None int32

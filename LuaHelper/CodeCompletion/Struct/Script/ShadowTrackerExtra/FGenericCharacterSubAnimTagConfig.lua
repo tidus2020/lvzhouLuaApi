@@ -1,0 +1,4 @@
+---@class FGenericCharacterSubAnimTagConfig
+---@field SubAnimTag FGameplayTag
+---@field SubAnimClass UClass
+---@field DisplayInfo FString

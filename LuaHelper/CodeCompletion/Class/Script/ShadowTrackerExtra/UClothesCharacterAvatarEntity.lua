@@ -1,0 +1,14 @@
+---@class UClothesCharacterAvatarEntity:UCharacterAvatarEntity
+---@field CheckExcludeSlotFeatureTag:fun()
+---@field HandleMasterMeshAttachChildrenChanged:fun(InAttachChild:USceneComponent,InAttachParent:USceneComponent)
+---@field UpdateAutoAdaptForBoneRetargetAttachedComp:fun(bApplyAdapt:bool,InTargetHandle:UBackpackAvatarHandle)
+---@field EntityBPLog:fun()
+---@field ExtractExtraPartInfo:fun()
+---@field GetAdditionalData:fun():FSyncAdditionDataArray
+---@field RefreshAvatarEmoteAdapt:fun()
+---@field PreMeshCompDestroy_Implementation:fun(InTargetSlotID:int32)
+---@field OnMeshVisibilityChanged:fun(InSkMeshComp:USkeletalMeshComponent)
+---@field ClearEntity:fun(ForceClear:bool)
+---@field OnPostRender:fun()
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field ApplyAnimation:fun()

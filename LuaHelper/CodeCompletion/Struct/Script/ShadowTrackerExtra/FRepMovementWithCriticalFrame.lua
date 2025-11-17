@@ -1,0 +1,3 @@
+---@class FRepMovementWithCriticalFrame
+---@field RepMovementData FRepMovement
+---@field ClientCriticalFrame uint8

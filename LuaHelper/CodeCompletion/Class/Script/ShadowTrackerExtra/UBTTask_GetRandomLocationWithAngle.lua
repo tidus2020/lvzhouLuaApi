@@ -1,0 +1,12 @@
+---@class UBTTask_GetRandomLocationWithAngle:UBTTaskNode
+---@field AlwaysSuccess bool
+---@field bUseRadiusBBK bool
+---@field FixedRadius float
+---@field RadiusBBK FBlackboardKeySelector
+---@field AngleLimit FVector2D
+---@field SearchLimit int32
+---@field bCheckAngleWhenSearchInBox bool
+---@field MinDistSq float
+---@field FilterClass UClass
+---@field InOriginLoc FBlackboardKeySelector
+---@field OutTargetRandomLoc FBlackboardKeySelector

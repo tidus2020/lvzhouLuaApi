@@ -1,0 +1,2 @@
+---@class FCachedAnimStateArray
+---@field States ULuaArrayHelper

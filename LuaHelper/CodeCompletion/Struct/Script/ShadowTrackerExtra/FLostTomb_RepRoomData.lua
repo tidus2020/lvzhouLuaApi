@@ -1,0 +1,4 @@
+---@class FLostTomb_RepRoomData
+---@field Location FVector
+---@field RotationYaw float
+---@field LevelCacheIndex int32

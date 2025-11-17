@@ -1,0 +1,5 @@
+---@class UAssetRefStrategicBase:UObject
+---@field InitGameID ULuaArrayHelper
+---@field OwnerManager UAssetRefStrategicManager
+---@field RefSet ULuaSetHelper
+---@field NoGCRefSet ULuaSetHelper

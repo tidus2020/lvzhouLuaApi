@@ -1,0 +1,5 @@
+---@class AVREditorFloatingUI:AVREditorBaseActor
+---@field UserWidget UVREditorBaseUserWidget
+---@field WidgetComponent UVREditorWidgetComponent
+---@field WindowMeshComponent UStaticMeshComponent
+---@field UserWidgetClass UClass

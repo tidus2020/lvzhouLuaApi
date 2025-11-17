@@ -1,0 +1,1 @@
+---@class FUAESkillAction_ActionWithSwitchStruct

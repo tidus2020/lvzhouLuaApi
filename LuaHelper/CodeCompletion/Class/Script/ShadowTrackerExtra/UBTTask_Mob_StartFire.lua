@@ -1,0 +1,7 @@
+---@class UBTTask_Mob_StartFire:UBTTask_BlackboardBase
+---@field WeaponShotType EAIWeaponShootType
+---@field SingleShootIntervalMin float
+---@field SingleShootIntervalMax float
+---@field bUpdateShootTargetLocWhenAuto bool
+---@field AimRadius float
+---@field Duration float

@@ -1,0 +1,2 @@
+---@class UOnlineBlueprintCallProxyBase:UObject
+---@field Activate:fun()

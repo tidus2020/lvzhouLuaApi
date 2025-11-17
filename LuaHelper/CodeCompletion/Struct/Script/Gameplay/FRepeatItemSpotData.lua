@@ -1,0 +1,4 @@
+---@class FRepeatItemSpotData
+---@field RepeatGenerateCD float
+---@field LastGenerateItemTime int64
+---@field CacheItemValeCategory ULuaMapHelper

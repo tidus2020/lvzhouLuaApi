@@ -1,0 +1,6 @@
+---@class AnimationKeyFormat
+---@field AKF_ConstantKeyLerp int32
+---@field AKF_VariableKeyLerp int32
+---@field AKF_PerTrackCompression int32
+---@field AKF_PerTrackVariableBit int32
+---@field AKF_MAX int32

@@ -1,0 +1,10 @@
+---@class FCJPoseDriverTarget
+---@field BoneTransforms ULuaArrayHelper
+---@field TargetRotation FRotator
+---@field TargetScale float
+---@field DistanceMethod EPDRBFDistanceMethod
+---@field FunctionType EPDRBFFunctionType
+---@field bApplyCustomCurve bool
+---@field CustomCurve FRichCurve
+---@field DrivenName FSmartName
+---@field bIsHidden bool

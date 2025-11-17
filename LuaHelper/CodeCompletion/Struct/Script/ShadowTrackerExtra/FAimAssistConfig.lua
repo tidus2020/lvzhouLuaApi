@@ -1,0 +1,7 @@
+---@class FAimAssistConfig
+---@field AimAssistEnable int32
+---@field OverrideDefault int32
+---@field AimAssistConfigStand FAimAssistPoseStateConfig
+---@field AimAssistConfigCrouch FAimAssistPoseStateConfig
+---@field AimAssistConfigProne FAimAssistPoseStateConfig
+---@field AimAssistConfigInvalid FAimAssistPoseStateConfig

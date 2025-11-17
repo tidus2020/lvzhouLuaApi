@@ -1,0 +1,4 @@
+---@class UMaterialExpressionCollectionParameter:UMaterialExpression
+---@field Collection UMaterialParameterCollection
+---@field ParameterName FName
+---@field ParameterId FGuid

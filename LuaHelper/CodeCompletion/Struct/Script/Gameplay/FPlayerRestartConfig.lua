@@ -1,0 +1,3 @@
+---@class FPlayerRestartConfig
+---@field Reason EPlayerRestartReason
+---@field RestartTransform FTransform

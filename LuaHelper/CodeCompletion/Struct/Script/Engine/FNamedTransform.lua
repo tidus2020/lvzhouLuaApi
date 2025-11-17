@@ -1,0 +1,3 @@
+---@class FNamedTransform
+---@field Value FTransform
+---@field Name FName

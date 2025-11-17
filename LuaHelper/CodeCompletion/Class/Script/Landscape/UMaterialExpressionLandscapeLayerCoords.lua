@@ -1,0 +1,8 @@
+---@class UMaterialExpressionLandscapeLayerCoords:UMaterialExpression
+---@field MappingType ETerrainCoordMappingType
+---@field CustomUVType ELandscapeCustomizedCoordType
+---@field MappingScaleOverride FExpressionInput
+---@field MappingScale float
+---@field MappingRotation float
+---@field MappingPanU float
+---@field MappingPanV float

@@ -1,0 +1,217 @@
+---@class UWeaponManagerComponent:UActorComponent
+---@field SaveCurUsingAdditionalWeaponStateOnServer:fun()
+---@field OnPostChange_SimulateWeaponDataMgr:fun()
+---@field PrintWeaponPropertyDataOnShoot:fun()
+---@field LocalStartSimulateTakeOut:fun()
+---@field GetWeaponNameByWeaponID:fun(inWeaponID:int32):FString
+---@field SetAllWeaponVisable:fun(isShow:bool)
+---@field GetGrenadeSkillById:fun(Id:FItemDefineID):int32
+---@field LoopCheckCurrentRepWeapon:fun()
+---@field CheckCanCreateNewWeapon:fun():bool
+---@field OnReconnectOnClient:fun()
+---@field OnReconnectOnServer:fun()
+---@field LocalHandleWeaponSystemDataOnSimulate:fun(Data:FWeaponSystemDataOnSimulateClient):FWeaponSystemDataOnSimulateClient
+---@field OnRep_LastUseLogicSlotRep:fun()
+---@field OnRep_SimulateWeaponDataMgr:fun(OldData:FSimulateWeaponDataMgr)
+---@field OnRep_CurUseAdditionalWeaponSlot:fun()
+---@field OnRep_CurrentWeaponLogicSlot:fun()
+---@field HandleCurrentAdditionalWeaponReplicated:fun()
+---@field OnRep_CurrentAdditionalWeaponReplicated:fun()
+---@field HandleCurrentWeaponReplicated:fun()
+---@field OnRep_CurrentWeaponReplicated:fun()
+---@field OnRep_TemporaryWeaponReplicated:fun(LastVehicleWeapon:ASTExtraWeapon)
+---@field LocalEquipWeaponFromBackpackFinishedCallback:fun()
+---@field LocalEquipWeaponFromBackpack:fun(LogicSlot:FName)
+---@field LocalBackpackCurerrentWeaponFinishedCallback:fun()
+---@field AdditionalSwitchWeaponConsiderCooperateNextFinished:fun()
+---@field AdditionalSwitchWeaponConsiderCooperateNext:fun()
+---@field SwitchWeaponConsiderCooperateNextFinished:fun()
+---@field SwitchWeaponConsiderCooperateNext:fun()
+---@field SwitchWeaponConsiderCooperate:fun()
+---@field OverrideUISwitchWeaponSlot:fun(TargetSlot:ESurviveWeaponPropSlot):ESurviveWeaponPropSlot
+---@field LocalBackpackCurerrentWeapon:fun()
+---@field SwitchWeaponByLogicSocket_IdleToBackpackFinished:fun()
+---@field SwitchWeaponByLogicSocket:fun(TargetLogicSocket:FName,bIgnoreSameSlot:bool)
+---@field LocalDisUseTargetWeapon:fun(Weapon:ASTExtraWeapon,bWillDestroy:bool):bool
+---@field LocalUseTargetWeapon:fun(SocketName:FName)
+---@field UpdateOwnerClientCreateWeapon:fun()
+---@field ForceReconnectOnServer:fun(bNextTick:bool)
+---@field SoftReconnectFinished:fun()
+---@field LocalHandleChangeCurrentUsingWeapon:fun(Slot:ESurviveWeaponPropSlot)
+---@field CheckAndLoadWeaponEffectTableAsync:fun():bool
+---@field OnPostGetWeapon:fun(Weapon:ASTExtraWeapon)
+---@field OnPostUnEquipWeapon:fun(Weapon:ASTExtraWeapon)
+---@field OnPostEquipWeapon:fun(Weapon:ASTExtraWeapon)
+---@field ClearAllAutoTriggerWeaponEventTasks:fun()
+---@field PushAutoTriggerWeaponEventTaskWhenEquipWeapon:fun(param:FAutoTriggerWeaponEventParam,bClearAllOldAutoTriggerWeaponTasks:bool)
+---@field ForceUpdateWeaponPoseByBagLevelOnServer:fun()
+---@field ChangeCurrentUsingWeaponAfterWeaponsSpawnedOnServer:fun(Slot:ESurviveWeaponPropSlot)
+---@field ForceStopWeaponCreateSeqAndRecoverByWeaponReconnectOnServer:fun():bool
+---@field IsRecoveringWeaponOnServer:fun():bool
+---@field GetBagLevelByItemID:fun(DefineID:FItemDefineID):int32
+---@field GetBagLevelBySpesificID:fun(ID:int32):int32
+---@field DropWeapon:fun(Weapon:ASTExtraWeapon,Reason:EBattleItemDropReason)
+---@field RefreshWeaponLogicSocketInSpawnDataCacheByPropSlotOnServer:fun(Slot:ESurviveWeaponPropSlot)
+---@field DoWeapnAttachToBack:fun(Weapon:ASTExtraWeapon,LogicSocket:FName,NeedMeshUpdateFlag:bool)
+---@field IsCreatingWeaponOnServer:fun(bConsiderCreatingFrame:bool):bool
+---@field IsWeaponSpawnDataCacheIsEmpty:fun():bool
+---@field HandleCreateWeaponOnOwnerClient:fun(Data:FSpawnAndBackpackWeaponReplicatedData)
+---@field GetBagLevel:fun():int32
+---@field LocalSwapWeaponByPropSlot:fun(Slot1:ESurviveWeaponPropSlot,Slot2:ESurviveWeaponPropSlot,bForce:bool):bool
+---@field LogInventoryDataInfo:fun()
+---@field DetachWeaponOnSimulatedClient:fun(Weapon:ASTExtraWeapon)
+---@field TakeOutWeaponOnSimulatedClient:fun(Weapon:ASTExtraWeapon)
+---@field LocalForceFinishSwitchWeapon:fun()
+---@field DebugReconnectToClientOnServer:fun()
+---@field DebugDisconnetToServerOnClient:fun()
+---@field ForceBroadcastChangeCurrentDataEvent:fun()
+---@field ForceBroadcastChangeInventoryDataEvent:fun(Slot:ESurviveWeaponPropSlot)
+---@field ForceBroadcastChangeAllInventoryDataEvent:fun()
+---@field EnableAllBroadcast:fun(bEnable:bool)
+---@field ClearAllInventoryData:fun()
+---@field SwitchWeaponBySlot:fun(Slot:ESurviveWeaponPropSlot,bUseAnimation:bool,SwitchWeaponFlag:int32)
+---@field GetGrenadeDefindIDBySlot:fun(LogicSlot:FName):FItemDefineID
+---@field DeleteGrenadeSlotAndDefindID:fun(LogicSlot:FName)
+---@field AddOrSetGrenadeSlotAndDefindID:fun(LogicSlot:FName,ID:FItemDefineID)
+---@field GetGrenadeTimerIconOfWeapon:fun(Weapon:ASTExtraWeapon):FString
+---@field GetGrenadeIconOfWeapon:fun(Weapon:ASTExtraWeapon):FString
+---@field GetGrenadeTypeOfWeapon:fun(Weapon:ASTExtraWeapon):EGrenadeType
+---@field GetCurrentUsingPropSlot:fun(bConsiderAdditionalWeapon:bool):ESurviveWeaponPropSlot
+---@field GetCurrentUsingLogicSocketOnServer:fun(bConsiderAdditionalWeapon:bool):FName
+---@field GetShootWeaponList:fun():ULuaArrayHelper
+---@field GetAllInventoryWeaponIDList:fun(bForceUseMapData:bool):ULuaArrayHelper
+---@field GetAllInventoryWeaponList:fun(bForceUseMapData:bool):ULuaArrayHelper
+---@field GetPropSlotByLogicSocket:fun(LogicSocket:FName):ESurviveWeaponPropSlot
+---@field GetLogicSocketBySlot:fun(Slot:ESurviveWeaponPropSlot):FName
+---@field GetCurrentUsingLogicSocket:fun(bConsiderAdditionalWeapon:bool):FName
+---@field GetInventoryAdditionalWeapon:fun():ASTExtraWeapon
+---@field GetCurrentUsingAdditionalWeapon:fun():ASTExtraWeapon
+---@field GetCurrentUsingWeapon:fun(bConsiderAdditionalWeapon:bool):ASTExtraWeapon
+---@field SetCurrentTemporaryWeapon:fun(InVehicleWeapon:ASTExtraWeapon,IsServerCall:bool)
+---@field GetCurrentTemporaryWeapon:fun():ASTExtraWeapon
+---@field GetInventoryWeaponByPropSlotOnServerOrAutonomousClient:fun(Slot:ESurviveWeaponPropSlot):ASTExtraWeapon
+---@field GetLastUsedNoneGrenadeWeapon:fun():ASTExtraWeapon
+---@field SetLastUseLogicSlotOnServer:fun(Slot:ESurviveWeaponPropSlot)
+---@field GetLastUsedWeapon:fun():ASTExtraWeapon
+---@field GetInventoryWeaponByPropSlot:fun(Slot:ESurviveWeaponPropSlot):ASTExtraWeapon
+---@field GetInventoryWeaponByLogicSocket:fun(LogicSocket:FName):ASTExtraWeapon
+---@field LocalForceFinishSwitchWeaponDelegate__DelegateSignature:fun()
+---@field OnServerStopFireDelegate__DelegateSignature:fun(TargetShootWeapon:ASTExtraShootWeapon,InStopFireInfo:FStopFireInfo)
+---@field LoadWeaponEffectTableFinishDelegate__DelegateSignature:fun()
+---@field OnPostGetWeaponDelegate__DelegateSignature:fun(Weapon:ASTExtraWeapon)
+---@field OnPostWeaponChangedDelegate__DelegateSignature:fun(Weapon:ASTExtraWeapon,WeaponOwner:AActor)
+---@field SimulatedWeaponSightChangedDelegate__DelegateSignature:fun()
+---@field OnClientHasFinishedCreateWeaponDelegate__DelegateSignature:fun()
+---@field SimulatedAdditionalWeaponChangedDelegate__DelegateSignature:fun()
+---@field SimulatedWeaponChangedDelegate__DelegateSignature:fun()
+---@field SwapWeaponByPropSlotFinishedDelegate__DelegateSignature:fun(Slot1:ESurviveWeaponPropSlot,Slot2:ESurviveWeaponPropSlot)
+---@field EquipCurrentUsingWeaponDefineIDDelegate__DelegateSignature:fun(DefineID:FItemDefineID,bEquiped:bool)
+---@field ChangeInventoryDataDelegate__DelegateSignature:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field ChangeCurrentUsingAdditionalWeaponDelegate__DelegateSignature:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field ChangeCurrentUsingWeaponDelegate__DelegateSignature:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field LocalEquipWeaponFromBackpackFinishedDelegate__DelegateSignature:fun()
+---@field LocalBackpackCurerrentWeaponFinishDelegate__DelegateSignature:fun()
+---@field LogicSocketToWeaponAttachSocketMap ULuaMapHelper
+---@field LeftLogicSocketName FName
+---@field RightLogicSocketName FName
+---@field LogicSocketToWeaponAttachSocketMapNoBag ULuaMapHelper
+---@field LogicSocketToPropSlotMap ULuaMapHelper
+---@field SoftGrenadeLogicSocketToWeaponClassMap ULuaMapHelper
+---@field BagLevel1IDList ULuaArrayHelper
+---@field BagLevel2IDList ULuaArrayHelper
+---@field BagLevel3IDList ULuaArrayHelper
+---@field CheckHasAnyGrenadeTimerSetting float
+---@field bIgnoreCheckLockTakeOutWeapon bool
+---@field LockTakeOutWeaponMsgID int32
+---@field LockTakeOutWeaponMsgIDMap ULuaMapHelper
+---@field bUseCustomWeaponBackpackAttachSocket bool
+---@field WeaponMuzzleEffectConfigTablePath FString
+---@field WeaponReloadEffectConfigTablePath FString
+---@field WeaponMuzzleEffectConfigTableRef UUAEDataTable
+---@field WeaponReloadEffectConfigTableRef UUAEDataTable
+---@field bIsLoadingWeaponEffectConfigTableAsync bool
+---@field CurUseWeaponLogicSocket FName
+---@field CurUseWeaponLogicSlot ESurviveWeaponPropSlot
+---@field CurUseAdditionalWeaponSlot ESurviveWeaponPropSlot
+---@field CachedCurUseWeapon ASTExtraWeapon
+---@field bIsSwitching bool
+---@field LastUseDiffSlotLogicSlot FName
+---@field LastUseNoneGrenadeLogicSlot FName
+---@field LastUseLogicSlot FName
+---@field LastUseLogicSlotRep uint8
+---@field bUIHasBoundDelegate bool
+---@field bClientHasFinishedHandleSpawnWeapon bool
+---@field CurDisusingWeapon ASTExtraWeapon
+---@field CacheSwitchToBackPackImmediatelyWeapon ASTExtraWeapon
+---@field bLockTakeOutWeapon bool
+---@field LockTakeOutWeapon_WhitePropSlotList ULuaArrayHelper
+---@field LockTakeOutWeapon_WhiteWeaponIDList ULuaArrayHelper
+---@field LockTakeOutWeapon_WhiteWeaponTypeList ULuaArrayHelper
+---@field bSavedCurUsingAdditionalWeapon bool
+---@field CachedPawnEnterStateList ULuaArrayHelper
+---@field CurrentUsingWeaponBeforeReconnet ASTExtraWeapon
+---@field LocalBackpackCurerrentWeaponFinishDelegate ULuaMulticastDelegateLocalBackpackCurerrentWeaponFinishDelegate
+---@field LocalForceFinishSwitchWeaponDelegate ULuaMulticastDelegateLocalForceFinishSwitchWeaponDelegate
+---@field ChangeCurrentUsingWeaponDelegate ULuaMulticastDelegateChangeCurrentUsingWeaponDelegate
+---@field ChangeCurrentUsingAdditionalWeaponDelegate ULuaMulticastDelegateChangeCurrentUsingAdditionalWeaponDelegate
+---@field EquipCurrentUsingWeaponDefineDelegate ULuaMulticastDelegateEquipCurrentUsingWeaponDefineDelegate
+---@field ChangeInventoryDataDelegate ULuaMulticastDelegateChangeInventoryDataDelegate
+---@field LocalEquipWeaponFromBackpackFinishedDelegate ULuaMulticastDelegateLocalEquipWeaponFromBackpackFinishedDelegate
+---@field SwapWeaponByPropSlotFinishedDelegate ULuaMulticastDelegateSwapWeaponByPropSlotFinishedDelegate
+---@field OnClientHasFinishedCreateWeaponDelegate ULuaMulticastDelegateOnClientHasFinishedCreateWeaponDelegate
+---@field SimulatedWeaponChangedDelegate ULuaMulticastDelegateSimulatedWeaponChangedDelegate
+---@field SimulatedAdditionalWeaponChangedDelegate ULuaMulticastDelegateSimulatedAdditionalWeaponChangedDelegate
+---@field OnPostEquipWeaponDelegate ULuaMulticastDelegateOnPostEquipWeaponDelegate
+---@field OnPostUnEquipWeaponDelegate ULuaMulticastDelegateOnPostUnEquipWeaponDelegate
+---@field OnPostGetWeaponDelegate ULuaMulticastDelegateOnPostGetWeaponDelegate
+---@field LoadWeaponEffectTableFinishDelegate ULuaMulticastDelegateLoadWeaponEffectTableFinishDelegate
+---@field OnServerStopFireDelegate ULuaMulticastDelegateOnServerStopFireDelegate
+---@field WeaponCreateSeqLastTime float
+---@field WeaponCreateSeqStuckPickUpCount int32
+---@field EnableInstantReloadOnPostUnEquipOnServer int32
+---@field TargetCreateGrenadeID FItemDefineID
+---@field TakeOutWeaponLockKeyList ULuaArrayHelper
+---@field AutoSwitchSameSlotWeaponTimerHandle FTimerHandle
+---@field InventoryData ULuaMapHelper
+---@field GrenadeLogicSlotAndDefineIDData ULuaMapHelper
+---@field BackpackPistolList ULuaArrayHelper
+---@field bEnableAllBroadcast bool
+---@field TargetCreateArray ULuaArrayHelper
+---@field bCanUpdateCreateWeapon bool
+---@field WeaponCreatePool ULuaArrayHelper
+---@field SimulateWeaponDataMgr FSimulateWeaponDataMgr
+---@field LocalCachedSimulateWeaponDataMgr FSimulateWeaponDataMgr
+---@field BagLevel int32
+---@field LocalCachedBagLevel int32
+---@field CurrentWeaponReplicated ASTExtraWeapon
+---@field CurrentWeaponReplicated_ForRep ASTExtraWeapon
+---@field CurrentAdditionalWeaponReplicated ASTExtraWeapon
+---@field CurrentAdditionalWeaponReplicated_ForRep ASTExtraWeapon
+---@field TemporaryWeaponReplicated ASTExtraWeapon
+---@field CurrentWeaponSimulate ASTExtraWeapon
+---@field CurrentAdditionalWeaponSimulate ASTExtraWeapon
+---@field SwitchTargetLogicSocket FName
+---@field BackpackingWeaponList ULuaArrayHelper
+---@field AdditionalSwitchTargetWeapon ASTExtraWeapon
+---@field AdditionalSwitchTargetWeaponTime float
+---@field TargetEquipLogicSlot FName
+---@field SwitchHandle FTimerHandle
+---@field bNeedBroadcastWeaponData bool
+---@field WeaponSpawnDataCache ULuaArrayHelper
+---@field OldGrenadeWeaponNeedDestroy ASTExtraWeapon
+---@field OldInventoryData ULuaMapHelper
+---@field LocalCacheSwitchWeaponFlag int32
+---@field LoopCheckCurrentRepWeaponHandle FTimerHandle
+---@field CurSwitchWeaponProgress int32
+---@field bSwitchWeaponConsiderCooperate bool
+---@field ClientHasFinishedCreateWeaponIDList ULuaArrayHelper
+---@field TickLogInc float
+---@field DefWeaponSystemDataOnSimulateClient FWeaponSystemDataOnSimulateClient
+---@field bNeedHideAllWeapon bool
+---@field bUseAnimWhenSwitchWeapon bool
+---@field CurSwitchingWeaponTime float
+---@field LocalSimulateTakeOutHandle FTimerHandle
+---@field LocalSimulateTakeOutWeapon ASTExtraWeapon
+---@field BP_coil_size_ratio float
+---@field BP_adsorb_speed_ratio float
+---@field bAutoAimInit bool

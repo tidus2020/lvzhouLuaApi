@@ -1,0 +1,7 @@
+---@class UAnimCompress:UObject
+---@field Description FString
+---@field bNeedsSkeleton uint8
+---@field TranslationCompressionFormat AnimationCompressionFormat
+---@field RotationCompressionFormat AnimationCompressionFormat
+---@field ScaleCompressionFormat AnimationCompressionFormat
+---@field MaxCurveError float

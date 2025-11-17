@@ -1,0 +1,49 @@
+---@class BP_UGCMobileBaseActor_C:AUGCMobileBaseActor
+---@field AddNewSplineInMap:fun()
+---@field OnDynamicActorBeginPlay:fun()
+---@field SetIsDynamicSpawnActor:fun(Flag:bool)
+---@field GetIsDynamicSpawnActor:fun():bool
+---@field LuaOnEditorUGCM_ObjMaterialChanged:fun()
+---@field OnEndGame:fun()
+---@field OnBeginFighting:fun()
+---@field OnBeginGame:fun()
+---@field OnRoundEnd:fun(RoundIndex:int32)
+---@field OnRoundFight:fun(RoundIndex:int32)
+---@field OnRoundReady:fun(RoundIndex:int32)
+---@field RelativeScale3D_OnPropertyChanged:fun()
+---@field RelativeRotation_OnPropertyChanged:fun()
+---@field GetIsChildActor:fun():bool
+---@field OnVehicleExit:fun(InActor:AActor)
+---@field OnVehicleEnter:fun(InActor:AActor)
+---@field Splitint32ToLinearColor:fun(InParam:int32):FLinearColor
+---@field PostCustomizedSerialize_Lua:fun(Msg:FString)
+---@field RelativeLocation_OnPropertyChanged:fun()
+---@field ClearChildActorSpline:fun()
+---@field SetChildActorSplineHide:fun(Index:int32,bHide:bool)
+---@field UpdateChildActorSpline:fun(Index:int32,StartPoint:FVector,EndPoint:FVector)
+---@field OnUGCM_ObjMaterialChanged:fun()
+---@field ClampPropertyChanged:fun(InEventArgs:FUGCMobilePropertyChangedEventArgs)
+---@field GetCustomMaterialParam:fun():FUGCMobileCustomMaterialParam
+---@field UserConstructionScript:fun()
+---@field SetCustomMaterialParam:fun(Param:FUGCMobileCustomMaterialParam)
+---@field PostPropertyChanged:fun(EventArgs:FUGCMobilePropertyChangedEventArgs)
+---@field InitChildActorSplineMap:fun()
+---@field ClearChildActorSplineMap:fun()
+---@field UpdateChildActorSplineMap:fun()
+---@field UpdateCustomMaterialParamColor:fun(DefaultParam:FUGCMaterialGeometryDefaultParam,Reset:bool)
+---@field SceneRoot USceneComponent
+---@field UGCM_ObjMaterial FUGCMobileCustomMaterialParam
+---@field ChildActorSplineMap ULuaArrayHelper
+---@field SplineScale FVector2D
+---@field ChildActorSplineMeshMap ULuaArrayHelper
+---@field bShowInMiniMap bool
+---@field bCanShowMiniMapProperty bool
+---@field MatId int32
+---@field ColorList ULuaArrayHelper
+---@field bStaticChildActor bool
+---@field ChildActorSplineShowMap ULuaArrayHelper
+---@field bBindRound bool
+---@field CustomUIName FString
+---@field EnterEditorMap bool
+---@field bDynamicSpawnActor bool
+---@field NoNeedReset bool

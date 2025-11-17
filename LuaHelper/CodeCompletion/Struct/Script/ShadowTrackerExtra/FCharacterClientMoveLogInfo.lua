@@ -1,0 +1,3 @@
+---@class FCharacterClientMoveLogInfo
+---@field CameraLocation FVector
+---@field CameraForward FVector

@@ -1,0 +1,8 @@
+---@class USTExtraPlayerController_UGCEventInterface:UInterface
+---@field UGC_ThrowGrenadeEvent:fun():bool @ 投掷控制事件，可控制是否允许投掷，返回false则无法投掷;生效范围C;@return 是否允许投掷
+---@field UGC_OpenScopeControlEvent:fun():bool @ 开镜控制事件，可控制是否允许开镜，返回false则无法开镜;生效范围C;@return 是否允许开镜
+---@field UGC_ReloadControlEvent:fun():bool @ 换弹控制事件，可控制是否允许换弹，返回false则无法换弹;生效范围C;@return 是否允许开火
+---@field UGC_StartFireControlEvent:fun():bool @ 开火控制事件，可控制是否允许开火，返回false则无法开火;生效范围C;@return 是否允许开火
+---@field UGC_SwitchWeaponControlEvent:fun(SwitchSlot:ESurviveWeaponPropSlot):bool @ 切换武器控制事件，可控制当前武器是否允许切换，返回false则无法切换;生效范围C;@return 是否允许切换;@param SwitchSlot 武器槽位
+---@field UGC_PickupItemEvent:fun(ItemID:int32,Count:int32):bool @ 获取道具事件，可控制当前道具是否允许获取;生效范围S;@return 是否允许拾取;@param ItemID 物品ID;@param Count 拾取数量 (-1表示此时数量未知)
+---@field UGC_InitializationCompleteEvent:fun() @ 初始化完毕;生效范围S

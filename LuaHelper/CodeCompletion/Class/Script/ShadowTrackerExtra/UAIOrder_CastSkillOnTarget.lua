@@ -1,0 +1,4 @@
+---@class UAIOrder_CastSkillOnTarget:UAIOrder
+---@field SkillIndex int32
+---@field Target AActor
+---@field Radius float

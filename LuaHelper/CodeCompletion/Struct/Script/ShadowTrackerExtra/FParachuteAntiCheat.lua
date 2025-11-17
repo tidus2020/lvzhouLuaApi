@@ -1,0 +1,8 @@
+---@class FParachuteAntiCheat
+---@field SpeedCheckInterval float
+---@field bUseConvertedTime bool
+---@field FreeFallMaxHSpeed float
+---@field FreeFallMaxZSpeed float
+---@field OpenedMaxHSpeed float
+---@field OpenedMaxZSpeed float
+---@field PunishTimeConfig float

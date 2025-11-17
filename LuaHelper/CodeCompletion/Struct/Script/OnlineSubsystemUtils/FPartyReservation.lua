@@ -1,0 +1,4 @@
+---@class FPartyReservation
+---@field TeamNum int32
+---@field PartyLeader FUniqueNetIdRepl
+---@field PartyMembers ULuaArrayHelper

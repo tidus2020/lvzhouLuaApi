@@ -1,0 +1,11 @@
+---@class UBTTaskNode_ParachuteJumpV3:UBTTaskNode
+---@field RandomStartJumpTime float
+---@field RandomEndJumpTime float
+---@field JumpRadius float
+---@field JumpHeight float
+---@field RandomAccelerateStart float
+---@field RandomAccelerateEnd float
+---@field OpenParachuteHeight float
+---@field CheckOpenParachuteFreq float
+---@field CloseParachuteHeight float
+---@field CheckCloseParachuteFreq float

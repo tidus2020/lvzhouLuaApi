@@ -1,0 +1,6 @@
+---@class EPawnActionResult
+---@field NotStarted int32
+---@field InProgress int32
+---@field Success int32
+---@field Failed int32
+---@field Aborted int32

@@ -1,0 +1,18 @@
+---@class ASTExtraConcertButterfly:AUAERegionActor
+---@field HandleCatchedByNet:fun(CatchedPlayer:AActor)
+---@field OnServerReceiveCatched:fun(param:ULuaArrayHelper,InController:APlayerController)
+---@field OnCatchedByClientNet:fun()
+---@field OnRep_AttachToPawn:fun()
+---@field ForwardSpeed float
+---@field PawnDetectRadius float
+---@field UpSpeed float
+---@field RotateSpeed float
+---@field RotateRadius float
+---@field CurAngle float
+---@field ButterflyParticleComp UParticleSystemComponent
+---@field CenterLocation FVector
+---@field ForwardVector FVector
+---@field FlyingToPawnTime float
+---@field AttachedPawn AActor
+---@field RotateDir int32
+---@field ButterflyID uint32

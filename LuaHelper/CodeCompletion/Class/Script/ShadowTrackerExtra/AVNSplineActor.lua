@@ -1,0 +1,2 @@
+---@class AVNSplineActor:AActor
+---@field Spline USplineComponent

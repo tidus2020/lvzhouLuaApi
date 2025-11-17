@@ -1,0 +1,13 @@
+---@class UGameTableCheckAsset:UDataAsset
+---@field FullTableCheck:fun()
+---@field RoutineCheck:fun()
+---@field StartCheck:fun()
+---@field FieldAuthor ULuaMapHelper
+---@field GameTableCheckInitKey FGameTableCheckInitKey
+---@field bCheckResource bool
+---@field TableCheckerMap ULuaMapHelper
+---@field RoutineCheckList ULuaArrayHelper
+---@field bShowValueLog bool
+---@field bShowDialogLog bool
+---@field CacheChoseMode ULuaMapHelper
+---@field FullTableCheckList ULuaArrayHelper

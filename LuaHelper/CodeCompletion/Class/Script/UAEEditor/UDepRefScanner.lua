@@ -1,0 +1,1 @@
+---@class UDepRefScanner:UObject

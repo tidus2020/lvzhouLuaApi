@@ -1,0 +1,3 @@
+---@class FAirDropBoxGenerateWrapperItemData
+---@field WrapperClass UClass
+---@field Count int32

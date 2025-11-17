@@ -1,0 +1,2 @@
+---@class UExFootIKInterface:UInterface
+---@field GetExFootIKComponent:fun():UExFootIKComponent

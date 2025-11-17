@@ -1,0 +1,5 @@
+---@class ECollisionEnabled
+---@field NoCollision int32
+---@field QueryOnly int32
+---@field PhysicsOnly int32
+---@field QueryAndPhysics int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMapMultiMarkChange
+---@field Add:fun(Callback:fun(MapMultiMark:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MapMultiMark:ULuaArrayHelper),DelegateWrapper:UObject)

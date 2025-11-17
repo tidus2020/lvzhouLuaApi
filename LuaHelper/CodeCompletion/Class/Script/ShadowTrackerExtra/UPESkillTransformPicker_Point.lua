@@ -1,0 +1,17 @@
+---@class UPESkillTransformPicker_Point:UPESkillTransformPickerBase
+---@field MaxDistance FFloatGetter
+---@field IgnoreOverlap bool
+---@field TargetAreaType EPESkillPointPickerType
+---@field OverlapActorTypes FGameplayTagContainer
+---@field CollisionActorFilter FProjectileFilterContainer
+---@field CircleRadius FFloatGetter
+---@field StaticMesh UStaticMesh
+---@field SkeletalMesh USkeletalMesh
+---@field MeshScale FVector
+---@field MaxSlopeAngle float
+---@field BlockingChannels ULuaArrayHelper
+---@field CircleActorClass FSoftClassPath
+---@field TransparentMaterialPath FSoftObjectPath
+---@field StaticMeshActor AStaticMeshActor
+---@field SkeletalMeshActor ASkeletalMeshActor
+---@field CircleActor AEmitter

@@ -1,0 +1,31 @@
+---@class USensibilityResidualObject:UCompareBaseNode
+---@field NeedPauseCheck:fun():bool
+---@field ResetPropertyReportTime:fun(InPropertyFlag:FName,InTime:float)
+---@field ResetPropertyHitTime:fun(InPropertyFlag:FName)
+---@field RemovePausePropertyFlag:fun(InPropertyFlag:FName,InResetHitTime:bool)
+---@field AddPausePropertyFlag:fun(InPropertyFlag:FName,InResetHitTime:bool)
+---@field CheckItem2String:fun(InItem:FSensibilityCheckItem,OutStr:FString):FString
+---@field IsValidCheckItem:fun(InItem:FSensibilityCheckItem):bool
+---@field ResetPropertyValue:fun(InPropertyFlag:FName)
+---@field SetPropertyValue:fun(InItem:FSensibilityCheckItem):FSensibilityCheckItem
+---@field GetDestinProperty:fun(InItem:FSensibilityCheckItem):UProperty,FSensibilityCheckItem
+---@field GetSourceProperty:fun(InItem:FSensibilityCheckItem):UProperty,FSensibilityCheckItem
+---@field ClearDestinObject:fun(InObject:UObject)
+---@field ClearSourceObject:fun(InObject:UObject)
+---@field RemoveSensibilityCheckItem:fun(InItemConfig:FCheckItemConfig,InSour:UObject,InDest:UObject)
+---@field AddSensibilityCheckItem:fun(InItemConfig:FCheckItemConfig,InSour:UObject,InDest:UObject)
+---@field InitConfigList:fun()
+---@field HandleTouchInputEvent:fun(PitchInput:float,YawInput:float,ScreenLoc:FVector2D)
+---@field bIsPauseCheck bool
+---@field bIsInitConfigList bool
+---@field bCheckInTick bool
+---@field InitBeginPlay bool
+---@field IntervalTime float
+---@field IntervalHandleTime float
+---@field LastCheckTime float
+---@field LastHandleTime float
+---@field TempReportStr FString
+---@field CheckItemConfigList ULuaArrayHelper
+---@field CheckItemList ULuaArrayHelper
+---@field PausePropertyFlagList ULuaArrayHelper
+---@field InitActionTime float

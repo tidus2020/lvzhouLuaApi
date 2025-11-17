@@ -1,0 +1,7 @@
+---@class FGameMagnitudeWrapper
+---@field CalculatorType EPESkillValueCalculatorType @数值计算方式
+---@field Value float @数值
+---@field GameAttribute FGameAttributeContainer @要使用的属性名
+---@field ValueA FFloatGetter @公式参数A
+---@field ValueB FFloatGetter @公式参数B
+---@field TriggerFunction FBindFunctionSelector

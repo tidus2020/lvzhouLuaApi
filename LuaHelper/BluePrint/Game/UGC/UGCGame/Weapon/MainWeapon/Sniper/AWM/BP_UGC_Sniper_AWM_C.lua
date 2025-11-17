@@ -1,0 +1,6 @@
+---@class BP_UGC_Sniper_AWM_C:BP_UGC_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Rifle_AWM WeaponAnimList_Rifle_AWM_C
+---@field WeaponPostFireState UWeaponPostFireState
+---@field WeaponPreFireState UWeaponPreFireState
+---@field bUseIdleAnim_0_0 bool

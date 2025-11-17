@@ -1,0 +1,17 @@
+---@class FSimplygonMaterialLODSettings
+---@field bActive bool
+---@field MaterialLODType EMaterialLODType
+---@field bUseAutomaticSizes bool
+---@field TextureWidth ESimplygonTextureResolution
+---@field TextureHeight ESimplygonTextureResolution
+---@field SamplingQuality ESimplygonTextureSamplingQuality
+---@field GutterSpace int32
+---@field TextureStrech ESimplygonTextureStrech
+---@field bReuseExistingCharts bool
+---@field ChannelsToCast ULuaArrayHelper
+---@field bBakeVertexData bool
+---@field bBakeActorData bool
+---@field bAllowMultiMaterial bool
+---@field bPreferTwoSideMaterials bool
+---@field bUseVertexWeights bool
+---@field OutputMaterialInfo FOutputMaterialInfo

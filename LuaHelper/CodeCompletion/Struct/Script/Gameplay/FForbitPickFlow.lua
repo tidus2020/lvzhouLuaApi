@@ -1,0 +1,2 @@
+---@class FForbitPickFlow
+---@field forbitList ULuaArrayHelper

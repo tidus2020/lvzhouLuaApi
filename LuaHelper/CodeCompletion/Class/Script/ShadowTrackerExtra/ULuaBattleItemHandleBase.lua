@@ -1,0 +1,3 @@
+---@class ULuaBattleItemHandleBase:UBattleItemHandleBase
+---@field bUGCItem bool
+---@field OwingWrapper UClass

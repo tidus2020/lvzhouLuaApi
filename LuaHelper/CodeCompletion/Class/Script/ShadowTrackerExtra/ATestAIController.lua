@@ -1,0 +1,3 @@
+---@class ATestAIController:ABaseAIController
+---@field EquipedWeaponClass UClass
+---@field CharacterClass UClass

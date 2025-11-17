@@ -1,0 +1,4 @@
+---@class UUAENetDriver:UIpNetDriver
+---@field PacketsLateDistribution ULuaArrayHelper
+---@field CheckSocketRecvTimer float
+---@field CheckSocketRecvRatioOfSocketBuffer float

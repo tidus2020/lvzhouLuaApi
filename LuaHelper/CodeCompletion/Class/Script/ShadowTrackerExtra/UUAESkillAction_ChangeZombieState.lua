@@ -1,0 +1,4 @@
+---@class UUAESkillAction_ChangeZombieState:UUAESkillAction
+---@field TargetPawnState EPawnState
+---@field TargetMonsterState EMonsterState
+---@field revertWhenUndo bool

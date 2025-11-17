@@ -1,0 +1,5 @@
+---@class UAnimNotifyState_WeaponAbilityEmote:UAnimNotifyState
+---@field WeaponAnimation UAnimMontage
+---@field bHidePendant bool
+---@field bForceRefreshPendant bool
+---@field PlayingDatas ULuaMapHelper

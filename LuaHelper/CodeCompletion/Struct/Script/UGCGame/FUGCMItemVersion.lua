@@ -1,0 +1,3 @@
+---@class FUGCMItemVersion
+---@field Version int32
+---@field Value FString

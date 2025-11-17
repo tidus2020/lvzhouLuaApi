@@ -1,0 +1,8 @@
+---@class FDamageCauserRecordData
+---@field Causer AController
+---@field Time float
+---@field Damage float
+---@field StatusChangeMargin int32
+---@field DamageType int32
+---@field AdditionalParam int32
+---@field DamageCauserSimpleVehicleInfo FDamageCauserSimpleVehicleInfo

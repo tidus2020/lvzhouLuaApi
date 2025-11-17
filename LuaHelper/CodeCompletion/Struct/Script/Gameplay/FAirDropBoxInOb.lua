@@ -1,0 +1,5 @@
+---@class FAirDropBoxInOb
+---@field BoxID int32
+---@field Flying bool
+---@field IsEmpty bool
+---@field Pos FVector

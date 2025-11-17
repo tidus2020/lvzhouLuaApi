@@ -1,0 +1,17 @@
+---@class UPakPrewarmSubsystem:UGameInstanceSubsystem
+---@field SetPrefetchSpeedFactor:fun(NewFactor:float)
+---@field WaitForCompletionAndShutdown:fun()
+---@field IsBusy:fun():bool
+---@field Shutdown:fun()
+---@field Resume:fun()
+---@field Pause:fun()
+---@field AppendWithRequests:fun(Requests:ULuaArrayHelper)
+---@field AppendByKeywordsWithPriorities:fun(KeywordsWithPriorities:ULuaMapHelper,bSearchSubdirectories:bool)
+---@field AppendByPathsWithPriorities:fun(FilesWithPriorities:ULuaMapHelper)
+---@field AppendByPaths:fun(AbsoluteFilePaths:ULuaArrayHelper)
+---@field AppendByKeywords:fun(Keywords:ULuaArrayHelper,bSearchSubdirectories:bool)
+---@field StartWithRequests:fun(Requests:ULuaArrayHelper)
+---@field StartByKeywordsWithPriorities:fun(KeywordsWithPriorities:ULuaMapHelper,bSearchSubdirectories:bool)
+---@field StartByPathsWithPriorities:fun(FilesWithPriorities:ULuaMapHelper)
+---@field StartByPaths:fun(AbsoluteFilePaths:ULuaArrayHelper)
+---@field StartByKeywords:fun(Keywords:ULuaArrayHelper,bSearchSubdirectories:bool)

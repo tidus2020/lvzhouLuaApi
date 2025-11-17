@@ -1,0 +1,1 @@
+---@class FSacStructSplit_Shoot

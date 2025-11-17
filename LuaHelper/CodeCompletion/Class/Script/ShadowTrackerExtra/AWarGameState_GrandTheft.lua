@@ -1,0 +1,7 @@
+---@class AWarGameState_GrandTheft:AWarGameState
+---@field UpdateGlobalRepParam:fun()
+---@field FindScoreLeader:fun():AWarPlayerState
+---@field NotifyTeamScoreChanged:fun(InstigatorPlayerState:ASTExtraPlayerState,Reason:EWarScoreChangeReason)
+---@field UpdateTeamScore:fun(InstigatorPlayerState:ASTExtraPlayerState,ChangedScore:int32,Reason:EWarScoreChangeReason):int32
+---@field LoseScore:fun(TargetPlayerState:ASTExtraPlayerState):int32
+---@field ScoreLeaderPlayerState AWarPlayerState

@@ -1,0 +1,3 @@
+---@class FMovieSceneColorKeyStruct
+---@field Color FLinearColor
+---@field Time float

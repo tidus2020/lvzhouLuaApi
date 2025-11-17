@@ -1,0 +1,7 @@
+---@class USTStrategyCond_Quantity:USTStrategyCond
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field CheckCondition:fun():bool
+---@field bLimitAlive uint8
+---@field bCustomQuantity uint8
+---@field ThresholdQuantity int32
+---@field AliveNumberLimit int32

@@ -1,0 +1,6 @@
+---@class FWingManBoardInfo
+---@field CharmValue int32
+---@field OwnerName FString
+---@field TeamID int32
+---@field CurrentWingManID int32
+---@field bShowCharm bool

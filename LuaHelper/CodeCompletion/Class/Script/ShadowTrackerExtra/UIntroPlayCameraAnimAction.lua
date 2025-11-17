@@ -1,0 +1,3 @@
+---@class UIntroPlayCameraAnimAction:UIntroActionBase
+---@field CameraKey FString
+---@field CameraKAnimIndex int32

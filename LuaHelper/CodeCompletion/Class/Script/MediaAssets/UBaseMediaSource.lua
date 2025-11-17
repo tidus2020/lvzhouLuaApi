@@ -1,0 +1,3 @@
+---@class UBaseMediaSource:UMediaSource
+---@field PlatformPlayerNames ULuaMapHelper
+---@field PlayerName FName

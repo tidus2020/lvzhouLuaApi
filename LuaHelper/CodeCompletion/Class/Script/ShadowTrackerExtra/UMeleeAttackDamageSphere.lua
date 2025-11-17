@@ -1,0 +1,2 @@
+---@class UMeleeAttackDamageSphere:USphereComponent
+---@field DamagePriority int32

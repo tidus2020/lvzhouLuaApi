@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateWeaponAttachmentChangedDelegate
+---@field Add:fun(Callback:fun(bAttach:bool,WeaponID:FItemDefineID,AttachmentName:FString,AttachmentSpecificID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bAttach:bool,WeaponID:FItemDefineID,AttachmentName:FString,AttachmentSpecificID:int32),DelegateWrapper:UObject)

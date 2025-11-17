@@ -1,0 +1,4 @@
+---@class EEscapeGameType
+---@field Common int32
+---@field RoomMatch int32
+---@field Popular int32

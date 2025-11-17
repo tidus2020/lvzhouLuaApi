@@ -1,0 +1,9 @@
+---@class FCameraFocusSettings
+---@field FocusMethod ECameraFocusMethod
+---@field ManualFocusDistance float
+---@field TrackingFocusSettings FCameraTrackingFocusSettings
+---@field bDrawDebugFocusPlane uint8
+---@field DebugFocusPlaneColor FColor
+---@field bSmoothFocusChanges uint8
+---@field FocusSmoothingInterpSpeed float
+---@field FocusOffset float

@@ -1,0 +1,4 @@
+---@class EPVSMode
+---@field OnlyStatic int32
+---@field StaticAndDynamic int32
+---@field OnlyDynamic int32

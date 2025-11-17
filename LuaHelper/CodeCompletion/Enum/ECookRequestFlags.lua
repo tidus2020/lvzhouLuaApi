@@ -1,0 +1,5 @@
+---@class ECookRequestFlags
+---@field None int32
+---@field ReEnqueued int32
+---@field Unsolicited int32
+---@field FromOthers int32

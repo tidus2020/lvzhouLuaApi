@@ -1,0 +1,4 @@
+---@class ESkyboxControlDeviceType
+---@field None int32
+---@field WinRelease int32
+---@field Mobile int32

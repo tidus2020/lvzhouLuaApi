@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRepIsSpectatingDelegate
+---@field Add:fun(Callback:fun(bIsSpectating:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsSpectating:bool),DelegateWrapper:UObject)

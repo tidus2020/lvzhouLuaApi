@@ -1,0 +1,5 @@
+---@class UNewPluginDescriptorData:UObject
+---@field CreatedBy FString
+---@field CreatedByURL FString
+---@field Description FString
+---@field bIsBetaVersion bool

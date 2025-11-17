@@ -1,0 +1,2 @@
+---@class FIngameFriendChatMsgExtraParams
+---@field flag int32

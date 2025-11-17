@@ -1,0 +1,4 @@
+---@class FAvatarStrategyProxyRuntimeInfo
+---@field RuntimeAvatarStrategy_ByItemID ULuaMapHelper
+---@field RuntimeAvatarStrategy_ByCustomTag ULuaMapHelper
+---@field RuntimeAvatarStrategy_ByClassType ULuaMapHelper

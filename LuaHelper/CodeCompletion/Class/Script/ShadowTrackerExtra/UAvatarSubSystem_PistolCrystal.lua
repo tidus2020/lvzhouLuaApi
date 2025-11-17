@@ -1,0 +1,25 @@
+---@class UAvatarSubSystem_PistolCrystal:UAvatarSubSystem
+---@field GetBloodDiamondData:fun():FItemSpecialData_BloodDiamondData
+---@field GetAttachedMasterMeshComponent:fun():UMeshComponent
+---@field AttachBloodDiamondMesh:fun()
+---@field HandleAvatarAsyncLoadingFinished:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field ServerGetBloodDiamondData:fun()
+---@field ClientGetBloodDiamondData:fun()
+---@field CollectResAndLoad:fun()
+---@field OnAsyncLoadBloodDiamondMeshList:fun(AssetRef:ULuaArrayHelper)
+---@field OnRep_BloodDiamondData:fun()
+---@field DeactiveSystem:fun()
+---@field ActiveSystem:fun()
+---@field ReleaseSubSystem:fun()
+---@field InitSubSystem:fun(InOwnerAvatarComp:UAvatarComponent)
+---@field PistolCrystalParamList ULuaArrayHelper
+---@field MaterialSlotName FName
+---@field MaterialParamName FString
+---@field BloodDiamondData FItemSpecialData_BloodDiamondData
+---@field RenderResList ULuaArrayHelper
+---@field ColorTable UUAEDataTable
+---@field SocketTable UUAEDataTable
+---@field DiamondMeshList ULuaArrayHelper
+---@field DiamondParticleList ULuaArrayHelper
+---@field DiamondStaticMeshList ULuaArrayHelper
+---@field DiamondParticleSystemList ULuaArrayHelper

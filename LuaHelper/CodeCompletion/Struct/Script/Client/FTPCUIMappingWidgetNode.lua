@@ -1,0 +1,2 @@
+---@class FTPCUIMappingWidgetNode
+---@field PCWidget FName

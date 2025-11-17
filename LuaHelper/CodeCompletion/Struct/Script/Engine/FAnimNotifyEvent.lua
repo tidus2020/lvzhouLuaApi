@@ -1,0 +1,24 @@
+---@class FAnimNotifyEvent
+---@field DisplayTime_DEPRECATED float
+---@field TriggerTimeOffset float
+---@field EndTriggerTimeOffset float
+---@field TriggerWeightThreshold float
+---@field NotifyName FName
+---@field Notify UAnimNotify
+---@field NotifyStateClass UAnimNotifyState
+---@field Duration float
+---@field EndLink FAnimLinkableElement
+---@field bConvertedFromBranchingPoint bool
+---@field MontageTickType EMontageNotifyTickType
+---@field NotifyTriggerChance float
+---@field NotifyFilterType ENotifyFilterType
+---@field NotifyFilterLOD int32
+---@field bTriggerOnDedicatedServer bool
+---@field bTriggerOnSequenceChanged bool
+---@field bBroadcastOverPawn bool
+---@field bDisableTriggerByLobbyIgnoreNotifies bool
+---@field NotifyColor FColor
+---@field TrackIndex int32
+---@field bCheckAnimIsolation bool
+---@field bCheckAnimIsolation_OnlyNewFPP bool
+---@field bCheckAnimIsolation_OnlyNewFPP_IgnoreOldAnimMode bool

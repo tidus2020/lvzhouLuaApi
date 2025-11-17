@@ -1,0 +1,10 @@
+---@class FPCAirAttackClientFlySoundInfo
+---@field SoundActor AActor
+---@field SoundHandle FTimerHandle
+---@field StartPosition FVector
+---@field EndPosition FVector
+---@field FlyTime float
+---@field CurrentFlyTime float
+---@field LifeTime float
+---@field SoundIndex int32
+---@field AkEventIndex int32

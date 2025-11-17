@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVoiceCheckShowMoveImage
+---@field Add:fun(Callback:fun(OtherCharacter:ASTExtraBaseCharacter,Alpha:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OtherCharacter:ASTExtraBaseCharacter,Alpha:float),DelegateWrapper:UObject)

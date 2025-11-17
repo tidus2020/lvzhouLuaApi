@@ -1,0 +1,9 @@
+---@class EPossessRejectEvent
+---@field TakeDamage int32
+---@field GameEnd int32
+---@field PawnDestory int32
+---@field PawnLost int32
+---@field ClientInteractive int32
+---@field PawnExit int32
+---@field PawnTeleport int32
+---@field PawnClientReactivate int32

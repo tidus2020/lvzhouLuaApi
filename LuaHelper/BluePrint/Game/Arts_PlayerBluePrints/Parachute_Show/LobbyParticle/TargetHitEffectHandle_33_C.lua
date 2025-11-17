@@ -1,0 +1,1 @@
+---@class TargetHitEffectHandle_33_C:ULobbyParticleHandle

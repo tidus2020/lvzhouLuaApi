@@ -1,0 +1,2 @@
+---@class FMovieSceneParticleSectionTemplate
+---@field ParticleKeys FIntegralCurve

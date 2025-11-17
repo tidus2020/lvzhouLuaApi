@@ -1,0 +1,3 @@
+---@class UBTService_UpdateMoveTurnInPlace:UBTService
+---@field bEnterEnable bool
+---@field bExitEnable bool

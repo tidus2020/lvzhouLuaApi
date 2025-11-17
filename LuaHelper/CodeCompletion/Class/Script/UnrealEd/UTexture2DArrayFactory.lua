@@ -1,0 +1,2 @@
+---@class UTexture2DArrayFactory:UFactory
+---@field InitialTextures ULuaArrayHelper

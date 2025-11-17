@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_Constraint:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_Constraint

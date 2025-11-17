@@ -1,0 +1,4 @@
+---@class FWeaponMatParam
+---@field MatSlot FName
+---@field MatSoftRef UMaterialInterface
+---@field BastMatSoftRef UMaterialInterface

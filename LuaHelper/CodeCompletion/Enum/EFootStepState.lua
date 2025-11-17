@@ -1,0 +1,6 @@
+---@class EFootStepState
+---@field Run int32
+---@field Squat int32
+---@field Walk int32
+---@field Crawl int32
+---@field Fall int32

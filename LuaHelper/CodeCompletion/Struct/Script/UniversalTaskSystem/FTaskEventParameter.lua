@@ -1,0 +1,3 @@
+---@class FTaskEventParameter
+---@field EventRoot UUniversalTaskNode
+---@field TriggerFrequency float

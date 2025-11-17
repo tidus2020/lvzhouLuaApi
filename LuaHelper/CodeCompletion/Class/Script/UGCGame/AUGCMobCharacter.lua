@@ -1,0 +1,127 @@
+---@class AUGCMobCharacter:ACharacter
+---@field NotifyBehaviorTreeMsg:fun(BTMsg:FString)
+---@field GetChooseEnemyComponent:fun():UUGCMobChooseEnemyComponent
+---@field RestartBehaviorTree:fun()
+---@field StopBehaviorTree:fun(Reason:FString)
+---@field ResumeBehaviorTree:fun(Reason:FString)
+---@field PauseBehaviorTree:fun(Reason:FString)
+---@field InitBehaviorBBK:fun()
+---@field GetAttackMeActor:fun():AActor
+---@field SetAttackMeActor:fun(Actor:AActor)
+---@field CheckRangeOfActivity:fun()
+---@field GetPersistBaseComponent:fun():UPersistBaseComponent
+---@field Sleep:fun(bSleep:bool)
+---@field SetNetRelevantType:fun(InType:EMobNetRelevantType)
+---@field DropItem:fun(Killer:AController)
+---@field SetDropItemConfigbyDropIDAndDropGroupID:fun(InProduceID:int32,ProduceGroupID:int32,EntityType:EUGCGenerateItemEntityType)
+---@field SetDropItemConfigbyItemID:fun(ConfigItem:ULuaArrayHelper,EntityType:EUGCGenerateItemEntityType)
+---@field GetDropItemComponent:fun():UUGCCommonProduceDropItemComponent
+---@field StartTurning:fun(OldRotator:FRotator,NewRotator:FRotator,OldLocation:FVector,NewLocation:FVector)
+---@field OnNetRecvNewSanpshot:fun(OldState:FRepSnapshot,NewState:FRepSnapshot)
+---@field PlayTempAnimation:fun(AnimGameplayTag:FName,bUpBody:bool)
+---@field PlayBaseAnimation:fun(AnimGameplayTag:FName)
+---@field UpdateMoveTypeAnim:fun()
+---@field GetVelocity:fun():FVector @生效范围 服务器&客户端; 获取当前速度向量; @return FVector 当前速度向量
+---@field GetCurrentSpeed:fun():float @生效范围 服务器&客户端; 获取当前速度值; @return float 当前速度值
+---@field OnRep_ReplicatedMovement:fun()
+---@field HandleStunEnd:fun()
+---@field OnRep_MobState:fun(OldState:EUGCMobState)
+---@field OnPersistCompDynamicStateInterrupted:fun(PersistComp:UPersistBaseComponent,Tag:FGameplayTag)
+---@field StateChangeEvent:fun(OldState:EUGCMobState,NewState:EUGCMobState) @生效范围 服务器&客户端; 状态变化事件; @param OldState 变化前状态; @param NewState 变化后状态
+---@field LeaveDynamicState:fun(MobDynamicState:FGameplayTag):bool
+---@field EnterDynamicState:fun(MobDynamicState:FGameplayTag):bool
+---@field HasDynamicState:fun(MobDynamicState:FGameplayTag):bool
+---@field CanEnterDynamicState:fun(MobDynamicState:FGameplayTag):bool
+---@field GetMobDynamicState:fun():FGameplayTagContainer
+---@field AllowState:fun(mState:EUGCMobState):bool
+---@field GetState:fun():EUGCMobState
+---@field IsInState:fun(mState:EUGCMobState):bool
+---@field EnterState:fun(mState:EUGCMobState)
+---@field OpenDeadBodyRagDoll_Client:fun()
+---@field ForceDie:fun() @生效范围 服务器; 强制杀死怪物
+---@field ClearOnDeath:fun(EventInstigator:AController,DamageType:int32)
+---@field BroadcastClientsDeath:fun(Damage:float,DamageEvent:FDamageEvent,DamageCauser:AActor,killController:AController,IsHeadShotDamage:bool,typeID:int32)
+---@field BPNotifyDeathEnd:fun(Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,KillingHitDamageType:UClass)
+---@field BPNotifyStartDying:fun(Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,KillingHitDamageType:UClass)
+---@field MobPawnDeadEvent:fun(Killer:AController,DamageCauser:AActor,KillingHitDamageType:EDamageType) @生效范围 服务器&客户端; 怪物死亡事件; @param Killer 把该小怪杀死的角色的Controller; @param DamageCauser 杀死该小怪的角色; @param KillingHitDamageType 最后一击的伤害类型
+---@field BPDie:fun(KillingDamage:float,EventInstigator:AController,DamageCauser:AActor,DamageEvent:FDamageEvent,DamageTypeID:int32)
+---@field ShouldHideBulletHitEffect:fun(BulletOwner:UObject):bool
+---@field GetBulletHitEffectDataAsset:fun(HitComp:UPrimitiveComponent):UHitEffectDataAsset
+---@field GetBulletHitEffectDataAssetWithCaster:fun(HitComp:UPrimitiveComponent,Caster:UObject,CasterOwner:AActor):UHitEffectDataAsset
+---@field GetBulletHitEffectDataAssetTag:fun(Comp:UPrimitiveComponent):FString
+---@field HandleHitByBullet:fun(Causer:AActor,bIsHeadshot:bool)
+---@field HandleBeHitEffect:fun(HitRes:FHitResult)
+---@field PlayBeHitAnimImpl:fun(bIsStun:bool,HitRes:FHitResult)
+---@field OnRep_ShowName:fun(OldName:FName)
+---@field ShowDamageEffect:fun(Damage:float,EventInstigator:AController,DamageInstigatorPawn:APawn,IsHeadShotDamage:bool,DamageTags:ULuaArrayHelper,DamageTypeID:int32)
+---@field BroadcastCompactClientsSimulateDamage:fun(Damage:float,DamageTypeID:int32,DamageInstigatorPawn:APawn,HitRes:FHitResult,IsHeadShotDamage:bool,bIsStun:bool)
+---@field PostOverrideDamageValue:fun(Damage:float,DamageType:int32,EventInstigator:AController,DamageCauser:AActor,Hit:FHitResult):float @生效范围 服务器; 伤害值覆盖事件,在全局伤害公式后; @param Damgae 伤害值; @param DamageType 伤害类型; @param EventInstigator 伤害来源的Controller; @param DamageCauser 伤害来源; @param Hit 命中信息; @return覆盖后的伤害值
+---@field PreOverrideDamageValue:fun(Damage:float,DamageType:int32,EventInstigator:AController,DamageCauser:AActor,Hit:FHitResult):float @生效范围 服务器; 伤害值覆盖事件,在全局伤害公式前; @param Damgae 伤害值; @param DamageType 伤害类型; @param EventInstigator 伤害来源的Controller; @param DamageCauser 伤害来源; @param Hit 命中信息; @return覆盖后的伤害值
+---@field PostTakeDamageEvent:fun(DamageCauser:AActor,EventInstigator:AController,Damage:float,DamageContext:FGameMagnitudeContext) @生效范围 服务器; 受到伤害后事件; @param DamageCauser 伤害来源; @param EventInstigator 伤害来源的Controller; @param Damgae 伤害值; @param DamageContext 伤害事件上下文
+---@field PreTakeDamageEvent:fun(DamageCauser:AActor,EventInstigator:AController,Damage:float,DamageContext:FGameMagnitudeContext) @生效范围 服务器; 小怪即将受到伤害前事件; @param DamageCauser 伤害来源; @param EventInstigator 伤害来源的Controller; @param Damgae 伤害值; @param DamageContext 伤害事件上下文
+---@field IsInvincible:fun():int32 @是否无敌
+---@field IsAlive:fun():bool @是否存活
+---@field OnReceiveMessages:fun(Msg:FString)
+---@field SyncAttrToBlackboard:fun()
+---@field OnRep_bInvincible:fun(PrevbInvincible:int32)
+---@field OnRep_HealthMax:fun(PrevHealthMax:float)
+---@field OnRep_UGCGeneralMoveSpeedScale:fun(Prev:float)
+---@field OnRep_Health:fun(PrevHealth:float)
+---@field OnRep_SkillCDRecoverRate:fun(PrevSkillCDRecoverRate:FGameAttributeProperty)
+---@field AttrModifyComp UAttrModifyComponent
+---@field Health float @当前生命值
+---@field HealthAddScale float @加血速率
+---@field HealthMax float @最大生命值
+---@field bInvincible int32 @是否无敌
+---@field SkillCDRecoverRate FGameAttributeProperty @技能急速，值越大技能冷却越快结束
+---@field IsShowDamageNum bool @是否显示伤害数字
+---@field bOpenHitFeedback bool
+---@field HealthBarWidget UUGCCharacterPositionWidget @血条的蓝图类
+---@field bIsShowHealthBar bool @是否显示血条
+---@field bIsShowKillInfo bool
+---@field ShowName FName @血条上显示的名字
+---@field OnMobCharacterNameChangeDelegate ULuaMulticastDelegateOnMobCharacterNameChangeDelegate
+---@field DefaultHitEffect UParticleSystem
+---@field PlayBeHitedAnimTimeInterval float @受击动画播放最小间隔，小于受击动画长度时无效
+---@field PartHitComponent UUGCPartHitComponent
+---@field bEnableImpluse bool
+---@field RadialDamageImpluseScale float
+---@field OnDeath ULuaMulticastDelegateOnDeath
+---@field bNeedDestroyOnDeath bool @是否启用尸体消失后延迟销毁
+---@field DisappearOnDeathLifeSpan float @尸体消失后延迟多久销毁
+---@field DelayRemoveDeadBody float @死亡后尸体存在时间
+---@field EnableRagdoll bool
+---@field MaxRagdollActiveDuration float
+---@field mMobState EUGCMobState
+---@field BornTime float @出生状态持续时间
+---@field bDead uint8
+---@field StunDuration float @硬直状态持续时间
+---@field DelayOpenCollisionTime float
+---@field UGCGeneralMoveSpeedScale float @移动速度倍率
+---@field SpeedValue float
+---@field MaxDeltaLocationForTurningAnimation int32
+---@field MinDeltaAngleForTurningAnimation int32
+---@field bUseCrowdMove bool
+---@field OnMoveBlockDelegate ULuaMulticastDelegateOnMoveBlockDelegate
+---@field MaxIdleSpeed float
+---@field MaxWalkSpeed int32
+---@field MaxRunSpeed int32
+---@field MaxSprintSpeed int32
+---@field CrowdAgent UUGCCrowdAgentComponent
+---@field SimulateSyncSmooth USimulateSyncSmoothComponent
+---@field CharacterPhysics UUGCCharacterPhysicsComponent
+---@field CommonProduceDropItemComp UUGCCommonProduceDropItemComponent
+---@field NetRelevantType EMobNetRelevantType
+---@field SleepNetParam int32
+---@field ActiveNetParam int32
+---@field SleepCompClass ULuaArrayHelper
+---@field ControllerSleepCompClass ULuaArrayHelper
+---@field PersistBaseComponent UPersistBaseComponent
+---@field ChooseEnemyComponent UUGCMobChooseEnemyComponent
+---@field BehaviorInitConfig FUGCMobBehaviorInitConfig
+---@field BehaviorTreeSetting FBehaviorTreeReflectSetting
+---@field AttackMeActorRemainTime float @处于活动范围外时仇恨持续时间
+---@field SpawnLoc FVector @出生地点
+---@field bOutOfActivityRange bool @是否在活动范围外
+---@field AttackMeActor AActor
+---@field MobAnimInstance UUGCCharacterAnimIstance

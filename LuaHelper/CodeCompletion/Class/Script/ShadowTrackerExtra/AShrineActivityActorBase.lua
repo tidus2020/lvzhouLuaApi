@@ -1,0 +1,6 @@
+---@class AShrineActivityActorBase:AActivityBaseActor
+---@field GetOwnerShrine:fun():AActor
+---@field DispatchEvent_BP:fun(NewEvent:EShrineEvent)
+---@field DispatchEvent:fun(NewEvent:EShrineEvent)
+---@field BeastType EBeastType
+---@field ShrineActorType EShrineActorType

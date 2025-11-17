@@ -1,0 +1,3 @@
+---@class FEscapeMonsterRewardItem
+---@field PlayerKey int64
+---@field UniqueID int64

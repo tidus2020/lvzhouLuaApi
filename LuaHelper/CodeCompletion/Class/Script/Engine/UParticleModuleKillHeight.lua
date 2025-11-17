@@ -1,0 +1,5 @@
+---@class UParticleModuleKillHeight:UParticleModuleKillBase
+---@field Height FRawDistributionFloat
+---@field bAbsolute uint8
+---@field bFloor uint8
+---@field bApplyPSysScale uint8

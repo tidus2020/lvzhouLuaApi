@@ -1,0 +1,4 @@
+---@class ALobbyMultiEmoteActor:AActor
+---@field AttachCharacterToSocket:fun(InCharacter:AActor,InLocation:EDuoActionPerformanceLocation)
+---@field BindingNameInLevelSequence FName
+---@field LocationToSocketName ULuaMapHelper

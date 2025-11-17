@@ -1,0 +1,5 @@
+---@class EReplaceLevelCycleType
+---@field NoCycle int32
+---@field PerDay int32
+---@field PerWeek int32
+---@field Custom int32

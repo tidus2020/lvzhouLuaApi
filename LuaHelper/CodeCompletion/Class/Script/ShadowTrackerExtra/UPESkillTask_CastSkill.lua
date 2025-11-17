@@ -1,0 +1,2 @@
+---@class UPESkillTask_CastSkill:UPESkillTaskBase
+---@field SlotName FGameplayTag

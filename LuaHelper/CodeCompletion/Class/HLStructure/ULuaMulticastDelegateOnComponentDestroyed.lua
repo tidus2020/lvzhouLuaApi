@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnComponentDestroyed
+---@field Add:fun(Callback:fun(AssetID:int32,InstanceID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AssetID:int32,InstanceID:int32),DelegateWrapper:UObject)

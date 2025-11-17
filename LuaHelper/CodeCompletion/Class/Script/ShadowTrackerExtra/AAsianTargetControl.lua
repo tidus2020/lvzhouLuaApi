@@ -1,0 +1,17 @@
+---@class AAsianTargetControl:AUAERegionActor
+---@field AddMoveBaseActorToMap:fun(AsianMoveBase:AAsianMoveBase)
+---@field GetPropInMoveBaseRandomConfig:fun(key:int32):float
+---@field GetSpawnNum:fun(Tag:uint8):int32
+---@field NotifyBisActive:fun()
+---@field UpdateActiveChechMap:fun(TeamID:int32,OldID:uint8,NewID:uint8)
+---@field LogImportantInfo:fun()
+---@field GetAllTargetSpawnerWithCache:fun():ULuaArrayHelper
+---@field MoveBaseRandomConfig ULuaMapHelper
+---@field AllTargetSpawner ULuaArrayHelper
+---@field AllTargetSpawnerMap_Min ULuaMapHelper
+---@field AllTargetSpawnerMap_Max ULuaMapHelper
+---@field AllShuffleArrayMap ULuaMapHelper
+---@field ActiveCheckMap ULuaMapHelper
+---@field SpawnProp float
+---@field AllSpawnProp ULuaMapHelper
+---@field MoveBaseActorMap ULuaMapHelper

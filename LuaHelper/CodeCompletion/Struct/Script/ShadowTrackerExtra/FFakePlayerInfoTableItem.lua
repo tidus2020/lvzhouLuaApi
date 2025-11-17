@@ -1,0 +1,3 @@
+---@class FFakePlayerInfoTableItem
+---@field ID int32
+---@field Name FString

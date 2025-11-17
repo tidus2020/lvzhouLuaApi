@@ -1,0 +1,2 @@
+---@class FEffectTransformInVehicle
+---@field EffectTransformInVehicle ULuaMapHelper

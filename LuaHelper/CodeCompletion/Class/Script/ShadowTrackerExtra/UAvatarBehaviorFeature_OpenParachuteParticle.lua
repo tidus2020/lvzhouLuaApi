@@ -1,0 +1,17 @@
+---@class UAvatarBehaviorFeature_OpenParachuteParticle:UAvatarBehaviorFeature
+---@field OnPlayerStateChange:fun(LiveState:ExtraPlayerLiveState,SelfPlayerState:APlayerState)
+---@field OnPlayerEnterPlane:fun(InPlayerController:ASTExtraPlayerController)
+---@field OnAvatarEquipped:fun(InSlotType:int32,IsEquipped:bool)
+---@field BP_OnParachuteStateChanged:fun(PreState:EParachuteState,CurState:EParachuteState)
+---@field OnParachuteStateChanged:fun(PreState:EParachuteState,CurState:EParachuteState)
+---@field DeactivateSounds:fun(bContinuous:bool,InOpenParachuteParticleType:EOpenParachuteParticleType)
+---@field DoActiveSounds:fun(bContinuous:bool,InOpenParachuteParticleType:EOpenParachuteParticleType)
+---@field ActiveSounds:fun(bContinuous:bool,InOpenParachuteParticleType:EOpenParachuteParticleType)
+---@field FindParticleSystemComponent:fun(InOpenParachuteParticleType:EOpenParachuteParticleType):UParticleSystemComponent
+---@field DeactiveParticles:fun()
+---@field DoActiveParticles:fun(bReset:bool,InOpenParachuteParticleType:EOpenParachuteParticleType)
+---@field ActiveParticles:fun(bReset:bool,InOpenParachuteParticleType:EOpenParachuteParticleType)
+---@field ReleaseBehaviorFeature:fun()
+---@field OpenParachuteParticlesParam FOpenParachuteParticlesParam
+---@field ParticleSystemComponents ULuaArrayHelper
+---@field CachedAkComponents ULuaArrayHelper

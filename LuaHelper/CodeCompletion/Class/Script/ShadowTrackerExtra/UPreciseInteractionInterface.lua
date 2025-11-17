@@ -1,0 +1,3 @@
+---@class UPreciseInteractionInterface:UInterface
+---@field GetPlayerCharacter:fun():ACharacter
+---@field GetPlayerController:fun():APlayerController

@@ -1,0 +1,2 @@
+---@class FShootWeaponModifierConfig
+---@field Ids ULuaArrayHelper

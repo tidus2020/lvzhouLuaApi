@@ -1,0 +1,11 @@
+---@class UDynamicInputBindingComponent:UActorComponent
+---@field RemoveAxisClusterBinding:fun(Index:int32)
+---@field RemoveActionClusterBinding:fun(Index:int32)
+---@field BindAxisCluster:fun(Index:int32)
+---@field BindActionCluster:fun(Index:int32)
+---@field RemoveAxisBinding:fun(AxisName:FName)
+---@field RemoveActionBinding:fun(ActionName:FName)
+---@field BindAxis:fun(AxisName:FName,FunctionName:FName,bConsumeInput:bool)
+---@field BindAction:fun(ActionName:FName,ActorInputEvent:EActorInputEvent,FunctionName:FName,bConsumeInput:bool)
+---@field ActionBindingClusters ULuaArrayHelper
+---@field AxisBindingClusters ULuaArrayHelper

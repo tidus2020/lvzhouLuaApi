@@ -1,0 +1,9 @@
+---@class FGameDataMining
+---@field BattleId FString
+---@field PlaneStartPoint FVector
+---@field PlaneEndPoint FVector
+---@field CircleDataMining ULuaArrayHelper
+---@field GamePlayingTime int32
+---@field WatchReport ULuaArrayHelper
+---@field TotalGeneratedPickup int32
+---@field TagsDistance FString

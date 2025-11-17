@@ -1,0 +1,5 @@
+---@class UUAESkillAction_ShowSkillPromptAdvanced:UUAESkillAction
+---@field LastTime float
+---@field PromptNormalText FText
+---@field PromptTeslaText FText
+---@field TeslaSkinIDArr ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class FAirControlForceConfig
+---@field TorqueMassScale float
+---@field bRollControlForceShouldIgnoreZ bool
+---@field StaticCOMOffset FVector
+---@field SpeedToControlForceMap FMappedData
+---@field RollControlCurve UCurveVector
+---@field PitchControlCurve UCurveVector

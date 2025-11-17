@@ -1,0 +1,4 @@
+---@class FAITriggerTupple
+---@field Probability int32
+---@field TriggerTarget FBlackboardKeySelector
+---@field TriggerSetValue int32

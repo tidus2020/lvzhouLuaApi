@@ -1,0 +1,31 @@
+---@class AEscapeHelicopter_GunMaster:AEscapeHelicopterBase
+---@field GetEvacuatePlayerNum:fun():int32
+---@field GetMaxCarryingPlayerNum:fun():int32
+---@field OnRep_EvacuatePlayerNum:fun()
+---@field NotifyBoardingPlayerTeammate:fun(InBoardingChar:ASTExtraBaseCharacter)
+---@field NotifyMaxCarryingPlayerNumExceed:fun()
+---@field NotifyHelicopterEvacuate:fun()
+---@field NotifyHelicopterReady:fun()
+---@field NotifyHelicopterApproach:fun()
+---@field NotifySeatsStateChange:fun()
+---@field LuaTick:fun(DeltaTime:float)
+---@field LuaBeginPlay:fun()
+---@field SetAnimHelicopter:fun(InAnimHelicopter:AActor)
+---@field BP_SpawnAnimHelicopter:fun()
+---@field BP_BoardPlayer:fun(Player:ASTExtraBaseCharacter)
+---@field NetMulticastBoardingPlayer:fun(InTargetChar:ASTExtraBaseCharacter)
+---@field OnEnterSpectating:fun()
+---@field StopAnim:fun()
+---@field OnRep_HelicopterState:fun()
+---@field bAnimShowOnly bool
+---@field AnimHelicopterClassTag FString
+---@field bUseExtraHelicopterPlayAnim bool
+---@field AnimHelicopterActor AActor
+---@field HelicopterApproachMsgID int32
+---@field HelicopterReadyMsgID int32
+---@field HelicopterEvacuateMsgID int32
+---@field TeammateEvacuateMsgID int32
+---@field MaxCarryingPlayerNum int32
+---@field MaxCarryingPlayerNumExceedMsgID int32
+---@field bReadyNotifySend bool
+---@field EvacuatePlayerNum int32

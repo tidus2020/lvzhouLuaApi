@@ -1,0 +1,4 @@
+---@class ESubtitleRichTextType
+---@field Normal int32
+---@field H1 int32
+---@field H2 int32

@@ -1,0 +1,4 @@
+---@class EHardPointOccupyState
+---@field Neutral int32
+---@field Occupied int32
+---@field Contending int32

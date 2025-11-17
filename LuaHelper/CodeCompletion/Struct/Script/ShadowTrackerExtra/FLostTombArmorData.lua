@@ -1,0 +1,3 @@
+---@class FLostTombArmorData
+---@field ArmorHandle ULostTombBackpackAvatarHandle
+---@field CacheAttrModifyItemNameList ULuaArrayHelper

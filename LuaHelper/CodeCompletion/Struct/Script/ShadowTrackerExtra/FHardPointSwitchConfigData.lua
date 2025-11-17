@@ -1,0 +1,2 @@
+---@class FHardPointSwitchConfigData
+---@field SwitchConfigList ULuaArrayHelper

@@ -1,0 +1,1 @@
+---@class BP_WB_Lasersight_MMM_C:BP_WB_Lasersight_C

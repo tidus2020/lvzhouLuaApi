@@ -1,0 +1,6 @@
+---@class UGISCondition_HandleItemLimit:UGISObjectCondition
+---@field GISOperatorType EGISOperatorType
+---@field NeedItemNum int32
+---@field ItemID int32
+---@field Type int32
+---@field bCheckBothSide bool

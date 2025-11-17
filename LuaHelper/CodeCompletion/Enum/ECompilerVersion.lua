@@ -1,0 +1,4 @@
+---@class ECompilerVersion
+---@field Default int32
+---@field VisualStudio2015 int32
+---@field VisualStudio2017 int32

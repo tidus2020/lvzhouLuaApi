@@ -1,0 +1,2 @@
+---@class UGISConfigGroup:UDataAsset
+---@field ConfigData FGISActorConfigData

@@ -1,0 +1,19 @@
+---@class UAnimGraphNode_CJPoseDriver:UAnimGraphNode_CJPoseHandler
+---@field GetPoseDriverOutput:fun():EPDPoseDriverOutput
+---@field SetPoseDriverOutput:fun(DriverOutput:EPDPoseDriverOutput)
+---@field GetPoseDriverSource:fun():EPDPoseDriverSource
+---@field SetPoseDriverSource:fun(DriverSource:EPDPoseDriverSource)
+---@field GetRBFParameters:fun():FPDRBFParams
+---@field SetRBFParameters:fun(Parameters:FPDRBFParams)
+---@field GetDrivingBoneNames:fun(BoneNames:ULuaArrayHelper):ULuaArrayHelper
+---@field SetDrivingBones:fun(BoneNames:ULuaArrayHelper)
+---@field GetSourceBoneNames:fun(BoneNames:ULuaArrayHelper):ULuaArrayHelper
+---@field SetSourceBones:fun(BoneNames:ULuaArrayHelper)
+---@field CopyTargetsFromPoseAsset:fun()
+---@field Node FAnimNode_CJPoseDriver
+---@field AxisLength float
+---@field ConeSubdivision int32
+---@field bDrawDebugCones bool
+---@field bShowDebugRBFCoeffs bool
+---@field DebugRBFCoeffs ULuaArrayHelper
+---@field LastPreviewComponent USkeletalMeshComponent

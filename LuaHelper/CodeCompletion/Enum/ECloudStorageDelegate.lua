@@ -1,0 +1,9 @@
+---@class ECloudStorageDelegate
+---@field CSD_KeyValueReadComplete int32
+---@field CSD_KeyValueWriteComplete int32
+---@field CSD_ValueChanged int32
+---@field CSD_DocumentQueryComplete int32
+---@field CSD_DocumentReadComplete int32
+---@field CSD_DocumentWriteComplete int32
+---@field CSD_DocumentConflictDetected int32
+---@field CSD_MAX int32

@@ -1,0 +1,8 @@
+---@class USplineMeshGenerationBaseComponent:UActorComponent
+---@field UserConstructionScript:fun()
+---@field OwnerActorComponentNames ULuaArrayHelper
+---@field bOnlyLoadForDevelopment uint8
+---@field bNeedLoadForClient uint8
+---@field bNeedLoadForServer uint8
+---@field bEditorAdjustAttachedSceneLocationToCenter uint8
+---@field OwnerActorNameComponents ULuaMapHelper

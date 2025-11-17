@@ -1,0 +1,5 @@
+---@class EWidgetInteractionSource
+---@field World int32
+---@field Mouse int32
+---@field CenterScreen int32
+---@field Custom int32

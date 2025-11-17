@@ -1,0 +1,7 @@
+---@class EMobaHeroAISkillType
+---@field EMobaHeroAISkillType_None int32
+---@field EMobaHeroAISkillType_Skill1 int32
+---@field EMobaHeroAISkillType_Skill2 int32
+---@field EMobaHeroAISkillType_Ultimate int32
+---@field EMobaHeroAISkillType_BackCity int32
+---@field EMobaHeroAISkillType_JumpTwice int32

@@ -1,0 +1,2 @@
+---@class FDelegateArray
+---@field Delegates ULuaArrayHelper

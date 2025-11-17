@@ -1,0 +1,5 @@
+---@class FItemsBoxDataTableRow
+---@field Category FString
+---@field ItemTag FString
+---@field Weight int32
+---@field ItemsData ULuaMapHelper

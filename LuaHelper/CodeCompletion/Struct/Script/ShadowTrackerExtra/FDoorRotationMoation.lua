@@ -1,0 +1,14 @@
+---@class FDoorRotationMoation
+---@field IgnoreMotionState bool
+---@field bIsActive bool
+---@field bIsExDoor bool
+---@field FromState int32
+---@field ToState int32
+---@field RotationFrom float
+---@field RotationTo float
+---@field RotationCurrent float
+---@field RotationTime float
+---@field RotationLerpTime float
+---@field RotationCurrentTime float
+---@field RotationCurrentLerpTime float
+---@field DoorMesh UStaticMeshComponent

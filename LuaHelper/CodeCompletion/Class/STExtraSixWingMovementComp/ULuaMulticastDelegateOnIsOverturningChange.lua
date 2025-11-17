@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnIsOverturningChange
+---@field Add:fun(Callback:fun(IsOverturning:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsOverturning:bool),DelegateWrapper:UObject)

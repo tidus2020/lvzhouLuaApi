@@ -1,0 +1,49 @@
+---@class UWarDogInteractionComp:UActorComponent
+---@field GetWarDogCommandStr fun(InCommandType:EWarDogCommandType):FString
+---@field CanCommandExecuteAtEscape:fun(InCommandType:EWarDogCommandType):bool
+---@field CanCommandExecuteAtBR:fun(InCommandType:EWarDogCommandType):bool
+---@field GetCommandDuration:fun(InCommandType:EWarDogCommandType,CommandDuration:float):bool,float
+---@field DSTick:fun(CurTime:float,DeltaTime:float)
+---@field SetCommandBehaviorTree:fun(InCommandType:EWarDogCommandType):bool
+---@field CommandConfigs ULuaArrayHelper
+---@field CommandListMaxCount int32
+---@field LongLastingCommandListMaxCount int32
+---@field CommandItemMaxCount int32
+---@field ComeBackNeedMoveDistance float
+---@field MoveToNeedMoveDistance float
+---@field QueryExtent FVector
+---@field ReachableTolerance float
+---@field SearchTime float
+---@field FindPathCount int32
+---@field FilterClass UClass
+---@field bLimitPathLength bool
+---@field PathMaxLength float
+---@field bAllowPartialPath bool
+---@field FindPathReachableTolerance float
+---@field ClientObjectDisappearTime float
+---@field ClientObjectDisappearTimeMin float
+---@field ClientObjectDisappearRange float
+---@field ComeBackStopDistance float
+---@field ComeBackIdleStopDistance float
+---@field StayAlertAlertTime float
+---@field StayAlertAlertFollowTime float
+---@field StayAlertAtLocationAlertTime float
+---@field StayAlertAtLocationAlertFollowTime float
+---@field StayAlertAtLocationNeedMoveDistance float
+---@field AlertAndFightAlertFollowTime float
+---@field DeathBoxSearchRange float
+---@field SearchEnemyMarkLocationLimit float
+---@field SearchEnemyMoveToMarkLocationTimeLimit float
+---@field SearchEnemyRange float
+---@field SearchEnemyDisappearTime float
+---@field InteractionDistanceLimit float
+---@field SearchVehicleRange float
+---@field SearchVehiclePreferSeatNum int32
+---@field SearchVehicleExcludeTypes ULuaArrayHelper
+---@field SearchVehiclePreferTypes ULuaArrayHelper
+---@field FetchSuppliesCheckVisibleDisErrorStart float
+---@field FetchSuppliesCheckVisibleDisErrorEnd float
+---@field FetchSuppliesComeBackDis float
+---@field FetchSuppliesMaxCount int32
+---@field FetchSuppliesSearchRange float
+---@field EscapeSupplyBoxSearchRange float

@@ -1,0 +1,11 @@
+---@class FRootMotionSource_RadialForce
+---@field Location FVector
+---@field LocationActor AActor
+---@field Radius float
+---@field Strength float
+---@field bIsPush bool
+---@field bNoZForce bool
+---@field StrengthDistanceFalloff UCurveFloat
+---@field StrengthOverTime UCurveFloat
+---@field bUseFixedWorldDirection bool
+---@field FixedWorldDirection FRotator

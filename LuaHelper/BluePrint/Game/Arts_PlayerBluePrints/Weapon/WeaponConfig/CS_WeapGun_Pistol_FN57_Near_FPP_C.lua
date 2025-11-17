@@ -1,0 +1,1 @@
+---@class CS_WeapGun_Pistol_FN57_Near_FPP_C:UCameraShake

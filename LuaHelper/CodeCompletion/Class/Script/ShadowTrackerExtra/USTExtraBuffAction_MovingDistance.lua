@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_MovingDistance:USTExtraBuffAction
+---@field OutMovingDistanceFloatKeySelector FUAEBlackboardKeySelector
+---@field PawnStateAllowList ULuaArrayHelper
+---@field PawnStateBlockList ULuaArrayHelper

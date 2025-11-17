@@ -1,0 +1,10 @@
+---@class UAkAudioEvent:UObject
+---@field GetAkEventMaxDuration:fun():float
+---@field RequiredBank UAkAudioBank
+---@field MaxAttenuationRadius float
+---@field IsInfinite bool
+---@field IsBFLoop bool
+---@field EventTag EAKEventTag
+---@field MinimumDuration float
+---@field MaximumDuration float
+---@field AkEventCustomPostData FAkEventCustomPostData

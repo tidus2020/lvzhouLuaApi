@@ -1,0 +1,7 @@
+---@class EPackageNotifyState
+---@field NS_Updating int32
+---@field NS_BalloonPrompted int32
+---@field NS_DialogPrompted int32
+---@field NS_PendingPrompt int32
+---@field NS_PendingWarning int32
+---@field NS_MAX int32

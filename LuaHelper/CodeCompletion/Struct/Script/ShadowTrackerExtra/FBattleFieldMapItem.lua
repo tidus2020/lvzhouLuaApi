@@ -1,0 +1,5 @@
+---@class FBattleFieldMapItem
+---@field LocationX int32
+---@field LocationY int32
+---@field LocationZ int32
+---@field bVisible uint8

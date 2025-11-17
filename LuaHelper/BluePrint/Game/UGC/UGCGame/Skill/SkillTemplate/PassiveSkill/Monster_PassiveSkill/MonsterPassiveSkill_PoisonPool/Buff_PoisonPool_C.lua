@@ -1,0 +1,1 @@
+---@class Buff_PoisonPool_C:UPersistEffectBuff

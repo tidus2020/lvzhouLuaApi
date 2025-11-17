@@ -1,0 +1,3 @@
+---@class UUGCGamePartPlayerComponent:UActorComponent
+---@field GamePartName FName
+---@field GlobalActor AActor

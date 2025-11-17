@@ -1,0 +1,8 @@
+---@class FFlyingMonitor
+---@field bIsOpen bool
+---@field LogTokenInit int32
+---@field ServerTimeAddit float
+---@field CheckDistanceThres float
+---@field PunishTimeBias float
+---@field CheckInterval float
+---@field SkillLimits ULuaMapHelper

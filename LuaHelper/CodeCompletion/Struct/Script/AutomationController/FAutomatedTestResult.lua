@@ -1,0 +1,8 @@
+---@class FAutomatedTestResult
+---@field TestDisplayName FString
+---@field FullTestPath FString
+---@field State EAutomationState
+---@field Artifacts ULuaArrayHelper
+---@field Events ULuaArrayHelper
+---@field Warnings int32
+---@field Errors int32

@@ -1,0 +1,3 @@
+---@class EDelayRenderRequestState
+---@field Incomplete int32
+---@field Completed int32

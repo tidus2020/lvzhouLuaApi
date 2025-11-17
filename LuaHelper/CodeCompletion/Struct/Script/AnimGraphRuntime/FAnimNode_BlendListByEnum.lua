@@ -1,0 +1,3 @@
+---@class FAnimNode_BlendListByEnum
+---@field EnumToPoseIndex ULuaArrayHelper
+---@field ActiveEnumValue uint8

@@ -1,0 +1,3 @@
+---@class FUGCMobGroupData
+---@field GroupID int32
+---@field MobConfigList ULuaArrayHelper

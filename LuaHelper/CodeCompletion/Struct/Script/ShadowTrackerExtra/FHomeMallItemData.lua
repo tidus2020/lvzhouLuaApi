@@ -1,0 +1,2 @@
+---@class FHomeMallItemData
+---@field TypeSpecificID int32

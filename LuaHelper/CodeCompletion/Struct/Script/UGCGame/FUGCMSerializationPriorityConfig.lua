@@ -1,0 +1,3 @@
+---@class FUGCMSerializationPriorityConfig
+---@field CategoryL2 int32
+---@field Priority int32

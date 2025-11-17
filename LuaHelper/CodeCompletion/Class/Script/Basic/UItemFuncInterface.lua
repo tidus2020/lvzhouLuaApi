@@ -1,0 +1,3 @@
+---@class UItemFuncInterface:UInterface
+---@field IsUseOnServer:fun():bool
+---@field HandleUse:fun(ItemWrapper:TScriptInterface):bool

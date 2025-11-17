@@ -1,0 +1,12 @@
+---@class UUAESkillCondition_PlayerState:UUAESkillCondition
+---@field OperatorType EOperatorType
+---@field ArrPlayerState ULuaArrayHelper
+---@field bOnlyHasCurrentStates bool
+---@field bMustHasAllStates bool
+---@field ArrFatalPlayerState ULuaArrayHelper
+---@field ArrFatalDynamicPawnState ULuaArrayHelper
+---@field CanEnterStates ULuaArrayHelper
+---@field CanEnterOrExistStates ULuaArrayHelper
+---@field PawnStateToPoseState ULuaMapHelper
+---@field PawnStateValueType EPawnStateSettingValueType
+---@field bAllowEditPawnStateProperty bool

@@ -1,0 +1,4 @@
+---@class ELightspeedPolyAnimationCheckKind
+---@field None int32
+---@field Average int32
+---@field Customized int32

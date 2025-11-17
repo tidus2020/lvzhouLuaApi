@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFailure
+---@field Add:fun(Callback:fun(MatchID:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MatchID:FString),DelegateWrapper:UObject)

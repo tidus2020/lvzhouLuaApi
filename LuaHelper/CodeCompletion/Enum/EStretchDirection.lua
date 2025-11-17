@@ -1,0 +1,4 @@
+---@class EStretchDirection
+---@field Both int32
+---@field DownOnly int32
+---@field UpOnly int32

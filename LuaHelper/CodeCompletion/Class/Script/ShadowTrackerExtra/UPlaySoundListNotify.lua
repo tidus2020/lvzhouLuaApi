@@ -1,0 +1,2 @@
+---@class UPlaySoundListNotify:UAnimNotify
+---@field soundEventName FString

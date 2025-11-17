@@ -1,0 +1,3 @@
+---@class UHeroLogicModuleBase:UPersistEffectBase
+---@field GetCurrentHeroID:fun():int32
+---@field CurrentHeroID int32

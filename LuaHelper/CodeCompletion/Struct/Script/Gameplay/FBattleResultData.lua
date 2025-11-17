@@ -1,0 +1,21 @@
+---@class FBattleResultData
+---@field Reason FString
+---@field RemainingPlayerCount uint32
+---@field TotalPlayerCount uint32
+---@field RemainingTeamCount uint32
+---@field TotalTeamCount uint32
+---@field IsSolo bool
+---@field ShootWeaponShotNum uint32
+---@field ShootWeaponShotAndHitPlayerNum uint32
+---@field HealTimes uint32
+---@field marchDistance float
+---@field driveDistance float
+---@field destroyVehicleNum uint32
+---@field add_exp uint32
+---@field add_gold uint32
+---@field battle_id FString
+---@field max_game_num uint32
+---@field person_rank uint32
+---@field team_rank uint32
+---@field BP_ARRAY_TeammateList ULuaArrayHelper
+---@field BP_STRUCT_BTRating FResultRatingData

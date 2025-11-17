@@ -1,0 +1,6 @@
+---@class EFontHinting
+---@field Default int32
+---@field Auto int32
+---@field AutoLight int32
+---@field Monochrome int32
+---@field None int32

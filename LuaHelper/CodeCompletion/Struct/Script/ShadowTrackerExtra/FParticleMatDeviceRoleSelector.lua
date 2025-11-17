@@ -1,0 +1,5 @@
+---@class FParticleMatDeviceRoleSelector
+---@field ParticleResRef UParticleSystem
+---@field ParticleSlotName FName
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field EmitterMatList ULuaArrayHelper

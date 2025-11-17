@@ -1,0 +1,14 @@
+---@class EItemBehaviorType
+---@field VehicleStatic int32
+---@field VehicleEntering int32
+---@field VehicleXuanMu int32
+---@field VehicleBurnTire int32
+---@field VehicleUTurn int32
+---@field VehicleOpeningPeng int32
+---@field VehicleClosingPeng int32
+---@field VehicleGroupParticleShow int32
+---@field VehiclePendantShow int32
+---@field VehicleFlameShow int32
+---@field VehicleLaunchControl int32
+---@field VehicleDrifting int32
+---@field VehiclePrticleAudioShow int32

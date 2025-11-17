@@ -1,0 +1,5 @@
+---@class FCharacterAboutDeath
+---@field _is_ViewTarget bool
+---@field _player_key int32
+---@field _player_name FString
+---@field _player_character ASTExtraBaseCharacter

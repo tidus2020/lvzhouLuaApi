@@ -1,0 +1,3 @@
+---@class FDynamicTriggerTransform
+---@field Loc FVector
+---@field Rot FRotator

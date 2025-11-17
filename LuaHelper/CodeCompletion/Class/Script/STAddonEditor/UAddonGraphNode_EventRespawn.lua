@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_EventRespawn:UAddonGraphNode_Event
+---@field Event FAddonNode_EventRespawn

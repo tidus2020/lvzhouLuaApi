@@ -1,0 +1,3 @@
+---@class UREMarkCache:UObject
+---@field MeshMarkMap ULuaMapHelper
+---@field Version int32

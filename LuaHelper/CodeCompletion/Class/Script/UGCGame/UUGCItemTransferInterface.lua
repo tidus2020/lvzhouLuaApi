@@ -1,0 +1,3 @@
+---@class UUGCItemTransferInterface:UInterface
+---@field ExecuteTransfer:fun(OtherTransfer:TScriptInterface,InItemList:ULuaArrayHelper,OutItemList:ULuaArrayHelper)
+---@field CheckCanTransfer:fun(OtherTransfer:TScriptInterface,InItemList:ULuaArrayHelper,OutItemList:ULuaArrayHelper):FUGCItemTransferResult

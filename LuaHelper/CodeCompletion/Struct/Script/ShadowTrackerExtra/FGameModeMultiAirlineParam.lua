@@ -1,0 +1,5 @@
+---@class FGameModeMultiAirlineParam
+---@field Probability float
+---@field BetweenDegree float
+---@field Altitude float
+---@field FlightIntervalDistance float

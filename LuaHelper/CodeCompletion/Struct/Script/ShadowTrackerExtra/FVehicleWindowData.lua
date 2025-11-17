@@ -1,0 +1,17 @@
+---@class FVehicleWindowData
+---@field WindowBoneName FName
+---@field ControlSeatIndex int32
+---@field DefaultAnimLength float
+---@field RealAnimLength float
+---@field MaxHP float
+---@field ShowCrackHP float
+---@field WindowMatParamName FName
+---@field BreakEffectName FName
+---@field CurrentAnimTime float
+---@field CurrentState ESTExtraVehicleWindowState
+---@field WindowSfxLoop FSTExtraVehicleSfxLoop
+---@field WindowAnim UAnimSequence
+---@field WindowAnimTrackIndex int32
+---@field WindowAnimUseRawData bool
+---@field WindowTransform FTransform
+---@field ClientPendingClose bool

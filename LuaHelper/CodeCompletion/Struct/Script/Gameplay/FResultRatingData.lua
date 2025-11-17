@@ -1,0 +1,7 @@
+---@class FResultRatingData
+---@field rank_rating int32
+---@field kill_rating int32
+---@field win_rating int32
+---@field change_rank_rating int32
+---@field change_kill_rating int32
+---@field change_win_rating int32

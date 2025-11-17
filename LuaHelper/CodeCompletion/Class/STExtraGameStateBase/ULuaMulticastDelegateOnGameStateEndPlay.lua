@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGameStateEndPlay
+---@field Add:fun(Callback:fun(World:UWorld),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(World:UWorld),DelegateWrapper:UObject)

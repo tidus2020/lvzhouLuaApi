@@ -1,0 +1,5 @@
+---@class EPersistPlayMode
+---@field EPlayMode_None int32
+---@field EPlayMode_Local int32
+---@field EPlayMode_OB int32
+---@field EPlayMode_Replay int32

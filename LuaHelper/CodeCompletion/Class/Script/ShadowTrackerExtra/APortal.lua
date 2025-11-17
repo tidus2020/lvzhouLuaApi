@@ -1,0 +1,11 @@
+---@class APortal:AActor
+---@field SetTargetActor:fun(TeleportedTargetActor:AActor)
+---@field SetPortalIndex:fun(Index:int32)
+---@field SetTargetPosition:fun(TargetPos:FVector)
+---@field AddPlayer:fun(NewChar:ACharacter):bool
+---@field SceneRoot USceneComponent
+---@field TargetNum int32
+---@field TargetPosition FVector
+---@field PortalIndex int32
+---@field TargetActor AActor
+---@field PendedPortalActors ULuaArrayHelper

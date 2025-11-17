@@ -1,0 +1,2 @@
+---@class FUGCMArraySplineMeshComponents
+---@field Data ULuaArrayHelper

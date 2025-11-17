@@ -1,0 +1,13 @@
+---@class ASTExtraAmphibiousTank:ASTExtraTankVehicle
+---@field OnUpdateEffects:fun()
+---@field Sfx_WaterLoop UAkAudioEvent
+---@field Sfx_WaterEngineLoop UAkAudioEvent
+---@field InWaterSfxLoop FSTExtraVehicleSfxLoop
+---@field WaterEngineSfxLoop FSTExtraVehicleSfxLoop
+---@field VehicleMultiMovementManagerComponent USTExtraMultiMovementManagerComponent
+---@field WaterEffectSpeedThreshold float
+---@field VehicleWaterEffect FName
+---@field bEnableMovingEffect bool
+---@field MovingEffectName FName
+---@field ExhaustEffectNameRight FName
+---@field BoostExhaustEffectRight FName

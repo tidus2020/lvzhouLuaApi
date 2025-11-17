@@ -1,0 +1,195 @@
+---@class USTExtraVehicleAnimInstance:USTExtraAnimInstance
+---@field TrackVehUpdate:fun(DeltaSeconds:float)
+---@field Montage_Play:fun(MontageToPlay:UAnimMontage,InPlayRate:float,ReturnValueType:EMontagePlayReturnType,InTimeToStartMontageAt:float):float
+---@field PlayEnterMontage:fun()
+---@field ExitVehicleAnim:fun(InVehicle:ASTExtraVehicleBase,LeavePos:FVector)
+---@field ExitVehicleAnimEvent:fun(InVehicle:ASTExtraVehicleBase,Player:ASTExtraPlayerCharacter,LeavePos:FVector)
+---@field OnChangeSeatFromVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field OnOwnerChangeSeatFromVehicle:fun()
+---@field InitFromVehicleImpl:fun(InVeh:ASTExtraVehicleBase,IsAttach:bool)
+---@field OnDetachFromVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field OnAttachToVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field PreDetachFromVehicle:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType,LeavePos:FVector)
+---@field PreOwnerDetachFromVehicle:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType,LeavePos:FVector)
+---@field PreAttachToVehicle:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType)
+---@field PreOwnerAttachedToVehicle:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType)
+---@field HandleOwnerAnimEvent:fun(EventMsg:FName)
+---@field OnOwnerDetachFromVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field OnOwnerAttachedToVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field CharacterVehAnimList FPlayerVehAnimList
+---@field BackUpAnimBlendSpace UBlendSpace
+---@field BackUpAnimAnimSequence UAnimSequence
+---@field IdleAnim UBlendSpace
+---@field RifleIdle bool
+---@field UseRifleIdleAnim1D bool
+---@field RifleIdleAnim UBlendSpace
+---@field RifleIdleAnim1D UBlendSpace1D
+---@field LeanInAnim UBlendSpace1D
+---@field LeanOutAnim UBlendSpace1D
+---@field AimAnim UBlendSpace
+---@field AimAnim1D UBlendSpace1D
+---@field VehAnimParam FAnimVehParamList
+---@field DriverAnim UAnimationAsset
+---@field DriverAnimBS UBlendSpace
+---@field DriverAnimAsSeq UAnimSequence
+---@field DriverAnimAsBS UBlendSpace
+---@field DriverMotorbikeIdleAnim UAnimSequence
+---@field DriverMotorbikeVacateAnim UBlendSpace
+---@field DriverMotorbikeVacateAnimAsSeq UAnimSequence
+---@field PassengerMotorbikeIdleAnim UAnimSequence
+---@field PassengerMotorbikeVacateAnim UBlendSpace
+---@field PassengerMotorbikeVacateAnimAsSeq UAnimSequence
+---@field MotorbikeDriverAnim UBlendSpace
+---@field MotorbikeDriverLeaningAnim UAnimSequence
+---@field MotorbikeDriverLeaningLowSpeedAnim UAnimSequence
+---@field MotorbikeDriverLeaningGroundPitchAnim UAnimSequence
+---@field PassengerMotorbikeNoDriverAnim UAnimSequence
+---@field PassengerMotorbikeLeaningAnim UAnimSequence
+---@field DriverStopSteerBS1DAnim UBlendSpace1D
+---@field bIsMotorbikeDriverLeaningLowSpeed bool
+---@field bIsDriverShouldApplyAdditiveLeaningAnim bool
+---@field MotorbikeDriverLeaningLowSpeedBlendWeights float
+---@field MotorbikeDriverLeaningLowSpeedRangeRight float
+---@field MotorbikeDriverLeaningLowSpeedRangeLeft float
+---@field PassengerVacateHeightScale float
+---@field bMotorcycleDriverShouldApplyStopAnim bool
+---@field MotorbikeGroundPitchAlpha float
+---@field SurfBoard_IdleAnim UAnimSequence
+---@field SurfBoard_MoveAnim UBlendSpace
+---@field SurfBoard_JumpAnim UAnimSequence
+---@field SurfBoard_LandAnim UAnimSequence
+---@field SurfBoard_JumpLeftTurnAnim UAnimSequence
+---@field SurfBoard_JumpRightTurnAnim UAnimSequence
+---@field SurfBoard_ProneAnim UAnimSequence
+---@field SpeedThresholds float
+---@field Ski_JumpStationary UAnimSequence
+---@field Ski_DownTurnLR UAnimSequence
+---@field Ski_DownTurnRL UAnimSequence
+---@field Ski_DownTurnFD UAnimSequence
+---@field Ski_Falling UBlendSpace1D
+---@field Ski_DownFallLandingAdditive UAnimSequence
+---@field Ski_DownFallLandingHard UAnimSequence
+---@field VehicleWeaponReload UAnimSequence
+---@field AimAdd UAnimSequence
+---@field SeatIdle UAnimSequence
+---@field Reload UAnimSequence
+---@field IsVehicleAnimLoading bool
+---@field IsDriver bool
+---@field IsAimAdd bool
+---@field IsSeatIdle bool
+---@field HasLeanAnim bool
+---@field IsReload bool
+---@field IsFPPAimValid bool
+---@field IsFPPVehicleAnimInstace bool
+---@field UseNewAimBS bool
+---@field IsMotorcycleDriver bool
+---@field bUseVehicleWeapon bool
+---@field bReloadVehicleWeapon bool
+---@field VehicleWeaponRotator FRotator
+---@field VehicleWeaponAimOffsetBlendSpace UBlendSpace
+---@field bVehicleWeaponAimOffset bool
+---@field C_bVehicleWeaponUseHandIK bool
+---@field C_VehicleWeaponGripLocationL FVector
+---@field C_VehicleWeaponGripRotationL FRotator
+---@field C_VehicleWeaponGripLocationR FVector
+---@field C_VehicleWeaponGripRotationR FRotator
+---@field UseVehicleIdleBlendSpaceXY FVector
+---@field DriverAnimType EVehAnimAssetType
+---@field DriverMoveDir float
+---@field NewAimVehViewYaw float
+---@field MotorcycleDriverStopAnimBlendWeights float
+---@field AddtiveNormalSeatAlpha float
+---@field AddtiveNormalSeatIdleAlpha float
+---@field IdleAnimBSParam FRotator
+---@field IdleAnimBSParam_Yaw float
+---@field IdleAnimBSParam_Pitch float
+---@field LeanOutAnimBSXParam float
+---@field IsReloadingOnNarrowSeat bool
+---@field AimAnimBSParam FRotator
+---@field AimAnimBSParamYaw float
+---@field AimAnimBSParamPitch float
+---@field r_OwnerAimRotation_SUB_VehicleRotation_Yaw FRotator
+---@field ShouldTransIdleToAim bool
+---@field ShouldTransIdleToLeanOut bool
+---@field ShouldTransLeanOutToAim bool
+---@field ShouldTransLeanInToIdle bool
+---@field ShouldTransAimToIdle bool
+---@field ShouldTransAimToLeanIn bool
+---@field DriverAnimAsBSParamX float
+---@field DriverAnimAsBSParamY float
+---@field bIsFreshWeaponStateTypePreFire bool
+---@field IsVehicleMotorbike bool
+---@field IsVehicleMotorbikeAnimLoaded bool
+---@field bIsUseVehicleMotorbikeAnim bool
+---@field VacateHight float
+---@field MotorPassengerVacateHeight float
+---@field LastRotator FRotator
+---@field VehicleMoveVelocity FVector
+---@field JumpMontage UAnimMontage
+---@field EnterMontage UAnimMontage
+---@field VehicleWeaponFireMontage UAnimMontage
+---@field NowbaseCharacter ASTExtraBaseCharacter
+---@field CurrentVehicle ASTExtraVehicleBase
+---@field DriverAniTimer float
+---@field SnowboardSlopeAdpatLen float
+---@field bIsSnowBoard bool
+---@field RootSocketYaw FRotator
+---@field RootTranslationZOffest FVector
+---@field LeftFootSocketLocation FVector
+---@field LeftFootSocketRotation FRotator
+---@field RightFootSocketLocation FVector
+---@field RightFootSocketRotation FRotator
+---@field CharacterSpeed float
+---@field Ski_CurrentPlayingLandAnim UAnimSequence
+---@field Ski_CurrentPlayingJumpAnim UAnimSequence
+---@field bIsSkiJumping bool
+---@field bIsSkiLowJumping bool
+---@field bIsSkiFalling bool
+---@field bIsSkiLanding bool
+---@field bIsSkiPlayingLandAnimEnd bool
+---@field bIsSkiPlayingJumpAnimEnd bool
+---@field SkiSpeedToMaxTurnCurve UCurveFloat
+---@field SkiSpeedToMaxCrouchCurve UCurveFloat
+---@field SkiSpeedToFallingCurve UCurveFloat
+---@field SkiBlendSpaceXInput float
+---@field SkiBlendSpaceYInput float
+---@field SkiFallingBSInput float
+---@field SkiBlendSpaceXInputLerpSpeed float
+---@field SkiBlendSpaceYInputLerpSpeed float
+---@field SkiPlayJumpAnimRate float
+---@field SkiPlayJumpAnimRateMin float
+---@field SkiPlayJumpAnimRateMax float
+---@field SkiJumpStationaryRiseRate float
+---@field SkiDownTurnLRRate float
+---@field SkiDownTurnRLRate float
+---@field SkiDownTurnFDRate float
+---@field bIsDisableSkiSlopAdapt bool
+---@field DisableSkiSlopeAdaptReMainTime float
+---@field AdaptSkiSlopeSpeed float
+---@field SkiIKSlopBlendRate float
+---@field SkiIKSlopBlendRateSpeed float
+---@field SkiSkeletalMeshComp USkeletalMeshComponent
+---@field MotorgliderIdleAnim UAnimSequence
+---@field MotorgliderSteerAnim UBlendSpaceBase
+---@field MotorgliderSteerPitchAlpha float
+---@field MotorgliderSteerRollAlpha float
+---@field bIsMotorglider bool
+---@field bIsExtraMount bool
+---@field C_MoveDirExt FVector
+---@field C_IsFPPMode bool
+---@field BalloonManAnim UAnimSequence
+---@field BalloonCPManAnim UAnimSequence
+---@field BalloonWomanAnim UAnimSequence
+---@field BalloonCPWomanAnim UAnimSequence
+---@field bIsTanabataBalloon bool
+---@field bIsAnimGenderFemale bool
+---@field bIsCP bool
+---@field bIsSurfboardDriver bool
+---@field DriveForwardAnim UAnimSequence
+---@field DriveForwardAccumTime float
+---@field DriveForwardFramePos float
+---@field C_PlayDriveForwardAnim bool
+---@field AssistantForwardAccumTime float
+---@field AssistantForwardFramePos float
+---@field C_PlayAssistantForwardAnim bool
+---@field VehicleParam FSTExtraAnimFM_Vehicle

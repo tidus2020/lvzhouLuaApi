@@ -1,0 +1,3 @@
+---@class FInlineTextImageStyle
+---@field Image FSlateBrush
+---@field Baseline int16

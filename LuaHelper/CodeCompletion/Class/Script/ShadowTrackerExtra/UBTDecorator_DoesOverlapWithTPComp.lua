@@ -1,0 +1,2 @@
+---@class UBTDecorator_DoesOverlapWithTPComp:UBTDecorator
+---@field InTestActorBBKey FBlackboardKeySelector

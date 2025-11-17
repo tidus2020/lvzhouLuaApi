@@ -1,0 +1,11 @@
+---@class FBaseAvatarMaterialEffectData
+---@field bIsParticle bool
+---@field AvatarParticleSets ULuaArrayHelper
+---@field EventName FString
+---@field NamePair FAvatarMaterialNamePair
+---@field DefaultParameter float
+---@field LinearColorDefaultParameter FLinearColor
+---@field UseLerp bool
+---@field AverageLerpSpeed float
+---@field CurveRef UCurveFloat
+---@field RealValueCurveRef UCurveFloat

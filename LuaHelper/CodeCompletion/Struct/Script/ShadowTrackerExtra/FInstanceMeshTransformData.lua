@@ -1,0 +1,4 @@
+---@class FInstanceMeshTransformData
+---@field InstanceIndex int32
+---@field Location FVector
+---@field Rotation FRotator

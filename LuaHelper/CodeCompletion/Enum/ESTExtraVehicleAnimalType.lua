@@ -1,0 +1,6 @@
+---@class ESTExtraVehicleAnimalType
+---@field NONE int32
+---@field Animal_SnowLeopard int32
+---@field Animal_Capybara int32
+---@field Animal_Owl int32
+---@field Animal_Panda int32

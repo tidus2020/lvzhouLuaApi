@@ -1,0 +1,62 @@
+---@class USTExtraVehicleMovementComponent4W:USTExtraBaseWheeledMovementComponent
+---@field SetTorqueScaler:fun(InTorqueScaler:float)
+---@field PrintVehicleSimulateLog:fun()
+---@field CheckWheelInAir:fun(index:int32):bool
+---@field CalcRelativeForwardSpeed:fun():float
+---@field ClearDestroyedWheel:fun()
+---@field OnExpoldeStopWheel:fun()
+---@field ForceWheelsRotate:fun(RotationSpeed:float)
+---@field GetWheelRPM:fun(index:int32):float
+---@field GetNumWheelsNotInAir:fun():int32
+---@field ResetSuspensionOffset:fun()
+---@field SetWheelsRotationSpeed:fun(index:int32,RotationSpeed:float)
+---@field SetMaxRPM:fun(InMaxRPM:float)
+---@field SetDragCoefficient:fun(InDragCoefficient:float)
+---@field SetPhysActiveTimerFunc:fun()
+---@field SetDriftSimulateTireShader:fun()
+---@field SetWheelToeAngle:fun(WheelIndex:int32,Angle:float)
+---@field SetWheelCentreOffset:fun(WheelIndex:int32,Offset:FVector)
+---@field SetWheelRadius:fun(WheelIndex:int32,Radius:float)
+---@field MoveWheelShapeHeight:fun(Height:float)
+---@field SetStopThreshold:fun(NewStopThreshold:float)
+---@field SetReverseAsBrake:fun(ReverseAsBrake:bool)
+---@field GetDisToLand:fun():float
+---@field SetBoosting:fun(rate:float)
+---@field IsSleeping:fun():bool
+---@field IsBraking:fun():bool
+---@field GetBrokenWheelNum:fun():int32
+---@field EnableBulletWheelShape:fun(WheelIdx:int32,bEnable:bool)
+---@field EnableBulletWheelHubShape:fun(WheelIdx:int32,bEnable:bool)
+---@field RecreateWheel:fun()
+---@field RestoreWheelData:fun(WheelIdx:int32)
+---@field RestoreWheel:fun(WheelIdx:int32)
+---@field DestroyWheel:fun(WheelIdx:int32)
+---@field WheelHubSetups ULuaArrayHelper
+---@field ExtraOptBoneNames ULuaArrayHelper
+---@field bHideWheelPhyBodyOnServer bool
+---@field NormalStopThreshold float
+---@field SlidingStopThreshold float
+---@field STUpdateState_Interval float
+---@field ShouldLocalControllUpdateInput bool
+---@field bEnableBrakeUntilAcceptInput bool
+---@field bHasAcceptInputSinceSpawned bool
+---@field WheelHubs ULuaArrayHelper
+---@field InDriftToIngnoreTireForce bool
+---@field CharacterOwner ASTExtraVehicleBase
+---@field ServerInitForceSleepPhysicsDelay float
+---@field ClientInitForceSleepPhysicsDelay float
+---@field UseSetPhysActiveTimer bool
+---@field AcclerateComponent UVehicleAccelerateComponent
+---@field CacheWheelsNotInAir int32
+---@field mapCachedWheelData ULuaMapHelper
+---@field IsInAir_bServerCheck bool
+---@field IsInAir_bClientCheck bool
+---@field IsInAir_ShapeIndexToQuery int32
+---@field IsInAir_QueryInterval float
+---@field IsInAir_QueryLength float
+---@field OnIsInAirChange ULuaMulticastDelegateOnIsInAirChange
+---@field IsInAir bool
+---@field DynamicChangeDragCoefficient bool
+---@field DragCoefficientInAir float
+---@field MovablePlatform4WVehAdapterTemplate UClass
+---@field MovablePlatform4WVehAdapter UMovablePlatformVehBaseAdapter

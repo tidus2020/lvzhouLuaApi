@@ -1,0 +1,9 @@
+---@class FUAEBlackboardParameterDefaultValue
+---@field DefaultObject UObject
+---@field DefaultEnum uint8
+---@field DefaultInt int32
+---@field DefaultFloat float
+---@field DefaultBool bool
+---@field DefaultString FString
+---@field DefaultName FName
+---@field DefaultVector FVector

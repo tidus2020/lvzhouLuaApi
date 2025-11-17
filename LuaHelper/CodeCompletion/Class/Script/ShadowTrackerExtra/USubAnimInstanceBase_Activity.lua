@@ -1,0 +1,4 @@
+---@class USubAnimInstanceBase_Activity:USubAnimInstanceBase
+---@field BlueprintInit:fun(InteractActor:UObject)
+---@field Init:fun(InteractActor:UObject)
+---@field InteractActor UObject

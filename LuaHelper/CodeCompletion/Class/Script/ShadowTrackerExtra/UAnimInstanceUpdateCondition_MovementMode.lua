@@ -1,0 +1,2 @@
+---@class UAnimInstanceUpdateCondition_MovementMode:UAnimInstanceUpdateCondition
+---@field AnyMovementModes ULuaArrayHelper

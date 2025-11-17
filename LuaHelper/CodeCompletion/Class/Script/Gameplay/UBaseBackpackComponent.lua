@@ -1,0 +1,86 @@
+---@class UBaseBackpackComponent:UActorComponent
+---@field SendBackpackBatchUpdateUGCVirtualItemsReq:fun(Items:ULuaArrayHelper)
+---@field SendBackpackUpdateItemAdditionPropertiesReq:fun(ItemProperties:ULuaArrayHelper)
+---@field SendBackpackBatchRemoveItemNewFlagsReq:fun(Items:ULuaArrayHelper)
+---@field SendBackpackBatchDelItemsReq:fun(Items:ULuaArrayHelper,Reason:int32,ReqID:int32,not_retry:bool)
+---@field SendBackpackBatchAddItemsReq:fun(Items:ULuaArrayHelper,Reason:int32,ReqID:int32)
+---@field SendBackpackSyncDepotReq:fun()
+---@field TickExpireTimeItems:fun(DeltaTime:float)
+---@field CheckItemIsExpired fun(ExpireTime:int32):bool
+---@field CheckItemExpireTimeValid fun(ExpireTime:int32):bool
+---@field CalculateExpireTime fun(Type:int32,ExpireTimeString:FString,ValidHours:int32):int32
+---@field ClearVirtualItemFuncCache fun()
+---@field GetVirtualItemFuncBPPath:fun(DefineID:FItemDefineID):FString
+---@field GetItemEquipingSlot:fun(DefineID:FItemDefineID):FName
+---@field GetSuitableItemEquipSlot:fun(TypeSpecificID:int32):FName
+---@field BroadCastUIShowItemChangeDelegate:fun(DefineID:FItemDefineID,Count:int32)
+---@field GetUIShowConfig:fun(ReturnValue:FUIShowConfig)
+---@field SetUIShowConfig:fun(Config:FUIShowConfig)
+---@field IsVirtualItemCanUse:fun(DefineID:FItemDefineID):bool
+---@field UseVirtualItem:fun(DefineID:FItemDefineID)
+---@field CheckVirtualItemFuncLoaded:fun(DefineID:FItemDefineID):bool
+---@field ServerDisUseItemInternal:fun(DefineID:FItemDefineID)
+---@field ServerDisUseItem:fun(Item:TScriptInterface)
+---@field DisUseItem:fun(Item:TScriptInterface)
+---@field ServerUseItemInternal:fun(DefineID:FItemDefineID)
+---@field ServerUseItem:fun(Item:TScriptInterface)
+---@field UseItem:fun(Item:TScriptInterface)
+---@field IsItemEquipping:fun(DefineID:FItemDefineID):bool
+---@field GetEquipSlot:fun(TypeSpecificID:int32):FName
+---@field GetEquippedItem:fun(SlotName:FName):FItemDefineID
+---@field GetSlotIndex:fun(SlotName:FName):int32
+---@field GetEquipSlots:fun():ULuaArrayHelper
+---@field GetItemCountLimit:fun(TypeSpecificID:int32):int32
+---@field IsItemDroppable:fun(TypeSpecificID:int32):bool
+---@field IsItemCanConsume:fun(TypeSpecificID:int32):bool
+---@field IsItemCanEquip:fun(TypeSpecificID:int32):bool
+---@field IsItemCanMerge:fun(TypeSpecificID:int32):bool
+---@field IsShowInBackpack:fun(TypeSpecificID:int32):bool
+---@field IsBattleItem:fun(TypeSpecificID:int32):bool
+---@field IsVirtualItem:fun(TypeSpecificID:int32):bool
+---@field GetBackpackType:fun():EBackpackType
+---@field DisUseItemInternal:fun(DefineID:FItemDefineID)
+---@field UseItemInternal:fun(DefineID:FItemDefineID):bool
+---@field SetItemAdditionFloatProperty:fun(DefineID:FItemDefineID,Name:FName,PropertyType:EAdditionPropertyType,Value:float)
+---@field GetItemAdditionFloatProperty:fun(DefineID:FItemDefineID,Name:FName):float
+---@field HasItemAdditionProperty:fun(DefineID:FItemDefineID,Name:FName):bool
+---@field GetItemAdditionProperties:fun(DefineID:FItemDefineID,ReturnValue:ULuaArrayHelper)
+---@field GetItemsByItemID:fun(TypeSpecificID:int32):ULuaArrayHelper
+---@field GetItemDataByDefineID:fun(DefineID:FItemDefineID,ReturnValue:FItemDataBaseStruct)
+---@field GetItemDefineID:fun(Item:TScriptInterface):FItemDefineID
+---@field IsItemExpired:fun(DefineID:FItemDefineID):bool
+---@field IsItemCanUse:fun(DefineID:FItemDefineID):bool
+---@field GetItemIsNewByDefineID:fun(DefineID:FItemDefineID):bool
+---@field GetItemExpireTimeByDefineID:fun(DefineID:FItemDefineID):int32
+---@field GetItemCountByDefineID:fun(DefineID:FItemDefineID):int32
+---@field GetItemCount:fun(TypeSpecificID:int32):int32
+---@field GetWrapperItemPlaceTab:fun(ItemInterface:TScriptInterface):FItemPlaceTab
+---@field OnReconnectOnServer:fun()
+---@field OnSerializeNewActor:fun()
+---@field GetItemSourceByTab:fun(ItemPlaceTab:FItemPlaceTab,ReturnValue:ULuaArrayHelper)
+---@field OnItemSourceDirtyDelegate ULuaMulticastDelegateOnItemSourceDirtyDelegate
+---@field OnItemSourceInsertDeleteDelegate ULuaMulticastDelegateOnItemSourceInsertDeleteDelegate
+---@field OnItemInsertDelegate ULuaMulticastDelegateOnItemInsertDelegate
+---@field OnItemUpdateDelegate ULuaMulticastDelegateOnItemUpdateDelegate
+---@field OnItemDeleteDelegate ULuaMulticastDelegateOnItemDeleteDelegate
+---@field OnUseItemDelegate ULuaMulticastDelegateOnUseItemDelegate
+---@field OnDisUseItemDelegate ULuaMulticastDelegateOnDisUseItemDelegate
+---@field ItemEquipDelegate ULuaMulticastDelegateItemEquipDelegate
+---@field ItemUnEquipDelegate ULuaMulticastDelegateItemUnEquipDelegate
+---@field ItemEquippedChangeDelegate ULuaMulticastDelegateItemEquippedChangeDelegate
+---@field OnBackpackBatchAddItemsRspDelegate ULuaMulticastDelegateOnBackpackBatchAddItemsRspDelegate
+---@field OnBackpackBatchDelItemsRspDelegate ULuaMulticastDelegateOnBackpackBatchDelItemsRspDelegate
+---@field OnRequestAddItemResultDelegate ULuaMulticastDelegateOnRequestAddItemResultDelegate
+---@field OnRequestDeleteItemResultDelegate ULuaMulticastDelegateOnRequestDeleteItemResultDelegate
+---@field CommonItemUpdatedDelegate ULuaMulticastDelegateCommonItemUpdatedDelegate
+---@field CommonItemDeleteDelegate ULuaMulticastDelegateCommonItemDeleteDelegate
+---@field bIsInitialDepotItem bool
+---@field bReplicateItemsSwitch bool
+---@field NetVirtualItemArray FNetVirtualItemArray
+---@field ItemAdditionPropertiesCached ULuaMapHelper
+---@field ItemIDMap ULuaMapHelper
+---@field ItemTabMap ULuaMapHelper
+---@field ItemCircularTimer FItemCircularTimer
+---@field BackpackInterfaceMap ULuaMapHelper
+---@field ItemEquipSlots FItemEquipSlots
+---@field UIShowConfig FUIShowConfig

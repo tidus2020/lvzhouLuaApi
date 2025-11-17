@@ -1,0 +1,3 @@
+---@class FBattleCustomConfig
+---@field Config FString
+---@field Value float

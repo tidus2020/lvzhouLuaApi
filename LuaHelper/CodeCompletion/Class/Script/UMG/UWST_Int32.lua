@@ -1,0 +1,2 @@
+---@class UWST_Int32:UWigetSkinType
+---@field Value int32

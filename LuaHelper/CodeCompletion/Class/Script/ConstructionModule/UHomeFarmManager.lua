@@ -1,0 +1,12 @@
+---@class UHomeFarmManager:UObject
+---@field HandleHomeFarmUpdate:fun(HomeID:int64,Level:int32,UnlockFlower:int64,NextGrassTime:int32,FlowerLists:ULuaArrayHelper,GridData:ULuaArrayHelper)
+---@field HandleHomeFarmData:fun(HomeID:int64,Level:int32,UnlockFlower:int64,NextGrassTime:int32,FlowerLists:ULuaArrayHelper,GridData:ULuaArrayHelper)
+---@field CreateHomeFarmActor:fun(HomeIndex:FHomeIndexParams)
+---@field GetFarmManagerActor:fun(HomeID:int64):AHomeFarmManagerActor
+---@field OnHomeInstanceDestroy:fun(HomeID:int64)
+---@field ClientRegisterFarmActor:fun(FarmActor:AHomeFarmManagerActor)
+---@field ClientCollectFarmActor:fun()
+---@field Init:fun()
+---@field FarmManagerActorClass UClass
+---@field HomeFarmMap ULuaMapHelper
+---@field FarmCenterLocation FVector

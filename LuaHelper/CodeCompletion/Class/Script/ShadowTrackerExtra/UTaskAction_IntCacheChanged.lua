@@ -1,0 +1,7 @@
+---@class UTaskAction_IntCacheChanged:UTaskAction_Base
+---@field ParamSrcType ETaskParamSrcType
+---@field ParamKeySelector FTriggerEventParamKeySelector
+---@field ParamValue int32
+---@field TaskTableParamType EUniversalTaskTableParamType
+---@field BBKeySelector FTaskBlackboardKeySelector
+---@field BBOperation ETaskBBOperType

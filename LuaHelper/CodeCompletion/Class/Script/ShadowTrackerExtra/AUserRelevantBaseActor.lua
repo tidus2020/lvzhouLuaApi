@@ -1,0 +1,4 @@
+---@class AUserRelevantBaseActor:AActor
+---@field DelPC:fun(PC:APlayerController)
+---@field AddPC:fun(PC:APlayerController)
+---@field PCList ULuaArrayHelper

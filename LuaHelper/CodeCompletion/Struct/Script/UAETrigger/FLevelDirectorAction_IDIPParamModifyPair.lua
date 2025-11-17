@@ -1,0 +1,3 @@
+---@class FLevelDirectorAction_IDIPParamModifyPair
+---@field ParamTagName FString
+---@field ParamValue ULuaMapHelper

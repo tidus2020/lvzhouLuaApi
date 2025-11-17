@@ -1,0 +1,2 @@
+---@class UAnimationCompressCommandlet:UCommandlet
+---@field GetAllAnimationsBySkeletalMesh fun(SkeletalMesh:USkeletalMesh,SearchPath:FString,OutAnimations:ULuaArrayHelper):ULuaArrayHelper

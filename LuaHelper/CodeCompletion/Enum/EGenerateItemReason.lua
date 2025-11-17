@@ -1,0 +1,20 @@
+---@class EGenerateItemReason
+---@field Unknown int32
+---@field Test int32
+---@field GM int32
+---@field AI int32
+---@field Initial int32
+---@field Pickup int32
+---@field Server int32
+---@field Avatar int32
+---@field Suit int32
+---@field Activity int32
+---@field Mall int32
+---@field TreasureBox int32
+---@field DropSystem int32
+---@field AirDrop int32
+---@field UGC int32
+---@field Twins int32
+---@field Weapon int32
+---@field ChangeArea int32
+---@field ReturnBullets int32

@@ -1,0 +1,2 @@
+---@class UBatchOperationSearcher:UBatchOperationObject
+---@field Content UBatchOperationSetObject

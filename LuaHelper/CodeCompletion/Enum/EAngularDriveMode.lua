@@ -1,0 +1,3 @@
+---@class EAngularDriveMode
+---@field SLERP int32
+---@field TwistAndSwing int32

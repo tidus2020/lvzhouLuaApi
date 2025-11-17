@@ -1,0 +1,1 @@
+---@class UBTTaskNode_FindItemSpot:UBTTask_BlackboardBase

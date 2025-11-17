@@ -1,0 +1,9 @@
+---@class UUGCVirtualItemWrapper:UObject
+---@field GetItemRes:fun(ReturnValue:FUGCVirtualItem_TabRes)
+---@field GetItemData:fun():FVirtualItemData
+---@field SetItemData:fun(ItemData:FVirtualItemData)
+---@field MarkItemNewFlagRemoved:fun()
+---@field GetItemExpireTime:fun():int32
+---@field GetItemQuality:fun():int32
+---@field GetItemIsNew:fun():bool
+---@field mItemData FVirtualItemData

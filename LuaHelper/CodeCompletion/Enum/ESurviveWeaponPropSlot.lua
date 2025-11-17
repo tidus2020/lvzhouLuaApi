@@ -1,0 +1,13 @@
+---@class ESurviveWeaponPropSlot
+---@field SWPS_None int32 @ 武器槽位
+---@field SWPS_MainShootWeapon1 int32 @ 武器槽位
+---@field SWPS_MainShootWeapon2 int32 @ 武器槽位
+---@field SWPS_SubShootWeapon int32 @ 武器槽位
+---@field SWPS_MeleeWeapon int32 @ 武器槽位
+---@field SWPS_HandProp int32 @ 武器槽位
+---@field SWPS_TempSpecialWeapon int32 @ 武器槽位
+---@field SWPS_ShiftGrenadeWeapon int32 @ 武器槽位
+---@field SWPS_VehicleWeapon int32 @ 武器槽位
+---@field SWPS_TempNormalWeapon int32 @ 武器槽位
+---@field SWPS_RemoteControlledWeapon int32 @ 武器槽位
+---@field SWPS_Max int32 @ 武器槽位

@@ -1,0 +1,29 @@
+---@class UUGCMobile_RTEGizmosObject:UUGCMobile_RTEObject
+---@field OnSkyBoxStyleChange:fun()
+---@field SetCameraProjectionMode:fun(ProjectionMode:ECameraProjectionMode,MaterialInputeIndex:int32)
+---@field OnFingerDownInGizmosWidget:fun(ViewRengeInWidget:FVector2D):bool
+---@field SetViewDirNGetGizmoMat:fun(HitNormal:FVector):int32
+---@field OnFingerUpInGizmosWidget:fun(ViewRengeInWidget:FVector2D):bool
+---@field HandleFingerDown:fun(FingerIndex:ETouchIndex,InScreenPos:FVector):bool
+---@field HandleFingerUp:fun(FingerIndex:ETouchIndex,InScreenPos:FVector):bool
+---@field RefreshGizmosCameraLocationAndRotation:fun(NewRotation:FRotator,InIsRunningRotator:bool)
+---@field GetGizmosWidget:fun():UPanelWidget
+---@field SetGizmosWidget:fun(InGizmosWidget:UPanelWidget)
+---@field OnGizmosActorTemplateLoadFinish:fun()
+---@field CreateGizmosActor:fun()
+---@field SetGizmosEnable:fun(bEnable:bool)
+---@field GizmosActorRelativeLocation FVector
+---@field RenderTargetSize float
+---@field CameraTraceDist float
+---@field bClickSetCameraProjectMode bool
+---@field bProjectModeUseDynamic bool
+---@field SkeComName FName
+---@field SkeInputIndexName FName
+---@field GizmosActor AActor
+---@field SceneCaptureComp USceneCaptureComponent2D
+---@field GizmosWidget UPanelWidget
+---@field bIsSetCameraProjectMode bool
+---@field CacheMaterialInputeIndex int32
+---@field LastFogDensity float
+---@field GizmoClickUpRotator FRotator
+---@field GizmoClickDownRotator FRotator

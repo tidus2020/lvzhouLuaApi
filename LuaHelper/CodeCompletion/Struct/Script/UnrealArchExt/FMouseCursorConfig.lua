@@ -1,0 +1,4 @@
+---@class FMouseCursorConfig
+---@field bShouldShowMouseCursor bool
+---@field bDelayHideMouseCursor bool
+---@field DelayTime float

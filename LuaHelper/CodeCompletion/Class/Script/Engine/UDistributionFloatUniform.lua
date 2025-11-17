@@ -1,0 +1,3 @@
+---@class UDistributionFloatUniform:UDistributionFloat
+---@field Min float
+---@field Max float

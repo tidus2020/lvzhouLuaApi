@@ -1,0 +1,2 @@
+---@class APaperGroupedSpriteActor:AActor
+---@field RenderComponent UPaperGroupedSpriteComponent

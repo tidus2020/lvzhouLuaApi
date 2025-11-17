@@ -1,0 +1,5 @@
+---@class UBTTaskNode_ParachuteJump:UBTTaskNode
+---@field TimeLimit float
+---@field RandomRadius float
+---@field JumpStartTime float
+---@field JumpEndTime float

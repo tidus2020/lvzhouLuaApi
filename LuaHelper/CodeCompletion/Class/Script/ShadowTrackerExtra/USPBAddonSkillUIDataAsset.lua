@@ -1,0 +1,2 @@
+---@class USPBAddonSkillUIDataAsset:UDataAsset
+---@field AddonSkillUIMap ULuaMapHelper

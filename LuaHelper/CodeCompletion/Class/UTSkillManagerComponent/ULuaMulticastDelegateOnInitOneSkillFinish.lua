@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInitOneSkillFinish
+---@field Add:fun(Callback:fun(SkillManager:UUTSkillManagerComponent,SkillUID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkillManager:UUTSkillManagerComponent,SkillUID:int32),DelegateWrapper:UObject)

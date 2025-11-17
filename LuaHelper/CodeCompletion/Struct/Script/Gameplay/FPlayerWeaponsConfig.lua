@@ -1,0 +1,3 @@
+---@class FPlayerWeaponsConfig
+---@field ConfigName FString
+---@field WeaponDataList ULuaArrayHelper

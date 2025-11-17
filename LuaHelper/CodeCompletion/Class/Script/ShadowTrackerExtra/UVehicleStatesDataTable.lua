@@ -1,0 +1,2 @@
+---@class UVehicleStatesDataTable:UDataAsset
+---@field arr ULuaArrayHelper

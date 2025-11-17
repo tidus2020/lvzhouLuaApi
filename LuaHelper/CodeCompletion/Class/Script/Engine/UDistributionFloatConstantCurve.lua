@@ -1,0 +1,2 @@
+---@class UDistributionFloatConstantCurve:UDistributionFloat
+---@field ConstantCurve FInterpCurveFloat

@@ -1,0 +1,4 @@
+---@class FBlueprintInputActionDelegateBinding
+---@field InputActionName FName
+---@field InputKeyEvent EInputEvent
+---@field FunctionNameToBind FName

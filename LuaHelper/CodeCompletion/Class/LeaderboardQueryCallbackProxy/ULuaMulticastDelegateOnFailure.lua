@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFailure
+---@field Add:fun(Callback:fun(LeaderboardValue:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LeaderboardValue:int32),DelegateWrapper:UObject)

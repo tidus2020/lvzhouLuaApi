@@ -1,0 +1,2 @@
+---@class FLODSoloTrack
+---@field SoloEnableSetting ULuaArrayHelper

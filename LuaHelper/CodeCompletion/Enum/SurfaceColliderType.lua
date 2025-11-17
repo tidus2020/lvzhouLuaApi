@@ -1,0 +1,4 @@
+---@class SurfaceColliderType
+---@field OFF int32
+---@field PUSH int32
+---@field PULL int32

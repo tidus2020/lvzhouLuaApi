@@ -1,0 +1,5 @@
+---@class FMoveInputRateLimitData
+---@field DataName FName
+---@field MinRate float
+---@field MaxRate float
+---@field Priority EMoveInputRateLimitPriority

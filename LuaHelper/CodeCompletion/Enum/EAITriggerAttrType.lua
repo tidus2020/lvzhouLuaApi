@@ -1,0 +1,4 @@
+---@class EAITriggerAttrType
+---@field None int32
+---@field Health int32
+---@field Energy int32

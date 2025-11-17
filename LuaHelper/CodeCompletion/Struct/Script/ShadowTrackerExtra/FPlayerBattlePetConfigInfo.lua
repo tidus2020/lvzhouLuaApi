@@ -1,0 +1,2 @@
+---@class FPlayerBattlePetConfigInfo
+---@field PetItemID int32

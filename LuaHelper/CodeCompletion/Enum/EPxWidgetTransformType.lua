@@ -1,0 +1,8 @@
+---@class EPxWidgetTransformType
+---@field MoveBy int32
+---@field MoveTo int32
+---@field ResizeBy int32
+---@field ResizeTo int32
+---@field ScrollBy int32
+---@field ScrollTo int32
+---@field Count int32

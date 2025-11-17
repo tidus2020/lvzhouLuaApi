@@ -1,0 +1,2 @@
+---@class UMorphTarget:UObject
+---@field BaseSkelMesh USkeletalMesh

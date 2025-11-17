@@ -1,0 +1,5 @@
+---@class EVerticalAlignment
+---@field VAlign_Fill int32
+---@field VAlign_Top int32
+---@field VAlign_Center int32
+---@field VAlign_Bottom int32

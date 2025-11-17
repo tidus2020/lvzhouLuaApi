@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTestActivityEvent
+---@field Add:fun(Callback:fun(ActivityEvent:EGT_TestActivityEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ActivityEvent:EGT_TestActivityEvent),DelegateWrapper:UObject)

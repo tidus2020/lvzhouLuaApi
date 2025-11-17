@@ -1,0 +1,4 @@
+---@class EClassLoadBeginTime
+---@field ELoadBegin_None int32
+---@field ELoadBegin_ClientLobby int32
+---@field ELoadBegin_StartFight int32

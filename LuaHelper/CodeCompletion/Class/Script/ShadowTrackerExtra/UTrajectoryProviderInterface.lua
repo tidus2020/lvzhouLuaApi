@@ -1,0 +1,1 @@
+---@class UTrajectoryProviderInterface:UInterface

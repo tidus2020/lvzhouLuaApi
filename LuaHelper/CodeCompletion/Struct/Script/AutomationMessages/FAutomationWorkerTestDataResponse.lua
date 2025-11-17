@@ -1,0 +1,3 @@
+---@class FAutomationWorkerTestDataResponse
+---@field JsonData FString
+---@field bIsNew bool

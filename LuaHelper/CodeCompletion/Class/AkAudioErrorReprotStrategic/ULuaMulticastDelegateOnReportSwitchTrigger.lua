@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReportSwitchTrigger
+---@field Add:fun(Callback:fun(TriggerInfo:FAkTriggerInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TriggerInfo:FAkTriggerInfo),DelegateWrapper:UObject)

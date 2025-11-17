@@ -1,0 +1,2 @@
+---@class ZD_MainBase_DangerTips_UIBP_C:UUAEUserWidget
+---@field CanvasPanel_Tips UCanvasPanel

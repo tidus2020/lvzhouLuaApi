@@ -1,0 +1,3 @@
+---@class FUIVisibleCondition
+---@field WidgetName FString
+---@field LogicManager FName

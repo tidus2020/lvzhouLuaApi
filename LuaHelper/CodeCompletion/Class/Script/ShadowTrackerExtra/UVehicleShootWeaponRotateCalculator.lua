@@ -1,0 +1,35 @@
+---@class UVehicleShootWeaponRotateCalculator:UObject
+---@field GetWeaponRotator:fun(DeltaSeconds:float):FRotator
+---@field GetShootTarget:fun():FVector
+---@field GetFinalLogicRotator:fun(Weapon:AVehicleShootWeapon,RefSeatPlayer:ASTExtraPlayerCharacter):FRotator
+---@field CalWeaponRotator:fun(DeltaTime:float,RefSeatPlayer:ASTExtraPlayerCharacter,Weapon:AVehicleShootWeapon):FRotator
+---@field BP_DeActiveCalculator:fun()
+---@field DeActiveCalculator:fun()
+---@field BP_ActiveCalculator:fun()
+---@field ActiveCalculator:fun()
+---@field BP_InitCalculator:fun()
+---@field InitCalculator:fun()
+---@field CalculatorType EVehicleShootWeaponCalculatorType
+---@field YawSpeedLimit float
+---@field PitchSpeedLimit float
+---@field Tolerance float
+---@field AnimTolerance float
+---@field TurningStopTimeBuffer float
+---@field bUseZ bool
+---@field DefaultZ float
+---@field bUseLineTrace bool
+---@field IntersectionDistance float
+---@field bDrawDebug bool
+---@field BackupYawSpeedLimit float
+---@field BackupPitchSpeedLimit float
+---@field bIsTurningStopped bool
+---@field StopTurningTime float
+---@field CurLogicRotator FRotator
+---@field PendingAnimRotator FRotator
+---@field CurAnimRotator FRotator
+---@field CalculatedWeaponRotator FRotator
+---@field TurretPendingRotator FRotator
+---@field LastShootMode EShootWeaponShootMode
+---@field bLastFrameIsGunADS bool
+---@field TurretBlockTestTolerance FVector2D
+---@field OwnerWeapon AVehicleShootWeapon

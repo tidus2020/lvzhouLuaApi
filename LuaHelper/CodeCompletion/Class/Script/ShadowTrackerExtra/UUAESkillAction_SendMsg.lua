@@ -1,0 +1,3 @@
+---@class UUAESkillAction_SendMsg:UUAESkillAction
+---@field MsgToSend FString
+---@field SendCondtion UUAESkillCondition

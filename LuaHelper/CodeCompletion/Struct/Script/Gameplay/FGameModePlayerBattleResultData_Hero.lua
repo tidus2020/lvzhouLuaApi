@@ -1,0 +1,5 @@
+---@class FGameModePlayerBattleResultData_Hero
+---@field HeroSkillDatas ULuaArrayHelper
+---@field FinalHeroId int32
+---@field FinalHeroLevel int32
+---@field TeammateDatas ULuaMapHelper

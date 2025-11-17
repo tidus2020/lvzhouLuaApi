@@ -1,0 +1,4 @@
+---@class UBTDecorator_Probability:UBTDecorator
+---@field ExecuteProbability float
+---@field bUseDifficultyLevel bool
+---@field DifficultyProbabilityCfg ULuaMapHelper

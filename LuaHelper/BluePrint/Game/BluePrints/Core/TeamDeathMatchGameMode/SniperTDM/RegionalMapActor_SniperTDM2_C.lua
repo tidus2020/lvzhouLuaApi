@@ -1,0 +1,3 @@
+---@class RegionalMapActor_SniperTDM2_C:RegionalMapActor_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()

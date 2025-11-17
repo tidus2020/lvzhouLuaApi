@@ -1,0 +1,18 @@
+---@class UUAESkillAction_PlayMontage:USTExtraBuffAction
+---@field AnimMontage UAnimMontage
+---@field AnimMontageFPP UAnimMontage
+---@field AnimMontageNewFPP UAnimMontage
+---@field bFemaleUseDifferentAnim bool
+---@field FemaleAnimMontage UAnimMontage
+---@field FemaleAnimMontageFPP UAnimMontage
+---@field FemaleAnimMontageNewFPP UAnimMontage
+---@field StopPrevMontage uint8
+---@field bResetStopAnim uint8
+---@field bUndoStopAnim uint8
+---@field bOnlySimulation uint8
+---@field StartPosition float
+---@field StartSectionName FName
+---@field OnlyChangeNextSection bool
+---@field SectionNameToChange FName
+---@field NextSectionName FName
+---@field AnimCacheList ULuaArrayHelper

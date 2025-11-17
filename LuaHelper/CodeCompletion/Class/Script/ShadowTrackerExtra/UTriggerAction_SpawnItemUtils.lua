@@ -1,0 +1,10 @@
+---@class UTriggerAction_SpawnItemUtils:UObject
+---@field AllItemSpotDataToTick ULuaArrayHelper
+---@field SpawnItemCfg FSpawnItemCfg
+---@field MyWorld UWorld
+---@field HostActorList ULuaArrayHelper
+---@field TriggerAction UObject
+---@field HostActor AActor
+---@field pSpawnMonsterHelper UUAESpawnActorComponent
+---@field UseDebug FString
+---@field DefaultParam int32

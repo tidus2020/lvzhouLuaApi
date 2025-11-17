@@ -1,0 +1,3 @@
+---@class UAnimGraphNode_BlendListById:UAnimGraphNode_BlendListBase
+---@field Node FAnimNode_BlendListById
+---@field VisibleIdEntries ULuaArrayHelper

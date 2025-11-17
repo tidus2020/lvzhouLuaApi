@@ -1,0 +1,3 @@
+---@class FVisualFieldMetaInfo
+---@field Location FVector
+---@field LayerID int32

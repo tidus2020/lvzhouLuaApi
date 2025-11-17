@@ -1,0 +1,11 @@
+---@class FUGCMobileUGCDataOperationParams
+---@field OpCode EUGCMobileDataOperationCode
+---@field Reason EUGCMobileDataOperationReason
+---@field ArchiveCategory EUGCMobileArchiveCategory
+---@field ArchiveName FString
+---@field ArchiveID int64
+---@field NetBridgeComponent UUGCMobileNetBridgeComponent
+---@field FromVersion int32
+---@field ToVersion int32
+---@field CalibratedVersion int32
+---@field MapSummaryInfo FUGCMobileUGCDataMapSummaryInfo

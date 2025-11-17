@@ -1,0 +1,7 @@
+---@class ALostTomb_GameMode:ABattleRoyaleGameModeTeam
+---@field GetMaxModifiersNum:fun():int32
+---@field GenerateRoom:fun()
+---@field DoSomethingAfterPickup:fun(Handle:UBattleItemHandleBase,Reason:EBattleItemUseReason,ToBackpack:bool)
+---@field DoSomethingBeforeDrop:fun(Handle:UBattleItemHandleBase,Reason:EBattleItemDropReason)
+---@field CheckForSettleDamage:fun(Damage:float,FinalDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,VictimController:AController,DamageCauser:AActor):float
+---@field ItemTypesToPack ULuaMapHelper

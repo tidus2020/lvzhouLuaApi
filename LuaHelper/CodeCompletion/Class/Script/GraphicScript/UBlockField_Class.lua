@@ -1,0 +1,2 @@
+---@class UBlockField_Class:UBlockField
+---@field SelectedClass UClass

@@ -1,0 +1,4 @@
+---@class AEscapeNPCActor:AActor
+---@field SyncItemAnim fun(RoleAnimInstance:UAnimInstance,RoleActiveMontage:UAnimMontage,ItemAnimInstance:UAnimInstance,ItemActiveMontage:UAnimMontage)
+---@field SetCompRenderInTwoPass:fun(Comp:USkeletalMeshComponent,bRenderInTwoPass:bool)
+---@field Item USkeletalMesh

@@ -1,0 +1,3 @@
+---@class UAreaDuplicationComponent:UActorComponent
+---@field DuplicationConfig FAreaDuplicationConfig
+---@field bIsPrototype bool

@@ -1,0 +1,20 @@
+---@class ENativeEventSwitch
+---@field Event_CloseAll int32
+---@field Event_OpenAll int32
+---@field Event_Auto int32
+---@field Event_InitParam int32
+---@field Event_InitParamEnd int32
+---@field Event_SetExParam int32
+---@field Event_UnInitParam int32
+---@field Event_TickWidgetBegin int32
+---@field Event_TickWidgetEnd int32
+---@field Event_UpdateTargetPos int32
+---@field Event_CalculationVisable int32
+---@field Event_UpdateVisibility int32
+---@field Event_UpdateDistance int32
+---@field Event_FreshPosition int32
+---@field Event_FreshTargetActor int32
+---@field Event_UpdateWidgetVisible int32
+---@field Event_UpdateOutScreen int32
+---@field Event_CrossDistanceThreshold int32
+---@field Event_Max int32

@@ -1,0 +1,16 @@
+---@class UBTTask_PxgFindNearbyVisiblePoint:UBTTaskNode
+---@field SearchRadiusRange FVector2D
+---@field RadiusSampleInterval float
+---@field AngleSampleInterval float
+---@field PointsSamplePerFrame uint32
+---@field CenterBlackboardKey FBlackboardKeySelector
+---@field TargetLocHeightSetType EFlyTargetLocHeightSetType
+---@field TargetLocRelativeHeight float
+---@field bDoNavmeshProjectTest bool
+---@field FilterClass UClass
+---@field CenterLocValidMoveTolerance float
+---@field OutputTargetLocation FBlackboardKeySelector
+---@field bDebugDrawSamplePoint bool
+---@field DebugDrawSamplePointTime float
+---@field bDebugDrawTargetPoint bool
+---@field DebugDrawTargetPointTime float

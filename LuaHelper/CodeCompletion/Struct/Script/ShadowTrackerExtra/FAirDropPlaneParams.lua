@@ -1,0 +1,7 @@
+---@class FAirDropPlaneParams
+---@field FlyingHeight float
+---@field FlyingSpeed float
+---@field bUseAirDropFallingSpeed bool
+---@field AirDropFallingSpeed float
+---@field bIsUseDebugLocation bool
+---@field DebugDroppingLocation FVector

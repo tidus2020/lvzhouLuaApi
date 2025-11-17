@@ -1,0 +1,11 @@
+---@class USoundNodeOscillator:USoundNode
+---@field bModulateVolume uint8
+---@field bModulatePitch uint8
+---@field AmplitudeMin float
+---@field AmplitudeMax float
+---@field FrequencyMin float
+---@field FrequencyMax float
+---@field OffsetMin float
+---@field OffsetMax float
+---@field CenterMin float
+---@field CenterMax float

@@ -1,0 +1,3 @@
+---@class UBTDecorator_BattleField_FindFightPos:UBTDecorator
+---@field OutTargetPosition FBlackboardKeySelector
+---@field InEnemyActor FBlackboardKeySelector

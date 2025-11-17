@@ -1,0 +1,2 @@
+---@class FPortalApplicationWindowNavigateToRequest
+---@field Url FString

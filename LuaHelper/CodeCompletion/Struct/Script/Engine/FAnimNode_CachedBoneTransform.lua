@@ -1,0 +1,5 @@
+---@class FAnimNode_CachedBoneTransform
+---@field Source FPoseLink
+---@field BoneToCache FBoneReference
+---@field CacheFlagName FName
+---@field bSaveCacheToRootAnimIns bool

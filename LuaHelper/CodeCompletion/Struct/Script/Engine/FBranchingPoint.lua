@@ -1,0 +1,4 @@
+---@class FBranchingPoint
+---@field EventName FName
+---@field DisplayTime_DEPRECATED float
+---@field TriggerTimeOffset float

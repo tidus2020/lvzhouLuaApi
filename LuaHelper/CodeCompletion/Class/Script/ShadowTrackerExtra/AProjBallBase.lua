@@ -1,0 +1,56 @@
+---@class AProjBallBase:ADamageableActor
+---@field ServeBallToPoint:fun(TargetLocation:FVector,TossSpeed:float)
+---@field OutSoccerField:fun()
+---@field Scoring:fun()
+---@field CalculBounceAddVelocity:fun(ImpactCurve:UCurveVector,OtherActor:AActor):FVector
+---@field HandleBroken:fun(DamagedActor:AActor,Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field ClientOverlapCheck:fun(OtherActor:AActor)
+---@field ServerAddHitVelocity:fun(OtherActor:AActor,ImpactCurve:UCurveVector)
+---@field AutoOverlapCheck:fun()
+---@field OnAnyDamage:fun(DamagedActor:AActor,Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field OnActivate:fun(Component:UActorComponent,bReset:bool)
+---@field OnBounce:fun(ImpactResult:FHitResult,ImpactVelocity:FVector)
+---@field OnStop:fun(Hit:FHitResult)
+---@field BP_LifeSpanExpired:fun():bool
+---@field BP_PostInitializeComponents:fun()
+---@field BP_OnPlayerActiveRegionsChanged:fun(bEnter:bool)
+---@field OnRep_ReplicatedMovement:fun()
+---@field Client_DrawOverSphereFromServer:fun(Location:FVector)
+---@field OnRep_RepVelocity:fun()
+---@field CollisionComp USphereComponent
+---@field SoccerMovement USoccerMovementComponent
+---@field ImpactCurveChar UCurveVector
+---@field TakeDamageCurve UCurveVector
+---@field AccelerateThreshold float
+---@field bServeSetZ bool
+---@field ForWardOffset float
+---@field AddServeOffset FVector
+---@field ServeZMultiple float
+---@field ImpactGap float
+---@field CanDamageBroken bool
+---@field DamageBrokenThreshold float
+---@field LifeTime float
+---@field SinkDetectionTime float
+---@field SinkFloorZ float
+---@field SinkAdjustOffsetZ float
+---@field bUseTrace bool
+---@field TraceEndOffset float
+---@field TraceStartOffset float
+---@field bUseAutoOverlapCheck bool
+---@field OverlapCheckGap float
+---@field OverlapCheckRadius float
+---@field CollisionChannels ULuaArrayHelper
+---@field BrokenSignature ULuaMulticastDelegateBrokenSignature
+---@field ScoringSignature ULuaMulticastDelegateScoringSignature
+---@field OutSoccerFieldSignature ULuaMulticastDelegateOutSoccerFieldSignature
+---@field ServeSignature ULuaMulticastDelegateServeSignature
+---@field ClientAddVelocitySignature ULuaMulticastDelegateClientAddVelocitySignature
+---@field ServerOverlapAddVelocitySignature ULuaMulticastDelegateServerOverlapAddVelocitySignature
+---@field bUseRepAddVelocity bool
+---@field RepVeocity FVector
+---@field bDrawOverSphere bool
+---@field bDrawOverSphereCallRPC bool
+---@field DebugSphereLifeTime float
+---@field bUseBP_OnPlayerActiveRegionsChanged bool
+---@field bAlwaysUseRepVelocity bool
+---@field TolerableVelocityDiff float

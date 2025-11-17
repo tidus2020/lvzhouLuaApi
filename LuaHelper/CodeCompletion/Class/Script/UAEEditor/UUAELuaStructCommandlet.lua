@@ -1,0 +1,2 @@
+---@class UUAELuaStructCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class UWmfMediaSettings:UObject
+---@field AllowNonStandardCodecs bool
+---@field LowLatency bool
+---@field NativeAudioOut bool

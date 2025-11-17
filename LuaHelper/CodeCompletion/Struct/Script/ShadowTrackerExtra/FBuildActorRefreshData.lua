@@ -1,0 +1,3 @@
+---@class FBuildActorRefreshData
+---@field BuildActorID int32
+---@field BuildActorAmount int32

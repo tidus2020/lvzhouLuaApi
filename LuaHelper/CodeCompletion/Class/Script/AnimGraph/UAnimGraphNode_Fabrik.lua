@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_Fabrik:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_Fabrik

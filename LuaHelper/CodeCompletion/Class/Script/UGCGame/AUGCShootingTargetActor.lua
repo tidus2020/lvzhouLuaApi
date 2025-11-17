@@ -1,0 +1,4 @@
+---@class AUGCShootingTargetActor:ANewTrainShootingPracticeTarget
+---@field SetbVisibilityCollision:fun(InFlag:bool)
+---@field SetCollisionEnabled:fun(bEnabled:bool)
+---@field SetActorHiddenInGameMask:fun(bNewHidden:bool,HiddenMask:EActorHiddenMask)

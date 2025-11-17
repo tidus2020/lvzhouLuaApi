@@ -1,0 +1,5 @@
+---@class EDeathMatchGameEndType
+---@field None int32
+---@field ScoreWin int32
+---@field Timeout int32
+---@field EnemyEscape int32

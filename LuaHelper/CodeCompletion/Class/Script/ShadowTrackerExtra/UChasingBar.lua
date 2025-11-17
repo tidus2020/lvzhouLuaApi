@@ -1,0 +1,26 @@
+---@class UChasingBar:UUAEUserWidget
+---@field ShowCircleDistanceC:fun()
+---@field PlayerEscapePercentC:fun()
+---@field CheckToCleanProgress:fun()
+---@field CalPlayerEscapePercent:fun():float
+---@field UpdateCountDownText:fun()
+---@field CleanTheProgressBar:fun()
+---@field OnPlayerEnterExitBlueCircle:fun()
+---@field OnCircleNotCountDown:fun()
+---@field OnCountDownTextInvisible:fun()
+---@field IsBlueCircleMoving:fun():bool
+---@field BlueCirclePreMoveCountDown:fun()
+---@field IsBlueCircleAppearAndCountDown:fun():bool
+---@field IsPlayerOutBlueCircle:fun(CurPawn:APawn):bool
+---@field IsPlayerInWhiteCircle:fun(CurPawn:APawn):bool
+---@field IsNeedClearProgressBar bool
+---@field STEGameStateBase ASTExtraGameStateBase
+---@field STEPlayerController ASTExtraPlayerController
+---@field BlueCircleMovingCountDownText FText
+---@field PlayerEscapeProgress float
+---@field IsPlayerOutBlueCircleCurrently bool
+---@field PlayerIcon UImage
+---@field TextBlock_Dist UTextBlock
+---@field PlayerPosition float
+---@field IsRefreshCircleDistance bool
+---@field IsOBMode bool

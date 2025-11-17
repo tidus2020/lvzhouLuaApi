@@ -1,0 +1,4 @@
+---@class FMarketHigh
+---@field MarketHighMesh USkeletalMesh
+---@field MarketHighMaterialList ULuaArrayHelper
+---@field MarketHighMeshDstTag FString

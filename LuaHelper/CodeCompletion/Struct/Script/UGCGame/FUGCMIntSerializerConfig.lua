@@ -1,0 +1,2 @@
+---@class FUGCMIntSerializerConfig
+---@field BitCount uint8

@@ -1,0 +1,1 @@
+---@class CS_WeapGun_Sniper_SVD_Scope_NewFPP_C:UCameraShake

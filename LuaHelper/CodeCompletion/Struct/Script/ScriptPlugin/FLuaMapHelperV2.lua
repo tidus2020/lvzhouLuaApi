@@ -1,0 +1,2 @@
+---@class FLuaMapHelperV2
+---@field Property UMapProperty

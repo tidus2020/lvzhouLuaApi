@@ -1,0 +1,2 @@
+---@class UPropReplaceDataSet:UObject
+---@field PropCacheConfigMap ULuaMapHelper

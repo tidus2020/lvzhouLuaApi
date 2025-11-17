@@ -1,0 +1,2 @@
+---@class FBigWorldBackpackMemento
+---@field PropertyBytes ULuaArrayHelper

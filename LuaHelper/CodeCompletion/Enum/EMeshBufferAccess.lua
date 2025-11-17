@@ -1,0 +1,3 @@
+---@class EMeshBufferAccess
+---@field Default int32
+---@field ForceCPUAndGPU int32

@@ -1,0 +1,81 @@
+---@class USTExtraHelicopterVehicleMovementComponent:UPawnMovementComponent
+---@field SetEnableGravity:fun()
+---@field IsShouldDsControl:fun():bool
+---@field GetCurVelocity:fun():FVector
+---@field UpdateDistanceToLand:fun()
+---@field UpdateverticalUpDis:fun(deltaTime:float,upinput:float)
+---@field ServerUpdateInput:fun(FowardInput:float,RightInput:float,UpInput:float,nowcameraRationYaw:float,nowverticalUpDis:float)
+---@field UpdateInHeightAdpatStatingAtServer:fun(deltaTime:float,upinput:float)
+---@field SetSTverticalUpDis:fun(NewValue:float)
+---@field NewtonFixedRate float
+---@field TorqueFixedRate float
+---@field MaxbodyPitchAngle float
+---@field MaxBodyPitchTorqueVaule float
+---@field ForwardMaxAcceleration float
+---@field MaxForwardMaxAccelerationPitchAngle float
+---@field StartOffForwardTorqueBySpeedVaule float
+---@field StartOffForwardTorqueBySpeedAngle float
+---@field OffForwardTorqueBySpeedVaule float
+---@field MaxbodRollAngle float
+---@field MaxBodyRollTorqueVaule float
+---@field RightMaxAcceleration float
+---@field MaxRightMaxAccelerationRollAngle float
+---@field MaxBackWingTorqueVaule float
+---@field MaxBackWingPowerAngle float
+---@field PowerSmokeScale float
+---@field PowerburnningScale float
+---@field VerticalAccelerationCurve UCurveFloat
+---@field OffGravityRate float
+---@field EnterAdaptiveStateSpeed float
+---@field BeyondMaxHeightAddaptiveExtra float
+---@field VerticalAdaptiveAccelerationCurve UCurveFloat
+---@field MaxDistanceToLand float
+---@field MaxDistanceToLandRange float
+---@field EnterFlyStateHeight float
+---@field ComponentLocationOffsetTrace float
+---@field LandTraceMaxHeight float
+---@field CloseDustEffectHeight float
+---@field OpenParachuteHeight float
+---@field CanOpenParachuteHeightInHelicopter float
+---@field ForceOpenParachuteHeightInHelicopter float
+---@field CloseParachuteHeightInHelicopter float
+---@field SkipOpenParachuteHeight float
+---@field isSecondControlMode bool
+---@field SecondMaxBackWingTorqueVaule float
+---@field SecondRightMaxAcceleration float
+---@field ZVauleCheckTime float
+---@field ZVauleCheckScale float
+---@field CaveProtectTestLength float
+---@field CaveMoveOffset float
+---@field AddGForceHeight float
+---@field SpwanCloseGrivitiyTime float
+---@field SpwanCheckLandDis float
+---@field upInputRate float
+---@field forWardInputRate float
+---@field rightInputRate float
+---@field cameraRationYaw float
+---@field verticalUpDis float
+---@field STUpInputRate float
+---@field STForWardInputRate float
+---@field STRightInputRate float
+---@field STcameraRationYaw float
+---@field STverticalUpDis float
+---@field isOpenGravity bool
+---@field JoystickDir FVector2D
+---@field backWingsOutput float
+---@field TopWingsOutput float
+---@field TopWingsAdaptOutput float
+---@field AutonomousverticalUpDis float
+---@field nowDisToLand float
+---@field EngineIsRunning bool
+---@field ownerHelicopter ASTExtraHelicopterVehicle
+---@field vehicleSpringArm UVehicleSpringArmComponent
+---@field prePosZ float
+---@field bCalcInHeightAdpatStatingAtServer bool
+---@field isInHeightAdpatStating bool
+---@field bShouldDsControl bool
+---@field bForceUpdateverticalUpDis bool
+---@field UpdateDistanceToLandTickTime float
+---@field UpdateDistanceToLandTickInterval float
+---@field bUseCacheFrameVelocity bool
+---@field CurFrameVelocity FVector

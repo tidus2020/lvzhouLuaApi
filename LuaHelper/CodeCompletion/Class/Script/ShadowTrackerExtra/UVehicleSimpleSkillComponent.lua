@@ -1,0 +1,18 @@
+---@class UVehicleSimpleSkillComponent:UVehicleSkillBaseComponent
+---@field OnRep_IsSkillActive:fun()
+---@field OnRep_SkillCDTimer:fun()
+---@field DoCastVehicleSkill:fun(Code:EVehicleSkillErrorCode)
+---@field RspCastVehicleSkill:fun(Code:EVehicleSkillErrorCode)
+---@field ReqCastVehicleSkill:fun()
+---@field TryCastVehicleSkill:fun():bool
+---@field SkillCD float
+---@field SkillLast float
+---@field SkillCDUpdateUIInterval float
+---@field SkillAkEvent UAkAudioEvent
+---@field SetActiveInRspFunction bool
+---@field OnCastVehicleSkill ULuaMulticastDelegateOnCastVehicleSkill
+---@field OnVehicleSkillEnd ULuaMulticastDelegateOnVehicleSkillEnd
+---@field OnVehicleClientSkillCDTimerUpdate ULuaMulticastDelegateOnVehicleClientSkillCDTimerUpdate
+---@field SkillCDTimer float
+---@field SkillLastTimer float
+---@field IsSkillActive bool

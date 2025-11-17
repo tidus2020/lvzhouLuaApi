@@ -1,0 +1,4 @@
+---@class UInterpTrackAkAudioRTPC:UInterpTrackFloatBase
+---@field param FString
+---@field bPlayOnReverse uint8
+---@field bContinueRTPCOnMatineeEnd uint8

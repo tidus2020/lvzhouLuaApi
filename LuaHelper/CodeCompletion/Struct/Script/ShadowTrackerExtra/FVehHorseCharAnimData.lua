@@ -1,0 +1,4 @@
+---@class FVehHorseCharAnimData
+---@field VehAnimType ECharacterVehicleHorseAnimType
+---@field VehDriverAnim UAnimationAsset
+---@field VehPassengerAnim UAnimationAsset

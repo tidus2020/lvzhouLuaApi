@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomelandHomeTypeChange
+---@field Add:fun(Callback:fun(NewHomeType:EHomeInstanceType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewHomeType:EHomeInstanceType),DelegateWrapper:UObject)

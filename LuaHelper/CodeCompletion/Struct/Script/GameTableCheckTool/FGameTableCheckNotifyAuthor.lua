@@ -1,0 +1,3 @@
+---@class FGameTableCheckNotifyAuthor
+---@field Author FString
+---@field URL FString

@@ -1,0 +1,5 @@
+---@class FCACRule_FireBulletInfo
+---@field BulletShootID uint16
+---@field BulletLaunchTicksecond float
+---@field FireFingerLoc FVector2D_Int16
+---@field BulletLaunchControlRotation FRotator_NoRoll

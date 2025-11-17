@@ -1,0 +1,10 @@
+---@class EInviteResponceType
+---@field ETimeout int32
+---@field EAgree int32
+---@field ERefuse int32
+---@field EBeInviting int32
+---@field EInvalidInvitation int32
+---@field ENotAllowedInvite int32
+---@field ENotAllowedFollow int32
+---@field EDuringTransferLeader int32
+---@field EDuringTransferDriver int32

@@ -1,0 +1,3 @@
+---@class AUAECustomHouseItemManager:AActor
+---@field OnRepGameModeClass:fun(gameModeClass:UClass)
+---@field OnGameStateDestroy:fun(World:UWorld)

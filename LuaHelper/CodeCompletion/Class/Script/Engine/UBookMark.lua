@@ -1,0 +1,4 @@
+---@class UBookMark:UObject
+---@field Location FVector
+---@field Rotation FRotator
+---@field HiddenLevels ULuaArrayHelper

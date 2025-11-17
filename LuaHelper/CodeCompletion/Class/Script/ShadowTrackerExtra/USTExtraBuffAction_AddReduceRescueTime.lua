@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_AddReduceRescueTime:USTExtraBuffAction
+---@field ReduceTime float
+---@field TargetHealthAddtive float
+---@field bNeedCrouchWhenRescuing bool

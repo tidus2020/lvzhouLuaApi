@@ -1,0 +1,4 @@
+---@class FReplayDemoRecInfo
+---@field DemoTotalTime float
+---@field CurCheckpointIndex int32
+---@field bIsCheckpointCorrect bool

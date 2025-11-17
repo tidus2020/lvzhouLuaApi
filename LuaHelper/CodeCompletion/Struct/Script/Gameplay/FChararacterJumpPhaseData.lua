@@ -1,0 +1,5 @@
+---@class FChararacterJumpPhaseData
+---@field JumpPhase ECharacterJumpPhase
+---@field PhaseAnim UAnimationAsset
+---@field ShowDeprecatedValue bool
+---@field PhaseAnimSoftPtr UAnimationAsset

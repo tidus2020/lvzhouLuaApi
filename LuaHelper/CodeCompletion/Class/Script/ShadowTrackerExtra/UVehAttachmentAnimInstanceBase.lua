@@ -1,0 +1,3 @@
+---@class UVehAttachmentAnimInstanceBase:UAnimInstance
+---@field C_OwnerVehicle ASTExtraVehicleBase
+---@field RotationInputDir FVector

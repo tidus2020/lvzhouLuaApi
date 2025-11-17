@@ -1,0 +1,7 @@
+---@class FFeatureConfigItem
+---@field TargetClassName FString
+---@field bUseFeatureSet int32
+---@field ExcludeComponentsList_DS ULuaArrayHelper
+---@field ExcludeComponentsList_Autonomous ULuaArrayHelper
+---@field ExcludeComponentsList_Team ULuaArrayHelper
+---@field ExcludeComponentsList_NonTeam ULuaArrayHelper

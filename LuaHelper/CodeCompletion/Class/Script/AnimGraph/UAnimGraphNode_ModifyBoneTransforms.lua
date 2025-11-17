@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_ModifyBoneTransforms:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_ModifyBoneTransforms

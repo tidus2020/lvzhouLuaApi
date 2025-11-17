@@ -1,0 +1,2 @@
+---@class UUAEGetherWeaponAttachesLogic:UObject
+---@field CheckPath ULuaArrayHelper

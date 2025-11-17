@@ -1,0 +1,8 @@
+---@class FVerifyInfoFlow
+---@field GameAppID FString
+---@field OpenID FString
+---@field UID uint64
+---@field BattleID uint64
+---@field LocationX int32
+---@field LocationY int32
+---@field LocationZ int32

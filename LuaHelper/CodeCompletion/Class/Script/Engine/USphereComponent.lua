@@ -1,0 +1,6 @@
+---@class USphereComponent:UShapeComponent
+---@field GetShapeScale:fun():float
+---@field GetUnscaledSphereRadius:fun():float
+---@field GetScaledSphereRadius:fun():float
+---@field SetSphereRadius:fun(InSphereRadius:float,bUpdateOverlaps:bool)
+---@field SphereRadius float

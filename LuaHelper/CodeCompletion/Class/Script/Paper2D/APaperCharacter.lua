@@ -1,0 +1,2 @@
+---@class APaperCharacter:ACharacter
+---@field Sprite UPaperFlipbookComponent

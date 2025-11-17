@@ -1,0 +1,4 @@
+---@class FMeshTriangle
+---@field VertexInstanceID0 FVertexInstanceID
+---@field VertexInstanceID1 FVertexInstanceID
+---@field VertexInstanceID2 FVertexInstanceID

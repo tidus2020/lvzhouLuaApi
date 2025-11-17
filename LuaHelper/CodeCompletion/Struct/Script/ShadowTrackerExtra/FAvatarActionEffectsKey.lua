@@ -1,0 +1,3 @@
+---@class FAvatarActionEffectsKey
+---@field State int32
+---@field SlotType int32

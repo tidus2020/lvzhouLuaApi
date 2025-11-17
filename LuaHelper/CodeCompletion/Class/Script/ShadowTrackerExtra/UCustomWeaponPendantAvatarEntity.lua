@@ -1,0 +1,3 @@
+---@class UCustomWeaponPendantAvatarEntity:UWeaponPendantAvatarEntity
+---@field BP_RenderEntity:fun(SoftPath:FSoftObjectPath)
+---@field RenderEntity:fun(SoftPath:FSoftObjectPath):FSoftObjectPath

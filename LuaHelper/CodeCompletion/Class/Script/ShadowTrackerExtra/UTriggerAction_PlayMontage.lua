@@ -1,0 +1,6 @@
+---@class UTriggerAction_PlayMontage:UTriggerAction
+---@field GenerateItemsTarget FTrigger_TargetParameter
+---@field AnimMontage UAnimMontage
+---@field StartSectionName FName
+---@field StopPrevMontage bool
+---@field AniamtionSpeed float

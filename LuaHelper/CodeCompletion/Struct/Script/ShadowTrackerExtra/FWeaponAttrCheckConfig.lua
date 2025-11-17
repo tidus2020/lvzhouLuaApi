@@ -1,0 +1,10 @@
+---@class FWeaponAttrCheckConfig
+---@field ComponentName FString
+---@field AttrName FString
+---@field MinValue float
+---@field MaxValue float
+---@field Type EWeaponAttrCheckConfigType
+---@field bCheckOnServer bool
+---@field bCheckOnSimulate bool
+---@field CachedProperty UProperty
+---@field CachedPropertyContainer UObject

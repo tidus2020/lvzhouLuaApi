@@ -1,0 +1,52 @@
+---@class UAvatarMaterialEffectManager:UObject
+---@field CanClearCurrentValue:fun():bool
+---@field ManualUpdateAvatarStateBySlot:fun(bForceUpdate:bool)
+---@field UpdateTriggerEventState:fun(InEventName:FString,InSlotID:int32,InbTriggerEvent:bool)
+---@field TriggerEvent:fun(InEventName:FString,InSlotID:int32)
+---@field UpdateMatEffectLerpData fun(OutMatLerpData:FAvatarMaterialEffectData_Lerp,InMatEffectData:FAvatarMaterialEffectDataRuntime,InState:int32)
+---@field UnLoadParticles:fun(InSlotID:int32)
+---@field OnLoadParticles:fun(InAvatarParticleSet:ULuaArrayHelper,InSlotID:int32):ULuaArrayHelper
+---@field IsInBattle:fun():bool
+---@field GetAvatarMatPingPongLinearColorValue:fun(InLerpData:FAvatarMaterialEffectData_Lerp,DeltaTime:float):FLinearColor
+---@field GetAvatarMatPingPongValue:fun(InLerpData:FAvatarMaterialEffectData_Lerp,DeltaTime:float):float
+---@field GetAvatarMatLoopLinearColorValue:fun(InLerpData:FAvatarMaterialEffectData_Lerp,DeltaTime:float):FLinearColor
+---@field GetAvatarMatLoopValue:fun(InLerpData:FAvatarMaterialEffectData_Lerp,DeltaTime:float):float
+---@field GetAvatarMatLerpLinearColorValue:fun(InLerpData:FAvatarMaterialEffectData_Lerp):FLinearColor
+---@field GetAvatarMatLerpValue:fun(InLerpData:FAvatarMaterialEffectData_Lerp):float
+---@field SetParticleDMIParamBySlotID:fun(InSlotID:int32,InName:FAvatarMaterialNamePair,InAvatarParticleSet:FAvatarParticleSet,InValue:float):bool,FAvatarParticleSet
+---@field SetDMILinearColorParamBySlotID:fun(InSlotID:int32,InName:FAvatarMaterialNamePair,InValue:FLinearColor):bool
+---@field SetDMIParamBySlotID:fun(InSlotID:int32,InName:FAvatarMaterialNamePair,InValue:float,InStateValue:FAvatarMaterialEffectValue,bUseCurve:bool):bool
+---@field GetExtraMeshComponentsByType:fun(InType:EABF_AvatarExtraPartType,InSlotID:int32):ULuaArrayHelper
+---@field TickLerpData:fun()
+---@field TryStopTickLerpData:fun()
+---@field TryStartTickLerpData:fun()
+---@field UpdateAvatarStateBySlot:fun(InSlotID:int32,IsRefresh:bool,OutNeedStartLerpTick:bool,bForceUpdate:bool)
+---@field UpdateAvatarState:fun(InState:int32,IsAdd:bool,IsRefresh:bool)
+---@field GetSpecialValidAvatarState:fun(InState:int32,InSlotID:int32,InStateValueMap:ULuaMapHelper):int32
+---@field GetValidAvatarState:fun(InItemHandleStateList:ULuaArrayHelper):int32
+---@field GetNoneAvatarState:fun():int32
+---@field GetDefaultAvatarState:fun():int32
+---@field GetAvatarStateWeight:fun(InState:int32):int32
+---@field InitAvatarState:fun(InSlotID:int32)
+---@field RefreshCurRegisterState:fun()
+---@field UnRegisterItemHanleData:fun(InSlotID:int32)
+---@field RefreshCacheParticleComponent:fun(InSlotID:int32)
+---@field RegisterItemHanleData:fun(InSlotID:int32,InMeshComp:UMeshComponent,InItemHandle:UBattleItemHandleBase):bool
+---@field OnAvatarAsyncLoadingFinished:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field OnAvatarEquipped:fun(SlotID:int32,IsEquipped:bool)
+---@field InitBindDelegate:fun()
+---@field InitOnCreated:fun(InAvatarComp:UAvatarComponent)
+---@field ParentAvatarComp UAvatarComponent
+---@field TickLerpInterval float
+---@field AvatarMaterialEffectDataMapBySlot ULuaMapHelper
+---@field CurAvatarStateList ULuaSetHelper
+---@field LerpTimerHandle FTimerHandle
+---@field IsLerpTickStart bool
+---@field CurRegisterState ULuaSetHelper
+---@field ParticleComponentTag FName
+---@field CurrentStateAndSlotForDebug ULuaMapHelper
+---@field OnAvatarMatEffectStateChange ULuaMulticastDelegateOnAvatarMatEffectStateChange
+---@field bClearCurrentValue bool
+---@field ClearCurrentValueIDList ULuaArrayHelper
+---@field ModifyMaterialParam ULuaArrayHelper
+---@field bCanTickLerp bool

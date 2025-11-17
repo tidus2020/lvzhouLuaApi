@@ -1,0 +1,5 @@
+---@class UUAESkillAction_AddCustomCameraData:UUAESkillAction
+---@field CameraDataName FName
+---@field CameraData FCameraOffsetData
+---@field bResetRecover bool
+---@field bShowLog bool

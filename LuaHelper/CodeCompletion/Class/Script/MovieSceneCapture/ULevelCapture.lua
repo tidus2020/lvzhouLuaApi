@@ -1,0 +1,3 @@
+---@class ULevelCapture:UMovieSceneCapture
+---@field bAutoStartCapture bool
+---@field PrerequisiteActorId FGuid

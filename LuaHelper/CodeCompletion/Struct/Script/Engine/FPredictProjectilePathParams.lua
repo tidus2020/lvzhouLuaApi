@@ -1,0 +1,20 @@
+---@class FPredictProjectilePathParams
+---@field StartLocation FVector
+---@field LaunchVelocity FVector
+---@field bTraceWithCollision bool
+---@field ProjectileRadius float
+---@field MaxSimTime float
+---@field bTraceWithChannel bool
+---@field TraceChannel ECollisionChannel
+---@field ObjectTypes ULuaArrayHelper
+---@field ActorsToIgnore ULuaArrayHelper
+---@field SimFrequency float
+---@field OverrideGravityZ float
+---@field DrawDebugType EDrawDebugTrace
+---@field DrawDebugTime float
+---@field bTraceComplex bool
+---@field bUseConsistentPath bool
+---@field NoGravityDistance float
+---@field InitLineScale float
+---@field DistanceLineScaleOffset float
+---@field DistanceLineScaleOffsetMinDis float

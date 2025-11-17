@@ -1,0 +1,6 @@
+---@class FSessionServiceLog
+---@field Category FName
+---@field Data FString
+---@field InstanceId FGuid
+---@field TimeSeconds double
+---@field Verbosity uint8

@@ -1,0 +1,94 @@
+---@class AUAEGameState:AGameState
+---@field InitGameModeGeneralConfig:fun()
+---@field GetGeneralCampRelation:fun(CampA_ID:int32,CampB_ID:int32):ECampRelation
+---@field GetGeneralCampNameByCampID:fun(CampID:int32):FString
+---@field CheckMaxRealHuamNum:fun()
+---@field SetTeamCanSafeQuit:fun(TeamID:int32)
+---@field SetCanSafeQuit:fun(bCanQuit:bool)
+---@field AddSafeQuitedPlayerKey:fun(InPlayerKey:uint32)
+---@field SetCheckEscapeType:fun(InType:int32)
+---@field SetCheckEscapeType_TNM:fun(InType:int32)
+---@field SafeQuitedTeamID_BP:fun(InTeamID:int32)
+---@field ShouldInitPrachuteItem:fun():bool
+---@field BigWorldSubWorldChange:fun()
+---@field IsBigWorld:fun():bool
+---@field GetResumePlayerNum:fun(InPlayerState:AUAEPlayerState,SpecialNum:int32):int32,int32
+---@field OnRep_DynaConfigRepData:fun()
+---@field AddReplicatedDynaConfig:fun(Info:FDynaConfigInfo)
+---@field ChangeGameStateParams:fun(GameStateParams:ULuaMapHelper,Specifier:FString)
+---@field InitGameStateParams:fun(GameStateParams:ULuaMapHelper)
+---@field SetReplicateWorldTimeSeconds:fun(TimeSeconds:float)
+---@field OnRep_ReplicatedWorldTimeSeconds:fun(OldValue:float)
+---@field SetVoiceVisualizationFlag:fun(InVoiceVisualizationFlag:int32)
+---@field GetVoiceVisualizationFlag:fun():int32
+---@field GetWidgetToTextureRenderTarget2DManager:fun():UWidgetToTextureRenderTarget2DManager
+---@field UpdateBornLandVehicles:fun()
+---@field IsCollectedEventEnabled:fun(EventId:uint8):bool
+---@field OnRep_PeakCompetitionMatchType:fun()
+---@field OnRep_bEnableSoundSpatialization:fun()
+---@field OnRep_UseUserDefinedMap:fun()
+---@field OnRep_IsUGCGameMode:fun()
+---@field SetLobbyTime:fun(LobbyTime:int64,DSReceiveTime:int64)
+---@field GetCurrentLobbyTime:fun():FDateTime
+---@field OnRep_UseMoveInputStateUseSixteenDir:fun()
+---@field GetDeathMatchPlayerEscapeBattleResultData:fun(PlayerKey:int64,BattleResultData:FDeathMatchBattleResultData):FDeathMatchBattleResultData
+---@field GetDeathMatchBattleResultData:fun(DeathMatchBattleResultData:FDeathMatchBattleResultData):FDeathMatchBattleResultData
+---@field OnDSLowFrame:fun(bLowFrame:bool)
+---@field OnRep_bDSLowFrame:fun()
+---@field OnRep_GameID:fun()
+---@field OnRep_AllPlayerFixInfo:fun(OldInfo:FAllPlayerFixInfo):FAllPlayerFixInfo
+---@field UAEGameStateReplicatedWorldTimeSecondsSynced ULuaMulticastDelegateUAEGameStateReplicatedWorldTimeSecondsSynced
+---@field EnterMatchRoom ULuaMulticastDelegateEnterMatchRoom
+---@field DSGameType int32
+---@field MonsterCount int32
+---@field ItemCount int32
+---@field VehicleCount int32
+---@field InactiveZombieCount int32
+---@field DeactiveZombieCount int32
+---@field bEnableAllPlayerFixInfo bool
+---@field AllPlayerFixInfo FAllPlayerFixInfo
+---@field GameId uint64
+---@field GameIDString FString
+---@field bDSLowFrame bool
+---@field IsGenerateItem bool
+---@field IsGeneRateZombie bool
+---@field IsGeneRateStaticConfigZombie bool
+---@field IsCanRegion bool
+---@field ModeUIManagerArray ULuaArrayHelper
+---@field IsSetItemMaxCount bool
+---@field ReplayStartRecordTime float
+---@field bShouldUseCompletePB bool
+---@field bUseMoveInputStateUseSixteenDir bool
+---@field GameRatingId int32
+---@field ChooseRatingType int32
+---@field IsMatchRoom bool
+---@field LobbySyncTime int64
+---@field DSReceiveSyncLocalTime int64
+---@field RoomMode int32
+---@field bIsUGCGameMode bool
+---@field bUseUserDefinedMap bool
+---@field IsCompetitionOnline bool
+---@field IsGMatchRoom bool
+---@field bKillThanksEnabled bool
+---@field bEnableSoundSpatialization bool
+---@field FilmMode int32
+---@field bShowKillingTips bool
+---@field PeakCompetitionMatchType int32
+---@field bCollectedEventDataReportingEnabled bool
+---@field DisabledCollectedEventDataEventIds ULuaArrayHelper
+---@field bRoomEnablePause bool
+---@field MaxCapacity int32
+---@field LoadedWidgetToTextureRenderTarget2DManagerClass UClass
+---@field WidgetToTextureRenderTarget2DManager UWidgetToTextureRenderTarget2DManager
+---@field VoiceVisualizationFlag int32
+---@field DynaConfigRepData FDynaConfigRep
+---@field CheckEscapeType_TNM int32
+---@field CheckEscapeType int32
+---@field CanSafeQuit bool
+---@field SafeQuitedPlayerKey ULuaArrayHelper
+---@field SafeQuitedTeamID ULuaArrayHelper
+---@field MinHumanCfg int32
+---@field bCanShowPromotionTips bool
+---@field bGameModeEnableWeaponNewID bool
+---@field GameModeGeneralConfig FSoftObjectPath
+---@field GameModeGeneralDataAsset UGameModeGeneralDataAsset

@@ -1,0 +1,5 @@
+---@class EItemCurveAnimState
+---@field DelayStart int32
+---@field Anim int32
+---@field DelayDestroy int32
+---@field End int32

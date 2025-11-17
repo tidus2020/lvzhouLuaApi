@@ -1,0 +1,9 @@
+---@class FSwitchAvatarData
+---@field SuitID int32
+---@field CoatID int32
+---@field PantsID int32
+---@field CapID int32
+---@field ShoeID int32
+---@field MaskID int32
+---@field GlassID int32
+---@field AvatarIDList ULuaArrayHelper

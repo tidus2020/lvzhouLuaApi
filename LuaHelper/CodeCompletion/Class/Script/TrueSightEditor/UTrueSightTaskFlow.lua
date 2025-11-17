@@ -1,0 +1,4 @@
+---@class UTrueSightTaskFlow:UObject
+---@field OnTaskFinished:fun(Task:UTrueSightTaskBase,Ret:bool)
+---@field Name FString
+---@field Tasks ULuaArrayHelper

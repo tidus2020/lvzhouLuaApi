@@ -1,0 +1,9 @@
+---@class FSPCRJointDynamicsBody
+---@field TargetBone FBoneReference
+---@field Transform FTransform
+---@field Height float
+---@field Radius float
+---@field Friction float
+---@field Location FVector
+---@field Rotation FQuat
+---@field SurfaceColliderType SurfaceColliderType

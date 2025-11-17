@@ -1,0 +1,1 @@
+---@class FSTBuffAction_PlaySCAppearance_Data

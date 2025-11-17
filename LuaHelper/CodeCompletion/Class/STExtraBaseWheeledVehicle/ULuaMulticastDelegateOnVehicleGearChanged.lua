@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleGearChanged
+---@field Add:fun(Callback:fun(bIsUp:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsUp:bool),DelegateWrapper:UObject)

@@ -1,0 +1,25 @@
+---@class UBTTask_PxgFlyMove:UBTTaskNode
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field AcceptableRadius float
+---@field FlyHeightOffset float
+---@field bReachTestIncludesAgentRadius uint8
+---@field bReachTestIncludesAgentHalfHeight uint8
+---@field bReachTestIncludesGoalRadius uint8
+---@field bIgnoreStartPenetrating uint8
+---@field FilterClass UClass
+---@field AnimalFlyPose EAnimalState
+---@field bAnimalFlyRestorePoseWhenFinished bool
+---@field bUsePathfinding uint8
+---@field bAllowPartialPath uint8
+---@field bTrackMovingGoal uint8
+---@field bObserveBlackboardValue uint8
+---@field bPredictMovement uint8
+---@field TrackGoalTetherDistance float
+---@field TrackGoalTimeInterval float
+---@field TrackGoalMinOffsetZToFloor float
+---@field ObservedBlackboardValueTolerance float
+---@field MaxPredictMovementTime float
+---@field MinTargetSpeedForPredictMovement float
+---@field TraceChannel ECollisionChannel
+---@field bAsyncExecuteTask bool
+---@field bOnTaskFinishUpdateFacing bool

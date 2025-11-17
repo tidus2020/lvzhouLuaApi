@@ -1,0 +1,6 @@
+---@class UMoveableBaseSmoothComp:UActorComponent
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field SmoothNetUpdateTime float
+---@field SmoothNetUpdateRotationTime float
+---@field bFindFloorWhenSmoothInterpolate bool

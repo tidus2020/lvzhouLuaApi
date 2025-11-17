@@ -1,0 +1,4 @@
+---@class FAreaPersistEffectInfo
+---@field RequiredTags FGameplayTagContainer
+---@field PersistSkill UClass
+---@field BisApplyOnce bool

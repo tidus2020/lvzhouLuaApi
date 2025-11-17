@@ -1,0 +1,5 @@
+---@class EBoneTranslationRetargetingMode
+---@field Animation int32
+---@field Skeleton int32
+---@field AnimationScaled int32
+---@field AnimationRelative int32

@@ -1,0 +1,13 @@
+---@class FBicycleSprintSettings
+---@field SprintBufferRaise float
+---@field SprintBufferFallLow float
+---@field SprintBufferFallHigh float
+---@field SprintThrottleCurve UCurveFloat
+---@field MinCharBoostForSprintAdditive float
+---@field BoostSprintPushScale float
+---@field MinBoostSprintThrottleMax float
+---@field CharBoostBufferFallScale float
+---@field SprintBufferMinThrottleMapIn FVector2D
+---@field SprintBufferMinThrottleMapOut FVector2D
+---@field SprintMashDecayFactor float
+---@field SprintMashLerpAlpha float

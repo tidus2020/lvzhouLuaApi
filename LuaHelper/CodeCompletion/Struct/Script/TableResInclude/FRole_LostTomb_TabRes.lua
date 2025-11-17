@@ -1,0 +1,6 @@
+---@class FRole_LostTomb_TabRes
+---@field ItemID int32
+---@field RoleName FString
+---@field ArmorTypes_a ULuaArrayHelper
+---@field WeaponTypes_a ULuaArrayHelper
+---@field FightCapacity int32

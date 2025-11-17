@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRepGameClass
+---@field Add:fun(Callback:fun(GameModeClass:UClass),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(GameModeClass:UClass),DelegateWrapper:UObject)

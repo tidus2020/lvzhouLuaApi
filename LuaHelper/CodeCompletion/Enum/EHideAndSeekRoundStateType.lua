@@ -1,0 +1,6 @@
+---@class EHideAndSeekRoundStateType
+---@field LoadingState int32
+---@field SelectCampState int32
+---@field HidingState int32
+---@field HuntingState int32
+---@field RoundSwitchState int32

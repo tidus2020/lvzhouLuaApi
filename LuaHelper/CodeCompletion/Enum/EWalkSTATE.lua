@@ -1,0 +1,4 @@
+---@class EWalkSTATE
+---@field None int32
+---@field Normal int32
+---@field BreakOut int32

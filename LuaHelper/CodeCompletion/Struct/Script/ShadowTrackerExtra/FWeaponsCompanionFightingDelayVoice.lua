@@ -1,0 +1,7 @@
+---@class FWeaponsCompanionFightingDelayVoice
+---@field RuleID int32
+---@field TeamVoice bool
+---@field VoicePack int32
+---@field VoiceScore int32
+---@field RuleScore int32
+---@field MaxEndTime float

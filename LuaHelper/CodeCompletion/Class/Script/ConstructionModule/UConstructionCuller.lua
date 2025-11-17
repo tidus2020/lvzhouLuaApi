@@ -1,0 +1,2 @@
+---@class UConstructionCuller:UObject
+---@field AddSimpleBothSideActors:fun(Actor:AActor)

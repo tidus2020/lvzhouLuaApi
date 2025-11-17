@@ -1,0 +1,3 @@
+---@class FInfectedTarget
+---@field Target AActor
+---@field InfectTime double

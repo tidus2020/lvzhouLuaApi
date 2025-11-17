@@ -1,0 +1,12 @@
+---@class AHomeAreaActor:AActor
+---@field GetConstructCaseRotation:fun():FRotator
+---@field GetConstructCaseLocation:fun():FVector
+---@field GetBornLocation:fun():FVector
+---@field UpdateAreaMesh:fun()
+---@field ParseQuadRectFromString:fun(Str:FString,OutMin:FVector2D,OutMax:FVector2D):bool,FVector2D,FVector2D
+---@field SetHomelandLevel:fun(InHomelandLevel:int32,InHomelandType:EHomeInstanceType)
+---@field HomelandLevel int32
+---@field HomelandType EHomeInstanceType
+---@field BornLocation FVector
+---@field ConstructCaseLocation FVector
+---@field ConstructCaseRotation FRotator

@@ -1,0 +1,2 @@
+---@class UBTService_FightDecisionSystem:UBTService
+---@field EnemyTraceRadius float

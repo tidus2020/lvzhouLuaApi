@@ -1,0 +1,3 @@
+---@class EArchiveDataType
+---@field UseBlueprintData int32
+---@field UseArchiveData int32

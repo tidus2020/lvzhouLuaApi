@@ -1,0 +1,7 @@
+---@class UBTTask_ProjectPointToNavmesh:UBTTaskNode
+---@field InPointBlackboardKey FBlackboardKeySelector
+---@field OutPointBlackboardKey FBlackboardKeySelector
+---@field InRandomToNavmesh bool
+---@field InRandomRadius float
+---@field InTraceFloorChannel ECollisionChannel
+---@field InRandomTimes int32

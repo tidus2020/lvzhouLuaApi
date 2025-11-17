@@ -1,0 +1,10 @@
+---@class FTagCameraOff
+---@field Market FString
+---@field Market2 FString
+---@field Research FString
+---@field Wardrobe FString
+---@field AvatarPreview FString
+---@field TreasurePreviewUI FString
+---@field FiveElementsShop FString
+---@field FULL FString
+---@field ExpendSystem ULuaMapHelper

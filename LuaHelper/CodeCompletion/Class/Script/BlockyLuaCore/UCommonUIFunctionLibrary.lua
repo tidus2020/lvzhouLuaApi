@@ -1,0 +1,22 @@
+---@class UCommonUIFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetIsVirtualKeyboardVisible fun():bool
+---@field SetIsVirtualKeyboardVisible fun(visible:bool)
+---@field IsFuncDisabled fun(FuncName:FString):bool
+---@field GetArrayInitStringEnd fun():FString
+---@field GetArrayInitStringStart fun():FString
+---@field GetTextLen fun(text:FText):int32
+---@field CollectAllObjects fun()
+---@field LimitTextEmojiInput fun(InputText:FText):FText
+---@field LimitTextLength fun(InputText:FText,MaxCharCount:int32,OutText:FText):bool,FText
+---@field GenerateNextNameWithSuffix fun(ExistingNames:ULuaArrayHelper,InputName:FString,InDuplicate:bool):FString
+---@field IsDeveloperMode fun():bool
+---@field IsNameStringValid fun(NameString:FString):bool
+---@field GetLocaleText fun(KeyString:FText):FText
+---@field GetTranslateString_BP fun(KeyString:FString):FString
+---@field GetTranslateString fun(KeyString:FString):FString
+---@field GetLocaleString fun(KeyString:FString):FString
+---@field CheckNameHasInvalidChar fun(InName:FString):bool
+---@field CheckNameValid fun(InName:FString,ErrorMsg:FText):bool,FText
+---@field VarDefinerTypeCanBeArray fun(definer:UVarDefiner):bool
+---@field GetPresetDescs fun(definer:UVarDefiner):ULuaArrayHelper
+---@field GetAllDefiners fun():ULuaArrayHelper

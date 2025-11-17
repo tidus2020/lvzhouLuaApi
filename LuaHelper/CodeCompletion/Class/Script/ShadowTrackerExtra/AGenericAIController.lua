@@ -1,0 +1,4 @@
+---@class AGenericAIController:ABasicAIController
+---@field SwitchCrowdFollowing:fun(bEnable:bool)
+---@field CrowdFollowingComp UCustomCrowdFollowingComponent
+---@field DefaultPathFollowingComponent UPathFollowingComponent

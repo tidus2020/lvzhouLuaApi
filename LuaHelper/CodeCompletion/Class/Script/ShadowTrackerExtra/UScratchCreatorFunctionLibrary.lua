@@ -1,0 +1,6 @@
+---@class UScratchCreatorFunctionLibrary:UBlueprintFunctionLibrary
+---@field CollectStartEndPoint fun(TrackConfig:FScratchDecalTrackConfig,OutStartPoint:FVector2D,OutEndPoint:FVector2D):bool,FVector2D,FVector2D
+---@field GetScratchCreatorRotation fun(HitNormal:FVector,Direction:FVector):FRotator
+---@field GetAllSurfaceInfoFromLocs fun(Owner:AActor,HitterLoc:FVector,TargetActor:AActor,InLocs:ULuaArrayHelper,LerpStep:float,OutSurfaceLocs:ULuaArrayHelper,OutSurfaceNormals:ULuaArrayHelper):bool,ULuaArrayHelper,ULuaArrayHelper
+---@field GetBezierLerpLocs fun(LerpCount:int32,StartLoc:FVector,ControlLoc:FVector,EndLoc:FVector):ULuaArrayHelper
+---@field GetScratchStartEndIndex fun(TotalCount:int32,MaxCount:int32,OutStartIndex:int32,OutEndIndex:int32):bool,int32,int32

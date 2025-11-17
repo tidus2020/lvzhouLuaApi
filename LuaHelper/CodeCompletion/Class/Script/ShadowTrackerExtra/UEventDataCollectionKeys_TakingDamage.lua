@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys_TakingDamage:UEventDataCollectionKeys
+---@field GetResult fun(ReturnValue:FString)
+---@field GetLeftHealth fun(ReturnValue:FString)
+---@field GetReason fun(ReturnValue:FString)
+---@field GetPlayerName fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

@@ -1,0 +1,1 @@
+---@class FUTSkillAppearance_AddParticle_Data

@@ -1,0 +1,2 @@
+---@class EAddiontionDisplayDataType
+---@field WeaponData int32

@@ -1,0 +1,9 @@
+---@class UDynamicAttachWidget:UUAEUserWidget
+---@field OnAfterPaint:fun()
+---@field HandleInputActionWithActionName:fun(InputEvent:EInputEvent,FuncName:FName,bTriggeredEvenNotRendered:bool,bTriggeredWhenPCVisible:bool,bPlaySoundFx:bool,ActionName:FName)
+---@field SetCurActionName:fun(InName:FName)
+---@field GetCurActionName:fun():FName
+---@field AfterAttachToOutter ULuaMulticastDelegateAfterAttachToOutter
+---@field InputPriority int32
+---@field MyOutter UUAEUserWidget
+---@field InputActionBindingMap ULuaMapHelper

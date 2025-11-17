@@ -1,0 +1,4 @@
+---@class FRootMotionFinishVelocitySettings
+---@field Mode ERootMotionFinishVelocityMode
+---@field SetVelocity FVector
+---@field ClampVelocity float

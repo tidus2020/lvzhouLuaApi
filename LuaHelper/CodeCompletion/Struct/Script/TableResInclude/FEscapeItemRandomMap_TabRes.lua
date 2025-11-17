@@ -1,0 +1,4 @@
+---@class FEscapeItemRandomMap_TabRes
+---@field ItemID int32
+---@field RandomItemIDs_a ULuaArrayHelper
+---@field Weight_a ULuaArrayHelper

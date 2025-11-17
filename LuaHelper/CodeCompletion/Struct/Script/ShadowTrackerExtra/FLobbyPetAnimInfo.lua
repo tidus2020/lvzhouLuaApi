@@ -1,0 +1,3 @@
+---@class FLobbyPetAnimInfo
+---@field AnimAsset UAnimationAsset
+---@field Probability float

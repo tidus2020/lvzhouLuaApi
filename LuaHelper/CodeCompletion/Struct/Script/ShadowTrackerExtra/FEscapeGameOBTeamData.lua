@@ -1,0 +1,5 @@
+---@class FEscapeGameOBTeamData
+---@field TeamID int32
+---@field TotalKillNum int32
+---@field TotalValue int64
+---@field OBPlayerDataList ULuaArrayHelper

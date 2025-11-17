@@ -1,0 +1,109 @@
+---@class ASTExtraShootWeaponBulletBase:AActor
+---@field OnShowBulletEffect:fun()
+---@field PostFillBulletHitUploadData:fun(Data:FBulletHitInfoUploadData):FBulletHitInfoUploadData
+---@field OnDestoryBullet:fun()
+---@field GetMaxNoGravityRange:fun(ShootWeapon:ASTExtraShootWeapon,ShootID:int32):float
+---@field ReceiveLaunchBullet:fun()
+---@field GetShootID:fun():int32
+---@field GetInstigatorControllerSafe:fun():AController
+---@field GetOwnerRole:fun():ENetRole
+---@field GetCurBulletFlySpeed:fun():float
+---@field GetMaxBulletFlySpeed:fun():float
+---@field GetFinalGravityScale:fun(InShootWeapon:ASTExtraShootWeapon,InShootID:int32):float
+---@field GetLaunchGravityScale:fun(ShootWeapon:ASTExtraShootWeapon,ShootID:int32):float
+---@field PostLaunchBP:fun(speed:float,InTrans:FTransform,InOwningWeapon:AActor,InInstigator:AActor)
+---@field LaunchBP:fun(speed:float,InTrans:FTransform,InOwningWeapon:AActor,InInstigator:AActor,OutTrans:FTransform):FTransform
+---@field OnPostFillBulletHitUploadData__DelegateSignature:fun(Data:FBulletHitInfoUploadData)
+---@field OnRecycleBulletDelegate__DelegateSignature:fun(Bullet:ASTExtraShootWeaponBulletBase)
+---@field LaunchBulletDelegate__DelegateSignature:fun()
+---@field OnImpactDelegate__DelegateSignature:fun(HitInfo:FHitResult)
+---@field ResetBulletDelegate__DelegateSignature:fun()
+---@field PMComp UBulletMovementComponent
+---@field bLaunchWithGravity bool
+---@field MaxNoGravityRange int32
+---@field LaunchGravityScale float
+---@field PunctureTimes int32
+---@field ImpactActorTemplate UClass
+---@field NormalTailFX UParticleSystem
+---@field bShowNormalTailFXImpactInfo bool
+---@field bDrawImpactNormal bool
+---@field BeamTailFX UParticleSystem
+---@field RootScale FVector
+---@field bHasFlyPastEarSound bool
+---@field ShootDir FVector
+---@field bIgnoreCahracterRootCompImpact bool
+---@field ShowBulletEffectMinDistance float
+---@field OutRangeDefaultImpactLength float
+---@field bApplyCurVehicleSpeed bool
+---@field bAutoDestroySimulateBullet bool
+---@field DamageCameraShakeConfig UClass
+---@field bAddHitCountOnce bool
+---@field bAddHitCountIgnoreInstigator bool
+---@field DelayDestroyBulletTime float
+---@field bDestroyOnImpactNoCache float
+---@field SameTargetMaxImpactNum int32
+---@field DelayDestroyBulletTimeForBulletTrailEffect float
+---@field FunctionModuleTemplateList ULuaArrayHelper
+---@field FunctionModuleList ULuaArrayHelper
+---@field bHasInitFunctionModule bool
+---@field BulletHitEffectList ULuaArrayHelper
+---@field OnRecycleBullet ULuaMulticastDelegateOnRecycleBullet
+---@field ShootMomentMuzzlePos FVector
+---@field MaxShootDistance float
+---@field BulletIsActive bool
+---@field BulletFlyTime float
+---@field AmmoID int32
+---@field bHasAddHitCount bool
+---@field NormalTailFXComp UParticleSystemComponent
+---@field BulletLineEffectComp UParticleSystemComponent
+---@field BulletTrailEffectComp UParticleSystemComponent
+---@field CurCustomBulletBreakthroughDataMap ULuaMapHelper
+---@field ImpactDataCacheMap ULuaMapHelper
+---@field OnResetBullet ULuaMulticastDelegateOnResetBullet
+---@field OnBulletImpact ULuaMulticastDelegateOnBulletImpact
+---@field OnLaunchBullet ULuaMulticastDelegateOnLaunchBullet
+---@field BeamTailFXComp UParticleSystemComponent
+---@field OwningShootWeapon ASTExtraShootWeapon
+---@field InstigatorCharacter ASTExtraCharacter
+---@field CurPunctureTimes int32
+---@field BeamTailFXCompOriginDisLoc FVector
+---@field CurImpactDamage float
+---@field LaunchSpeed float
+---@field ClientShootHitTime int32
+---@field BulletDownDistance float
+---@field BulletBornPos FVector
+---@field CacheWeaponFireShotMultiCostBulletsNum int32
+---@field ClientShootStartTimeReal int32
+---@field OriginLoc FVector
+---@field NeedUploadData bool
+---@field ShootingRecoil FVector_NetQuantize
+---@field ShootPlayerController APlayerController
+---@field ShooterController AController
+---@field bCacheFireShotNotCostBullet bool
+---@field MuzzleFloorHeight float
+---@field bShootPlayerIsAI bool
+---@field ClientShootStartTime int32
+---@field CameraLocation FVector
+---@field CameraRotate FRotator
+---@field PawnRotate FRotator
+---@field BackTrace FVector2D
+---@field DeviationRandomSeed int32
+---@field ShootDeviation float
+---@field ShootTracePoint FVector
+---@field CameraShootTracePoint FVector
+---@field bIsFireShotHandFold bool
+---@field bIsFireShotPitch bool
+---@field bEnableWheelCollisionBlock bool
+---@field DamageRate float
+---@field bIsFirstImpact bool
+---@field bHasBreakthroughWater bool
+---@field mfv_LastPosition FVector
+---@field mf_BulletMoved float
+---@field bHasTriggerShowBulletEffect bool
+---@field DelayDestroyBulletHandle FTimerHandle
+---@field bHasDelayDestroyBullet bool
+---@field LastLoc FVector
+---@field IngoreSameGroupBulletCollision bool
+---@field OnPostFillBulletHitUploadDataDelegate ULuaMulticastDelegateOnPostFillBulletHitUploadDataDelegate
+---@field bNeedUploadHitData bool
+---@field GameplayTagList ULuaArrayHelper

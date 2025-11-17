@@ -1,0 +1,3 @@
+---@class FCapsuleLimit
+---@field Radius float
+---@field Length float

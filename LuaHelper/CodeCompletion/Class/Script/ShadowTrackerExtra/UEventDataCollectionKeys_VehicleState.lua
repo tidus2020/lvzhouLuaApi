@@ -1,0 +1,8 @@
+---@class UEventDataCollectionKeys_VehicleState:UEventDataCollectionKeys
+---@field GetVehicleObjectName fun(ReturnValue:FString)
+---@field GetWheelStates fun(ReturnValue:FString)
+---@field GetHp fun(ReturnValue:FString)
+---@field GetForwardSpeed fun(ReturnValue:FString)
+---@field GetFuel fun(ReturnValue:FString)
+---@field LowerboundTickReportIntervalSeconds float
+---@field UpperboundTickReportIntervalSeconds float

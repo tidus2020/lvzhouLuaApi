@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnGenerateSelectWidgetEvent
+---@field Add:fun(Callback:fun(Item:FString,ReturnValue:UWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Item:FString,ReturnValue:UWidget),DelegateWrapper:UObject)

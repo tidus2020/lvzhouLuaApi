@@ -1,0 +1,18 @@
+---@class FWeatherFogCfg
+---@field WeatherTypeList ULuaArrayHelper
+---@field Fog AExponentialHeightFog
+---@field DstWeatherFog FDynamicFogCustomParam
+---@field SrcWeatherFog FDynamicFogCustomParam
+---@field BlendTime float
+---@field SpeedCurve UCurveFloat
+---@field BlendFogDensity bool
+---@field BlendCustomFogLow_DensityCoefficient bool
+---@field BlendCustomFogHigh_DensityCoefficient bool
+---@field BlendCustomFogLow_Color bool
+---@field BlendCustomFogHigh_Color bool
+---@field BlendFogInscatteringColor bool
+---@field BlendFogHeightFalloff bool
+---@field BlendFogMaxOpacity bool
+---@field BlendStartDistance bool
+---@field BlendFogCutoffDistance bool
+---@field WeatherControllerList ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class USTExtraMotorcycleAnimInstance:USTVehicleAnimInstance
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field MotorcycleComp UVehicleMotorbikeComponent
+---@field SteerRoll float
+---@field KickstandRot FRotator
+---@field SteeringRotFinal FRotator
+---@field RotSteeringScalFactor float

@@ -1,0 +1,5 @@
+---@class EWeaponAttachState
+---@field WAS_NoAttach int32
+---@field WAS_Silencer int32
+---@field WAS_FiringSuppressor int32
+---@field WAS_Compensator int32

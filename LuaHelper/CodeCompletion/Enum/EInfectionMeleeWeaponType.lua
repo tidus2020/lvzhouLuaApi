@@ -1,0 +1,5 @@
+---@class EInfectionMeleeWeaponType
+---@field Blunt int32
+---@field Fist int32
+---@field Blade int32
+---@field Claw int32

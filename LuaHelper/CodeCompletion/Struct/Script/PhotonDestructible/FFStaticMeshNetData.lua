@@ -1,0 +1,3 @@
+---@class FFStaticMeshNetData
+---@field FragmentsHP ULuaArrayHelper
+---@field LastImpactTime float

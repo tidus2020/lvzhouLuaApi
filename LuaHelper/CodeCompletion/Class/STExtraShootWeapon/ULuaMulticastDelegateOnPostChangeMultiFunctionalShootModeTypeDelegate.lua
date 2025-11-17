@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPostChangeMultiFunctionalShootModeTypeDelegate
+---@field Add:fun(Callback:fun(ShootModeType:EMultiFunctionalShootModeType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ShootModeType:EMultiFunctionalShootModeType),DelegateWrapper:UObject)

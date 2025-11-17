@@ -1,0 +1,3 @@
+---@class ACamMaster:AActor
+---@field Camera UCameraComponent
+---@field SpringArm USpringArmComponent

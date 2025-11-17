@@ -1,0 +1,44 @@
+---@class UProjectileMovementComponent:UMovementComponent
+---@field LimitVelocity:fun(NewVelocity:FVector):FVector
+---@field IsInterpolationComplete:fun():bool
+---@field ResetInterpolation:fun()
+---@field MoveInterpolationTarget:fun(NewLocation:FVector,NewRotation:FRotator)
+---@field SetInterpolatedComponent:fun(Component:USceneComponent)
+---@field StopSimulating:fun(HitResult:FHitResult)
+---@field SetVelocityInLocalSpace:fun(NewVelocity:FVector)
+---@field IsVelocityUnderSimulationThreshold:fun():bool
+---@field OnProjectileStopDelegate__DelegateSignature:fun(ImpactResult:FHitResult)
+---@field OnProjectileBounceDelegate__DelegateSignature:fun(ImpactResult:FHitResult,ImpactVelocity:FVector)
+---@field InitialSpeed float
+---@field MaxSpeed float
+---@field bRotationFollowsVelocity uint8
+---@field bRotationRemainsVertical uint8
+---@field bShouldBounce uint8
+---@field bInitialVelocityInLocalSpace uint8
+---@field bForceSubStepping uint8
+---@field bSimulationEnabled uint8
+---@field bSweepCollision uint8
+---@field bIsHomingProjectile uint8
+---@field bBounceAngleAffectsFriction uint8
+---@field bIsSliding uint8
+---@field bInterpMovement uint8
+---@field bInterpRotation uint8
+---@field PreviousHitTime float
+---@field PreviousHitNormal FVector
+---@field ProjectileGravityScale float
+---@field Buoyancy float
+---@field Bounciness float
+---@field Friction float
+---@field BounceVelocityStopSimulatingThreshold float
+---@field MinFrictionFraction float
+---@field OnProjectileBounce ULuaMulticastDelegateOnProjectileBounce
+---@field OnProjectileStop ULuaMulticastDelegateOnProjectileStop
+---@field HomingAccelerationMagnitude float
+---@field HomingTargetComponent USceneComponent
+---@field MaxSimulationTimeStep float
+---@field MaxSimulationIterations int32
+---@field BounceAdditionalIterations int32
+---@field InterpLocationTime float
+---@field InterpRotationTime float
+---@field InterpLocationMaxLagDistance float
+---@field InterpLocationSnapToTargetDistance float

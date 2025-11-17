@@ -1,0 +1,13 @@
+---@class UOBModeAirDropWidget:UUAEUserWidget
+---@field BP_CallButtonLook:fun()
+---@field OnItemClicked:fun()
+---@field SetAirDrop:fun(DropBox:AAirDropBoxActor)
+---@field OBCanvasPanelSlot UCanvasPanelSlot
+---@field OBPanel UCanvasPanel
+---@field CachedAirDrop AAirDropBoxActor
+---@field Limit FVector4
+---@field heightPlus int32
+---@field rightPlus int32
+---@field UIOffset FVector2D
+---@field LocOffset FVector
+---@field STExtraPlayerController ASTExtraPlayerController

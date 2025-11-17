@@ -1,0 +1,4 @@
+---@class EOverlapFilterOption
+---@field OverlapFilter_All int32
+---@field OverlapFilter_DynamicOnly int32
+---@field OverlapFilter_StaticOnly int32

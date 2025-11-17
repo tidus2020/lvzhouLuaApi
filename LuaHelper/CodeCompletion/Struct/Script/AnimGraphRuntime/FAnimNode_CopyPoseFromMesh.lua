@@ -1,0 +1,3 @@
+---@class FAnimNode_CopyPoseFromMesh
+---@field SourceMeshComponent USkeletalMeshComponent
+---@field bUseAttachedParent bool

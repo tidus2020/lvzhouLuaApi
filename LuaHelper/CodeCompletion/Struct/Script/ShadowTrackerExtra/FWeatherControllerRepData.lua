@@ -1,0 +1,12 @@
+---@class FWeatherControllerRepData
+---@field WeatherType EWeatherStatusType
+---@field bStarted bool
+---@field ElapsedTime float
+---@field BlendInTime float
+---@field BlendOutTime float
+---@field SaturateTime float
+---@field TimeMultiplier float
+---@field BlendInStarted bool
+---@field BlendSaturated bool
+---@field BlendOutStarted bool
+---@field BlendOutEnded bool

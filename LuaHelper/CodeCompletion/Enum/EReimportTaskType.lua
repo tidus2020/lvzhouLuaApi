@@ -1,0 +1,6 @@
+---@class EReimportTaskType
+---@field Task_None int32
+---@field Task_Mesh_LOD int32
+---@field Task_Mesh_UCX int32
+---@field Task_Texture int32
+---@field Task_Mesh_New int32

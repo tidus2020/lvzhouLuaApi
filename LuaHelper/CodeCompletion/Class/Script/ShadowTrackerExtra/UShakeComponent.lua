@@ -1,0 +1,9 @@
+---@class UShakeComponent:UActorComponent
+---@field GetVNInstigator_Implementation:fun():AController
+---@field EndShaking:fun()
+---@field ShakeClass UClass
+---@field shakeScale float
+---@field shakeDuration float
+---@field maxAtten float
+---@field minShakeScale float
+---@field pControler APlayerController

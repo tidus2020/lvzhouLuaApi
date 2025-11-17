@@ -1,0 +1,3 @@
+---@class UWeaponLogic_FN57_Moba_Interface:UInterface
+---@field GetTargetLockUIRangeScale:fun(LockOwner:ASTExtraCharacter):float
+---@field CheckCanBeLock:fun(LockOwner:ASTExtraCharacter):bool

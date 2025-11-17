@@ -1,0 +1,3 @@
+---@class FCustomIntroAction
+---@field IntroActionName FString
+---@field Actions ULuaArrayHelper

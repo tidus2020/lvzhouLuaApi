@@ -1,0 +1,14 @@
+---@class UVectorFieldAnimated:UVectorField
+---@field Texture UTexture2D
+---@field ConstructionOp EVectorFieldConstructionOp
+---@field VolumeSizeX int32
+---@field VolumeSizeY int32
+---@field VolumeSizeZ int32
+---@field SubImagesX int32
+---@field SubImagesY int32
+---@field FrameCount int32
+---@field FramesPerSecond float
+---@field bLoop uint8
+---@field NoiseField UVectorFieldStatic
+---@field NoiseScale float
+---@field NoiseMax float

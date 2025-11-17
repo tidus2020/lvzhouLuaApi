@@ -1,0 +1,6 @@
+---@class UGameplayFeature:UDataAsset
+---@field Refresh:fun()
+---@field RootsList ULuaArrayHelper
+---@field RootsListDesc ULuaArrayHelper
+---@field FileList ULuaArrayHelper
+---@field FileListDesc ULuaArrayHelper

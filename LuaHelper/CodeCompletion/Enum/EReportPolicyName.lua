@@ -1,0 +1,10 @@
+---@class EReportPolicyName
+---@field ERPN_Invalid int32
+---@field ERPN_VsJumpMaxHeight int32
+---@field ERPN_VsJumpMaxHeight15 int32
+---@field ERPN_VsJumpMaxHeight3 int32
+---@field ERPN_VsBoneInfo int32
+---@field ERPN_VsHighMuzzleShootDown int32
+---@field ERPN_VSMoveCheatAntiStrategy3 int32
+---@field ERPN_VSZMaxHeight int32
+---@field End int32

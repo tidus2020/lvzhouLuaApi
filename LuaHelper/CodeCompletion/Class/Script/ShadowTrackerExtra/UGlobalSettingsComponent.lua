@@ -1,0 +1,8 @@
+---@class UGlobalSettingsComponent:UGameModeBaseComponent
+---@field SetSkipNearDeath:fun(NewValue:bool)
+---@field ShouldSkipNearDeath:fun():bool
+---@field SetFallingDamageModifier:fun(NewModifier:float)
+---@field GetFallingDamageModifier:fun():float
+---@field SetWorldOverrideGravity:fun(NewGravity:float)
+---@field ApplyWorldOverrideSettings:fun()
+---@field DataSource_GlobalSettings UGMDataSource_GlobalSettings

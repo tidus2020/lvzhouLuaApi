@@ -1,0 +1,6 @@
+---@class AFixedPortal:AActor
+---@field AddPlayer:fun(NewChar:AActor)
+---@field SceneRoot USceneComponent
+---@field TargetPosition FVector
+---@field Radius float
+---@field TeleportedActors ULuaArrayHelper

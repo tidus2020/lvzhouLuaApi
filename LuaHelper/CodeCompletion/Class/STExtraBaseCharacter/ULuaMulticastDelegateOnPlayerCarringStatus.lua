@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerCarringStatus
+---@field Add:fun(Callback:fun(bEnter:bool,bCarried:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bEnter:bool,bCarried:bool),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FDeathMatchWeaponConfigTableData
+---@field WeaponId int32
+---@field BulletID int32
+---@field BulletAmount int32

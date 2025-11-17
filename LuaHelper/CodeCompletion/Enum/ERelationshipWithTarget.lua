@@ -1,0 +1,5 @@
+---@class ERelationshipWithTarget
+---@field Default int32
+---@field Self int32
+---@field Teammate int32
+---@field Enemy int32

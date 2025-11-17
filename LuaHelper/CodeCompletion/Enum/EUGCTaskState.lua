@@ -1,0 +1,7 @@
+---@class EUGCTaskState
+---@field Lock int32 @ 任务状态枚举
+---@field Incomplete int32 @ 任务状态枚举
+---@field NotClaimed int32 @ 任务状态枚举
+---@field HasClaimed int32 @ 任务状态枚举
+---@field Expired int32 @ 任务状态枚举
+---@field NotBegin int32 @ 任务状态枚举

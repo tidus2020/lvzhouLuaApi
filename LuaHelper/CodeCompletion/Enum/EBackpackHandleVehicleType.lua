@@ -1,0 +1,4 @@
+---@class EBackpackHandleVehicleType
+---@field Car int32
+---@field Motor int32
+---@field Other int32

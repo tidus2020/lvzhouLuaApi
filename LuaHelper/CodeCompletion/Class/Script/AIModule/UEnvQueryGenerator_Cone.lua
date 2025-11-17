@@ -1,0 +1,7 @@
+---@class UEnvQueryGenerator_Cone:UEnvQueryGenerator_ProjectedPoints
+---@field AlignedPointsDistance FAIDataProviderFloatValue
+---@field ConeDegrees FAIDataProviderFloatValue
+---@field AngleStep FAIDataProviderFloatValue
+---@field Range FAIDataProviderFloatValue
+---@field CenterActor UClass
+---@field bIncludeContextLocation uint8

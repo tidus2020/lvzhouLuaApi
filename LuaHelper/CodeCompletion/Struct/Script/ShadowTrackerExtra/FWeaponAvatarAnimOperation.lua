@@ -1,0 +1,6 @@
+---@class FWeaponAvatarAnimOperation
+---@field bOnlyOperateByMatchedClothIDs bool
+---@field MatchedClothIDs ULuaArrayHelper
+---@field TargetAvatarSlot EWeaponAttachmentSocketType
+---@field bDisableBoneSolver bool
+---@field ReplacedMontage UAnimMontage

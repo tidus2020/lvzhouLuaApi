@@ -1,0 +1,2 @@
+---@class UK2Node_EditablePinBase:UK2Node
+---@field bIsEditable uint8

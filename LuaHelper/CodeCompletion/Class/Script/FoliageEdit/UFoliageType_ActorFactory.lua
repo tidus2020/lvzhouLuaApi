@@ -1,0 +1,1 @@
+---@class UFoliageType_ActorFactory:UFactory

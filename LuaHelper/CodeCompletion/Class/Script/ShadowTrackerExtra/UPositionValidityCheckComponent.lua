@@ -1,0 +1,4 @@
+---@class UPositionValidityCheckComponent:UActorComponent
+---@field MapData FString
+---@field WorldCenter2D FVector2D
+---@field WorldExt float

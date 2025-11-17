@@ -1,0 +1,3 @@
+---@class ENavigationSource
+---@field FocusedWidget int32
+---@field WidgetUnderCursor int32

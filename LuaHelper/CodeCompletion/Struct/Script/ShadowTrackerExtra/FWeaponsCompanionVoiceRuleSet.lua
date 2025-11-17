@@ -1,0 +1,2 @@
+---@class FWeaponsCompanionVoiceRuleSet
+---@field Rules ULuaSetHelper

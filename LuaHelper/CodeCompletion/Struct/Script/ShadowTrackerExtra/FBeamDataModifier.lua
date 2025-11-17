@@ -1,0 +1,3 @@
+---@class FBeamDataModifier
+---@field bEnable bool
+---@field ApplyPriority int32

@@ -1,0 +1,12 @@
+---@class UParticleModuleVectorFieldLocal:UParticleModuleVectorFieldBase
+---@field VectorField UVectorField
+---@field RelativeTranslation FVector
+---@field RelativeRotation FRotator
+---@field RelativeScale3D FVector
+---@field Intensity float
+---@field Tightness float
+---@field bIgnoreComponentTransform uint8
+---@field bTileX uint8
+---@field bTileY uint8
+---@field bTileZ uint8
+---@field bUseFixDT uint8

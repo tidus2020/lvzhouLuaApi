@@ -1,0 +1,5 @@
+---@class FStreamingTexturePrimitiveInfo
+---@field Texture UTexture2D
+---@field Bounds FBoxSphereBounds
+---@field TexelFactor float
+---@field PackedRelativeBox uint32

@@ -1,0 +1,2 @@
+---@class FMovieSceneWidgetMaterialSectionTemplate
+---@field BrushPropertyNamePath ULuaArrayHelper

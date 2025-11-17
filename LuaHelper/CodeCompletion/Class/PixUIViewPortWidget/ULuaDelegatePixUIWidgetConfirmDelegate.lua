@@ -1,0 +1,3 @@
+---@class ULuaDelegatePixUIWidgetConfirmDelegate
+---@field Add:fun(Callback:fun(ConfirmMessage:FString,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ConfirmMessage:FString,ReturnValue:bool),DelegateWrapper:UObject)

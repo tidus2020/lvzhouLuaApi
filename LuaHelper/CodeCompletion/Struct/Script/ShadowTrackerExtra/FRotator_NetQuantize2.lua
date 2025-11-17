@@ -1,0 +1,1 @@
+---@class FRotator_NetQuantize2

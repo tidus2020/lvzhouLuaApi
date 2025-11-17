@@ -1,0 +1,8 @@
+---@class UTypeWidget:UUserWidget
+---@field AddType:fun(SelectedItem:FString,SelectionType:ESelectInfo)
+---@field ClearType:fun()
+---@field TextBlock_Type UTextBlock
+---@field ComboBoxString_Add UComboBoxString
+---@field Button_Del UButton
+---@field Main UMainWidget
+---@field Owner UUserWidget

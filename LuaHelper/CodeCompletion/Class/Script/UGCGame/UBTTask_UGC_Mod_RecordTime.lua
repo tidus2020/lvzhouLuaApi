@@ -1,0 +1,2 @@
+---@class UBTTask_UGC_Mod_RecordTime:UBTTaskNode
+---@field TimeRecord FBlackboardKeySelector

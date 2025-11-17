@@ -1,0 +1,2 @@
+---@class UDEditorScalarParameterValue:UDEditorParameterValue
+---@field ParameterValue float

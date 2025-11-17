@@ -1,0 +1,9 @@
+---@class UBackpackExtendFeature:UObject
+---@field IsForbidEquipItemByRobo:fun(DefineID:FItemDefineID):bool
+---@field DisUseItemGeneric:fun(DefineID:FItemDefineID,Reason:EBattleItemDisuseReason,InItemStoreArea:EItemStoreArea):bool
+---@field UseItemGeneric:fun(DefineID:FItemDefineID,Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field PickupItemAutoSafetyBox:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field PickupItemIntelligenceIntoBackpack:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field PickupItemIntoBackpack:fun(DefineID:FItemDefineID,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field InitBackpackExtendFeature:fun(ItemContainer:TScriptInterface):bool
+---@field BackpackComp UBackpackComponent

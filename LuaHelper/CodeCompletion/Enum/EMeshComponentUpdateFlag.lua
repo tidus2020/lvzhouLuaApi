@@ -1,0 +1,6 @@
+---@class EMeshComponentUpdateFlag
+---@field AlwaysTickPoseAndRefreshBones int32
+---@field AlwaysTickPose int32
+---@field OnlyTickMontagesWhenNotRendered int32
+---@field OnlyTickPoseWhenRendered int32
+---@field StartNoTickPose int32

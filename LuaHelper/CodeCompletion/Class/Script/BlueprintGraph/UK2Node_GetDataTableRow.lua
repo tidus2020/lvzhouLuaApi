@@ -1,0 +1,1 @@
+---@class UK2Node_GetDataTableRow:UK2Node

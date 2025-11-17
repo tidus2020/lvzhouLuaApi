@@ -1,0 +1,30 @@
+---@class UNewPathFollowingComponent:UPathFollowingComponent
+---@field IsCurrentRequestUsingPathfinding:fun():bool
+---@field IsLocationReachedDestination:fun(CurrentLocation:FVector):bool
+---@field EnableMoveToGoalOnLastSegmentWithRecordedLocation:fun()
+---@field DisablePathGoalActorObservation:fun()
+---@field CustomUpdateMovementComponent:fun(bForce:bool)
+---@field maxCheckDis float
+---@field maxCheckDisTime float
+---@field isUseFixedPos bool
+---@field PlayerHalfHeight float
+---@field PlayerNewHalfHeight float
+---@field MaxTransferDis float
+---@field AgentRadiusMultiplier float
+---@field bReachCurrentTargetTestUse2D bool
+---@field bCheckReachedIgnoreHeight bool
+---@field bControlVehicle bool
+---@field bForceMaxSpeed bool
+---@field bReachDestinationWhenMoveTooFar bool
+---@field bReachDestinationTestUse2D bool
+---@field bDebugDraw bool
+---@field bDrawNavPath bool
+---@field DrawNavPathInterval float
+---@field bDrawCurTargetLine bool
+---@field bDrawDirectlyTowardTargetPath bool
+---@field bDrawFollowTargetPath bool
+---@field TargetPathTraceObjectTypes ULuaArrayHelper
+---@field TargetPathTraceChannel ECollisionChannel
+---@field TargetPathQueryMobilityType EOverrideQueryMobilityType
+---@field TraceObjectShapeScale float
+---@field TraceObjectSrcOffset FVector

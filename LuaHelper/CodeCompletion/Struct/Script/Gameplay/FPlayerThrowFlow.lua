@@ -1,0 +1,12 @@
+---@class FPlayerThrowFlow
+---@field InstanceID int32
+---@field OwnerUID uint64
+---@field TypeID int32
+---@field LifeStart float
+---@field BornTime float
+---@field ExplodeTime float
+---@field LifeEnd float
+---@field BornLocation FVector
+---@field ExplodeLocation FVector
+---@field EndLocation FVector
+---@field DamageList ULuaMapHelper

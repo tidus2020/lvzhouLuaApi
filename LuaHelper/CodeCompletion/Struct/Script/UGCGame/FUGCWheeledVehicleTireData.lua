@@ -1,0 +1,5 @@
+---@class FUGCWheeledVehicleTireData
+---@field FrictionScale float
+---@field TireFrictionScales ULuaArrayHelper
+---@field LongStiff float
+---@field LatStiff float

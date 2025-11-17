@@ -1,0 +1,2 @@
+---@class UBatchOperation_ChangeUserStyleClass:UBatchOperationCommandlet
+---@field Remap ULuaMapHelper

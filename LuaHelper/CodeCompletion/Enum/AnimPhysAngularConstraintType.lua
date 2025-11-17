@@ -1,0 +1,3 @@
+---@class AnimPhysAngularConstraintType
+---@field Angular int32
+---@field Cone int32

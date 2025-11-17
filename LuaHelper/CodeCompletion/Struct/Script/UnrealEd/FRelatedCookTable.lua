@@ -1,0 +1,3 @@
+---@class FRelatedCookTable
+---@field TableName FString
+---@field Path FString

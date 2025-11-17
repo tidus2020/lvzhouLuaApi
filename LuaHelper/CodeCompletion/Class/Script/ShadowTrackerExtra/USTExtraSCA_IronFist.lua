@@ -1,0 +1,22 @@
+---@class USTExtraSCA_IronFist:USightActionLerpNode
+---@field UpdateFirstViewDestinTransform:fun(SightScopeMgr:USTextraSightScopeMgr)
+---@field FillDestinUI:fun(NodeOwner:USTextraSightScopeMgr)
+---@field UpdateRearSightRotIndex:fun(NewIndex:int32,OldIndex:int32)
+---@field HandleScopeMeshLoaded:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field bCameraMoveUseWeaponStartSocket bool
+---@field LerpScopeTime float
+---@field LerpScopeSpeed float
+---@field ScopeCurve UCurveFloat
+---@field WidgetInstance UShootingUIWidget
+---@field RearSightRotationOffset ULuaArrayHelper
+---@field bIsFirstViewScope bool
+---@field CachePawnMesh USkeletalMeshComponent
+---@field bFirstViewScopeUseFixedRotator bool
+---@field bFirstViewScopeConsiderRelative bool
+---@field FirstViewScopeFixedRotator FRotator
+---@field HandWeaponBoneName FName
+---@field HandWeaponBoneFlag FName
+---@field HandWeaponBoneFlagNoAnim FName
+---@field FirstViewScopeMeshCache UMeshComponent
+---@field SourceSightMeshTransformInv FTransform
+---@field DestinSightMeshTransformInv FTransform

@@ -1,0 +1,3 @@
+---@class FGameplayTask_ReplaceCharJumpPhaseData
+---@field JumpPhase ECharacterJumpPhase
+---@field PhaseAnimSoftPtr UAnimationAsset

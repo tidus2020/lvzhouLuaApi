@@ -1,0 +1,3 @@
+---@class UWaypointParam_KillMobShow:UWaypointParamBase
+---@field SkillIndex int32
+---@field MonsterID int32

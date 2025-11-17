@@ -1,0 +1,3 @@
+---@class EEntitlementCacheLevelRequest
+---@field Memory int32
+---@field Disk int32

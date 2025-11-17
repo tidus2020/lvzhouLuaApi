@@ -1,0 +1,3 @@
+---@class FBuildingLayerInfo
+---@field BuildingMesh UStaticMesh
+---@field LayerCnt int32

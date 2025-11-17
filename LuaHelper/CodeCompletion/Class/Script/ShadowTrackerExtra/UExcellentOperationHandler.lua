@@ -1,0 +1,28 @@
+---@class UExcellentOperationHandler:UObject
+---@field IsHandlerEnable:fun():bool
+---@field CanStartEffect:fun(bShowFailTip:bool):bool
+---@field ReqStartKillOnceEffectClient:fun():bool
+---@field ReqStopExcellentOperationEffectClient:fun()
+---@field ReqStartExcellentOperationEffectClient:fun():bool
+---@field StopExcellentOperationEffectServer:fun()
+---@field StartExcellentOperationEffectServer:fun(bForceStart:bool)
+---@field StartExcellentOperationEffectCustomServer:fun(bForceStart:bool)
+---@field StartExcellentOperationEffectSpecificServer:fun(SpecificType:EExcellentOperationResultType,bForceStart:bool)
+---@field EditorEffectRelatedActorMap ULuaMapHelper
+---@field EditorEffectRelatedActorMapCustom ULuaMapHelper
+---@field EffectRelatedActorDataMap ULuaMapHelper
+---@field EffectRelatedActorDataMapCustom ULuaMapHelper
+---@field OverrideMoveQueryParams ULuaMapHelper
+---@field OverrideMoveQueryParamsCustom ULuaMapHelper
+---@field DefaultMoveQueryParams FExcellentOperationMoveQueryParams
+---@field CheckItemDownTraceZ float
+---@field CheckItemUpperTraceZ float
+---@field CheckItemOffsetZ float
+---@field ExcellentOperationEffectMap ULuaMapHelper
+---@field ExcellentOperationEffectMapCustom ULuaMapHelper
+---@field bClearRecordByNormalKill bool
+---@field ValidEffectTypeTimeout float
+---@field CurOperationEffect UPersistEffectBase
+---@field OwnerPC ASTExtraPlayerController
+---@field CurValidEffectType EExcellentOperationResultType
+---@field CustomValidEffectType int32

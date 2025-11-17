@@ -1,0 +1,13 @@
+---@class ULandscapeStats:UObject
+---@field LandscapeObject UObject
+---@field Description FString
+---@field Actors ULuaArrayHelper
+---@field PrimitiveNum int32
+---@field RenderPrimitiveNum int32
+---@field Triangles int32
+---@field Resources ULuaArrayHelper
+---@field ResourceSize float
+---@field Textures ULuaArrayHelper
+---@field TextureSize float
+---@field LightMapData float
+---@field LMSMResolution float

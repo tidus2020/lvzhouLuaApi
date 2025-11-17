@@ -1,0 +1,3 @@
+---@class FPESkillConsumeAttribute
+---@field GameAttribute FGameAttributeContainer @要消耗的属性名
+---@field ConsumeValue float @消耗的数值

@@ -1,0 +1,5 @@
+---@class UAiGmCategory:UUserWidget
+---@field ShowIsCurSelected:fun()
+---@field OnSelect:fun()
+---@field MyText UTextBlock
+---@field bIsSelected bool

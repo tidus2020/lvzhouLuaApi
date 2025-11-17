@@ -1,0 +1,3 @@
+---@class ESequencerSectionResizeMode
+---@field SSRM_LeadingEdge int32
+---@field SSRM_TrailingEdge int32

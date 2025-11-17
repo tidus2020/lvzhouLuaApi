@@ -1,0 +1,3 @@
+---@class FScreenAppearanceColorParameter
+---@field ParameterName FName
+---@field ParameterValue FLinearColor

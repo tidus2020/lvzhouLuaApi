@@ -1,0 +1,4 @@
+---@class FCharacterAsynLoadedTypeAnim
+---@field AnimTypeAsynLoaded ECharacterAnimTypeAsynLoaded
+---@field AnimsCatorgeryName FString
+---@field Anim FCharacterAnimTypeAsynLoadedPhaseData

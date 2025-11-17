@@ -1,0 +1,4 @@
+---@class ESimulatePhysicsType
+---@field NONE int32
+---@field SKILL int32
+---@field IMPULSE int32

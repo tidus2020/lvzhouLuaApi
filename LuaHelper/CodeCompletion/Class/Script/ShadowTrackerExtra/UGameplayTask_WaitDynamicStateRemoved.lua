@@ -1,0 +1,6 @@
+---@class UGameplayTask_WaitDynamicStateRemoved:UUAEGameplayTask
+---@field WaitDynamicStateRemoved fun(TaskOwner:UObject,Actor:AActor,DynamicState:FGameplayTag,OnlyTriggerOnce:bool):UGameplayTask_WaitDynamicStateRemoved
+---@field LeaveDynamicState:fun(PBComp:UPersistBaseComponent,Tag:FGameplayTag)
+---@field WaitGameplayTagDelegate__DelegateSignature:fun()
+---@field Removed ULuaMulticastDelegateRemoved
+---@field PBCompoent UPersistBaseComponent

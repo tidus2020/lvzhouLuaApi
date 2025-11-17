@@ -1,0 +1,2 @@
+---@class UATTaskNode_DelayTime:UATTaskNodeBase
+---@field DelayTime float

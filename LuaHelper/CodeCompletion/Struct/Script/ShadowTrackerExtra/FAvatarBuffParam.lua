@@ -1,0 +1,4 @@
+---@class FAvatarBuffParam
+---@field BuffName FName
+---@field bUseBuffFastShape bool
+---@field BuffFastShapeParam FAvatarFastShapeParam

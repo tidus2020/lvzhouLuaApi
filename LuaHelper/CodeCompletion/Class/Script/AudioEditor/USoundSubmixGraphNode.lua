@@ -1,0 +1,2 @@
+---@class USoundSubmixGraphNode:UEdGraphNode
+---@field SoundSubmix USoundSubmix

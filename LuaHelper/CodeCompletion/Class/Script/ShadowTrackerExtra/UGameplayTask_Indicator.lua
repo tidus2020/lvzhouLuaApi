@@ -1,0 +1,4 @@
+---@class UGameplayTask_Indicator:UUAEGameplayTask
+---@field ShowIndicator fun(TaskOwner:UObject,InBaseCharacter:AActor,InPickerObj:UPESkillPickerBase):UGameplayTask_Indicator
+---@field BaseCharacter AActor
+---@field PickerObj UPESkillPickerBase

@@ -1,0 +1,16 @@
+---@class UGameMiniMapBridge:UGameMiniMapBridgeBase
+---@field OnGameReconnection:fun()
+---@field GetPlayerIndex:fun():int32
+---@field OnPlayerMarkerChanged:fun(MarkIndex:int32)
+---@field RefreshMapRealTimeInfoAirPlane:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field RefreshMapRealTimeInfoAirLine:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field RefreshMapRealTimeInfoBlueCircle:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field RefreshMapRealTimeInfoWhiteCircle:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field RefreshMapRealTimeInfoSpectatedPlayer:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field RefreshMapRealTimeInfoLastVehicle:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field RefreshMapRealTimeInfoPlayer:fun(MiniMapRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field InitializeMapItemInfoPlayer:fun(InitInfo:FWidgetItemInitInfo):FWidgetItemInitInfo
+---@field OnMiniMapInitializedBlueprint:fun(PlayerController:ASTExtraPlayerController)
+---@field UpdateMapCenterActorInfo:fun(MapCenterRealTimeInfo:FMiniMapRealTimeInfo):FMiniMapRealTimeInfo
+---@field PlayerLocCache FVector
+---@field bHasFinishInitBindings bool

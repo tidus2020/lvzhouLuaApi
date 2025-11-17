@@ -1,0 +1,3 @@
+---@class FAccurateConstructCollisionData
+---@field Comp UPrimitiveComponent
+---@field CollisionResponseType ECollisionResponse

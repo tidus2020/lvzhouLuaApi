@@ -1,0 +1,4 @@
+---@class UTargetFilterInfoProviderInterface:UInterface
+---@field NotifyFilterInfoUpdate:fun()
+---@field SetEntityTypeTag:fun(InTag:FGameplayTag) @设置当前实体Tag标签; 生效范围S; @param InTag 要设置的标签
+---@field GetEntityTypeTag:fun():FGameplayTag @获取当前实体Tag标签; 生效范围S

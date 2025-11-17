@@ -1,0 +1,30 @@
+---@class USTExtraSCA_UseWeaponSightAttach:USightActionLerpNode
+---@field UpdateFirstViewDestinTransform:fun(SightScopeMgr:USTextraSightScopeMgr)
+---@field OnSightIDChange:fun()
+---@field OnHandFoldChange:fun(InResult:bool)
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field HandleScopeMeshLoaded:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field SourceMesh UMeshComponent
+---@field DestinMesh UMeshComponent
+---@field bCameraMoveUseWeaponStartSocket bool
+---@field LerpScopeTime float
+---@field LerpScopeSpeed float
+---@field ScopeCurve UCurveFloat
+---@field fSetScopeAnimToDestinAlpha float
+---@field CurrentUpdatePosAlpha float
+---@field CurrentWeaponID int32
+---@field LerpFOVStart float
+---@field LerpFOVCurrent float
+---@field LerpFOVSourceEnd float
+---@field LerpFOVDestinEnd float
+---@field LerpFOVCurrentEnd float
+---@field bIsFirstViewScope bool
+---@field CachePawnMesh USkeletalMeshComponent
+---@field bFirstViewScopeUseFixedRotator bool
+---@field bFirstViewScopeConsiderRelative bool
+---@field FirstViewScopeFixedRotator FRotator
+---@field HandWeaponBoneName FName
+---@field HandWeaponBoneFlag FName
+---@field HandWeaponBoneFlagNoAnim FName
+---@field SourceSightMeshTransformInv FTransform
+---@field DestinSightMeshTransformInv FTransform

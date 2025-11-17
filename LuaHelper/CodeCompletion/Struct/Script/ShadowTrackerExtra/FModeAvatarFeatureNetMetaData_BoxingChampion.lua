@@ -1,0 +1,5 @@
+---@class FModeAvatarFeatureNetMetaData_BoxingChampion
+---@field CurUseCreateRoleHeadID int32
+---@field CurUseCreateRoleHairID int32
+---@field DefaultHeadID int32
+---@field DefaultHairID int32

@@ -1,0 +1,3 @@
+---@class FUGCMoveSpeedScaleModifyValueItem
+---@field AttrModifyItemName FString
+---@field ModifierValue float

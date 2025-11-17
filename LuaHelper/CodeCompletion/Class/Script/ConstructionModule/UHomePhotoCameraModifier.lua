@@ -1,0 +1,3 @@
+---@class UHomePhotoCameraModifier:UCameraModifier_SmartPhotographer
+---@field bUseIteratorFindActor bool
+---@field bHideHomeNPC bool

@@ -1,0 +1,13 @@
+---@class AGalleryBasePlayerState:ASTExtraPlayerState
+---@field OnRep_EnterBulidState:fun()
+---@field OnGalleryOwnerEnter:fun()
+---@field OnEnterBuildStateChange:fun()
+---@field SetEnterBuildState:fun(InEnterMoveState:bool)
+---@field GetEnterBuildState:fun():bool
+---@field SetCurrentGalleryInstanceActor:fun(InGalleryInstanceActor:AGalleryInstanceActor)
+---@field GetCurrentGalleryInstanceActor:fun():AGalleryInstanceActor
+---@field SetCurrentGalleryID:fun(InGalleryID:int64)
+---@field GetCurrentGalleryID:fun():int64
+---@field CurrentGalleryID int64
+---@field CurrentGalleryInstanceActor AGalleryInstanceActor
+---@field bEnterBuildState bool

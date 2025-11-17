@@ -1,0 +1,5 @@
+---@class FLevelViewportInfo
+---@field CamPosition FVector
+---@field CamRotation FRotator
+---@field CamOrthoZoom float
+---@field CamUpdated bool

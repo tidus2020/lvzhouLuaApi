@@ -1,0 +1,4 @@
+---@class FGeneratedDayNightInfo
+---@field Aggregation FWeatherSequenceAggregation
+---@field GameId uint64
+---@field DayNightID uint64

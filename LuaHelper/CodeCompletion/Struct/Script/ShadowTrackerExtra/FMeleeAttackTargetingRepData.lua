@@ -1,0 +1,2 @@
+---@class FMeleeAttackTargetingRepData
+---@field TargetingActor AActor

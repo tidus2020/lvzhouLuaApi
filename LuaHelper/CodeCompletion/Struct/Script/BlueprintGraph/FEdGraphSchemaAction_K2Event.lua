@@ -1,0 +1,1 @@
+---@class FEdGraphSchemaAction_K2Event

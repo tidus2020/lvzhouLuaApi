@@ -1,0 +1,2 @@
+---@class UBTService_Escape_SenseFlare:UBTService
+---@field SenseFlareRange int32

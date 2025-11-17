@@ -1,0 +1,3 @@
+---@class EUGCSpawnWaveStartCondition
+---@field AllMobDie int32
+---@field LastWaveEnd int32

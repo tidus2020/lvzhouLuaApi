@@ -1,0 +1,7 @@
+---@class ECSVImportType
+---@field ECSV_DataTable int32
+---@field ECSV_CurveTable int32
+---@field ECSV_CurveFloat int32
+---@field ECSV_CurveVector int32
+---@field ECSV_CurveLinearColor int32
+---@field ECSV_UAEDataTable int32

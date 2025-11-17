@@ -1,0 +1,5 @@
+---@class FObjectInfo
+---@field ObjName FName
+---@field LoadTime double
+---@field LoadTimeIncludeDepend double
+---@field MemInfo FObjectMemInfo

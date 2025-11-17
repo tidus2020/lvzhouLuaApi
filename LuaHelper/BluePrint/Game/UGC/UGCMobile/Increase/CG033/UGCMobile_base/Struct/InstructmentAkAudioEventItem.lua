@@ -1,0 +1,5 @@
+---@class InstructmentAkAudioEventItem
+---@field Event2D UAkAudioEvent
+---@field Event3D UAkAudioEvent
+---@field IsCircle bool
+---@field Offset int32

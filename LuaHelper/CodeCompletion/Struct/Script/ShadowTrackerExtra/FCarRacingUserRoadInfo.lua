@@ -1,0 +1,22 @@
+---@class FCarRacingUserRoadInfo
+---@field PlayerUID uint64
+---@field PlayerName FString
+---@field Controller AController
+---@field UserComponent UCarRacingUserComponent
+---@field bHasFinished bool
+---@field TimeCost float
+---@field Rank int32
+---@field Progress float
+---@field NumFinishedRounds int32
+---@field CurrentCheckpointID int32
+---@field CurrentRoadID int32
+---@field CurrentCheckpointActor ACarRacingCheckpointActor
+---@field CurrentRoadActor ACarRacingRoadActor
+---@field Location FVector
+---@field bInsideCurrentRoad bool
+---@field bOutsideRoadPhysxMat bool
+---@field PassedDistance float
+---@field CurrentRoadAngle float
+---@field OutsideRoadTimer float
+---@field WrongAngleTimer float
+---@field InAirTimer float

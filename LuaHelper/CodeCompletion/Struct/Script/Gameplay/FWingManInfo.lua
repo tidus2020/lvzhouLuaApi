@@ -1,0 +1,10 @@
+---@class FWingManInfo
+---@field CurrentWingManID int32
+---@field CurrentWingManName FString
+---@field bFuelNotEnoughHint bool
+---@field bFuelSwitch bool
+---@field FuelInfoList ULuaArrayHelper
+---@field bDisplayWingMan bool
+---@field WingPlaneCallerID int32
+---@field EquippedWingmanEffects ULuaArrayHelper
+---@field EffectsFuelInfoList ULuaArrayHelper

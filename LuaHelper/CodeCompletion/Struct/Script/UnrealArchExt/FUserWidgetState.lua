@@ -1,0 +1,5 @@
+---@class FUserWidgetState
+---@field WidgetName FString
+---@field ContainerName FName
+---@field ZOrder int32
+---@field Widget UUAEUserWidget

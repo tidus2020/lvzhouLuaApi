@@ -1,0 +1,4 @@
+---@class FSpecialConfigForFPP
+---@field SpecialMachineConfig ULuaArrayHelper
+---@field bUsePCMeshConfigCollection bool
+---@field SpecialMachineConfigForPC ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FAvatarSlotVisibilityConfigItem
+---@field ConfigSlot EAvatarSlotType

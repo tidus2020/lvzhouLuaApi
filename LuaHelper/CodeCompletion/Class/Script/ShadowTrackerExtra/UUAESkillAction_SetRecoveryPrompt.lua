@@ -1,0 +1,6 @@
+---@class UUAESkillAction_SetRecoveryPrompt:UUAESkillAction
+---@field ShowData FHealthPredictShowData
+---@field RemovePrePromptKey FString
+---@field RemoveByAddBuff bool
+---@field bIsPredictForSignalHP bool
+---@field bCanBeIgnoredByGM bool

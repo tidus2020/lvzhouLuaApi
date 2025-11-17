@@ -1,0 +1,7 @@
+---@class FAvatarMatDynamicParam_VectorParam_BoneSocket
+---@field VectorParamName FName
+---@field SocketName FName
+---@field bKeepOriginalAlpha bool
+---@field bUseCustomTransform bool
+---@field CustomTransform FTransform
+---@field AvatarMatDynamicParameterType EAvatarMatDynamicParameterType

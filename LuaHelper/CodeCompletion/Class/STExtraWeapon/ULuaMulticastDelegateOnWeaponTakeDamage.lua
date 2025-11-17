@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponTakeDamage
+---@field Add:fun(Callback:fun(Victim:ASTExtraCharacter,DamageEvent:FDamageEvent,Damage:float,bFatal:bool,bFallOnGround:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Victim:ASTExtraCharacter,DamageEvent:FDamageEvent,Damage:float,bFatal:bool,bFallOnGround:bool),DelegateWrapper:UObject)

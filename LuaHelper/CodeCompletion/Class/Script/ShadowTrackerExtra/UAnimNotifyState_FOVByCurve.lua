@@ -1,0 +1,4 @@
+---@class UAnimNotifyState_FOVByCurve:UAnimNotifyState
+---@field FOVAdditiveMaxValue float
+---@field FOVAdditiveBlendWeightCurve UCurveFloat
+---@field FOVAdditiveBlendWeightDecayRate float

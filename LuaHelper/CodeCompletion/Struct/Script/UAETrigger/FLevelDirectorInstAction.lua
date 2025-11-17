@@ -1,0 +1,3 @@
+---@class FLevelDirectorInstAction
+---@field ActionUniqueID int64
+---@field Action UTriggerAction

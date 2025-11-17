@@ -1,0 +1,2 @@
+---@class FEquipmentBoxItemDataRow
+---@field EquipmentBoxItemDataRow ULuaArrayHelper

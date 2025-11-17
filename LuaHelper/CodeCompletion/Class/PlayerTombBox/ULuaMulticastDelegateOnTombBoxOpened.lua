@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTombBoxOpened
+---@field Add:fun(Callback:fun(OpenBoxCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OpenBoxCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)

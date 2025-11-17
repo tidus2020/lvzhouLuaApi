@@ -1,0 +1,2 @@
+---@class ERTEListener
+---@field SelectActor int32

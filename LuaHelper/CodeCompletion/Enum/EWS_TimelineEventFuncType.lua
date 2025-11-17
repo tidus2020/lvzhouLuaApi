@@ -1,0 +1,4 @@
+---@class EWS_TimelineEventFuncType
+---@field UIMsg int32
+---@field Tips int32
+---@field AkEvent int32

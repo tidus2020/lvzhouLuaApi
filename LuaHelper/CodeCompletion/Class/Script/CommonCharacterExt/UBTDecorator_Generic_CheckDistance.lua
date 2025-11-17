@@ -1,0 +1,6 @@
+---@class UBTDecorator_Generic_CheckDistance:UBTDecorator
+---@field CenterActorBlackBoardKey FBlackboardKeySelector
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field ArithmeticOperation EArithmeticKeyOperation
+---@field TestDistance FCustomBlackboardProperty_Float
+---@field OverlapAgentAndGoal FCustomBlackboardProperty_Bool

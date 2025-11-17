@@ -1,0 +1,5 @@
+---@class UIdeaGrassFieldFunctionLibrary:UBlueprintFunctionLibrary
+---@field IdeaGrassRenderForceTextureSkill fun(GrassFieldData:FIdeaGrassFieldData)
+---@field IdeaGrassRenderForceTextureTrample fun(GrassFieldData:FIdeaGrassFieldData)
+---@field IdeaGrassRenderForceTextureFade fun(GrassFieldData:FIdeaGrassFieldData)
+---@field IdeaGrassRenderForceTexture fun(GrassFieldData:FIdeaGrassFieldData)

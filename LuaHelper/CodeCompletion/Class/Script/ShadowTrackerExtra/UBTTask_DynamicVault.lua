@@ -1,0 +1,6 @@
+---@class UBTTask_DynamicVault:UBTTaskNode
+---@field InStartLocBBKey FBlackboardKeySelector
+---@field InEndLocBBKey FBlackboardKeySelector
+---@field InVaultActorBBKey FBlackboardKeySelector
+---@field InVaultBlockLength float
+---@field bVaultJump bool

@@ -1,0 +1,3 @@
+---@class FPawnStateChangeCDItem
+---@field ToState EPawnState
+---@field CD float

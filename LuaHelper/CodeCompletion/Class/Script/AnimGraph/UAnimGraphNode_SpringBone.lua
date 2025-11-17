@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_SpringBone:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_SpringBone

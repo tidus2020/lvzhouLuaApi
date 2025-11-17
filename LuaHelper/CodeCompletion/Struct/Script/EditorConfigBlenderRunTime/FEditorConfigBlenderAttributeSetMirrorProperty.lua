@@ -1,0 +1,3 @@
+---@class FEditorConfigBlenderAttributeSetMirrorProperty
+---@field BaseProperty FEditorConfigBlenderAttributeSetPropertyData
+---@field MirrorPropertys ULuaArrayHelper

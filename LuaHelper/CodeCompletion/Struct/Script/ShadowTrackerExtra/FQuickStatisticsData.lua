@@ -1,0 +1,8 @@
+---@class FQuickStatisticsData
+---@field ID int32
+---@field Interface ECommonTlogInterface
+---@field Type1 EType
+---@field Type2 EType
+---@field Value1 ECommonTlogValue
+---@field Value2 ECommonTlogValue
+---@field Position ECommonTlogPos

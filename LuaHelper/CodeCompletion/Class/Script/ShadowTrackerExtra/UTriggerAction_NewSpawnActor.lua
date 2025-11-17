@@ -1,0 +1,4 @@
+---@class UTriggerAction_NewSpawnActor:UTriggerAction
+---@field SpawnLoc FVector
+---@field SpawnRot FRotator
+---@field bIsReplicateActor bool

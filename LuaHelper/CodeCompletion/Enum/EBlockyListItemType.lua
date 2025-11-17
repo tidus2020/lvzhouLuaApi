@@ -1,0 +1,23 @@
+---@class EBlockyListItemType
+---@field BLIT_None int32
+---@field BLIT_DefineFunc int32
+---@field BLIT_Executeable int32
+---@field BLIT_Bool int32
+---@field BLIT_Int int32
+---@field BLIT_Float int32
+---@field BLIT_String int32
+---@field BLIT_Array int32
+---@field BLIT_Class int32
+---@field BLIT_CodeType int32
+---@field BLIT_Enum int32
+---@field BLIT_UInt int32
+---@field BLIT_Vector int32
+---@field BLIT_Rotator int32
+---@field BLIT_Color int32
+---@field BLIT_Integer int32
+---@field BLIT_Number int32
+---@field BLIT_PODType int32
+---@field BLIT_ToStringAll int32
+---@field BLIT_ArrayElementAll int32
+---@field BLIT_ArrayAll int32
+---@field BLIT_ALL int32

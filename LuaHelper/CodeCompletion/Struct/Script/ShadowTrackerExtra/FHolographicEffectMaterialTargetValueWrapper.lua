@@ -1,0 +1,3 @@
+---@class FHolographicEffectMaterialTargetValueWrapper
+---@field TargetValue float
+---@field SetTargetValueTime float

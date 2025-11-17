@@ -1,0 +1,4 @@
+---@class EComponentListDataItemType
+---@field EComponentListDataItemType_BP int32
+---@field EComponentListDataItemType_BPComp int32
+---@field EComponentListDataItemType_CppComp int32

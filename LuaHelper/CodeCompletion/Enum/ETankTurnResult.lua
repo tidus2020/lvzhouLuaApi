@@ -1,0 +1,14 @@
+---@class ETankTurnResult
+---@field Success int32
+---@field NoDriver int32
+---@field VehicleDestroy int32
+---@field DriverLostConnection int32
+---@field Input int32
+---@field EntirelyInWater int32
+---@field LinearSpeedLarge int32
+---@field WheelInAir int32
+---@field BurstTire int32
+---@field NoFuel int32
+---@field BlueprintError int32
+---@field SharpSlope int32
+---@field EnvError int32

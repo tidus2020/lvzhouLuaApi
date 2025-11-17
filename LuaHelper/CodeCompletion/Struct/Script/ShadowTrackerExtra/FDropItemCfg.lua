@@ -1,0 +1,7 @@
+---@class FDropItemCfg
+---@field DropConfigTablePath FString
+---@field DropRuleConfigTablePath FString
+---@field UseDropID bool
+---@field DropID int32
+---@field UseActorLocation bool
+---@field MaxRandomWeight int32

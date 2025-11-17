@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGameEventListener
+---@field Add:fun(Callback:fun(gamePawnEvent:EGamePawnEvent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(gamePawnEvent:EGamePawnEvent),DelegateWrapper:UObject)

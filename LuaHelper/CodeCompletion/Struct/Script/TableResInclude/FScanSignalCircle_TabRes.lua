@@ -1,0 +1,7 @@
+---@class FScanSignalCircle_TabRes
+---@field AvatarItemID_VoicePakageID FString
+---@field ScanSignalCircle_VoiceID1 int32
+---@field ScanSignalCircle_VoiceID2 int32
+---@field ScanSignalCircle_VoiceID3 int32
+---@field ScanSignalCircle_VoiceID4 int32
+---@field ScanSignalCircle_VoiceID5 int32

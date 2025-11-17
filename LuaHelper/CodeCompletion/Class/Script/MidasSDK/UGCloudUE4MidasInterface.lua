@@ -1,0 +1,10 @@
+---@class UGCloudUE4MidasInterface:UGCloudBaseMidasInterface
+---@field SetMidasCallbackInterface:fun(midasCallbackInterface:TScriptInterface)
+---@field LauchMpInfo:fun(zoneId:FString)
+---@field MonthPay:fun(info:FAPMonthPayInfo)
+---@field GoodsPay:fun(info:FAPGoodsPayInfo)
+---@field Pay:fun(zoneId:FString,payItem:int32,productId:FString)
+---@field IsPayEnable:fun():bool
+---@field RegisterPay:fun(_offerId:FString,_openId:FString,_openKey:FString,_sessionId:FString,_sessionType:FString,_pf:FString,_pfKey:FString,_environment:FString,_zoneId:FString)
+---@field bPayEnabled bool
+---@field midasCallbackInterface TScriptInterface

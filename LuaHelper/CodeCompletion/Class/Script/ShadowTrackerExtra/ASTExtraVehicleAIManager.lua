@@ -1,0 +1,55 @@
+---@class ASTExtraVehicleAIManager:AActor
+---@field AutoFindPath:fun()
+---@field MergeSplineByAuto:fun()
+---@field SplineCreateByMesh:fun()
+---@field ProcessAfterSpawnVehicle:fun(VehiclePawn:APawn,Spawner:ASTExtraVehicleAISpawner,SpawnEventIndex:int32)
+---@field bOnlySpawnInSafetyZone bool
+---@field bQueueSpawns bool
+---@field VehicleSpawnDataTable UDataTable
+---@field AIPawnTag FName
+---@field MaxConcurrentVehicles int32
+---@field MaxVehiclesPerGame int32
+---@field SpawnPointCooldown float
+---@field CurrentPathKeyName FName
+---@field CurrentPathInputKeyKeyName FName
+---@field PreviousPathInputKeyKeyName FName
+---@field IsPathingInReverseKeyName FName
+---@field IsStoppedKeyName FName
+---@field IsDebugForceStoppedKeyName FName
+---@field AvoidanceMode EVehicleAIAvoidanceMode
+---@field InitRetryDelay float
+---@field MaxInitRetries int32
+---@field QueuedVehicleSpawns ULuaArrayHelper
+---@field VehicleSpawns ULuaArrayHelper
+---@field VehiclePaths ULuaArrayHelper
+---@field PathPointPlayZoneStatus ULuaMapHelper
+---@field PathPointPlayZoneDistances ULuaMapHelper
+---@field LastVehicleSpawnTimes ULuaMapHelper
+---@field AllVehiclesDestroyedTimeMap ULuaMapHelper
+---@field PreviousMatchTime float
+---@field CacheUObjectMap ULuaMapHelper
+---@field ActiveVehiclesMap ULuaMapHelper
+---@field AutoDriveAIADataSet ULuaArrayHelper
+---@field SegmentStart ASTExtraAIWaypointSegment
+---@field SegmentPointIdxStart int32
+---@field SegmentEnd ASTExtraAIWaypointSegment
+---@field SegmentPointIdxEnd int32
+---@field bVehicleAIForcecNoActive bool
+---@field bVehicleAIShowIconInMiniMap bool
+---@field fVehicleHPScaleForTowTeam float
+---@field fVehicleHPScaleForFourTeam float
+---@field bEnableVehicleSpawnOverlapCheck bool
+---@field Segment1 ASTExtraAIWaypointSegment
+---@field Segment2 ASTExtraAIWaypointSegment
+---@field meshActor AStaticMeshActor
+---@field AttchRoadActor bool
+---@field StandardRoadMesh bool
+---@field Bounds bool
+---@field SelectLODID int32
+---@field SelectSectionID int32
+---@field MaxFindLevel int32
+---@field MaxDistanceInterPoints float
+---@field AngleEqualsTolerance float
+---@field VectorEqualsTolerance float
+---@field ParallelCosineThreshold float
+---@field OrthogonalCosineThreshold float

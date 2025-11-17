@@ -1,0 +1,4 @@
+---@class UEnvQuery:UDataAsset
+---@field EdGraph UEdGraph
+---@field QueryName FName
+---@field Options ULuaArrayHelper

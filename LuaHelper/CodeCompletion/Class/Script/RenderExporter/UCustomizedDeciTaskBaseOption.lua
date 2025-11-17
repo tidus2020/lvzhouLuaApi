@@ -1,0 +1,7 @@
+---@class UCustomizedDeciTaskBaseOption:UCustomizedOption
+---@field bSpecifyBatchTag bool
+---@field BatchTag FString
+---@field bAutoDownload bool
+---@field bAutoReimport bool
+---@field ReimportMaterialContentFolder FString
+---@field ReimportTextureContentFolder FString

@@ -1,0 +1,18 @@
+---@class ALandscapeGizmoActiveActor:ALandscapeGizmoActor
+---@field DataType ELandscapeGizmoType
+---@field GizmoTexture UTexture2D
+---@field TextureScale FVector2D
+---@field SampledHeight ULuaArrayHelper
+---@field SampledNormal ULuaArrayHelper
+---@field SampleSizeX int32
+---@field SampleSizeY int32
+---@field CachedWidth float
+---@field CachedHeight float
+---@field CachedScaleXY float
+---@field FrustumVerts FVector
+---@field GizmoMaterial UMaterial
+---@field GizmoDataMaterial UMaterialInstance
+---@field GizmoMeshMaterial UMaterial
+---@field LayerInfos ULuaArrayHelper
+---@field bSnapToLandscapeGrid bool
+---@field UnsnappedRotation FRotator

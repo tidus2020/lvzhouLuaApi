@@ -1,0 +1,2 @@
+---@class UGroupQuadTraceRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(InOutConstructDatas:ULuaArrayHelper):bool,ULuaArrayHelper

@@ -1,0 +1,8 @@
+---@class FAnimationStateEntry
+---@field State uint8
+---@field AnimationSetups ULuaArrayHelper
+---@field bOnDemand bool
+---@field bAdditive bool
+---@field BlendTime float
+---@field MaximumNumberOfConcurrentInstances int32
+---@field WiggleTimePercentage float

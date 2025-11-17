@@ -1,0 +1,8 @@
+---@class FMonsterTreasureBoxTableData
+---@field ID int32
+---@field PathName FString
+---@field TotalHP float
+---@field TotalTime float
+---@field BrokenHPPropotion float
+---@field DropBoxId int32
+---@field MetaData FString

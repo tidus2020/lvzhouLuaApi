@@ -1,0 +1,6 @@
+---@class UUGCCircleMgrComponent:UCircleMgrComponent
+---@field UGCCheckCircleState:fun()
+---@field GetRandomWhiteCicleCenter:fun(InBigRadius:float,InSmallRadius:float,InBigCenterPoint:FVector2D):FVector2D
+---@field RestartBlueCircleRun:fun()
+---@field StopBlueCircleRun:fun()
+---@field InitParam:fun(InCircleStepConfigs:ULuaArrayHelper,InbRandomCenter:bool,InbEnableOnBeginPlay:bool,InOriginalRadius:float,InCenter:FVector2D,DelayTime:float)

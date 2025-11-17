@@ -1,0 +1,3 @@
+---@class FAnimToTextureInstanceData
+---@field PlaybackData ULuaArrayHelper
+---@field StaticMeshInstanceData ULuaArrayHelper

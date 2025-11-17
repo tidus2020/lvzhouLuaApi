@@ -1,0 +1,10 @@
+---@class FRegistPossessValue
+---@field DisablePawnState ULuaArrayHelper
+---@field DisableDynamicPawnState FGameplayTagContainer
+---@field RejectPawnState ULuaArrayHelper
+---@field RejectDynamicPawnState FGameplayTagContainer
+---@field CantPossessState ULuaArrayHelper
+---@field CantPossessDynamicState FGameplayTagContainer
+---@field ClearPawnState ULuaArrayHelper
+---@field RejectEvent ULuaArrayHelper
+---@field ValueType ERegistPossessValueType

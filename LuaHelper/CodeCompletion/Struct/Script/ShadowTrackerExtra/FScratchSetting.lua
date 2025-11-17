@@ -1,0 +1,4 @@
+---@class FScratchSetting
+---@field MaxTimeWait float
+---@field MaxDistanceWait float
+---@field ScratchInfo FScratchInfo

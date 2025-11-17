@@ -1,0 +1,14 @@
+---@class UUGCMobileFeatureManager:UFeatureSetWorldSubsystemImpl
+---@field GameModeConfigurableFeatures ULuaArrayHelper
+---@field GameStateConfigurableFeatures ULuaArrayHelper
+---@field PlayerControllerConfigurableFeatures ULuaArrayHelper
+---@field PlayerPawnConfigurableFeatures ULuaArrayHelper
+---@field GameModeRuntimeFeatures ULuaArrayHelper
+---@field GameStateRuntimeFeatures ULuaArrayHelper
+---@field PlayerControllerRuntimeFeatures ULuaArrayHelper
+---@field PlayerPawnRuntimeFeatures ULuaArrayHelper
+---@field FeatureScope EUGCMobileFeatureScope
+---@field GameModes ULuaArrayHelper
+---@field GameStates ULuaArrayHelper
+---@field PlayerControllers ULuaArrayHelper
+---@field PlayerPawns ULuaArrayHelper

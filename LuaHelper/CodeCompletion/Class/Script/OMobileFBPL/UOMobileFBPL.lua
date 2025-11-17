@@ -1,0 +1,8 @@
+---@class UOMobileFBPL:UBlueprintFunctionLibrary
+---@field IsRunningOnBattery fun():bool
+---@field GetBisBatteryCharging fun():bool
+---@field GetDeviceName fun():FString
+---@field AreHeadphonesPluggedIn fun():bool
+---@field GetBatteryTemperature fun():float
+---@field GetBatteryLevel fun():int32
+---@field GetVolumeState fun():int32

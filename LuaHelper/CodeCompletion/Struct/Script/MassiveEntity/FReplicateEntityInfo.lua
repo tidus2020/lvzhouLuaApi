@@ -1,0 +1,4 @@
+---@class FReplicateEntityInfo
+---@field EntityId int32
+---@field GroupEntityId int32
+---@field FormationIndex int32

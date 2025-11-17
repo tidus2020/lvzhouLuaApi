@@ -1,0 +1,5 @@
+---@class FWarDogVehicleSingleSeatAnimConfig
+---@field In UAnimSequence
+---@field LeaningOut UAnimSequence
+---@field LeaningIn UAnimSequence
+---@field Out UAnimSequence

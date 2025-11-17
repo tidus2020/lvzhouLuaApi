@@ -1,0 +1,3 @@
+---@class FItemTagNewDescription
+---@field ItemId int32
+---@field TagListIds ULuaArrayHelper

@@ -1,0 +1,19 @@
+---@class BP_ThrowComponent_C:UCharacterThrowComponent
+---@field ShouldCreateWinOBTimerUI:fun():bool
+---@field DestroyTimerUIForWinOB:fun()
+---@field CreateTimerUIForWinOB:fun(InstanceID:int32)
+---@field HideCancelButton:fun(PC:AUAEPlayerController)
+---@field SetPredictLineColor:fun(ThrowState:EThrowState)
+---@field SetPawnStateDisabled:fun(bNewDisable:bool,Pawn:ASTExtraBaseCharacter)
+---@field ReceiveBeginPlay:fun()
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field OnAckClientInstanceID:fun(PrevID:int32)
+---@field ThrowDisableStates ULuaArrayHelper
+---@field PredictColor_Idle FLinearColor
+---@field PredictColor_Prepare FLinearColor
+---@field PredictColor_Aim FLinearColor
+---@field PredictColor_Release FLinearColor
+---@field PredictColor_Drop FLinearColor
+---@field bHasCancelThrowButton bool
+---@field LocationMarker FActorLocationMarker
+---@field bStateDisabled bool

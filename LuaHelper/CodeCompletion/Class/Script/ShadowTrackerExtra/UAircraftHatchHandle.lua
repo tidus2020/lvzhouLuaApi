@@ -1,0 +1,6 @@
+---@class UAircraftHatchHandle:UBattleItemHandleBase
+---@field LobbyStaticMesh UStaticMesh
+---@field LobbySkMesh USkeletalMesh
+---@field LobbyAnchorActorOffsetTrans FTransform
+---@field LobbyLevelSequenceDataMap ULuaMapHelper
+---@field bAsyncLoadAnimationAsset bool

@@ -1,0 +1,3 @@
+---@class FPlayerID
+---@field PlayerType FName
+---@field PlayerKey uint32

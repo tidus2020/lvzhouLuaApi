@@ -1,0 +1,3 @@
+---@class FThemePlayerWeaponConfig
+---@field WeaponSettingKey int32
+---@field WeaponsConfig FPlayerWeaponsConfig

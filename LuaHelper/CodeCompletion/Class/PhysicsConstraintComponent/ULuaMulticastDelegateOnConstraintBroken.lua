@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnConstraintBroken
+---@field Add:fun(Callback:fun(ConstraintIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ConstraintIndex:int32),DelegateWrapper:UObject)

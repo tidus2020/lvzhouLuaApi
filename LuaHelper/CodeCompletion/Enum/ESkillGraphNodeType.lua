@@ -1,0 +1,5 @@
+---@class ESkillGraphNodeType
+---@field PhaseSelector int32
+---@field PhaseDetail int32
+---@field PhaseCondition int32
+---@field PhaseAction int32

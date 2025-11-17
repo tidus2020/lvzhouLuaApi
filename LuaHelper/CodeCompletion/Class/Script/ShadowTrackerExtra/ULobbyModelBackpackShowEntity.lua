@@ -1,0 +1,7 @@
+---@class ULobbyModelBackpackShowEntity:UCommonLobbyModelShowEntity
+---@field UpdateSocketInfoToMat:fun(InTargetSocketSkelComp:USkeletalMeshComponent,InTargetMatComp:UMeshComponent,InTargetMat:UMaterialInterface,InMatDynamicParam:FAvatarMatDynamicParam_FromBoneSocket)
+---@field OnSkeletalCompFinalizeBoneTransform:fun(InTargetSkelComp:USkeletalMeshComponent)
+---@field PostShowModel:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field SetUpMatDynamicBehaviorParam:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field bBehaviorParamSetupSuccess bool
+---@field MatDynamicBehaviorParam FAvatarMatDynamicBehaviorParam

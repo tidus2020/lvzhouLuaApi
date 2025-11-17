@@ -1,0 +1,16 @@
+---@class FStoreProductInfo
+---@field ProductID int32
+---@field ItemID int32
+---@field Weight int32
+---@field ProductName FString
+---@field LargeIcon FString
+---@field SmallIcon FString
+---@field Desc FString
+---@field count int32
+---@field Price int32
+---@field bLimit bool
+---@field LimitCount int32
+---@field MaxCount int32
+---@field TabType int32
+---@field InnerType int32
+---@field bSlideBar int32

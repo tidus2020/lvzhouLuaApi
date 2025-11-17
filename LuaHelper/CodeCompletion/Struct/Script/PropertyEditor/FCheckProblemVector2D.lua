@@ -1,0 +1,6 @@
+---@class FCheckProblemVector2D
+---@field Value FVector2D
+---@field bHasProblem bool
+---@field CheckResult ECheckResult
+---@field Color FLinearColor
+---@field ErrorInfo FString

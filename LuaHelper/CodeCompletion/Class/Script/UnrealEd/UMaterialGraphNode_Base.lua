@@ -1,0 +1,1 @@
+---@class UMaterialGraphNode_Base:UEdGraphNode

@@ -1,0 +1,4 @@
+---@class UMaterialExpressionTerrainBlend:UMaterialExpressionTerrainBlendBase
+---@field UV FExpressionInput
+---@field Inputs ULuaArrayHelper
+---@field ConstCoordinate uint32

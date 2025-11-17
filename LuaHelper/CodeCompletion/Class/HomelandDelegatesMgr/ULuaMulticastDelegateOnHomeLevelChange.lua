@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHomeLevelChange
+---@field Add:fun(Callback:fun(HomeIndex:FHomeIndexParams),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeIndex:FHomeIndexParams),DelegateWrapper:UObject)

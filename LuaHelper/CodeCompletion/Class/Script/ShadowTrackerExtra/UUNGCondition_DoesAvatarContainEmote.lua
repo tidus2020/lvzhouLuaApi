@@ -1,0 +1,2 @@
+---@class UUNGCondition_DoesAvatarContainEmote:USTNewbieGuideConditionBase
+---@field EmoteSlotType EAvatarSlotType

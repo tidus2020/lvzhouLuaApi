@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegate
+---@field Add:fun(Callback:fun(FHttpRequestInfo:FHttpRequestInfo,bSucceeded:bool,DelegateRetCode:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FHttpRequestInfo:FHttpRequestInfo,bSucceeded:bool,DelegateRetCode:int32),DelegateWrapper:UObject)

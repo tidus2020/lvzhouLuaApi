@@ -1,0 +1,3 @@
+---@class FUltimateHighWeatherLevelRedirection
+---@field SrcWeatherLevelName FString
+---@field DstWeatherLevelName FString

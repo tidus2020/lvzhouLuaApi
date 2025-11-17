@@ -1,0 +1,2 @@
+---@class UBTTask_GameplayTaskBase:UBTTaskNode
+---@field bWaitForGameplayTask uint8

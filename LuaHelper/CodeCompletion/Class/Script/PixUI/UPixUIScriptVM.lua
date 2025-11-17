@@ -1,0 +1,31 @@
+---@class UPixUIScriptVM:UObject
+---@field GetScriptGlobalBoolean:fun(name:FString,key:FString):bool
+---@field GetScriptGlobalString:fun(name:FString,key:FString):FString
+---@field GetScriptGlobalNumber:fun(name:FString,key:FString):float
+---@field SetScriptGlobalBoolean:fun(name:FString,key:FString,v:bool)
+---@field SetScriptGlobalString:fun(name:FString,key:FString,str:FString)
+---@field SetScriptGlobalNumber:fun(name:FString,key:FString,num:float)
+---@field CreateScriptGlobal:fun(name:FString)
+---@field GetPxVMId:fun():int32
+---@field IsValid:fun():bool
+---@field DestroyVM:fun(nWaitMS:int32)
+---@field CloseVM:fun(nWaitMS:int32)
+---@field PostPxMessage:fun(fstrMessage:FString,nWaitMS:int32):int32
+---@field SendPxMessage:fun(fstrMessage:FString,nWaitMS:int32):FString
+---@field DoBufferByAssetPath:fun(fstrAssetPath:FString,fstrName:FString,fstrModuleName:FString,nWaitMS:int32):int32
+---@field DoBuffer:fun(arrayData:ULuaArrayHelper,fstrBasePath:FString,fstrName:FString,fstrModuleName:FString,nWaitMS:int32):int32
+---@field DoFile:fun(fstrFilePath:FString,nWaitMS:int32):int32
+---@field LoadUrl:fun(fstrUrl:FString,nWaitMS:int32):int32
+---@field Create:fun(bAsyncMode:bool,nWaitMS:int32):int32
+---@field DelegateOnCreate ULuaMulticastDelegateDelegateOnCreate
+---@field DelegateOnClose ULuaMulticastDelegateDelegateOnClose
+---@field DelegateOnDestroy ULuaMulticastDelegateDelegateOnDestroy
+---@field DelegateOnLoaded ULuaMulticastDelegateDelegateOnLoaded
+---@field DelegateOnScriptStateInit ULuaMulticastDelegateDelegateOnScriptStateInit
+---@field DelegateOnScriptStateDone ULuaMulticastDelegateDelegateOnScriptStateDone
+---@field DelegateOnInternalError ULuaMulticastDelegateDelegateOnInternalError
+---@field DelegateOnExternalOpen ULuaDelegateDelegateOnExternalOpen
+---@field DelegateOnExternalClose ULuaMulticastDelegateDelegateOnExternalClose
+---@field DelegateOnMessage ULuaMulticastDelegateDelegateOnMessage
+---@field DelegateOnAppForeground ULuaMulticastDelegateDelegateOnAppForeground
+---@field DelegateOnAppBackground ULuaMulticastDelegateDelegateOnAppBackground

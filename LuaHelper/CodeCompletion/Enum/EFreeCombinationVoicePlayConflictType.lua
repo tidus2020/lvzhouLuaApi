@@ -1,0 +1,5 @@
+---@class EFreeCombinationVoicePlayConflictType
+---@field PlayConflict_NotMatch int32
+---@field PlayConflict_Abandon int32
+---@field PlayConflict_Interrupt int32
+---@field PlayConflict_Wait int32

@@ -1,0 +1,5 @@
+---@class APhysicsConstraintActor:ARigidBodyBase
+---@field ConstraintComp UPhysicsConstraintComponent
+---@field ConstraintActor1_DEPRECATED AActor
+---@field ConstraintActor2_DEPRECATED AActor
+---@field bDisableCollision_DEPRECATED uint8

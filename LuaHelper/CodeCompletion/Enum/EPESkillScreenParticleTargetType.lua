@@ -1,0 +1,3 @@
+---@class EPESkillScreenParticleTargetType
+---@field E_PESKILL_ScreenParticleTarget_Self int32
+---@field E_PESKILL_ScreenParticleTarget_SelectTargets int32

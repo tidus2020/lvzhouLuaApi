@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnParticleDeath
+---@field Add:fun(Callback:fun(EventName:FName,EmitterTime:float,ParticleTime:int32,Location:FVector,Velocity:FVector,Direction:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventName:FName,EmitterTime:float,ParticleTime:int32,Location:FVector,Velocity:FVector,Direction:FVector),DelegateWrapper:UObject)

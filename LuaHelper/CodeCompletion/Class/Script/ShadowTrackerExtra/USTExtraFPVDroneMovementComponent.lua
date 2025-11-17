@@ -1,0 +1,9 @@
+---@class USTExtraFPVDroneMovementComponent:USTExtraUAVVehicleMovementComponent
+---@field ReadyToExplode:fun():bool
+---@field IsDiving:fun():bool
+---@field WheeledVehicleTargetOffsetZ float
+---@field ExplodeDistance float
+---@field VelocityFactor float
+---@field DiveMaxAcc float
+---@field DiveMaxAngularAcc float
+---@field DiveTarget AActor

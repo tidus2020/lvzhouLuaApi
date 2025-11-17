@@ -1,0 +1,8 @@
+---@class FLevelSequencePlayerSnapshot
+---@field MasterName FText
+---@field MasterTime float
+---@field CurrentShotName FText
+---@field CurrentShotLocalTime float
+---@field CameraComponent UCameraComponent
+---@field Settings FLevelSequenceSnapshotSettings
+---@field ShotID FMovieSceneSequenceID

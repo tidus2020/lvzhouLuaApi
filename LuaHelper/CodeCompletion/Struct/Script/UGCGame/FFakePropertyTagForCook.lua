@@ -1,0 +1,12 @@
+---@class FFakePropertyTagForCook
+---@field TagHash uint32
+---@field Type FName
+---@field BoolVal uint8
+---@field Name FName
+---@field StructName FName
+---@field EnumName FName
+---@field InnerType FName
+---@field ValueType FName
+---@field StructGuid FGuid
+---@field HasPropertyGuid uint8
+---@field PropertyGuid FGuid

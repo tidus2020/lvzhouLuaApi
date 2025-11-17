@@ -1,0 +1,2 @@
+---@class AUGCGamePartGlobalActor:AActor
+---@field GamePartName FName

@@ -1,0 +1,9 @@
+---@class UDSForkConfig:UObject
+---@field bEnableDSFork bool
+---@field DSForkIPCParam FString
+---@field bPreloadAssets bool
+---@field HeartbeatTimeout float
+---@field IgnorePreloadAssetPackageName ULuaArrayHelper
+---@field PreloadAssetDic ULuaArrayHelper
+---@field PreloadAssetPackage ULuaArrayHelper
+---@field RefObjects ULuaSetHelper

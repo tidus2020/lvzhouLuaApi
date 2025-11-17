@@ -1,0 +1,1 @@
+---@class FMc3RuntimeStates

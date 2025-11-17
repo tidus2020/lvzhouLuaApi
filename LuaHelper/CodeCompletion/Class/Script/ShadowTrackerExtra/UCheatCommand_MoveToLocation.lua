@@ -1,0 +1,3 @@
+---@class UCheatCommand_MoveToLocation:UCheatCommand
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):FVector
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InMoveToLocation:FVector):FCheatCommandInfo

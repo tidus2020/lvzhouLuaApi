@@ -1,0 +1,8 @@
+---@class UGameplayTask_BulletInfinity:UUAEGameplayTask
+---@field OnWeaponChange:fun(bIsEquip:bool,WeaponOwner:AActor,Weapon:ASTExtraWeapon)
+---@field GameplayTask_BulletInfinity fun(TaskOwner:UObject,InBaseCharacter:ACharacter,IsBackpack:bool,IsClip:bool):UGameplayTask_BulletInfinity
+---@field bIsBackpack bool
+---@field bIsClip bool
+---@field BaseCharacter ACharacter
+---@field bBackup_IsBackpack bool
+---@field bBackup_IsClip bool

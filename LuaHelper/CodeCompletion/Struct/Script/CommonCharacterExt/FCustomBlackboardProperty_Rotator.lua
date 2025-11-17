@@ -1,0 +1,2 @@
+---@class FCustomBlackboardProperty_Rotator
+---@field Value FRotator

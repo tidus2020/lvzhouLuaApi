@@ -1,0 +1,3 @@
+---@class FCustomPlayerMakeupPic
+---@field PlayerUID FString
+---@field PlayerMakeupPicPath FString

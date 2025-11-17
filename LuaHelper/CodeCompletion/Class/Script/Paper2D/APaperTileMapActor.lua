@@ -1,0 +1,2 @@
+---@class APaperTileMapActor:AActor
+---@field RenderComponent UPaperTileMapComponent

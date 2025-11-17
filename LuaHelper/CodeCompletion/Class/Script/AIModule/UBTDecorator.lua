@@ -1,0 +1,3 @@
+---@class UBTDecorator:UBTAuxiliaryNode
+---@field bInverseCondition uint8
+---@field FlowAbortMode EBTFlowAbortMode

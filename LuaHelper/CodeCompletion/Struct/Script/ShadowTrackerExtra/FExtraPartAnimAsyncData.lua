@@ -1,0 +1,3 @@
+---@class FExtraPartAnimAsyncData
+---@field GenderType EFlowLightGenderType
+---@field AnimPath FSoftObjectPath

@@ -1,0 +1,3 @@
+---@class UDamageNumberPolicy:UObject
+---@field ActiveDeviceQualityLevels ULuaArrayHelper
+---@field Styles ULuaArrayHelper

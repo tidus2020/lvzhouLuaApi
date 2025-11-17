@@ -1,0 +1,8 @@
+---@class EPropertySerializeType
+---@field Bool int32
+---@field Byte int32
+---@field Int int32
+---@field Float int32
+---@field String int32
+---@field Enum int32
+---@field Array int32

@@ -1,0 +1,11 @@
+---@class EDefaultLocationUnit
+---@field Micrometers int32
+---@field Millimeters int32
+---@field Centimeters int32
+---@field Meters int32
+---@field Kilometers int32
+---@field Inches int32
+---@field Feet int32
+---@field Yards int32
+---@field Miles int32
+---@field Invalid int32

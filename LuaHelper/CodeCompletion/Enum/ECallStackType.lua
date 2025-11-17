@@ -1,0 +1,7 @@
+---@class ECallStackType
+---@field ECST_None int32
+---@field ECST_Native int32
+---@field ECST_Script int32
+---@field ECST_Lua int32
+---@field ECST_NativeAndScript int32
+---@field ECST_All int32

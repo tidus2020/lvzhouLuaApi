@@ -1,0 +1,5 @@
+---@class FCustomEventInfo
+---@field StateID int32
+---@field ItemIndex int32
+---@field Coordination FVector
+---@field ItemType ECommMiniMapItemType

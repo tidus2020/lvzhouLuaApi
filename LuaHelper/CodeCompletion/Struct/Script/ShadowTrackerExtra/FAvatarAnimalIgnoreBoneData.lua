@@ -1,0 +1,3 @@
+---@class FAvatarAnimalIgnoreBoneData
+---@field ParentBoneName FName
+---@field ChildBoneName FName

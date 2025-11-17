@@ -1,0 +1,8 @@
+---@class FVehicleSpotDebugData
+---@field VehicleSpotName FString
+---@field SpotType ESpotType
+---@field SpotGroupType ESpotGroupType
+---@field VehiclePath FString
+---@field VehicleLocationX float
+---@field VehicleLocationY float
+---@field VehicleLocationZ float

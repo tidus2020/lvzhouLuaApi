@@ -1,0 +1,5 @@
+---@class FInputAxisProperties
+---@field DeadZone float
+---@field Sensitivity float
+---@field Exponent float
+---@field bInvert uint8

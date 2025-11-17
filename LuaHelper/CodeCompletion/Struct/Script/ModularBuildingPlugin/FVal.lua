@@ -1,0 +1,15 @@
+---@class FVal
+---@field Mesh_Margin ULuaArrayHelper
+---@field Bluep_Margin ULuaArrayHelper
+---@field Mesh_Posit ULuaArrayHelper
+---@field Bluep_Posit ULuaArrayHelper
+---@field Mesh_Posit_Array ULuaArrayHelper
+---@field Bluep_Posit_Array ULuaArrayHelper
+---@field Mesh_AttribNum_Array ULuaArrayHelper
+---@field Bluep_AttribNum_Array ULuaArrayHelper
+---@field AttribText ULuaArrayHelper
+---@field AttribNum ULuaArrayHelper
+---@field Mesh_Array ULuaArrayHelper
+---@field Mesh_Asset ULuaArrayHelper
+---@field Bluep_Array ULuaArrayHelper
+---@field Bluep_Asset ULuaArrayHelper

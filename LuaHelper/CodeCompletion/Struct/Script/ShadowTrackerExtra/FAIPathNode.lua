@@ -1,0 +1,8 @@
+---@class FAIPathNode
+---@field LocalLocation FVector
+---@field LocalRotation FRotator
+---@field bPathStart bool
+---@field NodeConnections ULuaArrayHelper
+---@field SpeedScale float
+---@field AnimKey FName
+---@field CurveKey FName

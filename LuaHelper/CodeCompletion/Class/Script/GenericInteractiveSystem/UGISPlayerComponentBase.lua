@@ -1,0 +1,26 @@
+---@class UGISPlayerComponentBase:UActorComponent
+---@field GetBlackBoard:fun():UUAEBlackboard
+---@field GetClientCanTrigger:fun(InInstanceID:int32,InTypeID:int32):bool
+---@field SendSignalToWaitingQueue:fun(InInstanceID:int32,InTypeID:int32)
+---@field OnSyncdataChanged:fun(InSyncData:ULuaArrayHelper)
+---@field C2S_CustomData:fun(param:ULuaArrayHelper)
+---@field OnRep_PlayerSyncData:fun()
+---@field CanTriggerAction:fun(InTypeID:int32):bool
+---@field OnRep_PlayerRangeData:fun()
+---@field TriggerServerLogicByTypeID_Multicast:fun(InTypeID:int32)
+---@field TriggerServerLogic_Multicast:fun(InSyncData:FGISPlayerRequestData)
+---@field ResuqetCustomTrigger:fun(Params:ULuaArrayHelper,InInstanceID:int32)
+---@field ExecuteMainAction:fun()
+---@field TickQueue ULuaArrayHelper
+---@field PlayerSyncData ULuaArrayHelper
+---@field PlayerRangeData ULuaArrayHelper
+---@field bEnableOnrepFix bool
+---@field ClientActionMap ULuaMapHelper
+---@field PrevClientActionMap ULuaMapHelper
+---@field InstanceIDParameterName FUAEBlackboardKeySelector
+---@field TypeIDParameterName FUAEBlackboardKeySelector
+---@field PreviousPlayerSyncData ULuaMapHelper
+---@field CurrentPlayerSyncData ULuaMapHelper
+---@field WaitingSignalQueue ULuaMapHelper
+---@field ChangedTypeIDMap ULuaMapHelper
+---@field BlackBoard UUAEBlackboard

@@ -1,0 +1,5 @@
+---@class FIDIPStateInfo
+---@field ActivityActorID int32
+---@field BeginTime int32
+---@field EndTime int32
+---@field Params FString

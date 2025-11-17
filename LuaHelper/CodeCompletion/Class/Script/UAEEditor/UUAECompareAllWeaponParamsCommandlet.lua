@@ -1,0 +1,9 @@
+---@class UUAECompareAllWeaponParamsCommandlet:UCommandlet
+---@field PropertyDataMap ULuaMapHelper
+---@field CheckPath ULuaArrayHelper
+---@field ByteDataMap ULuaMapHelper
+---@field BoolDataMap ULuaMapHelper
+---@field IntDataMap ULuaMapHelper
+---@field FloatDataMap ULuaMapHelper
+---@field StringDataMap ULuaMapHelper
+---@field ObjectPathDataMap ULuaMapHelper

@@ -1,0 +1,2 @@
+---@class ULostTombBackpackAvatarHandle:UBackpackAvatarHandle
+---@field LostTombEquipSlotType ELostTombEquipSlotType

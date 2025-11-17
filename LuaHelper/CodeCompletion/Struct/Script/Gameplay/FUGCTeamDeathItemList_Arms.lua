@@ -1,0 +1,3 @@
+---@class FUGCTeamDeathItemList_Arms
+---@field ScoreSpan int32
+---@field ItemList ULuaArrayHelper

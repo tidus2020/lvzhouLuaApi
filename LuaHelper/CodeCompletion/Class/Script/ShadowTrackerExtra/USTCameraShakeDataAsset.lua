@@ -1,0 +1,24 @@
+---@class USTCameraShakeDataAsset:UDataAsset
+---@field bSingleInstance uint8
+---@field OscillationDuration float
+---@field OscillationBlendInTime float
+---@field OscillationBlendOutTime float
+---@field RotOscillation FROscillator
+---@field LocOscillation FVOscillator
+---@field FOVOscillation FFOscillator
+---@field AnimPlayRate float
+---@field AnimScale float
+---@field AnimBlendInTime float
+---@field AnimBlendOutTime float
+---@field RandomAnimSegmentDuration float
+---@field Anims ULuaArrayHelper
+---@field bRandomAnimSegment uint8
+---@field RandomFinalIntenseScaleRange FVector2D
+---@field RandomFinalIntenseScaleRange_X FVector2D
+---@field RandomFinalIntenseScaleRange_Y FVector2D
+---@field RandomFinalIntenseScaleRange_Z FVector2D
+---@field RandomFinalIntenseScaleRange_Yaw FVector2D
+---@field RandomFinalIntenseScaleRange_Pitch FVector2D
+---@field RandomFinalIntenseScaleRange_Roll FVector2D
+---@field AttenuationFloatCurve UCurveFloat
+---@field OnSTCameraShakeDataAssetDelegate ULuaMulticastDelegateOnSTCameraShakeDataAssetDelegate

@@ -1,0 +1,12 @@
+---@class EAKEventTag
+---@field None int32
+---@field BF_Broadcast int32
+---@field BF_BGM int32
+---@field BF_Sequence int32
+---@field BF_3DVoice int32
+---@field BF_Vehicle int32
+---@field BF_2DVoice int32
+---@field BF_Footsteps int32
+---@field BF_2DUI int32
+---@field ZT_Explosion int32
+---@field ZT_Bullethit int32

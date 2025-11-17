@@ -1,0 +1,1 @@
+---@class UTexture2DArrayThumbnailRenderer:UTextureThumbnailRenderer

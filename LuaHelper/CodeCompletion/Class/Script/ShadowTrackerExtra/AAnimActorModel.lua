@@ -1,0 +1,48 @@
+---@class AAnimActorModel:AActor
+---@field PostPhysicsTick:fun(DeltaTime:float)
+---@field CheckVisiblityInternal:fun():bool
+---@field TickVisiblity:fun(DeltaTime:float)
+---@field FollowVehicle:fun(DeltaTime:float,YawOffset:float)
+---@field PlaySkillAnim:fun()
+---@field ToString:fun():FString
+---@field SetAnimalMeshVisible:fun(bNewVisibility:bool,bPropagateToChildren:bool,bForceNoPropagate:bool)
+---@field OnRemoveModelFromVehicle:fun(VehicleBase:ASTExtraVehicleBase,SkillManager:UVehicleSkillManagerComponent)
+---@field OnAttachModelToVehicle:fun(VehicleBase:ASTExtraVehicleBase,SkillManager:UVehicleSkillManagerComponent)
+---@field OnRep_AnimalSkillHandle:fun()
+---@field SetAnimalSkillHandle:fun(SkillHandle:UVehicleAnimalSkillHandle)
+---@field SetClientCanShow:fun(Flag:bool,Reason:int32)
+---@field OnRep_ShowMesh:fun()
+---@field SetMeshShow:fun(Flag:bool)
+---@field Mesh USkeletalMeshComponent
+---@field AnimalType ESTExtraVehicleAnimalType
+---@field AttachSocketName FName
+---@field bNeedAttachOtherAnimalModel bool
+---@field AttachOtherAnimalSocketName FName
+---@field bShowMesh bool
+---@field bClientCanShow bool
+---@field ClientShowWeightScore float
+---@field AnimalSkillHandle UVehicleAnimalSkillHandle
+---@field MaxFollowSpeed float
+---@field OverMaxSpeedInterpSpeed float
+---@field RotationInterpSpeed float
+---@field bEnableCheckVisiblity bool
+---@field bCurCheckVisiblity bool
+---@field IgnoreAnimalOverlapTag FName
+---@field OverlapBoxExtent FVector
+---@field OverlapBoxOffset FVector
+---@field TickVisiblityInterval float
+---@field CurTickVisiblityCounter float
+---@field bCheckRoll bool
+---@field MaxVisiblityRoll float
+---@field bCheckPitch bool
+---@field MaxVisiblityPitch float
+---@field TestPointCheckPercent float
+---@field OverLapTestChannel ECollisionChannel
+---@field bCheckSeaLevel bool
+---@field OceanManager AOceanManager
+---@field CheckFireWorkSocket FName
+---@field bEnablePostPhysXTickClient bool
+---@field YawOffsetConfig float
+---@field InterpSpeedCurve UCurveFloat
+---@field LastTargetPos FVector
+---@field PostPhysXTick FAnimalModelPostPhysxTick

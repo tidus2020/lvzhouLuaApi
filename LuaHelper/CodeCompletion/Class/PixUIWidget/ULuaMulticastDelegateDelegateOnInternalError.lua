@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDelegateOnInternalError
+---@field Add:fun(Callback:fun(ErrorCode:int32,MessageError:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ErrorCode:int32,MessageError:FString),DelegateWrapper:UObject)

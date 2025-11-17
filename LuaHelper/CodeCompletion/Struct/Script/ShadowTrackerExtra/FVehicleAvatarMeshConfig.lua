@@ -1,0 +1,4 @@
+---@class FVehicleAvatarMeshConfig
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field SkeletalMeshConfig FVehicleAvatarSkeletalMeshConfig
+---@field StaticMeshConfig FVehicleAvatarStaticMeshConfig

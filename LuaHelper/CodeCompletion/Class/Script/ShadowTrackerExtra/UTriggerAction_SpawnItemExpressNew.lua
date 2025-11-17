@@ -1,0 +1,5 @@
+---@class UTriggerAction_SpawnItemExpressNew:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field SpawnItemExpressNewCfg FSpawnItemExpressNewCfg
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils
+---@field SpotDataSerialize FUAESpotDataSerialize

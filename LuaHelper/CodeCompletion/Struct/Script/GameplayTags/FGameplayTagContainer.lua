@@ -1,0 +1,3 @@
+---@class FGameplayTagContainer
+---@field GameplayTags ULuaArrayHelper @包含GameplayTag的数组;// Change to VisibleAnywhere after fixing up games
+---@field ParentTags ULuaArrayHelper @除 GameplayTags 之外的父级GameplayTag的数组，用于加速父级搜索。 可能包含重复项。

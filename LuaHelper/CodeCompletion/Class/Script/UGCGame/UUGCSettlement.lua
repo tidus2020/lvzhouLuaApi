@@ -1,0 +1,1 @@
+---@class UUGCSettlement:UPVESettlement

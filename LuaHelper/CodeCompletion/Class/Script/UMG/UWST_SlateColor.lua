@@ -1,0 +1,2 @@
+---@class UWST_SlateColor:UWigetSkinType
+---@field Value FSlateColor

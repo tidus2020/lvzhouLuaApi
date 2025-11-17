@@ -1,0 +1,5 @@
+---@class EESPlayerType
+---@field None int32
+---@field Normal int32
+---@field UnderCover int32
+---@field Mecha int32

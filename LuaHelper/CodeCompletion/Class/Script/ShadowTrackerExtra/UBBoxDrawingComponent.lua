@@ -1,0 +1,3 @@
+---@class UBBoxDrawingComponent:UPrimitiveComponent
+---@field UpdateBoundingBoxColor:fun(NewColor:FLinearColor,bMarkRenderStateDirty:bool)
+---@field BoundingBoxColor FLinearColor

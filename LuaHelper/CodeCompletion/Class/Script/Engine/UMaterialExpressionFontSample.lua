@@ -1,0 +1,3 @@
+---@class UMaterialExpressionFontSample:UMaterialExpression
+---@field Font UFont
+---@field FontTexturePage int32

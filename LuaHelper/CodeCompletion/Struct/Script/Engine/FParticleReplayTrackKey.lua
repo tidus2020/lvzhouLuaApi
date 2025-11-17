@@ -1,0 +1,4 @@
+---@class FParticleReplayTrackKey
+---@field Time float
+---@field Duration float
+---@field ClipIDNumber int32

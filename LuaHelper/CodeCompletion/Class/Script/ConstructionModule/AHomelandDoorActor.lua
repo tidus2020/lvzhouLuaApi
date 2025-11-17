@@ -1,0 +1,8 @@
+---@class AHomelandDoorActor:APUBGDoor
+---@field OnHomelandDataFinishPostInit:fun(HomeData:UHomelandData)
+---@field OnRep_ConstructData:fun()
+---@field PlayShow:fun(State:EHomelandActivityState)
+---@field OnRep_ActivitySwitch:fun()
+---@field IsInClient:fun():bool
+---@field ActivitySwitch EHomelandActivityState
+---@field ConstructData FConstructActorData

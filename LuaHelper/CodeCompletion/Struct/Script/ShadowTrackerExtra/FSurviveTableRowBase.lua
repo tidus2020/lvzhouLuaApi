@@ -1,0 +1,3 @@
+---@class FSurviveTableRowBase
+---@field ID int32
+---@field PickUpSoundID int32

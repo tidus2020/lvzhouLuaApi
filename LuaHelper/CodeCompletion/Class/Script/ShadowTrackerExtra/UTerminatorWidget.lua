@@ -1,0 +1,12 @@
+---@class UTerminatorWidget:UUAEUserWidget
+---@field SetBaseCharacter:fun(BC:ASTExtraBaseCharacter)
+---@field Limit FVector4
+---@field LocOffset FVector
+---@field UIOffset FVector2D
+---@field UITeamOffset FVector2D
+---@field rightPlus int32
+---@field heightPlus int32
+---@field CanvasPanel UCanvasPanelSlot
+---@field STExtraPlayerController ASTExtraPlayerController
+---@field BaseCharacter ASTExtraBaseCharacter
+---@field MarkCanvas UCanvasPanel

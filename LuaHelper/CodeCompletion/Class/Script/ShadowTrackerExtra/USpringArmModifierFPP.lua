@@ -1,0 +1,3 @@
+---@class USpringArmModifierFPP:USpringArmModifier
+---@field SetFPPCameraDataEnableBlueprint:fun(CameraDataType:EFPPCameraDataType,IsEnable:bool):bool
+---@field SetFPPCameraDataEnable:fun(CameraDataType:EFPPCameraDataType,IsEnable:bool)

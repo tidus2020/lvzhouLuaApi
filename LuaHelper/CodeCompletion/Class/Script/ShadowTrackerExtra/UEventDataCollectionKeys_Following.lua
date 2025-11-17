@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_Following:UEventDataCollectionKeys
+---@field GetFolloweeOpenId fun(ReturnValue:FString)
+---@field GetFollowerOpenId fun(ReturnValue:FString)
+---@field GetFollowType fun(ReturnValue:FString)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDogInWater
+---@field Add:fun(Callback:fun(InWater:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InWater:bool),DelegateWrapper:UObject)

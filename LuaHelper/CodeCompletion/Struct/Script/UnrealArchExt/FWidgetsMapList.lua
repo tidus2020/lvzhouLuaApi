@@ -1,0 +1,2 @@
+---@class FWidgetsMapList
+---@field Widgets ULuaArrayHelper

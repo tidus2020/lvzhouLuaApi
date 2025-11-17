@@ -1,0 +1,7 @@
+---@class FNetSequenceInfo
+---@field NetGUIDValue uint32
+---@field SequenceType ENetSequenceType
+---@field FieldName FName
+---@field ContentNumBytes int32
+---@field ContentNumBits int32
+---@field Content ULuaArrayHelper

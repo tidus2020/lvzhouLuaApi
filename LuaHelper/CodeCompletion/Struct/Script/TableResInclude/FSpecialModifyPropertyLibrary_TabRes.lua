@@ -1,0 +1,4 @@
+---@class FSpecialModifyPropertyLibrary_TabRes
+---@field ModifyID int32
+---@field Type int32
+---@field pecialModifyPropertyDesc FString

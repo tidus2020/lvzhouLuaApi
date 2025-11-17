@@ -1,0 +1,3 @@
+---@class FForceSetReverseData_AIHost
+---@field IndexRangeStart int32
+---@field IndexRangeEnd int32

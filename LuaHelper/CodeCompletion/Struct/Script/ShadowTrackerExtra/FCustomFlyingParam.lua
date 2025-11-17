@@ -1,0 +1,22 @@
+---@class FCustomFlyingParam
+---@field MaxDownSpeed float
+---@field FinalMaxSpeed float
+---@field Gravity float
+---@field HorizonalAccLockTime float
+---@field MaxUpSpeedCurveStand UCurveFloat
+---@field MaxUpSpeedCurve UCurveFloat
+---@field MaxUpSpeedSprint UCurveFloat
+---@field MaxHorizontalSpeedCurveRun UCurveFloat
+---@field MaxHorizontalSpeedCurveSprint UCurveFloat
+---@field HorizontalAccelerationFactorCurve UCurveFloat
+---@field HorizontalAccelerationFactorCurveSprint UCurveFloat
+---@field AccelerationUpCurve UCurveFloat
+---@field AccelerationDownCurve UCurveFloat
+---@field AccelerationUpCurveSprint UCurveFloat
+---@field AccelerationDownCurveSprint UCurveFloat
+---@field bVerticleMaxSpeedCheckGravity bool
+---@field LateralFriction float
+---@field VerticalFriction float
+---@field bRecalcRealVelocity bool
+---@field bUseUpCurveInNoneFlag bool
+---@field bTrustClient bool

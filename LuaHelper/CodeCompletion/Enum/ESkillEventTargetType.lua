@@ -1,0 +1,2 @@
+---@class ESkillEventTargetType
+---@field ESkillEventCampRelationType_Self int32

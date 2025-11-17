@@ -1,0 +1,24 @@
+---@class UInputRecordComponent:UActorComponent
+---@field ServerInit_RPC:fun(Postion:FVector,ItemData:ULuaArrayHelper)
+---@field GetCurrentFrame:fun():int32
+---@field GetContentPath:fun():FString
+---@field StopPlay:fun()
+---@field StartPlay:fun(FilePath:FString)
+---@field StopRecoder:fun(FilePath:FString)
+---@field StartRecoder:fun()
+---@field OnPreStartPlay ULuaMulticastDelegateOnPreStartPlay
+---@field OnStartPlayInner ULuaMulticastDelegateOnStartPlayInner
+---@field OnStopPlay ULuaMulticastDelegateOnStopPlay
+---@field OnCompareDataFinish ULuaMulticastDelegateOnCompareDataFinish
+---@field OnTickDebugError ULuaMulticastDelegateOnTickDebugError
+---@field OnServerStartInit ULuaMulticastDelegateOnServerStartInit
+---@field FixedRandomStream FRandomStream
+---@field FixedFPS float
+---@field bShouldSetFPS bool
+---@field AddStartItem ULuaArrayHelper
+---@field LastFileName FString
+---@field StartDelayFrame int32
+---@field DelayInitFrame int32
+---@field KeyData URecorderDataInputBase
+---@field ScriptData URecoderData_Script
+---@field NetObject ULuaArrayHelper

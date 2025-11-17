@@ -1,0 +1,8 @@
+---@class ASTExtraProp:AActor
+---@field bKeepRelevantWhenHiddenInGame bool
+---@field OwnerPlayer ASTExtraBaseCharacter
+---@field LastOwnerPlayer ASTExtraBaseCharacter
+---@field OriginTrans FTransform
+---@field PropAttachSocket FName
+---@field EquipSound UAkAudioEvent
+---@field UnEquipSound UAkAudioEvent

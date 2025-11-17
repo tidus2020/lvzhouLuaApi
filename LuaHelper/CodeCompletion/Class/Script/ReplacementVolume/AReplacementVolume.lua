@@ -1,0 +1,5 @@
+---@class AReplacementVolume:AVolume
+---@field Settings FReplacementMeshSettings
+---@field Id FGuid
+---@field ReplacementMesh AStaticMeshActor
+---@field OriginalActors ULuaArrayHelper

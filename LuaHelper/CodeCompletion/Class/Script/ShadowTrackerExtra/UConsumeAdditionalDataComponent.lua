@@ -1,0 +1,21 @@
+---@class UConsumeAdditionalDataComponent:UActorComponent
+---@field CheckConsume:fun():bool
+---@field ConsumeOff:fun()
+---@field ConsumeOn:fun()
+---@field OnSelectItemDelegate__DelegateSignature:fun(DefineItemID:FItemDefineID)
+---@field OnConsumeStartDelegate__DelegateSignature:fun(DefineItemID:FItemDefineID)
+---@field OnConsumeFinishDelegate__DelegateSignature:fun(DefineItemID:FItemDefineID)
+---@field ItemID int32
+---@field Type int32
+---@field AdditionalDataMaxName FString
+---@field AdditionalDataName FString
+---@field AdditionalDataConsumeSpeed FString
+---@field LowValueRatio float
+---@field LowValuePromptID int32
+---@field UsedUpPromptID int32
+---@field IsAutoSelect bool
+---@field ConsumeFinishDelegate ULuaMulticastDelegateConsumeFinishDelegate
+---@field ConsumeStartDelegate ULuaMulticastDelegateConsumeStartDelegate
+---@field SelectItemDelegate ULuaMulticastDelegateSelectItemDelegate
+---@field BattleItemData FBattleItemData
+---@field BackpackComponent UBackpackComponent

@@ -1,0 +1,5 @@
+---@class FMarkPathSetting
+---@field UIBPSrcID int32
+---@field UIDescription FString
+---@field bConsiderMapVisible bool
+---@field MapMarkSwitchConfig FMapMarkSwitchConfig

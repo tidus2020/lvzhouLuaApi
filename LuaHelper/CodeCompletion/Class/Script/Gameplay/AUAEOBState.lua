@@ -1,0 +1,6 @@
+---@class AUAEOBState:APlayerState
+---@field IsPureSpectator:fun():bool
+---@field UID uint64
+---@field PlayerKey uint32
+---@field bIsPureSpectator bool
+---@field GameBaseInfo FGameBaseInfo

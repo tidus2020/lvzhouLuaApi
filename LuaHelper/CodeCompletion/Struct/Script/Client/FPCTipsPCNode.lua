@@ -1,0 +1,2 @@
+---@class FPCTipsPCNode
+---@field PCWidget FString

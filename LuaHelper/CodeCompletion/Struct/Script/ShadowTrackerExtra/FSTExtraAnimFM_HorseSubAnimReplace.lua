@@ -1,0 +1,3 @@
+---@class FSTExtraAnimFM_HorseSubAnimReplace
+---@field CurrentWeaponAnimUID FHorseWeaponAnimTypeConfig
+---@field bCurrentNeedScopeSubAnim bool

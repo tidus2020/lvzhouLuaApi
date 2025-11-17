@@ -1,0 +1,5 @@
+---@class UGSListener_OnBulletHitOnce:USTNewbieGuideSuccessListenerBase
+---@field TimerFunction:fun()
+---@field OnBulletHitOnce:fun(BulletHitInfo:FBulletHitInfoUploadData,Weapon:ASTExtraShootWeapon)
+---@field MultiBulletWeaponDelayDisableTime float
+---@field CachedWeapon ASTExtraShootWeapon

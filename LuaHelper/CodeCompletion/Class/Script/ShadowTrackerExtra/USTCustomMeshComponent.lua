@@ -1,0 +1,7 @@
+---@class USTCustomMeshComponent:UStaticMeshComponent
+---@field RebuildBodyWithCollisionTraceFlag:fun(flag:ECollisionTraceFlag)
+---@field SetCollisionTraceFlag:fun(flag:ECollisionTraceFlag)
+---@field CheckAnyOverlappingActor:fun(world:UWorld,tranx:FTransform):bool
+---@field ObjectsForChecking ULuaArrayHelper
+---@field ObjectsNamesForIgnore ULuaArrayHelper
+---@field InitCollisionType ECollisionTraceFlag

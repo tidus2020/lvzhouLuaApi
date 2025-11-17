@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterBeginPlayDelegate
+---@field Add:fun(Callback:fun(InCharacter:AUAECharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InCharacter:AUAECharacter),DelegateWrapper:UObject)

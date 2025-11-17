@@ -1,0 +1,3 @@
+---@class FBoxingChampionAirdropBoxConfig
+---@field AirdropBoxCount int32
+---@field MarkActorTemplate UClass

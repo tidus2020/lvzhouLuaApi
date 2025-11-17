@@ -1,0 +1,7 @@
+---@class FAvoidanceBoxTraceSettings
+---@field TraceForwardOffset float
+---@field TraceLength float
+---@field TraceHalfSize FVector
+---@field TraceOrientation FRotator
+---@field TopSpeedTraceSizeMultiplier float
+---@field TopSpeed float

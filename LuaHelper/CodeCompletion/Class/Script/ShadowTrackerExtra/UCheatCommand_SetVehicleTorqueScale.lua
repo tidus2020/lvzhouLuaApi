@@ -1,0 +1,3 @@
+---@class UCheatCommand_SetVehicleTorqueScale:UCheatCommand
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):float
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InTorqueScale:float):FCheatCommandInfo

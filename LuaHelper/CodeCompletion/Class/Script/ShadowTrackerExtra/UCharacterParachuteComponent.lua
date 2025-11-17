@@ -1,0 +1,144 @@
+---@class UCharacterParachuteComponent:UActorComponent
+---@field SendClientLogToServer:fun(PlayerKey:uint32,MovementActive:bool,MovementMode:int32,MovementVelocity:FVector)
+---@field OnClientSwitchToNewServerDelegate:fun()
+---@field Set_UseGmMovedCharacter:fun(InUseGmMovedCharacter:bool)
+---@field Set_UseServerAuthorize:fun(InUseServerAuthor:bool)
+---@field OnOwnerEnterPawnState:fun(NewState:EPawnState)
+---@field UnRegistOwnerEnterPawnStateDelegate:fun()
+---@field RegistOwnerEnterPawnStateDelegate:fun()
+---@field StopLandingState:fun()
+---@field ClearLandingTimer:fun()
+---@field StartLandingTimer:fun()
+---@field StatePCParachuteOpenExit:fun()
+---@field StatePCParachuteOpenExecute:fun()
+---@field StatePCParachuteOpenEnter:fun()
+---@field OnStatePCFightEnter:fun()
+---@field UpdateLandingRotation:fun(CameraWorldRotation:FRotator)
+---@field GetParachuteLandingVelocity:fun():FVector
+---@field CalParachuteLandingVelocity:fun():FVector
+---@field SetFinishLandPerformance:fun(InFinishLandPerformance:bool)
+---@field IsFinishLandPerformance:fun():bool
+---@field InheritLandingVelocity:fun()
+---@field UpdateLandingState:fun(DeltaTime:float)
+---@field SetStartLandPerformance:fun(InStartLandPerformance:bool)
+---@field IsLandingPerformance:fun():bool
+---@field IsStartLandPerformance:fun():bool
+---@field TickParachuteComponent:fun(DeltaTime:float,ThrottleInput:float,SteeringInput:float,ControlRotation:FRotator)
+---@field InvalidateAdjustFollowerLocation:fun()
+---@field AdjustFollowerLocation:fun()
+---@field StopParachute:fun()
+---@field StartParachute:fun()
+---@field BPPostNetReceiveNewState:fun()
+---@field PostNetReceiveNewState:fun()
+---@field VerifyClientTimeStamp:fun(TimeStamp:float):bool
+---@field GetReplicatedRightInput:fun():float
+---@field GetReplicatedForwardInput:fun():float
+---@field UpdateRotation:fun(DeltaTime:float,ThrottleInput:float,SteerInput:float,State:EParachuteState,ControlRotation:FRotator)
+---@field UpdateParachuteState:fun(DeltaTime:float,ThrottleInput:float,SteerInput:float,State:EParachuteState,ControlRotation:FRotator)
+---@field OnPreReconnectOnServer:fun()
+---@field UpdateParachuteOpenedRotation:fun(InputForward:float,InputRight:float,DeltaTime:float)
+---@field CalParachuteOpenedVelocity:fun(InputForward:float,InputRight:float,DeltaTime:float):FVector
+---@field UpdateFreeFallRotation:fun(CameraWorldRotation:FRotator,InputForward:float,InputRight:float,DeltaTime:float)
+---@field CalFreeFallVelocity:fun(InputForward:float,InputRight:float,DeltaTime:float):FVector
+---@field ResetVelocity:fun()
+---@field CurrentDiveRate float
+---@field HorizontalSpeedModifier float
+---@field VerticalSpeedModifier float
+---@field FreeFall_InputTriggerThreshold float
+---@field FreeFall_AcceFall float
+---@field FreeFall_MaxFreeFallSpeed float
+---@field FreeFall_MaxFallSpeedChangeAccel float
+---@field FreeFall_AcceForward float
+---@field FreeFall_MaxForwardSpeed float
+---@field FreeFall_MaxForwardExtraFallSpeed float
+---@field FreeFall_AcceRight float
+---@field FreeFall_MaxRightSpeed float
+---@field FreeFall_MaxRightExtraFallSpeed float
+---@field FreeFall_MaxPitchForwardAngle float
+---@field FreeFall_MaxPitchBackAngle float
+---@field FreeFall_RotationYawInterpSpeed float
+---@field FreeFall_RotationPitchInterpSpeed float
+---@field DifferencePitchBetweenCharcterAndCamera float
+---@field FreeFall_MinDiveAngle float
+---@field FreeFall_DiveExtraAcceFall float
+---@field FreeFall_MaxDiveExtraFallSpeed float
+---@field bOpened_EnableInputMode8Dirs bool
+---@field Opened_AcceFall float
+---@field Opened_MaxFreeFallSpeed float
+---@field Opened_AcceForward float
+---@field Opened_MaxForwardSpeed float
+---@field Opened_MaxBackwardSpeed float
+---@field Opened_MaxForwardExtraFallSpeed float
+---@field Opened_MaxBackExtraFallSpeed float
+---@field Opened_GlidingSpeedRemainPercent float
+---@field Opened_AcceRight float
+---@field Opened_MaxRightSpeed float
+---@field Opened_MaxLeftRightExtraFallSpeed float
+---@field Opened_MaxRollAngle float
+---@field Opened_MaxPitchForwardAngle float
+---@field Opened_MaxPitchBackAngle float
+---@field Opened_MaxYawAngleSpeed float
+---@field Opened_RotationInterpSpeed float
+---@field CurrentFallSpeed float
+---@field AllowMaxDiatanceAtServer float
+---@field AllowVelocityZErrorTolerance float
+---@field AllowVelocityXYErrorTolerance float
+---@field CorrectClientInterval float
+---@field MaxCorrectionTimes int32
+---@field LastCorrectionTime float
+---@field CorrectionTimes int32
+---@field MaxErrorCheckTimes int32
+---@field OnceCheckTime float
+---@field CachedErrorCheckTimes int32
+---@field CachedStartCheckTime float
+---@field CachedLastLoc FVector
+---@field CachedStartCheckLoc FVector
+---@field ParachuteCorrectionData FParachuteCorrectionData
+---@field bIsPauseTick bool
+---@field bParaglidingMode bool
+---@field CheatingPunishTime float
+---@field bUseCompressedInputRpc bool
+---@field DisabledAutoParachutePawnState ULuaArrayHelper
+---@field DisabledManualParachutePawnState ULuaArrayHelper
+---@field FollowerDist float
+---@field ReletiveStaticNearbyDistanceSquare float
+---@field bEnableAutoParachute bool
+---@field AutoParachuteFallingTime float
+---@field AutoParachuteHeight float
+---@field CachedAutoParachuteFallingTime float
+---@field CachedAutoParachuteCondition bool
+---@field ManualParachuteHeight float
+---@field ManualParachuteCheckInterval float
+---@field ManualParachuteUIName FName
+---@field bShowManualParachuteBtn bool
+---@field CachedManualParachuteCheckInterval float
+---@field LaunchVelocity FVector
+---@field ParachuteStuckCheckInterval float
+---@field ParachuteStuckDisThreshold float
+---@field ParachuteStuckHeightThreshold float
+---@field ParachuteCutFallingMaxDamage float
+---@field ParachuteStuckCheckDeltaTime float
+---@field ParachuteStuckCheckLoc FVector
+---@field bRollLandingPerformance bool
+---@field bStartLandPerformance bool
+---@field bFinishLandPerformance bool
+---@field LandingPerformanceTime float
+---@field LandingRollBaseSpeed float
+---@field LandingRollZSpeed float
+---@field LandingRollSpeedCurve UCurveFloat
+---@field LandingRollBlendYawCurve UCurveFloat
+---@field LandingWalkBaseSpeed float
+---@field LandingWalkZSpeed float
+---@field LandingWalkSpeedCurve UCurveFloat
+---@field LandingWalkBlendYawCurve UCurveFloat
+---@field RollLandingPerformanceTime float
+---@field WalkLandingPerformanceTime float
+---@field TimerHandler_Landing FTimerHandle
+---@field InterruptLandingPawnStates ULuaArrayHelper
+---@field TickParachuteStateIntervalBigWorld float
+---@field LowHeightThreshold float
+---@field HighHeightThreshold float
+---@field LowTickTime float
+---@field HighTickTime float
+---@field ForwardDiffHeightThreshold float
+---@field DelayClearParachuteTime float

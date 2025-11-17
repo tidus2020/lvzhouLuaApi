@@ -1,0 +1,4 @@
+---@class FMapMarkCompositeSwitchData
+---@field CategoryID int32
+---@field ItemDescription FText
+---@field MarkConfigArray ULuaArrayHelper

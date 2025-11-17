@@ -1,0 +1,2 @@
+---@class UEventDataCollectionValues_UnderEnermyAttack_HurtAim:UEventDataCollectionValues
+---@field Get fun(AttackerSTExtraBaseCharacter:ASTExtraBaseCharacter,DamageCauser:AActor):FString

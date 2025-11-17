@@ -1,0 +1,6 @@
+---@class ULimitationInterface:UInterface
+---@field GetGameplayTags:fun():FGameplayTagContainer
+---@field SetEffectShow:fun(IsShow:bool)
+---@field IsRendering:fun(Tolerance:float):bool
+---@field GetOwnActor:fun():AActor
+---@field GetPriority:fun():int32

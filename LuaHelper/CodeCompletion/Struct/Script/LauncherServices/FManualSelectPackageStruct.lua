@@ -1,0 +1,3 @@
+---@class FManualSelectPackageStruct
+---@field SelectedObjects ULuaArrayHelper
+---@field MountPaths ULuaMapHelper

@@ -1,0 +1,12 @@
+---@class UThumbnailManager:UObject
+---@field RenderableThumbnailTypes ULuaArrayHelper
+---@field NotSupported FThumbnailRenderingInfo
+---@field EditorCube UStaticMesh
+---@field EditorSphere UStaticMesh
+---@field EditorCylinder UStaticMesh
+---@field EditorPlane UStaticMesh
+---@field EditorSkySphere UStaticMesh
+---@field FloorPlaneMaterial UMaterial
+---@field AmbientCubemap UTextureCube
+---@field CheckerboardTexture UTexture2D
+---@field ThumbnailManagerClassName FString

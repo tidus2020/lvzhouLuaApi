@@ -1,0 +1,4 @@
+---@class UPriorityChooseTargetConfig_Player:UPriorityChooseTargetConfig
+---@field HealthyPlayerPriority int32
+---@field bCanChooseNearDeathPlayer bool
+---@field NearDeathPlayerPriority int32

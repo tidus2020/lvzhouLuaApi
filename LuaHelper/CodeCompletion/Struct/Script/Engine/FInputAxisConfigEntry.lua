@@ -1,0 +1,3 @@
+---@class FInputAxisConfigEntry
+---@field AxisKeyName FName
+---@field AxisProperties FInputAxisProperties

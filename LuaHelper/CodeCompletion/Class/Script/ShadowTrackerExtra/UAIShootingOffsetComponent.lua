@@ -1,0 +1,2 @@
+---@class UAIShootingOffsetComponent:UActorComponent
+---@field AIShootingCenterOffset FVector

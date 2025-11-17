@@ -1,0 +1,5 @@
+---@class FAsianCheckPointInfo
+---@field CheckPointID uint8
+---@field CheckPointType ECheckPointType
+---@field TargetScore int32
+---@field Location FVector

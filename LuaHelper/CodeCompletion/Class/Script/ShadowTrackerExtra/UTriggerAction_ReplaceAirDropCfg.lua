@@ -1,0 +1,2 @@
+---@class UTriggerAction_ReplaceAirDropCfg:UTriggerAction
+---@field ReplaceCfg ULuaMapHelper

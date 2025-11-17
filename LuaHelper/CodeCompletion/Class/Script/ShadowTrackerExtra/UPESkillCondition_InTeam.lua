@@ -1,0 +1,4 @@
+---@class UPESkillCondition_InTeam:UPESkillConditionBase
+---@field CheckCondition:fun():bool
+---@field CompareOperation ECompareOperation
+---@field LiveTeamMateCount int32

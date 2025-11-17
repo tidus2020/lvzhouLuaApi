@@ -1,0 +1,8 @@
+---@class ArrayLabelEnum
+---@field ArrayIndex0 int32
+---@field ArrayIndex1 int32
+---@field ArrayIndex2 int32
+---@field ArrayIndex3 int32
+---@field ArrayIndex4 int32
+---@field ArrayIndex5 int32
+---@field ArrayIndex_MAX int32

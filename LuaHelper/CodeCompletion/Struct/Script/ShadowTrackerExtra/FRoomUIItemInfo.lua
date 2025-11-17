@@ -1,0 +1,7 @@
+---@class FRoomUIItemInfo
+---@field OwnerUID uint64
+---@field RoomID int32
+---@field HasNumbers uint8
+---@field MaxNumbers uint8
+---@field RoomState uint8
+---@field UIDS ULuaArrayHelper

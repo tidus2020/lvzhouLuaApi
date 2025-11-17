@@ -1,0 +1,2 @@
+---@class UUGCMobileObjectPool:UObject
+---@field ObjectGroupMap ULuaMapHelper

@@ -1,0 +1,6 @@
+---@class EFBXTestPlanActionType
+---@field Import int32
+---@field Reimport int32
+---@field AddLOD int32
+---@field ReimportLOD int32
+---@field ImportReload int32

@@ -1,0 +1,12 @@
+---@class FWeaponModuleModifyAttrCacheData
+---@field AttrID int32
+---@field AttrType EWeaponModuleModifyAttrType
+---@field AttrName FString
+---@field ModifyAttrName FString
+---@field ModifyOp int32
+---@field bRepClient bool
+---@field FinalModifyValue float
+---@field EnableAttrNeededPlayerStateList ULuaArrayHelper
+---@field EnableAttrFatalPlayerStateList ULuaArrayHelper
+---@field EnableAttrNoLessPlayerStateList ULuaArrayHelper
+---@field bHasExtraEnableCondition bool

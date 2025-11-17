@@ -1,0 +1,4 @@
+---@class AOnlineBeacon:AActor
+---@field BeaconConnectionInitialTimeout float
+---@field BeaconConnectionTimeout float
+---@field NetDriver UNetDriver

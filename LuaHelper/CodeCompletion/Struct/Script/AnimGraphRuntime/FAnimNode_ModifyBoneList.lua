@@ -1,0 +1,6 @@
+---@class FAnimNode_ModifyBoneList
+---@field BoneListTransforms FBoneListTransforms
+---@field SpaceMode EBatchModifySpace
+---@field bEnableTranslation bool
+---@field bEnableRotation bool
+---@field bEnableScale bool

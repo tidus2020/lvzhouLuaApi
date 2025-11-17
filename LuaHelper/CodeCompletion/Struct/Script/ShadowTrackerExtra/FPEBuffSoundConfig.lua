@@ -1,0 +1,2 @@
+---@class FPEBuffSoundConfig
+---@field AttachSound UAkAudioEvent

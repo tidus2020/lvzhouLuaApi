@@ -1,0 +1,5 @@
+---@class EMarkState
+---@field Mark_None int32
+---@field Mark_Used int32
+---@field Mark_NotUsed int32
+---@field Count int32

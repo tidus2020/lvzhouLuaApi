@@ -1,0 +1,2 @@
+---@class UEquipBoxGeneratorComponent:USpotSceneComponent
+---@field Weight int32

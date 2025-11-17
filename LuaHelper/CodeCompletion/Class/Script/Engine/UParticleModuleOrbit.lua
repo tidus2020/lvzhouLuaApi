@@ -1,0 +1,8 @@
+---@class UParticleModuleOrbit:UParticleModuleOrbitBase
+---@field ChainMode EOrbitChainMode
+---@field OffsetAmount FRawDistributionVector
+---@field OffsetOptions FOrbitOptions
+---@field RotationAmount FRawDistributionVector
+---@field RotationOptions FOrbitOptions
+---@field RotationRateAmount FRawDistributionVector
+---@field RotationRateOptions FOrbitOptions

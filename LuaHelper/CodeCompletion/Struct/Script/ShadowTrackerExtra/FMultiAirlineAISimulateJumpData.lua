@@ -1,0 +1,5 @@
+---@class FMultiAirlineAISimulateJumpData
+---@field CandicateAICs ULuaArrayHelper
+---@field JumpCount int32
+---@field JumpTimeElapse float
+---@field NextJumpTime float

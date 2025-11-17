@@ -1,0 +1,7 @@
+---@class FFlowLightMatParamInput
+---@field GenderType EFlowLightGenderType
+---@field MatSlotName FString
+---@field MatParamName FString
+---@field bUseFloatCurve bool
+---@field ValueFloatCurve UCurveFloat
+---@field ValueLinearColorCurve UCurveLinearColor

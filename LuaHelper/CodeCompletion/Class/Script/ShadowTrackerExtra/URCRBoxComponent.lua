@@ -1,0 +1,20 @@
+---@class URCRBoxComponent:UBoxComponent
+---@field Index uint8
+---@field Group uint8
+---@field BoxType ERCRBoxType
+---@field OutDirection FVector
+---@field ForbidBuildOutDirection bool
+---@field BoxConnectionThicknessPading float
+---@field ForbidBoxExpanding bool
+---@field TriggerBoxExpanding bool
+---@field BoxExpandingPading float
+---@field TriggerBoxDownZ bool
+---@field BoxDownZ float
+---@field TriggerBoxX bool
+---@field BoxX float
+---@field TriggerBoxY bool
+---@field BoxY float
+---@field TriangulationVertexBuffer ULuaArrayHelper
+---@field TriangulationIndexBuffer ULuaArrayHelper
+---@field TextMaterial UMaterialInterface
+---@field Font UFont

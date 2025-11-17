@@ -1,0 +1,4 @@
+---@class EUGCItemSpawnerManagerStartCondition
+---@field None int32
+---@field Event int32
+---@field FunctionCall int32

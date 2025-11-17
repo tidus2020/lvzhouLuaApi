@@ -1,0 +1,5 @@
+---@class UBTService_MyriapodVehicleTurnAround:UBTService
+---@field bRide bool
+---@field IsTurningAroundInPlaceBlackBoardKey FBlackboardKeySelector
+---@field CheckSpaceBoxHalfExtent FVector
+---@field CheckSpaceBoxLocationOffset FVector

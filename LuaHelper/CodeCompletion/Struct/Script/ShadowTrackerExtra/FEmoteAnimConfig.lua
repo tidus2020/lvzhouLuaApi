@@ -1,0 +1,6 @@
+---@class FEmoteAnimConfig
+---@field NameTag FName
+---@field AnimAsset UAnimationAsset
+---@field NoSprayerAnimAsset UAnimationAsset
+---@field EmoteCameraAnimation UCameraAnim
+---@field EmoteCameraAnimationLongScreen UCameraAnim

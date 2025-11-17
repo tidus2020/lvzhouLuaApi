@@ -1,0 +1,6 @@
+---@class FExtendTaskState
+---@field FExtendTaskState_None int32
+---@field FExtendTaskState_InProgress int32
+---@field FExtendTaskState_Finished int32
+---@field FExtendTaskState_Awarded int32
+---@field FExtendTaskState_Failed int32

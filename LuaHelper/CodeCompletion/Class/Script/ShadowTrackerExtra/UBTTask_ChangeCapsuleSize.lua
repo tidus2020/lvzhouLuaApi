@@ -1,0 +1,8 @@
+---@class UBTTask_ChangeCapsuleSize:UBTTaskNode
+---@field ChangePawnKey FBlackboardKeySelector
+---@field bResetCapsuleSize bool
+---@field CapsuleRadius float
+---@field CapsuleHalfHeight float
+---@field SetCapsuleFunctionName FName
+---@field bSetAgentType bool
+---@field AgentType int32

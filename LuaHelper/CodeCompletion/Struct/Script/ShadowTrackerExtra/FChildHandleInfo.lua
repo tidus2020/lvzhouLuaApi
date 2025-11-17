@@ -1,0 +1,3 @@
+---@class FChildHandleInfo
+---@field ChildHandle UBackpackAvatarHandle
+---@field ParentSlot int32

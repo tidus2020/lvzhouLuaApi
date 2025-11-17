@@ -1,0 +1,18 @@
+---@class URetainerBox:UContentWidget
+---@field SetTextureParameter:fun(TextureParameter:FName)
+---@field SetEffectMaterial:fun(EffectMaterial:UMaterialInterface)
+---@field GetEffectMaterial:fun():UMaterialInstanceDynamic
+---@field RequestRender:fun()
+---@field SetUsedForTickAdapter:fun(bValue:bool)
+---@field EnableHittestRecordOpt:fun(bEnable:bool)
+---@field SetRenderPhase:fun(InPhase:int32,InPhaseCount:int32)
+---@field EnableCachedRender:fun(bEnable:bool)
+---@field DisableCache bool
+---@field RenderOnInvalidation bool
+---@field RenderOnPhase bool
+---@field Phase int32
+---@field PhaseCount int32
+---@field bHittestRecordOpt bool
+---@field bUsedForTickAdapter bool
+---@field EffectMaterial UMaterialInterface
+---@field TextureParameter FName

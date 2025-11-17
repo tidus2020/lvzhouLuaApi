@@ -1,0 +1,2 @@
+---@class AAvatarShowcaseSyncActor_SpecifyWeapon:AAvatarShowcaseSyncActor
+---@field Level_PoseAndWeaponID ULuaArrayHelper

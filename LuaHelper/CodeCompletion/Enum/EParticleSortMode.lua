@@ -1,0 +1,7 @@
+---@class EParticleSortMode
+---@field PSORTMODE_None int32
+---@field PSORTMODE_ViewProjDepth int32
+---@field PSORTMODE_DistanceToView int32
+---@field PSORTMODE_Age_OldestFirst int32
+---@field PSORTMODE_Age_NewestFirst int32
+---@field PSORTMODE_MAX int32

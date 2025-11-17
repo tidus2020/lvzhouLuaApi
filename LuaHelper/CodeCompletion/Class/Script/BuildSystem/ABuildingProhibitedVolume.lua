@@ -1,0 +1,1 @@
+---@class ABuildingProhibitedVolume:AVolume

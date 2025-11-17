@@ -1,0 +1,3 @@
+---@class FRenderItem
+---@field RenderKey FString
+---@field RenderValue float

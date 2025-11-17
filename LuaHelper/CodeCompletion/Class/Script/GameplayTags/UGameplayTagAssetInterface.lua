@@ -1,0 +1,5 @@
+---@class UGameplayTagAssetInterface:UInterface
+---@field HasAnyMatchingGameplayTags:fun(TagContainer:FGameplayTagContainer):bool
+---@field HasAllMatchingGameplayTags:fun(TagContainer:FGameplayTagContainer):bool
+---@field HasMatchingGameplayTag:fun(TagToCheck:FGameplayTag):bool
+---@field GetOwnedGameplayTags:fun(TagContainer:FGameplayTagContainer):FGameplayTagContainer

@@ -1,0 +1,3 @@
+---@class UParticleModuleAccelerationDragScaleOverLife:UParticleModuleAccelerationBase
+---@field DragScale_DEPRECATED UDistributionFloat
+---@field DragScaleRaw FRawDistributionFloat

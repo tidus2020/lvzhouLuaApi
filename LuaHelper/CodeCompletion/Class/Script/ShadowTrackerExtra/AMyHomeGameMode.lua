@@ -1,0 +1,1 @@
+---@class AMyHomeGameMode:AParallelWorldGameMode

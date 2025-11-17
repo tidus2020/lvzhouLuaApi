@@ -1,0 +1,6 @@
+---@class FSwarmAlertMessage
+---@field JobGuid FGuid
+---@field AlertLevel uint8
+---@field ObjectGuid FGuid
+---@field TypeId int32
+---@field TextMessage FString

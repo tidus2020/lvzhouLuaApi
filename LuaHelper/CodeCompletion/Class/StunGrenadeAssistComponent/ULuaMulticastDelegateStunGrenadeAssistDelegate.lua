@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateStunGrenadeAssistDelegate
+---@field Add:fun(Callback:fun(Killer:ASTExtraPlayerState,Victim:ASTExtraPlayerState,Assist:ASTExtraPlayerState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Killer:ASTExtraPlayerState,Victim:ASTExtraPlayerState,Assist:ASTExtraPlayerState),DelegateWrapper:UObject)

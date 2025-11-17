@@ -1,0 +1,3 @@
+---@class ERespawnPointType
+---@field Plane int32
+---@field BornPoint int32

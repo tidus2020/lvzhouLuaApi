@@ -1,0 +1,5 @@
+---@class FMovieSceneTimelinessEventTemplate
+---@field StartEvent FMovieSceneEvent
+---@field EndEvent FMovieSceneEvent
+---@field bFireEventsWhenForwards uint8
+---@field bFireEventsWhenBackwards uint8

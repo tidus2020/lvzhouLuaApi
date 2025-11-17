@@ -1,0 +1,7 @@
+---@class FDayNightRandomConfig
+---@field WeatherSequence UWeatherSequence
+---@field Probability float
+---@field DurationHours float
+---@field bWithRestriction bool
+---@field RestrictionUpperBound float
+---@field RestrictionLowerBound float

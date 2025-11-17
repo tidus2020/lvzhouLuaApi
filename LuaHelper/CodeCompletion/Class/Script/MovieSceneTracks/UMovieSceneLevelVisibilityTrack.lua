@@ -1,0 +1,2 @@
+---@class UMovieSceneLevelVisibilityTrack:UMovieSceneNameableTrack
+---@field Sections ULuaArrayHelper

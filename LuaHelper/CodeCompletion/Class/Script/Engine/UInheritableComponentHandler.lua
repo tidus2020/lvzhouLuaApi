@@ -1,0 +1,3 @@
+---@class UInheritableComponentHandler:UObject
+---@field Records ULuaArrayHelper
+---@field UnnecessaryComponents ULuaArrayHelper

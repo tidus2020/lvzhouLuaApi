@@ -1,0 +1,2 @@
+---@class UK2Node_CommutativeAssociativeBinaryOperator:UK2Node_CallFunction
+---@field NumAdditionalInputs int32

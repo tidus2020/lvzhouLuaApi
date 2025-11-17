@@ -1,0 +1,3 @@
+---@class UNavLinkDefinition:UObject
+---@field Links ULuaArrayHelper
+---@field SegmentLinks ULuaArrayHelper

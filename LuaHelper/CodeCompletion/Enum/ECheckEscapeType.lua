@@ -1,0 +1,5 @@
+---@class ECheckEscapeType
+---@field NoCheck int32
+---@field CheckGlobal int32
+---@field CheckTeam int32
+---@field WarmGame int32

@@ -1,0 +1,6 @@
+---@class FSimulatorMovementProxy
+---@field MovementOwner USTCharacterMovementComponent
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field AutonomousCharacter ASTExtraBaseCharacter
+---@field Controller ASTExtraPlayerController
+---@field Configs ULuaArrayHelper

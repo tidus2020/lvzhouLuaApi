@@ -1,0 +1,6 @@
+---@class EDisplayWeaponType
+---@field MainWeaponOne int32
+---@field MainWeaponTwo int32
+---@field Pistol int32
+---@field Melee int32
+---@field Grenade int32

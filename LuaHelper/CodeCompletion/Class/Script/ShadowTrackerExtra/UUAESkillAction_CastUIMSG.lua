@@ -1,0 +1,13 @@
+---@class UUAESkillAction_CastUIMSG:UUAESkillAction
+---@field TargetPicker UUTSkillPicker
+---@field msg FString
+---@field module FString
+---@field ParamString FString
+---@field Undomsg FString
+---@field UndoParamString FString
+---@field Resetmsg FString
+---@field ResetParamString FString
+---@field bClearMsgCache bool
+---@field bHidenTouchInterface bool
+---@field bResetShowTouchInterface bool
+---@field bUndoShowTouchInterface bool

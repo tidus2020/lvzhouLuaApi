@@ -1,0 +1,2 @@
+---@class FVerifyInfoSwitch
+---@field MaxRecTime int32

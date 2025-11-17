@@ -1,0 +1,21 @@
+---@class AEscapeGoldenCoinManagerActor:AActor
+---@field OnEscapGoldRaceBattlePlayerDataChangedDelegate__DelegateSignature:fun(InPlayerController:ASTExtraPlayerController)
+---@field OnEscapeGamePlayerDataListChangedDelegate__DelegateSignature:fun()
+---@field OnRep_TeamDataList:fun()
+---@field FindTeamData:fun(InTeamID:int32):FEscapeGoldRaceBattleTeamInfo
+---@field FindPlayerDataWithUID:fun(InPlayerUID:uint64):FEscapeGoldRaceBattlePlayerInfo
+---@field FindPlayerData:fun(InPlayerState:ASTExtraPlayerState):FEscapeGoldRaceBattlePlayerInfo
+---@field OnPlayerGamePointChanged:fun(InPlayerController:ASTExtraPlayerController)
+---@field OnPlayerGainOtherGamePoint:fun(InPlayerController:ASTExtraPlayerController,OtherPoint:int32)
+---@field OnPlayerSubmitValueChanged:fun(InPlayerController:ASTExtraPlayerController,SubmitValue:int32)
+---@field OnPlayerSubmitNumChanged:fun(InPlayerController:ASTExtraPlayerController,SubmitNum:int32)
+---@field OnPlayerAssistNumUpdate:fun(InPlayerController:AController,AssistNum:int32,PlayerKey:int32)
+---@field OnPlayerKillNumUpdate:fun(InPlayerController:ASTExtraPlayerController,KillNum:int32)
+---@field OnPlayerPostLogin:fun(NewPlayer:APlayerController)
+---@field OnEscapeGamePlayerDataListChangedDelegate ULuaMulticastDelegateOnEscapeGamePlayerDataListChangedDelegate
+---@field KillPoint int32
+---@field AssistPoint int32
+---@field SubmitValueBatch int32
+---@field SubmitPointPerBatchValue int32
+---@field TeamDataList ULuaArrayHelper
+---@field TeamRankSequence ULuaMapHelper

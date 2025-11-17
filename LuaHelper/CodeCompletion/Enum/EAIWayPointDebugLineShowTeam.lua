@@ -1,0 +1,5 @@
+---@class EAIWayPointDebugLineShowTeam
+---@field AIWayPointDebugLineShowTeam1 int32
+---@field AIWayPointDebugLineShowTeam2 int32
+---@field AIWayPointDebugLineShowTeamOther int32
+---@field AIWayPointDebugLineShowTeamAll int32

@@ -1,0 +1,7 @@
+---@class FMovieScene3DTransformTemplateData
+---@field TranslationCurve FRichCurve
+---@field RotationCurve FRichCurve
+---@field ScaleCurve FRichCurve
+---@field ManualWeight FRichCurve
+---@field BlendType EMovieSceneBlendType
+---@field Mask FMovieSceneTransformMask

@@ -1,0 +1,3 @@
+---@class FThrowableAnim
+---@field Prepare UAnimMontage
+---@field Release UAnimMontage

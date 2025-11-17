@@ -1,0 +1,9 @@
+---@class ESTExtraVehicleSeatType
+---@field ESeatType_DriversSeat int32 @ 载具座位类型
+---@field ESeatType_PassengersSeat int32 @ 载具座位类型
+---@field ESeatType_FreeFiringLeftSeat int32 @ 载具座位类型
+---@field ESeatType_FreeFiringRightSeat int32 @ 载具座位类型
+---@field ESeatType_GunnerSeat int32 @ 载具座位类型
+---@field ESeatType_VirtualDriverSeat int32 @ 载具座位类型
+---@field ESeatType_DriverShoot int32 @ 载具座位类型
+---@field ESeatType_Max int32 @ 载具座位类型

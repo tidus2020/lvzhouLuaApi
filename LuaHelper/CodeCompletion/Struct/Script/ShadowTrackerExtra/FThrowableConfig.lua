@@ -1,0 +1,17 @@
+---@class FThrowableConfig
+---@field ItemID int32
+---@field ProjectileClass UClass
+---@field bShowTrajectory uint8
+---@field RingAttachSocket FName
+---@field PrepareToAimTime float
+---@field ExplosionDelayOverride float
+---@field SpeedCurve UCurveFloat
+---@field PitchCurve UCurveFloat
+---@field GravityScale float
+---@field ReversePitchCurve UCurveFloat
+---@field FireDelay float
+---@field ProjectileSpawnDelay float
+---@field ThrowCooldownDuration float
+---@field bResetCooldownDurationOnDeactivation bool
+---@field PawnMotionContributionMultiplier FVector
+---@field HandHoldObjectClass UClass

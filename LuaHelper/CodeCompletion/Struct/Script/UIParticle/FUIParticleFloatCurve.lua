@@ -1,0 +1,4 @@
+---@class FUIParticleFloatCurve
+---@field CurveData FRichCurve
+---@field CurveType ECurveType
+---@field Loop bool

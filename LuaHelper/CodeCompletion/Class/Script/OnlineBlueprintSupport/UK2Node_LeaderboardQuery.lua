@@ -1,0 +1,1 @@
+---@class UK2Node_LeaderboardQuery:UK2Node_BaseAsyncTask

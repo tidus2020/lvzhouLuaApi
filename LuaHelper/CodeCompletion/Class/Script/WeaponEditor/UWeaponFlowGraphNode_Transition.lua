@@ -1,0 +1,4 @@
+---@class UWeaponFlowGraphNode_Transition:UWeaponFlowGraphNode
+---@field IndicateTip FString
+---@field BoundGraph UEdGraph
+---@field CrossfadeDuration float

@@ -1,0 +1,6 @@
+---@class UFracturedMesh:UObject
+---@field FracturedMeshSettings UFracturedMeshSettings
+---@field SourceStaticMesh UStaticMesh
+---@field FracturedFragmentInfo ULuaArrayHelper
+---@field ClipPlaneMaterialIndex int32
+---@field FracturedClipAxis EFracturedAxis

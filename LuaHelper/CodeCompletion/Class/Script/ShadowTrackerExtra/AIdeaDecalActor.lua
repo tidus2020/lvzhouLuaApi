@@ -1,0 +1,9 @@
+---@class AIdeaDecalActor:AActor
+---@field HandleOnInstanceDestroy:fun(params:FFastDestructibleParameters)
+---@field TriggerDeformEffect:fun(Origin:FVector,EffectRange:float)
+---@field HandleSkeletalmeshChanged:fun(PredicatedLOD:int32)
+---@field OnRep_DecalInfo:fun()
+---@field DecalRootComp USceneComponent
+---@field DecalId int32
+---@field DecalInfo FIdeaDecalInfo
+---@field OwnerPS ASTExtraPlayerState

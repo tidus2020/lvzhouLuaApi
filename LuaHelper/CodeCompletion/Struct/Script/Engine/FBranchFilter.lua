@@ -1,0 +1,4 @@
+---@class FBranchFilter
+---@field BoneName FName
+---@field BlendDepth int32
+---@field bIsIgnoreChildrenBones bool

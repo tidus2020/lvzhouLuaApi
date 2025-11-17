@@ -1,0 +1,1 @@
+---@class FTargetPosCalculator_BDM

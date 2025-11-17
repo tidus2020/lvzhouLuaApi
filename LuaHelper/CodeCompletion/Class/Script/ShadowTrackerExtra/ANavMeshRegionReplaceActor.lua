@@ -1,0 +1,3 @@
+---@class ANavMeshRegionReplaceActor:AActor
+---@field RegionReplaceComponent UNavMeshRegionReplaceComponent
+---@field ShowSprite UBillboardComponent

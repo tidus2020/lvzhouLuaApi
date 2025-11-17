@@ -1,0 +1,4 @@
+---@class EUGCAIAmmoEnoughType
+---@field ClipAmmo int32
+---@field BackpackAmmo int32
+---@field Max int32

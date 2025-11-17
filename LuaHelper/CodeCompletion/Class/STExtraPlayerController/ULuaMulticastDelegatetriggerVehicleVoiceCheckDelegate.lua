@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatetriggerVehicleVoiceCheckDelegate
+---@field Add:fun(Callback:fun(nowVehicle:ASTExtraVehicleBase,posVector:FVector,showTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(nowVehicle:ASTExtraVehicleBase,posVector:FVector,showTime:float),DelegateWrapper:UObject)

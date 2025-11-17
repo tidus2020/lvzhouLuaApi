@@ -1,0 +1,4 @@
+---@class AHomelandGameModeActor:AHomeGameModeActor
+---@field LuaInit:fun(InHomeID:int64,InHomeType:EHomeInstanceType)
+---@field HomeID uint64
+---@field HomeType EHomeInstanceType

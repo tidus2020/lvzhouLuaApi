@@ -1,0 +1,9 @@
+---@class FPeaceMemoryTempInfo
+---@field WaitPC ASTExtraPlayerController
+---@field CustomText FString
+---@field RecordTimes int64
+---@field totalTime float
+---@field ReplayType int32
+---@field RecordPosition FVector
+---@field RecordUIDs ULuaArrayHelper
+---@field AvatarList ULuaArrayHelper

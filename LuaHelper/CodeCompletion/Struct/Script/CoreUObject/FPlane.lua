@@ -1,0 +1,2 @@
+---@class FPlane
+---@field W float

@@ -1,0 +1,8 @@
+---@class UProjectileActionEffect_RangeEffectBase:UProjectileActionEffectBase
+---@field ReceiveInRangeTarget:fun(TargetData:FPESkillTargetData):FPESkillTargetData
+---@field ShapeType ERangeShape
+---@field ConeAngle FFloatGetter
+---@field Radius FFloatGetter
+---@field ObjectTypes ULuaArrayHelper
+---@field MatchType EProjectileMatchType
+---@field Filters ULuaArrayHelper

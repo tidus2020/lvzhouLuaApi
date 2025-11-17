@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRefreshStage
+---@field Add:fun(Callback:fun(InstanceID:uint64,Stage:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InstanceID:uint64,Stage:int32),DelegateWrapper:UObject)

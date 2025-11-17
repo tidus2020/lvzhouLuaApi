@@ -1,0 +1,3 @@
+---@class ANewResultDisplay:AAvatarDisplayDirectorBase
+---@field InitAvatarPose:fun(AvatarDataList:ULuaArrayHelper,PoseList:ULuaArrayHelper,WeaponComp:UWeaponDisplayDirectorComponent)
+---@field PetTransforms ULuaMapHelper

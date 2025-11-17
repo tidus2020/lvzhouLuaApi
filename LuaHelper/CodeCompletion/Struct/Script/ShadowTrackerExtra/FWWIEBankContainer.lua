@@ -1,0 +1,3 @@
+---@class FWWIEBankContainer
+---@field MaleBank UAkAudioEvent
+---@field FemaleBank UAkAudioEvent

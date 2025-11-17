@@ -1,0 +1,16 @@
+---@class UUGCMobileActionWrapper:UObject
+---@field IsHiddenInGame:fun():bool
+---@field CanBindMultiEvent:fun():bool
+---@field SetEnable:fun(Able:bool)
+---@field IsEnable:fun():bool
+---@field GetActionCategory:fun():FName
+---@field IsGlobalAction:fun():bool
+---@field GetRelatedUUIDs:fun():ULuaArrayHelper
+---@field GetUUID:fun():uint32
+---@field GetOuterObject:fun():UObject
+---@field IsMotionAction:fun():bool
+---@field IsBoundToEvent:fun(InEventWrapper:UUGCMobileEventWrapper):bool
+---@field UnbindEventWrapper:fun(InEventWrapper:UUGCMobileEventWrapper)
+---@field BindEventWrapper:fun(InEventWrapper:UUGCMobileEventWrapper)
+---@field GetDisplayName:fun():FName
+---@field ReceivedEvent:fun()

@@ -1,0 +1,4 @@
+---@class AExtraProjectile:AUAEProjectile
+---@field ClientAfterAttachedEvent:fun(sceneParentComp:USceneComponent)
+---@field bNeedAddToCell bool
+---@field MaxAttractNum int32

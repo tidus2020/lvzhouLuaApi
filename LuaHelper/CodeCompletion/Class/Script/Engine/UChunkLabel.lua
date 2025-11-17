@@ -1,0 +1,8 @@
+---@class UChunkLabel:UPrimaryDataAsset
+---@field Rules FPrimaryAssetRules
+---@field LogicChunkName FString
+---@field FinalChunkName FString
+---@field ChunkOutputPath FString
+---@field bIsRuntimeLabel uint8
+---@field Key FString
+---@field IV FString

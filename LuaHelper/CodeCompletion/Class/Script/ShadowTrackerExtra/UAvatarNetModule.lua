@@ -1,0 +1,1 @@
+---@class UAvatarNetModule:UAvatarModule

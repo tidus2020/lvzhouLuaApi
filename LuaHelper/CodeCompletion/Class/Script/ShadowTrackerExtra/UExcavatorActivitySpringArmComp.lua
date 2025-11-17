@@ -1,0 +1,8 @@
+---@class UExcavatorActivitySpringArmComp:UActivitySpringArmComponent
+---@field OnRep_SimulateViewData:fun()
+---@field SetComponentTickEnabled:fun(bEnabled:bool)
+---@field OnTouchMove:fun(Pitch:float,Yaw:float,Loc:FVector2D)
+---@field GetTargetRotation:fun():FRotator
+---@field SpringArmParentAttachedSocketName FName
+---@field bFollowParent bool
+---@field InputExtraRot FRotator

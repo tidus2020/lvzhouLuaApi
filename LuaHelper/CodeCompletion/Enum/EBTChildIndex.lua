@@ -1,0 +1,3 @@
+---@class EBTChildIndex
+---@field FirstNode int32
+---@field TaskNode int32

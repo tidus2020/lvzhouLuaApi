@@ -1,0 +1,3 @@
+---@class FGizmoSelectData
+---@field Ratio float
+---@field HeightData float

@@ -1,0 +1,3 @@
+---@class FDebugDisplayProperty
+---@field Obj UObject
+---@field WithinClass UClass

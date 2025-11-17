@@ -1,0 +1,8 @@
+---@class EDeathMatchSubModeType
+---@field DeathMatch int32
+---@field HardPoint int32
+---@field ArmsRace int32
+---@field InfectionTDM int32
+---@field HideAndSeek int32
+---@field Solo int32
+---@field TacticalSingle int32

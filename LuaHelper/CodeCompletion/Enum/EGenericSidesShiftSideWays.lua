@@ -1,0 +1,4 @@
+---@class EGenericSidesShiftSideWays
+---@field Left int32
+---@field Right int32
+---@field Back int32

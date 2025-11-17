@@ -1,0 +1,6 @@
+---@class FReplicatedVehicleState
+---@field SteeringInput float
+---@field ThrottleInput float
+---@field BrakeInput float
+---@field HandbrakeInput float
+---@field CurrentGear int32

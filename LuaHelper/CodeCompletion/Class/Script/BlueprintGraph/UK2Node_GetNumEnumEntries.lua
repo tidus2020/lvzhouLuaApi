@@ -1,0 +1,2 @@
+---@class UK2Node_GetNumEnumEntries:UK2Node
+---@field Enum UEnum

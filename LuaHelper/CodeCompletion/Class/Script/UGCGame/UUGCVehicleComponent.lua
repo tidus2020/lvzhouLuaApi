@@ -1,0 +1,23 @@
+---@class UUGCVehicleComponent:UActorComponent
+---@field SetAngularDamping:fun(AttrName:FName,Value:float)
+---@field SetLinearDamping:fun(AttrName:FName,Value:float)
+---@field SetExplosionMinimumDamage:fun(AttrName:FName,Value:float)
+---@field SetExplosionBaseDamage:fun(AttrName:FName,Value:float)
+---@field SetFuelConsumptionModifierBoost:fun(AttrName:FName,Value:float)
+---@field SetHitDamagePassengerMaxHP:fun(AttrName:FName,Value:float)
+---@field SetImpactAbsorptionPassenger:fun(AttrName:FName,Value:float)
+---@field SetImpactAbsorption:fun(AttrName:FName,Value:float)
+---@field SetFuelConsumeFactor:fun(AttrName:FName,Value:float)
+---@field SetVehicleMaxFuel:fun(Attr:FName,Value:float)
+---@field SetVehicleMaxHP:fun(Attr:FName,Value:float)
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field AttrModifierCompoment UAttrModifyComponent
+---@field VehicleCommonComponent UVehicleCommonComponent
+---@field VehicleDamageComponent UVehicleDamageComponent
+---@field PrimitiveComponent UPrimitiveComponent
+---@field ExplosionRadiusInner float
+---@field ExplosionRadiusOuter float
+---@field ExplosionDamageFalloff float
+---@field bCanBoostSpeed bool
+---@field Mass float

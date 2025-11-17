@@ -1,0 +1,4 @@
+---@class USubmixEffectReverbPreset:USoundEffectSubmixPreset
+---@field SetSettingsWithReverbEffect:fun(InReverbEffect:UReverbEffect,WetLevel:float)
+---@field SetSettings:fun(InSettings:FSubmixEffectReverbSettings)
+---@field Settings FSubmixEffectReverbSettings

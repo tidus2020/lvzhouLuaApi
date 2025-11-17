@@ -1,0 +1,27 @@
+---@class UAutoColumnManager:UObject
+---@field GetAllColumns:fun():ULuaArrayHelper
+---@field CheckKeyValid:fun(PosInt32Hash:FPosInt32Hash,AutoColumnType:EAutoColumnType,StructureID:int32,CheckStructureID:bool):bool
+---@field UpdateColumn:fun(ColumnPram:FColumnPrams,AutoColumnType:EAutoColumnType)
+---@field bIntersect:fun(A:FVector2D,B:FVector2D,Result:FVector2D):bool,FVector2D
+---@field RemoveWallStructure:fun(Data:FConstructData,ColumnPrams:ULuaArrayHelper):ULuaArrayHelper
+---@field AddWallStructure:fun(Data:FConstructData,ColumnPrams:ULuaArrayHelper):ULuaArrayHelper
+---@field RemoveStructure:fun(Data:FConstructData,ColumnPrams:ULuaArrayHelper,AutoColumnType:EAutoColumnType):ULuaArrayHelper
+---@field AddStructure:fun(Data:FConstructData,ColumnPrams:ULuaArrayHelper,AutoColumnType:EAutoColumnType):ULuaArrayHelper
+---@field GetColumnPosAndVec:fun(ConstructTransformAggr:FLRAggregate,ColumnPos:FVector,ColumnPosVec:int32,ResultPos:FVector4,ResultVec:int32):FVector4:int32
+---@field AddColumn:fun(ColumnProxy:FColumnProxy,ColumnPram:FColumnPrams,AutoColumnType:EAutoColumnType,RailingsAssetID:int32,bOnlySpawn:bool):FColumnProxy
+---@field DeleteColumnActor:fun(ColumnProxy:UColumnProxyTypeData)
+---@field DeleteColumn:fun(ColumnProxy:FColumnProxy):FColumnProxy
+---@field RemoveAllColumns:fun()
+---@field Init:fun(InWorld:UWorld,InHomelandDataManager:UHomelandDataManager,InAnchor:FVector,InHomeRotate:float,InHomeParam:FHomeIndexParams)
+---@field HandleAutoColumnBlueprint:fun(HLComponent:UHLComponent,OperationType:EPostOperationType)
+---@field HandleAutoColumn:fun(Data:FConstructData)
+---@field StructureProxyMap ULuaMapHelper
+---@field PointColumnManagerMap ULuaMapHelper
+---@field ColumnManagerMap ULuaMapHelper
+---@field HomeParam FHomeIndexParams
+---@field World UWorld
+---@field HomelandDataManager UHomelandDataManager
+---@field StructureItemInfos ULuaMapHelper
+---@field SpawnedColumnActors ULuaArrayHelper
+---@field Anchor FVector
+---@field HomeRotate float

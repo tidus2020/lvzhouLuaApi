@@ -1,0 +1,3 @@
+---@class UTriggerAction_NewTimer:UTriggerAction
+---@field TimerName FString
+---@field OperateType ETimerOperateType

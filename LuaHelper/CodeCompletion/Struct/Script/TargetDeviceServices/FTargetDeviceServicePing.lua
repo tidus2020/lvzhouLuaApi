@@ -1,0 +1,2 @@
+---@class FTargetDeviceServicePing
+---@field HostUser FString

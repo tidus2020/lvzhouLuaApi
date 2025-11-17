@@ -1,0 +1,3 @@
+---@class AUAEGenerateFacility:AActor
+---@field FacilityID EFacilityUniqueID
+---@field ProductionWorkshops ULuaArrayHelper

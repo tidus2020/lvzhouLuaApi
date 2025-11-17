@@ -1,0 +1,14 @@
+---@class FWeatherParameterCurves_AtmosphereParameters
+---@field ScatteringColor UCurveLinearColor
+---@field RayleighMultiplier UCurveFloat
+---@field MieMultiplier UCurveFloat
+---@field Brightness UCurveFloat
+---@field FogBrightness UCurveFloat
+---@field Hack_SunFaceColor UCurveLinearColor
+---@field HazinessColor UCurveLinearColor
+---@field HorizontalColor UCurveLinearColor
+---@field HorizontalZenithBias UCurveFloat
+---@field HorizontalZenithExp UCurveFloat
+---@field SkyLineColor UCurveLinearColor
+---@field SkyLineExp UCurveFloat
+---@field ZenithColor UCurveLinearColor

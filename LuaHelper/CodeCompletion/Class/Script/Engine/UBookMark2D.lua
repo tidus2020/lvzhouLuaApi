@@ -1,0 +1,3 @@
+---@class UBookMark2D:UObject
+---@field Zoom2D float
+---@field Location FIntPoint

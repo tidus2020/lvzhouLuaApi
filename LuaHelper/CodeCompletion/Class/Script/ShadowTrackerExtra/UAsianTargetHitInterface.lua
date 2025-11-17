@@ -1,0 +1,2 @@
+---@class UAsianTargetHitInterface:UInterface
+---@field GetHitIfCrit:fun(ActorLoc:FVector,PointLoc:FVector):bool

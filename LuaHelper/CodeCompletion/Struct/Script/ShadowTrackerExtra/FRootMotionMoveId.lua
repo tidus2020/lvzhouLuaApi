@@ -1,0 +1,2 @@
+---@class FRootMotionMoveId
+---@field MoveId int32

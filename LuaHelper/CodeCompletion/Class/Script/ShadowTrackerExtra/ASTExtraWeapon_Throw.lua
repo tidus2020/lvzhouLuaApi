@@ -1,0 +1,10 @@
+---@class ASTExtraWeapon_Throw:ASTExtraWeapon
+---@field ThrowAtLocation:fun(Loc:FVector):bool
+---@field CanThrowAtLocation fun(TargetLoc:FVector,Pawn:ASTExtraCharacter,ItemID:int32,PawnRotation:FRotator,bTracePath:bool,TestResult:int32):bool,FRotator,int32
+---@field OnPostLocalEquipWeaponBP:fun(IsEquip:bool,SelfRef:AActor,Weapon:ASTExtraWeapon)
+---@field OnPostLocalEquipWeapon:fun(IsEquip:bool,SelfRef:AActor,Weapon:ASTExtraWeapon)
+---@field PredictLine UPredictLineComponent
+---@field IconImagePathOverride FString
+---@field IconPressedImagePathOverride FString
+---@field bAutoSwitchSameSlotWeapon bool
+---@field bSwitchBackToLastSlotWeaponWhenInLeftPanel bool

@@ -1,0 +1,17 @@
+---@class FPlayerDetailInfo
+---@field PlayerKey uint32
+---@field PlayerName FString
+---@field CharmLevel int32
+---@field CharmValue int32
+---@field Gender int32
+---@field Sex int32
+---@field SeasonId int32
+---@field AllowViewCharmValue bool
+---@field AvatarItemList ULuaArrayHelper
+---@field IsDataChanged bool
+---@field bVisible bool
+---@field WingManID int32
+---@field bIsWingManPlayerSlot bool
+---@field WingManName FString
+---@field PlayerUID FString
+---@field GalaxyFaceInfoIndex FString

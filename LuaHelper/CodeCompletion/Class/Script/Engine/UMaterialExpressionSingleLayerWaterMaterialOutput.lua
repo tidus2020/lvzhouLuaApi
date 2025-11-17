@@ -1,0 +1,5 @@
+---@class UMaterialExpressionSingleLayerWaterMaterialOutput:UMaterialExpressionCustomOutput
+---@field ScatteringCoefficients FExpressionInput
+---@field AbsorptionCoefficients FExpressionInput
+---@field PhaseG FExpressionInput
+---@field ColorScaleBehindWater FExpressionInput

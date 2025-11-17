@@ -1,0 +1,3 @@
+---@class FOverridePhyxMaterial
+---@field OriginalPhysxMaterial ULuaArrayHelper
+---@field OverridePhysxMaterial ULuaArrayHelper

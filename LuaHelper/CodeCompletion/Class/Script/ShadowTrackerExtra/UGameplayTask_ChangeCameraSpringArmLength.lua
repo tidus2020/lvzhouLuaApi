@@ -1,0 +1,6 @@
+---@class UGameplayTask_ChangeCameraSpringArmLength:UUAEGameplayTask
+---@field GameplayTask_ChangeCameraSpringArmLength fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,ChangeCameraSpringArmLengthData:FGameplayTask_ChangeCameraSpringArmLength_Data,_CameraData:FCameraOffsetData):UGameplayTask_ChangeCameraSpringArmLength
+---@field ChangeCameraSpringArmLength_Data FGameplayTask_ChangeCameraSpringArmLength_Data
+---@field CameraData FCameraOffsetData
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field PrevIndoorCameraData FCameraOffsetData

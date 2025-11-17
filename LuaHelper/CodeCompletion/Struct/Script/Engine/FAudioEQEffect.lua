@@ -1,0 +1,13 @@
+---@class FAudioEQEffect
+---@field FrequencyCenter0 float
+---@field Gain0 float
+---@field Bandwidth0 float
+---@field FrequencyCenter1 float
+---@field Gain1 float
+---@field Bandwidth1 float
+---@field FrequencyCenter2 float
+---@field Gain2 float
+---@field Bandwidth2 float
+---@field FrequencyCenter3 float
+---@field Gain3 float
+---@field Bandwidth3 float

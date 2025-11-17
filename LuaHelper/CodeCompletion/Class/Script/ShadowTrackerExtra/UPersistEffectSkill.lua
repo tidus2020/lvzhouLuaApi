@@ -1,0 +1,98 @@
+---@class UPersistEffectSkill:UPersistEffectWithState
+---@field ResetChargeData:fun(InMinChargeTime:float)
+---@field SyncChargeTimeAndState:fun(InChargeTime:float,InNewState:EPESkillChargeState)
+---@field OnUpdateChargeState_BP:fun():bool
+---@field UpdateChargeState:fun(InChargeTime:float,InNewState:EPESkillChargeState)
+---@field SetChargeTime:fun(InChargeTime:float)
+---@field GetChargeTime:fun():float
+---@field TryAutoJumpToNextState:fun():bool
+---@field CancelSkill:fun()
+---@field RemoveSkillSequenceInnerData:fun(InPtr:UPersistSkillSequence)
+---@field RemoveLevelSequenceInnerData:fun(Inptr:ULevelSequence)
+---@field GetInnerSkillSequence:fun():ULuaArrayHelper
+---@field CreateInnerSkillSequence:fun():ULuaArrayHelper
+---@field ClearSelectTransforms:fun() @清除技能目标位置; @param Transform 技能目标位置
+---@field GetSelectTransforms:fun(ReturnValue:ULuaArrayHelper) @获取技能多目标位置; @param Transform 技能目标位置
+---@field SetSelectTransforms:fun(Transforms:ULuaArrayHelper) @设置技能多目标位置; @param Transform 技能目标位置
+---@field SetSelectTransform:fun(Transform:FTransform) @设置技能目标位置; @param Transform 技能目标位置
+---@field GetSelectTransform:fun(ReturnValue:FTransform) @获取技能目标位置; @return 技能目标位置
+---@field GetSelectDirection:fun():FVector @获取技能方向; @return 技能方向
+---@field SetSelectDirection:fun(Direction:FVector) @设置技能方向; @param Direction 方向
+---@field SetSelectTargetOneActor:fun(pActor:AActor) @ 设置技能目标角色;@param Actors Actor指针
+---@field SetSelectTargetActor:fun(Actors:ULuaArrayHelper) @设置技能目标角色; @param Actors Actor数组
+---@field GetSelectTargetActor:fun(SelectType:EPESkillSelectTarget):ULuaArrayHelper @获取技能目标角色; @param SelectType 选择类型; @return 技能目标角色
+---@field SetPlayActivateFailedSoundEnable:fun(bEnable:bool) @生效范围：服务器; 设置是否开启技能激活检查失败播放提示音; @param bEnable 是否开启提示
+---@field SetShowTipsEnable:fun(bEnable:bool) @生效范围：服务器; 设置是否开启技能激活检查失败显示Tips; @param bEnable 是否开启提示
+---@field GetSkillIconPath:fun():FString @生效范围：服务器&客户端; 获取技能图标路径; @return 技能图标路径
+---@field GetSkillDetail:fun():FString @生效范围：服务器&客户端; 获取技能描述; @return 技能描述
+---@field GetSkillName:fun():FName @生效范围：服务器&客户端; 获取技能名字; @return 技能名字
+---@field OverwriteSkillUIInfo:fun(SkillName:FName,SkillDetail:FString,SkillIconPath:FString) @生效范围：服务器&客户端; 更改UI信息，但双端不同步; @param SkillName 技能名字; @param SkillDetail 技能描述; @param SkillIconPath 技能图标路径
+---@field SetCDMaxLayer:fun(InMaxLayer:int32) @生效范围：服务器; 设置CD最大层数
+---@field RefreshCD:fun() @生效范围：服务器; 刷新技能CD
+---@field ChargeCDEnergy:fun(ChargeRate:float) @生效范围：服务器; 恢复CD比例，1代表完全恢复一层CD，大于1代表恢复多层，不超过层数上限; @param ChargeRate 恢复的层数
+---@field SetCDRecoverRate:fun(Rate:float) @生效范围：服务器; 设置CD恢复速率; @param Rate CD恢复速率
+---@field GetCDRecoverRate:fun():float @生效范围：服务器&客户端; 获取CD恢复速率; @return CD恢复速率
+---@field SetCDRecoveryTime:fun(CDRecoveryTime:float) @生效范围：服务器; 设置CD恢复时间; @return 剩余时间
+---@field GetCDRecoveryTime:fun():float @生效范围：服务器&客户端; 获取CD恢复时间; @return 剩余时间
+---@field GetRemainingCDTime:fun():float @生效范围：服务器&客户端; 获取CD剩余时间; @return 剩余时间
+---@field ConsumeCost:fun():bool @生效范围：服务器; 消耗道具; @return 是否成功消耗
+---@field ConsumeCD:fun():bool @生效范围：服务器; 消耗CD;@return 是否成功消耗
+---@field CheckCostReady:fun():bool @生效范围：服务器; @return 技能需要的消耗是否已准备好
+---@field CheckCDReady:fun():bool @生效范围：服务器&客户端; @return 技能CD是否已准备好
+---@field ServerTriggerInputEvent:fun(EventType:EPersistEffectClientEvent,TimeStamp:float)
+---@field ServerNextStep:fun()
+---@field NextStep:fun()
+---@field IsActivating:fun():bool @生效范围：SC; @return 技能是否正在激活
+---@field ActivateSkillWithoutCheck:fun()
+---@field ActivateSkill:fun() @生效范围：SC; 释放技能
+---@field CanActivateSkill:fun():bool @生效范围：SC; @return 技能是否可用
+---@field DeActivateSkill:fun(Reason:EPESkillDeActivateReason) @生效范围：SC; 取消技能释放
+---@field IsSkillEnable:fun():bool @生效范围：SC; @return 技能是否可用
+---@field DisableSkill:fun() @生效范围：S; 使技能不可用
+---@field EnableSkill:fun() @生效范围：S; 使技能可用
+---@field PESkillSlot FGameplayTag @技能槽位Tag
+---@field ConsumeTime EPESkillConsumeTimeType @CD/能量和消耗扣除时机
+---@field ApplyTagGroup FGameplayTagGroups @Tag的配置组，包含该技能与各个Tag的互斥关系
+---@field SkillCD FPESkillCDWapper @技能CD
+---@field CostConsume FPESkillConsume @技能消耗
+---@field CustomActivateConditions FPESkillConditionContainer
+---@field UIInfo FPESkillUIInfo @技能外显信息
+---@field InputType EPESkillInputType @技能操作类型
+---@field SkillGroup FGameplayTag
+---@field bDefaultEnable bool @默认是否可用，如果配置了false，则需要调用enable才能激活技能
+---@field GeneratedClass UClass
+---@field MonsterMesh USkeletalMesh
+---@field WeaponMesh UStaticMesh
+---@field AttachSocket FMeshSocketSelector
+---@field FilterMetaTags FFilterNodeTags
+---@field IsInitNode bool
+---@field OnUIInfoChange ULuaMulticastDelegateOnUIInfoChange @生效范围：客户端; 技能的UI信息改变事件
+---@field CDStateChangeHandle ULuaMulticastDelegateCDStateChangeHandle @生效范围：客户端; 客户端同步技能CD状态变化
+---@field OnSequenceStopOrFinished ULuaMulticastDelegateOnSequenceStopOrFinished
+---@field OnDeactivateSkill ULuaMulticastDelegateOnDeactivateSkill
+---@field bIsActivate bool
+---@field DeActivateReason EPESkillDeActivateReason
+---@field bIsEnable bool
+---@field bShowTips bool
+---@field bPlayActivateFailedSounds bool
+---@field AkEvent UAkAudioEvent
+---@field EnableChangeHandle ULuaMulticastDelegateEnableChangeHandle
+---@field CheckActivateFailedHandle ULuaMulticastDelegateCheckActivateFailedHandle
+---@field InnerSequnce ULuaArrayHelper
+---@field InnerSkillSequence ULuaArrayHelper
+---@field SelectTargetActors ULuaArrayHelper
+---@field SelectTransforms ULuaArrayHelper
+---@field SelectDirection FVector
+---@field bCanCharge bool
+---@field CurrentChargeTime float
+---@field MinChargeTime float
+---@field CurrentChargeState EPESkillChargeState
+---@field NotifyServerClientMuzzlePosAndShootDirHandle ULuaMulticastDelegateNotifyServerClientMuzzlePosAndShootDirHandle
+---@field IsPressed bool
+---@field OnInputEventTriggered ULuaMulticastDelegateOnInputEventTriggered
+---@field SkillEvents ULuaArrayHelper
+---@field Transitions ULuaArrayHelper
+---@field PendingExit bool
+---@field PendingTransitStateName FName
+---@field TransitPriority int32
+---@field PESkillEdGraph UEdGraph

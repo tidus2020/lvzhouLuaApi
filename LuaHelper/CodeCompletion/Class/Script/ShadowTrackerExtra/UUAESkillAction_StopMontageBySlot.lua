@@ -1,0 +1,3 @@
+---@class UUAESkillAction_StopMontageBySlot:USTExtraBuffAction
+---@field AnimSlot FName
+---@field AnimBlendoutTime float

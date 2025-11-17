@@ -1,0 +1,16 @@
+---@class ERenderStyle
+---@field Default int32 @ 画面风格
+---@field CLASSIC int32 @ 画面风格
+---@field COLOURFUL int32 @ 画面风格
+---@field REALISTIC int32 @ 画面风格
+---@field SOFT int32 @ 画面风格
+---@field NightVision int32 @ 画面风格
+---@field MOVIE int32 @ 画面风格
+---@field DynamicStyle int32 @ 画面风格
+---@field ThermalImaging int32 @ 画面风格
+---@field LUT_CLASSIC int32 @ 画面风格
+---@field LUT_COLOURFUL int32 @ 画面风格
+---@field LUT_REALISTIC int32 @ 画面风格
+---@field LUT_SOFT int32 @ 画面风格
+---@field LUT_MOVIE int32 @ 画面风格
+---@field MAX int32 @ 画面风格

@@ -1,0 +1,3 @@
+---@class UCustomCondition_CharacterHP:UCustomCondition
+---@field CheckType EConditionHeathType
+---@field Health float

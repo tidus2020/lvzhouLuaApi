@@ -1,0 +1,17 @@
+---@class USoundBase:UObject
+---@field SoundClassObject USoundClass
+---@field bDebug uint8
+---@field bOverrideConcurrency uint8
+---@field bOutputToBusOnly uint8
+---@field bIgnoreFocus_DEPRECATED uint8
+---@field SoundConcurrencySettings USoundConcurrency
+---@field ConcurrencyOverrides FSoundConcurrencySettings
+---@field MaxConcurrentResolutionRule_DEPRECATED EMaxConcurrentResolutionRule
+---@field MaxConcurrentPlayCount_DEPRECATED int32
+---@field Duration float
+---@field AttenuationSettings USoundAttenuation
+---@field Priority float
+---@field SoundSubmixObject USoundSubmix
+---@field SoundSubmixSends ULuaArrayHelper
+---@field SourceEffectChain USoundEffectSourcePresetChain
+---@field BusSends ULuaArrayHelper

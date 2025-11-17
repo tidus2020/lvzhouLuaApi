@@ -1,0 +1,3 @@
+---@class FRotationTrack
+---@field RotKeys ULuaArrayHelper
+---@field Times ULuaArrayHelper

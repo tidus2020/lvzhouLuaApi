@@ -1,0 +1,5 @@
+---@class UMovieScene2DTransformSection:UMovieSceneSection
+---@field Translation FRichCurve
+---@field Rotation FRichCurve
+---@field Scale FRichCurve
+---@field Shear FRichCurve

@@ -1,0 +1,7 @@
+---@class FCJFootPlacementPelvisSettings
+---@field DisablePelvis bool
+---@field MaxOffset float
+---@field MaxOffsetHorizontal float
+---@field HeelLiftRatio float
+---@field bEnableInterpolation bool
+---@field InterpSpeed float

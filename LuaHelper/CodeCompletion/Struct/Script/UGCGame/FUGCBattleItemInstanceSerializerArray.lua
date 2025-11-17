@@ -1,0 +1,2 @@
+---@class FUGCBattleItemInstanceSerializerArray
+---@field Items ULuaArrayHelper

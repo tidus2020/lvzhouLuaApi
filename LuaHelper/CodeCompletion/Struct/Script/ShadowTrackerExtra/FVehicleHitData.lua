@@ -1,0 +1,3 @@
+---@class FVehicleHitData
+---@field vehicle ASTExtraVehicleBase
+---@field instigator AController

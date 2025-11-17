@@ -1,0 +1,4 @@
+---@class UMeleeAttackDamageStrategy_ClientCalcPeriodicCommon:UMeleeAttackDamageStrategy_CalcPeriodicCommon
+---@field DamageValidateData FDamageStrategy_ClientCalcPeriodicCommon_ValidateData
+---@field bEnableHitStop bool
+---@field bEnableCameraShake bool

@@ -1,0 +1,11 @@
+---@class AElectricMusicSeat:AUAERegionActor
+---@field OnRep_Occupatied:fun()
+---@field SetSeaterLocation:fun(location:FVector)
+---@field SetOccupiedPlayer:fun(OP:AUAEPlayerController)
+---@field HandlePlayerTakeDamage:fun(SelfRef:ASTExtraBaseCharacter,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field Capsule UCapsuleComponent
+---@field MusicCenter AElectricMusic
+---@field SeatIndex int32
+---@field OccupiedPlayer AUAEPlayerController
+---@field Occupatied bool
+---@field LeaveSeatDistance int32

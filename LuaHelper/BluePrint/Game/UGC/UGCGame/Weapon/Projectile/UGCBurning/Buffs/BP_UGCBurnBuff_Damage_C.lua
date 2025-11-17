@@ -1,0 +1,2 @@
+---@class BP_UGCBurnBuff_Damage_C:UPersistEffectBuff
+---@field GetLuaModule:fun():FString

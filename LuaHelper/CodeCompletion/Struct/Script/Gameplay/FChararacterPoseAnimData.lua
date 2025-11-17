@@ -1,0 +1,5 @@
+---@class FChararacterPoseAnimData
+---@field PoseType ECharacterPoseType
+---@field PoseAnim UAnimationAsset
+---@field ShowDeprecatedValue bool
+---@field PoseAnimSoftPtr UAnimationAsset

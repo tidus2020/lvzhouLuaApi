@@ -1,0 +1,3 @@
+---@class EInteractorHand
+---@field Right int32
+---@field Left int32

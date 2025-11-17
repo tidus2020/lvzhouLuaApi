@@ -1,0 +1,19 @@
+---@class FReplayParser_PlayerInfo
+---@field UID uint64
+---@field RoundTime int32
+---@field DeadTimeStr FString
+---@field KillingCount int32
+---@field HealTimes uint32
+---@field DamageAmount float
+---@field BattleResultReason FString
+---@field RemainingTeamCount int32
+---@field RemainingPlayerCount int32
+---@field TotalPlayerCount int32
+---@field TotalTeamCount int32
+---@field is_escape int32
+---@field IsSafeExit bool
+---@field TotalFireNum int32
+---@field TotalShootHitNum int32
+---@field SelectSuperHeroId int32
+---@field ChipIDs FString
+---@field AILevel int32

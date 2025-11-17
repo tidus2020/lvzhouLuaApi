@@ -1,0 +1,23 @@
+---@class FCreateAirplaneParam
+---@field PlaneBT UBehaviorTree
+---@field MapCenter FVector
+---@field PlaneSpeed float
+---@field PlaneHeight float
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float
+---@field PlaneType EPlaneTypeForTlog
+---@field AirlineType EAirlineType
+---@field CircleModeJumpRadiusPercent float
+---@field Radius1 float
+---@field Radius3 float
+---@field bPermitJump bool
+---@field Radius2 float
+---@field PermitAreaMaxPoint FVector2D
+---@field PermitAreaMinPoint FVector2D
+---@field SpecificRad float
+---@field bUseParachuteFollow bool
+---@field bParachuteFollowNeedJumpPermission bool
+---@field ParachuteFollowPercent float
+---@field bEnterExistPlane bool
+---@field bForceGeneratePlane bool

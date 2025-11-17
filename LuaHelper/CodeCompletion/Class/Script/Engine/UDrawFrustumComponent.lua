@@ -1,0 +1,7 @@
+---@class UDrawFrustumComponent:UPrimitiveComponent
+---@field FrustumColor FColor
+---@field FrustumAngle float
+---@field FrustumAspectRatio float
+---@field FrustumStartDist float
+---@field FrustumEndDist float
+---@field Texture UTexture

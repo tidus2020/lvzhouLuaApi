@@ -1,0 +1,7 @@
+---@class FAITargetInViewOffset
+---@field Offset ULuaArrayHelper
+---@field CrouchOffset ULuaArrayHelper
+---@field TargetLoc FVector
+---@field CurrentOffsetIndex int32
+---@field bTargetInViewDueToOffset bool
+---@field TargetPawnState EPawnState

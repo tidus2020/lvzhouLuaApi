@@ -1,0 +1,8 @@
+---@class FHardPointPlayerBattleResultData
+---@field UID uint64
+---@field OccupyScore int32
+---@field OccupyTime float
+---@field OccupyNum int32
+---@field DamageToTheInHardPointEnemy float
+---@field PickUpWeaponBoxNum int32
+---@field PickUpItemFlowData ULuaArrayHelper

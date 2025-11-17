@@ -1,0 +1,9 @@
+---@class UAnimGraphNode_KawaiiPhysics:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_KawaiiPhysics
+---@field bEnableDebugDrawBone bool
+---@field bEnableDebugBoneLengthRate bool
+---@field bEnableDebugDrawAngleLimit bool
+---@field bEnableDebugDrawSphereLimit bool
+---@field bEnableDebugDrawCapsuleLimit bool
+---@field bEnableDebugDrawPlanerLimit bool
+---@field bEnableDebugDrawBoneConstraint bool

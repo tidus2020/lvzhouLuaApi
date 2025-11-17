@@ -1,0 +1,6 @@
+---@class EPxLogGroups
+---@field Core int32
+---@field Plugin int32
+---@field Script int32
+---@field Profiler int32
+---@field Count int32

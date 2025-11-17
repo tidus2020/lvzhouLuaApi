@@ -1,0 +1,9 @@
+---@class FUGCMobilePropertyToTextFormatter_Float
+---@field Scaling float
+---@field bUseGrouping bool
+---@field MinimumIntegralDigits int32
+---@field MaximumIntegralDigits int32
+---@field MinimumFractionalDigits int32
+---@field MaximumFractionalDigits int32
+---@field bConvertNegativeZeroToPositiveZeroOnValue bool
+---@field bConvertNegativeZeroToPositiveZeroOnText bool

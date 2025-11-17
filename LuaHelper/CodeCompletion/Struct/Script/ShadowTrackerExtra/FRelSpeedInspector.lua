@@ -1,0 +1,4 @@
+---@class FRelSpeedInspector
+---@field CheckInterval float
+---@field MaxSpeed float
+---@field PunishTimeSeconds int32

@@ -1,0 +1,2 @@
+---@class USoundClassGraphNode:UEdGraphNode
+---@field SoundClass USoundClass

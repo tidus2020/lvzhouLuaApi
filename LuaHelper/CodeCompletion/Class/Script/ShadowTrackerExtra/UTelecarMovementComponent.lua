@@ -1,0 +1,1 @@
+---@class UTelecarMovementComponent:USTExtraVehicleMovementComponent4W

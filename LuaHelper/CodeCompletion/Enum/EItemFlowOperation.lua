@@ -1,0 +1,7 @@
+---@class EItemFlowOperation
+---@field Generate int32
+---@field Add int32
+---@field Delete int32
+---@field Consume int32
+---@field Take int32
+---@field Return int32

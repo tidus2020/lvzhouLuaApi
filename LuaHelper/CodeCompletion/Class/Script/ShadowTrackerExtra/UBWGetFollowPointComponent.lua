@@ -1,0 +1,2 @@
+---@class UBWGetFollowPointComponent:UActorComponent
+---@field GetScenePoint:fun(ScenePoints:ULuaArrayHelper):bool,ULuaArrayHelper

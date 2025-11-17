@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPrePropertyChangedDelegate
+---@field Add:fun(Callback:fun(PropertyWidget:UUGCMobilePropertyWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PropertyWidget:UUGCMobilePropertyWidget),DelegateWrapper:UObject)

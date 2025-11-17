@@ -1,0 +1,2 @@
+---@class FLuaArrayHelperV2
+---@field Property UArrayProperty

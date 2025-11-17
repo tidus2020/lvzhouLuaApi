@@ -1,0 +1,4 @@
+---@class FTileLODEntryDetails
+---@field LODIndex int32
+---@field Distance int32
+---@field SimplificationDetails FLevelSimplificationDetails

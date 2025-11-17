@@ -1,0 +1,8 @@
+---@class FDelegateEditorBinding
+---@field ObjectName FString
+---@field PropertyName FName
+---@field FunctionName FName
+---@field SourceProperty FName
+---@field SourcePath FEditorPropertyPath
+---@field MemberGuid FGuid
+---@field Kind EBindingKind

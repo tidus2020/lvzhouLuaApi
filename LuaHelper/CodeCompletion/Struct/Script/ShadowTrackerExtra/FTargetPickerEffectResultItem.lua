@@ -1,0 +1,6 @@
+---@class FTargetPickerEffectResultItem
+---@field WorldPickPosition FVector
+---@field ScreenPosition FVector2D
+---@field Target AActor
+---@field Component UPrimitiveComponent
+---@field ItemIndex int32

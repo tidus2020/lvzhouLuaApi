@@ -1,0 +1,14 @@
+---@class FEscapeModifiersGenerateSource_TabRes
+---@field ID int32
+---@field CampTag int32
+---@field Type int32
+---@field SubType FString
+---@field GameModeID int32
+---@field OneModifiersWeight int32
+---@field TwoModifiersWeight int32
+---@field ThreeModifiersWeight int32
+---@field FourModifiersWeight int32
+---@field FirstModifiersLibraryID int32
+---@field SecondModifiersLibraryID int32
+---@field ThirdModifiersLibraryID int32
+---@field FourthModifiersLibraryID int32

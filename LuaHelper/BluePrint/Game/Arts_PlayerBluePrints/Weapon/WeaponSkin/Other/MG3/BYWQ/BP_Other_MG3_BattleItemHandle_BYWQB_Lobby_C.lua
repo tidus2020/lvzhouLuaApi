@@ -1,0 +1,1 @@
+---@class BP_Other_MG3_BattleItemHandle_BYWQB_Lobby_C:UBackpackWeaponHandle

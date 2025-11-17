@@ -1,0 +1,9 @@
+---@class FActivityUIConfig
+---@field WidgetName FString
+---@field OuterName FString
+---@field bUseContains bool
+---@field LogicManager FName
+---@field ZOrder int32
+---@field AnchorData FAnchorData
+---@field CachedUI UActivityUIWidget
+---@field pCachedUIClass UClass

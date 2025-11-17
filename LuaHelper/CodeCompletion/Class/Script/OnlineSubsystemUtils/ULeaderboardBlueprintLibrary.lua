@@ -1,0 +1,2 @@
+---@class ULeaderboardBlueprintLibrary:UBlueprintFunctionLibrary
+---@field WriteLeaderboardInteger fun(PlayerController:APlayerController,StatName:FName,StatValue:int32):bool

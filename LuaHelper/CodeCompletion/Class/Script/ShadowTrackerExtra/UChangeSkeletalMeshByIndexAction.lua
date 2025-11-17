@@ -1,0 +1,2 @@
+---@class UChangeSkeletalMeshByIndexAction:ULobbyBaseAction
+---@field MeshByIndexs ULuaMapHelper

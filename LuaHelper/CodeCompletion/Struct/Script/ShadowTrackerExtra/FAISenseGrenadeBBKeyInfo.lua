@@ -1,0 +1,3 @@
+---@class FAISenseGrenadeBBKeyInfo
+---@field GrenadeType EAISenseGrenadeType
+---@field BBKeyGrenadeActor FBlackboardKeySelector

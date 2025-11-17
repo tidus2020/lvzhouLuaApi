@@ -1,0 +1,9 @@
+---@class EMovementMode
+---@field MOVE_None int32
+---@field MOVE_Walking int32
+---@field MOVE_NavWalking int32
+---@field MOVE_Falling int32
+---@field MOVE_Swimming int32
+---@field MOVE_Flying int32
+---@field MOVE_Custom int32
+---@field MOVE_MAX int32

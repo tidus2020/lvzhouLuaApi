@@ -1,0 +1,5 @@
+---@class FProxyDataPerMeshPerGroup
+---@field InstanceID int32
+---@field TaskID int32
+---@field TaskStatus EProxyTaskDataMark
+---@field bIsManagedByClient bool

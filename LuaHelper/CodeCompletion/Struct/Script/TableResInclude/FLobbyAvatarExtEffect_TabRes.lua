@@ -1,0 +1,9 @@
+---@class FLobbyAvatarExtEffect_TabRes
+---@field ItemID int32
+---@field Emotion1 int32
+---@field Emotion2 int32
+---@field Emotion3 int32
+---@field VoicePkg int32
+---@field PreviewVoice1 int32
+---@field PreviewVoice2 int32
+---@field PreviewVoice3 int32

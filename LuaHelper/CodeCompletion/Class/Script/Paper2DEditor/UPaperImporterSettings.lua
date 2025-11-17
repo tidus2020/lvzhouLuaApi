@@ -1,0 +1,16 @@
+---@class UPaperImporterSettings:UObject
+---@field bPickBestMaterialWhenCreatingSprites bool
+---@field bPickBestMaterialWhenCreatingTileMaps bool
+---@field bAnalysisCanUseOpaque bool
+---@field DefaultPixelsPerUnrealUnit float
+---@field NormalMapTextureSuffixes ULuaArrayHelper
+---@field BaseMapTextureSuffixes ULuaArrayHelper
+---@field DefaultSpriteTextureGroup TextureGroup
+---@field bOverrideTextureCompression bool
+---@field DefaultSpriteTextureCompression TextureCompressionSettings
+---@field UnlitDefaultMaskedMaterialName FSoftObjectPath
+---@field UnlitDefaultTranslucentMaterialName FSoftObjectPath
+---@field UnlitDefaultOpaqueMaterialName FSoftObjectPath
+---@field LitDefaultMaskedMaterialName FSoftObjectPath
+---@field LitDefaultTranslucentMaterialName FSoftObjectPath
+---@field LitDefaultOpaqueMaterialName FSoftObjectPath

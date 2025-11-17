@@ -1,0 +1,7 @@
+---@class FAngularDriveConstraint
+---@field TwistDrive FConstraintDrive
+---@field SwingDrive FConstraintDrive
+---@field SlerpDrive FConstraintDrive
+---@field OrientationTarget FRotator
+---@field AngularVelocityTarget FVector
+---@field AngularDriveMode EAngularDriveMode

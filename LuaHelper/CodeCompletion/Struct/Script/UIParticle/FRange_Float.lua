@@ -1,0 +1,3 @@
+---@class FRange_Float
+---@field Min float
+---@field Max float

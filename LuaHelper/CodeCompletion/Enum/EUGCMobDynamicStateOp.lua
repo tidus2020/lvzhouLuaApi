@@ -1,0 +1,3 @@
+---@class EUGCMobDynamicStateOp
+---@field Allow int32
+---@field Has int32

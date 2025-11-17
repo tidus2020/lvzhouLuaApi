@@ -1,0 +1,3 @@
+---@class FMessageTagTableRowReader
+---@field Tag FName
+---@field Parameters ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FVehicleWeaponCollisionShapeTransformConfigPerAxis
+---@field VehicleWeapon_RotateAxis uint8
+---@field VehicleWeapon_RotatePointLocation FVector

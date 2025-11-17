@@ -1,0 +1,9 @@
+---@class FWonderfulReplayHeadInfo
+---@field picurl FString
+---@field uid FString
+---@field curAvatarBoxid int32
+---@field VsTeamLevel int32
+---@field BadgeID ULuaArrayHelper
+---@field sex int32
+---@field PlayerLevel int32
+---@field Name FString

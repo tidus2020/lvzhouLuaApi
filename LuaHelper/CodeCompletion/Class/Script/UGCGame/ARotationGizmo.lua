@@ -1,0 +1,11 @@
+---@class ARotationGizmo:ABaseGizmo
+---@field RotationGizmoGetDeltaTransform:fun(LookingVector:FVector,RayStartPoint:FVector,RayEndPoint:FVector,Domain:ETransformationDomain,DragDomain:ETransformationDomain,Offset:FVector):FTransform
+---@field RotationGizmoCalculateGizmoSceneScale:fun(ReferenceLocation:FVector,ReferenceLookDirection:FVector,FieldOfView:float):FVector
+---@field RotationGizmoGetSnappedTransform:fun(outFinalDeltaBetweenTarAndSnapDelta:FTransform,DeltaTransform:FTransform,Domain:ETransformationDomain,SnappingValue:float):FTransform,FTransform
+---@field GetRotateAxis:fun(Domain:ETransformationDomain):FVector
+---@field ScaleGizmoScene:fun(ReferenceLocation:FVector,ReferenceLookDirection:FVector,FieldOfView:float,DeltaTransform:FTransform,Domain:ETransformationDomain,SelectedActor:AActor)
+---@field SelectedPanelSceneComponent USceneComponent
+---@field X_SelectedPanel UStaticMeshComponent
+---@field Y_SelectedPanel UStaticMeshComponent
+---@field Z_SelectedPanel UStaticMeshComponent
+---@field PreviousRotationViewScale FVector

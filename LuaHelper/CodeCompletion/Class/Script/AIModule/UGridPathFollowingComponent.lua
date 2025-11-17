@@ -1,0 +1,2 @@
+---@class UGridPathFollowingComponent:UPathFollowingComponent
+---@field GridManager UNavLocalGridManager

@@ -1,0 +1,4 @@
+---@class UBlockyGroupWidget:UUserWidget
+---@field GetGroupContainer:fun():UPanelWidget
+---@field AddGroupItem:fun()
+---@field BT_AddGroupItem UButton

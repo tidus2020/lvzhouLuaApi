@@ -1,0 +1,16 @@
+---@class UAIBreakWindowComponent:UActorComponent
+---@field OverlapChannel ECollisionChannel
+---@field bCheckWhenMove bool
+---@field bOnlyCheckAbstractPath bool
+---@field MinCheckDistance float
+---@field bCheckWhenCastSkill bool
+---@field AttackAngleOffset float
+---@field AttackDistance float
+---@field bCheckWhenVault bool
+---@field VaultCheckHorizontalOffset float
+---@field VaultCheckHeightOffset float
+---@field VaultCheckForwardOffset float
+---@field VaultCheckInterval float
+---@field bDrawDebugLine bool
+---@field DrawDebugLifeTime float
+---@field bDrawAllWindows bool

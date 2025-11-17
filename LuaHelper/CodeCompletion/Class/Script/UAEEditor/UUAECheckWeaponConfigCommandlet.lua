@@ -1,0 +1,2 @@
+---@class UUAECheckWeaponConfigCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

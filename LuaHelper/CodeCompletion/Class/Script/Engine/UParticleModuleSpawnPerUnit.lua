@@ -1,0 +1,9 @@
+---@class UParticleModuleSpawnPerUnit:UParticleModuleSpawnBase
+---@field UnitScalar float
+---@field SpawnPerUnit FRawDistributionFloat
+---@field bIgnoreSpawnRateWhenMoving uint8
+---@field MovementTolerance float
+---@field MaxFrameDistance float
+---@field bIgnoreMovementAlongX uint8
+---@field bIgnoreMovementAlongY uint8
+---@field bIgnoreMovementAlongZ uint8

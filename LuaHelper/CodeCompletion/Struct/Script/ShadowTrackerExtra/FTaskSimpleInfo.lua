@@ -1,0 +1,3 @@
+---@class FTaskSimpleInfo
+---@field WeekID int32
+---@field UnCompletedTaskNum int32

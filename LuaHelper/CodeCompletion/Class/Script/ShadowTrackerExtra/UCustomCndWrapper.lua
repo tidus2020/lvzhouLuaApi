@@ -1,0 +1,14 @@
+---@class UCustomCndWrapper:UObject
+---@field IsValidEvent:fun(Event:ECustomCndEventType):bool
+---@field SetWrapperOwner:fun(Owner:UObject)
+---@field OnTriggerEvent:fun(Event:ECustomCndEventType)
+---@field Conditions ULuaArrayHelper
+---@field TriggerSkills ULuaArrayHelper
+---@field CancelSkills ULuaArrayHelper
+---@field CancelSkillIndexList ULuaArrayHelper
+---@field TriggerBuffs ULuaArrayHelper
+---@field TriggerFromClient bool
+---@field EventType ECustomCndEventType
+---@field SkillConfigList ULuaArrayHelper
+---@field WrapperOwner UObject
+---@field bNeedRemoveSkill bool

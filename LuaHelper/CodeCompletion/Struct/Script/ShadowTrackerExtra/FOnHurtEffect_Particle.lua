@@ -1,0 +1,3 @@
+---@class FOnHurtEffect_Particle
+---@field ParticleSystem UParticleSystem
+---@field Scale float

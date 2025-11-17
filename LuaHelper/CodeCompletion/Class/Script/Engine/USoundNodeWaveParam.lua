@@ -1,0 +1,2 @@
+---@class USoundNodeWaveParam:USoundNode
+---@field WaveParameterName FName

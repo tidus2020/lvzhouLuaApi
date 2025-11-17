@@ -1,0 +1,3 @@
+---@class FServerHitEnemyReplicatedData
+---@field HitTargetPawn ASTExtraBaseCharacter
+---@field EventID uint32

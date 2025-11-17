@@ -1,0 +1,5 @@
+---@class FHomeFishCullingInfo
+---@field SizeLevel int32
+---@field Quality int32
+---@field PerformanceScore int32
+---@field FishSortScore int32

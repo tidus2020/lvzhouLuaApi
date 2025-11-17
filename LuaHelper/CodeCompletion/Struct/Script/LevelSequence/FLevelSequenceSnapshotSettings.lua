@@ -1,0 +1,3 @@
+---@class FLevelSequenceSnapshotSettings
+---@field ZeroPadAmount uint8
+---@field FrameRate float

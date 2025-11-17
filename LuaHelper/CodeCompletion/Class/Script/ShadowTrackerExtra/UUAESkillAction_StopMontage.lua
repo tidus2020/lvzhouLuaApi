@@ -1,0 +1,5 @@
+---@class UUAESkillAction_StopMontage:USTExtraBuffAction
+---@field AnimMontage UAnimMontage
+---@field StopWhenRealdo bool
+---@field StopWhenReset bool
+---@field StopWhenUndo bool

@@ -1,0 +1,2 @@
+---@class UCustomizedDeciCtrlDiffHLODOption:UCustomizedDeciCtrlDiffBaseOption
+---@field bImportNewMesh bool

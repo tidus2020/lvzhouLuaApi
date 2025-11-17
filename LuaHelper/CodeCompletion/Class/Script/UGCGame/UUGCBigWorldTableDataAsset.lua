@@ -1,0 +1,2 @@
+---@class UUGCBigWorldTableDataAsset:UDataAsset
+---@field SubWorldID FString

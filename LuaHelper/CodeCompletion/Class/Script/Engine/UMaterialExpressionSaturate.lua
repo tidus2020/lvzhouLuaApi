@@ -1,0 +1,2 @@
+---@class UMaterialExpressionSaturate:UMaterialExpression
+---@field Input FExpressionInput

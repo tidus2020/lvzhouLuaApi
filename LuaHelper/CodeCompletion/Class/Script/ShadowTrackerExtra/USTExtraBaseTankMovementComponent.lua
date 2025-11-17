@@ -1,0 +1,21 @@
+---@class USTExtraBaseTankMovementComponent:USTExtraBaseWheeledMovementComponent
+---@field TankEngineSetup FTankEngineData
+---@field TankTransmissionSetup FTankTransmissionData
+---@field bEnableBrakeUntilAcceptInput bool
+---@field bHasAcceptInputSinceSpawned bool
+---@field PivotCircle_Speed_MaxThreshold float
+---@field PivotCircle_Brake_MaxThreshold float
+---@field PivotCircleTorqueScale float
+---@field PivotCircleTorqueScale_Reverse float
+---@field PivotCircle_MaxAngularVelocity float
+---@field PivotCircleSlowerAngularVelocity float
+---@field ControlMode ESTExtraTankControlMode
+---@field LockBoost_Brake_TorqueScale float
+---@field LockBoost_Brake_MaxBrakeInput float
+---@field LockBoost_Brake_InnerTrakeInput float
+---@field LockBoost_NoBrake_TorqueScale float
+---@field LockBoost_NoBrake_InnerTrakeInput float
+---@field LeftTrackSpeed float
+---@field RightTrackSpeed float
+---@field WheelSpeeds ULuaArrayHelper
+---@field WheelAngles ULuaArrayHelper

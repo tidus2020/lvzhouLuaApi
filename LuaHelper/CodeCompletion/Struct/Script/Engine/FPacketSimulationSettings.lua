@@ -1,0 +1,7 @@
+---@class FPacketSimulationSettings
+---@field PktLoss int32
+---@field PktOrder int32
+---@field PktDup int32
+---@field PktLag int32
+---@field PktLagVariance int32
+---@field PktIncomingLoss int32

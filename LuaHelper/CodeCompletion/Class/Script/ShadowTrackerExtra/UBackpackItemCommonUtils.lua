@@ -1,0 +1,11 @@
+---@class UBackpackItemCommonUtils:UBlueprintFunctionLibrary
+---@field UtilsHandleDrop fun(ItemHandle:UItemHandleBase,DropReason:EBattleItemDropReason)
+---@field UtilsHandleDisuse fun(ItemHandle:UItemHandleBase,DisuseReason:EBattleItemDisuseReason)
+---@field UtilsHandleUse fun(ItemHandle:UItemHandleBase,TargetItemHandle:UItemHandleBase,UseReason:EBattleItemUseReason):bool
+---@field UtilsUnEquipTargetSocketAttachmentHandle fun(ReceiverHandle:UItemHandleBase,TargetSocket:EBackpackItemCommonSocketTypeGlobal):bool
+---@field UtilsUnEquipTargetAttachmentHandle fun(ProviderHandle:UItemHandleBase):bool
+---@field UtilsEquipTargetAttachmentHandle fun(ReceiverHandle:UItemHandleBase,ProviderHandle:UItemHandleBase,SpecificSocket:EBackpackItemCommonSocketTypeGlobal):bool
+---@field UtilsCheckSpecificSocketSupportTargetAttachmentHandle fun(ReceiverHandle:UItemHandleBase,ProviderHandle:UItemHandleBase,SpecificSocket:EBackpackItemCommonSocketTypeGlobal,bConsiderSocketOccupy:bool):bool
+---@field UtilsGetSocketSupportTargetAttachmentHandle fun(ReceiverHandle:UItemHandleBase,ProviderHandle:UItemHandleBase,bConsiderSocketOccupy:bool):EBackpackItemCommonSocketTypeGlobal
+---@field GetAttachReceiverProxyByHandle fun(ItemHandle:UItemHandleBase):UBackpackItemCommonAttachReceiverProxy
+---@field GetAttachProviderProxyByHandle fun(ItemHandle:UItemHandleBase):UBackpackItemCommonAttachProviderProxy

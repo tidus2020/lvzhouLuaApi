@@ -1,0 +1,6 @@
+---@class ULocalPlayer:UPlayer
+---@field ViewportClient UGameViewportClient
+---@field AspectRatioAxisConstraint EAspectRatioAxisConstraint
+---@field PendingLevelPlayerControllerClass UClass
+---@field bSentSplitJoin uint8
+---@field ControllerId int32

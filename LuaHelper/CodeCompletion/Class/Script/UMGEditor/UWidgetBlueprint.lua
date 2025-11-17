@@ -1,0 +1,10 @@
+---@class UWidgetBlueprint:UBlueprint
+---@field WidgetTree UWidgetTree
+---@field Bindings ULuaArrayHelper
+---@field AnimationData_DEPRECATED ULuaArrayHelper
+---@field Animations ULuaArrayHelper
+---@field PaletteCategory FString
+---@field bForceSlowConstructionPath bool
+---@field bAutoReleaseWidgetTree bool
+---@field DeafultStyleWidgetTree UWidgetTree
+---@field ViewBindingPath FString

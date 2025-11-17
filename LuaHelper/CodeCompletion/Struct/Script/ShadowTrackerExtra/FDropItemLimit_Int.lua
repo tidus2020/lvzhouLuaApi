@@ -1,0 +1,2 @@
+---@class FDropItemLimit_Int
+---@field PIDLimit ULuaMapHelper

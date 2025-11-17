@@ -1,0 +1,3 @@
+---@class EShowHPBarDamageType
+---@field OnlyFromInstigator int32
+---@field BothInstigatorAndCamp int32

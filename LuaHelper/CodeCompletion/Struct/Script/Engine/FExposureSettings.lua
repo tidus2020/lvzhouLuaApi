@@ -1,0 +1,3 @@
+---@class FExposureSettings
+---@field LogOffset int32
+---@field bFixed bool

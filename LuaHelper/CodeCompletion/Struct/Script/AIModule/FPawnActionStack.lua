@@ -1,0 +1,2 @@
+---@class FPawnActionStack
+---@field TopAction UPawnAction

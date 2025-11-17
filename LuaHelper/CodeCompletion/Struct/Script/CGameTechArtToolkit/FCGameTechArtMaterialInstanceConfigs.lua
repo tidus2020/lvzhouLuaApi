@@ -1,0 +1,3 @@
+---@class FCGameTechArtMaterialInstanceConfigs
+---@field ScalarParameter ULuaMapHelper
+---@field LinearColorParameter ULuaMapHelper

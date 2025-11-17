@@ -1,0 +1,4 @@
+---@class FAvatarActionEffectsDataAudioItem
+---@field AkAudioEventItem UAkAudioEvent
+---@field AudioTransform FTransform
+---@field AkAudioEventObject UAkAudioEvent

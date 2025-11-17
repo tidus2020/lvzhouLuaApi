@@ -1,0 +1,3 @@
+---@class EATTEditorScriptingFilterType
+---@field Include int32
+---@field Exclude int32

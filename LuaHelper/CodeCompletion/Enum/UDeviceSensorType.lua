@@ -1,0 +1,5 @@
+---@class UDeviceSensorType
+---@field Sensor_Gyroscope int32
+---@field Sensor_Accelerometer int32
+---@field Sensor_Magnetometer int32
+---@field Sensor_SensorGame int32

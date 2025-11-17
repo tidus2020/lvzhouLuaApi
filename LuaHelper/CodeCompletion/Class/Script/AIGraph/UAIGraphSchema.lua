@@ -1,0 +1,1 @@
+---@class UAIGraphSchema:UEdGraphSchema

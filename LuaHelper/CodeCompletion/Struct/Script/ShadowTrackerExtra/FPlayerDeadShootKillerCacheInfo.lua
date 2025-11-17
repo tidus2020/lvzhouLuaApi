@@ -1,0 +1,14 @@
+---@class FPlayerDeadShootKillerCacheInfo
+---@field Killer ASTExtraCharacter
+---@field Victim ASTExtraCharacter
+---@field KillerPlayerKey int64
+---@field KillerUID FString
+---@field KillerWeaponInfo FString
+---@field ImpactPoint FVector
+---@field DeadServerTime double
+---@field ShooterClientVictimPosToHitPosDis float
+---@field DSVictimPosToHitPosDis float
+---@field ShooterShootPackageDelay float
+---@field VictimControlMoveTime double
+---@field TimeDelay_VictimControlMoveToRep float
+---@field DSKillerPing float

@@ -1,0 +1,3 @@
+---@class UAchievementBlueprintLibrary:UBlueprintFunctionLibrary
+---@field GetCachedAchievementDescription fun(WorldContextObject:UObject,PlayerController:APlayerController,AchievementID:FName,bFoundID:bool,Title:FText,LockedDescription:FText,UnlockedDescription:FText,bHidden:bool):bool:FText:FText:FText:bool
+---@field GetCachedAchievementProgress fun(WorldContextObject:UObject,PlayerController:APlayerController,AchievementID:FName,bFoundID:bool,Progress:float):bool:float

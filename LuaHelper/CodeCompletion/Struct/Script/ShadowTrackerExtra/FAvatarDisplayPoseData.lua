@@ -1,0 +1,3 @@
+---@class FAvatarDisplayPoseData
+---@field DisplayAnimType EAvatarDisplayAnimType
+---@field DisplayAnim UAnimationAsset

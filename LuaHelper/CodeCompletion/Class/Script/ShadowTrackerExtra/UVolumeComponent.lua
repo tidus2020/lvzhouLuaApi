@@ -1,0 +1,2 @@
+---@class UVolumeComponent:USceneComponent
+---@field BoxType ERCRBoxType

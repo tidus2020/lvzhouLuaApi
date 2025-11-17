@@ -1,0 +1,3 @@
+---@class UBlendSpaceFactoryNew:UFactory
+---@field TargetSkeleton USkeleton
+---@field PreviewSkeletalMesh USkeletalMesh

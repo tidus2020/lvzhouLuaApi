@@ -1,0 +1,4 @@
+---@class UEscapeModStatComponent:UActorComponent
+---@field ReceiveDamge:fun(Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field SpawnedTime float
+---@field KillerPlayerUIDList ULuaArrayHelper

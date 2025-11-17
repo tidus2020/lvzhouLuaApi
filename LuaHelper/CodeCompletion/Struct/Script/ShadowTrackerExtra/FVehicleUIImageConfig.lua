@@ -1,0 +1,3 @@
+---@class FVehicleUIImageConfig
+---@field WidgetNames ULuaArrayHelper
+---@field ImageBrush FSlateBrush

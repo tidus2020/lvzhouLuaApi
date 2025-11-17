@@ -1,0 +1,3 @@
+---@class FAutoMoveExtendPoseDetailInfo
+---@field ExtendPose ULuaMapHelper
+---@field LinearSpeed float

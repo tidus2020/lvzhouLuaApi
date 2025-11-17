@@ -1,0 +1,4 @@
+---@class FWeatherDetailStatus
+---@field CurrentWeather EWeatherStatusType
+---@field CurrentElapsedTime float
+---@field TotalTime float

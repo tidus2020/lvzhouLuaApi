@@ -1,0 +1,3 @@
+---@class FLocationQueryParams
+---@field IgnoreActors ULuaArrayHelper
+---@field bOriginCheckGroundByCapsule bool

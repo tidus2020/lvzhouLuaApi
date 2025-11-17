@@ -1,0 +1,7 @@
+---@class UCrowdFollowingComponent:UPathFollowingComponent
+---@field SuspendCrowdSteering:fun(bSuspend:bool)
+---@field CrowdAgentMoveDirection FVector
+---@field CharacterMovement UCharacterMovementComponent
+---@field AvoidanceGroup_DEPRECATED FNavAvoidanceMask
+---@field GroupsToAvoid_DEPRECATED FNavAvoidanceMask
+---@field GroupsToIgnore_DEPRECATED FNavAvoidanceMask

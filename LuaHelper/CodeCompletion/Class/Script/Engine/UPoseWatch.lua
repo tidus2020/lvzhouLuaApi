@@ -1,0 +1,5 @@
+---@class UPoseWatch:UObject
+---@field Node UEdGraphNode
+---@field PoseWatchColour FColor
+---@field CustomPoseDrawColour FColor
+---@field CustomBoneText FText

@@ -1,0 +1,19 @@
+---@class AUGCMobilePreviewer:AActor
+---@field ClearPreviewActorsOfRTEActor:fun(InRTEActor:AActor)
+---@field RemovePreviewActors:fun(InPreviewActors:ULuaArrayHelper)
+---@field RemovePreviewActor:fun(InPreviewActor:AActor)
+---@field PostTemplateSpawnPreview:fun(ToCopyTemplates:ULuaArrayHelper)
+---@field PreTemplateSpawnPreview:fun(ToCopyTemplates:ULuaArrayHelper)
+---@field SpawnPreviewActors:fun(InRTEActor:AActor,InCount:int32):ULuaArrayHelper
+---@field SetActorImageActors:fun(InPreviewActor:AActor,OutActorImageActors:ULuaArrayHelper):ULuaArrayHelper
+---@field GetActorImageType:fun(InPreviewActor:AActor):EObjectImageType
+---@field GetRelatedPreviewActors:fun(InActor:AActor,bConsiderSelf:bool):ULuaArrayHelper
+---@field GetPreviewsOfRTEActor:fun(InActor:AActor):ULuaArrayHelper
+---@field GetRTEActorOfPreview:fun(InPreviewActor:AActor):AActor
+---@field IsPreviewActor:fun(InActor:AActor):bool
+---@field ResetMaterialsByTemplate:fun(InActor:AActor,InTemplate:AActor)
+---@field SetPreviewMaterials:fun(InActor:AActor)
+---@field MaterialConfigs ULuaArrayHelper
+---@field CondMaterialConfigs ULuaArrayHelper
+---@field PreviewingActors ULuaArrayHelper
+---@field PreviewingActor AActor

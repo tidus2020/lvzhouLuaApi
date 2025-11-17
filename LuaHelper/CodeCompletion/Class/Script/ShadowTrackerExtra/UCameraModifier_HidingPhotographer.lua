@@ -1,0 +1,15 @@
+---@class UCameraModifier_HidingPhotographer:UCameraModifier
+---@field SayGoodbyeToHidingPhotographer fun(WorldContextObject:UObject,Photographer:UCameraModifier_HidingPhotographer)
+---@field InviteHidingPhotographer fun(WorldContextObject:UObject,PhotographerClass:UClass):UCameraModifier_HidingPhotographer
+---@field RemoveActorIgnoreHide:fun(InActor:AActor)
+---@field AddActorIgnoreHide:fun(InActor:AActor)
+---@field HidingTagName FName
+---@field bHideSelf bool
+---@field bHideEnemy bool
+---@field bHideTeammate bool
+---@field bHideActor bool
+---@field HideActorTag ULuaArrayHelper
+---@field HideActorClass ULuaArrayHelper
+---@field IgnoreHideActors ULuaSetHelper
+---@field HidenCharacterCache ULuaSetHelper
+---@field PendingHideActors ULuaSetHelper

@@ -1,0 +1,2 @@
+---@class AAIMLSpecialZoneVolume:AVolume
+---@field SpecialZoneConfig FMLAISpecialZoneConfig

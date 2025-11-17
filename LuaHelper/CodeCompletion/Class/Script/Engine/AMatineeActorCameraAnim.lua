@@ -1,0 +1,2 @@
+---@class AMatineeActorCameraAnim:AMatineeActor
+---@field CameraAnim UCameraAnim

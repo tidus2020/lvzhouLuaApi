@@ -1,0 +1,4 @@
+---@class UPathNameMappingDataAsset:UDataAsset
+---@field VersionID int32
+---@field AllPathNameMapForLoad ULuaArrayHelper
+---@field AllPathNameMapForWrite ULuaMapHelper

@@ -1,0 +1,2 @@
+---@class FLevelLoadConditionInfo
+---@field ExpectedQuality FExpectedQuality

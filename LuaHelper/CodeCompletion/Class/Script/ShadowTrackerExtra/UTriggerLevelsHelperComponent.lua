@@ -1,0 +1,5 @@
+---@class UTriggerLevelsHelperComponent:UActorComponent
+---@field RevertActorParam:fun()
+---@field CollectActorParam:fun(PropertyBlackList:ULuaArrayHelper)
+---@field ActorParamNames ULuaArrayHelper
+---@field ActorDiffParams ULuaArrayHelper

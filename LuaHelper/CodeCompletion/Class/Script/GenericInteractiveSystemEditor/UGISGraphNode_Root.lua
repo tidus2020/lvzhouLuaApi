@@ -1,0 +1,1 @@
+---@class UGISGraphNode_Root:UGISGraphNode

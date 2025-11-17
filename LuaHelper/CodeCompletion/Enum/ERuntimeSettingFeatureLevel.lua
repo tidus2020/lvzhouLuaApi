@@ -1,0 +1,7 @@
+---@class ERuntimeSettingFeatureLevel
+---@field None int32
+---@field ES2 int32
+---@field ES3_1 int32
+---@field SM4 int32
+---@field SM5 int32
+---@field Num int32

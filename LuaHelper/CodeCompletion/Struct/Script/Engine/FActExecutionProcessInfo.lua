@@ -1,0 +1,5 @@
+---@class FActExecutionProcessInfo
+---@field ActName FString
+---@field ProcessName FString
+---@field StartLabel FName
+---@field EndLabel FName

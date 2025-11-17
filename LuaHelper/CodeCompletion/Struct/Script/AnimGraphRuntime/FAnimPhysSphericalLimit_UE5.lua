@@ -1,0 +1,5 @@
+---@class FAnimPhysSphericalLimit_UE5
+---@field DrivingBone FBoneReference
+---@field SphereLocalOffset FVector
+---@field LimitRadius float
+---@field LimitType ESphericalLimitType_UE5

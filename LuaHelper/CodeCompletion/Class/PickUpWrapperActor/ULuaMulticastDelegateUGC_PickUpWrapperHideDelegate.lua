@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUGC_PickUpWrapperHideDelegate
+---@field Add:fun(Callback:fun(InRefreshTimeStamp:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InRefreshTimeStamp:float),DelegateWrapper:UObject)

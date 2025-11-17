@@ -1,0 +1,3 @@
+---@class UConfigHierarchyPropertyView:UObject
+---@field EditProperty UProperty
+---@field ConfigFilePropertyObjects ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FWeaponAvatarCharacterAnimOverrideData
+---@field Layer EAnimLayerType
+---@field AnimListCompClass UClass

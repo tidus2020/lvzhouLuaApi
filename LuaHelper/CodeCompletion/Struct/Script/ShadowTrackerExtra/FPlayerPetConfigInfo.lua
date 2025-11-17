@@ -1,0 +1,4 @@
+---@class FPlayerPetConfigInfo
+---@field PetID int32
+---@field PetName FString
+---@field PetClassPath FString

@@ -1,0 +1,69 @@
+---@class ASTExtraSimulatedSlidingVehicle:ASTExtraWheeledVehicle
+---@field SendToServerClientInitOK:fun()
+---@field OnRep_UseSyncatClient:fun()
+---@field SetSnowboardUnuseable:fun(InUnuseable:bool)
+---@field SetRepUseSyncatClient:fun(InRepUseSyncatClient:bool)
+---@field SetSyncatClient:fun(SyncatClient:bool)
+---@field SetPlayerEnterVelocity:fun()
+---@field ClientOnVehicle:fun()
+---@field TryDestroyVehicle:fun()
+---@field OnServerExitVehicle:fun(InCharacter:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field AfterExitVehicleAnimPlay:fun()
+---@field VehicleJump:fun()
+---@field GetSimulateSlidingMovementComp:fun():USimulatedSlidingMovementComponent
+---@field ActiveFXBrake:fun(InActive:bool)
+---@field PlayFXJumpStart:fun()
+---@field PlaySfxSlide:fun(DeltaTime:float,bIsSliding:bool)
+---@field PlaySfxBrake:fun(DeltaTime:float,bIsBraking:bool)
+---@field PlaySfxSpeedUp:fun()
+---@field PlaySfxJumpEnd:fun(bIsHeavy:bool)
+---@field PlaySfxJumpStart:fun(bIsHeavy:bool)
+---@field SetCharacterHasBeenOnVehicle:fun(InCharacterHasBeenOnVehicle:bool)
+---@field ServerCheckPlayEnterAnim:fun()
+---@field ClientPlayerAttachedToVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field ClientExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ClientEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field BroadcastClientEnterVehicle:fun(InPlayTakeOut:bool,InVelocityInhert:bool,InHertVelocity:FVector)
+---@field BroadcastClientExitVehicle:fun()
+---@field SetCachedSpecialAttachActor:fun(InCachedSpecialAttachActor:AActor)
+---@field ServerEquipSpecialAttachActor:fun()
+---@field OnRep_SpecialAttachActor:fun()
+---@field CheckHaveSpecialAttachActor:fun():bool
+---@field SpawnOrDelSpecialAttachActor:fun(IsSpawn:bool)
+---@field InAnySimulatedSlidingTrigger:fun():ULuaArrayHelper
+---@field ServerDetachEveryoneFromSeat:fun(Reason:FString)
+---@field Sfx_JumpMiddle UAkAudioEvent
+---@field Sfx_JumpHeavy UAkAudioEvent
+---@field Sfx_LandingLight UAkAudioEvent
+---@field Sfx_LandingHeavy UAkAudioEvent
+---@field Sfx_SlideEnemy UAkAudioEvent
+---@field Sfx_SlideTeammate UAkAudioEvent
+---@field Sfx_JumpLight UAkAudioEvent
+---@field Sfx_Brake UAkAudioEvent
+---@field SlideSoundSpeedThreshold float
+---@field SpecialAttachActorClass UClass
+---@field SpecialAttachActorSocket FName
+---@field SpecialAttachActorItemDefineID FItemDefineID
+---@field bPlayAnimWhenServerExitVehicle bool
+---@field bPreventPenetratingValidTransformValidInAir bool
+---@field bShouldCheckInSimulatedSlidingTrigger bool
+---@field CachedSpecialAttachActor AActor
+---@field CharacterHasBeenOnVehicle bool
+---@field ServerCheckExitVehicle bool
+---@field PlayerEnterVelocityRate float
+---@field PlayerEnterVelocityDelay float
+---@field MinAddEnterVelocity float
+---@field PlayerEnterVelocity FVector
+---@field SnowBoardUseableDelay float
+---@field RepUseSyncatClient bool
+---@field SnowBoardUnuseable bool
+---@field UseServerCtr bool
+---@field OnSnowboardBroadcastClientEnterVehicle ULuaMulticastDelegateOnSnowboardBroadcastClientEnterVehicle
+---@field SlidingMovementComp USimulatedSlidingMovementComponent
+---@field SlideSfxLoop FSTExtraVehicleSfxLoop
+---@field BrakeSfxLoop FSTExtraVehicleSfxLoop
+---@field bCloseCollisionAfterExitVehicle bool
+---@field bAutoExitVehicleUnderSpeed bool
+---@field AutoExitVehicleSpeed float
+---@field OnSnowboardServerAutoExitUnderSpeed ULuaMulticastDelegateOnSnowboardServerAutoExitUnderSpeed

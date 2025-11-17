@@ -1,0 +1,7 @@
+---@class UPlatformEventsComponent:UActorComponent
+---@field PlatformEventDelegate__DelegateSignature:fun()
+---@field SupportsConvertibleLaptops:fun():bool
+---@field IsInTabletMode:fun():bool
+---@field IsInLaptopMode:fun():bool
+---@field PlatformChangedToLaptopModeDelegate ULuaMulticastDelegatePlatformChangedToLaptopModeDelegate
+---@field PlatformChangedToTabletModeDelegate ULuaMulticastDelegatePlatformChangedToTabletModeDelegate

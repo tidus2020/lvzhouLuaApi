@@ -1,0 +1,4 @@
+---@class AnimPhysTwistAxis
+---@field AxisX int32
+---@field AxisY int32
+---@field AxisZ int32

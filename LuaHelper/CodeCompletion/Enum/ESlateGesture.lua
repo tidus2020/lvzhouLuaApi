@@ -1,0 +1,7 @@
+---@class ESlateGesture
+---@field None int32
+---@field Scroll int32
+---@field Magnify int32
+---@field Swipe int32
+---@field Rotate int32
+---@field LongPress int32

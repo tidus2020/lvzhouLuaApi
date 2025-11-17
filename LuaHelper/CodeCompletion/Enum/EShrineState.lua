@@ -1,0 +1,3 @@
+---@class EShrineState
+---@field SS_Inactivated int32
+---@field SS_Activated int32

@@ -1,0 +1,6 @@
+---@class UExpressionStatement:UStatementBase
+---@field SetNextStatement fun(ptr:FBlockyLuaHandle,nextStatement:FBlockyLuaHandle)
+---@field SetExpression fun(ptr:FBlockyLuaHandle,expression:FBlockyLuaHandle)
+---@field GetNextStatement fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetExpression fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateExpressionStatement fun():FBlockyLuaHandle

@@ -1,0 +1,5 @@
+---@class FMultiHomePositionConfig
+---@field TopLeftCorner FVector
+---@field XNum int32
+---@field YNum int32
+---@field Distance int32

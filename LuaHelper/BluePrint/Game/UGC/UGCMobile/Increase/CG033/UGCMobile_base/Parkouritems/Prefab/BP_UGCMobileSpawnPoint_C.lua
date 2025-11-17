@@ -1,0 +1,13 @@
+---@class BP_UGCMobileSpawnPoint_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field PreviewParticle UParticleSystemComponent
+---@field ClickBox UBoxComponent
+---@field PortalPoint UStaticMeshComponent
+---@field SpawnCD float
+---@field bDestroyAllWhenDisable bool
+---@field bSpawnActorAttachSelf bool
+---@field DestroyObjectEvent FUGCMobileObjectEvent
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction
+---@field InvalidatedAction FUGCMobileObjectAction

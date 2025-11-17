@@ -1,0 +1,8 @@
+---@class UAiDevSingle:UUserWidget
+---@field MyInfo UTextBlock
+---@field MyTransInfo UTextBlock
+---@field MyBuffInfo UTextBlock
+---@field Limit FVector4
+---@field UIOffset FVector2D
+---@field WidgetAlign FVector2D
+---@field LocationOffset FVector

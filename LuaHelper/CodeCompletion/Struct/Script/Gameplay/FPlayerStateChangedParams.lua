@@ -1,0 +1,4 @@
+---@class FPlayerStateChangedParams
+---@field PlayerID FPlayerID
+---@field PlayerState FName
+---@field Reason FString

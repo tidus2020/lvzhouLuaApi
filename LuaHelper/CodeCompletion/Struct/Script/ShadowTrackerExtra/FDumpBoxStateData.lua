@@ -1,0 +1,3 @@
+---@class FDumpBoxStateData
+---@field DumpBoxState ESTExtraDumpBoxState
+---@field TargetAngle float

@@ -1,0 +1,6 @@
+---@class EPEBuffTriggerType
+---@field PEBuffTriggerType_Begin int32
+---@field PEBuffTriggerType_End int32
+---@field PEBuffTriggerType_Interval int32
+---@field PEBuffTriggerType_Stack int32
+---@field PEBuffTriggerType_Lua int32

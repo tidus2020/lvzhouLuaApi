@@ -1,0 +1,33 @@
+---@class USeekAndLockWeapon3DWidget:UUAEUserWidget
+---@field ExtraForGuidedMissileRenderStyle:fun(bSet:bool)
+---@field Hide3DUI:fun()
+---@field Show3DUI:fun()
+---@field IsTextNotEqualTo:fun(SelfValue:FText,OtherText:FText,ReverseResult:bool):bool
+---@field IsStrNotEqualToText:fun(InValue:FString,InText:FText,ReverseResult:bool):bool
+---@field IsIntNotEqualToText:fun(InValue:int32,InText:FText,ReverseResult:bool):bool
+---@field IsModToZero:fun(InValue:int32,ModValue:int32):bool
+---@field BPChangeSeekAndLockStageTip:fun(Tip:FString)
+---@field HandleChangeSeekAndLockStageTip:fun(Tip:FString)
+---@field BPChangeTraceTargetDis:fun(Distance:float)
+---@field HandleChangeTraceTarget:fun(HitInfo:FHitResult)
+---@field HandleWeaponGetOwner:fun(OwnerActor:AActor)
+---@field HandleWeaponScopeOut:fun(bIsBegin:bool)
+---@field HandleWeaponScopeIn:fun(bIsBegin:bool)
+---@field UpdateRT:fun()
+---@field GetPlayerLookRotation:fun():FRotator
+---@field SetCompassMat:fun(InCompassMat:UMaterialInstanceDynamic)
+---@field BindCustomUserEvent:fun(OwnerActor:AActor,WidgetComponent:UWidgetComponent)
+---@field OnPostInitWidget:fun()
+---@field InitCustomWidget:fun(OwnerActor:AActor,WidgetComponent:UWidgetComponent)
+---@field LandscapeRotation float
+---@field offset float
+---@field width float
+---@field materialXParameterName FName
+---@field CPPNavigatorTickRate float
+---@field CompassMat UMaterialInstanceDynamic
+---@field DisplayCharRotation int32
+---@field SeekAndLockWeaponComponent USeekAndLockWeaponComponent
+---@field SeekAndLockCrossHairComponent USeekAndLockCrossHairComponent
+---@field CustomWidgetComp UCustomWidgetComponent
+---@field OwnerWeapon ASTExtraWeapon
+---@field OwnerPlayer ASTExtraPlayerCharacter

@@ -1,0 +1,11 @@
+---@class FObstacleAvoidanceParams
+---@field velBias float
+---@field weightDesVel float
+---@field weightCurVel float
+---@field weightSide float
+---@field weightToi float
+---@field horizTime float
+---@field gridSize int32
+---@field adaptiveDivs int32
+---@field adaptiveRings int32
+---@field adaptiveDepth int32

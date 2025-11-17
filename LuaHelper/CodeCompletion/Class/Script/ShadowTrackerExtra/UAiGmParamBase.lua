@@ -1,0 +1,7 @@
+---@class UAiGmParamBase:UUserWidget
+---@field ParamName UTextBlock
+---@field ParamSizeBox USizeBox
+---@field Container UAiGmParamContainer
+---@field Function UFunction
+---@field Property UProperty
+---@field Type EAiGMParamType

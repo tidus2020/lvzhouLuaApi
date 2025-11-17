@@ -1,0 +1,5 @@
+---@class FMeleeAttackAbsorbRepData
+---@field AbsorbTargetLoc FVector
+---@field AbsorbTargetRot FRotator
+---@field AbsorbCommonDataID int32
+---@field AbsorbTargetActor AActor

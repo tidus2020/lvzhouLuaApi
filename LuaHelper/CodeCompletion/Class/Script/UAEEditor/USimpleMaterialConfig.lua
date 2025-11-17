@@ -1,0 +1,4 @@
+---@class USimpleMaterialConfig:UObject
+---@field ScanPath FName
+---@field bRecursivePaths bool
+---@field ComplexToSimpleMats ULuaMapHelper

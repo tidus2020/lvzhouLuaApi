@@ -1,0 +1,44 @@
+---@class UNavigationSystem:UBlueprintFunctionLibrary
+---@field UpdateDynamicGenerateTargetNav:fun(IsAdd:bool,GenerateTargetNav:FDynamicGenerateTargetNavigation)
+---@field GetRandomPointInNavigableRadius fun(WorldContextObject:UObject,Origin:FVector,Radius:float,NavData:ANavigationData,FilterClass:UClass):FVector
+---@field GetRandomReachablePointInRadius fun(WorldContextObject:UObject,Origin:FVector,Radius:float,NavData:ANavigationData,FilterClass:UClass):FVector
+---@field ProjectPointToNavigation fun(WorldContextObject:UObject,Point:FVector,NavData:ANavigationData,FilterClass:UClass,QueryExtent:FVector):FVector
+---@field OnNavigationBoundsUpdated:fun(NavVolume:ANavMeshBoundsVolume)
+---@field SetGeometryGatheringMode:fun(NewMode:ENavDataGatheringModeConfig)
+---@field UnregisterNavigationInvoker:fun(Invoker:AActor)
+---@field RegisterNavigationInvoker:fun(Invoker:AActor,TileGenerationRadius:float,TileRemovalRadius:float)
+---@field ResetMaxSimultaneousTileGenerationJobsCount:fun()
+---@field SetMaxSimultaneousTileGenerationJobsCount:fun(MaxNumberOfJobs:int32)
+---@field NavigationRaycast fun(WorldContextObject:UObject,RayStart:FVector,RayEnd:FVector,HitLocation:FVector,FilterClass:UClass,Querier:AController):bool,FVector
+---@field FindPathToActorSynchronously fun(WorldContextObject:UObject,PathStart:FVector,GoalActor:AActor,TetherDistance:float,PathfindingContext:AActor,FilterClass:UClass):UNavigationPath
+---@field FindPathToLocationSynchronously fun(WorldContextObject:UObject,PathStart:FVector,PathEnd:FVector,PathfindingContext:AActor,FilterClass:UClass):UNavigationPath
+---@field SimpleMoveToLocation fun(Controller:AController,Goal:FVector)
+---@field SimpleMoveToActor fun(Controller:AController,Goal:AActor)
+---@field IsNavigationBeingBuiltOrLocked fun(WorldContextObject:UObject):bool
+---@field IsNavigationBeingBuilt fun(WorldContextObject:UObject):bool
+---@field GetPathLength fun(WorldContextObject:UObject,PathStart:FVector,PathEnd:FVector,PathLength:float,NavData:ANavigationData,FilterClass:UClass):ENavigationQueryResult,float
+---@field GetPathCost fun(WorldContextObject:UObject,PathStart:FVector,PathEnd:FVector,PathCost:float,NavData:ANavigationData,FilterClass:UClass):ENavigationQueryResult,float
+---@field K2_GetRandomPointInNavigableRadius fun(WorldContextObject:UObject,Origin:FVector,RandomLocation:FVector,Radius:float,NavData:ANavigationData,FilterClass:UClass):bool,FVector
+---@field K2_GetRandomReachablePointInRadius fun(WorldContextObject:UObject,Origin:FVector,RandomLocation:FVector,Radius:float,NavData:ANavigationData,FilterClass:UClass):bool,FVector
+---@field K2_ProjectPointToNavigation fun(WorldContextObject:UObject,Point:FVector,ProjectedLocation:FVector,NavData:ANavigationData,FilterClass:UClass,QueryExtent:FVector):bool,FVector
+---@field GetNavigationSystem fun(WorldContextObject:UObject):UNavigationSystem
+---@field BP_Build:fun()
+---@field BP_BuildOne:fun(AgentName:FName)
+---@field MainNavData ANavigationData
+---@field AbstractNavData ANavigationData
+---@field CrowdManagerClass UClass
+---@field bAutoCreateNavigationData uint8
+---@field bAllowClientSideNavigation uint8
+---@field bSupportRebuilding uint8
+---@field bInitialBuildingLocked uint8
+---@field bSkipAgentHeightCheckWhenPickingNavData uint8
+---@field DataGatheringMode ENavDataGatheringModeConfig
+---@field bGenerateNavigationOnlyAroundNavigationInvokers uint8
+---@field ActiveTilesUpdateInterval float
+---@field SupportedAgents ULuaArrayHelper
+---@field DirtyAreasUpdateFreq float
+---@field NavDataSet ULuaArrayHelper
+---@field NavDataRegistrationQueue ULuaArrayHelper
+---@field OnNavDataRegisteredEvent ULuaMulticastDelegateOnNavDataRegisteredEvent
+---@field OnNavigationGenerationFinishedDelegate ULuaMulticastDelegateOnNavigationGenerationFinishedDelegate
+---@field OperationMode FNavigationSystemRunMode

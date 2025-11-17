@@ -1,0 +1,2 @@
+---@class UPickerEffectInterface:UInterface
+---@field CheckCanBeLocked:fun(OwnerPicker:AActor):bool

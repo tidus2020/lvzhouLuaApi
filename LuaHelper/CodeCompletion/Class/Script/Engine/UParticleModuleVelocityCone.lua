@@ -1,0 +1,4 @@
+---@class UParticleModuleVelocityCone:UParticleModuleVelocityBase
+---@field Angle FRawDistributionFloat
+---@field Velocity FRawDistributionFloat
+---@field Direction FVector

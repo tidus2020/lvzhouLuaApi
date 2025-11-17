@@ -1,0 +1,1 @@
+---@class UK2Node_Copy:UK2Node

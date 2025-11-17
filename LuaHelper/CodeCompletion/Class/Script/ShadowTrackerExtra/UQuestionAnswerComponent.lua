@@ -1,0 +1,17 @@
+---@class UQuestionAnswerComponent:UActorComponent
+---@field ServerDoChangeAnswerStatus:fun(Result:bool)
+---@field OnRep_AnswerStateResult:fun()
+---@field EffectByCorrectAnswer:fun(PlayerController:APlayerController)
+---@field OnRep_AnswerStateCorrect:fun()
+---@field CloseQuestionPanel:fun()
+---@field UpdatePanelByQuestionAnswer:fun(Result:bool)
+---@field UpdatePanelByQuestionID:fun(QuestionID:int32,CurrentNPC:AWarteringAreaCPP)
+---@field GetAnswerIDByQuestionID:fun(QuestionID:int32):int32
+---@field GetNextQuestionID:fun(CurrentQuestionID:int32,InValidQuestionID:int32):int32
+---@field IsValid:fun():bool
+---@field HasAnswerCompleted:fun(PlayerController:APlayerController):bool
+---@field SumbitQuestion:fun(PlayerController:APlayerController,QuestionID:int32,AnswerID:int32):bool
+---@field GetQuestionID:fun(PlayerController:APlayerController):int32
+---@field PlayerInfoMap ULuaMapHelper
+---@field AnswerStateCorrect bool
+---@field AnswerStateResult FQuestionAnswerStatusType

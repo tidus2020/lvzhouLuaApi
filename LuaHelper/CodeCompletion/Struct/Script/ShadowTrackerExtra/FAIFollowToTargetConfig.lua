@@ -1,0 +1,5 @@
+---@class FAIFollowToTargetConfig
+---@field LocationStopRange int32
+---@field PlayerStopRange int32
+---@field SwimStopRange int32
+---@field MoveSpeedConfig ULuaMapHelper

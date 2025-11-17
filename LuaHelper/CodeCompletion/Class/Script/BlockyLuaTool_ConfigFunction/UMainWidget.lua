@@ -1,0 +1,23 @@
+---@class UMainWidget:UUserWidget
+---@field GenerateRegistrantCodes:fun()
+---@field ConvertJsonToAsset:fun()
+---@field Init:fun()
+---@field Button_Convert UButton
+---@field WBP_ItemList UBlockyLuaItemListWidget
+---@field WBP_Property UPropertyWidget
+---@field WBP_Parameter UParameterWidget
+---@field WBP_Return UReturnWidget
+---@field WBP_Locale ULocaleWidget
+---@field WBP_EnumProperty UEnumPropertyWidget
+---@field WBP_EnumValue UEnumValueWidget
+---@field WidgetSwitcher_Widget UWidgetSwitcher
+---@field WidgetSwitcher_Property UWidgetSwitcher
+---@field WBP_AddBlocky UAddBlockyWidget
+---@field WBP_SelectType USelectTypeWidget
+---@field WBP_Displayer UDisplayerWidget
+---@field BlockyLuaConfig UBlockyLuaConfig
+---@field MenuItems ULuaArrayHelper
+---@field Items ULuaArrayHelper
+---@field CurrentSelectedMenu UMenuItemWidget
+---@field CurrentSelectedItem UBlockyLuaItemWidget
+---@field OldAllTypes ULuaSetHelper

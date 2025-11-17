@@ -1,0 +1,3 @@
+---@class FUGCMConfigSetting
+---@field OverrideCVar FString
+---@field GameCVar FString

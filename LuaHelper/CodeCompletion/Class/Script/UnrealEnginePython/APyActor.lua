@@ -1,0 +1,8 @@
+---@class APyActor:AActor
+---@field CallPythonActorMethodString:fun(method_name:FString,args:FString):FString
+---@field CallPythonActorMethodBool:fun(method_name:FString,args:FString):bool
+---@field CallPythonActorMethod:fun(method_name:FString,args:FString)
+---@field PythonModule FString
+---@field PythonClass FString
+---@field PythonTickForceDisabled bool
+---@field PythonDisableAutoBinding bool

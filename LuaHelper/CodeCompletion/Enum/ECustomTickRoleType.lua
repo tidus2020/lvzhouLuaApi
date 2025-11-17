@@ -1,0 +1,8 @@
+---@class ECustomTickRoleType
+---@field ECTR_All int32
+---@field ECTR_Simulated int32
+---@field ECTR_Autonomous int32
+---@field ECTR_Authority int32
+---@field ECTR_SimulatedAndAutonomous int32
+---@field ECTR_SimulatedAndAuthority int32
+---@field ECTR_AutonomousAndAuthority int32

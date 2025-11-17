@@ -1,0 +1,3 @@
+---@class EBreakReloadType
+---@field EBreakReloadType_Shoot int32
+---@field EBreakReloadType_Reload int32

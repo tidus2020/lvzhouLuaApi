@@ -1,0 +1,18 @@
+---@class BP_AccelerationZone_Circle_C:AActivityBaseActor
+---@field GetLuaModule:fun():FString
+---@field LuaOnPawnIn:fun(InPawn:AActor)
+---@field RegisterCustomMovement:fun(InCharacter:ASTExtraBaseCharacter)
+---@field OnCharacterOut:fun(OutCharacter:ASTExtraBaseCharacter)
+---@field OnVehicleIn:fun(InVehicle:ASTExtraVehicleBase)
+---@field OnCharacterIn:fun(InCharacter:ASTExtraBaseCharacter)
+---@field GetPawnLaunchVelocity:fun(CharacterOwner:ASTExtraBaseCharacter):bool,bool,bool,FVector
+---@field SetAcclerationEnable:fun(bEnable:bool)
+---@field UserConstructionScript:fun()
+---@field OverlapCheckArea UOverlapCheckAreaComponent
+---@field StaticMesh UStaticMeshComponent
+---@field Root USceneComponent
+---@field Arrow UArrowComponent
+---@field VehicleSpeed float
+---@field CharacterToLaunchIDMap ULuaMapHelper
+---@field PawnSpeed float
+---@field AccelerationTime float

@@ -1,0 +1,4 @@
+---@class UBlockyLuaItemListWidget:UUserWidget
+---@field ScrollBox_MuneItems UScrollBox
+---@field Button_Add UButton
+---@field Main UMainWidget

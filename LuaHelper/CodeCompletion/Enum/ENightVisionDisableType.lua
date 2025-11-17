@@ -1,0 +1,7 @@
+---@class ENightVisionDisableType
+---@field Backpack int32
+---@field Weapon int32
+---@field Buff int32
+---@field SwitchViewTarget int32
+---@field Other1 int32
+---@field Other2 int32

@@ -1,0 +1,11 @@
+---@class URecordDataInstance:UObject
+---@field OnLuaFetchData:fun()
+---@field OnLuaStopPlay:fun()
+---@field OnLuaStartPlay:fun()
+---@field OnLuaInit:fun()
+---@field SpecificName FString
+---@field Manager ARecordDataManager
+---@field DataClass UClass
+---@field bUseLua bool
+---@field Data URecordData
+---@field OldData URecordData

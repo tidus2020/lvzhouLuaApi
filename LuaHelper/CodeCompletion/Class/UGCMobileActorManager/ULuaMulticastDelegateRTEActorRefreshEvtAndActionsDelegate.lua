@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateRTEActorRefreshEvtAndActionsDelegate
+---@field Add:fun(Callback:fun(Actor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Actor:AActor),DelegateWrapper:UObject)

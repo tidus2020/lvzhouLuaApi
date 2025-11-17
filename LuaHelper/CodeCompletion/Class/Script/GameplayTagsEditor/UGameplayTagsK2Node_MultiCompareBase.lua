@@ -1,0 +1,3 @@
+---@class UGameplayTagsK2Node_MultiCompareBase:UK2Node
+---@field NumberOfPins int32
+---@field PinNames ULuaArrayHelper

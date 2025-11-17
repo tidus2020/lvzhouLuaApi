@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateInputTouchEndDelegate
+---@field Add:fun(Callback:fun(FingerIndex:ETouchIndex,Location:FVector,force:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(FingerIndex:ETouchIndex,Location:FVector,force:float),DelegateWrapper:UObject)

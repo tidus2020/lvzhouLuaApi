@@ -1,0 +1,24 @@
+---@class UBattleUIPresenter:UObject
+---@field NotifyBackwardUIShow:fun(BackwardUIName:FName)
+---@field LuaFullGC:fun(UIName:FName)
+---@field HideWidget:fun(UIName:FName,WidgetName:FName)
+---@field ShowWidget:fun(UIName:FName,WidgetName:FName)
+---@field IsCreated:fun(Name:FName):bool
+---@field IsShown:fun(Name:FName):bool
+---@field Find:fun(Name:FName):UUAEUserWidget
+---@field Unload:fun(Name:FName)
+---@field Preload:fun(Name:FName)
+---@field HideBackwardUIList:fun(NameList:ULuaArrayHelper)
+---@field Hide:fun(Name:FName)
+---@field ShowOnly:fun(Name:FName)
+---@field ShowDeferred:fun(Name:FName,Time:float)
+---@field ShowWithCallback:fun(Name:FName,Callback:ULuaDelegateCallback)
+---@field Show:fun(Name:FName):UUAEUserWidget
+---@field UICreatedDelegate ULuaMulticastDelegateUICreatedDelegate
+---@field UIMountedDelegate ULuaMulticastDelegateUIMountedDelegate
+---@field GameInstance UGameInstance
+---@field GUIs ULuaMapHelper
+---@field BackwardGUIs ULuaMapHelper
+---@field DynamicMountConfig ULuaMapHelper
+---@field PendingMountQueue ULuaArrayHelper
+---@field GameplayTagToUISlot ULuaMapHelper

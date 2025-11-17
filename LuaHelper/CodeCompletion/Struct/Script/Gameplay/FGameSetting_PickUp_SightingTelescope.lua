@@ -1,0 +1,7 @@
+---@class FGameSetting_PickUp_SightingTelescope
+---@field LimitSniper2X int32
+---@field LimitSniper3X int32
+---@field LimitSniper4X int32
+---@field LimitSniper6X int32
+---@field LimitSniper8X int32
+---@field NewLimitRedDotHolographic int32

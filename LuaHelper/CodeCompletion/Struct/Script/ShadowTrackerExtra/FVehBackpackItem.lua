@@ -1,0 +1,3 @@
+---@class FVehBackpackItem
+---@field ItemID int32
+---@field ItemCount int32

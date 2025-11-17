@@ -1,0 +1,5 @@
+---@class FAwardCeremonyData
+---@field BattleID int32
+---@field BattleType int32
+---@field SelfName FString
+---@field CeremonyTeamData ULuaArrayHelper

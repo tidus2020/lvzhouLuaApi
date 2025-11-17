@@ -1,0 +1,12 @@
+---@class FSessionServicePong
+---@field Authorized bool
+---@field BuildDate FString
+---@field DeviceName FString
+---@field InstanceId FGuid
+---@field InstanceName FString
+---@field IsConsoleBuild bool
+---@field PlatformName FString
+---@field SessionId FGuid
+---@field SessionName FString
+---@field SessionOwner FString
+---@field Standalone bool

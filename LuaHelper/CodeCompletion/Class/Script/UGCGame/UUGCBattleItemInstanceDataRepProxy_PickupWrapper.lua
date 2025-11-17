@@ -1,0 +1,2 @@
+---@class UUGCBattleItemInstanceDataRepProxy_PickupWrapper:UUGCBattleItemInstanceDataRepProxy
+---@field CacheRepItems ULuaArrayHelper

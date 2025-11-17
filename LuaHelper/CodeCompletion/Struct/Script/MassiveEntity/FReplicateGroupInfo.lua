@@ -1,0 +1,4 @@
+---@class FReplicateGroupInfo
+---@field GroupEntityStateBits uint32
+---@field OperationTarget FMovableOperationTarget
+---@field MemberInfos ULuaArrayHelper

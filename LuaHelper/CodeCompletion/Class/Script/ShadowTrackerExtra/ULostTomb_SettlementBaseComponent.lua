@@ -1,0 +1,1 @@
+---@class ULostTomb_SettlementBaseComponent:UGameModeBaseComponent

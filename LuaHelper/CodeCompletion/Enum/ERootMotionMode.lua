@@ -1,0 +1,5 @@
+---@class ERootMotionMode
+---@field NoRootMotionExtraction int32
+---@field IgnoreRootMotion int32
+---@field RootMotionFromEverything int32
+---@field RootMotionFromMontagesOnly int32

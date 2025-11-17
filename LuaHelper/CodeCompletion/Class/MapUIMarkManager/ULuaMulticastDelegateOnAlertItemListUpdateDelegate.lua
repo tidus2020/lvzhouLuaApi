@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAlertItemListUpdateDelegate
+---@field Add:fun(Callback:fun(Counts:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Counts:int32),DelegateWrapper:UObject)

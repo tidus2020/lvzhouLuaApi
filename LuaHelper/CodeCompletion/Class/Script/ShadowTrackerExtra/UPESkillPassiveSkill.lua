@@ -1,0 +1,18 @@
+---@class UPESkillPassiveSkill:UPersistEffectSkill
+---@field RemoveStack:fun()
+---@field GetStackCount:fun():int32
+---@field CanRemoveStack:fun():bool
+---@field SetSkillActivationCount:fun(nActivationCount:int32)
+---@field GetSkillActivationCount:fun():int32
+---@field ResetSkillLimit:fun()
+---@field PassiveSkillType ESkillEventPassiveType
+---@field MergeType EPEPassiveSkillMergeType
+---@field EventContainerList FPESkillEventContainerList
+---@field ConditionContainer FPESkillConditionContainer
+---@field ActionContainer FPESkillActionContainer
+---@field MaxActivationCount int32 @最大激活次数，-1表示无限制
+---@field SyncClientActionParams bool
+---@field PassiveSkillDisplayType EPEPassiveSkillDisplayType
+---@field CurrentSkillState EPSkillEventStateType
+---@field CurrentActivationCount int32
+---@field CurrentStackCount int32

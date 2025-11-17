@@ -1,0 +1,4 @@
+---@class EMiniMarkRange
+---@field Self int32
+---@field Teamate int32
+---@field Everyone int32

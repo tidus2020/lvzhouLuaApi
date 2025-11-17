@@ -1,0 +1,2 @@
+---@class FAIProbeAIItemList
+---@field ItemList ULuaArrayHelper

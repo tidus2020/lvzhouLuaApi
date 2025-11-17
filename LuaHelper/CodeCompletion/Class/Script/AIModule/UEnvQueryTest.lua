@@ -1,0 +1,20 @@
+---@class UEnvQueryTest:UEnvQueryNode
+---@field TestOrder int32
+---@field TestPurpose EEnvTestPurpose
+---@field TestComment FString
+---@field MultipleContextFilterOp EEnvTestFilterOperator
+---@field MultipleContextScoreOp EEnvTestScoreOperator
+---@field FilterType EEnvTestFilterType
+---@field BoolValue FAIDataProviderBoolValue
+---@field FloatValueMin FAIDataProviderFloatValue
+---@field FloatValueMax FAIDataProviderFloatValue
+---@field ScoringEquation EEnvTestScoreEquation
+---@field ClampMinType EEnvQueryTestClamping
+---@field ClampMaxType EEnvQueryTestClamping
+---@field NormalizationType EEQSNormalizationType
+---@field ScoreClampMin FAIDataProviderFloatValue
+---@field ScoreClampMax FAIDataProviderFloatValue
+---@field ScoringFactor FAIDataProviderFloatValue
+---@field ReferenceValue FAIDataProviderFloatValue
+---@field bDefineReferenceValue bool
+---@field bWorkOnFloatValues uint8

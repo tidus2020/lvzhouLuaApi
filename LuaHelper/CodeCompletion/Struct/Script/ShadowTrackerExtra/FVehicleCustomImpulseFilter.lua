@@ -1,0 +1,10 @@
+---@class FVehicleCustomImpulseFilter
+---@field ImpulseAbsorberType UClass
+---@field bApplyRadialImpulse bool
+---@field bApplyImpulseAsVelocityChange bool
+---@field MaxDamagingImpulseMagnituge float
+---@field MaxImpulseDamage float
+---@field ImpulseStrength float
+---@field RadialImpulseStrength float
+---@field ImpulseRadius float
+---@field ImpulseFalloffType ERadialImpulseFalloff

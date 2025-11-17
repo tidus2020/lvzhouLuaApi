@@ -1,0 +1,3 @@
+---@class USpatialMaterialComponent:UActorComponent
+---@field MaterialPreset ESRMaterial
+---@field MaterialAsset USpatialMaterialAsset

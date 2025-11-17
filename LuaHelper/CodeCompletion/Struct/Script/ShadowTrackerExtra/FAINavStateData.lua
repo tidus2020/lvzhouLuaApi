@@ -1,0 +1,4 @@
+---@class FAINavStateData
+---@field CurrentTargetWaypointIdx int32
+---@field TargetPosition FVector
+---@field StartPosition FVector

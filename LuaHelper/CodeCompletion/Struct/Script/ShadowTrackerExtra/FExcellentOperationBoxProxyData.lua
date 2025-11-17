@@ -1,0 +1,5 @@
+---@class FExcellentOperationBoxProxyData
+---@field BoxExtent FVector
+---@field RelativeLoc FVector
+---@field RelativeRot FQuat
+---@field bSnapToGround bool

@@ -1,0 +1,1 @@
+---@class FBehaviorTreeSchemaAction_AutoArrange

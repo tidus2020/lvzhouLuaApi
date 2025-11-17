@@ -1,0 +1,5 @@
+---@class EStandbyType
+---@field STDBY_Rx int32
+---@field STDBY_Tx int32
+---@field STDBY_BadPing int32
+---@field STDBY_MAX int32

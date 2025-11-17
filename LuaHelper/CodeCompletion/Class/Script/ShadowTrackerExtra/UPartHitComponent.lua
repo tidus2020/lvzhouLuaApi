@@ -1,0 +1,57 @@
+---@class UPartHitComponent:UPartHitComponentBase
+---@field UpdateAllInstanceBodyTransform:fun(Type:int32)
+---@field RefreshWorldPawnCollision:fun(Countdown:float)
+---@field RefreshSelfBoxCollision:fun(Countdown:float)
+---@field RefreshWorldBoxCollision:fun(Countdown:float)
+---@field ResetData:fun()
+---@field GetHitBoxByState:fun(InPoseState:EPawnState):UPrimitiveComponent
+---@field GetCurHitPartJugementType:fun():EHitPartJugementType
+---@field CalcHitBodyType:fun(hitPos:FVector,Projvec:FVector,centerPos:FVector,bodyDef:FBodyTypeDef):EAvatarDamagePosition
+---@field GetHitBodyTypeByBoneName:fun(InBoneName:FString):EAvatarDamagePosition
+---@field GetHitBodyTypeByHitPos:fun(InHitPos:FVector):EAvatarDamagePosition
+---@field GetHitBodyType:fun(InHitPos:FVector,InImpactVec:FVector,InBoneName:FString):EAvatarDamagePosition
+---@field UpdatePoseCollisionShapes:fun(PoseState:ESTEPoseState)
+---@field CloseBodyBulletCollision:fun()
+---@field InitBodyHitBox:fun(PoseState:ESTEPoseState)
+---@field OnRep_DrawCapsuleRepData_Stand:fun()
+---@field ownerCharacter ASTExtraCharacter
+---@field UpdateHitBoxDeltaTime float
+---@field bActivePartHit bool
+---@field LastPartHitRefreshBoxCollisionFrameNum uint64
+---@field bOptimizeBulletCache bool
+---@field bOptimizeBulletCache_Server bool
+---@field HitBoxs_Stand_Tran ULuaArrayHelper
+---@field HitBoxs_Prone_Tran ULuaArrayHelper
+---@field HitBoxs_Stand ULuaArrayHelper
+---@field HitBoxs_Prone ULuaArrayHelper
+---@field BoxEar UBoxComponent
+---@field bEnableBoxEar bool
+---@field ClientHitPartJudgment EHitPartJugementType
+---@field DSHitPartJudgment EHitPartJugementType
+---@field bSwitchHitBoxByPose bool
+---@field HitBox_Stand_Tag FString
+---@field HitBox_Prone_Tag FString
+---@field Server_HitBox_Stand_HalfHeight float
+---@field Server_HitBox_Stand_Radius float
+---@field Server_HitBox_Crouch_HalfHeight float
+---@field Server_HitBox_Crouch_Radius float
+---@field Server_HitBox_Prone_HalfHeight float
+---@field Server_HitBox_Prone_Radius float
+---@field ProneBodyDef FBodyTypeDef
+---@field StandBodyDef FBodyTypeDef
+---@field CrouchBodyDef FBodyTypeDef
+---@field DyingBodyDef FBodyTypeDef
+---@field VechicleBodyDef FBodyTypeDef
+---@field NewStandHitBodyBoxScale FVector
+---@field NewProneHitBodyBoxScale FVector
+---@field NewHitBodyPosMap ULuaMapHelper
+---@field PawnCollisionCountdown float
+---@field IsRefreshPawnCollision bool
+---@field BoxCollisionCountdown float
+---@field IsRefreshBoxCollision bool
+---@field DrawCapsuleInterval float
+---@field DrawCapsuleColor FLinearColor
+---@field bDisableDrawCapsuleDepthTest bool
+---@field DrawCapsuleThickness float
+---@field DrawCapsuleRepData_Stand FDrawCapsuleRepData
+---@field CurDrawCapsuleInterval float

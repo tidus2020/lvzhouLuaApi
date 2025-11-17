@@ -1,0 +1,5 @@
+---@class UAirplaneFactory:UObject
+---@field Spawn:fun()
+---@field Order FAirDropOrder
+---@field ActorComp UActorComponent
+---@field AirplaneSpawnComplete ULuaMulticastDelegateAirplaneSpawnComplete

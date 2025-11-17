@@ -1,0 +1,5 @@
+---@class FPistolCrystalParamItem
+---@field AssetPath FSoftObjectPath
+---@field ParticlePath FSoftObjectPath
+---@field SocketName FName
+---@field ColorID int32

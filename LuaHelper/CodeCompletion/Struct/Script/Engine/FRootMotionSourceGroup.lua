@@ -1,0 +1,6 @@
+---@class FRootMotionSourceGroup
+---@field bHasAdditiveSources bool
+---@field bHasOverrideSources bool
+---@field LastPreAdditiveVelocity FVector_NetQuantize10
+---@field bIsAdditiveVelocityApplied bool
+---@field LastAccumulatedSettings FRootMotionSourceSettings

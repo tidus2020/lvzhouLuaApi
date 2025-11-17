@@ -1,0 +1,2 @@
+---@class FUGCMobileWidgetCacheWidgetSetStruct
+---@field WidgetSet ULuaSetHelper

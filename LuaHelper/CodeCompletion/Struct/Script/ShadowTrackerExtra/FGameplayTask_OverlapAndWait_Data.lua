@@ -1,0 +1,9 @@
+---@class FGameplayTask_OverlapAndWait_Data
+---@field OverlapSphereStartForwardDistance float
+---@field OverlapSpherePosDelta FVector
+---@field OverlapSphereRadius float
+---@field DegreeNeededToSuccessCondition float
+---@field OverlapChannel ECollisionChannel
+---@field bClientCastOverlapSphere bool
+---@field ActorCanCollisionClass UClass
+---@field bDrawDebugLine bool

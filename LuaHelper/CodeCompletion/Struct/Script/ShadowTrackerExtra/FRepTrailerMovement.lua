@@ -1,0 +1,7 @@
+---@class FRepTrailerMovement
+---@field HookPosition FVector_NetQuantize
+---@field HookRot FVector_NetQuantizeNormal
+---@field HookTargetPosition FVector_NetQuantize
+---@field HookTargetRotator FVector_NetQuantizeNormal
+---@field TrailerPosition FVector_NetQuantize
+---@field TrailerRot FVector_NetQuantizeNormal

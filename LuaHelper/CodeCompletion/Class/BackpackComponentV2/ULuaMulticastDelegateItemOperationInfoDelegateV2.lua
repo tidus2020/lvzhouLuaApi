@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateItemOperationInfoDelegateV2
+---@field Add:fun(Callback:fun(ItemOperationInfo:FItemOperationInfoV2),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemOperationInfo:FItemOperationInfoV2),DelegateWrapper:UObject)

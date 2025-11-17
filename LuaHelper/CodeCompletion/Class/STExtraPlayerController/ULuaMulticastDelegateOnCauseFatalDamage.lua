@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCauseFatalDamage
+---@field Add:fun(Callback:fun(DamageRecordData:FClientFatalDamageRecordData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DamageRecordData:FClientFatalDamageRecordData),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class FAIStatEquipmentItemState
+---@field Category int32
+---@field ItemID int32
+---@field Durability float
+---@field Name FString

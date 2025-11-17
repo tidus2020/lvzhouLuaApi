@@ -1,0 +1,5 @@
+---@class EGeneratorState
+---@field EInitial int32
+---@field ENotGenerated int32
+---@field EGenerated int32
+---@field ETerminated int32

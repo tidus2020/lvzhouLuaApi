@@ -1,0 +1,5 @@
+---@class EAIParamType
+---@field Float int32
+---@field Int int32
+---@field Bool int32
+---@field MAX int32

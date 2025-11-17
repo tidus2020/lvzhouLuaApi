@@ -1,0 +1,1 @@
+---@class ReplaceAnimAbilityHandle_Machete_WHSJ_C:UBackpackWeaponReplaceAnimAbilityHandle

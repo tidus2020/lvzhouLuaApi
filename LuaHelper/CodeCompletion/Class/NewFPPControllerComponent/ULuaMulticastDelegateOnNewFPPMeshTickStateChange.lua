@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNewFPPMeshTickStateChange
+---@field Add:fun(Callback:fun(bIsTickEnable:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsTickEnable:bool),DelegateWrapper:UObject)

@@ -1,0 +1,6 @@
+---@class FChildPendingActiveObject
+---@field Anchor FAnchorData
+---@field bAutoSize bool
+---@field ZOrder int32
+---@field MountName FString
+---@field MountOuterName FString

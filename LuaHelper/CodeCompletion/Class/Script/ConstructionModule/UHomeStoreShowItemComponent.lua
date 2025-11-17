@@ -1,0 +1,13 @@
+---@class UHomeStoreShowItemComponent:UActorComponent
+---@field GetSubTypeFromItemID:fun(ItemID:int32):EHomeStoreItemType
+---@field GetDefaultClassStrFromItemID:fun(ItemID:int32):FString
+---@field OnRep_RepShowItemInfo:fun()
+---@field UpdateExhibitionItemInfo:fun(_ExhibitionItemInfo:FShowItemInfo):FShowItemInfo
+---@field UpdateRepActorClass:fun()
+---@field AddAllShowItemInfo:fun(key:int32,showItemInfo:FShowItemInfo)
+---@field ShowItemInfoIndex int32
+---@field AllShowItemInfo ULuaMapHelper
+---@field ExhibitionItemInfo FShowItemInfo
+---@field RepShowItemInfo ULuaArrayHelper
+---@field OnUpdateShowItemInfo ULuaMulticastDelegateOnUpdateShowItemInfo
+---@field OnUpdateExhibitionItemInfo ULuaMulticastDelegateOnUpdateExhibitionItemInfo

@@ -1,0 +1,2 @@
+---@class UMetaDataAssetFactory:UFactory
+---@field PackageToAssigned UPackage

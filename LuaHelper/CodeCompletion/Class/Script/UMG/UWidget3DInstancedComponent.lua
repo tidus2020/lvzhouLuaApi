@@ -1,0 +1,3 @@
+---@class UWidget3DInstancedComponent:UWidgetComponent
+---@field PerInstanceData ULuaArrayHelper
+---@field InstancingRandomSeed int32

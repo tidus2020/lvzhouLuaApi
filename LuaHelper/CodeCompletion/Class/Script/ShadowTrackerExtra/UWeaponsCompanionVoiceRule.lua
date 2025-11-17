@@ -1,0 +1,26 @@
+---@class UWeaponsCompanionVoiceRule:UWeaponsCompanionVoiceRuleBase
+---@field GetDebugInfo:fun():ULuaArrayHelper
+---@field ReportErrorMessage:fun(errorMessage:FString)
+---@field ClearEventListener:fun()
+---@field RemoveRule:fun()
+---@field PlayVoice:fun()
+---@field RemoveEventListener:fun(eventType:EWeaponsCompanionVoiceEvent)
+---@field AddEventListener:fun(eventType:EWeaponsCompanionVoiceEvent)
+---@field OnRemove:fun()
+---@field OnInit:fun()
+---@field Init:fun(comp:UWeaponsCompanionVoiceComponent,controller:ASTExtraPlayerController)
+---@field GetRuleAvtive:fun():bool
+---@field ListenerList ULuaSetHelper
+---@field Component UWeaponsCompanionVoiceComponent
+---@field PlayerController ASTExtraPlayerController
+---@field RuleID int32
+---@field RuleActiveCount int32
+---@field ParentWeaponID int32
+---@field RuleScore int32
+---@field RuleParams ULuaArrayHelper
+---@field RuleCD float
+---@field RuleVoiceType EWeaponsCompanionRuleVoiceType
+---@field VoicePackID int32
+---@field PreVoicePackID int32
+---@field MaxFightingDelayTime float
+---@field IsTeamVoice bool

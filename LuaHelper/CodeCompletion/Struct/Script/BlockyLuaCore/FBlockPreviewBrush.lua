@@ -1,0 +1,3 @@
+---@class FBlockPreviewBrush
+---@field Brush UBrushData
+---@field InsideHostBlock UBlockBase

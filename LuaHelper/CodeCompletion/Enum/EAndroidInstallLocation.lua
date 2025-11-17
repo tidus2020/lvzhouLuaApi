@@ -1,0 +1,4 @@
+---@class EAndroidInstallLocation
+---@field InternalOnly int32
+---@field PreferExternal int32
+---@field Auto int32

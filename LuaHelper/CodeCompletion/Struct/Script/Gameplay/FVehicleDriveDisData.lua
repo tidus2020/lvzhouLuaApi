@@ -1,0 +1,9 @@
+---@class FVehicleDriveDisData
+---@field VehicleType int32
+---@field VehicleUseCount int32
+---@field driveDistance float
+---@field DriveTimeAsDriver float
+---@field DriveTime float
+---@field VehicleJumpDistanceMax float
+---@field VehicleJumpDistanceMaxWithTeammate float
+---@field arrDataPerCircle ULuaArrayHelper

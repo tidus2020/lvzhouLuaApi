@@ -1,0 +1,8 @@
+---@class UFaceMouldAnimInstance:UAnimInstance
+---@field FaceBoneNames ULuaArrayHelper
+---@field FaceBoneTransforms ULuaArrayHelper
+---@field IsMale bool
+---@field Gender int32
+---@field WinkAlpha float
+---@field MouthAlpha float
+---@field IsPlayingEmote bool

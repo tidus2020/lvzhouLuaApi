@@ -1,0 +1,5 @@
+---@class FTimeStamp
+---@field title FString
+---@field priority int32
+---@field startTime int32
+---@field endTime int32

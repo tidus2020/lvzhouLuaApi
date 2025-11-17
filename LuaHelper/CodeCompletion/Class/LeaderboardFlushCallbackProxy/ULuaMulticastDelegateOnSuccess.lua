@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSuccess
+---@field Add:fun(Callback:fun(SessionName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SessionName:FName),DelegateWrapper:UObject)

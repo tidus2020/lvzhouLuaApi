@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnConstructionComplete
+---@field Add:fun(Callback:fun(bWasSuccessful:bool,ConstructionType:EBuildingActionType,bIsFromServer:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bWasSuccessful:bool,ConstructionType:EBuildingActionType,bIsFromServer:bool),DelegateWrapper:UObject)

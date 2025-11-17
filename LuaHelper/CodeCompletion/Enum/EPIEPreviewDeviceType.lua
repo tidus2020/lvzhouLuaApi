@@ -1,0 +1,6 @@
+---@class EPIEPreviewDeviceType
+---@field Unset int32
+---@field Android int32
+---@field IOS int32
+---@field TVOS int32
+---@field MAX int32

@@ -1,0 +1,10 @@
+---@class UUAESkillAction_ConsumeHandleItem:UUAESkillAction
+---@field bUseItemKey bool
+---@field ItemIDKey FUAEBlackboardKeySelector
+---@field ItemID int32
+---@field Type int32
+---@field Count int32
+---@field IsGrenade bool
+---@field IsNeedNotifyLobbyServer bool
+---@field bUseDirectly bool
+---@field bCommonConsume bool

@@ -1,0 +1,19 @@
+---@class AMyriapodVehicleAIController:ABasicAIController
+---@field SetMoveTargetLoc:fun(TargetLoc:FVector)
+---@field SetCaughtOwner:fun(CaughtOwner:AActor)
+---@field RunBehaviorTreeWithIndex:fun(TreeIndex:int32)
+---@field OnAirDropLandGroup:fun(AirDropBoxActor:AActor,bIsInWater:bool)
+---@field NewFollowingComponent UNewPathFollowingComponent
+---@field bPossessRunBehaviorTree bool
+---@field TurnVelocity float
+---@field SetAirDropTargetInterval float
+---@field IgnoreMoveCollisionTimeWhenBlocked float
+---@field IgnoreMoveCollisionSetInterval float
+---@field DragOnGroundCheckInterval float
+---@field DragOnGroundMaxOverGroundHeight float
+---@field DragOnGroundMaxRayLen float
+---@field DragOnGroundMaxFloorThickness float
+---@field DragOnGroundMaxSubsidenceDepth float
+---@field DragOnGroundNavRandomRadius float
+---@field FindMovePointLimitArea ULuaArrayHelper
+---@field TickControlComp UTickControlComponent

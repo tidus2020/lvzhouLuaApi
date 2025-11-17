@@ -1,0 +1,7 @@
+---@class FLandscapeSplineInterpPoint
+---@field Center FVector
+---@field Left FVector
+---@field Right FVector
+---@field FalloffLeft FVector
+---@field FalloffRight FVector
+---@field StartEndFalloff float

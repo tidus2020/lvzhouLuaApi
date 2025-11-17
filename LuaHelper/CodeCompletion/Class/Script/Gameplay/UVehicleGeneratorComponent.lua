@@ -1,0 +1,14 @@
+---@class UVehicleGeneratorComponent:UBaseGeneratorComponent
+---@field GetRandomVehicleClass:fun(Category:FString):FVehicleGenerateSpawnData
+---@field GetVehicleSpotRandomInfo:fun(SpotProperty:FVehicleSpotProperty):FVehicleGenerateRandomInfo,FVehicleSpotProperty
+---@field GetVehicleSpotRandomInfoBySpotType:fun(SpotType:ESpotType):FVehicleGenerateRandomInfo
+---@field RegisterVehicleGenerateSpawnData:fun(Data:FVehicleGenerateSpawnData)
+---@field LoadVehicleGenerateTable:fun()
+---@field RandomGroups:fun()
+---@field RegisterGroupSpotComponent:fun(GroupSpotComponent:UGroupSpotSceneComponent)
+---@field VehicleSpotPropertys ULuaArrayHelper
+---@field bStatisticsValid bool
+---@field bIsRandom bool
+---@field AllVehicleSpots ULuaMapHelper
+---@field VehicleGenerateSpawnDatas ULuaMapHelper
+---@field VehicleStatisticsData FVehicleGenerateStatisticsData

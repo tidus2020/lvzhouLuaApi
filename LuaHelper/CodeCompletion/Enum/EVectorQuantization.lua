@@ -1,0 +1,4 @@
+---@class EVectorQuantization
+---@field RoundWholeNumber int32
+---@field RoundOneDecimal int32
+---@field RoundTwoDecimals int32

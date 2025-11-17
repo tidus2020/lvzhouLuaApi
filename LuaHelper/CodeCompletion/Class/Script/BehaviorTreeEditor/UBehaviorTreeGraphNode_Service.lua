@@ -1,0 +1,1 @@
+---@class UBehaviorTreeGraphNode_Service:UBehaviorTreeGraphNode

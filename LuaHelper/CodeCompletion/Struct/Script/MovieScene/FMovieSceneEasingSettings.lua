@@ -1,0 +1,9 @@
+---@class FMovieSceneEasingSettings
+---@field AutoEaseInTime float
+---@field AutoEaseOutTime float
+---@field EaseIn TScriptInterface
+---@field bManualEaseIn bool
+---@field ManualEaseInTime float
+---@field EaseOut TScriptInterface
+---@field bManualEaseOut bool
+---@field ManualEaseOutTime float

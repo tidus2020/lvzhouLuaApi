@@ -1,0 +1,2 @@
+---@class UScrollBarWidgetStyle:USlateWidgetStyleContainerBase
+---@field ScrollBarStyle FScrollBarStyle

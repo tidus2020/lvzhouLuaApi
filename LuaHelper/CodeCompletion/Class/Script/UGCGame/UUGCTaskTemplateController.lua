@@ -1,0 +1,19 @@
+---@class UUGCTaskTemplateController:UUniversalTaskController
+---@field UpdateTaskPlayerData:fun(Task:UUGCTaskBase)
+---@field InitTaskOnClient:fun(GamePartName:FString)
+---@field InitTaskOnServer:fun(GamePartName:FString)
+---@field ClaimTaskAward:fun(Task:UUGCTaskBase):bool
+---@field CreateTaskForPlayer:fun(TaskID:int32,Progress:int32,TaskState:EUGCTaskState):UUGCTaskBase
+---@field CreateLevelTaskLineTask:fun(TaskLineName:FString,CurrentLevel:int32,LevelTaskPlayerData:ULuaArrayHelper)
+---@field CreatePercentTaskLineTask:fun(TaskLineName:FString,PercentTaskPlayerData:FUGCPercentTaskPlayerData)
+---@field InitTaskPlayerData:fun()
+---@field LoadTaskPlayerData:fun(PlayerDataMap:ULuaMapHelper):ULuaMapHelper
+---@field CreateAllTask:fun(TaskPlayerDataMap:ULuaMapHelper)
+---@field TaskPlayerDataMap ULuaMapHelper
+---@field PercentTaskMap ULuaMapHelper
+---@field LevelTaskMap ULuaMapHelper
+---@field AllTaskMap ULuaArrayHelper
+---@field TaskTemplateMgr UClass
+---@field TaskInited bool
+---@field ConflictTaskMap ULuaMapHelper
+---@field GlobalActor AActor

@@ -1,0 +1,12 @@
+---@class UBTService_PxgFindAlculaLocation:UBTService
+---@field MaxTraceDistance float
+---@field MinDistanceLimit float
+---@field TraceChannel ECollisionChannel
+---@field TraceCapsuleArgs FVector
+---@field AngleAroundYaw float
+---@field AngleAroundPitchUp float
+---@field AngleAroundPitchDown float
+---@field OutputAlculaLocation FBlackboardKeySelector
+---@field bDrawDebugLine bool
+---@field DrawDebugLineWidth float
+---@field DrawTargetSphereRadius float

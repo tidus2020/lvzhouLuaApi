@@ -1,0 +1,3 @@
+---@class EShovelEnabledFlags
+---@field None int32
+---@field HeroSkill int32

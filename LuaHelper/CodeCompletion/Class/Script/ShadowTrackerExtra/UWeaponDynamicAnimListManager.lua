@@ -1,0 +1,6 @@
+---@class UWeaponDynamicAnimListManager:UWeaponLogicBaseComponent
+---@field IsAnimListGroupRegistered:fun(AnimListGroup:FName):bool
+---@field RegisterAnimListComponent:fun(AnimListGroup:FName)
+---@field DynamicAnimListConfig ULuaArrayHelper
+---@field OnWeaponDynamicAnimListGroupRegistered ULuaMulticastDelegateOnWeaponDynamicAnimListGroupRegistered
+---@field OnWeaponAnimListGroupRegisteredChange ULuaMulticastDelegateOnWeaponAnimListGroupRegisteredChange

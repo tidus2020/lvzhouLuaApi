@@ -1,0 +1,10 @@
+---@class RD_HS_Residential_03_M_House_C:BP_UGCMobileHouseBase_C
+---@field UserConstructionScript:fun()
+---@field NE_Toilet_Urinal_03 UStaticMeshComponent
+---@field NE_Toilet_Urinal_02 UStaticMeshComponent
+---@field NE_StrawDummy_012 UStaticMeshComponent
+---@field NE_StrawDummy_011 UStaticMeshComponent
+---@field NE_StrawDummy_01 UStaticMeshComponent
+---@field NE_WoodTable1 UStaticMeshComponent
+---@field NE_WoodTable UStaticMeshComponent
+---@field StaticMesh UStaticMeshComponent

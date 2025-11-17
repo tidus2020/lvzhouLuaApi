@@ -1,0 +1,4 @@
+---@class ENavLinkMoveDirection
+---@field ENavLinkMoveDirection_Jump int32
+---@field ENavLinkMoveDirection_Climb int32
+---@field ENavLinkMoveDirection_Cross int32

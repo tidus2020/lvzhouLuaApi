@@ -1,0 +1,8 @@
+---@class ULobbyModelPetItemShowEntity:ULobbyModelCommonItemShowEntity
+---@field AfterLoadPlayItemAnim:fun(InPath:FSoftObjectPath,animType:int32)
+---@field AsyncLoadResCallBack:fun(Index:int32,InPath:FSoftObjectPath,animType:int32)
+---@field ApplyAnimInstance:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field StopPlayItemAnim:fun()
+---@field PlayItemAnim:fun(animPath:FString,animType:int32):float
+---@field PlayItemMontage:fun(animPath:FString,animType:int32)
+---@field AsyncLoadIndex int32

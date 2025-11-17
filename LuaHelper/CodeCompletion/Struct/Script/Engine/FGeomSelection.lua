@@ -1,0 +1,4 @@
+---@class FGeomSelection
+---@field Type int32
+---@field Index int32
+---@field SelectionIndex int32

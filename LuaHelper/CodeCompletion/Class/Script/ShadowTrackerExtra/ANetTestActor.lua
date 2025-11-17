@@ -1,0 +1,5 @@
+---@class ANetTestActor:AActor
+---@field OnRep_OpenFlowArrays:fun()
+---@field GetLuaModule:fun():FString
+---@field OpenFlow_ArrayNum int32
+---@field OpenFlowArrays ULuaArrayHelper

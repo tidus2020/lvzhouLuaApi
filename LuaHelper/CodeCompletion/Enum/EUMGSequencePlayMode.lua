@@ -1,0 +1,4 @@
+---@class EUMGSequencePlayMode
+---@field Forward int32
+---@field Reverse int32
+---@field PingPong int32

@@ -1,0 +1,7 @@
+---@class UPESkillEvent_Skill:UPESkillEventBase
+---@field bOnlyOwnerSkill bool
+---@field bOnlySelfSkill bool
+---@field MonitorType EPESkillEventMonitorType
+---@field SkillSlots FGameplayTagContainer
+---@field SkillTags FGameplayTagContainer
+---@field eSkillState EPSkillEventSkillStateEvent

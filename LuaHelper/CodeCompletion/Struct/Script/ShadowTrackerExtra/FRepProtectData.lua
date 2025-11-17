@@ -1,0 +1,2 @@
+---@class FRepProtectData
+---@field EndProtectTime float

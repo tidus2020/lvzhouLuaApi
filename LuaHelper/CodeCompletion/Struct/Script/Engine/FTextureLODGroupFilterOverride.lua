@@ -1,0 +1,4 @@
+---@class FTextureLODGroupFilterOverride
+---@field Group TextureGroup
+---@field MinMagFilter FName
+---@field MipFilter FName

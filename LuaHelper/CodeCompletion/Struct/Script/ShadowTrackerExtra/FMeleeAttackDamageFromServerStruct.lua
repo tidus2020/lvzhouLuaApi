@@ -1,0 +1,2 @@
+---@class FMeleeAttackDamageFromServerStruct
+---@field CacheDamageStrategy UMeleeAttackDamageStrategyBase

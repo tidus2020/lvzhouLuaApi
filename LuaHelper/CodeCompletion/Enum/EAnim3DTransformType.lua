@@ -1,0 +1,3 @@
+---@class EAnim3DTransformType
+---@field EAnim3DTransformType_Absolute int32
+---@field EAnim3DTransformType_Delta int32

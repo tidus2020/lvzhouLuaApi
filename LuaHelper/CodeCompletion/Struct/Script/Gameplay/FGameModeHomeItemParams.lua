@@ -1,0 +1,8 @@
+---@class FGameModeHomeItemParams
+---@field Type uint8
+---@field ID int32
+---@field InstanceID int64
+---@field Count int16
+---@field AddTime int32
+---@field ExpireTime int32
+---@field IsNew bool

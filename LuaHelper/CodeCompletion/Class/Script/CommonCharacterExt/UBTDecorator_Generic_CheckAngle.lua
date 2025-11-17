@@ -1,0 +1,6 @@
+---@class UBTDecorator_Generic_CheckAngle:UBTDecorator
+---@field CenterActorBlackBoardKey FBlackboardKeySelector
+---@field DstLoc FCustomBlackboardProperty_Vector
+---@field ArithmeticOperation EArithmeticKeyOperation
+---@field Degree FCustomBlackboardProperty_Float
+---@field b2DAngle bool

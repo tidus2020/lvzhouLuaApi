@@ -1,0 +1,5 @@
+---@class FGMPRpcBatch
+---@field Obj UObject
+---@field Key FString
+---@field Buff ULuaArrayHelper
+---@field bFunction bool

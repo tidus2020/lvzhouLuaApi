@@ -1,0 +1,6 @@
+---@class FDebugFloatHistory
+---@field Samples ULuaArrayHelper
+---@field MaxSamples float
+---@field MinValue float
+---@field MaxValue float
+---@field bAutoAdjustMinMax bool

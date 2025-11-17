@@ -1,0 +1,13 @@
+---@class UPaperTerrainComponent:UPrimitiveComponent
+---@field SetTerrainColor:fun(NewColor:FLinearColor)
+---@field TerrainMaterial UPaperTerrainMaterial
+---@field bClosedSpline bool
+---@field bFilledSpline bool
+---@field AssociatedSpline UPaperTerrainSplineComponent
+---@field RandomSeed int32
+---@field SegmentOverlapAmount float
+---@field TerrainColor FLinearColor
+---@field ReparamStepsPerSegment int32
+---@field SpriteCollisionDomain ESpriteCollisionMode
+---@field CollisionThickness float
+---@field CachedBodySetup UBodySetup

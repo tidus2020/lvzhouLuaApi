@@ -1,0 +1,6 @@
+---@class EPickupWrapperProtectType
+---@field None int32
+---@field OwnerCheck int32
+---@field NotTeammateCheck int32
+---@field NotAllowCheck int32
+---@field KeyOwnerCheck int32

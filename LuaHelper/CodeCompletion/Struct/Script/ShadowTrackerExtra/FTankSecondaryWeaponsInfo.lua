@@ -1,0 +1,7 @@
+---@class FTankSecondaryWeaponsInfo
+---@field WeaponSocketName FName
+---@field bInitialiseLocationAtBegin bool
+---@field RelativeLocationToTurret FVector
+---@field RelativeRotationToTurret FRotator
+---@field SocketWorldLocation FVector
+---@field StackedWeaponCurrentLocation FVector

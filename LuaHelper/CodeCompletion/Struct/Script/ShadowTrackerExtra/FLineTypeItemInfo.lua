@@ -1,0 +1,3 @@
+---@class FLineTypeItemInfo
+---@field TargetProcess float
+---@field TargetLength float

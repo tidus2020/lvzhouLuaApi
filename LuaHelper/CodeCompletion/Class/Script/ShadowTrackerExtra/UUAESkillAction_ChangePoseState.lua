@@ -1,0 +1,5 @@
+---@class UUAESkillAction_ChangePoseState:UUAESkillAction
+---@field TargetPoseState ESTEPoseState
+---@field ShouldShowPrompt bool
+---@field IsIgnoreCD bool
+---@field bIgnoreCheck bool

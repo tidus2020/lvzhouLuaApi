@@ -1,0 +1,4 @@
+---@class UInterpTrackInstToggle:UInterpTrackInst
+---@field Action ETrackToggleAction
+---@field LastUpdatePosition float
+---@field bSavedActiveState uint8

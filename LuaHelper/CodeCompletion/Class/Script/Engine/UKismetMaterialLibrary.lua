@@ -1,0 +1,6 @@
+---@class UKismetMaterialLibrary:UBlueprintFunctionLibrary
+---@field CreateDynamicMaterialInstance fun(WorldContextObject:UObject,Parent:UMaterialInterface):UMaterialInstanceDynamic
+---@field GetVectorParameterValue fun(WorldContextObject:UObject,Collection:UMaterialParameterCollection,ParameterName:FName):FLinearColor
+---@field GetScalarParameterValue fun(WorldContextObject:UObject,Collection:UMaterialParameterCollection,ParameterName:FName):float
+---@field SetVectorParameterValue fun(WorldContextObject:UObject,Collection:UMaterialParameterCollection,ParameterName:FName,ParameterValue:FLinearColor)
+---@field SetScalarParameterValue fun(WorldContextObject:UObject,Collection:UMaterialParameterCollection,ParameterName:FName,ParameterValue:float)

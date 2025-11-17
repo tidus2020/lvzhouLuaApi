@@ -1,0 +1,5 @@
+---@class ESimplygonCasterType
+---@field None int32
+---@field Color int32
+---@field Normals int32
+---@field Opacity int32

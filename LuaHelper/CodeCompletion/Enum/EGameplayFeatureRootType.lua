@@ -1,0 +1,9 @@
+---@class EGameplayFeatureRootType
+---@field None int32
+---@field Actor int32
+---@field GameMode int32
+---@field GameState int32
+---@field Controller int32
+---@field PlayerState int32
+---@field Pawn int32
+---@field UObject int32

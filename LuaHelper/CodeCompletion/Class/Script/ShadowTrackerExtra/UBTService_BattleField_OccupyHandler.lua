@@ -1,0 +1,17 @@
+---@class UBTService_BattleField_OccupyHandler:UBTService
+---@field OutCurOccupyPointActor FBlackboardKeySelector
+---@field OutHardPointDepthKey FBlackboardKeySelector
+---@field OutIsOccupying FBlackboardKeySelector
+---@field OutIsRefreshOccupyInfo FBlackboardKeySelector
+---@field ChooseHardPointProbability float
+---@field MaxRefreshHardPointCD float
+---@field MinRefreshHardPointCD float
+---@field OccupyAIType uint8
+---@field AttackerCampId uint8
+---@field NeutralHardPointType uint8
+---@field BattleFieldMode eBattleFieldMode
+---@field FivePointConquestHardPointParams ULuaMapHelper
+---@field ThreePointConquestHardPointParams ULuaMapHelper
+---@field InGameModeType FBlackboardKeySelector
+---@field bDebugDraw bool
+---@field CacheHardPointActors ULuaArrayHelper

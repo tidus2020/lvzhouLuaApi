@@ -1,0 +1,23 @@
+---@class AHeightMapRenderer:AActor
+---@field GeneratePlane:fun(Points:ULuaArrayHelper)
+---@field ComputeConvexHull:fun(Points:ULuaArrayHelper):ULuaArrayHelper
+---@field CrossProduct:fun(O:FVector,A:FVector,B:FVector):float
+---@field RenderHeightMap:fun()
+---@field InitCamera:fun()
+---@field TextureSize FVector2D
+---@field RTFormat ETextureRenderTargetFormat
+---@field CameraProjectionMode ECameraProjectionMode
+---@field SceneCaptureSource ESceneCaptureSource
+---@field CamHeight float
+---@field bUseCustomCamParam bool
+---@field CustomCamPos FVector2D
+---@field CustomOrthoWidth float
+---@field bShowBlockingVolume bool
+---@field FilePath FString
+---@field PostProcessMat UMaterial
+---@field RenderTarget UTextureRenderTarget2D
+---@field CaptureComp USceneCaptureComponent2D
+---@field ProceduralMesh UProceduralMeshComponent
+---@field MaterialInstance UMaterialInstanceDynamic
+---@field VisibleBlockings ULuaArrayHelper
+---@field CamRangeBox FBox

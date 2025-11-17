@@ -1,0 +1,2 @@
+---@class FTransformBaseConstraint
+---@field TransformConstraints ULuaArrayHelper

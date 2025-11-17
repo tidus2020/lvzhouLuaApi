@@ -1,0 +1,2 @@
+---@class UDEditorTextureParameterValue:UDEditorParameterValue
+---@field ParameterValue UTexture

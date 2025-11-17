@@ -1,0 +1,3 @@
+---@class UDefineFunction:UExecuteable
+---@field DynamicChangeParamTypeName:fun(ParamIndex:int32,TypeName:FString)
+---@field Name FText

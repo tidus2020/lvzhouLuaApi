@@ -1,0 +1,8 @@
+---@class UCommMiniMapUtil:UBlueprintFunctionLibrary
+---@field UpdateClientSimulateLocation fun(MarkManagerComp:UMapUIMarkManager,MiniMapMarkUI:UUserWidget,EntireMapMarkUI:UUserWidget,CurLocation:FVector,bIsEntireMap:bool)
+---@field HideAirLineMark fun(WorldObj:AActor,MarkInstanceID:FAirLineMarkIDs,AirLineParam:FAirLineMarkParam,IsClient:bool)
+---@field UpdateAirLineMark fun(WorldObj:AActor,StartLocation:FVector,EndLocation:FVector,PlaneLocation:FVector,PlaneRotation:FRotator,PlaneSpeed:FVector,MarkInstanceID:FAirLineMarkIDs,AirLineParam:FAirLineMarkParam,IsClient:bool)
+---@field ShowAirLineMark fun(WorldObj:AActor,StartLocation:FVector,EndLocation:FVector,PlaneLocation:FVector,PlaneRotation:FRotator,PlaneSpeed:FVector,AirLineParam:FAirLineMarkParam,IsClient:bool):FAirLineMarkIDs
+---@field GetLineLengthAndAngle fun(StartPoint:FVector2D,EndPoint:FVector2D):FVector2D
+---@field QuickSetRealInfoActor fun(RealTimeInfo:FMiniMapRealTimeInfo,StateID:int32,Loc:FVector,Rot:float,ItemIndex:int32,OutOfRange:bool):FMiniMapRealTimeInfo
+---@field QuickSetRealInfoLine fun(RealTimeInfo:FMiniMapRealTimeInfo,StateID:int32,StartLoc:FVector,EndLoc:FVector,Process:float,CalRot:bool):FMiniMapRealTimeInfo

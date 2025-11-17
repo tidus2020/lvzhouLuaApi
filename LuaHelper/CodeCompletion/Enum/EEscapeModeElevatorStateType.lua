@@ -1,0 +1,5 @@
+---@class EEscapeModeElevatorStateType
+---@field NONE int32
+---@field STOP int32
+---@field UP int32
+---@field DOWN int32

@@ -1,0 +1,7 @@
+---@class ESpawnActorCollisionHandlingMethod
+---@field Undefined int32
+---@field AlwaysSpawn int32
+---@field AdjustIfPossibleButAlwaysSpawn int32
+---@field AdjustIfPossibleButDontSpawnIfColliding int32
+---@field DontSpawnIfColliding int32
+---@field TryToFindASuitablePlaceButAlwaysSpawn int32

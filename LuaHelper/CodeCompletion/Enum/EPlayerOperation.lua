@@ -1,0 +1,5 @@
+---@class EPlayerOperation
+---@field None int32
+---@field Parachute int32
+---@field Shooting int32
+---@field Driving int32

@@ -1,0 +1,4 @@
+---@class eOperationTargetType
+---@field None int32
+---@field Location int32
+---@field Entity int32

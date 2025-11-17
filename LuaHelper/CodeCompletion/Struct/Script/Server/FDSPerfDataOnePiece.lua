@@ -1,0 +1,2 @@
+---@class FDSPerfDataOnePiece
+---@field Data ULuaMapHelper

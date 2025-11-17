@@ -1,0 +1,7 @@
+---@class EFracturedAxis
+---@field FracturedAxis_X int32
+---@field FracturedAxis_Y int32
+---@field FracturedAxis_Z int32
+---@field FracturedAxis_NX int32
+---@field FracturedAxis_NY int32
+---@field FracturedAxis_NZ int32

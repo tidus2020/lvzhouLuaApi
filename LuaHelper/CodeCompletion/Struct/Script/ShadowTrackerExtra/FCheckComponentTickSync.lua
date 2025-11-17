@@ -1,0 +1,8 @@
+---@class FCheckComponentTickSync
+---@field PropertyOwner EPropertyOwner
+---@field bCheckAutoActive bool
+---@field WhiteNameList ULuaArrayHelper
+---@field CheckComponentSubclass ULuaArrayHelper
+---@field ReoprtNameList ULuaArrayHelper
+---@field ReportComList ULuaArrayHelper
+---@field CacheActor AActor

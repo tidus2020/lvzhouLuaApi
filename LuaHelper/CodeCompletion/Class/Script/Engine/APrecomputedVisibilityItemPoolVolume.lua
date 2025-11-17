@@ -1,0 +1,4 @@
+---@class APrecomputedVisibilityItemPoolVolume:AVolume
+---@field bExternalVisibility bool
+---@field bGroupOnlyUesdInDS bool
+---@field PVSMode EPVSMode

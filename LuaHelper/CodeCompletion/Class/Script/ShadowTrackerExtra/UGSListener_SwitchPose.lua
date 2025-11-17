@@ -1,0 +1,6 @@
+---@class UGSListener_SwitchPose:USTNewbieGuideSuccessListenerBase
+---@field OnCharacterPoseChange:fun(InLastPose:ESTEPoseState,InNewPose:ESTEPoseState)
+---@field bCheckLastPose bool
+---@field bCheckNewPose bool
+---@field LastPose ESTEPoseState
+---@field NewPose ESTEPoseState

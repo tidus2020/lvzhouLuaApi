@@ -1,0 +1,3 @@
+---@class FAIFollowLocationRayConfig
+---@field Angle int32
+---@field Length float

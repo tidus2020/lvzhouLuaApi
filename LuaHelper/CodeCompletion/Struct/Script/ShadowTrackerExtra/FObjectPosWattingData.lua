@@ -1,0 +1,4 @@
+---@class FObjectPosWattingData
+---@field DelayCount int32
+---@field UIInfo FObjectPosUIInfo
+---@field UIData FObjectPosUIData

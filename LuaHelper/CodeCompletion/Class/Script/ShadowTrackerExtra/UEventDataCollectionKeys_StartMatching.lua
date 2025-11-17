@@ -1,0 +1,8 @@
+---@class UEventDataCollectionKeys_StartMatching:UEventDataCollectionKeys
+---@field GetPlayerCountInGameMode fun(ReturnValue:FString)
+---@field GetGameModeId fun(ReturnValue:FString)
+---@field GetGameMode fun(ReturnValue:FString)
+---@field GetFullTeamCount fun(ReturnValue:FString)
+---@field GetTeamCount fun(ReturnValue:FString)
+---@field GetViewType fun(ReturnValue:FString)
+---@field GetMapId fun(ReturnValue:FString)

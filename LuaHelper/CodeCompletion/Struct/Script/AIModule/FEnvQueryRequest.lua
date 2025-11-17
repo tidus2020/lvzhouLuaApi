@@ -1,0 +1,4 @@
+---@class FEnvQueryRequest
+---@field QueryTemplate UEnvQuery
+---@field Owner UObject
+---@field World UWorld

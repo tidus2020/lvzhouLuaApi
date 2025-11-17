@@ -1,0 +1,3 @@
+---@class UUAESkillAction_DelayAction:UUAESkillAction
+---@field PendingDelayAction FDelayAction
+---@field NeedLog bool

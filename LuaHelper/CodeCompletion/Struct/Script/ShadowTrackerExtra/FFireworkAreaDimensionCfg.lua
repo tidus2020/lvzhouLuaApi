@@ -1,0 +1,6 @@
+---@class FFireworkAreaDimensionCfg
+---@field AreaBoxComponnentName FString
+---@field Dimension FIntVector
+---@field OffsetSpeed FVector
+---@field OffsetAccle FVector
+---@field AreaBoxComponnent UShapeComponent

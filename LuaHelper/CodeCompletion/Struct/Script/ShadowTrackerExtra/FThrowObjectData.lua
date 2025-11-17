@@ -1,0 +1,5 @@
+---@class FThrowObjectData
+---@field ThrowState EThrowState
+---@field ThrowLoc FVector_NetQuantize
+---@field ThrowDirection FVector_NetQuantize
+---@field InstanceID int32

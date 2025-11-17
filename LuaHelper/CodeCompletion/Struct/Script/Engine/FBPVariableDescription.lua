@@ -1,0 +1,11 @@
+---@class FBPVariableDescription
+---@field VarName FName
+---@field VarGuid FGuid
+---@field VarType FEdGraphPinType
+---@field FriendlyName FString
+---@field Category FText
+---@field PropertyFlags uint64
+---@field RepNotifyFunc FName
+---@field ReplicationCondition ELifetimeCondition
+---@field MetaDataArray ULuaArrayHelper
+---@field DefaultValue FString

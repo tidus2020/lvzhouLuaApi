@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpawnTombBox
+---@field Add:fun(Callback:fun(TombBox:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TombBox:AActor),DelegateWrapper:UObject)

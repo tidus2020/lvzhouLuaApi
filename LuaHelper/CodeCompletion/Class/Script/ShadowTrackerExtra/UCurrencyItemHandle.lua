@@ -1,0 +1,4 @@
+---@class UCurrencyItemHandle:UBattleItemHandleBase
+---@field CurrencyName FName
+---@field PickUpWrapperActorClass UClass
+---@field Backpack UBackpackComponent

@@ -1,0 +1,5 @@
+---@class EVectorVMBaseTypes
+---@field Float int32
+---@field Int int32
+---@field Bool int32
+---@field Num int32

@@ -1,0 +1,5 @@
+---@class FReviveChaInfo
+---@field Rank int32
+---@field ReviveHandle FTimerHandle
+---@field Killer AController
+---@field KillerKey uint32

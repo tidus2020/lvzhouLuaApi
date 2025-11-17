@@ -1,0 +1,3 @@
+---@class FTTTrackBase
+---@field TrackName FName
+---@field bIsExternalCurve bool

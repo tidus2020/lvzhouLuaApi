@@ -1,0 +1,2 @@
+---@class FDrawToRenderTargetContext
+---@field RenderTarget UTextureRenderTarget2D

@@ -1,0 +1,25 @@
+---@class ASTTreasureBeastCharacter:ASTAnimalCharacter
+---@field GetSpawnTriggerLocation:fun():FVector
+---@field SetSpawnTriggerLocation:fun(SpawnTriggerLoc:FVector)
+---@field MonsterName FString
+---@field DropOnceHealth float
+---@field DamageDropMaps ULuaMapHelper
+---@field ProduceID_Die int32
+---@field InvincibleTimePreDeath float
+---@field bNeedUpdateMapIcon bool
+---@field IconID int32
+---@field TickInterval float
+---@field ShowIconDistanceSquared float
+---@field HideIconDistanceSquared float
+---@field BeastKind EBeastKind
+---@field PickupRangeSquared float
+---@field WeakParticleSys UParticleSystem
+---@field WeakParticleSysAttachedName FName
+---@field WeakParticleSysTransform FTransform
+---@field bTakeCirclePoisonDamage bool
+---@field CirclePoisonDamage float
+---@field CirclePoisonDamageInterval float
+---@field BodyCollision UCapsuleComponent
+---@field MeleeHurtBox UBoxComponent
+---@field bIsInvincible int32
+---@field SpawnTriggerLocation FVector

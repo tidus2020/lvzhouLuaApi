@@ -1,0 +1,3 @@
+---@class UParticleModuleSpawnBase:UParticleModule
+---@field bProcessSpawnRate uint8
+---@field bProcessBurstList uint8

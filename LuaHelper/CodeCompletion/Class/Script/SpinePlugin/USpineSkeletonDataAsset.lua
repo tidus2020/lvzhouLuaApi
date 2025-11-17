@@ -1,0 +1,11 @@
+---@class USpineSkeletonDataAsset:UObject
+---@field DefaultMix float
+---@field MixData ULuaArrayHelper
+---@field Bones ULuaArrayHelper
+---@field Slots ULuaArrayHelper
+---@field Skins ULuaArrayHelper
+---@field Animations ULuaArrayHelper
+---@field Events ULuaArrayHelper
+---@field rawData ULuaArrayHelper
+---@field skeletonDataFileName FName
+---@field importData UAssetImportData

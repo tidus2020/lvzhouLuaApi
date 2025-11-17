@@ -1,0 +1,2 @@
+---@class FAnimNode_BlendListByBool
+---@field bActiveValue bool

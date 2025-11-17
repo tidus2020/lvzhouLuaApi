@@ -1,0 +1,6 @@
+---@class FTrailMarkInputData
+---@field bContainValidData bool
+---@field Trans FTransform
+---@field Normal FVector
+---@field Type ETrailMarkType
+---@field bBackWheel bool

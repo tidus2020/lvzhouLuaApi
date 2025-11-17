@@ -1,0 +1,2 @@
+---@class FStreamDataStruct
+---@field Tlog ULuaArrayHelper

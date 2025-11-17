@@ -1,0 +1,5 @@
+---@class FGISActivitySelector
+---@field ConfigGroup UGISConfigGroup
+---@field ActivityName FName
+---@field ActivityDesc FName
+---@field TypeID FName

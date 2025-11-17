@@ -1,0 +1,10 @@
+---@class FMyriapodFRRBesedMove
+---@field bBasedCmpIsNotNUll uint8
+---@field bBasedActorIsNotNUll uint8
+---@field bStaticBase uint8
+---@field bNetSpawn uint8
+---@field BasedCmpPathHash uint32
+---@field bisPendingClientNetGuid bool
+---@field bServerHasBaseComponent bool
+---@field bRelativeRotation bool
+---@field bServerHasVelocity bool

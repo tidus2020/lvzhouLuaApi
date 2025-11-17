@@ -1,0 +1,21 @@
+---@class AAESpawner:ASTSpawnerBase
+---@field BPAfterActivateSpawner:fun()
+---@field GetSpawnerGroupID:fun():float
+---@field GetSpawnerTeamID:fun():float
+---@field GetSpeciesCategory:fun():EBotCategray
+---@field GenerateParamID:fun(ConfigID:int32,BaseParamID:int32,SpawnParam:FSTSpawnParam):int32
+---@field OnUnitSpawned:fun(NewUnit:AActor,SpawnParam:FSTSpawnParam,Spawner:ASTSpawnerBase)
+---@field DeactivateSpawner:fun()
+---@field ActivateSpawner:fun()
+---@field OnUnitTakeDamage ULuaMulticastDelegateOnUnitTakeDamage
+---@field bUseSphereCollisionTrigger bool
+---@field SceneCom USceneComponent
+---@field bEnableTeamAI uint8
+---@field TeamAIClasses ULuaArrayHelper
+---@field SpawnerTeamID int32
+---@field SpeciesCategory EBotCategray
+---@field SpawnerCampItemID int32
+---@field GroupID int32
+---@field BossTag FString
+---@field bFastRefillAI bool
+---@field TeamAIComponents ULuaArrayHelper

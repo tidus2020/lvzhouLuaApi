@@ -1,0 +1,20 @@
+---@class UCapsuleComponent:UShapeComponent
+---@field GetShapeScale:fun():float
+---@field GetUnscaledCapsuleSize_WithoutHemisphere:fun(OutRadius:float,OutHalfHeightWithoutHemisphere:float):float:float
+---@field GetUnscaledCapsuleSize:fun(OutRadius:float,OutHalfHeight:float):float:float
+---@field GetUnscaledCapsuleHalfHeight_WithoutHemisphere:fun():float
+---@field GetUnscaledCapsuleHalfHeight:fun():float
+---@field GetUnscaledCapsuleRadius:fun():float
+---@field GetScaledCapsuleSize_WithoutHemisphere:fun(OutRadius:float,OutHalfHeightWithoutHemisphere:float):float:float
+---@field GetScaledCapsuleSize:fun(OutRadius:float,OutHalfHeight:float):float:float
+---@field GetScaledCapsuleHalfHeight_WithoutHemisphere:fun():float
+---@field GetScaledCapsuleHalfHeight:fun():float
+---@field GetScaledCapsuleRadius:fun():float
+---@field SetCapsuleHalfHeight:fun(HalfHeight:float,bUpdateOverlaps:bool)
+---@field SetCapsuleRadius:fun(Radius:float,bUpdateOverlaps:bool)
+---@field SetCapsuleSize:fun(InRadius:float,InHalfHeight:float,bUpdateOverlaps:bool)
+---@field CapsuleHalfHeight float
+---@field CapsuleRadius float
+---@field UseDelayPhysicUpdated int32
+---@field bTransformDataDirty bool
+---@field CapsuleHeight_DEPRECATED float

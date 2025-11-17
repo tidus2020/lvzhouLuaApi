@@ -1,0 +1,3 @@
+---@class UVisualFieldFeature_Peer:UVisualFieldFeature
+---@field UpdateVisualFieldMeta:fun()
+---@field CachedLocalController ASTExtraPlayerController

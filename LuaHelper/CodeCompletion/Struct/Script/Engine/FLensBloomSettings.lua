@@ -1,0 +1,4 @@
+---@class FLensBloomSettings
+---@field GaussianSum FGaussianSumBloomSettings
+---@field Convolution FConvolutionBloomSettings
+---@field Method EBloomMethod

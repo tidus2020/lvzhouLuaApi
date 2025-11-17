@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUICreatedDelegate
+---@field Add:fun(Callback:fun(CreatedUIMeta:FBUIMeta),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CreatedUIMeta:FBUIMeta),DelegateWrapper:UObject)

@@ -1,0 +1,6 @@
+---@class UCustomAction:UExecuteable
+---@field Config UCustomConfig
+---@field ConfigName FGuid
+---@field BrushBGSelected UBrushData
+---@field IconBrush UBrushData
+---@field BrushBG UBrushData

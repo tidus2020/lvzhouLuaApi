@@ -1,0 +1,2 @@
+---@class UAnimationTransitionGraph:UAnimationGraph
+---@field MyResultNode UAnimGraphNode_TransitionResult

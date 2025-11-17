@@ -1,0 +1,3 @@
+---@class FExtraAirDropRandomParams
+---@field TotalDropCount int32
+---@field TermWeight int32

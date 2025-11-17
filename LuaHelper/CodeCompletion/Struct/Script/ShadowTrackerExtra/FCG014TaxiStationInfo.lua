@@ -1,0 +1,3 @@
+---@class FCG014TaxiStationInfo
+---@field bLocation FVector
+---@field InstanceID int32

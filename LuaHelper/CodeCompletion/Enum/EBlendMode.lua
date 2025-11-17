@@ -1,0 +1,10 @@
+---@class EBlendMode
+---@field BLEND_Opaque int32
+---@field BLEND_Masked int32
+---@field BLEND_Translucent int32
+---@field BLEND_Additive int32
+---@field BLEND_Modulate int32
+---@field BLEND_AlphaComposite int32
+---@field BLEND_Multiply int32
+---@field BLEND_Screen int32
+---@field BLEND_MAX int32

@@ -1,0 +1,1 @@
+---@class UK2Node_AssignDelegate:UK2Node_AddDelegate

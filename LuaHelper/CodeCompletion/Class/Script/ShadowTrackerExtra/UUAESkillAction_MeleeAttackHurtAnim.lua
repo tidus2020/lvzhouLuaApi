@@ -1,0 +1,4 @@
+---@class UUAESkillAction_MeleeAttackHurtAnim:UUTSkillAppearance_MeleeAttackBase
+---@field AttackIntensity float
+---@field bOnlyCauserAutonomous bool
+---@field bIgnoreVictimAutonomous bool

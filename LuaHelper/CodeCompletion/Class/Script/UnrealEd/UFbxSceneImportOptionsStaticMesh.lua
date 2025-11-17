@@ -1,0 +1,13 @@
+---@class UFbxSceneImportOptionsStaticMesh:UObject
+---@field StaticMeshLODGroup FName
+---@field bAutoGenerateCollision uint8
+---@field VertexColorImportOption EFbxSceneVertexColorImportOption
+---@field VertexOverrideColor FColor
+---@field bRemoveDegenerates uint8
+---@field bBuildAdjacencyBuffer uint8
+---@field bBuildReversedIndexBuffer uint8
+---@field bIgnoreTriangleOrderOptimization uint8
+---@field bGenerateLightmapUVs uint8
+---@field bOneConvexHullPerUCX uint8
+---@field NormalImportMethod EFBXSceneNormalImportMethod
+---@field NormalGenerationMethod EFBXSceneNormalGenerationMethod

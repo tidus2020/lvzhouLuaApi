@@ -1,0 +1,7 @@
+---@class ETakeDamageDirByPhysics
+---@field Normal int32
+---@field UseAttackerCentreStandard int32
+---@field UseAttackedCentreStandard int32
+---@field UseAttackerHeadTiltUp int32
+---@field UseAttackedHeadTiltUp int32
+---@field UseAttackedTiltFoot int32

@@ -1,0 +1,3 @@
+---@class FLevelNameAndTime
+---@field LevelName FString
+---@field LevelChangeTimeInMS uint32

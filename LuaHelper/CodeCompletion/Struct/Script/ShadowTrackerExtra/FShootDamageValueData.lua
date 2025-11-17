@@ -1,0 +1,2 @@
+---@class FShootDamageValueData
+---@field ShootDamageValueList ULuaArrayHelper

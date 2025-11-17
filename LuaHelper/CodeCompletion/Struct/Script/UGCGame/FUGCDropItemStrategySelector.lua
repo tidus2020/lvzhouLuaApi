@@ -1,0 +1,2 @@
+---@class FUGCDropItemStrategySelector
+---@field DropItemStrategy_Defaults FUGCDropItemStrategy_Defaults

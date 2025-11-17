@@ -1,0 +1,2 @@
+---@class UFreeCombinationVoiceWaitConflictRule_Quene:UFreeCombinationVoiceWaitConflictRule
+---@field MatchConflictType:fun(PlayingVoicePriority:int32,NewVoicePriority:int32,Params:ULuaArrayHelper):EFreeCombinationVoiceWaitConflictType

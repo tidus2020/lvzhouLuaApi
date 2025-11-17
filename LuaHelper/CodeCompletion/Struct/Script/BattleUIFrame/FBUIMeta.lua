@@ -1,0 +1,4 @@
+---@class FBUIMeta
+---@field UIName FName
+---@field UI UUAEUserWidget
+---@field OnUIShownDelegate ULuaMulticastDelegateOnUIShownDelegate

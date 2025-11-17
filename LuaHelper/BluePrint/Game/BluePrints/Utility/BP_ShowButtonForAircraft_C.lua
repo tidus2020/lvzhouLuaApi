@@ -1,0 +1,24 @@
+---@class BP_ShowButtonForAircraft_C:UPersistEffectBase
+---@field IsEuqipWingCloth:fun(Pawn:ASTExtraPlayerCharacter):bool
+---@field SetCanChange:fun(bCanChange:bool)
+---@field SetHandleParam:fun(Character:BP_PlayerPawn_C,bIsPawn:bool)
+---@field GetHandle:fun(Character:BP_PlayerPawn_C,bIsPawn:bool):UBackpackAvatarHandle
+---@field SetAvatarVisibleAndSpawnParticleAndSound:fun(Character:ASTExtraPlayerCharacter,bShow:bool)
+---@field ClientChangeAircraftStateAutonomous:fun(Character:ASTExtraPlayerCharacter,bShow:bool)
+---@field SpawnParticleSystemAndSound:fun(Character:ASTExtraBaseCharacter,InOpenParachuteParticleType:EOpenParachuteParticleType)
+---@field OnCanChange__DelegateSignature:fun(bCanChange:bool)
+---@field OnIsPawnChange__DelegateSignature:fun(bIsPawn:bool)
+---@field OwnerCharacter ASTExtraPlayerCharacter
+---@field bIsPawn bool
+---@field OnIsPawnChange ULuaMulticastDelegate
+---@field bCanChange bool
+---@field OnCanChange ULuaMulticastDelegate
+---@field bPlaySound bool
+---@field JumpSound UAkAudioEvent
+---@field JumpSoundID int32
+---@field SwitchGroup FString
+---@field SwitchKeyToPawn FString
+---@field SwitchKeyToOther FString
+---@field bChangeMaterialQualityLevelPlayParticleAndSound bool
+---@field bCanDoOnAvatarOnMatQualityLevelChanged bool
+---@field OnAvatarOnMatQualityLevelChangedTimer FTimerHandle

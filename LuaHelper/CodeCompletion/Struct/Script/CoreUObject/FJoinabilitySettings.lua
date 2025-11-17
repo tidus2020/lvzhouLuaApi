@@ -1,0 +1,8 @@
+---@class FJoinabilitySettings
+---@field SessionName FName
+---@field bPublicSearchable bool
+---@field bAllowInvites bool
+---@field bJoinViaPresence bool
+---@field bJoinViaPresenceFriendsOnly bool
+---@field MaxPlayers int32
+---@field MaxPartySize int32

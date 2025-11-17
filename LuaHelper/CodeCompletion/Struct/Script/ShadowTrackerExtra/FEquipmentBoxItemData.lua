@@ -1,0 +1,3 @@
+---@class FEquipmentBoxItemData
+---@field ItemSpecificID int32
+---@field Count int32

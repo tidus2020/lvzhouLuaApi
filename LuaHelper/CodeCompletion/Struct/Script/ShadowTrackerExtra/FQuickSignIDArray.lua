@@ -1,0 +1,2 @@
+---@class FQuickSignIDArray
+---@field InnerArray ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class EFlyPatrolRelativeCenterType
+---@field FPSpawnPoint int32
+---@field FPCurrentLocation int32
+---@field FPCustomCenter int32

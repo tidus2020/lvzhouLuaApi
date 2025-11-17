@@ -1,0 +1,7 @@
+---@class UBehaviorTree:UObject
+---@field RootNode UBTCompositeNode
+---@field BTGraph UEdGraph
+---@field LastEditedDocuments ULuaArrayHelper
+---@field BlackboardAsset UBlackboardData
+---@field RootDecorators ULuaArrayHelper
+---@field RootDecoratorOps ULuaArrayHelper

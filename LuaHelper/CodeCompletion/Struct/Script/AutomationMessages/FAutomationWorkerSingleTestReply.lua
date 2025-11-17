@@ -1,0 +1,11 @@
+---@class FAutomationWorkerSingleTestReply
+---@field DisplayName FString
+---@field FullTestPath FString
+---@field TestName FString
+---@field TestParameter FString
+---@field SourceFile FString
+---@field SourceFileLine int32
+---@field AssetPath FString
+---@field OpenCommand FString
+---@field TestFlags uint32
+---@field NumParticipantsRequired uint32

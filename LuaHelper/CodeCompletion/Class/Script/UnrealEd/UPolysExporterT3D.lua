@@ -1,0 +1,1 @@
+---@class UPolysExporterT3D:UExporter

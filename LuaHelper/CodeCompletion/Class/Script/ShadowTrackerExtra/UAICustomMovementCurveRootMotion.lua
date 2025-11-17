@@ -1,0 +1,7 @@
+---@class UAICustomMovementCurveRootMotion:UObject
+---@field PhysCustom:fun(deltaTime:float,Iterations:int32)
+---@field AssetConfigs ULuaMapHelper
+---@field PreSetMovementMode EMovementMode
+---@field MoveRequest FCurveRootMotionMoveRequest
+---@field CharacterOwner ACharacter
+---@field MovementOwner USTCharacterMovementComponentBase

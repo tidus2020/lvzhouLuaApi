@@ -1,0 +1,3 @@
+---@class FRSHRefenrence
+---@field ReferenceComponents ULuaArrayHelper
+---@field ReferenceMaterials ULuaArrayHelper

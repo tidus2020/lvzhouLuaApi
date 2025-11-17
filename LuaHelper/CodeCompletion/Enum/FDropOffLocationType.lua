@@ -1,0 +1,3 @@
+---@class FDropOffLocationType
+---@field World int32
+---@field Relative int32

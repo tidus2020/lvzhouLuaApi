@@ -1,0 +1,182 @@
+---@class UDSUtils:UDSUtilsBase
+---@field ReportDSSafePolicyOuter:fun(PolicyFlow:FDSSafePolicyFlow)
+---@field ReportPlayerJoyStickDegree:fun(UID:uint64,FlowDataStr:FString,FlowDataStr2:FString)
+---@field ReportPlayerFireFingerPos:fun(UID:uint64,FlowDataStr:FString)
+---@field OnPlayInEditorDSPlayerKeyGenerated:fun(UID:uint64,PlayerKey:uint32)
+---@field OnPlayInEditorClientAboutToBrowse:fun(InURLString:FString):FString
+---@field OnPlayInEditorServerAboutToBeginPlay:fun(InWorld:UWorld,InURL:FURL):FURL
+---@field OnGameInstanceStart:fun(InGameInstance:UGameInstance)
+---@field ReportEquipmentInfoData:fun(UID:uint64,OpenID:FString,ServerTime:float,WeaponDataStr:FString)
+---@field UnSerializeBigWorldUGCVirtualItems:fun(Items:ULuaArrayHelper):ULuaArrayHelper
+---@field SerializeBigWorldUGCVirtualItems:fun(Items:ULuaArrayHelper):ULuaArrayHelper
+---@field OnEscapeReportItemFlowReq:fun(UID:uint64,Operation:int32,Items:ULuaArrayHelper)
+---@field OnBigWorldBatchUpdateUGCVirtualItemsReq:fun(UID:uint64,Items:ULuaArrayHelper)
+---@field OnUpdateItemAdditionPropertiesReq:fun(UID:uint64,ItemProperties:ULuaArrayHelper)
+---@field OnCommonBatchRemoveItemNewFlagsReq:fun(UID:uint64,Items:ULuaArrayHelper)
+---@field OnCommonBatchDelItemsReq:fun(UID:uint64,Items:ULuaArrayHelper,Reason:int32,ReqID:int32,not_retry:bool)
+---@field OnCommonBatchAddItemsReq:fun(UID:uint64,Items:ULuaArrayHelper,Reason:int32,ReqID:int32)
+---@field OnCommonSyncDepotReq:fun(UID:uint64,GameModeName:FString)
+---@field KickPlayerOnClosingWorld:fun(UID:uint64)
+---@field SwitchOutPlayerOnClosingWorld:fun(UID:uint64)
+---@field NotifySwitchDSFinish:fun(UID:uint64)
+---@field HandleSwitchDSPlayerLogout:fun(UID:uint64)
+---@field HandleRebuildPlayerFailed:fun(UID:uint64)
+---@field OnSubWorldsChanged:fun(InBigWorldSubWorldInfoList:ULuaArrayHelper)
+---@field HomeReportCommonInfo:fun(TableName:FString,HomeID:uint64,UID:uint64,Content:FString)
+---@field OnHomeRequestEmptyConstructData:fun(HomeID:uint64,UID:uint64,nSeqId:int32,ConstructionBuildingID:FString,SpaceType:FString):FString:FString
+---@field OnHomeRequestImportLifeData:fun(HomeID:uint64,UID:uint64,BuildingID:FString,SpaceType:FString):FString:FString
+---@field OnHomeSyncVisitorDataReq:fun(HomeId:uint64,UID:uint64)
+---@field OnClearHomeItemNewReq:fun(HomeID:uint64,UID:uint64,InstList:ULuaArrayHelper)
+---@field SendSyncHomeDataReq:fun(HomeId:int64)
+---@field SendHomeBuildingDataReq:fun(CommunityId:int64)
+---@field SendHomelandBlueprintOperation2Backend:fun(Data:FHomelandOperationInfo,HomeID:uint64,OperatorUID:uint64,Code:FString,nSeqId:int32,ConstructionBuildID:FString,SpaceType:FString):FString:FString
+---@field OnHomeRequestHomeDataReq:fun(HomeID:uint64,Type:FString)
+---@field OnHomeBlueprintDataGetByCodeReq:fun(HomeID:uint64,UID:uint64,Code:FString,nSeqId:int32)
+---@field SendHomeCopyBlueprintData2Backend:fun(result:int64,HomeID:uint64,UID:uint64,build_id:FString,BlueprintInfo:FCompressedBlueprintDataInfo)
+---@field SendHomelandBlueprintData2Backend:fun(HomeID:uint64,UID:uint64,BlueprintInfo:FCompressedBlueprintDataInfo)
+---@field OnHomeKickoutPlayer:fun(UID:uint64)
+---@field OnGetHomeAuthDataReq:fun(HomeID:uint64,UID:uint64)
+---@field OnHomeSetVisitAuthReq:fun(HomeID:uint64,UID:uint64,VisitType:int32)
+---@field OnHomeSetBuildAuthReq:fun(HomeID:uint64,UID:uint64,Another:uint64,OpType:int32,ValidType:int32)
+---@field OnSyncHomeDepotDataReq:fun(HomeID:uint64,UID:uint64)
+---@field OnHomeDestroyInstanceRsp:fun(HomeID:int64,Reason:FString)
+---@field OnHomePlayerExitInstanceRsp:fun(HomeID:int64,UID:int64,Reason:FString)
+---@field SendEagleWatcherToLobby:fun(UID:uint64)
+---@field HandleRealKickBannedPlayer:fun(UID:uint64)
+---@field IsUGCGame:fun():bool
+---@field GetRealtimeReplayInfoDataCache:fun():FOBReplayInfo
+---@field GetOBReplayInfoDataCache:fun():FOBReplayInfo
+---@field GetZombieExtraInfoLogCache:fun():FZombieExtraInfoLog
+---@field GetAIStrategyInfoDataCache:fun():FAIStrategyInfo
+---@field GetAIDeliveryFlowDataCache:fun():FAIDeliveryFlow
+---@field GetHeroEquipFlowDataCache:fun():FHeroEquipFlowInfo
+---@field GetRevivalFlowDataCache:fun():FReportRevivalFlow
+---@field GetIDCardDestroyFlowDataCache:fun():FReportIDCardDestroyFlow
+---@field GetIDCardPickUpFlowDataCache:fun():FReportIDCardPickUpFlow
+---@field GetIDCardProduceFlowDataCache:fun():FReportIDCardProduceFlow
+---@field SendPlayerSpectatingLog:fun(InPlayerKeyA:uint32,InPlayerKeyB:uint32)
+---@field GetDHkeyNegotiateInfoCache:fun():FDHkeyNegotiateInfo
+---@field GetSecRecordEndFlowCache:fun():FSecRecordStartFlow
+---@field GetSecRecordStartFlowCache:fun():FSecRecordStartFlow
+---@field GetSecMrpcsFlowCache:fun():FSecMrpcsFlow
+---@field GetVerifyInfoFlowCache:fun():FVerifyInfoFlow
+---@field GetGvoiceTeamQuitCache:fun():FGvoiceTeamQuit
+---@field GetGvoiceTeamCreateCache:fun():FGvoiceTeamCreate
+---@field GetJoyStickCache:fun():FJoyStickFlow
+---@field GetSecPlayerKillFlowCache:fun():FSecPlayerKillFlow
+---@field GetFTeammatHurtFlow:fun():FTeammatHurtFlow
+---@field GetDragonBoatVehicleUseInfo:fun():FDragonBoatVehicleUseInfo
+---@field GetSuitSkinFlow:fun():FSuitSkinFlow
+---@field GetForbitPickFlow:fun():FForbitPickFlow
+---@field GetPlayerThrowFlowCache:fun():FPlayerThrowFlow
+---@field GetPlayerRouteFlowCache:fun():FPlayerRouteFlow
+---@field GetPlayerBehaviorFlowCache:fun():FPlayerBehaviorFlow
+---@field GetHurtFlowCache:fun():FHurtFlow
+---@field GetAsianAttackFlowCache:fun():FAsianAttackFlow
+---@field GetAttackFlowCache:fun():FAttackFlow
+---@field GetAimFlowCache:fun():FAimFlow
+---@field GetWatchGamePlayerInfoButtonClick:fun():FWatchGamePlayerInfoButtonClick
+---@field GetGameSettingCache:fun():FGameSetting
+---@field GetGameEndFlowCache:fun():FGameEndFlow
+---@field GetCircleFlowCache:fun():FCircleFlow
+---@field GetJumpFlowCache:fun():FJumpFlow
+---@field GetGameStartFlowCache:fun():FGameStartFlow
+---@field GetHeavyWeaponBoxItemFlowCache:fun():FHeavyWeaponBoxItemFlow
+---@field GetHeavyWeaponBoxOpenPlayerFlowCache:fun():FHeavyWeaponBoxOpenPlayerFlow
+---@field GetHeavyWeaponBoxActivationFlowCache:fun():FHeavyWeaponBoxActivationFlow
+---@field GetHeavyWeaponBoxSpawnFlowCache:fun():FHeavyWeaponBoxSpawnFlow
+---@field GetUIStyleWidgetUnloadNameFlow:fun():FUIStyleWidgetUnloadNameFlow
+---@field GetUseDragonBoatFlow:fun():FUseDragonBoatFlow
+---@field GetSimpleDeadBoxOpenFlowCache:fun():FSimpleDeadBoxOpenFlow
+---@field GetDSConsoleVariableInfos_Group:fun(SectionName:FString,SectionInfo:FDynaConsoleVariableSectionInfo):bool,FDynaConsoleVariableSectionInfo
+---@field UpdateDSConsoleVariables_Group:fun()
+---@field ReplicateDynaConfigToClients:fun()
+---@field ModifyDSGameModeProperities:fun()
+---@field ReplicateConsoleVariableToClients:fun(SwitchTableType:ESwitchTableType)
+---@field ModifyDSConsoleVariables:fun(SwitchTableType:ESwitchTableType)
+---@field DSGameModeExist:fun():bool
+---@field GetCurrentGameModeState:fun():FName
+---@field GetDSGameMode:fun():AUAEGameMode
+---@field MarkEscape:fun(UID:uint64)
+---@field KickPlayerOnClosingInstance:fun(InstanceID:uint64,UID:uint64,Reason:FString)
+---@field StartPreCreateProcess:fun(UID:uint64)
+---@field RemoveDSPlayer:fun(UID:uint64)
+---@field ReportGlobalTlog:fun(PersonalProtocol:FString):FString
+---@field ReportPersonalTlog:fun(PlayerKey:uint32,PersonalProtocol:FString):FString
+---@field ScheduleReportPersonalTlog:fun(PlayerKeys:ULuaArrayHelper,PersonalProtocol:FString,TlogComp:UActorComponent,bOldData:bool)
+---@field ChangeCampStatus:fun(UID:uint64,bShowAirLine:bool,bUseDistanceMeasurement:bool,bShowTeammateKillInfo:bool,bDice:bool,bAIHelper:bool,iCampStatusFromServer:int32,bShowResPoint:bool,bVoiceChanger:bool,bEnableSuperHumanCampSkillMonitobool:bool,bEnablePointEnhance:bool,bEnableSoundPromptEnhance:bool,bEnableAirPointEnhance:bool)
+---@field SendReplayDataToGameSvr:fun(InData:ULuaArrayHelper,TaskType:uint8,Seg:uint32,LatestConsumeIndex:uint32)
+---@field SendDataToDSAgent:fun(Topic:FString,Key:FString,InData:ULuaArrayHelper)
+---@field SendDataToLobby:fun(InData:ULuaArrayHelper):bool
+---@field SendTssSdkAntiStatDataToLobby:fun(PlayerKey:uint32,Count:int32,ContinueZeroCount:int32)
+---@field SendTssSdkAntiDataToLobby:fun(PlayerKey:uint32,Data:ULuaArrayHelper,DataLen:int32,NetworkStatus:int32,RetCode:uint8,IsSpectator:bool)
+---@field ModifySpecMotionRestCostCountResponse:fun(UID:uint64,Result:int32,ItemID:int32,Count:int32)
+---@field ModifyDecalDyeCountResponse:fun(UID:uint64,Result:int32,ItemID:int32,Count:int32)
+---@field ModifyGlideCountResponse:fun(UID:uint64,Result:int32,ItemID:int32,Count:int32)
+---@field PlayerPaintDecalResponse:fun(UID:uint64,Result:int32,DecalId:int32,Count:int32,targetUID:uint64,giftResID:int32,giftCount:int32)
+---@field GetConcertActivityResultData:fun(PlayerKey:uint32):FConcertActivityData
+---@field GetTreasureBeastResultData:fun():FTreasureBeastInfo
+---@field GetHardPointBattleResultData:fun():FHardPointBattleResultData
+---@field GetDeathMatchPlayerEscapeBattleResultData:fun(PlayerKey:uint32):FDeathMatchBattleResultData
+---@field GetAiModelBattleResultSinglePlayer:fun(PlayerKey:uint32):FAiModelBattleResultSinglePlayer
+---@field GetAiModelBattleResult:fun():FAiModelBattleResult
+---@field GetDeathMatchBattleResultData:fun():FDeathMatchBattleResultData
+---@field RetrieveGameModeMatchGoalAchievedData:fun():FGameModeMatchGoalAchievedData
+---@field RetrieveRemainingTeams:fun():ULuaArrayHelper
+---@field RetrieveTeamBattleResult:fun(TeamID:int32):FGameModeTeamBattleResultData
+---@field CheckFeatureSupported:fun(SubSystemId:uint8):bool
+---@field GetTotalTeamCount:fun():int32
+---@field GetSurvivingTeamCount:fun():int32
+---@field GetResumePlayerCount:fun(PlayerState:AUAEPlayerState,WaitingRevivalPlayer:int32):int32,int32
+---@field GetSurvivingCharacterCount:fun():int32
+---@field GetTotalPlayerCount:fun():int32
+---@field GetOnlinePlayerCount:fun():int32
+---@field GetDynamicBattleRankInfoList:fun():ULuaArrayHelper
+---@field GetTeamBattleResultBatchReason:fun():ULuaMapHelper
+---@field GetTeamBattleResultBatchDataList:fun():ULuaArrayHelper
+---@field GetRealPlayerList:fun():ULuaArrayHelper
+---@field GetGlobalObserverPlayerList:fun():ULuaArrayHelper
+---@field GetObserverPlayerList:fun():ULuaArrayHelper
+---@field GetPlayerListByTeamID_ForTeamResult:fun(TeamID:int32):ULuaArrayHelper
+---@field GetPlayerListByTeamID:fun(TeamID:int32):ULuaArrayHelper
+---@field FindPlayerByPlayerKeyString:fun(PlayerKey:FString,PlayerType:FName):UDSPlayer
+---@field FindPlayerByPlayerKey:fun(PlayerKey:uint32,PlayerType:FName):UDSPlayer
+---@field FindPlayerByPlayerName:fun(PlayerName:FString,PlayerType:FName):UDSPlayer
+---@field FindPlayerByUID:fun(UID:uint64,PlayerType:FName):UDSPlayer
+---@field SyncCollectedEventDatasInfo:fun(InCollectedEventDatasInfo:ULuaArrayHelper)
+---@field SyncCollectedEventTeamsInfo:fun(InTeamsInfo:ULuaArrayHelper)
+---@field SyncNewCorpsInfo:fun(InfoList:ULuaArrayHelper)
+---@field OnPlayerPromptMsgNotify:fun(UID:uint64,PromptType:int32,PromptMsg:FString)
+---@field SyncDSPlayerExit:fun(UID:uint64,Info:FDSPlayerExitInfo,bNotify:bool)
+---@field SyncBanLogin:fun(UID:uint64,EndTime:int32,Reason:FString,watcherOpen:bool,allOpen:bool)
+---@field SyncBanInfo:fun(UID:uint64,BanType:int32,EndTime:int32,Reason:FString)
+---@field SyncLiveInfo:fun(UID:uint64,LiveID:FString,LiveType:int32)
+---@field SyncNewDSPlayerExtra:fun(UID:uint64,Info:FDSPlayerExtraInfo):uint32
+---@field SyncUGCPlayerCustomInfo:fun(UID:uint64,Info:FUGCPlayerInfo):uint32
+---@field SyncNewDSPlayer_InBattleMLAI:fun(InVariationAIUID:uint64,UID:uint64,Info:FDSPlayerInfo):uint32
+---@field SyncNewDSPlayer:fun(UID:uint64,Info:FDSPlayerInfo):uint32
+---@field NotifyAIScriptWeight:fun(UID:uint64,Info:FAIScriptWeightInfo):FAIScriptWeightInfo
+---@field NotifyAIStrategyUpdate:fun(Info:FDSAIStrategyInfo):FDSAIStrategyInfo
+---@field NotifyAIStrategyPlan:fun(StrategyPlan:int32)
+---@field SyncAIDropInfo:fun(bUseNewAI:int32,Info:FDSAIDropInfo)
+---@field GetGameInfo:fun(ReturnValue:FDSGameInfo)
+---@field SyncGameExit:fun()
+---@field SyncGameInfo:fun(Info:FDSGameInfo)
+---@field CachedDSGameInfo FDSGameInfo
+---@field DSPlayerList ULuaArrayHelper
+---@field TeamBattleResultReasonMap ULuaMapHelper
+---@field bDumpLuaStackForUGC bool
+---@field DSPerfData ULuaArrayHelper
+---@field DSGameMode AUAEGameMode
+---@field HeroEquipFlowInfoCache FHeroEquipFlowInfo
+---@field MaxPureWatcherNum int32
+---@field SendDSLiteStatInfoInterval int32
+---@field CacheHighLiteStatsTime_Start int32
+---@field CacheHighLiteStatsTime_Interval int32
+---@field SendTApmInterval int32
+---@field MinFilterNetworkObjectCount int32
+---@field MaxReplicateCharacter_Active int32
+---@field MaxReplicateCharacter_Fighting int32
+---@field CacheTeamIDList ULuaArrayHelper
+---@field CacheDynamicBattleRankInfoList ULuaArrayHelper
+---@field CachedSubWorldInfoList ULuaArrayHelper

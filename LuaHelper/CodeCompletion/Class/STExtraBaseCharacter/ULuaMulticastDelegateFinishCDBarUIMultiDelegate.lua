@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateFinishCDBarUIMultiDelegate
+---@field Add:fun(Callback:fun(Character:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraBaseCharacter),DelegateWrapper:UObject)

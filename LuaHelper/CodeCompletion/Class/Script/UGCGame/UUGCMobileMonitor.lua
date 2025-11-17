@@ -1,0 +1,4 @@
+---@class UUGCMobileMonitor:UBlueprintFunctionLibrary
+---@field UGCMobileTLogSend fun(ID:int32,Value1:FString,Value2:FString)
+---@field GetInstance fun():UUGCMobileMonitor
+---@field MapDataReportMaxLimit int32

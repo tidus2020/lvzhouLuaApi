@@ -1,0 +1,4 @@
+---@class UActorFilter_Cone:UActorFilter
+---@field b2D bool
+---@field ConeAngle float
+---@field ConeRadius float

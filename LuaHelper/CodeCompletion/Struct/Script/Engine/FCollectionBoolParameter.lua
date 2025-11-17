@@ -1,0 +1,2 @@
+---@class FCollectionBoolParameter
+---@field DefaultValue bool

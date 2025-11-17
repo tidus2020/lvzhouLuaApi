@@ -1,0 +1,5 @@
+---@class EFracturedMeshConnectionType
+---@field FracturedMeshConnType_None int32
+---@field FracturedMeshConnType_Indestructible int32
+---@field FracturedMeshConnType_Border int32
+---@field FracturedMeshConnType_IndestructibleAndBorder int32

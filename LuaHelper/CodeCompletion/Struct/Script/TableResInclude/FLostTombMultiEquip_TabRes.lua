@@ -1,0 +1,3 @@
+---@class FLostTombMultiEquip_TabRes
+---@field ID int32
+---@field OriginID int32

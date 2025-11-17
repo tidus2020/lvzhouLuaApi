@@ -1,0 +1,3 @@
+---@class EFontLayoutMethod
+---@field Metrics int32
+---@field BoundingBox int32

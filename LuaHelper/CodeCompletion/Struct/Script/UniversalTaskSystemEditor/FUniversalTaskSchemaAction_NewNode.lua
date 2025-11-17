@@ -1,0 +1,2 @@
+---@class FUniversalTaskSchemaAction_NewNode
+---@field NodeTemplate UUniversalTaskGraphNode

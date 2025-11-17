@@ -1,0 +1,5 @@
+---@class FPartyDance
+---@field MontageToPlay UAnimMontage
+---@field MontageToPlay_FPP UAnimMontage
+---@field ItemMontageMap ULuaMapHelper
+---@field ItemMontageMap_FPP ULuaMapHelper

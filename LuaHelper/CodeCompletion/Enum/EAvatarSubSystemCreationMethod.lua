@@ -1,0 +1,4 @@
+---@class EAvatarSubSystemCreationMethod
+---@field ClientOnly int32
+---@field ServerOnly int32
+---@field ServerReplication int32

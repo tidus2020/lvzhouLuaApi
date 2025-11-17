@@ -1,0 +1,27 @@
+---@class ASimpleScatter:AActor
+---@field bEnabled bool
+---@field RandomSeed int32
+---@field InstancedMeshes ULuaArrayHelper
+---@field ScatterSurfaces ULuaArrayHelper
+---@field DistributionMode EDistributionMode
+---@field InstanceSpacing int32
+---@field GridScale FVector2D
+---@field SlopeDistributionLimit FSlopeDistributionLimit
+---@field HeightDistributionLimit FHeightDistributionLimit
+---@field ExcludeMeshes ULuaArrayHelper
+---@field MoveMin FVector
+---@field MoveMax FVector
+---@field MoveZ_BySurface float
+---@field RotateMin FRotator
+---@field RotateMax FRotator
+---@field AlignToSurface float
+---@field AlignMode ESurfaceAlignMode
+---@field ScaleMin FVector
+---@field ScaleMax FVector
+---@field ScaleMode EScaleMode
+---@field MaterialScaleEffect float
+---@field SlopeScaleFalloff FSlopeScaleFalloff
+---@field MinCullDistance int32
+---@field MaxCullDistance int32
+---@field MaxInstancesLimit int32
+---@field bShowDebugMessages bool

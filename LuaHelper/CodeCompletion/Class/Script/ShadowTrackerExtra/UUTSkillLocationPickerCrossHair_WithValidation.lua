@@ -1,0 +1,6 @@
+---@class UUTSkillLocationPickerCrossHair_WithValidation:UUTSkillLocationPicker_CrossHair
+---@field ResultTips ULuaMapHelper
+---@field ValidClassToPick ULuaArrayHelper
+---@field BadClassTips ULuaMapHelper
+---@field DistanceToPickedActorSq float
+---@field bOnlyOnDS bool

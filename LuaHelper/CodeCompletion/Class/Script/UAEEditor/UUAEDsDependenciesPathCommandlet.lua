@@ -1,0 +1,7 @@
+---@class UUAEDsDependenciesPathCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper
+---@field SrcObjPath FString
+---@field TarObjPath FString
+---@field RecoverDependencyPath bool
+---@field MaxSearchDepth int32
+---@field SearchPaths ULuaArrayHelper

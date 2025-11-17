@@ -1,0 +1,8 @@
+---@class USTExtraATGCarAnimInstance:USTVehicleAnimInstance
+---@field AmphibiousVehicle ASTExtraAmphibiousVehicleTimeline
+---@field HighSpeedState bool
+---@field HighSpeedAnim bool
+---@field NormalSpeedAnim bool
+---@field RunningAnim bool
+---@field AnimLength float
+---@field WheelHeightThreshold float

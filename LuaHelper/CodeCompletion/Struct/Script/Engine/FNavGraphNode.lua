@@ -1,0 +1,2 @@
+---@class FNavGraphNode
+---@field Owner UObject

@@ -1,0 +1,2 @@
+---@class UProjectileActionEffect_Audio:UProjectileActionEffectBase
+---@field SoundTemplate UAkAudioEvent

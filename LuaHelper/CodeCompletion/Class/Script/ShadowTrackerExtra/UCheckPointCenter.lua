@@ -1,0 +1,16 @@
+---@class UCheckPointCenter:UObject
+---@field CunsumFlows:fun()
+---@field TickRound:fun(DeltaTime:float)
+---@field AddToRound:fun(Strategy:FName)
+---@field FinalReportFlow:fun()
+---@field InitRound:fun()
+---@field CollectAllStrategy:fun()
+---@field CollectAllCkpts:fun()
+---@field RegCheckPoint:fun(KeyName:FName,InCheckPoint:UCheckPointBase)
+---@field Init:fun()
+---@field CheckPoints ULuaMapHelper
+---@field RegedStrategys ULuaMapHelper
+---@field RoundEnableStrategys ULuaArrayHelper
+---@field eRoundType EEOGRoundType
+---@field RoundDuration float
+---@field MyTimerHandle FTimerHandle

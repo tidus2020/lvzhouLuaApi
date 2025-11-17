@@ -1,0 +1,5 @@
+---@class FAIFollowSpeedTranslate
+---@field SlowDownDistance float
+---@field SpeedUpDistance float
+---@field SmallSpeedUpDistance float
+---@field SmallSlowDownDistance float

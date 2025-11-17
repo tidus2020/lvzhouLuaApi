@@ -1,0 +1,2 @@
+---@class FAIPowerTrainAttrStatsConfig
+---@field Stats ULuaMapHelper

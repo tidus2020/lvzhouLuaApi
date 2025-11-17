@@ -1,0 +1,2 @@
+---@class UAnimationBlueprintEditorOptions:UObject
+---@field bHideUnrelatedNodes uint8

@@ -1,0 +1,3 @@
+---@class FSkillSequenceBindingReference
+---@field ExternalObjectPath FSoftObjectPath
+---@field ObjectPath FString

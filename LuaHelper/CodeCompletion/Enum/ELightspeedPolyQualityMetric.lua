@@ -1,0 +1,4 @@
+---@class ELightspeedPolyQualityMetric
+---@field Percentage int32
+---@field NumTriangles int32
+---@field ScreenSize int32

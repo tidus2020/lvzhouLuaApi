@@ -1,0 +1,1 @@
+---@class BP_MachineGun_JS9_BattleItemHandle_IPBLL2_B_Lobby_C:UBackpackWeaponHandle

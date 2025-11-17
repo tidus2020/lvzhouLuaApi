@@ -1,0 +1,4 @@
+---@class FAISenseAffiliationFilter
+---@field bDetectEnemies uint8
+---@field bDetectNeutrals uint8
+---@field bDetectFriendlies uint8

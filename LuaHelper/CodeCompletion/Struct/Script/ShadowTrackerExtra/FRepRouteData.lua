@@ -1,0 +1,4 @@
+---@class FRepRouteData
+---@field RouteSplineActor AActor
+---@field SpeedCurve UCurveFloat
+---@field RouteSpline USplineComponent

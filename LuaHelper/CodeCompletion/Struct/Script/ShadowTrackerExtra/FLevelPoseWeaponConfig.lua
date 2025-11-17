@@ -1,0 +1,3 @@
+---@class FLevelPoseWeaponConfig
+---@field LevelID int32
+---@field PoseAndWeaponID ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class FSimpleCreateBattleItemHandleAsyncRequest
+---@field DefineID FItemDefineID
+---@field Outer UObject
+---@field Path FString
+---@field bHandleCDO bool

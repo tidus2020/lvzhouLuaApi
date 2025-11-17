@@ -1,0 +1,4 @@
+---@class EnmSprintOptType
+---@field NoneOpt int32
+---@field TimeToSprint int32
+---@field DistToSprint int32

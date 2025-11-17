@@ -1,0 +1,22 @@
+---@class UParachutingControlWidget:UUAEUserWidget
+---@field BP_AutoResponseRequestAndHideRequestPanel:fun(RequestAction:bool)
+---@field BP_InitWidget:fun(MyParentWidget:UUAEUserWidget)
+---@field BP_Show_HideCanOpenTips:fun(IsShow:bool,TipsParam:FC2BPGuideTextParam)
+---@field BP_Show_HideCanJumpTips:fun(IsShow:bool,TipsParam:FC2BPGuideTextParam)
+---@field BP_ShowBtnByState:fun(State:int32)
+---@field BP_BleOpenParachute:fun()
+---@field BP_BleParachute:fun()
+---@field BP_ShowBtnByPlayerControllerState:fun()
+---@field BP_Reconnect_ResetUIByPlayerControllerState:fun()
+---@field BP_ReceiveTransferAirCraftDriverRequest:fun()
+---@field BP_ReceiveTransferLeaderRequest:fun()
+---@field BP_ReceiveFollowRequst:fun()
+---@field BP_OpenParachute:fun()
+---@field BP_StartJump:fun()
+---@field CountDownFinishResponInvite:fun()
+---@field HandleCacheGuideMsg fun(InParachutingCW:UParachutingControlWidget,InCacheMsg:FString,IsShow:bool,TipsParam:FC2BPGuideTextParam)
+---@field HandleCacheMsg fun(InParachutingCW:UParachutingControlWidget,InCacheMsg:FString)
+---@field InviteCountDownTime float
+---@field bIsCountingDown bool
+---@field Text_Refuse_TimeLeft UTextBlock
+---@field Text_Agree_TimeLeft UTextBlock

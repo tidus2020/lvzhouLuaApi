@@ -1,0 +1,16 @@
+---@class UBlockInput:UObject
+---@field ChangeCheck:fun(Checks:ULuaArrayHelper)
+---@field SetCheck:fun(Checks:ULuaArrayHelper):UBlockInput
+---@field GetConnection:fun():UBlockConnection
+---@field RemoveField:fun(FieldName:FString,Opt_Quiet:bool):bool
+---@field InsertFieldByName:fun(Index:int32,Field:FString,Opt_name:FString):int32
+---@field InsertField:fun(Index:int32,Field:UBlockField,Opt_name:FString):int32
+---@field AppendFieldByName:fun(Field:FString,Opt_name:FString):UBlockInput
+---@field AppendField:fun(Field:UBlockField,Opt_name:FString):UBlockInput
+---@field GetSourceBlock:fun():UBlock
+---@field FieldRow ULuaArrayHelper
+---@field Visible bool
+---@field Type EInputTypes
+---@field Name FString
+---@field Connection UBlockConnection
+---@field SourceBlock UBlock

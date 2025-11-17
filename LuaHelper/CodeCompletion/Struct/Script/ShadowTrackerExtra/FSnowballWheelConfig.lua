@@ -1,0 +1,4 @@
+---@class FSnowballWheelConfig
+---@field WheelRadius float
+---@field BoneName FName
+---@field LocationOffset FVector

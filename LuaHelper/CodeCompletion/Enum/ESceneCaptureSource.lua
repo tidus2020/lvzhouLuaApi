@@ -1,0 +1,11 @@
+---@class ESceneCaptureSource
+---@field SCS_SceneColorHDR int32
+---@field SCS_SceneColorHDRNoAlpha int32
+---@field SCS_FinalColorLDR int32
+---@field SCS_SceneColorSceneDepth int32
+---@field SCS_SceneDepth int32
+---@field SCS_DeviceDepth int32
+---@field SCS_Normal int32
+---@field SCS_BaseColor int32
+---@field SCS_FastColorLDR int32
+---@field SCS_FinalColorLDR_InvOpacity int32

@@ -1,0 +1,42 @@
+---@class ASTExtraMountVehicle:ASTExtraVehicleBase
+---@field OnRep_ReplicatedBasedMovement:fun()
+---@field GetUpSpeed:fun():float
+---@field GetRightwardSpeed:fun():float
+---@field GetForwardSpeed:fun():float
+---@field GetBaseTranslationOffset:fun():FVector
+---@field ResetJumpZVelocity:fun()
+---@field StopJumping:fun()
+---@field CanJump:fun():bool
+---@field CanVehicleJump:fun():bool
+---@field VehicleJump:fun()
+---@field IsJumpProvidingForce:fun():bool
+---@field CanMove:fun():bool
+---@field MoveUp:fun(rate:float)
+---@field MoveRight:fun(rate:float)
+---@field MoveForward:fun(rate:float)
+---@field IsPlayingNetworkedRootMotionMontage:fun():bool
+---@field IsPlayingRootMotion:fun():bool
+---@field bPressedJump uint8
+---@field bWasJumping uint8
+---@field bClientUpdating uint8
+---@field bSimGravityDisabled uint8
+---@field JumpMaxHoldTime float
+---@field MaxMoveSpeed float
+---@field SpeedCheckDeltaTime float
+---@field MaxSpeedOverflowTimes int32
+---@field BasedMovement FBasedMovementInfo
+---@field ReplicatedBasedMovement FBasedMovementInfo
+---@field MountVehicleMovement UMountMovementComponent
+---@field ReplicatedMovementMode uint8
+---@field bInBaseReplication bool
+---@field BaseTranslationOffset FVector
+---@field BaseRotationOffset FQuat
+---@field CapsuleComponent UCapsuleComponent
+---@field ForwardSpeed float
+---@field RightSpeed float
+---@field UpSpeed float
+---@field MaxSpeedCheck float
+---@field MoonViewDistanceCheck float
+---@field MaxZSpeedCheck float
+---@field MoonViewPlatforms ULuaArrayHelper
+---@field NetworkPredictionInterface TScriptInterface

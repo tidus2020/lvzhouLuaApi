@@ -1,0 +1,6 @@
+---@class UUGCTask_UpdateProgress:UUniversalTaskActionNode
+---@field UseKeySelector bool
+---@field ProgressOperation ETaskBBOperType
+---@field ProgressValue int32
+---@field BBKeySelector FTaskBlackboardKeySelector
+---@field SyncSetToTeammates bool

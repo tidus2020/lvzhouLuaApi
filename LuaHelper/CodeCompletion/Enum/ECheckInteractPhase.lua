@@ -1,0 +1,3 @@
+---@class ECheckInteractPhase
+---@field CollectBehavior int32
+---@field PreciseTrace int32

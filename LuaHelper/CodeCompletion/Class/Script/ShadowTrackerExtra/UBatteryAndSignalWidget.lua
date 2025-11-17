@@ -1,0 +1,29 @@
+---@class UBatteryAndSignalWidget:UUAEUserWidget
+---@field UpdateSignalPic:fun(Index:int32)
+---@field UpdateChargingImage:fun(bisCharge:bool)
+---@field UpdateBatteryChargeTimer:fun(InDeltaTime:float)
+---@field UpdatePacketLost:fun()
+---@field UpdateSignalByPingC:fun()
+---@field UpdateSignalC:fun(InDeltaTime:float)
+---@field UpdateBatteryLevelAndSignalC:fun(InDeltaTime:float)
+---@field ProgressBar_Battery UProgressBar
+---@field SignalWidgetSwitcher UWidgetSwitcher
+---@field TextBlock_Ping UTextBlock
+---@field MobileSignalWidgetSwitcher UWidgetSwitcher
+---@field WifiSignalWidgetSwitcher UWidgetSwitcher
+---@field WidgetSwitcherPacketsLost UWidgetSwitcher
+---@field RealSignalWidgetSwitcher UWidgetSwitcher
+---@field PingNoSignalValue float
+---@field PingMinusValue int32
+---@field UpdatePingCycle float
+---@field PingDelayThreshold int32
+---@field PingDelayTime float
+---@field OutPacketLostYellowValue float
+---@field OutPacketLostRedValue float
+---@field OutPacketLostYellowValueBoth float
+---@field OutPacketLostRedValueBoth float
+---@field InPacketLostYellowValue float
+---@field InPacketLostRedValue float
+---@field InPacketLostYellowValueBoth float
+---@field InPacketLostRedValueBoth float
+---@field bIsReplay bool

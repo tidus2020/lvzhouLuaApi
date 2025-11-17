@@ -1,0 +1,3 @@
+---@class ELightspeedPolyMeshReductionTarget
+---@field PercentTriangles int32
+---@field PSNR int32

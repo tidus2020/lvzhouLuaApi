@@ -1,0 +1,2 @@
+---@class UUAESkillPickerFilter_SortByDistance:UUTSkillPickerFilter
+---@field bSortWithIncreasing bool

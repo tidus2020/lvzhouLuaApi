@@ -1,0 +1,6 @@
+---@class UBackendHUD:UObject
+---@field GetFrontendHUD:fun(FrontendHUDIndex:int32):UFrontendHUD
+---@field Engine UEngine
+---@field BackendUtilsClassName FString
+---@field Utils UBackendUtils
+---@field FrontendHUDList ULuaArrayHelper

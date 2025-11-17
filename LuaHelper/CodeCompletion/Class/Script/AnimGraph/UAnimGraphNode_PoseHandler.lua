@@ -1,0 +1,1 @@
+---@class UAnimGraphNode_PoseHandler:UAnimGraphNode_AssetPlayerBase

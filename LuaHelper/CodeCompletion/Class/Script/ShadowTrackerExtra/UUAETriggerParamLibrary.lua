@@ -1,0 +1,19 @@
+---@class UUAETriggerParamLibrary:UUAETriggerParamFuncLib
+---@field GetActorTest fun():AActor
+---@field StringAssign:fun(ParamName:FString,Value:FString)
+---@field FloatAssign:fun(ParamName:FString,Value:float)
+---@field Int32Assign:fun(ParamName:FString,Value:int32)
+---@field GetAllTeamatesLocations:fun():ULuaArrayHelper
+---@field GetControlledPawnLocation:fun():FVector
+---@field GetControlledPawn:fun():AActor
+---@field GetDifferenceFromCurrentTimeStamp:fun(TargetTimeStamp:FString):float
+---@field RandomInRange:fun(Min:int32,Max:int32):int32
+---@field IncreaseInt:fun(Value1:int32,Value2:int32):int32
+---@field ConvertFloatToString:fun(InValue:float):FString
+---@field ConvertStringToUint:fun(InValue:FString):uint32
+---@field ConvertIntToString:fun(InValue:int32):FString
+---@field IsKeyExist:fun(InKey:FString):bool
+---@field GetIntValueBySplicedKey:fun(InKey1:FString,InKey2:FString):int32
+---@field GetTriggerClassParam fun(ClassTag:FString,TargetClassItem:FTriggerClassItem):bool,FTriggerClassItem
+---@field GetClassPathByTag fun(ClassTag:FString):FString
+---@field RestartPlayer fun(PlayerKey:int32)

@@ -1,0 +1,5 @@
+---@class ULogicPartManagerInterface:UInterface
+---@field GetCallForHelpPatrtInterface:fun():TScriptInterface @获取求救逻辑部分接口; 生效范围SC; @return 求救逻辑部分接口
+---@field GetChooseEnemyPatrtInterface:fun():TScriptInterface @获取选择敌人逻辑部分接口; 生效范围SC; @return 选择敌人逻辑部分接口
+---@field GetFollowWaypointPartInterface:fun():TScriptInterface @获取路点跟随逻辑部分接口; 生效范围SC; @return 路点跟随逻辑部分接口
+---@field IsEnableLogicPart:fun(InLogicPartTag:FGameplayTag):bool

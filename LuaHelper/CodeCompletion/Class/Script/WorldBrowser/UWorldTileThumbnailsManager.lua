@@ -1,0 +1,3 @@
+---@class UWorldTileThumbnailsManager:UObject
+---@field TileName2ThumbnailData ULuaMapHelper
+---@field Mode2WorldMiniMapData ULuaMapHelper

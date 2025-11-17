@@ -1,0 +1,4 @@
+---@class EAxisType
+---@field EAxis_X int32
+---@field EAxis_Y int32
+---@field EAxis_Z int32

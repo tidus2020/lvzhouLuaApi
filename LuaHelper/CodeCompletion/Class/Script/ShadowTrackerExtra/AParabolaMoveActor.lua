@@ -1,0 +1,4 @@
+---@class AParabolaMoveActor:AActor
+---@field ProjectileMovement UProjectileMovementComponent
+---@field bOpenRepMove bool
+---@field CurMainSceneComponent USceneComponent

@@ -1,0 +1,5 @@
+---@class FSlotOfObjectsForCreating
+---@field ObjectForCreating UObject
+---@field ChangesVector FVector
+---@field ChangesRotation FRotator
+---@field OffsetOfObject float

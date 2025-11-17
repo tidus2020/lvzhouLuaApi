@@ -1,0 +1,6 @@
+---@class EWalkableSlopeBehavior
+---@field WalkableSlope_Default int32
+---@field WalkableSlope_Increase int32
+---@field WalkableSlope_Decrease int32
+---@field WalkableSlope_Unwalkable int32
+---@field WalkableSlope_Max int32

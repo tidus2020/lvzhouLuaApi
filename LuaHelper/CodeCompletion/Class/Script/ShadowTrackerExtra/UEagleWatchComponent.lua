@@ -1,0 +1,17 @@
+---@class UEagleWatchComponent:UGameModeBaseComponent
+---@field CheckPlayerIllegal:fun(PlayerKey:uint32)
+---@field AddPlayerReport:fun(ReportPlayerKey:uint32,IllegalPlayerUID:uint64)
+---@field SendTlog:fun()
+---@field CheckPairPlayerInView:fun(Pawn1:ASTExtraBaseCharacter,Pawn2:ASTExtraBaseCharacter):bool
+---@field BeginTick:fun()
+---@field OnPlayerLanded:fun(PlayerKey:uint32)
+---@field PlayerKey2Index ULuaMapHelper
+---@field Infos ULuaArrayHelper
+---@field CheckInfos ULuaArrayHelper
+---@field ReportIllegal ULuaMapHelper
+---@field ReportCheck ULuaMapHelper
+---@field LandedPlayers ULuaMapHelper
+---@field CheckNum int32
+---@field CheckCounts uint32
+---@field PlayerKey2PlayerUID ULuaMapHelper
+---@field HasReportToLobby ULuaArrayHelper

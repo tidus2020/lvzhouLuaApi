@@ -1,0 +1,4 @@
+---@class EWorldTileLodPlatform
+---@field Default int32
+---@field PC int32
+---@field Num int32

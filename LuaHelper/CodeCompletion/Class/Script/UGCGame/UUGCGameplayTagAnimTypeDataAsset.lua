@@ -1,0 +1,2 @@
+---@class UUGCGameplayTagAnimTypeDataAsset:UDataAsset
+---@field GameplayTagAnimTypeSet ULuaArrayHelper

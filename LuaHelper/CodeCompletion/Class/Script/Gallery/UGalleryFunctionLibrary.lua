@@ -1,0 +1,4 @@
+---@class UGalleryFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetPlayerUIDs fun(WorldContextObject:UObject,InGalleryID:int64):ULuaArrayHelper
+---@field GetGalleryDataMgr fun(WorldContext:UObject,InGalleryID:int64):AGalleryDataMgr
+---@field FindGalleryInstanceActor fun(WorldContext:UObject,InGalleryID:int64):AGalleryInstanceActor

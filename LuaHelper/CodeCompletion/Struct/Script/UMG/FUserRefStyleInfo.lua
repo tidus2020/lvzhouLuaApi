@@ -1,0 +1,3 @@
+---@class FUserRefStyleInfo
+---@field SimpleName_A FName
+---@field SimpleName_B FName

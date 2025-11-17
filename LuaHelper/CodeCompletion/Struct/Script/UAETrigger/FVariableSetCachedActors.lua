@@ -1,0 +1,2 @@
+---@class FVariableSetCachedActors
+---@field LastAccessActor AActor

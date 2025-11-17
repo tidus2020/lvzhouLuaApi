@@ -1,0 +1,1 @@
+---@class BP_Sniper_SVD_BattleItemHandle_FHXX_Lobby_C:UBackpackWeaponHandle

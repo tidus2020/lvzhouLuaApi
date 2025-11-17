@@ -1,0 +1,11 @@
+---@class FParticleSystemRangeSetting
+---@field MaxParticlesCount_LOD0 int32
+---@field MaxParticlesCount_LOD1 int32
+---@field MaxParticlesCount_LOD2 int32
+---@field MaxParticleSize_LOD0 float
+---@field MaxParticleSize_LOD1 float
+---@field MaxParticleSize_LOD2 float
+---@field MaxParticleArea_LOD0 int32
+---@field MaxParticleArea_LOD1 int32
+---@field MaxParticleArea_LOD2 int32
+---@field DirectoryName FString

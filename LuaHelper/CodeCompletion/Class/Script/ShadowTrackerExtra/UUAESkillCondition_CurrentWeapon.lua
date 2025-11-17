@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_CurrentWeapon:UUAESkillCondition
+---@field WeaponIDs ULuaArrayHelper

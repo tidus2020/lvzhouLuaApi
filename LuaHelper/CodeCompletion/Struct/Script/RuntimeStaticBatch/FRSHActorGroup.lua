@@ -1,0 +1,3 @@
+---@class FRSHActorGroup
+---@field Group ULuaArrayHelper
+---@field OriginComponentSet ULuaSetHelper

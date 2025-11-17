@@ -1,0 +1,6 @@
+---@class ASTAnimalCharacter_Chicken:ASTAnimalCharacter
+---@field OnRep_HasBorn:fun()
+---@field HasBorn bool
+---@field bReadyToBorn bool
+---@field BornMovementSpeed float
+---@field BornDestinationLocation FVector

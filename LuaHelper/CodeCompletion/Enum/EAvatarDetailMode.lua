@@ -1,0 +1,5 @@
+---@class EAvatarDetailMode
+---@field A_Low int32
+---@field A_Medium int32
+---@field A_High int32
+---@field A_MAX int32

@@ -1,0 +1,6 @@
+---@class EParachuteInvitationType
+---@field EInviteFollow int32
+---@field EInviteTransferLeader int32
+---@field EInviteRideTogether int32
+---@field EApplyToRideTogether int32
+---@field EInviteTransferDriver int32

@@ -1,0 +1,4 @@
+---@class UUAESkillPicker_ScreenDirection:UUAESkillPicker
+---@field TraceLength float
+---@field bNeedJudgeDSWhenGetLocation bool
+---@field DrawDebugLine bool

@@ -1,0 +1,3 @@
+---@class EVolumeLightingMethod
+---@field VLM_VolumetricLightmap int32
+---@field VLM_SparseVolumeLightingSamples int32

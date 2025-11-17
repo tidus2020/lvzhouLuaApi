@@ -1,0 +1,7 @@
+---@class EHideAndSeekRespawnReason
+---@field InvalidReason int32
+---@field PlayerInit int32
+---@field RoundReset int32
+---@field ShapeSelect int32
+---@field Death int32
+---@field Revival int32

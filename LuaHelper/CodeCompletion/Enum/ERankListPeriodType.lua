@@ -1,0 +1,5 @@
+---@class ERankListPeriodType
+---@field DailyReset int32 @ 排行榜周期类型枚举
+---@field WeeklyReset int32 @ 排行榜周期类型枚举
+---@field MonthlyReset int32 @ 排行榜周期类型枚举
+---@field NotReset int32 @ 排行榜周期类型枚举

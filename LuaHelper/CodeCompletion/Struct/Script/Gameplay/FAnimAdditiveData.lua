@@ -1,0 +1,5 @@
+---@class FAnimAdditiveData
+---@field Enabled bool
+---@field StandAdditive FPoseAdditive
+---@field CrouchAdditive FPoseAdditive
+---@field ProneAdditive FPoseAdditive

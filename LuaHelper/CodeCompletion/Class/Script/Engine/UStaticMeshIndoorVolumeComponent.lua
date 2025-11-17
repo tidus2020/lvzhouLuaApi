@@ -1,0 +1,2 @@
+---@class UStaticMeshIndoorVolumeComponent:USceneComponent
+---@field StaticMesh UStaticMesh

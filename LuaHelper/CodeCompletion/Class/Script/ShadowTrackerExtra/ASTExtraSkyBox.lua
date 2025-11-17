@@ -1,0 +1,65 @@
+---@class ASTExtraSkyBox:AAtmosphericSkyBoxActor
+---@field GetGlobalWeatherConfigComp:fun():UWeatherConfigComponent
+---@field CheckBisCanChangePlayerWeatherSequence:fun(InPlayer:APlayerController):bool
+---@field InitSkyBox:fun()
+---@field CheckPostProcessComponentsBisHaveDuplicateTags:fun():bool
+---@field LoadWeatherStyle:fun()
+---@field SaveWeatherStyle:fun()
+---@field GetRandomWeather:fun(WeatherSettings:ULuaArrayHelper,WeatherPrefixSum:ULuaArrayHelper,TotalWeatherWeight:float,LogTag:FString):UWeatherSequence
+---@field UpdateAllPlayerWeather:fun(WeatherSequence:UWeatherSequence)
+---@field OnEnterNight:fun()
+---@field OnEnterDay:fun()
+---@field IsHourInDay:fun(Hour:float):bool
+---@field UpdateTimeOfDay:fun(DeltaSeconds:float)
+---@field InitDayNightWeatherWeightData:fun()
+---@field InitTimeOfDay:fun()
+---@field UpdateSkyBoxHour:fun()
+---@field OnRep_DaysPassed:fun()
+---@field OnRep_FixedCurrentHour:fun()
+---@field OnRep_CurrentHour:fun()
+---@field LoadBackgroundWeather:fun(InPlayer:APlayerController)
+---@field OnPlayerPostLogin:fun(InPlayer:APlayerController)
+---@field InitBackgroundWeather:fun()
+---@field bUseGolbalTOD bool
+---@field bEnableFade bool
+---@field bLockSunDirection bool
+---@field DayNightConfig FDayNightConfig
+---@field BlendDNWeatherParameters FBlendWeatherParameters
+---@field DayWeatherSettings ULuaArrayHelper
+---@field NightWeatherSettings ULuaArrayHelper
+---@field CurrentHour float
+---@field FixedCurrentHour float
+---@field DaysPassed int32
+---@field HasDaysPassedReplicated bool
+---@field LerpCurrentHour float
+---@field BlendDeltaTime float
+---@field IsBlending bool
+---@field DayWeatherPrefixSum ULuaArrayHelper
+---@field TotalDayWeatherWeight float
+---@field NightWeatherPrefixSum ULuaArrayHelper
+---@field TotalNightWeatherWeight float
+---@field bIsDaytime bool
+---@field InAllPlayers ULuaArrayHelper
+---@field BackgroundWeatherSettings ULuaArrayHelper
+---@field BackgroundWeatherSequence UWeatherSequence
+---@field bEnablePostProcess bool
+---@field SaveLoadAsset UWeatherStyle
+---@field TimeOfDay_PREVIEW float
+---@field MainLight UDirectionalLightComponent
+---@field SkyLight USkyLightComponent
+---@field HeightFog UExponentialHeightFogComponent
+---@field LensFlareActor ALensFlareActor
+---@field PostProcessComponents ULuaArrayHelper
+---@field SoftMaterialInstance UMaterialInstance
+---@field bEnableSequencePreview bool
+---@field bEnableGolbalTODPreview bool
+---@field WeatherSequence_PREVIEW UWeatherSequence
+---@field bIsPlayingSequencePreview bool
+---@field SequencePreviewSpeed float
+---@field SequencePreviewSlider FPreviewWeatherTimeSlider
+---@field WeatherParameters_Runtime_PREVIEW FWeatherParameters
+---@field WeatherParameters_BEGINPLAY FWeatherParameters
+---@field WeatherParameters_PREVIEW FWeatherParameters
+---@field WeatherParameterCurves_PREVIEW FWeatherParameterCurves
+---@field bIsRerunningConstructionScripts bool
+---@field SkyBoxControlDeviceType ESkyboxControlDeviceType

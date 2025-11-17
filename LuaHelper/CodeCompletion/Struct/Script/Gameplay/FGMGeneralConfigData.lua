@@ -1,0 +1,8 @@
+---@class FGMGeneralConfigData
+---@field appleGrenadeID int32
+---@field appleGrenadeCount int32
+---@field DebugPlayerNumPerTeam int32
+---@field GameModeUI FString
+---@field forbitPickItemTypeList ULuaArrayHelper
+---@field PlaneClassPath FString
+---@field PlaneBTPath FString

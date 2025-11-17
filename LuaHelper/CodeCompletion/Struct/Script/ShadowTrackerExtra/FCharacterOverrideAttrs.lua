@@ -1,0 +1,5 @@
+---@class FCharacterOverrideAttrs
+---@field GameModeOverride_SpeedScaleModifier float
+---@field GameModeOverride_SwimSpeedScaleModifier float
+---@field GameModeOverride_EnergySpeedScaleModifier float
+---@field GameModeOverride_LastBreathSpeedScaleModifier float

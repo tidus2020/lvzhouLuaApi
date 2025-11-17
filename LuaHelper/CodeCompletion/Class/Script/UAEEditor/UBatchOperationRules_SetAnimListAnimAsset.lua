@@ -1,0 +1,11 @@
+---@class UBatchOperationRules_SetAnimListAnimAsset:UBatchOperationCommandlet
+---@field TargetAnimType ECharacterAnimType
+---@field IgnoreComponentTags ULuaArrayHelper
+---@field TppTargetPoseAnim_Stand FChararacterPoseAnimData
+---@field TppTargetPoseAnim_Crouch FChararacterPoseAnimData
+---@field TppTargetPoseAnim_Prone FChararacterPoseAnimData
+---@field FppTargetPoseAnim_Stand FChararacterPoseAnimData
+---@field FppTargetPoseAnim_Crouch FChararacterPoseAnimData
+---@field FppTargetPoseAnim_Prone FChararacterPoseAnimData
+---@field IncludeC_Default bool
+---@field IncludeSCNode bool

@@ -1,0 +1,11 @@
+---@class AObserverHomeActor:AHomeActor
+---@field OnRep_HomeLevel:fun()
+---@field OnRep_HomeID:fun()
+---@field OnRep_InstanceArray:fun()
+---@field HomelandDataManager UHomelandDataManager
+---@field HomeID uint64
+---@field HomeLevel int32
+---@field InstanceArray ULuaArrayHelper
+---@field OldInstanceArray ULuaArrayHelper
+---@field NeedToBuildInstanceDatas ULuaArrayHelper
+---@field ConstructionComponent UConstructionComponent

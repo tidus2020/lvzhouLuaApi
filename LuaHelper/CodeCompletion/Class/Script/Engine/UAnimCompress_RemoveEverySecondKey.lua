@@ -1,0 +1,3 @@
+---@class UAnimCompress_RemoveEverySecondKey:UAnimCompress
+---@field MinKeys int32
+---@field bStartAtSecondKey uint8

@@ -1,0 +1,4 @@
+---@class FScalarParameterValue
+---@field ParameterName FName
+---@field ParameterValue float
+---@field ExpressionGUID FGuid

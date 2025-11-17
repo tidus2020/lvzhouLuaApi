@@ -1,0 +1,2 @@
+---@class UScriptContext:UObject
+---@field CallScriptFunction:fun(FunctionName:FString)

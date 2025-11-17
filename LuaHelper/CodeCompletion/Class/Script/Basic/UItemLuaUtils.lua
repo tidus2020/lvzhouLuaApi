@@ -1,0 +1,16 @@
+---@class UItemLuaUtils:UObject
+---@field TryFindItemHandleCDO:fun(ItemID:int32):UBattleItemHandleBase
+---@field GetTemporaryItemHandle:fun(ItemID:int32):UBattleItemHandleBase
+---@field GetItemHandleCDO:fun(ItemID:int32):UBattleItemHandleBase
+---@field UGCTableSwitcherPath FString
+---@field UGCTableSwitcher UUAETableSwitcher
+---@field UGCBattleItemTable UUAEDataTable
+---@field UGCTemplateBattleItemTable UUAEDataTable
+---@field UGC2BattleItemTableSwitch UUAEDataTable
+---@field UGC2ItemDescTableSwitch UUAEDataTable
+---@field UGC2ItemTagTableSwitch UUAEDataTable
+---@field UGC2ToolTableSwitch UUAEDataTable
+---@field ItemHandleClassMap ULuaMapHelper
+---@field UGCWeaponAttachmentsTable UUAEDataTable
+---@field UGCTemplateWeaponAttachmentsTable UUAEDataTable
+---@field UGC2WeaponAttachmentsTableSwitch UUAEDataTable

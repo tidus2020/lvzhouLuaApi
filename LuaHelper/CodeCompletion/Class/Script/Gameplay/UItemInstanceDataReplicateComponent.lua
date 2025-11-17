@@ -1,0 +1,2 @@
+---@class UItemInstanceDataReplicateComponent:UActorComponent
+---@field SetReplicateItems:fun(RepItems:ULuaArrayHelper)

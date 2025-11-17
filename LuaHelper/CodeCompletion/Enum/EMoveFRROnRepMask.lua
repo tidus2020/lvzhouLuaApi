@@ -1,0 +1,8 @@
+---@class EMoveFRROnRepMask
+---@field ONREP_POSESTATE int32
+---@field ONREP_PAWNSTATE int32
+---@field ONREP_DISPAWNSTATE int32
+---@field ONREP_MOVEMENTMODE int32
+---@field ONREP_BASEINF int32
+---@field ONREP_MOVEMENT int32
+---@field ONREP_MAX int32

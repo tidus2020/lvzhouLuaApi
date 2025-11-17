@@ -1,0 +1,5 @@
+---@class UMaterialExpressionCustom:UMaterialExpression
+---@field Code FString
+---@field OutputType ECustomMaterialOutputType
+---@field Description FString
+---@field Inputs ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FSegamentData
+---@field TargetLocation FVector
+---@field MoveSpeed float

@@ -1,0 +1,8 @@
+---@class EJsonType
+---@field None int32
+---@field Null int32
+---@field String int32
+---@field Number int32
+---@field Boolean int32
+---@field Array int32
+---@field Object int32

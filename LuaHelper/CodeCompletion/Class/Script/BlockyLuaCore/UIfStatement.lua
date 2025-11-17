@@ -1,0 +1,10 @@
+---@class UIfStatement:UStatementBase
+---@field SetElseIfs fun(ptr:FBlockyLuaHandle,elseIfs:ULuaArrayHelper)
+---@field SetFalseStatement fun(ptr:FBlockyLuaHandle,falseStatement:FBlockyLuaHandle)
+---@field SetTrueStatement fun(ptr:FBlockyLuaHandle,trueStatement:FBlockyLuaHandle)
+---@field SetCondition fun(ptr:FBlockyLuaHandle,condition:FBlockyLuaHandle)
+---@field GetElseIfs fun(ptr:FBlockyLuaHandle):ULuaArrayHelper
+---@field GetFalseStatement fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetTrueStatement fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetCondition fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateIfStatement fun():FBlockyLuaHandle

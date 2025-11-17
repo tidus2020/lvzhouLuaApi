@@ -1,0 +1,7 @@
+---@class EFbxSceneReimportStatusFlags
+---@field None int32
+---@field Added int32
+---@field Removed int32
+---@field Same int32
+---@field FoundContentBrowserAsset int32
+---@field ReimportAsset int32

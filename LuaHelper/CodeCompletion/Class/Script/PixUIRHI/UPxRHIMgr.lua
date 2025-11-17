@@ -1,0 +1,6 @@
+---@class UPxRHIMgr:UObject
+---@field RHIImageFindByObject fun(pCoreObject:UObject):UPxRHIMgr
+---@field RHIImageDestroy fun(pPxRHIImage:UPxRHIMgr):bool
+---@field RHIImageUpdate fun(pPxRHIImage:UPxRHIMgr):bool
+---@field RHIImageCreate fun():UPxRHIImage
+---@field Get fun():UPxRHIMgr

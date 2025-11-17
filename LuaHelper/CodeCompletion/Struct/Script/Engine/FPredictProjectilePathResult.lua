@@ -1,0 +1,4 @@
+---@class FPredictProjectilePathResult
+---@field PathData ULuaArrayHelper
+---@field LastTraceDestination FPredictProjectilePathPointData
+---@field HitResult FHitResult

@@ -1,0 +1,2 @@
+---@class UMovieSceneFloatSection:UMovieSceneSection
+---@field FloatCurve FRichCurve

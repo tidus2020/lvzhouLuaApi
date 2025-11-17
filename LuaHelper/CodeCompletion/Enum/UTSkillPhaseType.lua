@@ -1,0 +1,8 @@
+---@class UTSkillPhaseType
+---@field SPT_SEQUENCE int32 @ 技能阶段类型
+---@field SPT_WAIT int32 @ 技能阶段类型
+---@field SPT_CHARGE int32 @ 技能阶段类型
+---@field SPT_Repeat int32 @ 技能阶段类型
+---@field SPT_FINAL_SKILL_PHASE int32 @ 技能阶段类型
+---@field SPT_Keep int32 @ 技能阶段类型
+---@field SPT_Holding int32 @ 技能阶段类型

@@ -1,0 +1,19 @@
+---@class BP_UGCMobileConveyor_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field UpdateMaterialSpeed:fun()
+---@field OnPlayerEndOverlap:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field OverlapBox UBoxComponent
+---@field Conveyor UStaticMeshComponent
+---@field Speed float
+---@field PlayerVelocityList ULuaMapHelper
+---@field SpeedScale float
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction
+---@field EnableConveyorEvent FUGCMobileObjectEvent
+---@field DisableConveyorEvent FUGCMobileObjectEvent
+---@field bEnable bool
+---@field NewVar_2 int32
+---@field NewVar_3 int32
+---@field bRoundFightReset bool

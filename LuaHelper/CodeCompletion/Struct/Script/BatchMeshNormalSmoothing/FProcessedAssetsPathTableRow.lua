@@ -1,0 +1,9 @@
+---@class FProcessedAssetsPathTableRow
+---@field Id FString
+---@field IsProcessed bool
+---@field FoundMeshNum int32
+---@field ProcessedMeshNum int32
+---@field BluePrintPath FString
+---@field FoundMeshPath FString
+---@field ProcessedMeshPath FString
+---@field ExtraData FString

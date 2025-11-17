@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPCBottomMainBorderMouseEventDelegate
+---@field Add:fun(Callback:fun(Geometry:FGeometry,TouchLocation:FVector2D,MouseButtonIndex:int32,bMouseButtonDown:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Geometry:FGeometry,TouchLocation:FVector2D,MouseButtonIndex:int32,bMouseButtonDown:bool),DelegateWrapper:UObject)

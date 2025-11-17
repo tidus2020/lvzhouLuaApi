@@ -1,0 +1,7 @@
+---@class FDropItemPositionGeneratorSelector
+---@field SelectType EDropItemPositionType
+---@field DropItemPositionGenerator_NineGrid FDropItemPositionGenerator_NineGrid
+---@field DropItemPositionGenerator_RandomCircle FDropItemPositionGenerator_RandomCircle
+---@field DropItemPositionGenerator_FixedSetting FDropItemPositionGenerator_FixedSetting
+---@field DropItemPositionGenerator_CustomFunction FDropItemPositionGenerator_CustomFunction
+---@field PositionGenerator_Invalid FDropItemPositionGenerator

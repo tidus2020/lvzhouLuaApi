@@ -1,0 +1,2 @@
+---@class UBackpackItemCommonAttachProxy:UObject
+---@field OwnerHandle UItemHandleBase

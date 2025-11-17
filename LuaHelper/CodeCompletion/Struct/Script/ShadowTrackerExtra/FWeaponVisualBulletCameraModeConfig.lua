@@ -1,0 +1,4 @@
+---@class FWeaponVisualBulletCameraModeConfig
+---@field FPPSetting FWeaponVisualBulletItemConfig
+---@field TPPSetting FWeaponVisualBulletItemConfig
+---@field GunADSSetting FWeaponVisualBulletItemConfig

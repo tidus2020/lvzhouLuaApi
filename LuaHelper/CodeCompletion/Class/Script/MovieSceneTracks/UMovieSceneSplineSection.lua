@@ -1,0 +1,6 @@
+---@class UMovieSceneSplineSection:UMovieSceneFloatSection
+---@field Guid FGuid
+---@field DisplayName FText
+---@field bUseLocation bool
+---@field bUseRotation bool
+---@field bUseScale bool

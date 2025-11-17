@@ -1,0 +1,5 @@
+---@class FSceneDisplayInfo
+---@field DisplayPawn ASTExtraDisplayPawn
+---@field DisplayWeapon ASTExtraShootWeapon
+---@field CharacterAvatarRef UCharacterAvatarComponent
+---@field WeaponAvatarRef UWeaponAvatarComponent

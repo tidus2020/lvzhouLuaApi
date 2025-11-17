@@ -1,0 +1,4 @@
+---@class FUAETriggerDefaultLuaActionConfig
+---@field LuaFile FString
+---@field LuaTable FString
+---@field DisplayName FText

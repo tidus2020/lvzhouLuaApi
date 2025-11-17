@@ -1,0 +1,8 @@
+---@class EOrientationByX
+---@field Center int32
+---@field CenterBottom int32
+---@field CenterTop int32
+---@field LeftBottom int32
+---@field RightBottom int32
+---@field LeftTop int32
+---@field RightTop int32

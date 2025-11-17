@@ -1,0 +1,4 @@
+---@class FFollowAngleDifferenceData
+---@field AngleDifference float
+---@field InValidKeepTime float
+---@field ValidRange FVector2D

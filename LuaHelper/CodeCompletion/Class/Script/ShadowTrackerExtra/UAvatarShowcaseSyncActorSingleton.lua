@@ -1,0 +1,4 @@
+---@class UAvatarShowcaseSyncActorSingleton:UObject
+---@field ReleaseInstance fun(ownerWorld:UWorld)
+---@field CreateInstance fun(ownerWorld:UWorld,Template:UClass)
+---@field GetInstance fun(ownerWorld:UWorld):AAvatarShowcaseSyncActor

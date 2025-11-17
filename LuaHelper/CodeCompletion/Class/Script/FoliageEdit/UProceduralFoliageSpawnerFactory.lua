@@ -1,0 +1,1 @@
+---@class UProceduralFoliageSpawnerFactory:UFactory

@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnEachComp
+---@field Add:fun(Callback:fun(Comp:UActorComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Comp:UActorComponent),DelegateWrapper:UObject)

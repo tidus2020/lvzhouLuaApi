@@ -1,0 +1,9 @@
+---@class UUTSkillSpecificAction:UUTSkillAction
+---@field Reset_Internal:fun()
+---@field UpdateAction_Internal:fun(DeltaSeconds:float)
+---@field UndoAction_Internal:fun()
+---@field RealDoAction_Internal:fun():bool
+---@field DoActionFuncKey FSkillFuncNameSelector
+---@field UndoActionFuncKey FSkillFuncNameSelector
+---@field UpdateActionFuncKey FSkillFuncNameSelector
+---@field ResetActionFuncKey FSkillFuncNameSelector

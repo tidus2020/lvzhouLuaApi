@@ -1,0 +1,2 @@
+---@class UTriggerAction_SpawnItemForPlayer:UTriggerAction_SpawnItemDrop
+---@field TargetPC ASTExtraPlayerController

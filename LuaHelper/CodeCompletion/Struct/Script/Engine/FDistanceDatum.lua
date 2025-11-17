@@ -1,0 +1,6 @@
+---@class FDistanceDatum
+---@field FadeInDistanceStart float
+---@field FadeInDistanceEnd float
+---@field FadeOutDistanceStart float
+---@field FadeOutDistanceEnd float
+---@field Volume float

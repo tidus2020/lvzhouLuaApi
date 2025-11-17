@@ -1,0 +1,46 @@
+---@class UTeammatePositionWidget:UUAEUserWidget
+---@field OnPlayerRevivalTimeChanged:fun(RemainingRevivalTime:int32,MaxRevivalTime:int32)
+---@field OnPlayerRevivalStateChanged:fun(InRevivalState:bool,IsIDCapPick:bool,PlayAniAndSound:bool)
+---@field UpdatePlayerRevivalTime:fun(RemainingRevivalTime:int32,MaxRevivalTime:int32)
+---@field UpdatePlayerRevivalState:fun(InRevivalState:bool,IsIDCapPick:bool)
+---@field IsPlayerInRevival:fun():bool
+---@field SetSavedPlayerState:fun(SPS:ASTExtraPlayerState)
+---@field SetCurrentWidgetVisible:fun(Visible:bool)
+---@field CanvasPanel UCanvasPanelSlot
+---@field ArrowImage UImage
+---@field TeammateDistPanel UCanvasPanel
+---@field TeammateDistPanelSlot UCanvasPanelSlot
+---@field TeammateDistText UTextBlock
+---@field TeammateNameText UWidget
+---@field TeammateGridPanel UGridPanel
+---@field InAir bool
+---@field SavedPlayerState ASTExtraPlayerState
+---@field Limit FVector4
+---@field heightPlus int32
+---@field rightPlus int32
+---@field UIOffset FVector2D
+---@field LocOffset FVector
+---@field DeadLocOffset FVector
+---@field OnPlaneUIOffset FVector2D
+---@field DeadAlpha float
+---@field DeadMournSec float
+---@field AlphaBegin float
+---@field AlphaEnd float
+---@field AlphaStep float
+---@field AlphaBeginDistance float
+---@field AlphaEndDistance float
+---@field ScaleBegin float
+---@field ScaleEnd float
+---@field ScaleStep float
+---@field ScaleBeginDistance float
+---@field ScaleEndDistance float
+---@field MaxShowDistance float
+---@field TargetDistance int32
+---@field UseLerpScale bool
+---@field MinReferenceDistance int32
+---@field MaxReferenceDistance int32
+---@field LerpFromScale float
+---@field LerpToScale float
+---@field STExtraPlayerController ASTExtraPlayerController
+---@field SavedMeshComponent USkeletalMeshComponent
+---@field STEGS ASTExtraGameStateBase

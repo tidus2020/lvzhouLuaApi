@@ -1,0 +1,6 @@
+---@class FUGCMobileConfigurableFeature
+---@field SupportedModeTypes ULuaSetHelper
+---@field SupportedFeatureScopes ULuaSetHelper
+---@field bLoadOnServer bool
+---@field bLoadOnClient bool
+---@field ComponentName FName

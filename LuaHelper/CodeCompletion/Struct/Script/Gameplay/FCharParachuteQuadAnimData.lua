@@ -1,0 +1,5 @@
+---@class FCharParachuteQuadAnimData
+---@field SeatType EParachuteQuadAnimSeatType
+---@field ParachuteAnimType ECharacterParachuteQuadAnimType
+---@field ParachuteAnimSoftPtr UAnimationAsset
+---@field ParachuteMultiAnim UAnimationAsset

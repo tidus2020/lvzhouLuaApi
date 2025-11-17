@@ -1,0 +1,2 @@
+---@class UFinderParamProvider_Channel:UFinderParamProvider
+---@field CollisionChannel ECollisionChannel

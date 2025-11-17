@@ -1,0 +1,2 @@
+---@class UTriggerCondition_Lua:UTriggerCondition
+---@field ExPropertyList ULuaArrayHelper

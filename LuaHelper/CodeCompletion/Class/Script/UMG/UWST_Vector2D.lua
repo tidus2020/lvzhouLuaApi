@@ -1,0 +1,2 @@
+---@class UWST_Vector2D:UWigetSkinType
+---@field Value FVector2D

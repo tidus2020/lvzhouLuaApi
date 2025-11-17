@@ -1,0 +1,13 @@
+---@class Skill_Punch_Fist_Erazer_bp_C:AUAESkill
+---@field UserConstructionScript:fun()
+---@field STBuffAction_CameraAnim4 USTBuffAction_CameraAnim
+---@field STBuffAction_CameraAnim3 USTBuffAction_CameraAnim
+---@field STBuffAction_CameraAnim2 USTBuffAction_CameraAnim
+---@field STBuffAction_CameraAnim1 USTBuffAction_CameraAnim
+---@field STBuffAction_CameraAnim USTBuffAction_CameraAnim
+---@field UAESkillPhase3 UUAESkillPhase
+---@field UAESkillPhase2 UUAESkillPhase
+---@field UTSkillPhase UUTSkillPhase
+---@field UAESkillPhase1 UUAESkillPhase
+---@field UAESkillPhase UUAESkillPhase
+---@field DefaultSceneRoot USceneComponent

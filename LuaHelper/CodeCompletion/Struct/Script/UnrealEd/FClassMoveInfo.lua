@@ -1,0 +1,5 @@
+---@class FClassMoveInfo
+---@field ClassName FString
+---@field PackageName FString
+---@field GroupName FString
+---@field bActive uint8

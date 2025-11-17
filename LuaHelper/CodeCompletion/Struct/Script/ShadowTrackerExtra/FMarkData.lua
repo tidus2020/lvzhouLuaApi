@@ -1,0 +1,9 @@
+---@class FMarkData
+---@field StationInstanceID int32
+---@field MarkInstanceID int32
+---@field EntireMapWidgetPtr UMapSledStationWidget
+---@field MiniMapWidgetPtr UMapSledStationWidget
+---@field StationLocation FVector
+---@field StationIndex int32
+---@field StationForword FVector
+---@field StationRight FVector

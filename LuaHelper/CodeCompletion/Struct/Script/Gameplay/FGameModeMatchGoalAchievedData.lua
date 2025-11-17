@@ -1,0 +1,3 @@
+---@class FGameModeMatchGoalAchievedData
+---@field RemainAlivePlayerCount int32
+---@field GamePlayingTime int32

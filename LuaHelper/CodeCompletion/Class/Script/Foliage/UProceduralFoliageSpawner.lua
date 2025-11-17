@@ -1,0 +1,8 @@
+---@class UProceduralFoliageSpawner:UObject
+---@field Simulate:fun(NumSteps:int32)
+---@field RandomSeed int32
+---@field TileSize float
+---@field NumUniqueTiles int32
+---@field MinimumQuadTreeSize float
+---@field FoliageTypes ULuaArrayHelper
+---@field bNeedsSimulation bool

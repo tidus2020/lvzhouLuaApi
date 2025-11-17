@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatem_TcUploadEventDelegate
+---@field Add:fun(Callback:fun(EventCode:int32,nParam1:int32,nParam2:int32,strMsg:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventCode:int32,nParam1:int32,nParam2:int32,strMsg:FString),DelegateWrapper:UObject)

@@ -1,0 +1,1 @@
+---@class AMobaGameStateBase:ASTExtraGameStateBase

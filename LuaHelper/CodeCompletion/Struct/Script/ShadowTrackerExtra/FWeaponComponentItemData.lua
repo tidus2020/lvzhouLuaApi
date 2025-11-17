@@ -1,0 +1,3 @@
+---@class FWeaponComponentItemData
+---@field PickUpGlobalDataTableRow FPickUpGlobalDataTableRow
+---@field WeaponComponentDataTableRow FWeaponComponentDataTableRow

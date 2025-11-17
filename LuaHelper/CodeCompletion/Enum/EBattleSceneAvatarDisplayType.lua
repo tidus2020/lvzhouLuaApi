@@ -1,0 +1,7 @@
+---@class EBattleSceneAvatarDisplayType
+---@field None int32
+---@field GameStartCountDown int32
+---@field GameEnd int32
+---@field GlobalMVP int32
+---@field ClassicTeamMVP int32
+---@field CommonDisplay int32

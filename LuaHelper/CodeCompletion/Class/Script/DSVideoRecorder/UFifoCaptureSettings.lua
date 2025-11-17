@@ -1,0 +1,1 @@
+---@class UFifoCaptureSettings:UFrameGrabberProtocolSettings

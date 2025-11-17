@@ -1,0 +1,6 @@
+---@class UVaultObjectBase:UObject
+---@field bPreLoadAllAnim bool
+---@field DynamicVaultAnimDataAssetPtr UVaultAnimDataAsset
+---@field VaultAnimDataAssetPtr UVaultAnimDataAsset
+---@field OwnerVaultComp USTExtraPlayerVaultComponent
+---@field OwnerCharacter ASTExtraCharacter

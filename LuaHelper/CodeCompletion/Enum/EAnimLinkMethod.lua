@@ -1,0 +1,4 @@
+---@class EAnimLinkMethod
+---@field Absolute int32
+---@field Relative int32
+---@field Proportional int32

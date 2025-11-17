@@ -1,0 +1,9 @@
+---@class UPESkillTask_SpawnParticle:UPESkillTaskPeriod
+---@field SoftTemplate UParticleSystem
+---@field HardTemplate UParticleSystem
+---@field bIsHardReference bool
+---@field SpawnTarget EPESkillSpawnTargetType
+---@field Offset FTransform
+---@field AttachPos FMeshSocketSelector
+---@field DestroyOnTaskEnd bool
+---@field SpawnedActors ULuaArrayHelper

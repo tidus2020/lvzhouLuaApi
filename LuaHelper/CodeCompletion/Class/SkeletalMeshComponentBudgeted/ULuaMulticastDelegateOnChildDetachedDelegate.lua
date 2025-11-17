@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChildDetachedDelegate
+---@field Add:fun(Callback:fun(InAttachChild:USceneComponent,InAttachParent:USceneComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InAttachChild:USceneComponent,InAttachParent:USceneComponent),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class UEMPSeekAndLockWeaponComponent:USeekAndLockWeaponComponent
+---@field GrenadeSkillPhases_ShouldUpdate ULuaArrayHelper
+---@field LoadedGrenadeSkillClass UClass

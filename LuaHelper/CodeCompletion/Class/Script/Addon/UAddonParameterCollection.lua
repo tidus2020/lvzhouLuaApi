@@ -1,0 +1,10 @@
+---@class UAddonParameterCollection:UObject
+---@field GetBoolParameter:fun(ParameterName:FName,DefaultValue:bool):bool
+---@field GetFloatParameter:fun(ParameterName:FName,DefaultValue:float):float
+---@field GetIntParameter:fun(ParameterName:FName,DefaultValue:int32):int32
+---@field SetBoolParameter:fun(ParameterName:FName,ParameterValue:bool)
+---@field SetFloatParameter:fun(ParameterName:FName,ParameterValue:float)
+---@field SetIntParameter:fun(ParameterName:FName,ParameterValue:int32)
+---@field IntParameters ULuaArrayHelper
+---@field FloatParameters ULuaArrayHelper
+---@field BoolParameters ULuaArrayHelper

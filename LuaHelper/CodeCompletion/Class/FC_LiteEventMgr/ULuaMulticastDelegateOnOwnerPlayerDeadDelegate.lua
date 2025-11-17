@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOwnerPlayerDeadDelegate
+---@field Add:fun(Callback:fun(VictimPlayer:ASTExtraCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(VictimPlayer:ASTExtraCharacter),DelegateWrapper:UObject)

@@ -1,0 +1,17 @@
+---@class UGIBoxVolumeComponent:USceneComponent
+---@field CaptureSceneToAmbientCube:fun()
+---@field TransitionDistance float
+---@field AmbientCube FAmbientCube
+---@field Extents FVector
+---@field FadeExtents_Neg FVector
+---@field FadeExtents_Pos FVector
+---@field bOutdoorTransition bool
+---@field VolumeAlpha float
+---@field Brightness float
+---@field SkyIntensity float
+---@field Priority int32
+---@field AmbientCube2 FAmbientCube2
+---@field DebugColor FColor
+---@field bUseCustomCapture bool
+---@field bOldCubemap bool
+---@field CapturedTransform FTransform

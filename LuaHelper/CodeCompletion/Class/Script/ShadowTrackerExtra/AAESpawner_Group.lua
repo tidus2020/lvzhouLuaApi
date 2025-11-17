@@ -1,0 +1,12 @@
+---@class AAESpawner_Group:ASTSpawnerBase
+---@field BPAfterActivateSpawner:fun()
+---@field OnUnitSpawned:fun(NewUnit:AActor,SpawnParam:FSTSpawnParam,Spawner:ASTSpawnerBase)
+---@field DeactivateSpawner:fun()
+---@field ActivateSpawner:fun()
+---@field SceneCom USceneComponent
+---@field AIFeatureInfoTableName FString
+---@field AIDifficultyInfoTableName FString
+---@field AITagTableName FString
+---@field AttributeGroup UClass
+---@field InitSetAttrMap ULuaMapHelper
+---@field TeamAIComponents ULuaArrayHelper

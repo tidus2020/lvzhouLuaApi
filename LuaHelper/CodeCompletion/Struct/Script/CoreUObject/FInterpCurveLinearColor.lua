@@ -1,0 +1,4 @@
+---@class FInterpCurveLinearColor
+---@field Points ULuaArrayHelper
+---@field bIsLooped bool
+---@field LoopKeyOffset float

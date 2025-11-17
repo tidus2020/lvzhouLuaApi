@@ -1,0 +1,6 @@
+---@class FReportRevivalFlow
+---@field RoleID uint64
+---@field RevivalFailedReason uint8
+---@field TowerLocation FString
+---@field RevivalTime FString
+---@field PlayerRevivalInfos ULuaArrayHelper

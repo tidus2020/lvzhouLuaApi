@@ -1,0 +1,6 @@
+---@class FUGCMobileChildActorConfig
+---@field ChildActorItemID int32
+---@field RelativePosition FVector
+---@field AbsoluteRotation FRotator
+---@field AbsoluteScale FVector
+---@field ShowInGame bool

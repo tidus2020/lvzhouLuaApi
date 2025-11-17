@@ -1,0 +1,7 @@
+---@class UBasicMoveAntiCheat:UActorComponent
+---@field OnPreReconnectOnServer:fun()
+---@field OnRecoverOnServer:fun()
+---@field BasicMoveAntiCheatConfig FBasicMoveAntiCheatConfig
+---@field BasicStrategyList ULuaMapHelper
+---@field BasicMonitorList ULuaMapHelper
+---@field bEnablePunishSaved bool

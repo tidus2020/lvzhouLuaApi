@@ -1,0 +1,4 @@
+---@class FWorldCleanerObjectHandlingPolicy
+---@field ClassName FString
+---@field bDestroyOnServer bool
+---@field bDestroyOnClient bool

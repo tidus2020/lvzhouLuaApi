@@ -1,0 +1,2 @@
+---@class UFieldLogicNodeBase:UObject
+---@field FieldLogicFilters ULuaArrayHelper

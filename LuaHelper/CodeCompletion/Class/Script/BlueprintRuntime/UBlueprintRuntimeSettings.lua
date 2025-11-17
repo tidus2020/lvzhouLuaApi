@@ -1,0 +1,2 @@
+---@class UBlueprintRuntimeSettings:UObject
+---@field WarningSettings ULuaArrayHelper

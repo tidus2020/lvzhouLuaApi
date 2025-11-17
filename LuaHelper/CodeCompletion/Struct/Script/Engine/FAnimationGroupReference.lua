@@ -1,0 +1,5 @@
+---@class FAnimationGroupReference
+---@field GroupName FName
+---@field GroupRole EAnimGroupRole
+---@field bNeedAnimNotifyWhenNotLeader bool
+---@field bShouldSortWithTimeAccumulator bool

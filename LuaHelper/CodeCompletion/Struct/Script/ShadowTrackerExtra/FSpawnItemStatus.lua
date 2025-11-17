@@ -1,0 +1,4 @@
+---@class FSpawnItemStatus
+---@field Name FString
+---@field Status int32
+---@field ActionUID int64

@@ -1,0 +1,3 @@
+---@class PickUp_ZYZT_BP_Jacket_1675_C:APickUpWrapperActor
+---@field UserConstructionScript:fun()
+---@field Bag_03_icon UStaticMeshComponent

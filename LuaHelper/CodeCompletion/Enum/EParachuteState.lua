@@ -1,0 +1,5 @@
+---@class EParachuteState
+---@field PS_None int32
+---@field PS_FreeFall int32
+---@field PS_Opening int32
+---@field PS_Landing int32

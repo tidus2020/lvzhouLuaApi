@@ -1,0 +1,25 @@
+---@class AWeaponShiled:ASTExtraWeapon
+---@field ReportDamageRecord:fun(TotalDamage:float,bBroken:bool)
+---@field UpdateMesh:fun()
+---@field AdjustVerifyMeshToPawnForwardLocBP:fun()
+---@field AdjustVerifyMeshToPawnForwardLocOnServer:fun(bAbsolute:bool)
+---@field RefreshVerifyMeshLocAndRotOnServer:fun(MeshLoc:FVector,Rot:FRotator,bAbsolute:bool)
+---@field OnWeaponShiledEquip__DelegateSignature:fun(bIsEquip:bool,Weapon:ASTExtraWeapon)
+---@field VerifyMeshAsset USkeletalMesh
+---@field VerifyMeshAssetST UStaticMesh
+---@field VerifyMeshToPawnForwardDis float
+---@field VerifyMeshToPawnLocOffset FVector
+---@field VerifyMeshToPawnLocOffsetCrouch FVector
+---@field VerifyMeshToPawnRotOffset FRotator
+---@field VerifyMeshComp UMeshComponent
+---@field VerifyMeshCompSK USkeletalMeshComponent
+---@field VerifyMeshCompST UStaticMeshComponent
+---@field VerifyMeshRelativeTransformStand FTransform
+---@field VerifyMeshRelativeTransformCrouch FTransform
+---@field VerifyMeshRelativeTransformStandWithPistol FTransform
+---@field VerifyMeshRelativeTransformCrouchWithPistol FTransform
+---@field VerifyMeshRelativeTransformStandWithPistolADS FTransform
+---@field VerifyMeshRelativeTransformCrouchWithPistolADS FTransform
+---@field VerifyMeshRelativeTransformStandWithPistolADSSim FTransform
+---@field VerifyMeshRelativeTransformCrouchWithPistolADSSim FTransform
+---@field OnPreWeaponShiledEquip ULuaMulticastDelegateOnPreWeaponShiledEquip

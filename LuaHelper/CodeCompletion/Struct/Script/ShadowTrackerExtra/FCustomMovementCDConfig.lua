@@ -1,0 +1,4 @@
+---@class FCustomMovementCDConfig
+---@field ID ECustomMovmentModeCD
+---@field CDTime float
+---@field bSyncToClient bool

@@ -1,0 +1,9 @@
+---@class UMaterialExpressionLandscapeBlendTA:UMaterialExpressionTerrainBlendBase
+---@field UV FExpressionInput
+---@field DiffuseTexture FExpressionInput
+---@field NormalTexture FExpressionInput
+---@field HeightTexture FExpressionInput
+---@field RoughnessTexture FExpressionInput
+---@field Layers ULuaArrayHelper
+---@field ConstCoordinate uint32
+---@field ExpressionGUID FGuid

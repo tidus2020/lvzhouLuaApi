@@ -1,0 +1,4 @@
+---@class USkinWeightImportOptions:UObject
+---@field ProfileName FString
+---@field FilePath FString
+---@field LODIndex int32

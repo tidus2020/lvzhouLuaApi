@@ -1,0 +1,4 @@
+---@class AAsianGameTrackManager:AActor
+---@field AsianGameTrackPlayerComponent UAsianGameTrackPlayerComponent
+---@field AsianGameTrackContainerComponent UAsianGameTrackContainerComponent
+---@field RegisterSelfToGameModeComponent URegisterSelfToGameModeComponent

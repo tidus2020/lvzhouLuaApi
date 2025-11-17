@@ -1,0 +1,1 @@
+---@class UUAESkillPicker_FanForClient:UUAESkillPicker_Fan

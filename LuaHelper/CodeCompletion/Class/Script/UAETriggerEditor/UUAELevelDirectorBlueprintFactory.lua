@@ -1,0 +1,2 @@
+---@class UUAELevelDirectorBlueprintFactory:UFactory
+---@field ParentClass UClass

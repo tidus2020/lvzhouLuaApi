@@ -1,0 +1,6 @@
+---@class EGameplayTaskRunResult
+---@field Error int32
+---@field Failed int32
+---@field Success_Paused int32
+---@field Success_Active int32
+---@field Success_Finished int32

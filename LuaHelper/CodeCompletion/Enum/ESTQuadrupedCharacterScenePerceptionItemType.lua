@@ -1,0 +1,9 @@
+---@class ESTQuadrupedCharacterScenePerceptionItemType
+---@field None int32
+---@field TombBox int32
+---@field AirDrop int32
+---@field PickUpWrapper int32
+---@field PickUpListWrapper int32
+---@field EscapeSupplyBox int32
+---@field QuickSign int32
+---@field Enemy int32

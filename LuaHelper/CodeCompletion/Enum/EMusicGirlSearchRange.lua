@@ -1,0 +1,6 @@
+---@class EMusicGirlSearchRange
+---@field Size40 int32
+---@field Size120 int32
+---@field Size200 int32
+---@field Size280 int32
+---@field Size360 int32

@@ -1,0 +1,27 @@
+---@class ARoadActor:AActor
+---@field ApproxLength fun(SplineInfo:FInterpCurveVector,Start:float,End:float,ApproxSections:int32):float
+---@field ClearSplineMeshes:fun()
+---@field UpdateSplineMesh:fun(MeshIndex:int32)
+---@field AddSplineMesh:fun(MeshIndex:int32)
+---@field DestroySideCurbs:fun()
+---@field DestroySideObjects:fun()
+---@field PushCurbsMeshes:fun(InPrototype:UStaticMesh,InStartPrototype:UStaticMesh,InEndPrototype:UStaticMesh,MeshRelativeLocation:FVector,MeshRelativeScale:FVector,SocketIndex:int32,IsEnable:bool,InStartEnable:bool,InEndEnable:bool)
+---@field UpdateSideMeshes:fun(InPrototype:UStaticMesh,MeshRelativeLocation:FVector,MeshRelativeRotation:FRotator,MeshRelativeScale:FVector,SocketIndex:int32,InShift:int32,InSpacing:int32,IsEnable:bool,IsNormalized:bool)
+---@field PushSideMesh:fun(InPrototype:UStaticMesh,MeshRelativeLocation:FVector,MeshRelativeRotation:FRotator,MeshRelativeScale:FVector,SocketIndex:int32,InShift:int32,InSpacing:int32,IsEnable:bool,IsNormalized:bool)
+---@field UpdateSideActor:fun(InPrototype:UClass,ActorRelativeLocation:FVector,ActorRelativeRotation:FRotator,ActorRelativeScale:FVector,SocketIndex:int32,InShift:int32,InSpacing:int32,IsEnable:bool,IsNormalized:bool)
+---@field PushSideActor:fun(InPrototype:UClass,ActorRelativeLocation:FVector,ActorRelativeRotation:FRotator,ActorRelativeScale:FVector,SocketIndex:int32,InShift:int32,InSpacing:int32,IsEnable:bool,IsNormalized:bool)
+---@field UpdateSegment:fun(SegmentIndex:int32,SplineComponent:USplineComponent,StaticMesh:UStaticMesh,InAxis:ESplineMeshAxis)
+---@field SplineMeshAxis ESplineMeshAxis
+---@field LocalOffset FVector
+---@field Father ARoadActor
+---@field UniqueKey FString
+---@field Spline USplineComponent
+---@field Index int32
+---@field Segmentation int32
+---@field StepGeneration int32
+---@field Size float
+---@field RoadMesh UStaticMesh
+---@field RoadMeshesComp ULuaArrayHelper
+---@field SideActors ULuaArrayHelper
+---@field SideMeshes ULuaArrayHelper
+---@field SideCurbs ULuaArrayHelper

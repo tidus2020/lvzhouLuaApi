@@ -1,0 +1,1 @@
+---@class UNGCondition_IsCurrentWeaponEuipAim:USTNewbieGuideConditionBase

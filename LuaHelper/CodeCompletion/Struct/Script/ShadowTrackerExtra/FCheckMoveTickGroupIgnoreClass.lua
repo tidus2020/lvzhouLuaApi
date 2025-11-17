@@ -1,0 +1,2 @@
+---@class FCheckMoveTickGroupIgnoreClass
+---@field UID int32

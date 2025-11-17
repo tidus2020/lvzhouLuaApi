@@ -1,0 +1,3 @@
+---@class FUGCMItemArchetypeManager
+---@field ArchetypeVersions ULuaMapHelper
+---@field Archetypes FUGCMItemArchetypes

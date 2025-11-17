@@ -1,0 +1,3 @@
+---@class EMaterialsCheckObjectSets
+---@field MaterialsCheckObjectSets_AllLevels int32
+---@field MaterialsCheckObjectSets_CurrentLevel int32

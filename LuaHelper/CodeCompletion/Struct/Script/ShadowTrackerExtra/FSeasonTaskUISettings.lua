@@ -1,0 +1,12 @@
+---@class FSeasonTaskUISettings
+---@field OneWeekItemCount int32
+---@field RequestCDTime float
+---@field AutoRefreshCDTime float
+---@field FreeTableTime float
+---@field MaxTracingNum int32
+---@field MenuOpenNum int32
+---@field OverTracingTextID int32
+---@field SeasonTaskTableSoftPtr UUAEDataTable
+---@field bEnableEditorTest bool
+---@field TestTracingIDs ULuaArrayHelper
+---@field TestCurWeekIndex int32

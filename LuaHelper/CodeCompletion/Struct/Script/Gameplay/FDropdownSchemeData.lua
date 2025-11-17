@@ -1,0 +1,8 @@
+---@class FDropdownSchemeData
+---@field SchemeId int32
+---@field ItemId int32
+---@field ItemName FString
+---@field MaxNum int32
+---@field MinNum int32
+---@field Probability int32
+---@field DropType uint8

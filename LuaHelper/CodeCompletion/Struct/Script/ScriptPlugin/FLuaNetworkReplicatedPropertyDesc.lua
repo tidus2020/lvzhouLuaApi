@@ -1,0 +1,4 @@
+---@class FLuaNetworkReplicatedPropertyDesc
+---@field OwningObject UObject
+---@field SubObjectList ULuaMapHelper
+---@field CacheSubObjectCall ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UUAESkillPicker_Box:UUAESkillPicker
+---@field BoxData FUTSkillPicker_BoxCreateData

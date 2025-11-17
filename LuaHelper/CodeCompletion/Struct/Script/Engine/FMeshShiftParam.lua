@@ -1,0 +1,3 @@
+---@class FMeshShiftParam
+---@field bOverride_MeshShiftAnchorRefBone bool
+---@field MeshShiftAnchorRefBone FName

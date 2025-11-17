@@ -1,0 +1,7 @@
+---@class FTrippleWaveParameter
+---@field WaveCluster0 FWaveParameter
+---@field WaveAdjust0 FWaveAdjust
+---@field WaveCluster1 FWaveParameter
+---@field WaveAdjust1 FWaveAdjust
+---@field WaveCluster2 FWaveParameter
+---@field WaveAdjust2 FWaveAdjust

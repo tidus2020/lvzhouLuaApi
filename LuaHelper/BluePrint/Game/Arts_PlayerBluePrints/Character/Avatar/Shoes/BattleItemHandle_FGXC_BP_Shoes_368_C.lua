@@ -1,0 +1,1 @@
+---@class BattleItemHandle_FGXC_BP_Shoes_368_C:BattleItemHandle_AvatarBP_C

@@ -1,0 +1,14 @@
+---@class FAIDebugPanelSingleInfo
+---@field Uid int64
+---@field PlayerKey FString
+---@field PlayerName FString
+---@field Character FString
+---@field Controller FString
+---@field Location FVector
+---@field bIsBTAI bool
+---@field bIsAlive bool
+---@field BTInfo FString
+---@field BBInfo FString
+---@field MLInfo FString
+---@field ModeInfo FString
+---@field ExtraInfo FString

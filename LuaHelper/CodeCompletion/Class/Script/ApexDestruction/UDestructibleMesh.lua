@@ -1,0 +1,7 @@
+---@class UDestructibleMesh:USkeletalMesh
+---@field DefaultDestructibleParameters FDestructibleParameters
+---@field FractureEffects ULuaArrayHelper
+---@field FractureSettings UDestructibleFractureSettings
+---@field SourceStaticMesh UStaticMesh
+---@field SourceSMImportTimestamp FDateTime
+---@field FractureChunkMeshes ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDelegateOnWeatherTickLerp
+---@field Add:fun(Callback:fun(Lerp:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Lerp:float),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FFlowLightVehicleAvatarMaterialEffectDataSettingStruct
+---@field VehicleAvatarMaterialEffectDataSetting ULuaArrayHelper
+---@field UseOtherIndexParameter int32

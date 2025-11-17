@@ -1,0 +1,2 @@
+---@class FDropItemStrategy_Defaults
+---@field bReverseOrderDrop bool

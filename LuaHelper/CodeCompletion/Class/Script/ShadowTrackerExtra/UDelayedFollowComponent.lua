@@ -1,0 +1,8 @@
+---@class UDelayedFollowComponent:UActorComponent
+---@field MoveComponentSelector FPrimitiveComponentSelector
+---@field PawnStateOffsetMap ULuaMapHelper
+---@field LerpSpeedCurve_X UCurveFloat
+---@field LerpSpeedCurve_Y UCurveFloat
+---@field LerpSpeedCurve_Z UCurveFloat
+---@field bDrawDebugBox bool
+---@field CacheMoveComponent UPrimitiveComponent

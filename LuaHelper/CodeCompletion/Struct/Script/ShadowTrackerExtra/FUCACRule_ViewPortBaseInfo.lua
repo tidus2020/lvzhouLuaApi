@@ -1,0 +1,7 @@
+---@class FUCACRule_ViewPortBaseInfo
+---@field ViewportCacheGeometryScale float
+---@field ViewportSizeX int32
+---@field ViewportSizeY int32
+---@field ViewPortDPIScale float
+---@field bHasInit bool
+---@field bHasChanged bool

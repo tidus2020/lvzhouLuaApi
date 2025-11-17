@@ -1,0 +1,5 @@
+---@class UDefaultValueExpression:UExpressionBase
+---@field SetType fun(ptr:FBlockyLuaHandle,type:FBlockyLuaHandle)
+---@field GetType fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateDefaultValueExpression2 fun(typeRef:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateDefaultValueExpression fun(typeClass:FBlockyLuaHandle):FBlockyLuaHandle

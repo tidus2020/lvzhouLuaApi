@@ -1,0 +1,1 @@
+---@class UPawnStateOverrider_SwimmingUsingWeapon:UPawnStateRelationOverrider

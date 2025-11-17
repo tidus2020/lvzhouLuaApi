@@ -1,0 +1,2 @@
+---@class UCustomCondition_AND:UCustomCondition
+---@field CndList ULuaArrayHelper

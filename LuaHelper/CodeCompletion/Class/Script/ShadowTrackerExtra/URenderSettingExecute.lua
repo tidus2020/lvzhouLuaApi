@@ -1,0 +1,3 @@
+---@class URenderSettingExecute:UBlueprintFunctionLibrary
+---@field AutoTestUseDefaultLaunchQuality fun(RenderQualitySetting:ERenderQuality)
+---@field ExecuteRenderQuality fun(World:UWorld,DstQuality:ERenderQuality):bool

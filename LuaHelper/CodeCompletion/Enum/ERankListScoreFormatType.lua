@@ -1,0 +1,4 @@
+---@class ERankListScoreFormatType
+---@field Number int32 @ 排行榜分数显示格式
+---@field Time int32 @ 排行榜分数显示格式
+---@field Percent int32 @ 排行榜分数显示格式

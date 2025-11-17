@@ -1,0 +1,6 @@
+---@class FDataNodeTagStructure
+---@field ItemFullTag FName
+---@field ItemValueType ENodeDataValueType
+---@field ItemInfo FString
+---@field bIsParentTag bool
+---@field EditorDesc FString

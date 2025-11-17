@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLevelTransportPlayer
+---@field Add:fun(Callback:fun(InstanceID:uint64,PlayerUID:uint64),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InstanceID:uint64,PlayerUID:uint64),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class EHorseReinIKType
+---@field HorseReinIKType_LeftHand int32
+---@field HorseReinIKType_RightHand int32
+---@field HorseReinIKType_LeftRightHand int32
+---@field HorseReinIKType_None int32

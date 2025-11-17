@@ -1,0 +1,7 @@
+---@class USightNodeContainer:UObject
+---@field ScopeImmediate bool
+---@field CanFirstViewScope bool
+---@field CanFadeOut bool
+---@field Priority int32
+---@field ConditionClassList ULuaArrayHelper
+---@field ActionClassList ULuaArrayHelper

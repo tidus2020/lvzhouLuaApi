@@ -1,0 +1,6 @@
+---@class UNameDB:UObject
+---@field VariablePrefix FString
+---@field ReservedWords ULuaSetHelper
+---@field DB ULuaMapHelper
+---@field DBReverse ULuaSetHelper
+---@field VariableMap FVariableMap

@@ -1,0 +1,1 @@
+---@class BP_Other_Shield_BattleItemHandle_GJJJ_Lobby_C:UBackpackWeaponHandle

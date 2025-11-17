@@ -1,0 +1,4 @@
+---@class FStructSerializerMapTestStruct
+---@field IntToStr ULuaMapHelper
+---@field StrToStr ULuaMapHelper
+---@field StrToVec ULuaMapHelper

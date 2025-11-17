@@ -1,0 +1,12 @@
+---@class UHomeFishSpecialconfig:UObject
+---@field RandomRouteMaxDistance float
+---@field RandomRouteMinDistance float
+---@field RandomRouteMaxAngle float
+---@field RandomRouteMinAngle float
+---@field FlockingRadius float
+---@field ObstacleAvoidanceWeights int32
+---@field StayLayerDefaultProb float
+---@field ChangeLayerStepProb float
+---@field FlockingCountList ULuaArrayHelper
+---@field LayerTypeForTwo EAquariumLayerType
+---@field LayerTypeForThree EAquariumLayerType

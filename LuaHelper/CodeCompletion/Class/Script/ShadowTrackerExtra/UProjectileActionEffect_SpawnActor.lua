@@ -1,0 +1,3 @@
+---@class UProjectileActionEffect_SpawnActor:UProjectileActionEffectBase
+---@field HitSpawnActor UClass
+---@field SpawnWay EActorSpawnWay

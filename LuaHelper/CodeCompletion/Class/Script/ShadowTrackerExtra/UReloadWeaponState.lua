@@ -1,0 +1,2 @@
+---@class UReloadWeaponState:UWeaponStateBase
+---@field OwnerShootWeapon ASTExtraShootWeapon

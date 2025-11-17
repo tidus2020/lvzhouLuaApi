@@ -1,0 +1,6 @@
+---@class EDeferredFlag
+---@field None int32
+---@field CreateOnServer int32
+---@field CreateOnClient int32
+---@field SetReplicated int32
+---@field SetNameStable int32

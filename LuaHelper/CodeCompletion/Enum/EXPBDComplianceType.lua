@@ -1,0 +1,8 @@
+---@class EXPBDComplianceType
+---@field Concrete int32
+---@field Wood int32
+---@field Leather int32
+---@field Tendon int32
+---@field Rubber int32
+---@field Muscle int32
+---@field Fat int32

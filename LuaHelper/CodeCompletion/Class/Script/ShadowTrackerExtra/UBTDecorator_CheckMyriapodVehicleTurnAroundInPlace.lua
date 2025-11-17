@@ -1,0 +1,14 @@
+---@class UBTDecorator_CheckMyriapodVehicleTurnAroundInPlace:UBTDecorator
+---@field bRide bool
+---@field bTurnAroundInPlace bool
+---@field bFaceToPoint bool
+---@field TargetPointBlackBoardKey FBlackboardKeySelector
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field bCheckContinuously bool
+---@field bUseTriggerAngle bool
+---@field TriggerTurnAngle float
+---@field TurnAngleRange FVector2D
+---@field OutIsTurningAroundInPlaceBlackBoardKey FBlackboardKeySelector
+---@field CheckSpaceBoxHalfExtent FVector
+---@field CheckSpaceBoxLocationOffset FVector
+---@field TimeLimit float

@@ -1,0 +1,9 @@
+---@class FCharacterThrowData
+---@field RelativeLocation_Stand FVector
+---@field RelativeLocation_Crouch FVector
+---@field RelativeLocation_Prone FVector
+---@field RelativeLocation_Vehicle FVector
+---@field StandAnim FThrowableAnim
+---@field CrouchAnim FThrowableAnim
+---@field ProneAnim FThrowableAnim
+---@field VehicleAnim FThrowableAnim

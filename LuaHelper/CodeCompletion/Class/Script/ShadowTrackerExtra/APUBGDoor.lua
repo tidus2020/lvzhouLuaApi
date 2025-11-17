@@ -1,0 +1,117 @@
+---@class APUBGDoor:AUAEDoorActor
+---@field GetMoationState:fun(InIsExDoor:bool,OutState:int32):bool,int32
+---@field IsMoationActive:fun():bool
+---@field SetHitBlockNetRelevantDis:fun(InSet:bool)
+---@field RemoveHitBlockBigRepDis:fun(InController:ASTExtraPlayerController)
+---@field AddHitBlockBigRepDis:fun(InController:ASTExtraPlayerController)
+---@field GetDoorNameHashCode:fun():uint32
+---@field GetAppendLevelName:fun():FName
+---@field GetDoorMappingName:fun():FName
+---@field BroadcastDoorStateToAllPlayer:fun()
+---@field IsAnyDoorOpened:fun():bool
+---@field IsDoorOpened:fun(IsExDoor:bool):bool
+---@field SetDoorNeedShowUI:fun(InNeedShowUI:bool)
+---@field SetDoorLock:fun(InLock:bool)
+---@field TickDoorMotion:fun(DeltaSeconds:float)
+---@field SetDoorMation:fun(InIsExDoor:bool,InState:int32)
+---@field OnRep_RepNeedShowUI:fun()
+---@field SimulateOverlapCharacter:fun(InDoorMesh:UStaticMeshComponent,InMultVal:int32)
+---@field IsTriggerDoor:fun(IsEx:bool):bool
+---@field GetDamageableGameObjectType:fun():ULuaArrayHelper
+---@field ResetUIOnClient:fun()
+---@field RefreshUIOnClient:fun()
+---@field SetDoorTriggerFalse:fun(IsEx:bool)
+---@field OnEndOverlap:fun(activatedComp:UPrimitiveComponent,otherActor:AActor,otherComp:UPrimitiveComponent,otherBodyIndex:int32)
+---@field OnBeginOverlap:fun(activatedComp:UPrimitiveComponent,otherActor:AActor,otherComp:UPrimitiveComponent,otherBodyIndex:int32,bFromSweep:bool,sweepResult:FHitResult)
+---@field BP_DoorBroken_Callback:fun(isBeginPlay:bool,bExtraDoor:bool)
+---@field BP_DoorBroken:fun(isBeginPlay:bool,bExtraDoor:bool)
+---@field ActionDoorImmediatly:fun(doorStateDst:int32,bExtraDoor:bool)
+---@field ActionDoorOnClient:fun(doorStateDst:int32,bExtraDoor:bool)
+---@field OnRep_RepDoorBroken:fun()
+---@field OnRep_RepDoorState:fun()
+---@field SetDoorBroken:fun(bExtraDoor:bool,brokenCauser:AActor)
+---@field OnDoorRPC:fun(character:APawn,bAimingExtraDoor:bool)
+---@field OpenDoorByParam:fun(inRoom:bool,extraDoor:bool)
+---@field CloseDoorBy:fun(character:ACharacter,extraDoor:bool,bSyncAction:bool)
+---@field OpenDoorBy:fun(character:ACharacter,extraDoor:bool,bSyncAction:bool)
+---@field Refresh_DoorIgnore:fun(InIsExDoor:bool,InDoorAng:float)
+---@field On_DoorAniFinsihNew:fun(InDoorMesh:UStaticMeshComponent,extraDoor:bool)
+---@field Refresh_DoorCollisionChanel:fun(InPawnEnabled:bool,extraDoor:bool)
+---@field OnEndOverlapEx:fun(activatedComp:UPrimitiveComponent,otherActor:AActor,otherComp:UPrimitiveComponent,otherBodyIndex:int32)
+---@field OnBeginOverlapEx:fun(activatedComp:UPrimitiveComponent,otherActor:AActor,otherComp:UPrimitiveComponent,otherBodyIndex:int32,bFromSweep:bool,sweepResult:FHitResult)
+---@field OnRep_RepDoorBrokenEx:fun()
+---@field OnRep_RepDoorStateEx:fun()
+---@field GetCanBePicked:fun():bool
+---@field ForceNetUpdate:fun()
+---@field Init:fun(interactionBox:UBoxComponent,doorMesh:UStaticMeshComponent,inDoubleDoor:bool,interactionBoxEx:UBoxComponent,doorMeshEx:UStaticMeshComponent)
+---@field OnDoorStateChange__DelegateSignature:fun(Door:APUBGDoor,character:ACharacter,TargetState:int32,IsExDoor:bool)
+---@field OnDoorAniFinsihDelegate__DelegateSignature:fun(Door:APUBGDoor)
+---@field bDebugDraw bool
+---@field autoOpenDistanceSquared float
+---@field autoOpenAngel float
+---@field forwardSpeedRatio float
+---@field bHideButtons bool
+---@field DoorState int32
+---@field DoorBroken bool
+---@field DoorOperateTime float
+---@field RootScene USceneComponent
+---@field DoorMesh UStaticMeshComponent
+---@field InteractionBox UBoxComponent
+---@field InnerBox UBoxComponent
+---@field bDoubleDoor bool
+---@field DoorStateEx int32
+---@field DoorBrokenEx bool
+---@field DoorMeshEx UStaticMeshComponent
+---@field InteractionBoxEx UBoxComponent
+---@field InnerBoxEx UBoxComponent
+---@field bUseDoorWaitPush bool
+---@field bForceNoWaitPush bool
+---@field OnDoorAniFinsihDelegate ULuaMulticastDelegateOnDoorAniFinsihDelegate
+---@field OnDoorStateChange ULuaMulticastDelegateOnDoorStateChange
+---@field DamageableGameObjectTypeList ULuaArrayHelper
+---@field bUseDelayDoorAng bool
+---@field fDoorDelayAng float
+---@field NetCullingDistanceOnVeryLowDevice float
+---@field bCompilerCheckMeshLocation bool
+---@field bAutoSetPosAndExtent bool
+---@field SimulateBoxOrigin FVector
+---@field SimulateBoxOriginEx FVector
+---@field SimulateBoxExtent FVector
+---@field SimulateTriggerBoxExtent FVector
+---@field SimulateTriggerBoxCenter FVector
+---@field DebugDrawShape bool
+---@field IgnoreMotionState bool
+---@field DebugDrawShapeTime float
+---@field RCRBoxIndex uint8
+---@field ParentActor AActor
+---@field bAutoOpenTriggered bool
+---@field bAutoOpenStated bool
+---@field bTriggeredDoor bool
+---@field bAutoOpenTriggeredEx bool
+---@field bAutoOpenStatedEx bool
+---@field bTriggeredDoorEx bool
+---@field PlayerCharacter ACharacter
+---@field autoOpenAngelCosinValue float
+---@field DelayUnRegisterHandle FTimerHandle
+---@field DelayUnRegisterTime float
+---@field Islocked bool
+---@field NeedShowUI bool
+---@field IsAutoOpenLinkage bool
+---@field IsOpenLinkage bool
+---@field IsLockAutoOpen bool
+---@field NeedDestroyChildActorCom bool
+---@field NeedRefreshForCook bool
+---@field NormalDoorMesh UStaticMesh
+---@field MappingID uint32
+---@field DoorNameHashCode uint32
+---@field DoorNameHashCode64 int64
+---@field DoorAppendLevelName FName
+---@field HitBlockBigRepDisSq float
+---@field bIsHitBlockBigRepDisSq bool
+---@field BigRepDisControllerList ULuaArrayHelper
+---@field IsUGCMobileDoor bool
+---@field DoorMationList ULuaArrayHelper
+---@field DoorInteractAction FInteractBehaviorWrapper
+---@field InteractTime float
+---@field InteractInterval float
+---@field InteractDistanceSq float

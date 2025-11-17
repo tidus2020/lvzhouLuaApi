@@ -1,0 +1,5 @@
+---@class FScalarAcConfig
+---@field TestFloat float
+---@field MuzzleHighThres1 float
+---@field MuzzleHighThres2 float
+---@field MaxSkeletonLength float

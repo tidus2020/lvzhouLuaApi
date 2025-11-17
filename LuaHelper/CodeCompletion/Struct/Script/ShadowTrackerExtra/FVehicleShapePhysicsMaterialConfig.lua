@@ -1,0 +1,5 @@
+---@class FVehicleShapePhysicsMaterialConfig
+---@field ShapeIndex int32
+---@field UseConplexPhysicsMaterial bool
+---@field SimplePhysicsMaterial UPhysicalMaterial
+---@field ComplexPhysicsMaterial ULuaArrayHelper

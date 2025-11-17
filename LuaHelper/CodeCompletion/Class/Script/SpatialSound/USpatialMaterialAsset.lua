@@ -1,0 +1,2 @@
+---@class USpatialMaterialAsset:UObject
+---@field CustomMaterial FSpatialSoundMaterial

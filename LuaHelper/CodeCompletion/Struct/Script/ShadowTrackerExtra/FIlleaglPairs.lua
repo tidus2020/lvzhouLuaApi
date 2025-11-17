@@ -1,0 +1,2 @@
+---@class FIlleaglPairs
+---@field PlayerKeys ULuaArrayHelper

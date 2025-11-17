@@ -1,0 +1,8 @@
+---@class EAIOBPlayerState
+---@field PLAYER_STATE_UNKNOWN int32
+---@field PLAYER_STATE_INDEFAULT int32
+---@field PLAYER_STATE_INPLANE int32
+---@field PLAYER_STATE_INPARACHUTE int32
+---@field PLAYER_STATE_INDYING int32
+---@field PLAYER_STATE_INDIED int32
+---@field PLAYER_STATE_OFFLINE int32

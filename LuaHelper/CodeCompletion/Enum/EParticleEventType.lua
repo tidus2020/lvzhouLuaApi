@@ -1,0 +1,8 @@
+---@class EParticleEventType
+---@field EPET_Any int32
+---@field EPET_Spawn int32
+---@field EPET_Death int32
+---@field EPET_Collision int32
+---@field EPET_Burst int32
+---@field EPET_Blueprint int32
+---@field EPET_MAX int32

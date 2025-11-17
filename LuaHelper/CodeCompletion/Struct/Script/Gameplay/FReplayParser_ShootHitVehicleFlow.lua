@@ -1,0 +1,18 @@
+---@class FReplayParser_ShootHitVehicleFlow
+---@field EventTime float
+---@field UID int64
+---@field VehicleID int32
+---@field DamageRate float
+---@field ShotFrequency int32
+---@field bTireOut int32
+---@field BulletDamageBuff int32
+---@field BulletDamageDebuff int32
+---@field bCarKill bool
+---@field MagazineMax int32
+---@field MagazineLeft int32
+---@field SeqID uint32
+---@field HitPos FVector
+---@field VehicleHPStart int32
+---@field VehicleHPEnd int32
+---@field FOV int32
+---@field WeaponID int32

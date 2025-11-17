@@ -1,0 +1,3 @@
+---@class FBattleItemAssociationTarget
+---@field TargetDefineID FItemDefineID
+---@field TargetAssociationDefineID FItemDefineID

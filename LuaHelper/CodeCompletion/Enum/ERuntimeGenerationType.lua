@@ -1,0 +1,5 @@
+---@class ERuntimeGenerationType
+---@field Static int32
+---@field DynamicModifiersOnly int32
+---@field Dynamic int32
+---@field LegacyGeneration int32

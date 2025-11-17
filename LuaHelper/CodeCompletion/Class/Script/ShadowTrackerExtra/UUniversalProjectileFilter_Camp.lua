@@ -1,0 +1,2 @@
+---@class UUniversalProjectileFilter_Camp:UUniversalProjectileFilter
+---@field FilterCamp ECampRelation

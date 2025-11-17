@@ -1,0 +1,3 @@
+---@class FNewGameAttributeSavedData
+---@field AssetGuid FGuid
+---@field GameAttributeConfigs ULuaArrayHelper

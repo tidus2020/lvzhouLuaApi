@@ -1,0 +1,2 @@
+---@class FSequence
+---@field SequenceNames ULuaArrayHelper

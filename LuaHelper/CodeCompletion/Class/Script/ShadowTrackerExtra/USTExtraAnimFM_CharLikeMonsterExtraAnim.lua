@@ -1,0 +1,11 @@
+---@class USTExtraAnimFM_CharLikeMonsterExtraAnim:UAnimFunctionModule_ObjInstanceBP
+---@field GetStateFM:fun():USTExtraAnimFM_CharLikeMonsterState
+---@field GetCharacterAnim:fun(AnimType:ECharLikeMonsterAnimType,StateType:ECharLikeMonsterStateType):UAnimationAsset
+---@field IdleMoveBS UBlendSpace1D
+---@field BattleMoveBS UBlendSpace
+---@field bUseDefaultMoveAnim bool
+---@field DefaultMoveBS UBlendSpace
+---@field HeadHurtBS UBlendSpace
+---@field HoldGunPoseOverride UAnimSequence
+---@field bOverrideHoldGunPose bool
+---@field bForceReleaseLeftHandIK bool

@@ -1,0 +1,80 @@
+---@class ASTExtraUAVVehicle:ASTExtraUAVVehicleBase
+---@field OnUpdateMarkEnemy:fun(AddList:ULuaArrayHelper,RemoveList:ULuaArrayHelper)
+---@field CheckCameraViewEnemy:fun(DeltaTime:float)
+---@field CheckBrokenWindow:fun()
+---@field DisableBackPack:fun()
+---@field EnableBackPack:fun()
+---@field OnUAVDisappearingStateFinishOnDS:fun()
+---@field OnEnterUAVDisappearingStateOnDS:fun()
+---@field CheckDistanceToLandResetPos:fun(DeltaTime:float)
+---@field OnUAVVehicleInitState:fun()
+---@field SendToAllChangeSpeedPercent:fun(SpeedPercent:float)
+---@field SendToServerChangeSpeedPercent:fun(SpeedPercent:float)
+---@field UpdateLightEffect:fun()
+---@field GetDisToLand:fun():float
+---@field GetRotationInputDir:fun():FVector
+---@field SetHavePlayerInput:fun(bNewValue:bool)
+---@field OnRep_CanHavePlayerInput:fun()
+---@field PowerOff_Destroy:fun()
+---@field UAVVehicleMovement USTExtraUAVVehicleMovementComponent
+---@field ForWardTorqueCurveList ULuaArrayHelper
+---@field RightTorqueCurveList ULuaArrayHelper
+---@field IdleForwardTorqueCurveFloat UCurveFloat
+---@field IdleForwardCountTime float
+---@field IdleRightTorqueCurveFloat UCurveFloat
+---@field IdleRightCountTime float
+---@field ArrowEffectName FName
+---@field NormalGreenLightEffectName FName
+---@field RecallingGreenLightEffectName FName
+---@field NormalRedLightEffectName FName
+---@field RecallingRedLightEffectName FName
+---@field TopWingsEffectName FName
+---@field lstTopWingsBoneName ULuaArrayHelper
+---@field CrashHeight float
+---@field OnLandHeight float
+---@field IdleSpeed float
+---@field WingAccelerateMaxTime float
+---@field showWaterPlaneffectHeight float
+---@field WaterPlaneffectHeigh float
+---@field bEnableDisableCollision bool
+---@field UAVRTPCInputParamName FString
+---@field UAVRTPCBattleInputParamName FString
+---@field UAVRTPCParamName FString
+---@field UseBattleFieldAKID bool
+---@field UsePureVelocity bool
+---@field uavSfxLoop FSTExtraVehicleSfxLoop
+---@field Play_Vehicles_UAV_Start UAkAudioEvent
+---@field Play_Vehicles_UAV_LowPower UAkAudioEvent
+---@field Play_Vehicles_UAV_Recall_1 UAkAudioEvent
+---@field Play_Vehicles_UAV_Recall_2 UAkAudioEvent
+---@field bUpdateEngineSfxUseVelocity bool
+---@field bCanHavePlayerInput bool
+---@field CrashMinSin float
+---@field NoFuelJumpHeight float
+---@field bNeedUpdateLightEffect bool
+---@field OpenGravityDelayTime float
+---@field UAVSpeedPercent float
+---@field LinearDampingMax float
+---@field LinearDampingMin float
+---@field AngularDampingMax float
+---@field AngularDampingMin float
+---@field DisappearingFlyUpSpeed float
+---@field bCheckDistanceToLand bool
+---@field fCheckDistanceToLandInterval float
+---@field bUseApplyRigidBodyState bool
+---@field bCheckDistanceToLandInAutonomousProxy bool
+---@field MaxDistanceDiffLandToResetPos float
+---@field bUAVVehicle bool
+---@field bUseBaseTickEnterSphereVehicleBackpack bool
+---@field CheckBrokenWindowMoveThreshold float
+---@field CheckBrokenWindowSphereRadius float
+---@field CheckBrokenBoxExtent FVector
+---@field CheckBrokenBoxOffset FVector
+---@field bAlwaysCheckBrokenWindow bool
+---@field bEnableBrokenWindow bool
+---@field WindowClass UClass
+---@field LastMarkEnemyList ULuaArrayHelper
+---@field CheckEnemyRadius float
+---@field CheckEnemyInterval float
+---@field CheckEnemyTimer float
+---@field bEnableCheckEnemy bool

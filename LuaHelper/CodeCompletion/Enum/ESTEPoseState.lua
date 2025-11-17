@@ -1,0 +1,12 @@
+---@class ESTEPoseState
+---@field Stand int32 @ 角色姿势状态
+---@field Crouch int32 @ 角色姿势状态
+---@field Prone int32 @ 角色姿势状态
+---@field Sprint int32 @ 角色姿势状态
+---@field CrouchSprint int32 @ 角色姿势状态
+---@field Crawl int32 @ 角色姿势状态
+---@field Swim int32 @ 角色姿势状态
+---@field SwimSprint int32 @ 角色姿势状态
+---@field Dying int32 @ 角色姿势状态
+---@field _Max int32 @ 角色姿势状态
+---@field None int32 @ 角色姿势状态

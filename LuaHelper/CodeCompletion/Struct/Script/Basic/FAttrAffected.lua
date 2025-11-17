@@ -1,0 +1,4 @@
+---@class FAttrAffected
+---@field AttrName FString
+---@field PropertyName FName
+---@field AffectedActor AActor

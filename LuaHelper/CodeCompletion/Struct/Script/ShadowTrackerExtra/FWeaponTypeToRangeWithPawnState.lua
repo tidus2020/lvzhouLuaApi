@@ -1,0 +1,3 @@
+---@class FWeaponTypeToRangeWithPawnState
+---@field WeaponType EWeaponTypeNew
+---@field StateRange ULuaMapHelper

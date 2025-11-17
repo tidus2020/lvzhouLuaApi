@@ -1,0 +1,2 @@
+---@class FPointDamageApplyFunction
+---@field Damage float

@@ -1,0 +1,7 @@
+---@class UShapeComponent:UPrimitiveComponent
+---@field ShapeColor FColor
+---@field ShapeBodySetup UBodySetup
+---@field bDrawOnlyIfSelected uint8
+---@field bShouldCollideWhenPlacing uint8
+---@field bDynamicObstacle uint8
+---@field AreaClass UClass

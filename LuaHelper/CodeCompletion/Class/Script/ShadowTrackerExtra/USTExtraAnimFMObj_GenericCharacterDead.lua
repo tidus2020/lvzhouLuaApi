@@ -1,0 +1,2 @@
+---@class USTExtraAnimFMObj_GenericCharacterDead:USTExtraAnimFMObj_GenericCharacterBase
+---@field OnDead:fun(DeadCharacter:ACharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,KillingHitDamageTypeID:int32,DamageTypeClass:UDamageType,bIsHeadShotDamage:bool)

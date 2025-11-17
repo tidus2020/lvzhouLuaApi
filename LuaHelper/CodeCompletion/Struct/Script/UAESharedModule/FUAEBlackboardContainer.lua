@@ -1,0 +1,13 @@
+---@class FUAEBlackboardContainer
+---@field ObjectParamMap ULuaMapHelper
+---@field WeakObjectParamMap ULuaMapHelper
+---@field ClassParamMap ULuaMapHelper
+---@field EnumParamMap ULuaMapHelper
+---@field IntParamMap ULuaMapHelper
+---@field UIntParamMap ULuaMapHelper
+---@field FloatParamMap ULuaMapHelper
+---@field BoolParamMap ULuaMapHelper
+---@field StringParamMap ULuaMapHelper
+---@field NameParamMap ULuaMapHelper
+---@field VectorParamMap ULuaMapHelper
+---@field RotatorParamMap ULuaMapHelper

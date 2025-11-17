@@ -1,0 +1,3 @@
+---@class FUGCMobileRuntimeFeature
+---@field bNeedActivate bool
+---@field ComponentName FName

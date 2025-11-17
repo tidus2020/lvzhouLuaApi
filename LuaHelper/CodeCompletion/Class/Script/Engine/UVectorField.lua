@@ -1,0 +1,3 @@
+---@class UVectorField:UObject
+---@field Bounds FBox
+---@field Intensity float

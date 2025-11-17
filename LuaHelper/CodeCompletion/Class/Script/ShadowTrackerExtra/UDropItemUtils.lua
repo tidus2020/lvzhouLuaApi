@@ -1,0 +1,25 @@
+---@class UDropItemUtils:UBlueprintFunctionLibrary
+---@field GetDropItemNetAlienationData fun(WorldContext:UObject):UDropItemNetAlienationData
+---@field GenerateDropItemListByProduceID fun(Produce:AActor,ProduceID:int32,DropItemData:FGenerateDropItemData):bool,FGenerateDropItemData
+---@field EscapeGenerateDropItemListByProduceID fun(Produce:AActor,ProduceID:int32,DropItemData:FGenerateDropItemData):bool,FGenerateDropItemData
+---@field InitGeneratorSelector fun(Produce:AActor,ProduceID:int32,GeneratorSelector:FDropItemListGeneratorSelector)
+---@field GenerateDropItemList fun(Producer:AActor,GeneratorSelector:FDropItemListGeneratorSelector,DropItemData:FGenerateDropItemData):bool,FGenerateDropItemData
+---@field GenerateDropItemConfig fun(Producer:AActor,GeneratorSelector:FDropItemListGeneratorSelector,OutConfig:FCommonDropItemConfig):bool,FCommonDropItemConfig
+---@field FindExistConfig fun(WorldContext:UObject,InProduceID:int32,OutConfig:FCommonDropItemConfig):bool,FCommonDropItemConfig
+---@field ConsumeDropItemLimit fun(WorldContext:UObject,CheckContextWrapper:FDIL_CheckContextWrapper):bool
+---@field HasDropItemLimit fun(WorldContext:UObject,CheckContextWrapper:FDIL_CheckContextWrapper):bool
+---@field CheckDropItemLimit fun(WorldContext:UObject,CheckContextWrapper:FDIL_CheckContextWrapper):bool
+---@field GetDropItemProbabilityOverride fun(WorldContext:UObject,CheckContextWrapper:FDIL_CheckContextWrapper):int32
+---@field ClearDisposableProbabilityOverride fun(WorldContext:UObject)
+---@field SetDisposableProbabilityOverride fun(WorldContext:UObject,ProbabilityOverride:ULuaMapHelper)
+---@field GetDropItemProduceIDOverride fun(WorldContext:UObject,ProduceID:int32):int32
+---@field ConsumePlanLimit fun(WorldContext:UObject,ProduceID:int32,DropPlan:int32,ConsumeNum:int32)
+---@field CheckPlanLimit fun(WorldContext:UObject,ProduceID:int32,DropPlan:int32,LimitTypeNum:int32):bool
+---@field GetWrapperActorClass fun(WorldContext:UObject,DefineID:FItemDefineID):UClass
+---@field GetWrapperActorPath fun(DefineID:FItemDefineID):FString
+---@field GetRandomIndexListByPercentage fun(InPercentList:ULuaArrayHelper,PercentMin:float,PercentMax:float):ULuaArrayHelper
+---@field GetRandomIndexByWeight fun(InWeightList:ULuaArrayHelper):int32
+---@field GetPackageModeByID fun(PackageModeID:int32):EDropRuleItemPackageMode
+---@field GetDropModeByID fun(DropModeID:int32):EGenerateItemEntityType
+---@field GetDataTable fun(TableName:FString):UUAEDataTable,FString
+---@field ConvertEntityTypeToHumanString fun(EntityType:EGenerateItemEntityType):FString

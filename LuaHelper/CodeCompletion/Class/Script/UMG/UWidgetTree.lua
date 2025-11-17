@@ -1,0 +1,4 @@
+---@class UWidgetTree:UObject
+---@field RootWidget UWidget
+---@field VariableWidgetMarks ULuaArrayHelper
+---@field AllWidgets ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FNetReplicateModifiers
+---@field RepItems ULuaArrayHelper

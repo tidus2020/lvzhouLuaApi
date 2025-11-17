@@ -1,0 +1,9 @@
+---@class FFileManifestData
+---@field Filename FString
+---@field FileHash FSHAHashData
+---@field FileChunkParts ULuaArrayHelper
+---@field InstallTags ULuaArrayHelper
+---@field bIsUnixExecutable bool
+---@field SymlinkTarget FString
+---@field bIsReadOnly bool
+---@field bIsCompressed bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGizmoStateChange
+---@field Add:fun(Callback:fun(GizmoType:ETransformationType,bTransformInProgress:bool,CurrentDomain:ETransformationDomain),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(GizmoType:ETransformationType,bTransformInProgress:bool,CurrentDomain:ETransformationDomain),DelegateWrapper:UObject)

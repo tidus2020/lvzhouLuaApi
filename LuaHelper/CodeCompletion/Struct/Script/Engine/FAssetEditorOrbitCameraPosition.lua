@@ -1,0 +1,5 @@
+---@class FAssetEditorOrbitCameraPosition
+---@field bIsSet bool
+---@field CamOrbitPoint FVector
+---@field CamOrbitZoom FVector
+---@field CamOrbitRotation FRotator

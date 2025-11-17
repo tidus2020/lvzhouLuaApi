@@ -1,0 +1,8 @@
+---@class FTraceChannelTestBatchOptions
+---@field bLineTrace bool
+---@field bSphereTrace bool
+---@field bCapsuleTrace bool
+---@field bBoxTrace bool
+---@field bChannelTrace bool
+---@field bObjectsTrace bool
+---@field bProfileTrace bool

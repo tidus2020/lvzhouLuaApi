@@ -1,0 +1,4 @@
+---@class FMatWeaponStateBehaviorParam
+---@field TickInterval int32
+---@field bMeltToShareBuffCheckResult bool
+---@field WeaponStateMatSelectorList ULuaArrayHelper

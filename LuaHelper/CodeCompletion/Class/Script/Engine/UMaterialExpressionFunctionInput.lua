@@ -1,0 +1,10 @@
+---@class UMaterialExpressionFunctionInput:UMaterialExpression
+---@field Preview FExpressionInput
+---@field InputName FString
+---@field Description FString
+---@field Id FGuid
+---@field InputType EFunctionInputType
+---@field PreviewValue FVector4
+---@field bUsePreviewValueAsDefault uint8
+---@field SortPriority int32
+---@field bCompilingFunctionPreview uint8

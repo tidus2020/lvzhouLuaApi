@@ -1,0 +1,4 @@
+---@class ESGLuaTestEnumUInt8
+---@field One int32
+---@field Two int32
+---@field Three int32

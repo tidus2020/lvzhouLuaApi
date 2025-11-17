@@ -1,0 +1,4 @@
+---@class FGPProfileMatchItem
+---@field SourceType EGPSourceType
+---@field CompareType EGPCompareType
+---@field MatchString FString

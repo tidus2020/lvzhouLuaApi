@@ -1,0 +1,4 @@
+---@class URemoteDecoratorSettings:UDeveloperSettings
+---@field Comment FString
+---@field Version int32
+---@field ObjectDecorators ULuaMapHelper

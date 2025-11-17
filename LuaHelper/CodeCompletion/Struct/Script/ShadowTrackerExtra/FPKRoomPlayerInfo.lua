@@ -1,0 +1,6 @@
+---@class FPKRoomPlayerInfo
+---@field Name FString
+---@field PlayerKey int64
+---@field PlayerUID uint64
+---@field Score float
+---@field UIShowText FString

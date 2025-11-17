@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateVehicleRepairedDelegate
+---@field Add:fun(Callback:fun(bIsRepairing:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsRepairing:bool),DelegateWrapper:UObject)

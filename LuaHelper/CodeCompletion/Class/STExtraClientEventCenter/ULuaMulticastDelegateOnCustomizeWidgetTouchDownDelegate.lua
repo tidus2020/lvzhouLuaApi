@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCustomizeWidgetTouchDownDelegate
+---@field Add:fun(Callback:fun(WidgetType:int32,CustomizeWidget:UWidget,ScreenPosition:FVector2D),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WidgetType:int32,CustomizeWidget:UWidget,ScreenPosition:FVector2D),DelegateWrapper:UObject)

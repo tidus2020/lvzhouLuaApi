@@ -1,0 +1,3 @@
+---@class UCheatCommand_SetPlayerProperty:UCheatCommand
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):FPlayerCheatProperty
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InCheatProperty:FPlayerCheatProperty):FCheatCommandInfo

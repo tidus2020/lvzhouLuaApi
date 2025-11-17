@@ -1,0 +1,4 @@
+---@class UTriggerAction_StarGameAirDrop:UTriggerAction
+---@field AirDropBoxClassPath FString
+---@field PawnActor AActor
+---@field PawnLocation FVector

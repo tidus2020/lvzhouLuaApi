@@ -1,0 +1,7 @@
+---@class EWeaponModuleModifyAttrType
+---@field EWeaponModuleModifyAttrType_Base int32
+---@field EWeaponModuleModifyPartApplyType_ScopeSpeed int32
+---@field EWeaponModuleModifyPartApplyType_Recoil int32
+---@field EWeaponModuleModifyPartApplyType_Spread int32
+---@field EWeaponModuleModifyPartApplyType_Stability int32
+---@field EWeaponModuleModifyPartApplyType_MoveSpeed int32

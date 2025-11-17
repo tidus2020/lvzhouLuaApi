@@ -1,0 +1,14 @@
+---@class UGCM_AIGC_Preview_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Construct:fun()
+---@field button_close UNewButton
+---@field CanvasPanel_Angle UCanvasPanel
+---@field CanvasPanel_CapacityTips UCanvasPanel
+---@field CanvasPanel_IPX UCanvasPanel
+---@field ModelController ModelController_C
+---@field NewButton_GenerateTo UNewButton
+---@field Slider_Angle USlider
+---@field Text_CapacityNum UTextBlock
+---@field TextBlock_Capacity UTextBlock
+---@field UGCM_But03_UIBP_C_1 UGCM_But03_UIBP_C
+---@field UIStyle UUserWidgetStyle

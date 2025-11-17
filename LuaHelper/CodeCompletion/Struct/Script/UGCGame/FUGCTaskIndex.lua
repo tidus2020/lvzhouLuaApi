@@ -1,0 +1,5 @@
+---@class FUGCTaskIndex
+---@field TaskLineName FString
+---@field PercentTaskIndex int32
+---@field LevelTaskLevelIndex int32
+---@field LevelTaskIndex int32

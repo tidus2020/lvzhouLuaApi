@@ -1,0 +1,25 @@
+---@class USTExtraAnimFMObj_Weapon:UAnimFunctionModule_ObjInstance
+---@field b_HasWeapon bool
+---@field e_WeaponType EWeaponType
+---@field e_WeaponTypeNew EWeaponTypeNew
+---@field e_WeaponHoldType EWeaponHoldType
+---@field e_WeaponSingleHandType EWeaponSingleHandHoldType
+---@field e_WeaponState EFreshWeaponStateType
+---@field e_LastWeaponType EWeaponType
+---@field b_IsCastingGenerate bool
+---@field b_IsOnVehicle_AND_C_IsCastingGenerate bool
+---@field b_IsUsingFlareGun bool
+---@field b_IsAdditiveFlare bool
+---@field b_IdleAddtiveValid bool
+---@field b_IsMeleeAttack bool
+---@field b_IsSwitchOnlyBlendArm_OnMove bool
+---@field b_IsPeeking bool
+---@field b_WeaponState_EQ_SwitchWeapon bool
+---@field f_WeaponState_SwitchWeapon_BlendTime float
+---@field b_Crouch_SwitchWeapon_Move bool
+---@field b_UsingAdditionalWeapon bool
+---@field b_DualWeildWithAdditionalWeapon bool
+---@field b_IsInspectingWeapon bool
+---@field ReloadMontage UAnimMontage
+---@field PreFireMontage UAnimMontage
+---@field as_IdleAddtive UAnimSequence

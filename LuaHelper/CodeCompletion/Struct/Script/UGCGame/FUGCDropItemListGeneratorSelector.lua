@@ -1,0 +1,4 @@
+---@class FUGCDropItemListGeneratorSelector
+---@field UGCSelectType EUGCDropItemListGeneratorType
+---@field DropItemListGenerator_ItemTable ULuaArrayHelper
+---@field DropItemListGenerator_BluePrint ULuaArrayHelper

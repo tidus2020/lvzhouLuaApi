@@ -1,0 +1,2 @@
+---@class UMaterialShaderQualitySettings:UObject
+---@field ForwardSettingMap ULuaMapHelper

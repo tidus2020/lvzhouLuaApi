@@ -1,0 +1,1 @@
+---@class FSTExtraBuffAction_ModifyAttributeByCurveCameraPossessVer_Data

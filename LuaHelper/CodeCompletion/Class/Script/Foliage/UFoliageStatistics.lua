@@ -1,0 +1,3 @@
+---@class UFoliageStatistics:UBlueprintFunctionLibrary
+---@field FoliageOverlappingBoxCount fun(WorldContextObject:UObject,StaticMesh:UStaticMesh,Box:FBox):int32
+---@field FoliageOverlappingSphereCount fun(WorldContextObject:UObject,StaticMesh:UStaticMesh,CenterPosition:FVector,Radius:float):int32

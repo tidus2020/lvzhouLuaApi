@@ -1,0 +1,7 @@
+---@class EEmitterRenderMode
+---@field ERM_Normal int32
+---@field ERM_Point int32
+---@field ERM_Cross int32
+---@field ERM_LightsOnly int32
+---@field ERM_None int32
+---@field ERM_MAX int32

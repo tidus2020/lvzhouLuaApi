@@ -1,0 +1,4 @@
+---@class ETrainRouteMoveState
+---@field Static int32
+---@field Moving int32
+---@field Stopping int32

@@ -1,0 +1,10 @@
+---@class FTextureSource
+---@field Id FGuid
+---@field SizeX int32
+---@field SizeY int32
+---@field NumSlices int32
+---@field NumMips int32
+---@field bPNGCompressed bool
+---@field bGuidIsHash bool
+---@field Format ETextureSourceFormat
+---@field bIsIdeaLightmap bool

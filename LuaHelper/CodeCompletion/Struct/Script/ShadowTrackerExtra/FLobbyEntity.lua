@@ -1,0 +1,5 @@
+---@class FLobbyEntity
+---@field RelatedAttrbute FString
+---@field RelatedComTag FName
+---@field Tag FName
+---@field LobbyAction UClass

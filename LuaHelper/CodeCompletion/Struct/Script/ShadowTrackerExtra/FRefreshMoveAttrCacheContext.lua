@@ -1,0 +1,3 @@
+---@class FRefreshMoveAttrCacheContext
+---@field CurCacheWeapon ASTExtraWeapon
+---@field CacheAttrComp UAttrModifyComponent

@@ -1,0 +1,4 @@
+---@class ATipNotifyVolume:AVolume
+---@field EnterTipId int32
+---@field LeaveTipId int32
+---@field TipDisplayInterval float

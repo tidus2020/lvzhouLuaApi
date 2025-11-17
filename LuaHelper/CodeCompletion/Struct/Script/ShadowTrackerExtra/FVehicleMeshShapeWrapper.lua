@@ -1,0 +1,2 @@
+---@class FVehicleMeshShapeWrapper
+---@field ShapeIndex int32

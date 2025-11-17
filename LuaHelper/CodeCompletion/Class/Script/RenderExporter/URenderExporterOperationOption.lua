@@ -1,0 +1,8 @@
+---@class URenderExporterOperationOption:UObject
+---@field SelectedType FString
+---@field OperationType FOperationType
+---@field MeshFolders ULuaArrayHelper
+---@field MarkState EMarkState
+---@field bMarkReverse bool
+---@field bSkipDoneTask bool
+---@field bSkipGeneratedContent bool

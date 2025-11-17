@@ -1,0 +1,3 @@
+---@class FCharacterEnergyPhase
+---@field MakeEffectSection float
+---@field BuffName FCharacterEnergyPhaseBuffNameWrapper

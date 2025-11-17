@@ -1,0 +1,6 @@
+---@class FConstructStatement
+---@field PlayerUID uint64
+---@field PlayerName FString
+---@field AssetID int32
+---@field Count int32
+---@field OperationType EPostOperationType

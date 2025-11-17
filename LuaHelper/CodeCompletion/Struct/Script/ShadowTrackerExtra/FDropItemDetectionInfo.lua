@@ -1,0 +1,6 @@
+---@class FDropItemDetectionInfo
+---@field AttachActor AActor
+---@field AttachComponent UPrimitiveComponent
+---@field SourcePos FVector
+---@field TargetPos FVector
+---@field DropAttachedComponent USceneComponent

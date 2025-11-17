@@ -1,0 +1,3 @@
+---@class FLandscapeEditorLayerSettings
+---@field LayerInfoObj ULandscapeLayerInfoObject
+---@field ReimportLayerFilePath FString

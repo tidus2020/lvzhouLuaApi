@@ -1,0 +1,1 @@
+---@class BattleItemHandle_BP_Jacket_486_University_C:BattleItemHandle_AvatarBP_C

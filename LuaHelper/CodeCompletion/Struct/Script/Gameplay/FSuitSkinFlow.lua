@@ -1,0 +1,2 @@
+---@class FSuitSkinFlow
+---@field flowList ULuaArrayHelper

@@ -1,0 +1,101 @@
+---@class ASTExtraDoorMachine:ASTExtraMyriapodVehicle
+---@field ReceiveOwnerOutOfAllowFollowArea:fun()
+---@field CheckCharacterPositionAllowFollow:fun(Position:FVector):bool
+---@field IsEacapeGameMode:fun():bool
+---@field CheckOwnerLocValid:fun():bool
+---@field ForceUpdateCrowdAgentState:fun()
+---@field ResetClientMovePredictionData:fun()
+---@field ForceServerSetControlRotation:fun()
+---@field GetViewRotation:fun():FRotator
+---@field GetOwnerCharacter:fun():ASTExtraPlayerCharacter
+---@field IsUsingJoyStick:fun():bool
+---@field CustomSetServerPrecentPenetratingEnabled:fun(bEnable:bool)
+---@field HandleCancelFollowOnServer:fun()
+---@field RecoverClientStateNetLoss:fun(PC:AUAEPlayerController)
+---@field HandleVehicleExplosionOnServer:fun()
+---@field HandlePlayerEnterVehicleOnServer:fun(Player:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field HandlePlayerExitVehicleOnServer:fun(Player:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ReceiveChargeTimeChanged:fun(LastChargeTime:float)
+---@field ReceiveOpenShieldBlocked:fun()
+---@field SetBonesCollision:fun(BoneNames:ULuaArrayHelper,bEnableCollision:bool):ULuaArrayHelper
+---@field SetBoneVisibilityAndCollision:fun(BoneNames:ULuaArrayHelper,bVisiable:bool,bEnableCollision:bool):ULuaArrayHelper
+---@field CustomPossessedBy:fun(NewController:AController)
+---@field ExtraShouldTakeDamage:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):bool
+---@field OnRep_bShieldActive:fun()
+---@field OnRep_CameraMode:fun(OldCameraMode:ESTExtraDoorMachineCameraMode)
+---@field OnRep_StateInfo:fun(OldStateInfo:FSTExtraDoorMachineStateInfo)
+---@field OnRep_BatteryLevel:fun()
+---@field OnRep_RobotState:fun(OldState:ESTExtraDoorMachineState)
+---@field ReceiveDashTimeExpired:fun()
+---@field ReceiveOutOfDistance:fun()
+---@field ReceiveBatteryLevelUpdate:fun()
+---@field GetNowTime:fun():float
+---@field CanVehicleJump:fun():bool
+---@field CrowdAgent UCrowdAgentComponent
+---@field bEnableBatteryLevel bool
+---@field MaxBatteryLevel float
+---@field InitialBatteryLevel float
+---@field FollowBatteryLevel float
+---@field AutoEnterChargingBatteryLevel float
+---@field DashBatteryLevel float
+---@field BatteryConfigMap ULuaMapHelper
+---@field BatteryLevelUpdateDeltaTime float
+---@field DelayStartCharge float
+---@field AutoCancelFollowDistance float
+---@field bEnableCrowd bool
+---@field bCheckFollowWithArea bool
+---@field AllowArea_Island ULuaArrayHelper
+---@field AllowArea_Escape ULuaArrayHelper
+---@field MaxDashTime float
+---@field bSetControlRotationIfNotTouching bool
+---@field bCanVehicleInteract bool
+---@field bCanJump bool
+---@field ChargingTime float
+---@field bEnableUpdateChargeState bool
+---@field bEnableShieldSweepCheck bool
+---@field ShieldCheckInternal float
+---@field ShieldCheckBoxExtent FVector
+---@field ShieldCheckStartBone FName
+---@field ShieldCheckEndBone FName
+---@field bShieldCheckDebug bool
+---@field bEnableUpdateCamera bool
+---@field CameraArmCurve UCurveFloat
+---@field ModifyCameraLengthSpeedThreshold float
+---@field WalkCameraLength float
+---@field RunCameraLength float
+---@field CameraSwitchTime float
+---@field MaxCameraLengthChangeTime float
+---@field WalkSocketOffset FVector
+---@field RunSocketOffset FVector
+---@field InitChangeCameraLengthTime float
+---@field InitCameraSwitchTimeScale float
+---@field EnterVehicleCameraLength float
+---@field EnterVehicleSocketOffset FVector
+---@field CameraArmCurve_Driving UCurveFloat
+---@field ModifyCameraLengthSpeedThreshold_Driving float
+---@field WalkCameraLength_Driving float
+---@field RunCameraLength_Driving float
+---@field CameraSwitchTime_Driving float
+---@field MaxCameraLengthChangeTime_Driving float
+---@field WalkSocketOffset_Driving FVector
+---@field RunSocketOffset_Driving FVector
+---@field InitChangeCameraLengthTimet_Driving float
+---@field InitCameraSwitchTimeScalet_Driving float
+---@field EnterVehicleCameraLengtht_Driving float
+---@field EnterVehicleSocketOffset_Driving FVector
+---@field bHandleHitBoneDamage bool
+---@field HitBoneDamgeInfos ULuaArrayHelper
+---@field bUseJoyStick bool
+---@field bEnableWeaponMeshTickWhenNoPassenger bool
+---@field bForceUpdateVehViewRotation bool
+---@field StartChargeTime float
+---@field bStartShieldSweepCheck bool
+---@field bForceSetMeshFlag bool
+---@field DoorMachineMoveComp USTExtraDoorMachineMoveComp
+---@field DoorMachineVehicleSpringArm UVehicleSpringArmComponent
+---@field bShieldActive bool
+---@field BatteryLevel float
+---@field StateInfo FSTExtraDoorMachineStateInfo
+---@field CameraMode ESTExtraDoorMachineCameraMode
+---@field BatteryLevelUpdateTime float
+---@field OpenShieldCheckUpdateTime float

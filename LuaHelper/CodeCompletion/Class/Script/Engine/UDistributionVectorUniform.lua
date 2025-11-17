@@ -1,0 +1,7 @@
+---@class UDistributionVectorUniform:UDistributionVector
+---@field Max FVector
+---@field Min FVector
+---@field bLockAxes uint8
+---@field LockedAxes EDistributionVectorLockFlags
+---@field MirrorFlags EDistributionVectorMirrorFlags
+---@field bUseExtremes uint8

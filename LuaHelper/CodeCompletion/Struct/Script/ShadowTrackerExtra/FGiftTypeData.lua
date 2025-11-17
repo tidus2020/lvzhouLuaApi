@@ -1,0 +1,3 @@
+---@class FGiftTypeData
+---@field GiftType EUTGiftType
+---@field GiftSubType int32

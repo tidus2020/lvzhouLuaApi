@@ -1,0 +1,4 @@
+---@class FHitEffectCachedData
+---@field HitDecalComp UDecalComponent
+---@field HitParticleComp UParticleSystemComponent
+---@field AKComp UAkComponent

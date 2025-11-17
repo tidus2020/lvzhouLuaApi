@@ -1,0 +1,3 @@
+---@class FPEAttackEffect_HitStop
+---@field PlayRate float
+---@field Duration float

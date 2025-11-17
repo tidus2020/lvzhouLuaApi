@@ -1,0 +1,2 @@
+---@class UBTTask_EventRecordInReplay:UBTTaskNode
+---@field EventType EAIEventType

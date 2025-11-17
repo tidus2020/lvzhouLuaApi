@@ -1,0 +1,6 @@
+---@class UAnimSharingStateInstance:UAnimInstance
+---@field AnimationToPlay UAnimSequence
+---@field PermutationTimeOffset float
+---@field PlayRate float
+---@field bStateBool bool
+---@field Instance UAnimSharingInstance

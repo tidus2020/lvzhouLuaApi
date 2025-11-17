@@ -1,0 +1,3 @@
+---@class FAssetManagerRedirect
+---@field Old FString
+---@field New FString

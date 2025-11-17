@@ -1,0 +1,3 @@
+---@class URig:UObject
+---@field TransformBases ULuaArrayHelper
+---@field Nodes ULuaArrayHelper

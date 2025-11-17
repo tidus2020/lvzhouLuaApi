@@ -1,0 +1,10 @@
+---@class UPartyBeaconState:UObject
+---@field SessionName FName
+---@field NumConsumedReservations int32
+---@field MaxReservations int32
+---@field NumTeams int32
+---@field NumPlayersPerTeam int32
+---@field TeamAssignmentMethod FName
+---@field ReservedHostTeamNum int32
+---@field ForceTeamNum int32
+---@field Reservations ULuaArrayHelper

@@ -1,0 +1,35 @@
+---@class UPVideoImage:UImage
+---@field SetRate:fun(nRate:float)
+---@field GetPlayStatus:fun():int32
+---@field SetNeedPlayAudio:fun(needPlayAudio:bool)
+---@field SetNeedVideoTexture:fun(needVideoTexture:bool)
+---@field GetMediaType:fun():int32
+---@field SetDataUpdateCallback:fun(dataUpdateInterface:TScriptInterface)
+---@field SetHardwareDecodec fun(bHareware:bool)
+---@field ClearCacheResource fun(cachePath:FString)
+---@field EnableCacheResource:fun(bEnable:bool,cachePath:FString)
+---@field GetCurrentPosition:fun():int32
+---@field GetDuration:fun():int32
+---@field GetYUVFormat:fun():int32
+---@field GetAlphaParameter:fun():FLinearColor
+---@field GetRgbParameter:fun():FLinearColor
+---@field IsAlphaVideo:fun():bool
+---@field IsTextureUpdated:fun():bool
+---@field GetVideoTexture:fun(nIdx:int32):UTexture2D
+---@field GetResolution:fun(nWidth:int32,nHeight:int32):int32:int32
+---@field GetVideoTime:fun(fCurTime:float,fTotalTime:float):float:float
+---@field SetAutoPlay:fun(doAutoPlay:bool)
+---@field IsPause:fun():bool
+---@field IsPlaying:fun():bool
+---@field Update:fun()
+---@field SetVolume:fun(nVolume:int32)
+---@field SeekMs:fun(millisec:int32)
+---@field Seek:fun(nSecond:int32)
+---@field Close:fun()
+---@field Resume:fun()
+---@field Pause:fun()
+---@field PlayWithFd:fun(nFd:int32,bLoop:bool):int32
+---@field Play:fun(strUrl:FString,bLoop:bool):int32
+---@field VideoPlayerEvent__DelegateSignature:fun(EventCode:int32,nParam1:int32,nParam2:int32,strMsg:FString)
+---@field PlayerEventDelegate ULuaMulticastDelegatePlayerEventDelegate
+---@field m_pPlayer UPVideoPlayer

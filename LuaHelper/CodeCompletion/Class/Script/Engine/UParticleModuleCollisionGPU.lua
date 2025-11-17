@@ -1,0 +1,10 @@
+---@class UParticleModuleCollisionGPU:UParticleModuleCollisionBase
+---@field Resilience FRawDistributionFloat
+---@field ResilienceScaleOverLife FRawDistributionFloat
+---@field Friction float
+---@field RandomSpread float
+---@field RandomDistribution float
+---@field RadiusScale float
+---@field RadiusBias float
+---@field Response EParticleCollisionResponse
+---@field CollisionMode EParticleCollisionMode

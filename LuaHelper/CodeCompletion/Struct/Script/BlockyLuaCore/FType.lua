@@ -1,0 +1,2 @@
+---@class FType
+---@field TypeName FString

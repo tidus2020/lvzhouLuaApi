@@ -1,0 +1,2 @@
+---@class AMoveablePlatformActor:AMoveablePlatformBaseActor
+---@field RelativeMoveTagAutoAddComp URelativeMoveTagAutoAddComponent

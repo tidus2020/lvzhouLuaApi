@@ -1,0 +1,4 @@
+---@class FAvatarMaterialEffectManagerDebugStruct
+---@field CurValidState int32
+---@field ShouldLerp bool
+---@field SlotID int32

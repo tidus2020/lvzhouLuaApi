@@ -1,0 +1,4 @@
+---@class FCompareCounterConditionParam
+---@field bNeedReset bool
+---@field MaxCount int32
+---@field CurrentCount int32

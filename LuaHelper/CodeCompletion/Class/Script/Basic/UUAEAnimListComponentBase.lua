@@ -1,0 +1,9 @@
+---@class UUAEAnimListComponentBase:UActorComponent
+---@field AddChildComponent:fun(ChildComponent:UUAEAnimListComponentBase,Layer:int32)
+---@field RequestAddChildComponent:fun(ChildComp:UUAEAnimListComponentBase,AnimLayer:EAnimLayerType)
+---@field ShovelAnimDataList ULuaArrayHelper
+---@field ChildComps ULuaArrayHelper
+---@field AnimListMap ULuaMapHelper
+---@field AnimationCatcheList ULuaArrayHelper
+---@field DynAddedAnimsForGC ULuaMapHelper
+---@field bEnableGCOpt bool

@@ -1,0 +1,3 @@
+---@class UK2Node_TunnelBoundary:UK2Node
+---@field BaseName FName
+---@field FinalExitSite FEdGraphPinReference

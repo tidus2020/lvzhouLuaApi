@@ -1,0 +1,9 @@
+---@class FSuitSkinUnit
+---@field stype_type int32
+---@field slot int32
+---@field style_id int32
+---@field lock bool
+---@field ItemDefineList ULuaArrayHelper
+---@field suitWear FGameModePlayer_WearInfo
+---@field suitWearNet FSuit_WearInfo
+---@field WearItemList ULuaArrayHelper

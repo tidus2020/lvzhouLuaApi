@@ -1,0 +1,2 @@
+---@class UBTTask_MonsterExceptionMove:UBTTask_ExceptionMove
+---@field MaxPushSpeed float

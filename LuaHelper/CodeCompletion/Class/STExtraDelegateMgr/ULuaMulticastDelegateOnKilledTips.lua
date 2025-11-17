@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnKilledTips
+---@field Add:fun(Callback:fun(BlockData:FKilledTipsBlock),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BlockData:FKilledTipsBlock),DelegateWrapper:UObject)

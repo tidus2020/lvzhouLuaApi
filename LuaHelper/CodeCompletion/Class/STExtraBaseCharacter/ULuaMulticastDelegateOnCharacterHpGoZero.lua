@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterHpGoZero
+---@field Add:fun(Callback:fun(Instigator:AController,Victim:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Instigator:AController,Victim:ASTExtraBaseCharacter),DelegateWrapper:UObject)

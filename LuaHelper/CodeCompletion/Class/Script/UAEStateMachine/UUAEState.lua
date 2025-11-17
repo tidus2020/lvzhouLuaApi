@@ -1,0 +1,4 @@
+---@class UUAEState:UObject
+---@field Update:fun(DeltaTime:float)
+---@field OnLeave:fun(TranitToState:UUAEState)
+---@field OnEnter:fun(PrevState:UUAEState)

@@ -1,0 +1,1 @@
+---@class UBmpImageCaptureSettings:UMovieSceneCaptureProtocolSettings

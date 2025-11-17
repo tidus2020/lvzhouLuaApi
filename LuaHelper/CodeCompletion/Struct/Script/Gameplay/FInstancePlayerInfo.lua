@@ -1,0 +1,4 @@
+---@class FInstancePlayerInfo
+---@field InstanceID uint64
+---@field UID uint64
+---@field PlayerKey uint32

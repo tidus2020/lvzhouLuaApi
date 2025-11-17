@@ -1,0 +1,8 @@
+---@class eEntityMemberAnimationState
+---@field None int32
+---@field Idle int32
+---@field Run int32
+---@field Walk int32
+---@field AttackedIdle int32
+---@field AttackedWalk int32
+---@field AttackedRunning int32

@@ -1,0 +1,7 @@
+---@class UPESkillTargetPickerBase:UPESkillPickerBase
+---@field MaxNum FIntGetter
+---@field SortType EPESkillTargetsSortType
+---@field CampFilter int32
+---@field ShouldBeVisible bool
+---@field StartTransform FPESkillTransformOffset
+---@field CacheTarget AActor

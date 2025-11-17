@@ -1,0 +1,2 @@
+---@class FDropRuleConfigItemGroup
+---@field ItemPackages ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class UConditionalChildActorComponent:UChildActorComponent
+---@field ChildActorSpawnCondition UClass
+---@field IsDestoryConditionalChildActor bool

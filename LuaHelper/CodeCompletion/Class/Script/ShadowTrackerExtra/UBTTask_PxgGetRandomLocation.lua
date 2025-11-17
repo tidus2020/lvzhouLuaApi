@@ -1,0 +1,7 @@
+---@class UBTTask_PxgGetRandomLocation:UBTTaskNode
+---@field Radius float
+---@field AlwaysSuccess bool
+---@field DirectMove bool
+---@field DebugDrawPath bool
+---@field InOriginLoc FBlackboardKeySelector
+---@field OutTargetRandomLoc FBlackboardKeySelector

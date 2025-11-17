@@ -1,0 +1,3 @@
+---@class FTargetDeviceServicePowerOff
+---@field Force bool
+---@field Operator FString

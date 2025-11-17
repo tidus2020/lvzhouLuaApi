@@ -1,0 +1,2 @@
+---@class UUAELevelSequencePlayer:ULevelSequencePlayer
+---@field ExposedAvatarID ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class UTextBinding:UPropertyBinding
+---@field GetStringValue:fun():FString
+---@field GetTextValue:fun():FText

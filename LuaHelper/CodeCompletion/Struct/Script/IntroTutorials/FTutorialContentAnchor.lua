@@ -1,0 +1,9 @@
+---@class FTutorialContentAnchor
+---@field Type ETutorialAnchorIdentifier
+---@field WrapperIdentifier FName
+---@field Asset FSoftObjectPath
+---@field bDrawHighlight bool
+---@field TabToFocusOrOpen FString
+---@field FriendlyName FString
+---@field GUIDString FString
+---@field OuterName FString

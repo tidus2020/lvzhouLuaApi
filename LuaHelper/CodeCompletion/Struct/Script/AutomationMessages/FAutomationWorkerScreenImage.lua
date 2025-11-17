@@ -1,0 +1,4 @@
+---@class FAutomationWorkerScreenImage
+---@field ScreenImage ULuaArrayHelper
+---@field ScreenShotName FString
+---@field Metadata FAutomationScreenshotMetadata

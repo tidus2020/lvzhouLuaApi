@@ -1,0 +1,4 @@
+---@class UPhotonDestructiblePuppetContainer:USceneComponent
+---@field TriggerPuppetEvent:fun(ObjectName:FString,EventID:int32)
+---@field TargetsPuppetGUID ULuaArrayHelper
+---@field TargetsName ULuaArrayHelper

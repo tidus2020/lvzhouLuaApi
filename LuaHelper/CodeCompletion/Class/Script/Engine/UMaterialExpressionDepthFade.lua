@@ -1,0 +1,5 @@
+---@class UMaterialExpressionDepthFade:UMaterialExpression
+---@field InOpacity FExpressionInput
+---@field FadeDistance FExpressionInput
+---@field OpacityDefault float
+---@field FadeDistanceDefault float

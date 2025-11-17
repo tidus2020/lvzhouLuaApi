@@ -1,0 +1,9 @@
+---@class FSACData
+---@field HitDataArray ULuaArrayHelper
+---@field ShootHitDataArray ULuaArrayHelper
+---@field ShootTimeDatas ULuaArrayHelper
+---@field ShootTimes int32
+---@field TssSdkAntiData ULuaArrayHelper
+---@field TssSdkAntiDataLen int32
+---@field RetCode int8
+---@field NetworkStatus int32

@@ -1,0 +1,2 @@
+---@class FSTExtraAnimFM_Home_JumpFall
+---@field b_IsFlying bool

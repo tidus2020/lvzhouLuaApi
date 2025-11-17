@@ -1,0 +1,41 @@
+---@class UVehicleWheel:UObject
+---@field SetSuspensionOffset:fun(SusOffset:float)
+---@field GetWheelLocation:fun():FVector
+---@field IsInAir:fun():bool
+---@field GetSuspensionOffset:fun():float
+---@field GetRotationAngle:fun():float
+---@field GetSteerAngle:fun():float
+---@field CollisionMesh UStaticMesh
+---@field bDontCreateShape bool
+---@field bAutoAdjustCollisionSize bool
+---@field Offset FVector
+---@field ShapeRadius float
+---@field ShapeWidth float
+---@field Mass float
+---@field DampingRate float
+---@field SteerAngle float
+---@field bAffectedByHandbrake bool
+---@field TireType UTireType
+---@field TireConfig UTireConfig
+---@field LatStiffMaxLoad float
+---@field LatStiffValue float
+---@field LongStiffValue float
+---@field SuspensionForceOffset float
+---@field SuspensionMaxRaise float
+---@field SuspensionMaxDrop float
+---@field SuspensionNaturalFrequency float
+---@field SuspensionDampingRatio float
+---@field SweepType EWheelSweepType
+---@field MaxBrakeTorque float
+---@field MaxHandBrakeTorque float
+---@field VehicleSim UWheeledVehicleMovementComponent
+---@field WheelIndex int32
+---@field DebugLongSlip float
+---@field DebugLatSlip float
+---@field DebugNormalizedTireLoad float
+---@field DebugWheelTorque float
+---@field DebugLongForce float
+---@field DebugLatForce float
+---@field Location FVector
+---@field OldLocation FVector
+---@field Velocity FVector

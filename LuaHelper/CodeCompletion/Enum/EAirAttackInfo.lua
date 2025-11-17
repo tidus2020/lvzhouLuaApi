@@ -1,0 +1,6 @@
+---@class EAirAttackInfo
+---@field AttackWarningTips int32
+---@field Attacking int32
+---@field AttackOver int32
+---@field NoAirAttack int32
+---@field GameFinishClearInfo int32

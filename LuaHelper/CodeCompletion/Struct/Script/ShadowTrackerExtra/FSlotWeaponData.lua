@@ -1,0 +1,3 @@
+---@class FSlotWeaponData
+---@field ID int32
+---@field AttachMentIDList ULuaArrayHelper

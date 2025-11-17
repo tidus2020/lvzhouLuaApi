@@ -1,0 +1,3 @@
+---@class EEnvDirection
+---@field TwoPoints int32
+---@field Rotation int32

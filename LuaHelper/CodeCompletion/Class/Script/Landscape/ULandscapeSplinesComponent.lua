@@ -1,0 +1,10 @@
+---@class ULandscapeSplinesComponent:UPrimitiveComponent
+---@field SplineResolution float
+---@field SplineColor FColor
+---@field ControlPointSprite UTexture2D
+---@field SplineEditorMesh UStaticMesh
+---@field bShowSplineEditorMesh uint8
+---@field ControlPoints ULuaArrayHelper
+---@field Segments ULuaArrayHelper
+---@field ForeignWorldSplineDataMap ULuaMapHelper
+---@field CookedForeignMeshComponents ULuaArrayHelper

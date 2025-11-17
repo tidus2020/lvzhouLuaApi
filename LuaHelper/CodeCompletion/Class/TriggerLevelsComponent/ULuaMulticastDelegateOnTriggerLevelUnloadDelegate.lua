@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTriggerLevelUnloadDelegate
+---@field Add:fun(Callback:fun(LevelName:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LevelName:FString),DelegateWrapper:UObject)

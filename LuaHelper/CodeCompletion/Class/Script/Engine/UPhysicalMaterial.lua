@@ -1,0 +1,14 @@
+---@class UPhysicalMaterial:UObject
+---@field Friction float
+---@field FrictionCombineMode EFrictionCombineMode
+---@field bOverrideFrictionCombineMode bool
+---@field Restitution float
+---@field RestitutionCombineMode EFrictionCombineMode
+---@field bOverrideRestitutionCombineMode bool
+---@field Density float
+---@field RaiseMassToPower float
+---@field DestructibleDamageThresholdScale float
+---@field PhysicalMaterialProperty UDEPRECATED_PhysicalMaterialPropertyBase
+---@field SurfaceType EPhysicalSurface
+---@field TireFrictionScale float
+---@field TireFrictionScales ULuaArrayHelper

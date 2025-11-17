@@ -1,0 +1,3 @@
+---@class EPxKeyEventType
+---@field KeyDown int32
+---@field KeyUp int32

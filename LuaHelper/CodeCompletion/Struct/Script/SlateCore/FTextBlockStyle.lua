@@ -1,0 +1,9 @@
+---@class FTextBlockStyle
+---@field Font FSlateFontInfo
+---@field ColorAndOpacity FSlateColor
+---@field ShadowOffset FVector2D
+---@field ShadowColorAndOpacity FLinearColor
+---@field SelectedBackgroundColor FSlateColor
+---@field HighlightColor FLinearColor
+---@field HighlightShape FSlateBrush
+---@field UnderlineBrush FSlateBrush

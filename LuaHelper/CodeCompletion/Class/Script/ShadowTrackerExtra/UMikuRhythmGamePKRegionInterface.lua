@@ -1,0 +1,2 @@
+---@class UMikuRhythmGamePKRegionInterface:UInterface
+---@field GetRhythmGameActor:fun():AMikuRhythmGameActor

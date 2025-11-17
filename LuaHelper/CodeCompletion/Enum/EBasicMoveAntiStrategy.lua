@@ -1,0 +1,6 @@
+---@class EBasicMoveAntiStrategy
+---@field Strategy_SpeedUp int32
+---@field Strategy_BadFall int32
+---@field Strategy_Jump int32
+---@field Strategy_TimeStamp int32
+---@field Strategy_Max int32

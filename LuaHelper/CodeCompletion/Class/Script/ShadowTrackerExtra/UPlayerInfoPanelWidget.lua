@@ -1,0 +1,6 @@
+---@class UPlayerInfoPanelWidget:UUAEUserWidget
+---@field ProgressBar_Addition UProgressBar
+---@field bNeedPredictWaitForHide bool
+---@field WaitAddPredictTime float
+---@field TotalAddToHealth float
+---@field PredictHideBaseHealth float

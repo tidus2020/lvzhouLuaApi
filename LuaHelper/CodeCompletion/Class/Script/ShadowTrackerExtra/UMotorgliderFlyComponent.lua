@@ -1,0 +1,56 @@
+---@class UMotorgliderFlyComponent:UPawnMovementComponent
+---@field IsHasPower:fun():bool
+---@field SetEngineOn:fun(bIsOn:bool)
+---@field ShouldSwitchFastRotorActive:fun():bool
+---@field SetCurDSControlTimeLeft:fun(NewValue:float)
+---@field Server_UpdateInputTransform:fun(InAirInput:FAirInput,InCurrentInput:FAirInput,ClientLocation:FVector_NetQuantize100,ClientLinearVelocity:FVector_NetQuantize100,ClientRotator:FVector_NetQuantizeNormal,ClientAngularVelocity:FVector_NetQuantize100)
+---@field Server_UpdateInput:fun(InAirInput:FAirInput,InCurrentInput:FAirInput)
+---@field OnRep_RepInput:fun()
+---@field OnRep_LastCurrentInput:fun()
+---@field IsFastRotorActive:fun():bool
+---@field OwnerVeh ASTExtraVehicleBase
+---@field PlayerInput FAirInput
+---@field CurrentInput FAirInput
+---@field LastCurrentInput FAirInput
+---@field RepInput FAirInput
+---@field bUpdateWithTransform bool
+---@field MaxSyncDistanceSqAtServer float
+---@field MaxDSControlTime float
+---@field CurDSControlTimeLeft float
+---@field OverSpeedDSControl float
+---@field MaxSpeedDeltaPerSeconds float
+---@field NeedCheckSpeedDelta bool
+---@field InputConfig FAirInputConfig
+---@field GeneralConfig FAirGeneralConfig
+---@field RotorConfig FAirRotorConfig
+---@field EngineConfig FAirEngineConfig
+---@field LiftConfig FAirLiftConfig
+---@field AirControlLimitConfig FAirControlLimitConfig
+---@field ControlTorqueConfig FAirControlTorqueConfig
+---@field ControlForceConfig FAirControlForceConfig
+---@field DragConfig FAirDragConfig
+---@field bConsiderElectronic_Failure_28Config bool
+---@field EngineState FAirEngineState
+---@field AirVehicleState FAirVehicleState
+---@field CloseGliderTick bool
+---@field bInterpolateThrottle bool
+---@field CleanYUpInputHeight float
+---@field bMaintainPowerUnderWater bool
+---@field bNoPowerWhileFlipInWater bool
+---@field FlipInWaterZAngleThreshold float
+---@field bEngineForce bool
+---@field bUpdateMergeAndDragVelocity bool
+---@field bUpdateLiftForce bool
+---@field bUpdateHeightLimitForce bool
+---@field bUpdateDampingForce bool
+---@field bUpdateControlForce bool
+---@field bUpdateControlForceAngular bool
+---@field bUpdateControlForceControl bool
+---@field bUpdateGroundEffect bool
+---@field bUseTorqueLimit bool
+---@field bZeroThrottleDrag bool
+---@field bEnableMergeSpeed bool
+---@field PrintLogTimes int32
+---@field MaxPrintLogTimes int32
+---@field MinPrintLogSpeed int32
+---@field bUseCustomDriverAnim bool

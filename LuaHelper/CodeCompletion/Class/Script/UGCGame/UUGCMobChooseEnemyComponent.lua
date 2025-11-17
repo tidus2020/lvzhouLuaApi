@@ -1,0 +1,33 @@
+---@class UUGCMobChooseEnemyComponent:UActorComponent
+---@field CheckIsTargetEnemyLocked:fun(DeltaSeconds:float):bool
+---@field OnOutHatred:fun(Actor:AActor)
+---@field OnInHatred:fun(Actor:AActor)
+---@field SetTargetAsHeightHatredEnemy:fun(Enemy:AActor)
+---@field SetForceHatredTarget:fun(Enemy:AActor)
+---@field SetHatredValueOffset:fun(Enemy:AActor,HatredValueOffset:float)
+---@field RemoveStaticEnemy:fun(Enemy:AActor)
+---@field SetStaticEnemy:fun(Enemy:AActor,HatredValueOffset:float)
+---@field AddHatredValue:fun(Enemy:AActor,HatredValue:float)
+---@field GetEnemyHatredList:fun():ULuaMapHelper
+---@field GetHatredValue:fun(Enemy:AActor):float
+---@field RemoveEnemyItem:fun(InEnemy:AActor)
+---@field AddDamageHatred:fun(InEnemy:AActor,Damage:float)
+---@field AddSenseHatred:fun(InEnemy:AActor)
+---@field RemoveHatredItem:fun(InEnemy:AActor,HatredType:EUGCHatredType)
+---@field GetTargetEnemy:fun():AActor
+---@field FindNewTargetEnemy:fun():AActor
+---@field SenseHatredDecreaseFactor_Distance float
+---@field SenseHatredDecreaseGranularity_Distance float
+---@field MinSenseHatredFactor_Distance float
+---@field SenseHatredElapsedTime float
+---@field BaseSenseHatredValue float
+---@field DamageHatredDecreaseFactor_Distance float
+---@field DamageHatredDecreaseGranularity_Distance float
+---@field MinDamageHatredFactor_Distance float
+---@field DamageHatredIncreaseFactor_Time float
+---@field DamageHatredIncreaseGranularity_Time float
+---@field DamageHatredElapsedTime float
+---@field MinTargetEnemyLockTime float
+---@field MaxTargetEnemyLockTime float
+---@field TargetEnemyLockedTags ULuaArrayHelper
+---@field TargetEnemyChangeProbability float

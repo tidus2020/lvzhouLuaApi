@@ -1,0 +1,5 @@
+---@class FWeatherLevelInfo
+---@field WeatherID int32
+---@field WeatherLevelName FString
+---@field WeatherTime float
+---@field WeatherSyncCount int32

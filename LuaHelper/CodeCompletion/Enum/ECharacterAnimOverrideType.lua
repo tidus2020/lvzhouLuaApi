@@ -1,0 +1,5 @@
+---@class ECharacterAnimOverrideType
+---@field ECAOT_Default int32
+---@field ECAOT_FlySuit int32
+---@field ECAOT_FlyDevice int32
+---@field ECAOT_Parachute int32

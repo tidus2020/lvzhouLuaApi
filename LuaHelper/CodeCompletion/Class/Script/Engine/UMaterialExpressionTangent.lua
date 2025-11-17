@@ -1,0 +1,3 @@
+---@class UMaterialExpressionTangent:UMaterialExpression
+---@field Input FExpressionInput
+---@field Period float

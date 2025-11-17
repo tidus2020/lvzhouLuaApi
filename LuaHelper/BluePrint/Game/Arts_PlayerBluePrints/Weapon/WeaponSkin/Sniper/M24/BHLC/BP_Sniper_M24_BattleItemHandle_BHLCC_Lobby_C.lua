@@ -1,0 +1,1 @@
+---@class BP_Sniper_M24_BattleItemHandle_BHLCC_Lobby_C:UBackpackWeaponHandle

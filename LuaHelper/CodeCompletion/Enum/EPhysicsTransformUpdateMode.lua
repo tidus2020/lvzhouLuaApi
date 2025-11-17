@@ -1,0 +1,3 @@
+---@class EPhysicsTransformUpdateMode
+---@field SimulationUpatesComponentTransform int32
+---@field ComponentTransformIsKinematic int32

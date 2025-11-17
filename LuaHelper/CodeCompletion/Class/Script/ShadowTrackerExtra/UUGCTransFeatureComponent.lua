@@ -1,0 +1,8 @@
+---@class UUGCTransFeatureComponent:UFeatureCustomModule
+---@field GetShapeMesh:fun():UStaticMeshComponent
+---@field GetShapeTransformCollision:fun():UBoxComponent
+---@field IsHumanShape:fun():bool
+---@field ShapeTransformCollision UBoxComponent
+---@field ShapeMesh UStaticMeshComponent
+---@field BoxCompYawOffset float
+---@field bLimitRotate bool

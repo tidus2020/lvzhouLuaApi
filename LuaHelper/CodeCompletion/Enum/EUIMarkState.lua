@@ -1,0 +1,4 @@
+---@class EUIMarkState
+---@field EUMS_None int32
+---@field EUMS_Show int32
+---@field EUMS_Hide int32

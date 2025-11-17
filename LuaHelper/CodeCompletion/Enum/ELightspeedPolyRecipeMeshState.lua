@@ -1,0 +1,4 @@
+---@class ELightspeedPolyRecipeMeshState
+---@field Idle int32
+---@field Processing int32
+---@field Finished int32

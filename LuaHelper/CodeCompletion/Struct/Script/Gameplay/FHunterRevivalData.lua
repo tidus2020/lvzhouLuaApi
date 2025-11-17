@@ -1,0 +1,4 @@
+---@class FHunterRevivalData
+---@field RevivalTime uint32
+---@field RevivalType uint32
+---@field RevivalPosStr FString

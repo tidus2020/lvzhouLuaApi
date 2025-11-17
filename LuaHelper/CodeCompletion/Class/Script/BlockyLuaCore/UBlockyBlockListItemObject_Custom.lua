@@ -1,0 +1,2 @@
+---@class UBlockyBlockListItemObject_Custom:UBlockyBlockListItemObject
+---@field CustomConfig UCustomConfig

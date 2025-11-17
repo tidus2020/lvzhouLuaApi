@@ -1,0 +1,2 @@
+---@class FDFragmentGroup
+---@field Fragments ULuaArrayHelper

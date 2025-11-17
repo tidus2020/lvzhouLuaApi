@@ -1,0 +1,8 @@
+---@class FCompareLocationMoveConditionParam
+---@field bMoveEveryFrame bool
+---@field bRecordLocation bool
+---@field MoveDistanceSq float
+---@field FirstHitResult ECompareConditionResult
+---@field GreaterResult ECompareConditionResult
+---@field LessEqualResult ECompareConditionResult
+---@field LcastLocation FVector

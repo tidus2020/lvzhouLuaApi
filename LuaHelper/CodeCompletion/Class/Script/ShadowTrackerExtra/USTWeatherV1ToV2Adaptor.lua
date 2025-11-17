@@ -1,0 +1,8 @@
+---@class USTWeatherV1ToV2Adaptor:UActorComponent
+---@field UpdatePlayerKeyWeather:fun(PlayerKey:uint32,NewWeatherType:EWeatherStatusType,BlendTime:float)
+---@field StartTransition:fun(NewWeatherType:EWeatherStatusType,BlendTime:float)
+---@field V1ToV2Mapping ULuaMapHelper
+---@field CommonWeatherSequence UWeatherSequence
+---@field CommonBlendTime float
+---@field OwnerMgr ADynamicWeatherExMgr
+---@field PlayerInfos ULuaArrayHelper

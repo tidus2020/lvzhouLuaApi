@@ -1,0 +1,5 @@
+---@class FSkillRemoteCallParameters
+---@field SkillUID int32
+---@field FunctionName FName
+---@field Contents ULuaArrayHelper
+---@field NumBits int32

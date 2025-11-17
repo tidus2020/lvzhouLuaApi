@@ -1,0 +1,14 @@
+---@class UTimelineTemplate:UObject
+---@field TimelineLength float
+---@field LengthMode ETimelineLengthMode
+---@field bAutoPlay uint8
+---@field bLoop uint8
+---@field bReplicated uint8
+---@field bValidatedAsWired uint8
+---@field bIgnoreTimeDilation uint8
+---@field EventTracks ULuaArrayHelper
+---@field FloatTracks ULuaArrayHelper
+---@field VectorTracks ULuaArrayHelper
+---@field LinearColorTracks ULuaArrayHelper
+---@field MetaDataArray ULuaArrayHelper
+---@field TimelineGuid FGuid

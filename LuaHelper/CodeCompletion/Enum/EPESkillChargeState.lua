@@ -1,0 +1,5 @@
+---@class EPESkillChargeState
+---@field PE_Charge_Failed int32
+---@field PE_Charge_Succ int32
+---@field PE_Charge_Full int32
+---@field PE_Charge_Max int32

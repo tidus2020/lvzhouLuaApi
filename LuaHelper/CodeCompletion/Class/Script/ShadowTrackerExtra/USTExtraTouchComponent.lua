@@ -1,0 +1,9 @@
+---@class USTExtraTouchComponent:UActorComponent
+---@field TouchMoveDistanceAllow float
+---@field TouchEndGapAllow float
+---@field TraceSelectCD float
+---@field TraceRange float
+---@field CollisionChannel ECollisionChannel
+---@field SelectTargetClass UClass
+---@field OnTouchSelectActorEvent ULuaMulticastDelegateOnTouchSelectActorEvent
+---@field OwnerPlayerController ASTExtraPlayerController

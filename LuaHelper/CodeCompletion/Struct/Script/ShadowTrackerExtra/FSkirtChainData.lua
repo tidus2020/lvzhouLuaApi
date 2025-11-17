@@ -1,0 +1,5 @@
+---@class FSkirtChainData
+---@field Chain_FR FSkirtAnimDynamicData
+---@field Chain_FL FSkirtAnimDynamicData
+---@field Chain_L FSkirtAnimDynamicData
+---@field Chain_R FSkirtAnimDynamicData

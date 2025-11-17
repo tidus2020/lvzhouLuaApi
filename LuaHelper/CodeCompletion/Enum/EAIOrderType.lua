@@ -1,0 +1,15 @@
+---@class EAIOrderType
+---@field InValid int32
+---@field MoveTo int32
+---@field MoveAttack int32
+---@field AttackMove int32
+---@field MoveToTarget int32
+---@field AttackTarget int32
+---@field GuardTarget int32
+---@field GuardArea int32
+---@field CastSkillNoneTarget int32
+---@field CastSkillOnTarget int32
+---@field CastSkillOnLocation int32
+---@field IdleShow int32
+---@field RotateTo int32
+---@field Stop int32

@@ -1,0 +1,3 @@
+---@class FParticleAndAudio
+---@field BehaveParticles ULuaArrayHelper
+---@field BehaveAudio UAkAudioEvent

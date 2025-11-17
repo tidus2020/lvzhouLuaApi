@@ -1,0 +1,4 @@
+---@class EEntitlementCacheLevelRetrieved
+---@field None int32
+---@field Memory int32
+---@field Disk int32

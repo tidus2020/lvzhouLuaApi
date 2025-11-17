@@ -1,0 +1,2 @@
+---@class FAnimChildComponentData
+---@field ChildComp UUAEAnimListComponentBase

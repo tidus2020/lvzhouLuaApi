@@ -1,0 +1,1 @@
+---@class BP_Sniper_Kar98k_BattleItemHandle_MMCY_A_Lobby_C:UBackpackWeaponHandle

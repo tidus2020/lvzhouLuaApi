@@ -1,0 +1,7 @@
+---@class FCarryOther_FanPickerData
+---@field Radius float
+---@field Angle float
+---@field Offset float
+---@field IsShowDebugFan bool
+---@field bEnableTrace bool
+---@field LowerTraceRatio float

@@ -1,0 +1,7 @@
+---@class FMeleeDebugRepData
+---@field AbsorbCommonData FMeleeAbsorbCommonData
+---@field AbsorbCommonDataAttrs ULuaArrayHelper
+---@field OverrideCommonDataID int32
+---@field ControllerDataAttrs ULuaArrayHelper
+---@field ControllerDataValues ULuaArrayHelper
+---@field OverrideChargePercent float

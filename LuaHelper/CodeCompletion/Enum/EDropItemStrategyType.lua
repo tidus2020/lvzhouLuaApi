@@ -1,0 +1,3 @@
+---@class EDropItemStrategyType
+---@field DropItemStrategyType_Defaults int32
+---@field DropItemStrategyType_CustomFunction int32

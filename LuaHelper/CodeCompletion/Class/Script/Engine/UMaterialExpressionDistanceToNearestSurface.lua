@@ -1,0 +1,2 @@
+---@class UMaterialExpressionDistanceToNearestSurface:UMaterialExpression
+---@field Position FExpressionInput

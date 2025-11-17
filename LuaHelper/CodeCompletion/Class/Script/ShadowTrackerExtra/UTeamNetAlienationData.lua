@@ -1,0 +1,4 @@
+---@class UTeamNetAlienationData:UNetAlienationData
+---@field GetTeamID:fun():int32
+---@field SetTeamID:fun(InTeamID:int32)
+---@field TeamID int32

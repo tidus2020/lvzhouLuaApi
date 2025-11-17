@@ -1,0 +1,21 @@
+---@class ULuaArrayHelper:UObject
+---@field BinData:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Table:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Copy:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field IsValidIndex:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Contains:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Find:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Set:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Get:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Reset:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Empty:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field RemoveAt:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field RemoveItem:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Remove:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Pop:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Insert:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field AddUnique:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Push:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Add:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Num:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Property UArrayProperty

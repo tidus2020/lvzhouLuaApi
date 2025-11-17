@@ -1,0 +1,2 @@
+---@class FUintNetSerializerConfig
+---@field BitCount uint8

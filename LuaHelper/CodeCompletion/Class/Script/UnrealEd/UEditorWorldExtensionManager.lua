@@ -1,0 +1,2 @@
+---@class UEditorWorldExtensionManager:UObject
+---@field EditorWorldExtensionCollection ULuaArrayHelper

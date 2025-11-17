@@ -1,0 +1,4 @@
+---@class EPropertyVisbility
+---@field EReadOnly int32
+---@field EReadWrite int32
+---@field EHidden int32

@@ -1,0 +1,5 @@
+---@class FStructureColumnPoint
+---@field Pos FPosInt32Hash
+---@field Height int32
+---@field Vec int32
+---@field OwnerStructureInstanceId int32

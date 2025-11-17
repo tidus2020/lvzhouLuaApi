@@ -1,0 +1,7 @@
+---@class FUGCMobBTDebugTreeElemInfo
+---@field Name FName
+---@field ExecutionIndex int32
+---@field ParentExecutionIndex int32
+---@field TickInternal float
+---@field RandomDeviation float
+---@field Value bool

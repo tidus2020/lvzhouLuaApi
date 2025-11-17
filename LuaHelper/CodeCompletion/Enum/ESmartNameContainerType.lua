@@ -1,0 +1,4 @@
+---@class ESmartNameContainerType
+---@field SNCT_CurveMapping int32
+---@field SNCT_TrackCurveMapping int32
+---@field SNCT_MAX int32

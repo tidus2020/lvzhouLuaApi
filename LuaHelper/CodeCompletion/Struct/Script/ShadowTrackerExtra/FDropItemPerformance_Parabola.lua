@@ -1,0 +1,25 @@
+---@class FDropItemPerformance_Parabola
+---@field ParabolicRangeHigh FVector2D
+---@field ParabolicStartOffset FVector
+---@field GravityCoefficient float
+---@field bEnableDropInWater bool
+---@field FloatCurve UCurveFloat
+---@field bUseTrailParticle bool
+---@field bUseItemSelfTrailEffect bool
+---@field TrailEffectLoadType EDropItemParitcleloadType
+---@field TrailParticleTemplate UParticleSystem
+---@field SoftTrailParticlePath FSoftObjectPath
+---@field SoftTrailParticleTemplate UParticleSystem
+---@field TrailParticleScale float
+---@field TrailParticleLifeTime float
+---@field SpecialTrailParticle FDropItemSpecialParticle
+---@field bUseGroundParticle bool
+---@field bUseItemSelfGroundEffect bool
+---@field GroundEffectLoadType EDropItemParitcleloadType
+---@field GroundParticleTemplate UParticleSystem
+---@field SoftGroundParticlePath FSoftObjectPath
+---@field SoftGroundParticleTemplate UParticleSystem
+---@field GroundParticleScale float
+---@field GroundParticleLifeTime float
+---@field SpecialGroundParticle FDropItemSpecialParticle
+---@field DropItemAnimGroupList ULuaArrayHelper

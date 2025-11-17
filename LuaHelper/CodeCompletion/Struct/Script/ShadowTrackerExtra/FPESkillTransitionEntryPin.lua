@@ -1,0 +1,3 @@
+---@class FPESkillTransitionEntryPin
+---@field PinStateName FName
+---@field PinEventsName ULuaArrayHelper

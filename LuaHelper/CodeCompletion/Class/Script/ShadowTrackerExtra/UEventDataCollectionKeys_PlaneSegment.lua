@@ -1,0 +1,8 @@
+---@class UEventDataCollectionKeys_PlaneSegment:UEventDataCollectionKeys
+---@field GetForceJumpPositions fun(ReturnValue:FString)
+---@field GetPermitJumpPositions fun(ReturnValue:FString)
+---@field GetSegmentIds fun(ReturnValue:FString)
+---@field GetEndPosition fun(ReturnValue:FString)
+---@field GetForcePosition fun(ReturnValue:FString)
+---@field GetCanPosition fun(ReturnValue:FString)
+---@field GetStartPosition fun(ReturnValue:FString)

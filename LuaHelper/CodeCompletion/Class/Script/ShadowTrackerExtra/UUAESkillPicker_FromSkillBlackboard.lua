@@ -1,0 +1,4 @@
+---@class UUAESkillPicker_FromSkillBlackboard:UUAESkillPicker
+---@field blackValue FUAEBlackboardKeySelector
+---@field ObjectNames ULuaArrayHelper
+---@field LocationNames ULuaArrayHelper

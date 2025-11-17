@@ -1,0 +1,8 @@
+---@class FAIFollowLocationDebugInfo
+---@field RaycastAngle int32
+---@field Weight float
+---@field ErrorCode int32
+---@field Priority float
+---@field FollowPawnRay FAIFollowRayDebugInfo
+---@field RunIntoWallRay FAIFollowRayDebugInfo
+---@field VisibleRay FAIFollowRayDebugInfo

@@ -1,0 +1,38 @@
+---@class AAvatarPosterCapture:AActor
+---@field GetObjFromSoftRef:fun(AssetRef:FSoftObjectPath):UObject
+---@field InitBGMat:fun(InBGMat:UMaterialInterface)
+---@field SetCaptureEnable:fun(IsEnable:bool)
+---@field ApplyAnimation:fun()
+---@field OnRep_AvatarPosterInfoList:fun()
+---@field ClientDisplayPosterAsync:fun(InIsEnable:bool)
+---@field ClientDisplayPoster:fun(InIsEnable:bool)
+---@field ServerDisplayPoster:fun(InPosterInfo:FAvatarPosterInfo)
+---@field ServerDisplayPoster_ByPC:fun(InIsEnable:bool,InPosterDisplayIndex:int32,InPCActor:AActor)
+---@field ServerDisplayPoster_Static fun(InIsEnable:bool,InPosterDisplayIndex:int32,InPCActor:AActor)
+---@field ServerSyncPoster_Static fun(InTriggerObj:UObject)
+---@field ClientSyncPoster_Static fun(InContextObj:UObject,NetAvatarPosterInfoList:ULuaArrayHelper):bool
+---@field GetAvatarPosterCapture fun(InContextObj:UObject):AAvatarPosterCapture
+---@field GetCapture2D:fun():USceneCaptureComponent2D
+---@field GetDisplayProxy:fun():UBattleDisplayPawnProxyComponent
+---@field EditorDebugTest bool
+---@field EditorDebugDisplayData ULuaArrayHelper
+---@field DisplayMasterMesh USkeletalMeshComponent
+---@field bEnableChildItemAsyncLoad bool
+---@field bEnableNetReplicate bool
+---@field bEnableLoadDelayCheck bool
+---@field bEnableTickOptimisation bool
+---@field OutTimeIgnoreValue float
+---@field bNetRPCRecieved bool
+---@field bEnableAsyncFeature bool
+---@field bFixedFOV bool
+---@field FixedFOVValue float
+---@field PosterDisplayMetaList ULuaArrayHelper
+---@field bOverrideNativeTick bool
+---@field PosterCapture2D USceneCaptureComponent2D
+---@field bIsCaptureEnabled bool
+---@field bIsWaitingCounterReady bool
+---@field CachedDisplayProxy UBattleDisplayPawnProxyComponent
+---@field NetAvatarPosterInfoList ULuaArrayHelper
+---@field CurAvatarPosterDisplayTask FAvatarPosterLoadReq
+---@field CurProcessingPosterIndex int32
+---@field CurAsyncLoadReqID int32

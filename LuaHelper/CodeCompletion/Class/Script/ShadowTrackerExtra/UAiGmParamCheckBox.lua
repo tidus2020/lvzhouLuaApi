@@ -1,0 +1,2 @@
+---@class UAiGmParamCheckBox:UAiGmParamBase
+---@field ParamCheckBox UCheckBox

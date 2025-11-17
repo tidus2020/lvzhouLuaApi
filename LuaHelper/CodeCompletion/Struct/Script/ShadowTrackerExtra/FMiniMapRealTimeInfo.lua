@@ -1,0 +1,11 @@
+---@class FMiniMapRealTimeInfo
+---@field ItemIndex int32
+---@field TargetLocation FVector
+---@field TargetRotateAngle float
+---@field StateID int32
+---@field TargetProcess float
+---@field NeedCalRotation bool
+---@field TargetStartLocation FVector
+---@field TargetEndLocation FVector
+---@field IsOutOfRange bool
+---@field NeedCalOutOfRange bool

@@ -1,0 +1,16 @@
+---@class UInteractionAction_Submit:UInteractionAction
+---@field ClientTriggerInteraction:fun(InExchangeList:ULuaArrayHelper,InPlayerState:ASTExtraPlayerState)
+---@field ExchangeImmediate bool
+---@field ShowButtonID int32
+---@field FailTipID int32
+---@field ShowTextInterval float
+---@field HideTextTime float
+---@field ExchangeConfigGroupList ULuaArrayHelper
+---@field TriggerSound UAkAudioEvent
+---@field TriggerParticle UParticleSystem
+---@field OffStateParticle UParticleSystem
+---@field ShowParticleRangeSq float
+---@field ExchangedItemList ULuaArrayHelper
+---@field TimerHandle FTimerHandle
+---@field TempParticle UParticleSystemComponent
+---@field OffStateTempParticle UParticleSystemComponent

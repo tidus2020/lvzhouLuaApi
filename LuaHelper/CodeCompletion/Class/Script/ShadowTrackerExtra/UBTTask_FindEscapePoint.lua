@@ -1,0 +1,9 @@
+---@class UBTTask_FindEscapePoint:UBTTaskNode
+---@field InSearchRadius float
+---@field InReferEnemyNum int32
+---@field InEscapeDistance float
+---@field InSampleStep float
+---@field InMaxSampleTimes int32
+---@field InFindFloorHeightOffset float
+---@field OutEscapePoint FBlackboardKeySelector
+---@field bDrawDebugLine bool

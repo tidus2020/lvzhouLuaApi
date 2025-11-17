@@ -1,0 +1,7 @@
+---@class FLandscapeLayerStruct
+---@field LayerInfoObj ULandscapeLayerInfoObject
+---@field ThumbnailMIC ULandscapeMaterialInstanceConstant
+---@field Owner ALandscapeProxy
+---@field DebugColorChannel int32
+---@field bSelected uint8
+---@field SourceFilePath FString

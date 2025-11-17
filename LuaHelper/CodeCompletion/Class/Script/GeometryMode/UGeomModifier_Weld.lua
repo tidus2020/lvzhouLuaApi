@@ -1,0 +1,1 @@
+---@class UGeomModifier_Weld:UGeomModifier_Edit

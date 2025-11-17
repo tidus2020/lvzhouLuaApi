@@ -1,0 +1,7 @@
+---@class UUGCMLogConsole:UObject
+---@field RemoveLog:fun(LogId:FString):bool
+---@field IsPropNameInTable:fun(PropName:FString):bool
+---@field AddLogWithObject:fun(Type:ELogTypes,Category:ELogCategory,LogTitle:FString,LogDes:FString,Params:FLogConsoleParamStryct):FString
+---@field AddLog:fun(Type:ELogTypes,Category:ELogCategory,LogTitle:FString,LogDes:FString):FString
+---@field World UWorld
+---@field PropFilterNameTable ULuaArrayHelper

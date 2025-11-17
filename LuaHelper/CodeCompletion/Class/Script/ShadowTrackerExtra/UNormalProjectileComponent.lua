@@ -1,0 +1,17 @@
+---@class UNormalProjectileComponent:USTEShootWeaponProjectComponent
+---@field OnRep_CriticalFrameNumber:fun(OldFrameNumber:uint32)
+---@field UpdateShootLockCD:fun(DeltaTime:float)
+---@field CheckShootState:fun():bool
+---@field OnHandleShootDamageDelegate__DelegateSignature:fun(NormalProjectileComponent:UNormalProjectileComponent)
+---@field AutoRecoverShootLockInterval float
+---@field bEnableCheckShootLock bool
+---@field DestroyBulletDelayAfterDestroyWeapon float
+---@field bOwnerClientReCalcShootTransform bool
+---@field VerifyConfig FNormalProjectileVerifyConfig
+---@field OnHandleShootDamageDelegate ULuaMulticastDelegateOnHandleShootDamageDelegate
+---@field bNeedWaitClientBulletLaunch bool
+---@field CurShootLockInterval float
+---@field bContinueSpawnBulletOnShootIntervalVerifyFailed bool
+---@field ProjectileSimulateRepCacheDataList ULuaArrayHelper
+---@field CriticalFrameNumber uint32
+---@field Params FProjectileParams

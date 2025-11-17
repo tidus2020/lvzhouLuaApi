@@ -1,0 +1,3 @@
+---@class FAnimNotifyStateBoneRetargetAdaptInfo
+---@field BoneRetargetObj UObject
+---@field bBoneRetargetAdaptInitDone bool

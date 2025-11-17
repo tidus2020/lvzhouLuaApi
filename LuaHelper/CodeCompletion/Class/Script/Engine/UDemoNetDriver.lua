@@ -1,0 +1,5 @@
+---@class UDemoNetDriver:UNetDriver
+---@field RollbackNetStartupActors ULuaMapHelper
+---@field CheckpointSaveMaxMSPerFrame float
+---@field bIsLocalReplay bool
+---@field GameInstance UGameInstance

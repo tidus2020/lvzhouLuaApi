@@ -1,0 +1,5 @@
+---@class EInputConsumeOptions
+---@field ICO_ConsumeAll int32
+---@field ICO_ConsumeBoundKeys int32
+---@field ICO_ConsumeNone int32
+---@field ICO_MAX int32

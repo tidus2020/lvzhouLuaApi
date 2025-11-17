@@ -1,0 +1,41 @@
+---@class ULobbyPawnAnimInstance:ULobbyBaseAnimInstance
+---@field CheckLobbyIgnoreRetargetCurveValue:fun()
+---@field GeAvatarGripWeaponIdle:fun():UAnimSequence
+---@field SetAvatarGripWeaponIdleDirectely:fun(IdleAnim:UAnimSequence)
+---@field SetAvatarGripWeaponIdle:fun(animpath:FString)
+---@field GetCIdleAnim:fun():UAnimSequence
+---@field SetCIdleAnimDirectely:fun(IdleAnim:UAnimSequence)
+---@field SetCIdleAnim:fun(animpath:FString)
+---@field CurPlayingMontageIsFarFromRoot:fun():bool
+---@field IsPlayingSlotAnim:fun(SlotNodeName:FName):bool
+---@field SetBodyType:fun(bodyType:int32)
+---@field AsycLoadDataTableCB:fun()
+---@field AsycLoadDataTable:fun()
+---@field AsyncLoadFacialEmoteSeqCB:fun(AsyncLoadIndex:int32,CurFacialEmoteId:int32)
+---@field AsyncLoadFacialEmoteSeq:fun(CurFacialEmoteId:int32)
+---@field ClearFacialEmote:fun()
+---@field SetFacialEmoteByIndex:fun(FacialEmoteIndex:int32)
+---@field GetDefaultAnimAsset:fun(PoseTag:FName,bSwitchIsOpen:bool):UAnimationAsset
+---@field UpdateIdleAnimForRandom:fun(InSeq:UAnimSequence)
+---@field ReceiveUpdateAnimParam:fun():bool
+---@field UpdateAnimParam:fun(PoseTag:FName)
+---@field C_LobbyCharacter ASTExtraLobbyCharacter
+---@field C_IdleAnim UAnimSequence
+---@field C_LobbyGenderType ELobbyCharacterAnimType
+---@field C_LobbyCharPosIdx ELobbyCharacterPosIndex
+---@field weaponGripType float
+---@field IsSpecialAnimWeapon bool
+---@field C_WeaponAnimAdapt_IsUseAdapt bool
+---@field C_WeaponAnimAdapt_IsBS bool
+---@field C_WeaponAnimAdapt_AdaptValue float
+---@field C_UseDefaultRigidBodyAnim bool
+---@field OverrideRigidBodyAsset UPhysicsAsset
+---@field C_BodyType int32
+---@field C_IsSpecialBodyType bool
+---@field C_bLobbyIgnoreRetarget bool
+---@field IgnoreBoneRetargetCurveFeature_Lobby FAnimCurveValueFeature
+---@field AsyncLoadFacialEmoteIndex int32
+---@field C_FacialEmoteSeq UAnimSequence
+---@field FacialEmoteDataTablePath FString
+---@field bOpenAvatarGripWeaponIdleState bool
+---@field AvatarGripWeaponIdleAnim UAnimSequence

@@ -1,0 +1,3 @@
+---@class UAttrModifyDynamicDataHandler_GameMagnitudeWrapper:UAttrModifyDynamicDataHandler
+---@field InnerAttributeItem FPESkillAttributeItem
+---@field RelatedAttrChangedDelegate ULuaDelegateRelatedAttrChangedDelegate

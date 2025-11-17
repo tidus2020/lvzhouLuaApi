@@ -1,0 +1,68 @@
+---@class UWeaponAutoAimingComponent:UActorComponent
+---@field GetAutoAimBoneSelectors:fun(EnemyPawn:ACharacter):ULuaArrayHelper
+---@field ClearInRangeEnemyList:fun()
+---@field IsUseHandFightAimAssistConfig:fun():bool
+---@field IsUseHandFightAutoAimingConfig:fun():bool
+---@field IsThisTargetValid:fun(PlayerEyeLoc:FVector,PlayerEyeRotator:FRotator,EnemyInfo:FAutoAimEnemyInfo):bool,FAutoAimEnemyInfo
+---@field FindAimAssistTarget:fun()
+---@field SkillRevertConfig:fun()
+---@field SkillOverrideConfig:fun(Config:FAutoAimingConfig):FAutoAimingConfig
+---@field UpdateAimAssist:fun()
+---@field UpdateAutoAimInput:fun(DeltaSeconds:float,Speed:float)
+---@field RegisterCarryPawn:fun(BeCarriedPawn:ASTExtraBaseCharacter,CarringState:ECarringState)
+---@field GetCurSelectEnermy:fun():AActor
+---@field OnShoot:fun(Weapon:ASTExtraWeapon)
+---@field OnUnequipWeapon:fun()
+---@field OnEquipWeapon:fun()
+---@field CheckBuffStun:fun():bool
+---@field CheckSmoke:fun(startPoint:FVector,pawn:ACharacter):bool
+---@field CanEnemeyRaycastReach:fun(startPoint:FVector,pawn:ACharacter):bool
+---@field TryDoAiming:fun(DeltaTime:float)
+---@field HoldFire:fun():bool
+---@field isOpenFire:fun():bool
+---@field IsCool:fun():bool
+---@field ClearCD:fun()
+---@field SetCD:fun(CDTime:float)
+---@field ClearMagnetAssistEnemy:fun()
+---@field SelectAimAssistTarget:fun(DeltaTime:float)
+---@field ClearAutoAimSelectTarget:fun()
+---@field SelectAimTarget:fun(DeltaTime:float)
+---@field SelectAimTargetAnyway:fun()
+---@field GetScreenCenter:fun():FVector2D
+---@field init:fun(controller:AController)
+---@field GetAimAssistConfigByPoseState:fun(Config:FAimAssistPoseStateConfig,PoseState:ESTEPoseState,bIsSwim:bool):FAimAssistPoseStateConfig
+---@field GetAimAssistRange:fun(PoseState:ESTEPoseState):FVector2D
+---@field GetTarget:fun():ACharacter
+---@field CDInfo FCDInfo
+---@field SelectEnemyInfo FAutoAimEnemyInfo
+---@field LastSelectInfo FAutoAimEnemyInfo
+---@field MagnetAssistEnemy ULuaArrayHelper
+---@field InRangeEnemyList ULuaArrayHelper
+---@field TraceTargetSocketsOnVehOp ULuaArrayHelper
+---@field Teammates ULuaArrayHelper
+---@field Dyingmen ULuaArrayHelper
+---@field PlayerController APlayerController
+---@field PlayerPawn ASTExtraBaseCharacter
+---@field SurHUD ASurviveHUD
+---@field AllCharacters ULuaArrayHelper
+---@field DebugEnemyInfoList ULuaArrayHelper
+---@field DebugEnemyInfoAimAssistList ULuaArrayHelper
+---@field EnemyRaycastReachChannel ECollisionChannel
+---@field SmokeChannel ECollisionChannel
+---@field EnemyRaycastReachTraceTypeQuery ETraceTypeQuery
+---@field SmokeTraceTypeQuery ETraceTypeQuery
+---@field AIM_CD_WHEN_OPERATE_CAMERA_WHEN_JUMP float
+---@field AIM_HOLD_WHEN_OPEN_FIRE float
+---@field DEFAULT_CD_TIME float
+---@field AimAssistConfigDefault FAimAssistConfig
+---@field Bones ULuaArrayHelper
+---@field AutoAimBoneSelectors ULuaArrayHelper
+---@field AimAssistBone FName
+---@field AimAssistBoneSelector FMeshSocketSelector
+---@field bEquipWeapon bool
+---@field ReadAutoAimingConfigSuccess bool
+---@field ReadAimAssistConfigSuccess bool
+---@field bCanAimNPC bool
+---@field CarriedPawns ULuaArrayHelper
+---@field extraPlayerController ASTExtraPlayerController
+---@field bTDM3FixIsSameTeam bool

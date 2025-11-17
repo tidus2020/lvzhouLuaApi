@@ -1,0 +1,3 @@
+---@class UCommonDeviceProfileMatchingRules:UObject
+---@field SwitcerMatchProfile ULuaArrayHelper
+---@field ChangeQualityMatchProfile ULuaArrayHelper

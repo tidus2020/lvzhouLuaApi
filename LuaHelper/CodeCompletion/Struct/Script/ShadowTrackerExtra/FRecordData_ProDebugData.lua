@@ -1,0 +1,2 @@
+---@class FRecordData_ProDebugData
+---@field Data ULuaMapHelper

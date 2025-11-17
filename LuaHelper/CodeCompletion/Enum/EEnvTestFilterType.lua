@@ -1,0 +1,5 @@
+---@class EEnvTestFilterType
+---@field Minimum int32
+---@field Maximum int32
+---@field Range int32
+---@field Match int32

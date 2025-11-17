@@ -1,0 +1,6 @@
+---@class EVirtualItemRepType
+---@field Insert int32
+---@field Update int32
+---@field Delete int32
+---@field Expire int32
+---@field Replicated int32

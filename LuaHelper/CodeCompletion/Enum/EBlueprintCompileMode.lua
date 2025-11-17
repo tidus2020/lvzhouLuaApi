@@ -1,0 +1,4 @@
+---@class EBlueprintCompileMode
+---@field Default int32
+---@field Development int32
+---@field FinalRelease int32

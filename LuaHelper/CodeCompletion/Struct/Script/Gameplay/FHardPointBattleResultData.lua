@@ -1,0 +1,5 @@
+---@class FHardPointBattleResultData
+---@field HardPointEnterContendingStateMaxTime float
+---@field TotalPoint int32
+---@field HardPointActorFlowList ULuaArrayHelper
+---@field TeamResultDatas ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FCharacterAnimTypeAsynLoadedPhaseData
+---@field PhaseName FString
+---@field PhaseAnimSoftPtr ULuaMapHelper

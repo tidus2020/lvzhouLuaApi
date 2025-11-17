@@ -1,0 +1,6 @@
+---@class EIdeaFenceSelector
+---@field None int32
+---@field Use_1 int32
+---@field Use_2 int32
+---@field Use_3 int32
+---@field Use_4 int32

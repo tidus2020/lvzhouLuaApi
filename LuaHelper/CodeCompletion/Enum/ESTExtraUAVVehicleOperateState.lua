@@ -1,0 +1,5 @@
+---@class ESTExtraUAVVehicleOperateState
+---@field Operate_Normal int32
+---@field Operate_WithUp int32
+---@field Operate_WithDown int32
+---@field Operate_Clear int32

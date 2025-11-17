@@ -1,0 +1,3 @@
+---@class EPlayerRestartReason
+---@field PlayerStart int32
+---@field Transform int32

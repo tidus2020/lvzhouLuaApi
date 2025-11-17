@@ -1,0 +1,4 @@
+---@class UPhaseActorInterface:UInterface
+---@field SendPhaseEvent:fun(_type:UTSkillEventType)
+---@field SetSkillOwnerActor:fun(soa:AActor)
+---@field GetSkillOwnerActor:fun():AActor

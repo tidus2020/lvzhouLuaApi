@@ -1,0 +1,4 @@
+---@class eMEDamageType
+---@field Sphere int32
+---@field Overlap int32
+---@field Line int32

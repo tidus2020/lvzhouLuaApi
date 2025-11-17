@@ -1,0 +1,2 @@
+---@class UBTTaskNode_TakeMedicine:UBTTaskNode
+---@field MedicineIndex int32

@@ -1,0 +1,10 @@
+---@class FVehiclePartConfig
+---@field PartName EVehiclePartName
+---@field MaxHP float
+---@field PartCanTakeDamage bool
+---@field PartShowTips bool
+---@field ShapeIndexArray ULuaArrayHelper
+---@field DefaultDamageScale float
+---@field DamagePartScales ULuaArrayHelper
+---@field CalcNormalInShapeSpace bool
+---@field DefaultHitPartIndex int32

@@ -1,0 +1,3 @@
+---@class UUnderWaterEffectDataAsset:UDataAsset
+---@field FogParam FDynamicFogCustomParam
+---@field FogBlendTime float

@@ -1,0 +1,1 @@
+---@class UEventDataCollectionValues_TakingDamage_Reason:UEventDataCollectionValues_UnderEnermyAttack_Reason

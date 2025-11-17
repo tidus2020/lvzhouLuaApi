@@ -1,0 +1,1 @@
+---@class BP_Pistol_R1895_BattleItemHandle_SK_WEP_R1895_JXT_Lobby_C:UBackpackWeaponHandle

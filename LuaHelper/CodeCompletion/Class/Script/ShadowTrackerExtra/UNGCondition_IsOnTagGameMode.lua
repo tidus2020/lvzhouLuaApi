@@ -1,0 +1,3 @@
+---@class UNGCondition_IsOnTagGameMode:USTNewbieGuideConditionBase
+---@field pTable UUAEDataTable
+---@field TagGameMode FString

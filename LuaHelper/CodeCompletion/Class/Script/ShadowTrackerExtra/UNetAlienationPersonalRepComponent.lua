@@ -1,0 +1,4 @@
+---@class UNetAlienationPersonalRepComponent:UActorComponent
+---@field OnRep_PersonalNetAlienDataList:fun()
+---@field PersonalNetAlienDataList ULuaArrayHelper
+---@field PendingForceNetUpdateDataList ULuaSetHelper

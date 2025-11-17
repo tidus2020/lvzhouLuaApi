@@ -1,0 +1,22 @@
+---@class UGameMiniMapMarker:UActorComponent
+---@field RefreshMiniMapLocally:fun(SyncData:FMarkSyncDetail)
+---@field GetUniqueInstanceId:fun():int32
+---@field RemoveClientMiniMapMarkDirectly:fun(WidgetItem:UCommMiniMapItemBase)
+---@field AddOrUpdateClientMiniMapMarkDirectly:fun(WidgetItem:UCommMiniMapItemBase,Location:FVector)
+---@field UpdateMiniMapMarkTeammatelyByID:fun(PlayerState:ASTExtraPlayerState,InstanceId:int32,Location:FVector,StateID:int32)
+---@field UpdateMiniMapMarkTeammately:fun(WorldObject:UObject,PlayerState:ASTExtraPlayerState,Location:FVector,StateID:int32,MarkIndex:int32)
+---@field AddMiniMapMarkTeammatelyByID:fun(PlayerState:ASTExtraPlayerState,InstanceId:int32,TemplateId:int32,Location:FVector,StateID:int32)
+---@field AddMiniMapMarkTeammately:fun(WorldObject:UObject,PlayerState:ASTExtraPlayerState,TemplateId:int32,Location:FVector,StateID:int32,MarkIndex:int32)
+---@field UpdateMiniMapMarkGloballyByID:fun(InstanceId:int32,Location:FVector,StateID:int32)
+---@field UpdateMiniMapMarkGlobally:fun(WorldObject:UObject,Location:FVector,StateID:int32,MarkIndex:int32)
+---@field AddMiniMapMarkGloballyByID:fun(InstanceId:int32,TemplateId:int32,Location:FVector,StateID:int32)
+---@field AddMiniMapMarkGlobally:fun(WorldObject:UObject,TemplateId:int32,Location:FVector,StateID:int32,MarkIndex:int32)
+---@field UpdateMiniMapMark:fun(MarkRange:EMiniMarkRange,SyncData:FMarkSyncDetail,PlayerState:ASTExtraPlayerState)
+---@field AddMiniMapMark:fun(MarkRange:EMiniMarkRange,SyncData:FMarkSyncDetail,PlayerState:ASTExtraPlayerState)
+---@field GetMiniMapMarkerInstance fun(InWorldContextObject:UObject):UGameMiniMapMarker
+---@field MarkerObjectMapClearTime float
+---@field MarkIntanceId int32
+---@field MarkerObjectMapping ULuaMapHelper
+---@field MiniMapBridgeList ULuaArrayHelper
+---@field PendingSyncDataList ULuaArrayHelper
+---@field PendingAddMarkList ULuaMapHelper

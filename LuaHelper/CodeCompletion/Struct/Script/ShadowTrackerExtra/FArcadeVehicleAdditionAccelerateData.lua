@@ -1,0 +1,5 @@
+---@class FArcadeVehicleAdditionAccelerateData
+---@field AccelerateType EArcadeVehicleAdditionAccelerateType
+---@field AccelerateTime float
+---@field AccelerateFactor float
+---@field MaxSpeedInKm float

@@ -1,0 +1,6 @@
+---@class EVehicleShootWeaponCalculatorType
+---@field EVWCalculator_None int32
+---@field EVWCalculator_BaseShootWeapon int32
+---@field EVWCalculator_TurretClassic int32
+---@field EVWCalculator_TurretSeparateControl int32
+---@field EVWCalculator_HelicopterClassic int32

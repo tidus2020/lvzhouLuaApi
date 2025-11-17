@@ -1,0 +1,3 @@
+---@class UPESkillCondition_Custom:UPESkillConditionBase
+---@field CheckCondition:fun():bool
+---@field LuaFunction FBindFunctionSelector

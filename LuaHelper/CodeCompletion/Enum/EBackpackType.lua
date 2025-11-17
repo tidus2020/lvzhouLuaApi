@@ -1,0 +1,6 @@
+---@class EBackpackType
+---@field None int32
+---@field BigWorld int32
+---@field Home int32
+---@field Common int32
+---@field MagicBattle int32

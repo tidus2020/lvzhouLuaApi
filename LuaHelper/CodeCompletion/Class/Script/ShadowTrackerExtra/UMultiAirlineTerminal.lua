@@ -1,0 +1,14 @@
+---@class UMultiAirlineTerminal:UActorComponent
+---@field GetLuaModule:fun():FString
+---@field GetExtraAirline fun(PlayerState:ASTExtraPlayerState,Infos:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field GetSelfAirline fun(PlayerState:ASTExtraPlayerState,Info:FAirlineParamInfo):bool,FAirlineParamInfo
+---@field OnRep_ExtraAirlineParams:fun()
+---@field OnRep_SelfAirlineParam:fun()
+---@field SelfAirlineParam FAirlineParamInfo
+---@field ExtraAirlineParams ULuaArrayHelper
+---@field OnSelfAirlineStartDelegate ULuaMulticastDelegateOnSelfAirlineStartDelegate
+---@field OnExtraAirlinesStartDelegate ULuaMulticastDelegateOnExtraAirlinesStartDelegate
+---@field OnSelfAirlineChanged ULuaMulticastDelegateOnSelfAirlineChanged
+---@field OnExtraAirlinesChanged ULuaMulticastDelegateOnExtraAirlinesChanged
+---@field OwnerState ASTExtraPlayerState
+---@field OwnerController ASTExtraPlayerController

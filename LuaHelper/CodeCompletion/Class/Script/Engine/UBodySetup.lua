@@ -1,0 +1,26 @@
+---@class UBodySetup:UObject
+---@field AggGeom FKAggregateGeom
+---@field BoneName FName
+---@field PhysicsType EPhysicsType
+---@field bAlwaysFullAnimWeight_DEPRECATED uint8
+---@field bConsiderForBounds uint8
+---@field bMeshCollideAll uint8
+---@field bDoubleSidedGeometry uint8
+---@field bGenerateNonMirroredCollision uint8
+---@field bSharedCookedData uint8
+---@field bGenerateMirroredCollision uint8
+---@field PhysMaterial UPhysicalMaterial
+---@field bUsedPhysSimpleStaticMesh uint8
+---@field PhysSimpleStaticMeshList ULuaArrayHelper
+---@field CollisionReponse EBodyCollisionResponse
+---@field bCollisionPerShape uint8
+---@field SphereCollisionEnabledList ULuaArrayHelper
+---@field CapsuleCollisionEnabledList ULuaArrayHelper
+---@field BoxCollisionEnabledList ULuaArrayHelper
+---@field ConvexCollisionEnabledList ULuaArrayHelper
+---@field TriMeshesCollisionEnabledList ULuaArrayHelper
+---@field CollisionTraceFlag ECollisionTraceFlag
+---@field DefaultInstance FBodyInstance
+---@field WalkableSlopeOverride FWalkableSlopeOverride
+---@field BuildScale_DEPRECATED float
+---@field BuildScale3D FVector

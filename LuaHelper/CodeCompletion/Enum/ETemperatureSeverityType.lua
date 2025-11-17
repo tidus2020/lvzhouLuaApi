@@ -1,0 +1,7 @@
+---@class ETemperatureSeverityType
+---@field Unknown int32
+---@field Good int32
+---@field Bad int32
+---@field Serious int32
+---@field Critical int32
+---@field NumSeverities int32

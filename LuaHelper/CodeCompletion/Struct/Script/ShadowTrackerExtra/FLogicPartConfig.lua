@@ -1,0 +1,2 @@
+---@class FLogicPartConfig
+---@field Object UBasicLogicPart

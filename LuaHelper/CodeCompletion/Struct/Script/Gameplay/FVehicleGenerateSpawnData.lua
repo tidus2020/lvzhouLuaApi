@@ -1,0 +1,7 @@
+---@class FVehicleGenerateSpawnData
+---@field KeyID int32
+---@field VehicleType FString
+---@field VehicleSubType FString
+---@field VehiclePath FString
+---@field VehicleWeight int32
+---@field SnapFloor bool

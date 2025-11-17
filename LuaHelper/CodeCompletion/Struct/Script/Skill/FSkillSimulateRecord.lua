@@ -1,0 +1,4 @@
+---@class FSkillSimulateRecord
+---@field SimulateKeyWord FString
+---@field SimulateValue FString
+---@field RecordTime float

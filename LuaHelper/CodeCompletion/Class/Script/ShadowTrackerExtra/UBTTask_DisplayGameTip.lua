@@ -1,0 +1,4 @@
+---@class UBTTask_DisplayGameTip:UBTTaskNode
+---@field TargetPlayerKey FBlackboardKeySelector
+---@field TipsID int32
+---@field bReliable bool

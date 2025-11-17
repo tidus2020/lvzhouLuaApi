@@ -1,0 +1,5 @@
+---@class UCustomizedDeciCtrlDiffPlantOption:UCustomizedDeciCtrlDiffBaseOption
+---@field Tasks ULuaMapHelper
+---@field Params ULuaArrayHelper
+---@field bImportNewMesh bool
+---@field bForceInsertLOD bool

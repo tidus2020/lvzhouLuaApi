@@ -1,0 +1,26 @@
+---@class UBlockySearchResultPanel:UUAEUserWidget
+---@field FilterOutSearchResultToShow:fun(VisibleType:ESearchResultVisibleType)
+---@field ToggleGraphResults:fun(InGraph:UBlockyGraph)
+---@field FocusToBlock:fun(InGraph:UBlockyGraph,InBlock:UBlockBase)
+---@field OnGraphBlocksCreated:fun(Widget:UWidget,Index:int32)
+---@field RefreshGraphBlocksWidgets:fun()
+---@field UpdateGraphContentSize:fun()
+---@field ScrollToCategory:fun(CategoryIndex:int32,GraphCategory:bool)
+---@field DrawBottomDelta float
+---@field HorizontalMoveCheckDelta float
+---@field VerticalMoveCheckDelta float
+---@field ListItemAtPoint UBlockyBlockListItemObject
+---@field ListItemIndexAtPoint int32
+---@field FoundResults UBlockyMenuItemObject_Search
+---@field BlocksContainer USpacer
+---@field GraphBlocksContainer UBlockyLuaLoopScrollBox_MultiItem
+---@field GraphBlocksWidgetType UClass
+---@field GraphItemBlockWidgetType UClass
+---@field GraphData UBlockyGraphData
+---@field TabContainer UScrollBox
+---@field bShowComment bool
+---@field LastSelectedGraph UBlockyGraph
+---@field LastSelectedBlock UBlockBase
+---@field CollapsedGraphs ULuaArrayHelper
+---@field ItemObjectList ULuaArrayHelper
+---@field SearchResultVisibleType ESearchResultVisibleType

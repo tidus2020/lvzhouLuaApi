@@ -1,0 +1,2 @@
+---@class FBTTaskMoveAroundMemory
+---@field FocusActor AActor

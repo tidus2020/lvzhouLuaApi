@@ -1,0 +1,5 @@
+---@class FMeleeAttackBoxConfigWithSocket
+---@field AttackBoxSocket FName
+---@field AttackBoxRelativeLoc FVector
+---@field AttackBoxRelativeRot FRotator
+---@field AttackBoxExtent FVector

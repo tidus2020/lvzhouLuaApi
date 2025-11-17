@@ -1,0 +1,4 @@
+---@class USTNewbieGuideConditionBase:UObject
+---@field ReconnectRecover:fun():bool
+---@field IsOK:fun():bool
+---@field OwnerController AController

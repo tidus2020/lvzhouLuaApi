@@ -1,0 +1,2 @@
+---@class UScreenAppearanceProvider_NearDeath:UScreenAppearanceProvider_Plane
+---@field MaterialParamName FName

@@ -1,0 +1,27 @@
+---@class UEntiremapExMgr:UObject
+---@field CampToolRefrehTMsInfo:fun(isShow:bool)
+---@field CampToolChangeUI:fun(isOpen:bool)
+---@field CampToolRefreshUI:fun()
+---@field CampToolChangeVertBox:fun()
+---@field CampDisappearAirLine:fun()
+---@field EntireMapShowVertLine:fun(isShow:bool)
+---@field EntireMapShowAirLine:fun(isShow:bool)
+---@field GetContentUIByKeyName:fun(KeyName:FString):UUAEUserWidget
+---@field OnNewButtonSelect:fun(ID:int32)
+---@field DestroyNewExUI_Dynamic:fun(Key:FString)
+---@field CreateNewExUI_Dynamic:fun(Key:FString)
+---@field GetSubExtendWidgetByType:fun(inType:EMapExUIType):UUAEUserWidget
+---@field OnCreateAllExUIFinished__DelegateSignature:fun()
+---@field pController ASTExtraPlayerController
+---@field pEntiremapWidget UEntireMapWidget
+---@field pEntiremapExtendToolsWidget UEntireMapExtendTools
+---@field OnCreateAllExUIFinished ULuaMulticastDelegateOnCreateAllExUIFinished
+---@field pSeasonTaskWidget USeasonTaskWidget
+---@field pSeasonTaskUISource USeasonTaskUISource
+---@field pCampToolWidget UCampToolWidget
+---@field pActionWidget UUAEUserWidget
+---@field pEscapeTaskWidget UUAEUserWidget
+---@field MapExOpenState EMapExOpenState
+---@field NewButtonState int32
+---@field NewTabUIMap ULuaMapHelper
+---@field NewContentUIMap ULuaMapHelper

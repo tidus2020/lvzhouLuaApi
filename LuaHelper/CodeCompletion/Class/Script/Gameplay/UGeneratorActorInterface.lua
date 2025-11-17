@@ -1,0 +1,5 @@
+---@class UGeneratorActorInterface:UInterface
+---@field SetupPickUpGenerationDetail:fun(InPickUpGenerationDetail:FPickUpGenerationDetail)
+---@field InitData:fun(ItemCount:int32,SpotIndex:int32,TriggerActionHost:UObject,IsDropLifeTime:bool,DropLifeTime:float)
+---@field SetExtendData:fun(Key:FString,Value:int32)
+---@field InitDataNew:fun(ItemCount:int32,Value:FString,Category:FString,RepeatGenerateItem:bool,SpotDataIndex:int32)

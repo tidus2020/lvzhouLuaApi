@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTargetPerceptionUpdated
+---@field Add:fun(Callback:fun(Actor:AActor,Stimulus:FAIStimulus),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Actor:AActor,Stimulus:FAIStimulus),DelegateWrapper:UObject)

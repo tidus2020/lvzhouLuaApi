@@ -1,0 +1,12 @@
+---@class UUGCMobilePropertyEditor:UObject
+---@field CreateDetailViewWidget:fun():UUGCMobileDetailViewWidget
+---@field FindPropertyWidgetClass_ReturnString:fun(PropertyHandle:FUGCMobileBPPropertyHandle):FString
+---@field GetWidgetCache:fun():UUGCMobileWidgetCache
+---@field OnPostPropertyChangedDelegate__DelegateSignature:fun(DetailViewWidget:UUGCMobileDetailViewWidget,PropertyWidget:UUGCMobilePropertyWidget,PropertyChangedType:EUGCMobilePropertyChangedType)
+---@field OnPrePropertyChangedDelegate__DelegateSignature:fun(DetailViewWidget:UUGCMobileDetailViewWidget,PropertyWidget:UUGCMobilePropertyWidget)
+---@field PropertyWidgetConfigAsset UUGCMobilePropertyWidgetConfigAsset
+---@field WidgetCache UUGCMobileWidgetCache
+---@field DetailViewWidgetClass UClass
+---@field PropertyCache FUGCMobileBPPropertyCache
+---@field OnPrePropertyChangedDelegate ULuaMulticastDelegateOnPrePropertyChangedDelegate
+---@field OnPostPropertyChangedDelegate ULuaMulticastDelegateOnPostPropertyChangedDelegate

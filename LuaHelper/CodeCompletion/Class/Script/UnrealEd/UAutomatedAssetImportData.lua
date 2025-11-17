@@ -1,0 +1,9 @@
+---@class UAutomatedAssetImportData:UObject
+---@field GroupName FString
+---@field Filenames ULuaArrayHelper
+---@field DestinationPath FString
+---@field FactoryName FString
+---@field bReplaceExisting bool
+---@field bSkipReadOnly bool
+---@field Factory UFactory
+---@field LevelToLoad FString

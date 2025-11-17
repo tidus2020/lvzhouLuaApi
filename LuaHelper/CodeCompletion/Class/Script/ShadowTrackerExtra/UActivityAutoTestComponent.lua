@@ -1,0 +1,29 @@
+---@class UActivityAutoTestComponent:UActorComponent
+---@field OnRemoveNewPC:fun(NewPC:APlayerController)
+---@field OnAddNewPC:fun(NewPC:APlayerController)
+---@field GetControllerGetter:fun():UControllerGetter
+---@field ReturnPC:fun(AreaNumber:int32,returnPCs:ULuaArrayHelper)
+---@field RequestUseSpecialPC:fun(InPC:APlayerController):int32
+---@field RequestIdlePC:fun(AreaNumber:int32,Count:int32):ULuaMapHelper
+---@field GetAreaIndex:fun(InPC:APlayerController):int32
+---@field ReturnAreaIndex:fun(InPC:APlayerController)
+---@field RequestAreaIndex:fun(InPC:APlayerController):int32
+---@field PlanningControllerRegional:fun(InAreaList:ULuaArrayHelper):ULuaArrayHelper
+---@field ReturnActivity:fun(Activity:AActor,AreaNumber:int32)
+---@field RequestActivity:fun(AreaNumber:int32,ActivityClassName:FName):AActor
+---@field CollectActivityWithRegional:fun(InAreaList:ULuaArrayHelper):ULuaArrayHelper
+---@field NoHurtTeleportCharacter:fun(PlayerController:ASTExtraPlayerController,Location:FVector,DisableFallingDamageTime:float)
+---@field OverTest:fun(SponsorPC:APlayerController)
+---@field RequestTestByClassPath:fun(ExampleClassPath:FString,SponsorPC:APlayerController,TestParams:FString)
+---@field RequestTest:fun(ExampleID:int32,SponsorPC:APlayerController)
+---@field TestingPCKey ULuaArrayHelper
+---@field ExampleClassConfigs ULuaArrayHelper
+---@field ActivityList ULuaMapHelper
+---@field AreaListConfig ULuaArrayHelper
+---@field AreaListForEditorTest ULuaArrayHelper
+---@field AreaList ULuaArrayHelper
+---@field PCManagerType EAT_PCManagerType
+---@field TeleportPcHeight float
+---@field RegionalPCList ULuaMapHelper
+---@field PC2AreaNumber ULuaMapHelper
+---@field ControllerGetter UControllerGetter

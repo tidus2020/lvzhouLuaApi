@@ -1,0 +1,1 @@
+---@class FVector_NetQuantizeNormal

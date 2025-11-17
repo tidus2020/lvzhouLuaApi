@@ -1,0 +1,3 @@
+---@class UGameTestTaskEventNode:UUniversalTaskActionNodeEvent
+---@field InputKey FKey
+---@field bListeningKeyPress bool

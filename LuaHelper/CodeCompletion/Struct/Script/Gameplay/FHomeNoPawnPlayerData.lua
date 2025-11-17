@@ -1,0 +1,3 @@
+---@class FHomeNoPawnPlayerData
+---@field UID int64
+---@field Loc int64

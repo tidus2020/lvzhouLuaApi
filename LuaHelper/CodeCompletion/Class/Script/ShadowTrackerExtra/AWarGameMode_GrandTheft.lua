@@ -1,0 +1,9 @@
+---@class AWarGameMode_GrandTheft:AWarGameMode
+---@field GetLastDamageCauser:fun(LastDamageCauserPlayerKey:uint32):ASTExtraPlayerController
+---@field UpdateCharacterAttrModifier:fun(PC:ASTExtraPlayerController)
+---@field GetItemScore:fun(ItemSpecificID:int32):int32
+---@field HandlePlayerPickupItem:fun(ItemID:int32,Count:int32,PC:ASTExtraPlayerController)
+---@field ConfigScoreItems ULuaArrayHelper
+---@field GunsDamageModifierCurve UCurveFloat
+---@field GrenadeDamageModifierCurve UCurveFloat
+---@field MeleeDamageModifierCurve UCurveFloat

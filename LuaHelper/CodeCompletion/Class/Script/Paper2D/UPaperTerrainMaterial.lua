@@ -1,0 +1,3 @@
+---@class UPaperTerrainMaterial:UDataAsset
+---@field Rules ULuaArrayHelper
+---@field InteriorFill UPaperSprite

@@ -1,0 +1,3 @@
+---@class UBTTask_DestoryActor:UBTTaskNode
+---@field DestoryActor FBlackboardKeySelector
+---@field DelayTime float

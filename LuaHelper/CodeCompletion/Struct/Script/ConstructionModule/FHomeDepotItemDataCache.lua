@@ -1,0 +1,3 @@
+---@class FHomeDepotItemDataCache
+---@field IDToInstanceMap ULuaMapHelper
+---@field TypeToInstanceMap ULuaMapHelper

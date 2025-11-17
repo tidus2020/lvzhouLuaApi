@@ -1,0 +1,27 @@
+---@class FClientJumpFlow
+---@field ClientStartTime int64
+---@field MrpcsFlow ULuaArrayHelper
+---@field MapName FString
+---@field Weatherid int8
+---@field GameStartTime int64
+---@field StartJumpTime uint32
+---@field EndJumpTime uint32
+---@field PlayerJumpTime uint32
+---@field PlayerOpenTime uint32
+---@field PlayerLandTime uint32
+---@field PlayerJumpPositionX int32
+---@field PlayerJumpPositionY int32
+---@field PlayerJumpPositionZ int32
+---@field PlaneJumpPositionX int32
+---@field PlaneJumpPositionY int32
+---@field PlaneJumpPositionZ int32
+---@field PlayerLandPositionX int32
+---@field PlayerLandPositionY int32
+---@field PlayerLandPositionZ int32
+---@field PlayerLandDistance uint32
+---@field PlayerSpeedMax1 uint32
+---@field PlayerSpeedMax2 uint32
+---@field GVoiceTeamID FString
+---@field GVoiceRoomID FString
+---@field GVoiceTeamMemberID int32
+---@field GVoiceRoomMemberID int32

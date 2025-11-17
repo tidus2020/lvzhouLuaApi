@@ -1,0 +1,3 @@
+---@class FLobbyAnimConfigData
+---@field SceneType ECharacterShowSceneType
+---@field LobbyAnimData ULuaArrayHelper

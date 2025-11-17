@@ -1,0 +1,13 @@
+---@class UParticleModuleLight:UParticleModuleLightBase
+---@field bUseInverseSquaredFalloff bool
+---@field bAffectsTranslucency bool
+---@field bPreviewLightRadius bool
+---@field SpawnFraction float
+---@field ColorScaleOverLife FRawDistributionVector
+---@field BrightnessOverLife FRawDistributionFloat
+---@field RadiusScale FRawDistributionFloat
+---@field LightExponent FRawDistributionFloat
+---@field LightingChannels FLightingChannels
+---@field VolumetricScatteringIntensity float
+---@field bHighQualityLights bool
+---@field bShadowCastingLights bool

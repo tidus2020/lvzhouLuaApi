@@ -1,0 +1,4 @@
+---@class FPointColumnManager
+---@field MapIndex int64
+---@field StructureColumnPointMap ULuaArrayHelper
+---@field ColumnProxysMap ULuaMapHelper

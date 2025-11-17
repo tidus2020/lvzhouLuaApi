@@ -1,0 +1,7 @@
+---@class UTaskAction_VectorCacheChanged:UTaskAction_Base
+---@field ParamSrcType ETaskParamSrcType
+---@field ParamKeySelector FTriggerEventParamKeySelector
+---@field ParamValueBlueprint FVector
+---@field TaskTableParamType EUniversalTaskTableParamType
+---@field BBKeySelector FTaskBlackboardKeySelector
+---@field BBOperation ETaskBBOperType

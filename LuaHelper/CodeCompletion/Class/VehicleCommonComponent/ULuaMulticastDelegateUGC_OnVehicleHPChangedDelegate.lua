@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUGC_OnVehicleHPChangedDelegate
+---@field Add:fun(Callback:fun(HP:float,HPMax:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HP:float,HPMax:float),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class UUAESkillPicker_ExplosionFinder:UUAESkillPicker
+---@field Finder TScriptInterface
+---@field bUseMeleeAttackDamageStrategyCheck bool

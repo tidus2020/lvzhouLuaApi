@@ -1,0 +1,2 @@
+---@class AHierarchicalLODVolume:AVolume
+---@field bIncludeOverlappingActors bool

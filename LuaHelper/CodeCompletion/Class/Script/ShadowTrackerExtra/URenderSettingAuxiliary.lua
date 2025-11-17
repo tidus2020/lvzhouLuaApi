@@ -1,0 +1,19 @@
+---@class URenderSettingAuxiliary:UBlueprintFunctionLibrary
+---@field SetGISwitch fun(SetValue:int32)
+---@field SetUserUIViewScale fun(SetValue:int32)
+---@field JudgeRenderSettingExecuteFlag fun(Applying:FRenderQualitySettings,DstSet:FRenderQualitySettings):bool,FRenderQualitySettings,FRenderQualitySettings
+---@field SetCurrentMapSupportUltimateHighRuntime fun(bSupport:bool)
+---@field GetCurrentMapSupportUltimateHighRuntime fun():bool
+---@field ExecuteUltimateHighBasicCVars fun():bool
+---@field ExecuteUltimateHighCVars fun():bool
+---@field GetRenderAspectRatio fun():ERenderAspectRatio
+---@field SetRenderAspectRatio fun(AspectRatioMode:ERenderAspectRatio,InObj:UObject)
+---@field InitRenderAspectRatio fun()
+---@field GetCampPriorityResolution fun():float
+---@field IsForceHighResolutionRenderLevel fun(RenderLevel:int32):bool
+---@field IsUIUpToHighResolutionRenderLevelSupport fun(RenderLevel:int32):bool
+---@field SetUISwitchFloatState fun(SwitchDesc:FString,SwitchFloatValue:float):bool
+---@field GetUISwitchFloatState fun(SwitchDesc:FString):float
+---@field SetUISwitchState fun(SwitchDesc:FString,SwitchValue:int32):bool
+---@field GetUISwitchState fun(SwitchDesc:FString):int32
+---@field GetUISwitchEnableShowFlag fun(SwitchDesc:FString):int32

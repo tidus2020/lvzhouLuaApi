@@ -1,0 +1,7 @@
+---@class UUGCMobile_RTEGM:UActorComponent
+---@field DispatchGM:fun(GMValue:FString,InParam:FString)
+---@field GetRTEMgr:fun():UUGCMobile_RTEManager
+---@field Get fun():UUGCMobile_RTEGM
+---@field GetLuaModule:fun():FString
+---@field LuaPath FString
+---@field BpClassPath FString

@@ -1,0 +1,6 @@
+---@class UWidgetSkinBlueprint:UWidgetBlueprint
+---@field DefaultWidgetTree UWidgetTree
+---@field ReadOnlyWidgetTree UWidgetTree
+---@field SkinAnimations ULuaArrayHelper
+---@field StatMessageList ULuaArrayHelper
+---@field WidgetSkinScannerClass UClass

@@ -1,0 +1,2 @@
+---@class FUGCMobileInitializeSceneMessage
+---@field Driver UUGCMobileCoreDriver

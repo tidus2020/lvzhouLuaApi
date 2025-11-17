@@ -1,0 +1,2 @@
+---@class FNameToGenerate
+---@field NameToGenerate ULuaMapHelper

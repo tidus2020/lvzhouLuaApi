@@ -1,0 +1,4 @@
+---@class FSyncDriftNIO
+---@field SyncID int32
+---@field TimeStamp float
+---@field Value float

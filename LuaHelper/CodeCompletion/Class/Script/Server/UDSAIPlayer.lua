@@ -1,0 +1,3 @@
+---@class UDSAIPlayer:UDSPlayer
+---@field ExtractGameModeAIPlayerParams:fun():FGameModeAIPlayerParams
+---@field GetLuaModule:fun():FString

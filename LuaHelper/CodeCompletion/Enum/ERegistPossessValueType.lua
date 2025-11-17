@@ -1,0 +1,13 @@
+---@class ERegistPossessValueType
+---@field Custom int32
+---@field DefaultInteracting int32
+---@field DefaultSkill int32
+---@field Transform int32
+---@field ShowUIInteracting int32
+---@field StrongInteracting int32
+---@field PassiveSkill int32
+---@field MovementModeSkill int32
+---@field ForcedPerformance int32
+---@field AIFollow int32
+---@field InstantTrigger int32
+---@field NewInteracting int32

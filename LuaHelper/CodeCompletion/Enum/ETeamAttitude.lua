@@ -1,0 +1,4 @@
+---@class ETeamAttitude
+---@field Friendly int32
+---@field Neutral int32
+---@field Hostile int32

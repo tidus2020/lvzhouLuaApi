@@ -1,0 +1,16 @@
+---@class FAnimPhysConstraintSetup_UE5
+---@field LinearXLimitType AnimPhysLinearConstraintType_UE5
+---@field LinearYLimitType AnimPhysLinearConstraintType_UE5
+---@field LinearZLimitType AnimPhysLinearConstraintType_UE5
+---@field LinearAxesMin FVector
+---@field LinearAxesMax FVector
+---@field AngularConstraintType AnimPhysAngularConstraintType_UE5
+---@field TwistAxis AnimPhysTwistAxis
+---@field AngularTargetAxis AnimPhysTwistAxis
+---@field ConeAngle float
+---@field AngularXAngle_DEPRECATED float
+---@field AngularYAngle_DEPRECATED float
+---@field AngularZAngle_DEPRECATED float
+---@field AngularLimitsMin FVector
+---@field AngularLimitsMax FVector
+---@field AngularTarget FVector

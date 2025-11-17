@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponDurabilityChangeDelegate
+---@field Add:fun(Callback:fun(CurDurability:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurDurability:float),DelegateWrapper:UObject)

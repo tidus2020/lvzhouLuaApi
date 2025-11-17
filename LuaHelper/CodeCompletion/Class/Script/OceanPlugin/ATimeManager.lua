@@ -1,0 +1,45 @@
+---@class ATimeManager:AActor
+---@field CalculateMoonPhase:fun():float
+---@field CalculateMoonAngle:fun():FRotator
+---@field CalculateSunAngle:fun():FRotator
+---@field IncrementTime:fun(deltaSeconds:float)
+---@field IsLeapYear:fun(year:int32):bool
+---@field GetYearPhase:fun():float
+---@field GetDayPhase:fun():float
+---@field SetCurrentLocalTime:fun(time:float)
+---@field GetElapsedDayInMinutes:fun():float
+---@field GetDaysInMonth:fun(year:int32,month:int32):int32
+---@field GetDaysInYear:fun(year:int32):int32
+---@field GetDayOfYear:fun(time:FTimeDate):int32
+---@field InitializeCalendar:fun(time:FTimeDate)
+---@field CurrentLocalTime FTimeDate
+---@field Latitude float
+---@field Longitude float
+---@field OffsetUTC int32
+---@field OffsetDST int32
+---@field bAllowDaylightSavings bool
+---@field bDaylightSavingsActive bool
+---@field TimeScaleMultiplier float
+---@field SolarTime float
+---@field LocalClockTime float
+---@field TimeCorrection float
+---@field LSTM int32
+---@field DayOfYear int32
+---@field EoT float
+---@field SolarAltAngle float
+---@field SolarDeclination float
+---@field SolarAzimuth float
+---@field SolarHRA float
+---@field SiderealTime float
+---@field LunarAltAngle float
+---@field LunarHRA float
+---@field LunarDeclination float
+---@field LunarAzimuth float
+---@field LunarRightAsc float
+---@field LunarElapsedDays float
+---@field EcLongitude float
+---@field EcLatitude float
+---@field EcDistance float
+---@field PartL float
+---@field PartM float
+---@field PartF float

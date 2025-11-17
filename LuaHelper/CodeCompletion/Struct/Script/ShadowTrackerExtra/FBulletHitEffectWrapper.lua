@@ -1,0 +1,2 @@
+---@class FBulletHitEffectWrapper
+---@field Effect UBulletHitActionEffectBase

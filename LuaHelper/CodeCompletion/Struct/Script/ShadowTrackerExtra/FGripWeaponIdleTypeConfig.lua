@@ -1,0 +1,6 @@
+---@class FGripWeaponIdleTypeConfig
+---@field TypeName FString
+---@field GripWeaponIdleAnimArray ULuaArrayHelper
+---@field GripWeaponWingIdleAnimArray ULuaMapHelper
+---@field bEnableWeaponOffset bool
+---@field WeaponOffsetTransArray ULuaArrayHelper

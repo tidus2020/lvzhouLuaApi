@@ -1,0 +1,3 @@
+---@class UUAESkillAction_MultiJump:UUAESkillAction
+---@field bJumpFailedStopSkill bool
+---@field JumpSuccessString FString

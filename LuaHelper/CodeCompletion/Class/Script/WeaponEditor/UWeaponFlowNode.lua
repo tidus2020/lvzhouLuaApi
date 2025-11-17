@@ -1,0 +1,11 @@
+---@class UWeaponFlowNode:UObject
+---@field IsNodeActive:fun():bool
+---@field GetRuntimeOutputPinNumber:fun():int32
+---@field GetParentNode:fun():UWeaponFlowNode
+---@field GetFollowNodesByPinIndex:fun(PinIndex:int32):ULuaArrayHelper
+---@field OnEndPlay:fun()
+---@field OnBeginPlay:fun()
+---@field NodeGuid FGuid
+---@field OwnerWeaponFlow UWeaponFlow
+---@field ParentNode UWeaponFlowNode
+---@field OutputPinList ULuaArrayHelper

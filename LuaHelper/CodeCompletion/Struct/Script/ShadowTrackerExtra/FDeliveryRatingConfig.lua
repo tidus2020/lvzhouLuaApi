@@ -1,0 +1,3 @@
+---@class FDeliveryRatingConfig
+---@field DeliveryInterval float
+---@field RightRatingSection float

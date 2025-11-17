@@ -1,0 +1,5 @@
+---@class EHomeStoreItemType
+---@field UnknowType int32
+---@field Wallpaper int32
+---@field FloorWallpaper int32
+---@field RoofWallpaper int32

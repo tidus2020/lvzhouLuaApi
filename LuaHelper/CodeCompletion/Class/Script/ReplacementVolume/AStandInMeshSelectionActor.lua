@@ -1,0 +1,2 @@
+---@class AStandInMeshSelectionActor:AActor
+---@field DrawSphereComponent UDrawSphereComponent

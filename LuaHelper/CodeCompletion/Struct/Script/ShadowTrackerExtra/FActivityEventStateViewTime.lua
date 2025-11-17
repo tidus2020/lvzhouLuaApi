@@ -1,0 +1,4 @@
+---@class FActivityEventStateViewTime
+---@field Hour int32
+---@field Minute int32
+---@field Second int32

@@ -1,0 +1,15 @@
+---@class UColumnProxyTypeData:UObject
+---@field GetActor:fun():AActor
+---@field SetActor:fun(InColumnActor:AActor,ID:int32)
+---@field ShouldUpdateColumnByNum:fun(TriggerNum:int32,CurrentID:int32,GroupID:ULuaSetHelper):bool
+---@field GetConnectedStructureNum:fun():int32
+---@field GetMaxPriorityID:fun():int32
+---@field GetMaxPriority:fun(OutMaxPriority:int32,OutMaxPriorityID:int32,StructureItemInfos:ULuaMapHelper):int32:int32
+---@field ShouldUpdate:fun(StructureItemInfos:ULuaMapHelper):bool
+---@field RemoveStructure:fun(StructureID:int32,StructureItemInfos:ULuaMapHelper)
+---@field AddStructure:fun(StructureID:int32,StructureItemInfos:ULuaMapHelper)
+---@field ColumnActor AActor
+---@field CurrentBuildID int32
+---@field MaxPriorityID int32
+---@field MaxPriority int32
+---@field ConnectedStructures ULuaMapHelper

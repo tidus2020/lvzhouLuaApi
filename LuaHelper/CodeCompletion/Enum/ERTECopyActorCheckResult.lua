@@ -1,0 +1,9 @@
+---@class ERTECopyActorCheckResult
+---@field CopyCheck_Success int32
+---@field CopyCheck_Nullptr int32
+---@field CopyCheck_OutOfCapacity int32
+---@field CopyCheck_OutOfCount int32
+---@field CopyCheck_Invalid int32
+---@field CopyCheck_Skip int32
+---@field CopyCheck_OutOfCombinationChildrenCount int32
+---@field CopyCheck_OutOfMotionComponents int32

@@ -1,0 +1,4 @@
+---@class UAIAsyncTaskBlueprintProxy:UObject
+---@field OnMoveCompleted:fun(RequestID:FAIRequestID,MovementResult:EPathFollowingResult)
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFail ULuaMulticastDelegateOnFail

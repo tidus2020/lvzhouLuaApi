@@ -1,0 +1,3 @@
+---@class FGeneric_SetSkillTask_SkillInfo
+---@field SlotGameplayTag FGameplayTag
+---@field PEClass UClass

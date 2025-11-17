@@ -1,0 +1,3 @@
+---@class EAIStatTeamBehavior
+---@field GATHER int32
+---@field DISPERSE int32

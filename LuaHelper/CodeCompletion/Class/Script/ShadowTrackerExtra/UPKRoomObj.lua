@@ -1,0 +1,49 @@
+---@class UPKRoomObj:UObject
+---@field GetOwnerRegion:fun():APKActivateActor
+---@field ForceUpdateScore:fun()
+---@field TryEndPK:fun()
+---@field AddPKTimes:fun(InTimes:float)
+---@field ChangeMinBeginNum:fun(InNum:int32)
+---@field GetRoomInfo:fun():FRoomUIItemInfo
+---@field OnPlayerFinishPK:fun(playerkey:uint32,Score:FPKRoomTempScore)
+---@field OnPlayerQuiteDuringPK:fun(playerkey:uint32,Score:FPKRoomTempScore)
+---@field BP_Init:fun()
+---@field UpdatePlayRankInfos:fun():ULuaArrayHelper
+---@field Update:fun(DeltaTime:float)
+---@field EndRemovePlayers:fun()
+---@field DestroyRoom:fun()
+---@field BP_FightingToWaiting:fun()
+---@field BP_CheckNeedEnterWaitingList:fun():bool
+---@field BPEndPK:fun()
+---@field EndPK:fun()
+---@field DownCountForBegin:fun()
+---@field BPBeginPK:fun()
+---@field BeginPK:fun()
+---@field ChangeOwner:fun(PC:ASTExtraPlayerController)
+---@field RemovePlayer:fun(PC:ASTExtraPlayerController)
+---@field AddPlayer:fun(PC:ASTExtraPlayerController)
+---@field Init:fun(roomID:int32,InRoomType:int32,InTotalTime:int32,InOwnerRegion:APKActivateActor)
+---@field RoomID int32
+---@field OwnerRegion APKActivateActor
+---@field DataClass UClass
+---@field PlayerList ULuaArrayHelper
+---@field PlayerPKStates ULuaArrayHelper
+---@field bNeedCheckWaiting bool
+---@field FinalScore ULuaArrayHelper
+---@field RoomOwner ASTExtraPlayerController
+---@field RepRoomInfo UPKRoomNetAlienationData
+---@field Condition UPKRoomSettleCondition
+---@field JoinCondition UPKRoomJoinCondition
+---@field AfterJoinProcess UPKRoomJoinedProcess
+---@field BeforeLeaveProcess UPKRoomJoinedProcess
+---@field NeedCheckTasks ULuaArrayHelper
+---@field OnRoomPKBeginDelegate ULuaMulticastDelegateOnRoomPKBeginDelegate
+---@field OnRoomPKEndDelegate ULuaMulticastDelegateOnRoomPKEndDelegate
+---@field UsingTime float
+---@field CostTime float
+---@field ContrustTime float
+---@field DownCountHandleCanQuit FTimerHandle
+---@field DownCountHandle FTimerHandle
+---@field ClearRelevantHandle FTimerHandle
+---@field AddTimes float
+---@field GMMinBeginNums int32

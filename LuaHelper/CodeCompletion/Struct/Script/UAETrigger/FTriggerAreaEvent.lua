@@ -1,0 +1,3 @@
+---@class FTriggerAreaEvent
+---@field EventKeySelector FTriggerEventKeySelector
+---@field EventParam ULuaArrayHelper

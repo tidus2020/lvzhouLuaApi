@@ -1,0 +1,4 @@
+---@class FGameplayDebuggerPlayerData
+---@field Controller UGameplayDebuggerLocalController
+---@field InputComponent UInputComponent
+---@field Replicator AGameplayDebuggerCategoryReplicator

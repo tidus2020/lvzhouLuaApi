@@ -1,0 +1,5 @@
+---@class FNewClassicVaultMontageType
+---@field MontageName FString
+---@field Direction uint8
+---@field MovementState uint8
+---@field FootStatus uint8

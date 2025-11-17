@@ -1,0 +1,1 @@
+---@class SCA_Material_Normal_C:USTExtraSCA_Materials

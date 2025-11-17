@@ -1,0 +1,2 @@
+---@class UUAESkillAction_PlayMontage_Jump:UUAESkillAction_PlayMontage_Pose
+---@field AnimMontage_Jump UAnimMontage

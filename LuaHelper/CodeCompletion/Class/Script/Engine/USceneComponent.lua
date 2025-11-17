@@ -1,0 +1,102 @@
+---@class USceneComponent:UActorComponent
+---@field SetDisableFppLayerRecursive:fun(bDisable:bool)
+---@field SetFppLayerRecursive:fun(InIsFppLayer:bool)
+---@field K2_SetMobility:fun(NewMobility:EComponentMobility)
+---@field K2_SetWorldLocationAndRotation:fun(NewLocation:FVector,NewRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field IsAbsoluteLocation:fun(ContainsParent:bool):bool
+---@field SetAbsolute:fun(bNewAbsoluteLocation:bool,bNewAbsoluteRotation:bool,bNewAbsoluteScale:bool)
+---@field K2_SetRelativeLocationAndRotation:fun(NewLocation:FVector,NewRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field GetPhysicsVolume:fun():APhysicsVolume
+---@field GetComponentLocal:fun(localTransform:FTransform):FTransform
+---@field GetComponentTransformViewTranslatedBP:fun():FTransform
+---@field SetForceFrameInterpolate:fun(InForceFrameInterpolate:bool)
+---@field IsForceFrameInterpolate:fun():bool
+---@field SetHiddenInGame:fun(NewHidden:bool,bPropagateToChildren:bool)
+---@field ToggleVisibility:fun(bPropagateToChildren:bool)
+---@field SetVisibility:fun(bNewVisibility:bool,bPropagateToChildren:bool,bForceNoPropagate:bool)
+---@field IsVisible:fun():bool
+---@field GetComponentVelocity:fun():FVector
+---@field DoesSocketExist:fun(InSocketName:FName):bool
+---@field GetSocketScale:fun(InSocketName:FName):FVector
+---@field GetSocketQuaternion:fun(InSocketName:FName):FQuat
+---@field GetSocketRotation:fun(InSocketName:FName):FRotator
+---@field GetSocketLocation:fun(InSocketName:FName):FVector
+---@field GetSocketTransform:fun(InSocketName:FName,TransformSpace:ERelativeTransformSpace):FTransform
+---@field GetAllSocketNames:fun():ULuaArrayHelper
+---@field K2_DetachFromComponent:fun(LocationRule:EDetachmentRule,RotationRule:EDetachmentRule,ScaleRule:EDetachmentRule,bCallModify:bool)
+---@field DetachFromParent:fun(bMaintainWorldPosition:bool,bCallModify:bool)
+---@field SnapTo:fun(InParent:USceneComponent,InSocketName:FName):bool
+---@field K2_AttachToComponent:fun(Parent:USceneComponent,SocketName:FName,LocationRule:EAttachmentRule,RotationRule:EAttachmentRule,ScaleRule:EAttachmentRule,bWeldSimulatedBodies:bool):bool
+---@field K2_AttachTo:fun(InParent:USceneComponent,InSocketName:FName,AttachType:EAttachLocation,bWeldSimulatedBodies:bool):bool
+---@field GetChildrenComponents:fun(bIncludeAllDescendants:bool,Children:ULuaArrayHelper):ULuaArrayHelper
+---@field GetChildComponent:fun(ChildIndex:int32):USceneComponent
+---@field GetNumChildrenComponents:fun():int32
+---@field GetParentComponents:fun(Parents:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAttachSocketName:fun():FName
+---@field GetAttachParent:fun():USceneComponent
+---@field IsAnySimulatingPhysics:fun():bool
+---@field IsSimulatingPhysics:fun(BoneName:FName):bool
+---@field GetRightVector:fun():FVector
+---@field GetUpVector:fun():FVector
+---@field GetForwardVector:fun():FVector
+---@field K2_GetComponentToWorld:fun():FTransform
+---@field K2_GetComponentScale:fun():FVector
+---@field K2_GetComponentRotation:fun():FRotator
+---@field K2_GetComponentLocation:fun():FVector
+---@field K2_AddWorldTransform:fun(DeltaTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddWorldRotation:fun(DeltaRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddWorldOffset:fun(DeltaLocation:FVector,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_SetWorldTransform:fun(NewTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field SetWorldScale3D:fun(NewScale:FVector)
+---@field K2_SetWorldRotation:fun(NewRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_SetWorldLocation:fun(NewLocation:FVector,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddLocalTransform:fun(DeltaTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddLocalRotation:fun(DeltaRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddLocalOffset:fun(DeltaLocation:FVector,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddRelativeRotation:fun(DeltaRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_AddRelativeLocation:fun(DeltaLocation:FVector,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field SetRelativeScale3D:fun(NewScale3D:FVector)
+---@field ResetRelativeTransform:fun()
+---@field GetRelativeTransform:fun():FTransform
+---@field K2_SetRelativeTransform:fun(NewTransform:FTransform,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_SetRelativeRotation:fun(NewRotation:FRotator,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field K2_SetRelativeLocation:fun(NewLocation:FVector,bSweep:bool,SweepHitResult:FHitResult,bTeleport:bool):FHitResult
+---@field GetBoundsBoxExtent:fun():FVector
+---@field GetBoundsOirgin:fun():FVector
+---@field PhysicsVolumeChangedDelegate ULuaMulticastDelegatePhysicsVolumeChangedDelegate
+---@field TransformUpdatedDynamic ULuaMulticastDelegateTransformUpdatedDynamic
+---@field PhysicsVolume APhysicsVolume
+---@field AttachParent USceneComponent
+---@field AttachSocketName FName
+---@field AttachChildren ULuaArrayHelper
+---@field ClientAttachedChildren ULuaArrayHelper
+---@field RelativeLocation FVector
+---@field RelativeRotation FRotator
+---@field RelativeScale3D FVector
+---@field ComponentToWorld FTransform
+---@field ComponentVelocity FVector
+---@field bComponentToWorldUpdated uint8
+---@field bAbsoluteLocation uint8
+---@field bAbsoluteRotation uint8
+---@field bAbsoluteScale uint8
+---@field bVisible uint8
+---@field bHiddenInGame uint8
+---@field bShouldUpdatePhysicsVolume uint8
+---@field bBoundsChangeTriggersStreamingDataRebuild uint8
+---@field bUseAttachParentBound uint8
+---@field bShouldUpdateOverLaps uint8
+---@field bForceUpdateChildCompTransform uint8
+---@field bEnableUpdateTransformOption uint8
+---@field bUpdateTransformOptionConsiderAbsolute uint8
+---@field bOpenServerOptLite uint8
+---@field bShouldUseTeleportMove uint8
+---@field bForceFrameInterpolate uint8
+---@field bAbsoluteTranslation_DEPRECATED uint8
+---@field bVisualizeComponent uint8
+---@field bEnableParallelMove uint8
+---@field Mobility EComponentMobility
+---@field DetailMode EDetailMode
+---@field RelativeTranslation_DEPRECATED FVector
+---@field UpdateTransformOption EUpdateTransformOption
+---@field bIsFppLayerRecursive uint8
+---@field bDisableFppLayerRecursive uint8

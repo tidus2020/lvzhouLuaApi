@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys_Blocking:UEventDataCollectionKeys
+---@field GetBlockeeOpenId fun(ReturnValue:FString)
+---@field GetBlockerOpenId fun(ReturnValue:FString)
+---@field GetBlockeeIndex fun(ReturnValue:FString)
+---@field GetBlockerIndex fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)

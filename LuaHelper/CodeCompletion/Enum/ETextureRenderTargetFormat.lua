@@ -1,0 +1,11 @@
+---@class ETextureRenderTargetFormat
+---@field RTF_R8 int32
+---@field RTF_RG8 int32
+---@field RTF_RGBA8 int32
+---@field RTF_RGBA8_SRGB int32
+---@field RTF_R16f int32
+---@field RTF_RG16f int32
+---@field RTF_RGBA16f int32
+---@field RTF_R32f int32
+---@field RTF_RG32f int32
+---@field RTF_RGBA32f int32

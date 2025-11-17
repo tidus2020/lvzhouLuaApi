@@ -1,0 +1,13 @@
+---@class ACirclePainVolumeBRLike:ACirclePainVolume
+---@field IsInBlueCircle:fun(Actor:AActor):bool
+---@field SetContainActor:fun(InContainActor:AActor)
+---@field StartCircle:fun()
+---@field bStartOnEnterFight bool
+---@field CircleConfigs ULuaArrayHelper
+---@field DestinyThreshold float
+---@field bCircleCenterInExtend bool
+---@field bUseCircleConfigsPain bool
+---@field BlueCircle FVector
+---@field WhiteCircle FVector
+---@field BindedCirleAreaVolume ACirleAreaVolume
+---@field ContainActor AActor

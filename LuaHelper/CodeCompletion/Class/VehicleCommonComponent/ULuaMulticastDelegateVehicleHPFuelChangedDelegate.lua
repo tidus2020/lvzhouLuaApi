@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateVehicleHPFuelChangedDelegate
+---@field Add:fun(Callback:fun(HP:float,Fuel:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HP:float,Fuel:float),DelegateWrapper:UObject)

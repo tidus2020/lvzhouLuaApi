@@ -1,0 +1,27 @@
+---@class FTaskInfoData
+---@field Key FString
+---@field Type uint8
+---@field FolderPath FString
+---@field FilePath FString
+---@field TaskID int32
+---@field ServerTaskType int32
+---@field BaseLODs ULuaMapHelper
+---@field ServerIP FString
+---@field ServerType uint8
+---@field LODs ULuaArrayHelper
+---@field ResultTags ULuaArrayHelper
+---@field LODPercent ULuaMapHelper
+---@field LODTriangleNumber ULuaMapHelper
+---@field MarkedLODs ULuaArrayHelper
+---@field LODScreenSize ULuaMapHelper
+---@field ImportMaterialLODs ULuaArrayHelper
+---@field DoubleSideMaterialLODs ULuaArrayHelper
+---@field MaterialContent FString
+---@field TextureContent FString
+---@field bImportMaterial uint8
+---@field bImportNewMesh uint8
+---@field bForceInsertLOD uint8
+---@field bAutoDownload uint8
+---@field bAutoReimport uint8
+---@field NewMeshNameOverride FString
+---@field NewMeshNameSuffix FString

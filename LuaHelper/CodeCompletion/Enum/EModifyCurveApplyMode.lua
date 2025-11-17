@@ -1,0 +1,4 @@
+---@class EModifyCurveApplyMode
+---@field Add int32
+---@field Scale int32
+---@field Blend int32

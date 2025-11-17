@@ -1,0 +1,3 @@
+---@class UPESkillTask_RemoveBuff:UPESkillTaskBase
+---@field RemoveBuffInfo FPEBuffRemoveConfig
+---@field TargetType EPESkillSelectTarget

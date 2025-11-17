@@ -1,0 +1,5 @@
+---@class FConstraint
+---@field TargetBone FBoneReference
+---@field OffsetOption EConstraintOffsetOption
+---@field TransformType ETransformConstraintType
+---@field PerAxis FFilterOptionPerAxis

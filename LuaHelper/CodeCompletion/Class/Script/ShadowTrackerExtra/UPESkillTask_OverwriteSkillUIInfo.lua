@@ -1,0 +1,5 @@
+---@class UPESkillTask_OverwriteSkillUIInfo:UPESkillTaskPeriod
+---@field OverwriteSkillIcon UTexture2D
+---@field OverwriteSkillName FName
+---@field OverwriteSkillDetail FString
+---@field AutoRevert bool

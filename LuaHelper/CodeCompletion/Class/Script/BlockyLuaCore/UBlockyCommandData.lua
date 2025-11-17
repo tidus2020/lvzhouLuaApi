@@ -1,0 +1,2 @@
+---@class UBlockyCommandData:UObject
+---@field Block UBlockBase

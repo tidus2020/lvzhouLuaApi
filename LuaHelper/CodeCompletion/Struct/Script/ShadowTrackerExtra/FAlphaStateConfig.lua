@@ -1,0 +1,2 @@
+---@class FAlphaStateConfig
+---@field AlphaStateMap ULuaMapHelper

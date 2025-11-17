@@ -1,0 +1,4 @@
+---@class EHomeStoreGlobalEventType
+---@field Default int32
+---@field PlayerEnter int32
+---@field PlayerBuyGoods int32

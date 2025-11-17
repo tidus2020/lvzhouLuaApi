@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateConstructStatementNotify
+---@field Add:fun(Callback:fun(ConstructStatementList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ConstructStatementList:ULuaArrayHelper),DelegateWrapper:UObject)

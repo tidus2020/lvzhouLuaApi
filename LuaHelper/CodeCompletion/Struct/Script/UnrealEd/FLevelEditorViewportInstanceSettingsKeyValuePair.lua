@@ -1,0 +1,3 @@
+---@class FLevelEditorViewportInstanceSettingsKeyValuePair
+---@field ConfigName FString
+---@field ConfigSettings FLevelEditorViewportInstanceSettings

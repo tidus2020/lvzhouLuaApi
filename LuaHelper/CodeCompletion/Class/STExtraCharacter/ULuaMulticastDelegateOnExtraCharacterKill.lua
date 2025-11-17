@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnExtraCharacterKill
+---@field Add:fun(Callback:fun(DeadCharacter:ASTExtraCharacter,Killer:AController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DeadCharacter:ASTExtraCharacter,Killer:AController),DelegateWrapper:UObject)

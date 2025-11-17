@@ -1,0 +1,3 @@
+---@class FMontageWithParticleAudio
+---@field Anim UAnimationAsset
+---@field ParticleAndAudios ULuaMapHelper

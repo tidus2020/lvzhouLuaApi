@@ -1,0 +1,21 @@
+---@class UUAESkillAction_SetBlackboardV:USTExtraBuffAction
+---@field Key FUAEBlackboardKeySelector
+---@field Type EUAEBlackboardType
+---@field ExpectedObject UObject
+---@field ExpectedEnum uint8
+---@field ExpectedInt int32
+---@field ExpectedFloat float
+---@field ExpectedBool bool
+---@field ExpectedString FString
+---@field ExpectedName FName
+---@field ExpectedVector FVector
+---@field bRepToClient bool
+---@field bExpectedObjectEditable bool
+---@field bExpectedClassEditable bool
+---@field bExpectedEnumEditable bool
+---@field bExpectedIntEditable bool
+---@field bExpectedFloatEditable bool
+---@field bExpectedBoolEditable bool
+---@field bExpectedStringEditable bool
+---@field bExpectedNameEditable bool
+---@field bExpectedVectorEditable bool

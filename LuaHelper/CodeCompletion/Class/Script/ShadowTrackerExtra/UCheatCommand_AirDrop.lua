@@ -1,0 +1,4 @@
+---@class UCheatCommand_AirDrop:UCheatCommand
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):FAirDropParams
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InAirDropLocation:FVector2D,InAirDropType:int32,InAirDropDelay:float):FCheatCommandInfo
+---@field DelayCallList ULuaArrayHelper

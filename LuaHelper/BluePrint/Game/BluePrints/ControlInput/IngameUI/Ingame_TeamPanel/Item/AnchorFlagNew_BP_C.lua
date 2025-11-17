@@ -1,0 +1,40 @@
+---@class AnchorFlagNew_BP_C:UPlayerCharacterPositionWidget
+---@field OnLoadLikeImage:fun(NewParam:UObject,NewParam1:int32)
+---@field RefreshClub:fun()
+---@field RefreshTrumpImage:fun()
+---@field ActiveByPS:fun()
+---@field ActiveByPawn:fun()
+---@field CheckShowMedal:fun(MedalID:FString,MedalLevel:int32)
+---@field CreateCardBuyIcon:fun(icon:UObject,resID:int32)
+---@field SetPassCardBuyType:fun(name:FString,buyType:int32,buyLevel:int32,showEnjoyCord:bool)
+---@field CreateIcon:fun(icon:UObject,resID:int32)
+---@field SetPlatIconAndName:fun(platID:int32,colorID:int32,name:FString)
+---@field Event_InitParam:fun(InParam:FWidgetParamInfo,InDestinPos:FVector,InTargetActor:AActor)
+---@field Event_UnInitParam:fun()
+---@field Event_SetExParam:fun(InParam:int32)
+---@field CanvasPanel_5 UCanvasPanel
+---@field CanvasPanel_CorpsInfo UCanvasPanel
+---@field CanvasPanel_PassInfo UCanvasPanel
+---@field CanvasPanel_RobotIcon_Slot UCanvasPanel
+---@field CanvasPanel_State UCanvasPanel
+---@field CanvasPanel_TopKingMarkSlot UCanvasPanel
+---@field CustomSocketPanel_ClubSlot UCustomSocketPanel
+---@field GridPanel_Name UGridPanel
+---@field Image_BG UImage
+---@field Image_blank_HideOrCollapsed UImage
+---@field Image_PassIcon UImage
+---@field Image_PlatformIcon UImage
+---@field Image_SuperLike UImage
+---@field KingMarkSocket UCustomSocketPanel
+---@field TextBlock_CorpsName UTextBlock
+---@field TextBlock_PassLevel UTextBlock
+---@field TextBlock_Teammate_Name UUTRichTextBlock
+---@field AnchorName FString
+---@field nameYellow bool
+---@field PlayerState ASTExtraPlayerState
+---@field ShowAnimSelf bool
+---@field ShowAnimCD float
+---@field CorpShowDistLimit int32
+---@field AnchorShowDistLimit int32
+---@field ShowAnimDist int32
+---@field IsLoadLikeImage bool

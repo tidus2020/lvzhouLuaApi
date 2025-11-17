@@ -1,0 +1,2 @@
+---@class ATestReflectFuncitonHelper:AActor
+---@field TestEntry:fun()

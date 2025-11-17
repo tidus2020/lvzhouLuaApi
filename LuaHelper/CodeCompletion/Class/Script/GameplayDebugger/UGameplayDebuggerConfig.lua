@@ -1,0 +1,20 @@
+---@class UGameplayDebuggerConfig:UObject
+---@field ActivationKey FKey
+---@field CategoryRowNextKey FKey
+---@field CategoryRowPrevKey FKey
+---@field CategorySlot0 FKey
+---@field CategorySlot1 FKey
+---@field CategorySlot2 FKey
+---@field CategorySlot3 FKey
+---@field CategorySlot4 FKey
+---@field CategorySlot5 FKey
+---@field CategorySlot6 FKey
+---@field CategorySlot7 FKey
+---@field CategorySlot8 FKey
+---@field CategorySlot9 FKey
+---@field DebugCanvasPaddingLeft float
+---@field DebugCanvasPaddingRight float
+---@field DebugCanvasPaddingTop float
+---@field DebugCanvasPaddingBottom float
+---@field Categories ULuaArrayHelper
+---@field Extensions ULuaArrayHelper

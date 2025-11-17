@@ -1,0 +1,5 @@
+---@class UMobaVisualFieldComponent:UVisualFieldComponent
+---@field GetVisibleHeroListForCamp:fun(CampID:int32):ULuaArrayHelper
+---@field UnregisterPeerVisualFieldReport:fun(InPC:APlayerController)
+---@field ListenMobaPeerVisualFieldReport:fun(InPC:APlayerController)
+---@field MobaVisualFieldFrame FMobaVisualFieldFrame

@@ -1,0 +1,3 @@
+---@class FCompareHasChildActorConditionParam
+---@field ActorClass UClass
+---@field ActorWeakPtr AActor

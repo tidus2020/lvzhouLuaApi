@@ -1,0 +1,6 @@
+---@class FMeshSocketSelector
+---@field Object UObject
+---@field bUsePartType bool
+---@field PartType EAvatarDamagePosition
+---@field Socket FName @Mesh上的Socket名字
+---@field Offset FTransform @相对于Socket的偏移

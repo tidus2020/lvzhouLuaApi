@@ -1,0 +1,4 @@
+---@class FPickupWrapperProcectBase
+---@field Power int32
+---@field TipsID int32
+---@field EXStr FString

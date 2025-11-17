@@ -1,0 +1,7 @@
+---@class ULandScapeLODByHeight:UActorComponent
+---@field Stop:fun()
+---@field Start:fun()
+---@field heightLODMapping ULuaArrayHelper
+---@field CheckInternal int32
+---@field CurrentGroundHeight float
+---@field Player APlayerController

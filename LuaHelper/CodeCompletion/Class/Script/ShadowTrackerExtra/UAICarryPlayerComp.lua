@@ -1,0 +1,17 @@
+---@class UAICarryPlayerComp:UAIAbilityComponent
+---@field IsInBreakAwayCD:fun(CarriedPawn:ASTExtraBaseCharacter):bool
+---@field ServerPlayerBreakAway:fun()
+---@field IsCarryingPlayer:fun():bool
+---@field UnilateralInterruption:fun(bIsCarrier:bool)
+---@field PutDownSuccessfully:fun()
+---@field ServerPutDownPlayer:fun(PutDownLocation:FVector)
+---@field ServerCarryPlayer:fun(CarriedPawn:ASTExtraBaseCharacter)
+---@field GetPawnOwner:fun():ASTExtraCharacter
+---@field ReplaceAnimDataList_BeCarriedPawnByAI_Armed ULuaArrayHelper
+---@field ReplaceAnimDataList_BeCarriedPawnByAI_Unarmed ULuaArrayHelper
+---@field PutDownPhaseID int32
+---@field CarryWho ASTExtraBaseCharacter
+---@field OnAICarryPlayerStart ULuaMulticastDelegateOnAICarryPlayerStart
+---@field OnAICarryPlayerFinish ULuaMulticastDelegateOnAICarryPlayerFinish
+---@field SelfPawnPtr ASTExtraCharacter
+---@field TeammateBreakAwayMap ULuaMapHelper

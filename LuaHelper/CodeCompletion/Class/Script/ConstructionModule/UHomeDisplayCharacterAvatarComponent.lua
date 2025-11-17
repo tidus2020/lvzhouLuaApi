@@ -1,0 +1,12 @@
+---@class UHomeDisplayCharacterAvatarComponent:UCharacterAvatarComponent
+---@field BP_OnRep_AvatarMeshChanged:fun()
+---@field BPIsAutonomousAvatar:fun():bool
+---@field AddDataToAvatarSyncData:fun()
+---@field SetMaster:fun(InMeshComp:UMeshComponent,SocketName:FName,InMeshType:EMeshType)
+---@field OnRep_AvatarMeshChanged:fun()
+---@field CustomName FString
+---@field bCloseAnimation bool
+---@field bRefreshBoneTransforms bool
+---@field bAllAttachToComponent bool
+---@field bCloseOptimize bool
+---@field DelayTime int32

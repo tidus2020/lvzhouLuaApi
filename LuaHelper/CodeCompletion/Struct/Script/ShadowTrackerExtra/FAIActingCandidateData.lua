@@ -1,0 +1,6 @@
+---@class FAIActingCandidateData
+---@field TeamId int32
+---@field AIPlayerKey uint32
+---@field AIPlayerUID FString
+---@field AIPlayerName FString
+---@field FakePlayerAIController AFakePlayerAIController

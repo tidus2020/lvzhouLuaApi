@@ -1,0 +1,2 @@
+---@class UDynamicEmptyWeatherController:UDynamicWeatherController
+---@field bDisaleTickLerp bool

@@ -1,0 +1,4 @@
+---@class EImportGeometryType
+---@field IGT_3D int32
+---@field IGT_Billboards int32
+---@field IGT_Both int32

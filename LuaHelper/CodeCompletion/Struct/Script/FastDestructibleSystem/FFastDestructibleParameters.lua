@@ -1,0 +1,9 @@
+---@class FFastDestructibleParameters
+---@field ImpactPos FVector
+---@field ImpactDir FVector
+---@field ImpactImpulse float
+---@field ImpactRadius float
+---@field ImpactIndex int32
+---@field SourceWeaponID int32
+---@field ExtraImpluse FVector
+---@field ImpactType EFastImpactType

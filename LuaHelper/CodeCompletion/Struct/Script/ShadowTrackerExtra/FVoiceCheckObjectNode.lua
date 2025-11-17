@@ -1,0 +1,12 @@
+---@class FVoiceCheckObjectNode
+---@field nowCharacter ASTExtraBaseCharacter
+---@field nowDynamicActor AActor
+---@field nowVehicle ASTExtraVehicleBase
+---@field moveImage UImage
+---@field weaponImage UImage
+---@field silencerWeaponImage UImage
+---@field VehicleImage UImage
+---@field GlassImage UImage
+---@field explosionImage UImage
+---@field ParachuteClose UImage
+---@field DynamicImage UImage

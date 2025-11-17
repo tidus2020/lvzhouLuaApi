@@ -1,0 +1,4 @@
+---@class EPxWidgetBatchType
+---@field Default int32
+---@field Auto int32
+---@field NoBatch int32

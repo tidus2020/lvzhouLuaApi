@@ -1,0 +1,16 @@
+---@class UParticleLODLevel:UObject
+---@field Level int32
+---@field bEnabled uint8
+---@field RequiredModule UParticleModuleRequired
+---@field Modules ULuaArrayHelper
+---@field TypeDataModule UParticleModuleTypeDataBase
+---@field SpawnModule UParticleModuleSpawn
+---@field EventGenerator UParticleModuleEventGenerator
+---@field SpawningModules ULuaArrayHelper
+---@field SpawnModules ULuaArrayHelper
+---@field UpdateModules ULuaArrayHelper
+---@field OrbitModules ULuaArrayHelper
+---@field EventReceiverModules ULuaArrayHelper
+---@field ConvertedModules uint8
+---@field PeakActiveParticles int32
+---@field ActualPeakParticles int32

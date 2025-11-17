@@ -1,0 +1,5 @@
+---@class ERainbowSwingMeshHiddenType
+---@field NoHidden int32
+---@field LeftHidden int32
+---@field RightHidden int32
+---@field BothHidden int32

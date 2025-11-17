@@ -1,0 +1,7 @@
+---@class FClassicFPPVaultData
+---@field VaultHeight float
+---@field MontageName FString
+---@field VaultTime float
+---@field bIsJumping bool
+---@field VaultSpeed float
+---@field VaultSpeedRate float

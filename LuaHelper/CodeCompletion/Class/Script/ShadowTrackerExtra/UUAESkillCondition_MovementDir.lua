@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_MovementDir:UUAESkillCondition
+---@field AllDirectionNeedSatisfied ULuaArrayHelper
+---@field EitherDirectionNeedSatisfied ULuaArrayHelper

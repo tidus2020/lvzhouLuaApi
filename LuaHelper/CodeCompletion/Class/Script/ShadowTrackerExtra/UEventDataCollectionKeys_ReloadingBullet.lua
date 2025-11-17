@@ -1,0 +1,5 @@
+---@class UEventDataCollectionKeys_ReloadingBullet:UEventDataCollectionKeys
+---@field GetState fun(ReturnValue:FString)
+---@field GetBulletCountInBarrel fun(ReturnValue:FString)
+---@field GetMaxBulletCountInClip fun(ReturnValue:FString)
+---@field GetBulletCountInClip fun(ReturnValue:FString)

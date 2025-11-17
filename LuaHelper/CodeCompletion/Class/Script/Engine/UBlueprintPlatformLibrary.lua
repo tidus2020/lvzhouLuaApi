@@ -1,0 +1,8 @@
+---@class UBlueprintPlatformLibrary:UBlueprintFunctionLibrary
+---@field GetLaunchNotification fun(NotificationLaunchedApp:bool,ActivationEvent:FString,FireDate:int32):bool:FString:int32
+---@field CancelLocalNotification fun(ActivationEvent:FString)
+---@field ScheduleLocalNotificationBadgeFromNow fun(inSecondsFromNow:int32,ActivationEvent:FString)
+---@field ScheduleLocalNotificationBadgeAtTime fun(FireDateTime:FDateTime,LocalTime:bool,ActivationEvent:FString)
+---@field ScheduleLocalNotificationFromNow fun(inSecondsFromNow:int32,Title:FText,Body:FText,Action:FText,ActivationEvent:FString)
+---@field ScheduleLocalNotificationAtTime fun(FireDateTime:FDateTime,LocalTime:bool,Title:FText,Body:FText,Action:FText,ActivationEvent:FString)
+---@field ClearAllLocalNotifications fun()

@@ -1,0 +1,3 @@
+---@class FAIPredictionEvent
+---@field Requestor AActor
+---@field PredictedActor AActor

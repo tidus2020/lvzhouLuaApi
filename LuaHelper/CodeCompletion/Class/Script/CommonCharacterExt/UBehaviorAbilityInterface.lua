@@ -1,0 +1,7 @@
+---@class UBehaviorAbilityInterface:UInterface
+---@field RestartBehavior:fun() @重新开始行为树; 生效范围S
+---@field ResumeBehavior:fun(Reason:FString) @恢复行为树; 生效范围S; @param Reason 恢复行为树的原因
+---@field PauseBehavior:fun(Reason:FString) @暂停行为树; 生效范围S; @param Reason 暂停行为树的原因
+---@field StopBehavior:fun(Reason:FString) @停止行为树; 生效范围S; @param Reason 停止行为树的原因
+---@field RunBehavior:fun(InBehaviorPath:UBehaviorTree) @执行行为树; 生效范围S; @param InBehaviorPath 要执行的行为树
+---@field RunBehaviorByPath:fun(InBehaviorPath:FString) @通过行为树路径执行行为树; 生效范围S; @param InBehaviorPath 要执行的行为树路径

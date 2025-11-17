@@ -1,0 +1,15 @@
+---@class ECharaAnimListType
+---@field ECharaAnimListType_TPP int32
+---@field ECharaAnimListType_FPP int32
+---@field ECharaAnimListType_Jump int32
+---@field ECharaAnimListType_JumpFPP int32
+---@field ECharaAnimListType_Shield int32
+---@field EcharaAnimListType_Vehicle int32
+---@field EcharaAnimListType_Dynamic int32
+---@field EcharaAnimListType_AdditionalWeaponSwitch int32
+---@field ECharaAnimListType_NewFPP int32
+---@field ECharaAnimListType_NewFPP_Jump int32
+---@field ECharaAnimListType_Weapon int32
+---@field ECharaAnimListType_Weapon_NewFPP int32
+---@field EcharaAnimListType_AdditionalWeaponSwitchNewFPP int32
+---@field ECharaAnimListType_Max int32

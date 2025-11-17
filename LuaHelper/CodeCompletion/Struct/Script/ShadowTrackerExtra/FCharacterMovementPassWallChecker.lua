@@ -1,0 +1,9 @@
+---@class FCharacterMovementPassWallChecker
+---@field OwnerComponent USTCharacterMovementComponent
+---@field CharacterOwner ASTExtraBaseCharacter
+---@field GameState ASTExtraGameStateBase
+---@field CapsuleComp UCapsuleComponent
+---@field HistoryLocations ULuaArrayHelper
+---@field MyWorld UWorld
+---@field tp_PlayerAc UPlayerAntiCheatManager
+---@field PlayerController ASTExtraPlayerController

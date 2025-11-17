@@ -1,0 +1,3 @@
+---@class UWaypointParam_IdleShow:UWaypointParamBase
+---@field IdleTime float
+---@field IdleBlendSpaceValue int32

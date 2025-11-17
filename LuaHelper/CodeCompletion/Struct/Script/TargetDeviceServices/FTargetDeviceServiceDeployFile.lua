@@ -1,0 +1,3 @@
+---@class FTargetDeviceServiceDeployFile
+---@field TargetFileName FString
+---@field TransactionId FGuid

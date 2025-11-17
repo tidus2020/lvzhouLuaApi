@@ -1,0 +1,7 @@
+---@class FC2BPGuideTextParam
+---@field GuideID int32
+---@field TriggerTimes int32
+---@field Text1 FString
+---@field Text2 FString
+---@field Text3 FString
+---@field Text4 FString

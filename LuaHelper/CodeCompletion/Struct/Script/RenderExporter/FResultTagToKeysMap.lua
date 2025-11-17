@@ -1,0 +1,2 @@
+---@class FResultTagToKeysMap
+---@field Map ULuaMapHelper

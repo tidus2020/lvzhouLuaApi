@@ -1,0 +1,8 @@
+---@class FTimeMonitor
+---@field bIsOpen bool
+---@field TimeResetThreshold float
+---@field ColdMovePunishMaxTime float
+---@field PunishTimeMove float
+---@field PunishTimeClient float
+---@field PunishTimeOverTotal float
+---@field PunishTimeQuickReset float

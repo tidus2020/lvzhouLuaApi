@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_WheelHandler:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_WheelHandler

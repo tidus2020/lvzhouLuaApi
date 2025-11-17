@@ -1,0 +1,3 @@
+---@class BP_UGCPlayerState_C:BP_PlayerState_C
+---@field UserConstructionScript:fun()
+---@field bHasPrivileges bool

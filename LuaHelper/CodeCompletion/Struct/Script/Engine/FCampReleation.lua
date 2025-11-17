@@ -1,0 +1,4 @@
+---@class FCampReleation
+---@field CampA_ID int32
+---@field CampB_ID int32
+---@field Releation ECampRelation

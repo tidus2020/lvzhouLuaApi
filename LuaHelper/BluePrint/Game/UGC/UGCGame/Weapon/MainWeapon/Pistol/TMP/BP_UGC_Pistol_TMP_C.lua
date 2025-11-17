@@ -1,0 +1,4 @@
+---@class BP_UGC_Pistol_TMP_C:BP_UGC_ShootPistol_Base_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Pistol_TMP WeaponAnimList_Pistol_TMP_C
+---@field bUseIdleAnim_0_0_0 bool

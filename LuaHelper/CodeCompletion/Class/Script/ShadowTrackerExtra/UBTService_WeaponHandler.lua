@@ -1,0 +1,1 @@
+---@class UBTService_WeaponHandler:UBTService

@@ -1,0 +1,8 @@
+---@class AKOFSkillActor:AUAENetActor
+---@field fTraceGroundInterval float
+---@field fHighOffset float
+---@field fOffsetSpeed float
+---@field fOffsetLimit float
+---@field bCanUp bool
+---@field SweepBoxSize FVector
+---@field fTraceStartOffset float

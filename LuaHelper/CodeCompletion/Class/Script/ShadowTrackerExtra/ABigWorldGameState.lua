@@ -1,0 +1,8 @@
+---@class ABigWorldGameState:ASTExtraGameStateBase
+---@field BigWorldSubWorldChangeLua:fun()
+---@field BigWorldSubWorldChange:fun()
+---@field SetMark:fun(bShow:bool,TypeID:int32,InstanceID:int32)
+---@field ProcessMapMark:fun(bAdd:bool,TypeID:int32,InstanceID:int32)
+---@field OnRep_BigWorldMapMarkList:fun()
+---@field OnSwitchedDS:fun()
+---@field BigWorldMapMarkList ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class ULowFrameReportStrategic:UAssetRefStrategicBase
+---@field RangeFrameCount int32
+---@field JankFrameRate float
+---@field bNeedReportAvatar bool
+---@field bNeedReportSimulateCharacter bool

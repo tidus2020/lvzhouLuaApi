@@ -1,0 +1,32 @@
+---@class ABRGameModeTeam_DeathMatch:ABattleRoyaleGameModeTeam
+---@field OnBRGameEnterFinish:fun()
+---@field JudgeHasSameTeam:fun(PlayerStateA:ASTExtraPlayerState,PlayerStateB:ASTExtraPlayerState):bool
+---@field CustomModifyPlayerStartIndex:fun(ChooseStartIndex:int32,PlayerStartsPool:ULuaArrayHelper):int32
+---@field OnPostSettingParams:fun()
+---@field ShouldSwitchToMainWeapon:fun(InPlayerController:ASTExtraPlayerController):bool
+---@field ToggleAIRestartPlayer:fun(InValue:bool)
+---@field OnPlayerRespawned:fun(PlayerKey:uint32,bAI:bool)
+---@field OnGameEnterFight:fun()
+---@field PostLogin:fun(NewPlayer:APlayerController)
+---@field bSentStopJoin bool
+---@field DeathMatchSubModeType EDeathMatchSubModeType
+---@field RespawnPointSelectConfig FDeathMatchPlayerStartSelectConfig
+---@field bUseEditorPlayerStarts bool
+---@field DeathMatchStopJoinConfig FDeathMatchStopJoinConfig
+---@field bNoDropItem bool
+---@field bIsEnablePlayerWeaponConfig bool
+---@field DeathMatchAIWeaponConfigClassList ULuaArrayHelper
+---@field DeathMatchWinScore int32
+---@field Score_Kill int32
+---@field ContinuouKillNum int32
+---@field SuperGodKillNum int32
+---@field GameComingEndNotify_RemainKillNum int32
+---@field GameComingEndNotify_RemainTime int32
+---@field GameComingEndNotify_HalfTime int32
+---@field bUseTopPlayerScoreAsTeamScore bool
+---@field DeathMatchAIWeaponConfigList ULuaArrayHelper
+---@field bBroadcastExit bool
+---@field BornDeathMatchEditorPSDataMap ULuaMapHelper
+---@field bIsUseTacticsBronPoint bool
+---@field bAllowAIRestartPlayer bool
+---@field EditorPlayerStart AActor

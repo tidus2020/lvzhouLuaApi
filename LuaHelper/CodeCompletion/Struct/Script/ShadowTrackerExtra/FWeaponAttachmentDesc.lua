@@ -1,0 +1,3 @@
+---@class FWeaponAttachmentDesc
+---@field Desc FText
+---@field DescValue FText

@@ -1,0 +1,5 @@
+---@class EBrushType
+---@field Brush_Default int32
+---@field Brush_Add int32
+---@field Brush_Subtract int32
+---@field Brush_MAX int32

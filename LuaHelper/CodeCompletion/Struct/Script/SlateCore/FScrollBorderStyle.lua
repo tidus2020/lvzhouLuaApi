@@ -1,0 +1,3 @@
+---@class FScrollBorderStyle
+---@field TopShadowBrush FSlateBrush
+---@field BottomShadowBrush FSlateBrush

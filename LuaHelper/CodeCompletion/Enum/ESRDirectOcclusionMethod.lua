@@ -1,0 +1,3 @@
+---@class ESRDirectOcclusionMethod
+---@field RAYCAST int32
+---@field VOLUMETRIC int32

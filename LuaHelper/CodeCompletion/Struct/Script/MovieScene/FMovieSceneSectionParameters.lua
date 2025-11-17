@@ -1,0 +1,6 @@
+---@class FMovieSceneSectionParameters
+---@field StartOffset float
+---@field TimeScale float
+---@field HierarchicalBias int32
+---@field PrerollTime_DEPRECATED float
+---@field PostrollTime_DEPRECATED float

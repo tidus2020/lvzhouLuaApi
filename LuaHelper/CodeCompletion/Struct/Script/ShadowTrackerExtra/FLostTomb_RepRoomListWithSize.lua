@@ -1,0 +1,2 @@
+---@class FLostTomb_RepRoomListWithSize
+---@field RepRoomDataList ULuaArrayHelper

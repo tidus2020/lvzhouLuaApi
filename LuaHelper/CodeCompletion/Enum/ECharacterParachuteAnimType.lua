@@ -1,0 +1,14 @@
+---@class ECharacterParachuteAnimType
+---@field ECharParachuteAnim_FreeFalling int32
+---@field ECharParachuteAnim_Parachute int32
+---@field ECharParachuteAnim_ParachuteEnter int32
+---@field ECharParachuteAnim_ParachuteLand int32
+---@field ECharParachuteAnim_FreeFallingTurn int32
+---@field ECharParachuteAnim_FreeFallingStart int32
+---@field ECharParachuteAnim_FreeFalling_Male int32
+---@field ECharParachuteAnim_Parachute_Male int32
+---@field ECharParachuteAnim_ParachuteEnter_Male int32
+---@field ECharParachuteAnim_ParachuteLand_Male int32
+---@field ECharParachuteAnim_FreeFallingTurn_Male int32
+---@field ECharParachuteAnim_FreeFallingStart_Male int32
+---@field ECharParachuteAnim_Max int32

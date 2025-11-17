@@ -1,0 +1,2 @@
+---@class UFunctionalTestUtilityLibrary:UBlueprintFunctionLibrary
+---@field TraceChannelTestUtil fun(WorldContextObject:UObject,BatchOptions:FTraceChannelTestBatchOptions,Start:FVector,End:FVector,SphereCapsuleRadius:float,CapsuleHalfHeight:float,BoxHalfSize:FVector,Orientation:FRotator,TraceChannel:ETraceTypeQuery,ObjectTypes:ULuaArrayHelper,ProfileName:FName,bTraceComplex:bool,ActorsToIgnore:ULuaArrayHelper,bIgnoreSelf:bool,DrawDebugType:EDrawDebugTrace,TraceColor:FLinearColor,TraceHitColor:FLinearColor,DrawTime:float):UTraceQueryTestResults

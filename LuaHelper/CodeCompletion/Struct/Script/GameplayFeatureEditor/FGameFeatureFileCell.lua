@@ -1,0 +1,7 @@
+---@class FGameFeatureFileCell
+---@field Row FString
+---@field RowValue FString
+---@field Column FString
+---@field ColumnValue FString
+---@field Relation EGameFeatureFileCellValueRelation
+---@field Handle EGameFeatureFileCellHandleType

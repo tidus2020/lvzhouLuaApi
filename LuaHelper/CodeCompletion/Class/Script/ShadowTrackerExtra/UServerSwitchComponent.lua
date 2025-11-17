@@ -1,0 +1,12 @@
+---@class UServerSwitchComponent:UActorComponent
+---@field CloseFPSCheck:fun()
+---@field MakeLowFPSWarningEx:fun()
+---@field MakeLowFPSWarning:fun(targetFPS:float,currentFPS:float)
+---@field AnswerconfigRPC:fun(configswitch:FFPSMonitorConfigSwitch)
+---@field RequireConfigRPC:fun()
+---@field OnFPSMonitorConfigSwitchRecv ULuaMulticastDelegateOnFPSMonitorConfigSwitchRecv
+---@field OnFPSLowWarning ULuaMulticastDelegateOnFPSLowWarning
+---@field FPSMonitorConfigSwitch FFPSMonitorConfigSwitch
+---@field LowFPSWarningTipsLastTime float
+---@field FPSLowWarningSDKMatch ULuaArrayHelper
+---@field bLocalSwitcherFPSLowWarning bool

@@ -1,0 +1,3 @@
+---@class UTriggerAction_PlayerBattleResult:UTriggerAction
+---@field HandlePlayerBattleResult_Internal:fun(PlayerKey:uint32,Reason:FString)
+---@field HandlePlayerBattleResult:fun(PlayerKey:uint32)

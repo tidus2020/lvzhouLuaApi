@@ -1,0 +1,19 @@
+---@class ESVehAnimVehicleType
+---@field Anim_VT_Unknown int32
+---@field Anim_VT_Motorbike int32
+---@field Anim_VT_Motorbike_SideCart int32
+---@field Anim_VT_Dacia int32
+---@field Anim_VT_UAZ int32
+---@field Anim_VT_Buggy int32
+---@field Anim_VT_PG117 int32
+---@field Anim_VT_Aquarail int32
+---@field Anim_VT_MiniBus int32
+---@field Anim_VT_PickUp int32
+---@field Anim_VT_Mirado int32
+---@field Anim_VT_Rony int32
+---@field Anim_VT_Surfboard int32
+---@field Anim_VT_UH60 int32
+---@field Anim_VT_Amphibious int32
+---@field Anim_VT_Motorglider int32
+---@field Anim_VT_Horse int32
+---@field Anim_VT_LionDance int32

@@ -1,0 +1,4 @@
+---@class FWheelSfxOnSurface
+---@field SurfaceMaterial UPhysicalMaterial
+---@field EventStart UAkAudioEvent
+---@field EventStop UAkAudioEvent

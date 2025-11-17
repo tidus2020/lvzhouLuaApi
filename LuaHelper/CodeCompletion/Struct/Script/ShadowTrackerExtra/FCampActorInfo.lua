@@ -1,0 +1,3 @@
+---@class FCampActorInfo
+---@field CampType uint8
+---@field CampID uint8

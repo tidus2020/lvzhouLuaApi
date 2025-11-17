@@ -1,0 +1,8 @@
+---@class FKismetUserDeclaredFunctionMetadata
+---@field ToolTip FText
+---@field Category FText
+---@field Keywords FText
+---@field CompactNodeTitle FText
+---@field InstanceTitleColor FLinearColor
+---@field bCallInEditor bool
+---@field HasLatentFunctions int8

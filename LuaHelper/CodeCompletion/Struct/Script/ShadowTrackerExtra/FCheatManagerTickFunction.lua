@@ -1,0 +1,2 @@
+---@class FCheatManagerTickFunction
+---@field Target UGMCheatManager

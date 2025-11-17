@@ -1,0 +1,15 @@
+---@class AMuseumMirror:AActivityBaseActor
+---@field TriggerMirrorRotate:fun()
+---@field UpdateRotateInit:fun()
+---@field UpdateMirrorRotate:fun(DeltaTime:float)
+---@field SceneRoot USceneComponent
+---@field RotatingTime float
+---@field RotatingLastTime float
+---@field SelfRotatingCD float
+---@field bRotating bool
+---@field CurIndex int32
+---@field MirrorIndex int32
+---@field SelfRotateIndex int32
+---@field bEnableSelfRotate bool
+---@field BeginRot FRotator
+---@field MirrorConfig FMuseumMirrorCfg

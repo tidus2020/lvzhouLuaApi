@@ -1,0 +1,1 @@
+---@class FFloat_NetQuantize8

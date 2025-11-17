@@ -1,0 +1,2 @@
+---@class ELaunchModeType
+---@field LaunchMode_OnDevice int32

@@ -1,0 +1,4 @@
+---@class FExtractDamageParam
+---@field KillTipsData FExtractDamageParamKillTipsData
+---@field DamageTypeClass UClass
+---@field HitBoneName FName

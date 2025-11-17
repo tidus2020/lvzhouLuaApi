@@ -1,0 +1,30 @@
+---@class UPlayerActionExecuteComponent:UActorComponent
+---@field DoEmote:fun(EmoteID:int32,bOpenCost:bool)
+---@field JumpWall:fun()
+---@field Jump:fun()
+---@field SwitchPoseState:fun(InPoseState:int32)
+---@field DropItem:fun(ItemID:int32,Count:int32)
+---@field UseItem:fun(ItemID:int32,WeaponSlot:int32)
+---@field PickupItem:fun(ItemID:int32,UID:int32)
+---@field CancelRescue:fun()
+---@field RescueOther:fun(PlayerKey:uint32)
+---@field EndStepMute:fun()
+---@field StartStepMute:fun()
+---@field StopMove:fun()
+---@field StartMove:fun(Forward:float,Right:float,Up:float,SwimUpRate:float,bSprint:bool,bQuietStep:bool)
+---@field UseVehicle:fun(VehicleID:int32,bGetOn:bool,bDriver:bool)
+---@field SetFocus:fun(InYaw:float,InPitch:float,InRoll:float)
+---@field CloseDoor:fun(CurDoor:APUBGDoor):bool
+---@field OpenDoor:fun(CurDoor:APUBGDoor):bool
+---@field SwitchWeapon:fun(WeaponSlot:int32)
+---@field DoorSwitch:fun(bOpen:bool)
+---@field OwnerPlayerController ASTExtraPlayerController
+---@field StandPitchRange FVector2D
+---@field CrouchPitchRange FVector2D
+---@field PronePitchRange FVector2D
+---@field SearchUseVehicleRadius int32
+---@field SearchPickupItemRadius float
+---@field SearchPickupItemMaxBox int32
+---@field SearchPickupItemMaxItems int32
+---@field SearchDoorSwitchRadius int32
+---@field bUpdatePitchAfterSwitchPose bool

@@ -1,0 +1,3 @@
+---@class FUGCUIScanTable_TabRes
+---@field UIPath FString
+---@field WidgetName FString

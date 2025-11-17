@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMoveStateChange
+---@field Add:fun(Callback:fun(bIsMoving:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsMoving:bool),DelegateWrapper:UObject)

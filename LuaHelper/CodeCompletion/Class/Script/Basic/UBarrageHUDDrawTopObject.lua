@@ -1,0 +1,3 @@
+---@class UBarrageHUDDrawTopObject:UBarrageHUDDrawObject
+---@field TopHUDPanel UTopHUDPanel
+---@field TopHUDWidget UUserWidget

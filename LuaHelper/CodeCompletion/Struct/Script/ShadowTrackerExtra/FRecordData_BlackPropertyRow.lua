@@ -1,0 +1,2 @@
+---@class FRecordData_BlackPropertyRow
+---@field PropertyName FString

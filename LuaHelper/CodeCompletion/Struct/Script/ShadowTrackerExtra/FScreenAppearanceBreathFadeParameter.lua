@@ -1,0 +1,7 @@
+---@class FScreenAppearanceBreathFadeParameter
+---@field MainTex UTexture
+---@field Color FLinearColor
+---@field Ratio float
+---@field Radius float
+---@field Opacity float
+---@field Duration float

@@ -1,0 +1,2 @@
+---@class AAnimLevelScriptActor:ALevelScriptActor
+---@field SetAnimAINum:fun(num:int32)

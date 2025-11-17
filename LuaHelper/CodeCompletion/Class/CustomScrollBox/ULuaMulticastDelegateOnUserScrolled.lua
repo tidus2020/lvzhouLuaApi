@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUserScrolled
+---@field Add:fun(Callback:fun(CurrentOffset:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurrentOffset:float),DelegateWrapper:UObject)

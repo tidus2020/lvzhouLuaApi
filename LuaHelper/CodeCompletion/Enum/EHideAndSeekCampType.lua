@@ -1,0 +1,4 @@
+---@class EHideAndSeekCampType
+---@field Invalid int32
+---@field Seeker int32
+---@field Hider int32

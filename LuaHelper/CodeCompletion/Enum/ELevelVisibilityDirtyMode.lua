@@ -1,0 +1,3 @@
+---@class ELevelVisibilityDirtyMode
+---@field ModifyOnChange int32
+---@field DontModify int32

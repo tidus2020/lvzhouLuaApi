@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnApplyingShadowChanged
+---@field Add:fun(Callback:fun(bApplyingShadow:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bApplyingShadow:bool),DelegateWrapper:UObject)

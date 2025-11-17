@@ -1,0 +1,3 @@
+---@class FABTV_HeadVariant_Param
+---@field VariantAnimSocketName FName
+---@field SkeletalMeshVariantMap ULuaMapHelper

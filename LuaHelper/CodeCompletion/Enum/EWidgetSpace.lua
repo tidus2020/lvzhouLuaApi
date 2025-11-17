@@ -1,0 +1,3 @@
+---@class EWidgetSpace
+---@field World int32
+---@field Screen int32

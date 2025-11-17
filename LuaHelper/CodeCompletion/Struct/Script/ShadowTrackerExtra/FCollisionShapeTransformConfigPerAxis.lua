@@ -1,0 +1,6 @@
+---@class FCollisionShapeTransformConfigPerAxis
+---@field RotateAxis EMachanicalRotType
+---@field RotatePointLocation FVector
+---@field RotatePointRotation FRotator
+---@field RotatePointUseLocationOffset bool
+---@field RotationIndex int32

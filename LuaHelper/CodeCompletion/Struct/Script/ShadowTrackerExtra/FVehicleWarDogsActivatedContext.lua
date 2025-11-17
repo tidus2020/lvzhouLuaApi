@@ -1,0 +1,3 @@
+---@class FVehicleWarDogsActivatedContext
+---@field WarDogActor AActor
+---@field IsHidden bool

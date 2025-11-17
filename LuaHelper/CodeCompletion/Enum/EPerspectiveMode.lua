@@ -1,0 +1,4 @@
+---@class EPerspectiveMode
+---@field TPP int32
+---@field FPP int32
+---@field AIM int32

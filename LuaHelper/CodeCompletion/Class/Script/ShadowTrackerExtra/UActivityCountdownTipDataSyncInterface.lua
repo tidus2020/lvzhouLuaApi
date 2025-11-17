@@ -1,0 +1,2 @@
+---@class UActivityCountdownTipDataSyncInterface:UInterface
+---@field SetSyncData:fun(ShowUIName:FName,BeginCountTime:float,TotalCount:float,ActivityUIShowMode:EActivityUIShowMode,TipID:int32)

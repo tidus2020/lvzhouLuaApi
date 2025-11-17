@@ -1,0 +1,14 @@
+---@class UDialogScriptController:UActorComponent
+---@field OnRunDialogFailed:fun(TaskID:int32,NodeID:int32)
+---@field CanRunDialog:fun():bool
+---@field NotifyCustomEvent:fun(NodeID:int32,CustomState:int32)
+---@field OnAsyncFinished:fun(obj:UObject,DialogID:int32,TaskID:int32,NodeID:int32)
+---@field AsycLoadObjectWithID:fun(Path:FString,DialogID:int32,TaskID:int32,NodeID:int32)
+---@field DelCurDialogAction:fun()
+---@field CreateDialogByPath:fun(CustomDialogPath:FString,TaskID:int32,NodeID:int32)
+---@field CreateDefaultDialog:fun(DialogID:int32)
+---@field CreateDialog:fun(TaskID:int32,DialogID:int32)
+---@field DefaultDialogPathConfig ULuaMapHelper
+---@field CurDiaLogScript UDialogScript
+---@field CurDialogID int32
+---@field CurPath FString

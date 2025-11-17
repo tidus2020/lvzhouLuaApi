@@ -1,0 +1,8 @@
+---@class FGameplayCondition_HandleItemLimit_Config
+---@field OperatorType EGameplayCondition_OperatorType
+---@field NeedItemNum int32
+---@field ItemID int32
+---@field Type int32
+---@field bCheckBothSide bool
+---@field ShowPrompt bool
+---@field PromptID int32

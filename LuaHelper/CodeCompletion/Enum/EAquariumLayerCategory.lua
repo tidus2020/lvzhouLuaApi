@@ -1,0 +1,3 @@
+---@class EAquariumLayerCategory
+---@field AquariumLayerCategory_Two int32
+---@field AquariumLayerCategory_Three int32

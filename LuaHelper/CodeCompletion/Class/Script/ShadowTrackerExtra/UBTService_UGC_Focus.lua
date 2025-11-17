@@ -1,0 +1,3 @@
+---@class UBTService_UGC_Focus:UBTService
+---@field FocusActor FBlackboardKeySelector
+---@field FocusPriority uint8

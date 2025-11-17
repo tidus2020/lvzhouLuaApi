@@ -1,0 +1,3 @@
+---@class UKismetAnimationLibrary:UBlueprintFunctionLibrary
+---@field K2_LookAt fun(CurrentTransform:FTransform,TargetPosition:FVector,LookAtVector:FVector,bUseUpVector:bool,UpVector:FVector,ClampConeInDegree:float):FTransform
+---@field K2_TwoBoneIK fun(RootPos:FVector,JointPos:FVector,EndPos:FVector,JointTarget:FVector,Effector:FVector,OutJointPos:FVector,OutEndPos:FVector,bAllowStretching:bool,StartStretchRatio:float,MaxStretchScale:float):FVector:FVector

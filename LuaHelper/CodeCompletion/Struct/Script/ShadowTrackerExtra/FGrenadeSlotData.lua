@@ -1,0 +1,3 @@
+---@class FGrenadeSlotData
+---@field ItemID int32
+---@field GrenadeCounts int32

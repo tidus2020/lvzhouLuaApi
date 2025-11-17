@@ -1,0 +1,2 @@
+---@class AWeaponDisplayActor:AActor
+---@field RefeshDisplayWeapon:fun(AvatarList:ULuaArrayHelper,Gender:int32)

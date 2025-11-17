@@ -1,0 +1,12 @@
+---@class AGalleryInstanceActor:AGameModeActor
+---@field OnRep_PlayerUIDs:fun()
+---@field GetPlayerUIDs:fun(ReturnValue:ULuaArrayHelper)
+---@field GetGalleryID:fun():int64
+---@field FindPlayerStart_Implementation:fun(Controller:AController):APlayerStart
+---@field CollectPlayerStarts:fun()
+---@field FindPlayerStart:fun(Controller:AController):APlayerStart
+---@field GalleryID int64
+---@field ConstantPlayerStarts ULuaArrayHelper
+---@field bPlayerStartsInitialized bool
+---@field PlayerUIDs ULuaArrayHelper
+---@field CurrentGalleryDataMgr AActor

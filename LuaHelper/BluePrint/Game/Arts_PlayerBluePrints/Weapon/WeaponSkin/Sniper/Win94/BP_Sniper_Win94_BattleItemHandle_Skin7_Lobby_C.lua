@@ -1,0 +1,1 @@
+---@class BP_Sniper_Win94_BattleItemHandle_Skin7_Lobby_C:UBackpackWeaponHandle

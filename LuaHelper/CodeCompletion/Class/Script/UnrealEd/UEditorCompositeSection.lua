@@ -1,0 +1,2 @@
+---@class UEditorCompositeSection:UEditorAnimBaseObj
+---@field CompositeSection FCompositeSection

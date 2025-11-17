@@ -1,0 +1,5 @@
+---@class FBuildingConsumeData
+---@field BuildingID int32
+---@field ConsumeItemID int32
+---@field ConsumeItemCount int32
+---@field ReturnItemCount int32

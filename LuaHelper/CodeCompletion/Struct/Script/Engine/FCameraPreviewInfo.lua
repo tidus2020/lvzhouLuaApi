@@ -1,0 +1,6 @@
+---@class FCameraPreviewInfo
+---@field PawnClass UClass
+---@field AnimSeq UAnimSequence
+---@field Location FVector
+---@field Rotation FRotator
+---@field PawnInst APawn

@@ -1,0 +1,4 @@
+---@class FShapeTransformHistory
+---@field RotatePointLocation FVector
+---@field RotateAxis EMachanicalRotType
+---@field ShapeDeltaRotator FRotator

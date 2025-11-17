@@ -1,0 +1,4 @@
+---@class UInteractorInterface:UInterface
+---@field GetInteractBehavior:fun(Interactor:UObject):FInteractBehaviorWrapper
+---@field CheckBehaviorCanInteract:fun(BehaviorContext:FInteractBehaviorContext):bool
+---@field ExecuteInteractBehavior:fun(BehaviorContext:FInteractBehaviorContext):bool

@@ -1,0 +1,3 @@
+---@class EOrientation
+---@field Orient_Horizontal int32
+---@field Orient_Vertical int32

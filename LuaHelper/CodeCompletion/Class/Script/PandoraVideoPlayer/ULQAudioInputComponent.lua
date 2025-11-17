@@ -1,0 +1,2 @@
+---@class ULQAudioInputComponent:UAkComponent
+---@field PostAssociatedAudioInputEvent:fun():int32

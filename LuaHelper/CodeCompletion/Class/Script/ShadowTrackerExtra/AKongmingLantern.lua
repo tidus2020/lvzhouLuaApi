@@ -1,0 +1,11 @@
+---@class AKongmingLantern:AUAERegionActor
+---@field OnTriggerLeave:fun(OverlapActor:AActor)
+---@field OnTriggerEnter:fun(OverlapActor:AActor)
+---@field AreaBox UBoxComponent
+---@field MoveSpeed float
+---@field MovePath ULuaArrayHelper
+---@field MoveInterval float
+---@field SourceLoc FVector
+---@field MoveTime float
+---@field CurMoveIndex int32
+---@field CheckOverlapInterval float

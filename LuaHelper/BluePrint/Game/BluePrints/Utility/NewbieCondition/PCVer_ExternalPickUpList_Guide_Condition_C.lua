@@ -1,0 +1,3 @@
+---@class PCVer_ExternalPickUpList_Guide_Condition_C:USTNewbieGuideConditionBase
+---@field GetLuaModule:fun():FString
+---@field IsOK:fun():bool

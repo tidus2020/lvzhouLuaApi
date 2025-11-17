@@ -1,0 +1,5 @@
+---@class EVehicleCreateType
+---@field LoadInScene int32
+---@field SpotInScene int32
+---@field GMSpawn int32
+---@field Other int32

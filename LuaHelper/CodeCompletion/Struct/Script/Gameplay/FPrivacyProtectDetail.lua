@@ -1,0 +1,5 @@
+---@class FPrivacyProtectDetail
+---@field PlatformGenderVisible uint8
+---@field SegmentTimesVisible uint8
+---@field FriendList ULuaArrayHelper
+---@field bDataReady bool

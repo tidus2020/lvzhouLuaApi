@@ -1,0 +1,6 @@
+---@class BP_UGC_Rifle_G36_C:BP_UGC_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Rifle_G36 WeaponAnimList_Rifle_G36_C
+---@field bUseIdleAnim_0_0 bool
+---@field OffsetRotation FRotator
+---@field OffsetLocation FVector

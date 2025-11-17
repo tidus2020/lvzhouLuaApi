@@ -1,0 +1,8 @@
+---@class FFarmItemData
+---@field ItemID int32
+---@field GridID int32
+---@field CreateTime int32
+---@field WaterTimes int32
+---@field WeedTimes int32
+---@field NextWateringTime int32
+---@field NeedWeed bool

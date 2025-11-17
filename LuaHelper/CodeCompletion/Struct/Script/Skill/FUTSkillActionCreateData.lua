@@ -1,0 +1,4 @@
+---@class FUTSkillActionCreateData
+---@field DelayTime float
+---@field bUseBlackboardDelayTime bool
+---@field DelayTimeParamName FName

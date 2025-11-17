@@ -1,0 +1,3 @@
+---@class EWidgetTimingPolicy
+---@field RealTime int32
+---@field GameTime int32

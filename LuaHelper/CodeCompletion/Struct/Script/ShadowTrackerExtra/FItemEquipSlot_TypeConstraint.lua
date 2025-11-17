@@ -1,0 +1,2 @@
+---@class FItemEquipSlot_TypeConstraint
+---@field ConstraintTypes ULuaArrayHelper

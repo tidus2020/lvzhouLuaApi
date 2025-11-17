@@ -1,0 +1,12 @@
+---@class FVehicleClientSyncStateData
+---@field InCorrectionId int32
+---@field Timestamp float
+---@field ClientFrame uint32
+---@field ClientLocation FVector_NetQuantize100
+---@field ClientLinearVelocity FVector_NetQuantize100
+---@field ClientRotator FVector_NetQuantizeNormal
+---@field ClientAngularVelocity FVector_NetQuantize100
+---@field SrvLoc FVector
+---@field SrvRot FRotator
+---@field ClientState uint32
+---@field bDelay bool

@@ -1,0 +1,3 @@
+---@class FGenderWithAnimAsset
+---@field GenderType EFlowLightGenderType
+---@field AnimAsset UAnimationAsset

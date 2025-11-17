@@ -1,0 +1,6 @@
+---@class EEnemyType
+---@field EPlayer int32
+---@field EZombie int32
+---@field EBuildings int32
+---@field ETreasureBox int32
+---@field EProjectile int32

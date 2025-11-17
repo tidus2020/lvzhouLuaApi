@@ -1,0 +1,8 @@
+---@class EFastImpactType
+---@field Random int32
+---@field RandomUp int32
+---@field Simulate int32
+---@field SpreadOut int32
+---@field SpreadOutRandom int32
+---@field SameDir int32
+---@field VehicleRandom int32

@@ -1,0 +1,4 @@
+---@class UPESkillTask_ShowUI:UPESkillTaskBase
+---@field UISlot FUISlotSelector
+---@field WidgetClass UClass
+---@field UIWidget UUserWidget

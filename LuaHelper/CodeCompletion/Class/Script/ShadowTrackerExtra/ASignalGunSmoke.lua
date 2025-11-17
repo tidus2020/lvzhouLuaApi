@@ -1,0 +1,8 @@
+---@class ASignalGunSmoke:AActor
+---@field DistanceScalerChangedEvent:fun(scale:float)
+---@field SmokeStartScaleDistance float
+---@field SmokeEndScaleDistance float
+---@field SmokeStartScaleValue float
+---@field SmokeEndScaleValue float
+---@field TrackBlockDistance float
+---@field LocalSmoke UParticleSystemComponent

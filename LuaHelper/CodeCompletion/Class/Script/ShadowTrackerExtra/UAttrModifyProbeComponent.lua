@@ -1,0 +1,7 @@
+---@class UAttrModifyProbeComponent:UGameModeBaseComponent
+---@field RemoveDynamicModifier:fun(STCharacter:ASTExtraBaseCharacter,AttrModifyItemName:FString)
+---@field AddDynamicModifier:fun(STCharacter:ASTExtraBaseCharacter,AttrModifyItemName:FString,AttrValue:float)
+---@field EnableGameModeOverrideAttrs:fun(STCharacter:ASTExtraBaseCharacter)
+---@field SetCharacterOverrideAttrValue:fun(AttrName:FString,AttrValue:float)
+---@field CharacterOverrideAttrConfigs ULuaArrayHelper
+---@field WeaponOverrideAttrConfigs ULuaArrayHelper

@@ -1,0 +1,18 @@
+---@class FGerstnerWaterWaveGeneratorSimple
+---@field NumWaves int32
+---@field Seed int32
+---@field Randomness float
+---@field MinWavelength float
+---@field MaxWavelength float
+---@field WavelengthFalloff float
+---@field MinAmplitude float
+---@field MaxAmplitude float
+---@field AmplitudeFalloff float
+---@field DirectionAngularSpreadDeg float
+---@field SmallWaveSteepness float
+---@field LargeWaveSteepness float
+---@field SteepnessFalloff float
+---@field WaveSpeed float
+---@field Gerstnersamplesize float
+---@field GerstnerParallelness float
+---@field GerstnerWaves ULuaArrayHelper

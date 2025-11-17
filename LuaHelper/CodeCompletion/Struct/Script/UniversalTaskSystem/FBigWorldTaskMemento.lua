@@ -1,0 +1,2 @@
+---@class FBigWorldTaskMemento
+---@field PropertyBytes ULuaArrayHelper

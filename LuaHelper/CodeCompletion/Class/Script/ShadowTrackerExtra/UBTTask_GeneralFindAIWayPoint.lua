@@ -1,0 +1,11 @@
+---@class UBTTask_GeneralFindAIWayPoint:UBTTaskNode
+---@field bConsiderWaypointTeam bool
+---@field bConsiderWaypointTeamByBlackBoardKey bool
+---@field InWaypointTeamID FBlackboardKeySelector
+---@field InSearchWayPointRadius float
+---@field InPointRadius float
+---@field InSearchRandomPointRadius float
+---@field InMaxRandIterTimes uint8
+---@field OutputWayPointTargetLoc FBlackboardKeySelector
+---@field bDebugDraw bool
+---@field DebugDrawPointTime float

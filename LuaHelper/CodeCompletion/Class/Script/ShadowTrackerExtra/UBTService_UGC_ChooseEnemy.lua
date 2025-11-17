@@ -1,0 +1,10 @@
+---@class UBTService_UGC_ChooseEnemy:UBTService
+---@field ChooseEnemyType EUGCChooseEnemyType
+---@field ChooseEnemyStrategy EUGCChooseEnemyStrategy
+---@field SenseRadius float
+---@field bCheckVisibility bool
+---@field TraceTestChannel ECollisionChannel
+---@field MemoryTime float
+---@field MinTimeLockTarget float
+---@field OutIsCanNotSeeTarget FBlackboardKeySelector
+---@field OutTargetEnemyActor FBlackboardKeySelector

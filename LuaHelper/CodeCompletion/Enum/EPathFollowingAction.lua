@@ -1,0 +1,6 @@
+---@class EPathFollowingAction
+---@field Error int32
+---@field NoMove int32
+---@field DirectMove int32
+---@field PartialPath int32
+---@field PathToGoal int32

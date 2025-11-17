@@ -1,0 +1,3 @@
+---@class UTexture2DFactoryNew:UFactory
+---@field Width int32
+---@field Height int32

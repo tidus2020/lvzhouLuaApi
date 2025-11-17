@@ -1,0 +1,6 @@
+---@class ETextureMipValueMode
+---@field TMVM_None int32
+---@field TMVM_MipLevel int32
+---@field TMVM_MipBias int32
+---@field TMVM_Derivative int32
+---@field TMVM_MAX int32

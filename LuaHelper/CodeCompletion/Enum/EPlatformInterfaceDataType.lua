@@ -1,0 +1,8 @@
+---@class EPlatformInterfaceDataType
+---@field PIDT_None int32
+---@field PIDT_Int int32
+---@field PIDT_Float int32
+---@field PIDT_String int32
+---@field PIDT_Object int32
+---@field PIDT_Custom int32
+---@field PIDT_MAX int32

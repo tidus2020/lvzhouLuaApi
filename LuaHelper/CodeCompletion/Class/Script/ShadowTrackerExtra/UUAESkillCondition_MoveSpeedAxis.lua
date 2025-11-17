@@ -1,0 +1,4 @@
+---@class UUAESkillCondition_MoveSpeedAxis:UUAESkillCondition
+---@field OperatorType EOperatorType
+---@field AxisType EAxisType
+---@field SpeedValue float

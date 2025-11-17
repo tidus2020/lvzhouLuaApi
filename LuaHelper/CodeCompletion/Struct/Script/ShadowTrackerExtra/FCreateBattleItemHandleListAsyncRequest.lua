@@ -1,0 +1,7 @@
+---@class FCreateBattleItemHandleListAsyncRequest
+---@field DefineIDList ULuaArrayHelper
+---@field PathList ULuaArrayHelper
+---@field Outer UObject
+---@field bHandleCDOList ULuaArrayHelper
+---@field AsyncLoadReqID int32
+---@field Callback ULuaDelegateCallback

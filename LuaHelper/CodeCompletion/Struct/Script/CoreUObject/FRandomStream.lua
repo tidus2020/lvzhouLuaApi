@@ -1,0 +1,3 @@
+---@class FRandomStream
+---@field InitialSeed int32
+---@field Seed int32

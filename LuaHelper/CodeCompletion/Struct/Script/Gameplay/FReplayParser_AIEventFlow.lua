@@ -1,0 +1,5 @@
+---@class FReplayParser_AIEventFlow
+---@field EventTime float
+---@field UID int64
+---@field PlayerUID int64
+---@field EventType uint8

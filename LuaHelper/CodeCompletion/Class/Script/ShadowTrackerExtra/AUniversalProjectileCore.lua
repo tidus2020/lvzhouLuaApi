@@ -1,0 +1,61 @@
+---@class AUniversalProjectileCore:AActor
+---@field SetDamage:fun(NewDamage:float)
+---@field SetGravityScale:fun(NewGravityScale:float)
+---@field SetSpeed:fun(NewSpeed:float)
+---@field SetDirection:fun(NewDirection:FVector)
+---@field GetVelocityNoStop:fun():FVector
+---@field SetContext:fun(InContext:UObject)
+---@field DestroyProjectile:fun()
+---@field HasIgnoredActor:fun(Actor:AActor):bool
+---@field GetTimeStamp:fun():float
+---@field AddIgnoreActorWithResume:fun(Actor:AActor,DelayTime:float)
+---@field RemoveIgnoreActor:fun(Actor:AActor)
+---@field AddIgnoreActor:fun(Actor:AActor)
+---@field GetInitialGravityScale:fun():float
+---@field GetInitialSpeed:fun():float
+---@field GetOwnerSkill:fun():UBasicPersistEffect
+---@field ReceiveOnProjectileDestroyed:fun() @ 销毁时的额外接口;生效范围：SC
+---@field ReceiveStopped:fun(LastHitResult:FHitResult)
+---@field OnRep_bHasStopped:fun()
+---@field TickMovementPath:fun(DeltaTime:float)
+---@field GetTarget:fun():APawn
+---@field SetTarget:fun(TargetPawn:APawn) @ 修改Target的接口，能触发对应目标修改接口;生效范围：SC;@param APawn 新目标
+---@field ApplyParams:fun(Params:FProjectileParams)
+---@field Enable:fun()
+---@field Disable:fun()
+---@field ReceiveImpactEnd:fun(ImpactResult:FHitResult)
+---@field ReceiveOnImpact:fun(ImpactResult:FHitResult)
+---@field ReceiveLaunchBullet:fun() @ 发射时的额外接口;生效范围：S
+---@field SetAvatarVisible:fun(bNewVisible:bool)
+---@field ResetData:fun()
+---@field OnImpact:fun(ImpactResult:FHitResult)
+---@field RPC_Multicast_StartLaunchWithoutParams:fun(Causer:AActor,InstigatorController:AController,Direction:FVector)
+---@field RPC_Multicast_StartLaunch:fun(Causer:AActor,InstigatorController:AController,Params:FProjectileParams)
+---@field LaunchWithoutParams:fun(Causer:AActor,EventInstigator:AController,Direction:FVector,InContext:UObject)
+---@field Launch:fun(Causer:AActor,EventInstigator:AController,Params:FProjectileParams,InContext:UObject)
+---@field ReceiveOnBounce:fun(ImpactResult:FHitResult,ImpactVelocity:FVector) @ 弹跳时的额外接口;生效范围：SC;@param FHitResult 碰撞结果;@param ImpactVelocity 碰撞速度
+---@field OnBounce:fun(ImpactResult:FHitResult,ImpactVelocity:FVector)
+---@field OnBulletDestroyedDelegate__DelegateSignature:fun()
+---@field OnLaunchBulletDelegate__DelegateSignature:fun()
+---@field OnBulletHitDelegate__DelegateSignature:fun(ImpactResult:FHitResult)
+---@field MaxDistance float
+---@field MaxLifeTime float
+---@field bNeedIgnoreOwner bool
+---@field InParamsCache FProjectileParams
+---@field ProjectileMovement UUniversalProjectileMovementComponent
+---@field GeneralCampID int32
+---@field OnBulletHitDelegate ULuaMulticastDelegateOnBulletHitDelegate @生效范围S; 通用抛体命中事件; @param FHitResult 命中结果
+---@field OnLaunchBulletDelegate ULuaMulticastDelegateOnLaunchBulletDelegate @生效范围S; 抛体发射事件
+---@field OriginLoc FVector
+---@field bProjectileIsActive bool
+---@field bHasBounced bool
+---@field bHasImpacted bool
+---@field bHasStopped bool
+---@field bHasEnterWater bool
+---@field bIsSubProjectile bool
+---@field IgnoredActorList ULuaArrayHelper
+---@field OnBulletDestroyedDelegate ULuaMulticastDelegateOnBulletDestroyedDelegate
+---@field TargetTransform FTransform
+---@field Mesh UPrimitiveComponent
+---@field Target APawn
+---@field Context UObject

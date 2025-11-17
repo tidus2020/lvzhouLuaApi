@@ -1,0 +1,3 @@
+---@class EJukeboxOperateType
+---@field Play int32
+---@field Stop int32

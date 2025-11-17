@@ -1,0 +1,3 @@
+---@class FSkillConditionData
+---@field ConditionName FName
+---@field Condition UUTSkillCondition

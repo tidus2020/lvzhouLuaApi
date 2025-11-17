@@ -1,0 +1,3 @@
+---@class UMobaCampActorMgr:UCampModeComp
+---@field CreateCampActor:fun()
+---@field Init:fun()

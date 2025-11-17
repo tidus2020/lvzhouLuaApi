@@ -1,0 +1,6 @@
+---@class USTExtraBuffAction_DisablePawnState:USTExtraBuffAction
+---@field PawnPicker UUTSkillPicker
+---@field PendingDisablePawnStates ULuaArrayHelper
+---@field PendingDisableDynamicPawnStates ULuaArrayHelper
+---@field bReverseAlteredStatesOnUndo bool
+---@field bReverseAlteredStatesOnReset bool

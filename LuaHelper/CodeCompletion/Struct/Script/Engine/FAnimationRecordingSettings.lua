@@ -1,0 +1,8 @@
+---@class FAnimationRecordingSettings
+---@field bRecordInWorldSpace bool
+---@field bRemoveRootAnimation bool
+---@field bAutoSaveAsset bool
+---@field SampleRate float
+---@field Length float
+---@field InterpMode ERichCurveInterpMode
+---@field TangentMode ERichCurveTangentMode

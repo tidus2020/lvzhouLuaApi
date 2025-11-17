@@ -1,0 +1,20 @@
+---@class UMovieScene:UMovieSceneSignedObject
+---@field Spawnables ULuaArrayHelper
+---@field Possessables ULuaArrayHelper
+---@field ObjectBindings ULuaArrayHelper
+---@field MasterTracks ULuaArrayHelper
+---@field CameraCutTrack UMovieSceneTrack
+---@field SelectionRange FFloatRange
+---@field PlaybackRange FFloatRange
+---@field bPlaybackRangeLocked bool
+---@field bForceFixedFrameIntervalPlayback bool
+---@field FixedFrameInterval float
+---@field ObjectsToDisplayNames ULuaMapHelper
+---@field ObjectsToLabels ULuaMapHelper
+---@field EditorData FMovieSceneEditorData
+---@field RootFolders ULuaArrayHelper
+---@field InTime_DEPRECATED float
+---@field OutTime_DEPRECATED float
+---@field StartTime_DEPRECATED float
+---@field EndTime_DEPRECATED float
+---@field EmptySections ULuaArrayHelper

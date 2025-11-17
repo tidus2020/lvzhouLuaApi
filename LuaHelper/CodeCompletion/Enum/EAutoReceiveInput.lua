@@ -1,0 +1,10 @@
+---@class EAutoReceiveInput
+---@field Disabled int32
+---@field Player0 int32
+---@field Player1 int32
+---@field Player2 int32
+---@field Player3 int32
+---@field Player4 int32
+---@field Player5 int32
+---@field Player6 int32
+---@field Player7 int32

@@ -1,0 +1,3 @@
+---@class FGameSetting_ArtQuality
+---@field ArtStyle int32
+---@field AntiAliasingSwitch bool

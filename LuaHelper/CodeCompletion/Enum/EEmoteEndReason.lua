@@ -1,0 +1,5 @@
+---@class EEmoteEndReason
+---@field Finished int32
+---@field PlayAnotherEmote int32
+---@field SequenceNext int32
+---@field Interrupted int32

@@ -1,0 +1,5 @@
+---@class EJukeboxStatus
+---@field Close int32
+---@field Open int32
+---@field BrokenClose int32
+---@field BrokenOpen int32

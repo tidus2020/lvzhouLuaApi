@@ -1,0 +1,4 @@
+---@class FMovieSceneParameterSectionTemplate
+---@field Scalars ULuaArrayHelper
+---@field Vectors ULuaArrayHelper
+---@field Colors ULuaArrayHelper

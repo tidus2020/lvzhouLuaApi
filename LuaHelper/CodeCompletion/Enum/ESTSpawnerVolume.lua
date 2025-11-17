@@ -1,0 +1,4 @@
+---@class ESTSpawnerVolume
+---@field ESTSpawnerVolume_None int32
+---@field ESTSpawnerVolume_Box int32
+---@field ESTSpawnerVolume_Sphere int32

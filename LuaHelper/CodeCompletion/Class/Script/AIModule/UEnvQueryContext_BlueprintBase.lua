@@ -1,0 +1,5 @@
+---@class UEnvQueryContext_BlueprintBase:UEnvQueryContext
+---@field ProvideLocationsSet:fun(QuerierObject:UObject,QuerierActor:AActor,ResultingLocationSet:ULuaArrayHelper):ULuaArrayHelper
+---@field ProvideActorsSet:fun(QuerierObject:UObject,QuerierActor:AActor,ResultingActorsSet:ULuaArrayHelper):ULuaArrayHelper
+---@field ProvideSingleLocation:fun(QuerierObject:UObject,QuerierActor:AActor,ResultingLocation:FVector):FVector
+---@field ProvideSingleActor:fun(QuerierObject:UObject,QuerierActor:AActor,ResultingActor:AActor):AActor

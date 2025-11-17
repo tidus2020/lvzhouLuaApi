@@ -1,0 +1,3 @@
+---@class FMessageTagCategoryRemap
+---@field BaseCategory FString
+---@field RemapCategories ULuaArrayHelper

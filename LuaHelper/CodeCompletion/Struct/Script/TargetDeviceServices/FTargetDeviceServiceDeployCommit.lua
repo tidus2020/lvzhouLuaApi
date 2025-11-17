@@ -1,0 +1,3 @@
+---@class FTargetDeviceServiceDeployCommit
+---@field Variant FName
+---@field TransactionId FGuid

@@ -1,0 +1,7 @@
+---@class FEditorConfigBlenderAttributeSetPropertyData
+---@field IsOnlyShow bool
+---@field PropertyName FName
+---@field AttributeSetClass FName
+---@field TemplateSubClassName FName
+---@field PropertyPath ULuaArrayHelper
+---@field ReadOnly bool

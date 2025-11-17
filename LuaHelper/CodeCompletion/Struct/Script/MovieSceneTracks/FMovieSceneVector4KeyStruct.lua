@@ -1,0 +1,2 @@
+---@class FMovieSceneVector4KeyStruct
+---@field Vector FVector4

@@ -1,0 +1,34 @@
+---@class UBWPKControllerComponent:UActorComponent
+---@field OnPawnPossessedBy:fun()
+---@field RecoverConnectionRefresh:fun()
+---@field LostConnectLeaveRoom:fun()
+---@field SetCurrentActivateActor:fun(Actor:APKActivateActor)
+---@field GetCurrentActivateActor:fun():APKActivateActor
+---@field OnPlayerFinish:fun(Score:FPKRoomTempScore)
+---@field OnPlayerQuit:fun(Score:FPKRoomTempScore)
+---@field OnRep_bIsRoomOwner:fun()
+---@field BP_ReceiveRequestPlayerInfo:fun(UID:FString,info:FRoomUIItemInfo)
+---@field BP_ReceiveShowTipsWithAudio:fun(TipsID:int32,bUseText:bool,text1:FString,text2:FString)
+---@field ReceiveShowTipsWithAudio:fun(TipsID:int32,bUseText:bool,text1:FString,text2:FString)
+---@field ReceiveRequestPlayerInfo:fun(UID:FString,info:FRoomUIItemInfo)
+---@field BP_ReceiveInvited:fun(UID:FString,roomID:int32,roomType:int32)
+---@field ReceivedInvited:fun(UID:FString,roomID:int32,roomType:int32)
+---@field ClientFinishedPK:fun()
+---@field FinishPKAndNeedSettle:fun()
+---@field ChangeRoomState:fun(state:EPKRoomState)
+---@field SetRoomOwner:fun(bRoomOWner:bool,roomID:int32,state:EPKRoomState,roomtype:int32)
+---@field RequestPlayerRoomInfo:fun(UID:FString)
+---@field BeginRoomPK:fun()
+---@field InvitePlayer:fun(UID:FString)
+---@field TransferRoomOwner:fun(PlayerKey:int64)
+---@field RequestCreateRoom:fun()
+---@field RequestKickRoom:fun(PlayerKey:int64)
+---@field FastEnterRoom:fun()
+---@field RequestEnterRoom:fun(roomID:int32)
+---@field RequestLeaveRoom:fun()
+---@field CilentDisplayTipsAndAudio fun(PC:ASTExtraPlayerController,TipsID:int32,bUseText:bool,text1:FString,text2:FString)
+---@field bIsRoomOwner bool
+---@field RoomID int32
+---@field CurrentState EPKRoomState
+---@field RoomType int32
+---@field CurrentActor APKActivateActor

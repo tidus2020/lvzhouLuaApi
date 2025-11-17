@@ -1,0 +1,2 @@
+---@class FEscapeMonsterItemPowerList
+---@field itemDetailMap ULuaMapHelper

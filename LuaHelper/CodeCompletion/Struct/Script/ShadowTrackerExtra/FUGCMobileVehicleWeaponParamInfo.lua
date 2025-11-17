@@ -1,0 +1,8 @@
+---@class FUGCMobileVehicleWeaponParamInfo
+---@field FuelConsumptionRate float
+---@field MaxBulletNumInOneClip int32
+---@field bHasInfiniteBullets bool
+---@field ReloadTime float
+---@field BaseImpactDamage float
+---@field MaxTemperature float
+---@field MaxTemperatureCoolDownCD float

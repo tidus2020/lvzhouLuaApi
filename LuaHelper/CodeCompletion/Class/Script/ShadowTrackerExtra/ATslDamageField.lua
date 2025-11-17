@@ -1,0 +1,6 @@
+---@class ATslDamageField:AActor
+---@field SetupController:fun(InController:AController)
+---@field SetDamageTeammate:fun(bDamage:bool)
+---@field Start:fun()
+---@field TeamID int32
+---@field DelayStart float

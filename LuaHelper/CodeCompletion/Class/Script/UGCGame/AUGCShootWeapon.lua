@@ -1,0 +1,36 @@
+---@class AUGCShootWeapon:ASTExtraShootWeapon
+---@field CreateMeshComponent:fun(ConfigMesh:FCustomWeaponMeshConfig,CacheID:int32,Outer:UObject):UMeshComponent
+---@field ClearEditorPreviewMesh:fun(WeaponInstance:AUGCShootWeapon)
+---@field RenderEditorViewport:fun(WeaponInstance:AUGCShootWeapon)
+---@field GetDefaultAvatarListFromWeapon:fun(DefaultList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetMeshPathFromWeaponMeshConfig:fun(WeaponMeshConfig:FCustomWeaponMeshConfig):FSoftObjectPath
+---@field GetMeshTypeFromWeaponMeshConfig:fun(WeaponMeshConfig:FCustomWeaponMeshConfig):EMeshType
+---@field GetMeshConfigResultFromWeapon:fun(ItemID:int32):FCustomWeaponMeshResult
+---@field IsUseCustomWeaponMesh:fun():bool
+---@field SetBulletType:fun(DefineId:FItemDefineID)
+---@field OnMaxCDOBulletNumInOneClipChange:fun(AttrName:FName,CurValue:float)
+---@field MuzzleFX UParticleSystem
+---@field UGCCrossHairPresetType EUGCCrossHairPresetType
+---@field ReloadTimeFactorWrapper FGameAttributeProperty
+---@field SwitchTimeFactorWrapper FGameAttributeProperty
+---@field ShootIntervalFactorWrapper FGameAttributeProperty
+---@field RecoilFactorWrapper FGameAttributeProperty
+---@field DeviationFactorWrapper FGameAttributeProperty
+---@field BaseImpactDamageWrapper FGameAttributeProperty
+---@field MinimumImpactDamageWrapper FGameAttributeProperty
+---@field BulletFireSpeedWrapper FGameAttributeProperty
+---@field BulletRangeWrapper FGameAttributeProperty
+---@field MaxBulletNumInBarrelWrapper FGameAttributeProperty
+---@field MaxBulletNumInOneClipWrapper FGameAttributeProperty
+---@field AutoShootIntervalWrapper FGameAttributeProperty
+---@field BurstShootCDWrapper FGameAttributeProperty
+---@field BurstShootBulletsNumWrapper FGameAttributeProperty
+---@field BurstShootIntervalWrapper FGameAttributeProperty
+---@field ReloadID int32
+---@field bUseCustomMesh bool
+---@field MasterWeaponConfigMesh FCustomWeaponMeshConfig
+---@field WeaponDefaultAttachmentsConfigMesh ULuaMapHelper
+---@field OnMaxBulletNumInOneClipChangeDelegate ULuaDelegateOnMaxBulletNumInOneClipChangeDelegate
+---@field NoCostBulletNum int32
+---@field UGCEditorSlotToSocket ULuaMapHelper
+---@field UGCAttachmentTemplateIDMap ULuaMapHelper

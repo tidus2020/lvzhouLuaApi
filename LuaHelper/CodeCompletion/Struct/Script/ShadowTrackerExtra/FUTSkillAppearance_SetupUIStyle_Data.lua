@@ -1,0 +1,1 @@
+---@class FUTSkillAppearance_SetupUIStyle_Data

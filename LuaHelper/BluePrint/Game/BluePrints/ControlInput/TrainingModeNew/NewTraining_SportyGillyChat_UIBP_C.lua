@@ -1,0 +1,4 @@
+---@class NewTraining_SportyGillyChat_UIBP_C:UActivityUIWidget
+---@field Construct:fun()
+---@field CustomSocketPanel_ESC UCanvasPanel
+---@field UTRichTextBlock_Chat UUTRichTextBlock

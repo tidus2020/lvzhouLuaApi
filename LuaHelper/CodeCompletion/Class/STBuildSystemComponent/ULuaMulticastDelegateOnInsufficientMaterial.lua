@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInsufficientMaterial
+---@field Add:fun(Callback:fun(BuildType:EBuildingActionType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BuildType:EBuildingActionType),DelegateWrapper:UObject)

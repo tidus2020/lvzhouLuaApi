@@ -1,0 +1,5 @@
+---@class FCombatDroneRepData
+---@field PointType ECombatDroneRewardPointType
+---@field RewardPoint int32
+---@field DeltaPoint int32
+---@field PointToday int32

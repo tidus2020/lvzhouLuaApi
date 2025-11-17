@@ -1,0 +1,2 @@
+---@class FDropItemLimit_FName
+---@field TagLimit ULuaMapHelper

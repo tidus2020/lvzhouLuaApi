@@ -1,0 +1,5 @@
+---@class UUAESkillAction_ShowWeapon:UUAESkillAction
+---@field bShowWeapon bool
+---@field bUndoClear bool
+---@field bPhaseFinishClear bool
+---@field WeaponName FName

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponCustomFloatDataChange
+---@field Add:fun(Callback:fun(DataName:FString,DataValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DataName:FString,DataValue:float),DelegateWrapper:UObject)

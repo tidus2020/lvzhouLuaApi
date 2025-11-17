@@ -1,0 +1,3 @@
+---@class FSortedBlendables
+---@field Weight float
+---@field Blendables ULuaArrayHelper

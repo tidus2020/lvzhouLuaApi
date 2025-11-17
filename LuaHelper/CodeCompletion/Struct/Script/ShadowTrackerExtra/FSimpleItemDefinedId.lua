@@ -1,0 +1,3 @@
+---@class FSimpleItemDefinedId
+---@field Type int32
+---@field SpcTypeId int32

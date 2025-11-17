@@ -1,0 +1,10 @@
+---@class FAttrRegisterItem
+---@field AttrName FName
+---@field PropertyName FName
+---@field AttrVariableType EAttrVariableType
+---@field HasReplicatedTag bool
+---@field OriginalRes UObject
+---@field Owner UObject
+---@field CachedProperty UProperty
+---@field CachedRepProperty UProperty
+---@field NotifyFunction UFunction

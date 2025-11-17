@@ -1,0 +1,4 @@
+---@class FCustomItemHandleMeshConfig
+---@field MeshType EWeaponMeshType
+---@field StMesh UStaticMesh
+---@field SkMesh USkeletalMesh

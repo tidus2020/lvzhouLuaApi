@@ -1,0 +1,5 @@
+---@class FAttrModifyItemResourceClientData
+---@field bUseClientOverride bool
+---@field ClientShowMode EAttrClientShowMode
+---@field OwnerPlayerKey FString
+---@field ModifierResourcePath FSoftObjectPath

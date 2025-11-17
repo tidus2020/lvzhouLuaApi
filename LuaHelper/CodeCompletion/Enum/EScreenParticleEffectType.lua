@@ -1,0 +1,10 @@
+---@class EScreenParticleEffectType
+---@field ESPET_None int32
+---@field ESPET_Rainy int32
+---@field ESPET_Snowy int32
+---@field ESPET_Blizzard int32
+---@field ESPET_DustStorm int32
+---@field ESPET_MicroRegion int32
+---@field ESPET_ShootingStar int32
+---@field ESPET_Aurora int32
+---@field ESPET_Max int32

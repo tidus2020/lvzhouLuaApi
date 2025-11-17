@@ -1,0 +1,22 @@
+---@class UGameModeActorState:UObject
+---@field LuaExit:fun()
+---@field LuaExecuteDelta:fun(DeltaTime:float)
+---@field LuaExecute:fun()
+---@field LuaEnter:fun()
+---@field GetOuterActor:fun():AActor
+---@field RegulateStateEnterTime:fun(RegulateTime:int32)
+---@field GetStatePassedTime:fun():int32
+---@field GetStateTime:fun():float
+---@field GetEnterStateTime:fun():int32
+---@field GetLeftTime:fun():int32
+---@field IsTimeout:fun():bool
+---@field Exit:fun()
+---@field Execute:fun(DeltaTime:float)
+---@field Enter:fun()
+---@field StateTime float
+---@field TickStateTime float
+---@field IsUseTickFreq bool
+---@field EnterStateTime int32
+---@field StatePassedTime int32
+---@field IsServerMode bool
+---@field GameModeActor AActor

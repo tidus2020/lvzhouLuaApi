@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAIWayPointPathSelectorSelectedNewPath
+---@field Add:fun(Callback:fun(AIWayPointPathSelector:AAIWayPointPathSelectorBase,BestFirstWayPoint:AAIWayPointActor,IndexOfSelectedPath:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AIWayPointPathSelector:AAIWayPointPathSelectorBase,BestFirstWayPoint:AAIWayPointActor,IndexOfSelectedPath:int32),DelegateWrapper:UObject)

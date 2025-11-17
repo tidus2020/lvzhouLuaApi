@@ -1,0 +1,4 @@
+---@class FStageInf
+---@field StageFlag int32
+---@field StartTime int32
+---@field Interval float

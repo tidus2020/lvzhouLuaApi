@@ -1,0 +1,10 @@
+---@class FAlivePlayerCallAirplaneParam
+---@field PlaneClass UClass
+---@field PlaneBT UBehaviorTree
+---@field CircleModeJumpRadiusPercent float
+---@field MapCenter FVector
+---@field PlaneSpeed float
+---@field PlaneHeight float
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float

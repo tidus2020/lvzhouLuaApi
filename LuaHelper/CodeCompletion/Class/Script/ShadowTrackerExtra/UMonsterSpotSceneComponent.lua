@@ -1,0 +1,4 @@
+---@class UMonsterSpotSceneComponent:USpotSceneComponent
+---@field GenerateActor:fun(ActorClass:UClass,ActorLocation:FVector,ActorRotator:FRotator,SpawnActorCollisionHandlingMethod:ESpawnActorCollisionHandlingMethod,ItemData:FItemGenerateSpawnClass):AActor,FVector,FRotator
+---@field Label int32
+---@field MonsterBornType EMonsterBornType

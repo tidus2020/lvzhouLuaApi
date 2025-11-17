@@ -1,0 +1,1 @@
+---@class BP_MachineGun_Vector_BattleItemHandle_FYYM_B_Lobby_C:UBackpackWeaponHandle

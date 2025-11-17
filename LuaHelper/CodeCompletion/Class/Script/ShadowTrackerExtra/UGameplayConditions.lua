@@ -1,0 +1,7 @@
+---@class UGameplayConditions:UBlueprintFunctionLibrary
+---@field GameplayCondition_MoveSpeed fun(Config:FGameplayCondition_MoveSpeed_Config,Character:ACharacter):bool
+---@field GameplayCondition_MovementMode fun(MovementModeArray:ULuaArrayHelper,Character:ACharacter):bool
+---@field GameplayCondition_AllowPawnState fun(Config:FGameplayCondition_AllowPawnState_Config,Character:ACharacter):bool
+---@field GameplayCondition_WeaponCreating fun(Character:ACharacter):bool
+---@field GameplayCondition_PlayerState fun(Config:FGameplayCondition_PlayerState_Config,Character:ACharacter):bool
+---@field GameplayCondition_HandleItemLimit fun(Config:FGameplayCondition_HandleItemLimit_Config,Character:ACharacter):bool

@@ -1,0 +1,11 @@
+---@class UNewClassicVaultObject:UVaultObjectBase
+---@field VaultDataMap ULuaMapHelper
+---@field FPPVaultDataArray ULuaArrayHelper
+---@field bCheckDynamicBlock bool
+---@field ClimbDistance FVector
+---@field bEnableLeaveStuckState bool
+---@field LeaveStuckAllowedPercentage float
+---@field AIVaultDataMap ULuaMapHelper
+---@field CurVaultData FNewClassicVaultData
+---@field CurFPPVaultData FNewClassicFPPVaultData
+---@field CurVaultMontage UAnimMontage

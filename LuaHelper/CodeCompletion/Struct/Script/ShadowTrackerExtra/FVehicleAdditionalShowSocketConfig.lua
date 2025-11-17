@@ -1,0 +1,5 @@
+---@class FVehicleAdditionalShowSocketConfig
+---@field SocketName FName
+---@field SocketOffset FVector
+---@field SocketRotator FRotator
+---@field SocketScale FVector

@@ -1,0 +1,6 @@
+---@class FRecordData_AnimationFlattenedDebugData
+---@field DebugLine FString
+---@field AbsoluteWeight float
+---@field Indent int32
+---@field ChainID int32
+---@field bPoseSource bool

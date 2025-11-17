@@ -1,0 +1,2 @@
+---@class FAddonNode_EventTick
+---@field TickFunction FTickFunction

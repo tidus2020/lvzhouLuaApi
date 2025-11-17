@@ -1,0 +1,2 @@
+---@class UParticleModuleMeshMaterial:UParticleModuleMaterialBase
+---@field MeshMaterials ULuaArrayHelper

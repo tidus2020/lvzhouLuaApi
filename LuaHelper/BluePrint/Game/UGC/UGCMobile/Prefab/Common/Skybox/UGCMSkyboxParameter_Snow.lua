@@ -1,0 +1,5 @@
+---@class UGCMSkyboxParameter_Snow
+---@field SnowColor FLinearColor
+---@field SnowIntensity float
+---@field SnowSize FVector2D
+---@field SnowSpeed FVector2D

@@ -1,0 +1,40 @@
+---@class UTeslaModelPlayFxComponent:UActorComponent
+---@field SetEventReceivers:fun()
+---@field OnClientReconnectedBlueprint:fun()
+---@field OnClientReconnected:fun()
+---@field IsDropItemUndo:fun():bool
+---@field OnTeslaPlayFxBlueprint:fun()
+---@field OnTeslaPlayFx:fun()
+---@field TickPlayFxElapseTime:fun(DeltaTime:float)
+---@field TickDropItem:fun(DeltaTime:float)
+---@field UpdatePlayFxElapseTime:fun()
+---@field OnRep_PlayFxStatus:fun()
+---@field OnRep_PlayFxElapseTime:fun()
+---@field IsLastDropItem:fun():bool
+---@field ProduceTreasureBoxBlueprint:fun()
+---@field ProduceTreasureBox:fun()
+---@field ProduceDropItem:fun()
+---@field StartPlayFx:fun()
+---@field StartDropItem:fun():bool
+---@field CreateLevelSequencePlayer:fun()
+---@field bProduceDropItem bool
+---@field bAutoProduceDropItem bool
+---@field bAutoPlay bool
+---@field bPlayLoop bool
+---@field AutoPlayDelayTime float
+---@field DropItemTotalTime float
+---@field DropItemIntervalTime float
+---@field DropItemIDArray ULuaArrayHelper
+---@field DropTreasureBoxCount int32
+---@field DropTreasureBoxInternalTime float
+---@field DropFirstTreasureBoxDelayTime float
+---@field DropItemStatus FTeslaModelStatusType
+---@field PlayFxStatus FTeslaModelFxStatusType
+---@field DropItemElapseTime float
+---@field LastDropItemElapseTime float
+---@field DropItemTotalCount int32
+---@field DropItemCurrentCount int32
+---@field PlayFxElapseTime float
+---@field AutoPlayDelayTimeCompleted bool
+---@field AutoPlayFxElapseTime float
+---@field SequencePlayer ULevelSequencePlayer

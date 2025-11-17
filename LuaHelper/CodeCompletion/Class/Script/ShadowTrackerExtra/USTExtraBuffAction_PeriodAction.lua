@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_PeriodAction:USTExtraBuffAction
+---@field Action UUTSkillAction
+---@field Interval float
+---@field CurrentTickDeltaTime float

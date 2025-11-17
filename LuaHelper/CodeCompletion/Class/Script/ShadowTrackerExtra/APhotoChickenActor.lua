@@ -1,0 +1,7 @@
+---@class APhotoChickenActor:AUAERegionActor
+---@field DealUnPossessCharacter:fun()
+---@field ClearPossessCharacter:fun()
+---@field InitPossessCharacter:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field MoveUnpossRange float
+---@field TickOffsetTime float
+---@field PossessCharacter ASTExtraBaseCharacter

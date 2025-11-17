@@ -1,0 +1,2 @@
+---@class UOptionalUIFilterInterface:UObject
+---@field IsOptionalUIPassFilterTest:fun(InTestUIPath:FString,InUIOwningController:APlayerController):bool

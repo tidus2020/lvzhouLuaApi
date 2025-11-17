@@ -1,0 +1,2 @@
+---@class FUGCMobileEndPlayMapMessage
+---@field Driver UUGCMobileCoreDriver

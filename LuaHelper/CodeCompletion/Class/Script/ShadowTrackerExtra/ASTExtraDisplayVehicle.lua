@@ -1,0 +1,5 @@
+---@class ASTExtraDisplayVehicle:AActor
+---@field GetVehicleAvatarComponent:fun():UDisplayVehicleAvatarComponent
+---@field SwitchLightChannel:fun(Channel:int32)
+---@field VehicleAvatarComponent UDisplayVehicleAvatarComponent
+---@field Mesh USkeletalMeshComponent

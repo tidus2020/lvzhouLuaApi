@@ -1,0 +1,8 @@
+---@class FHomeDepotRspItem
+---@field type int32
+---@field res_id int32
+---@field count int32
+---@field add_ts int32
+---@field instid int64
+---@field expire_ts int32
+---@field isnew int32

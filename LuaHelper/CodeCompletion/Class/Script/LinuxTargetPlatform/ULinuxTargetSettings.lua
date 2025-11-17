@@ -1,0 +1,5 @@
+---@class ULinuxTargetSettings:UObject
+---@field SpatializationPlugin FString
+---@field ReverbPlugin FString
+---@field OcclusionPlugin FString
+---@field TargetedRHIs ULuaArrayHelper

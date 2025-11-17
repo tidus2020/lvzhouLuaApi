@@ -1,0 +1,4 @@
+---@class FParticleActorInfo
+---@field ActorClassName FString
+---@field ActorTransform FTransform
+---@field InstanceParameters ULuaArrayHelper

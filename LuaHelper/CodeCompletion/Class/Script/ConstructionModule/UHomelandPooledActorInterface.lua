@@ -1,0 +1,2 @@
+---@class UHomelandPooledActorInterface:UInterface
+---@field OnRecycled:fun()

@@ -1,0 +1,6 @@
+---@class UGizmoHandleGroup:USceneComponent
+---@field GizmoMaterial UMaterialInterface
+---@field TranslucentGizmoMaterial UMaterialInterface
+---@field Handles ULuaArrayHelper
+---@field OwningTransformGizmoActor ABaseTransformGizmo
+---@field DragOperationComponent UViewportDragOperationComponent

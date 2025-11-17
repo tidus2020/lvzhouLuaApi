@@ -1,0 +1,11 @@
+---@class UColorPicker:UWidget
+---@field HandleHexLinearString:fun():FString
+---@field HandleHexSRGBBoxText:fun():FString
+---@field SetColor:fun(InColorHSV:FLinearColor)
+---@field GetColor:fun():FLinearColor
+---@field OnValueChanged ULuaMulticastDelegateOnValueChanged
+---@field OnMouseCaptureBegin ULuaMulticastDelegateOnMouseCaptureBegin
+---@field OnMouseCaptureEnd ULuaMulticastDelegateOnMouseCaptureEnd
+---@field ColorHSV FLinearColor
+---@field ColorHSVDelegate ULuaDelegateColorHSVDelegate
+---@field Brush FSlateBrush

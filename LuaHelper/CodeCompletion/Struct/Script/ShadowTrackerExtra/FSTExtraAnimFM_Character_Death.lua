@@ -1,0 +1,23 @@
+---@class FSTExtraAnimFM_Character_Death
+---@field bEnableMovementChangedBlend bool
+---@field SwitchPoseTransTime float
+---@field NearDeathMoveBlendInTime float
+---@field NearDeathMoveBlendOutTime float
+---@field MovementBlendTime float
+---@field b_MovementChanged bool
+---@field b_IsNearDeathStatus bool
+---@field b_IsNearDeathStatusWithoutWeapon bool
+---@field b_IsNearDeathStatusInVehicle bool
+---@field b_UseIsNearDeathAnimBP bool
+---@field b_IsNearDeathAndHurtingAnimValid bool
+---@field b_IsEnteringNearDeathAnim bool
+---@field f_EnterNearDeathCDTime float
+---@field BS_MovementBSCache_Death UBlendSpace
+---@field BS_MovementBSCache_Death_Dest UBlendSpace
+---@field AS_EnterDyingCache UAnimSequence
+---@field b_IsDyingFaceRotBlending bool
+---@field BS_DyingFaceRotBlendAnim UBlendSpace1D
+---@field f_DyingFaceRotBlendRate float
+---@field f_NearDeathMoveBlendInTime float
+---@field f_NearDeathMoveBlendOutTime float
+---@field bInit bool

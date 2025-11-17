@@ -1,0 +1,25 @@
+---@class UBaseGeneratorComponent:UItemActorComponent
+---@field GeneratePickupActor:fun(ActorClass:UClass,ActorLocation:FVector,ActorRotator:FRotator,SpawnActorCollisionHandlingMethod:ESpawnActorCollisionHandlingMethod,ItemData:FItemGenerateSpawnClass):AActor,FVector,FRotator
+---@field GenerateSpotOnTick:fun(DeltaTime:float)
+---@field RegisterWorldTileSpot:fun(Spot:USpotSceneComponent)
+---@field RegisterSpotComponentToTick:fun(SpotComponent:USpotSceneComponent)
+---@field RegisterGroupSpotComponent:fun(GroupSpotComponent:UGroupSpotSceneComponent)
+---@field GenerateSpots:fun()
+---@field bWorldTileGenerator bool
+---@field bModeStateControl bool
+---@field GenerateSpotCountPerTick int32
+---@field ItemTableName FString
+---@field ItemTable UUAEDataTable
+---@field IsWriteStatisticsToLog bool
+---@field DefaultParam int32
+---@field AllGroupSpots ULuaMapHelper
+---@field AllSpotsToTick ULuaArrayHelper
+---@field WorldTileSpots ULuaMapHelper
+---@field RepeatGroups ULuaArrayHelper
+---@field DetalRepeatTime float
+---@field LineOffsetZ float
+---@field CookedFilePath FString
+---@field CookedFilePathForLayers ULuaArrayHelper
+---@field SpotDataSerialize FUAESpotDataSerialize
+---@field bUseVehicleLocalSpotFile bool
+---@field MaxItemCount int32

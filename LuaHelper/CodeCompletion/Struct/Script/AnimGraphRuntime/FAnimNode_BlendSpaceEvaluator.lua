@@ -1,0 +1,2 @@
+---@class FAnimNode_BlendSpaceEvaluator
+---@field NormalizedTime float

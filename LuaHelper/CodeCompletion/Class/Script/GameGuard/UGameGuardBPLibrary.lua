@@ -1,0 +1,2 @@
+---@class UGameGuardBPLibrary:UBlueprintFunctionLibrary
+---@field ScanMaliciousInfo fun():FString

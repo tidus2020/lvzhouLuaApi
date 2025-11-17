@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_Root:UAnimGraphNode_Base
+---@field Node FAnimNode_Root

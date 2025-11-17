@@ -1,0 +1,4 @@
+---@class FUAEBlackboardParameter
+---@field Name FName
+---@field Type EUAEBlackboardType
+---@field DefaultValue FUAEBlackboardParameterDefaultValue

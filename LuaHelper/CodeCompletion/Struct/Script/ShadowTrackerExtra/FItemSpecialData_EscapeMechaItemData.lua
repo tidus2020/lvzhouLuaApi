@@ -1,0 +1,4 @@
+---@class FItemSpecialData_EscapeMechaItemData
+---@field Grade int32
+---@field Wearout int32
+---@field Colors ULuaMapHelper

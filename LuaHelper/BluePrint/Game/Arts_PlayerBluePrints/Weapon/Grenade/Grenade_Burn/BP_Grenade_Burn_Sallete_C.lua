@@ -1,0 +1,13 @@
+---@class BP_Grenade_Burn_Sallete_C:ATslDamageField
+---@field ApplyAvatarData:fun(Handles:ULuaArrayHelper)
+---@field ApplyBuffModify:fun()
+---@field GetHitSurfaceNormal:fun()
+---@field UserConstructionScript:fun()
+---@field Start:fun()
+---@field SetDamageTeammate:fun(bDamage:bool)
+---@field SphereCollision UCustomSphereCollisionComponent
+---@field BurningParticleSystem UParticleSystemComponent
+---@field STExtraBuffApplier USTExtraBuffApplierComponent
+---@field FireFX UParticleSystem
+---@field BuffName FString
+---@field AvatarData FProjectileAvatarData

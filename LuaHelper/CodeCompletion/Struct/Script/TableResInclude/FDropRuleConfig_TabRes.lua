@@ -1,0 +1,10 @@
+---@class FDropRuleConfig_TabRes
+---@field ItemPackageMode int32
+---@field KeyID int32
+---@field DropRuleID int32
+---@field ItemID1 FString
+---@field Count1 FString
+---@field ItemID2 FString
+---@field Count2 FString
+---@field Weight int32
+---@field RandomMode int32

@@ -1,0 +1,5 @@
+---@class UBTDecorator_UGC_IsAmmoEnough:UBTDecorator
+---@field AmmoEnoughType EUGCAIAmmoEnoughType
+---@field EnoughPercent float
+---@field bSpecifyWeaponSlot bool
+---@field WeaponSlot ESurviveWeaponPropSlot

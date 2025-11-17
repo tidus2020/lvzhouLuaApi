@@ -1,0 +1,3 @@
+---@class UMovieSceneCameraCutTrack:UMovieSceneNameableTrack
+---@field bUseFixupConsecutive bool
+---@field Sections ULuaArrayHelper

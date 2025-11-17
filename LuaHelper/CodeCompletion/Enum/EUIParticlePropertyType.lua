@@ -1,0 +1,9 @@
+---@class EUIParticlePropertyType
+---@field Float int32
+---@field FloatRange int32
+---@field FloatCurve int32
+---@field FloatCurveRange int32
+---@field Vector2D int32
+---@field Vector2DRange int32
+---@field LinearColorCurve int32
+---@field LinearColorCurveRange int32

@@ -1,0 +1,8 @@
+---@class FRCRMinimalDebugInfo
+---@field ViewerCameraLoc0 FVector
+---@field bCameraBlocked int32
+---@field TargetLoc FVector
+---@field TargetRot FRotator
+---@field TargetPose FString
+---@field LocatingExtent FVector
+---@field BoundingExtent FVector

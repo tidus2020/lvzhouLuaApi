@@ -1,0 +1,5 @@
+---@class UMaterialExpressionSceneDepth:UMaterialExpression
+---@field InputMode EMaterialSceneAttributeInputMode
+---@field Input FExpressionInput
+---@field Coordinates_DEPRECATED FExpressionInput
+---@field ConstInput FVector2D

@@ -1,0 +1,2 @@
+---@class ALandscapeMeshProxyActor:AActor
+---@field LandscapeMeshProxyComponent ULandscapeMeshProxyComponent

@@ -1,0 +1,2 @@
+---@class UAndroidMediaSettings:UObject
+---@field CacheableVideoSampleBuffers bool

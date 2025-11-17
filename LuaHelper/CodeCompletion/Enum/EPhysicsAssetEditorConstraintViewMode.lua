@@ -1,0 +1,4 @@
+---@class EPhysicsAssetEditorConstraintViewMode
+---@field None int32
+---@field AllPositions int32
+---@field AllLimits int32

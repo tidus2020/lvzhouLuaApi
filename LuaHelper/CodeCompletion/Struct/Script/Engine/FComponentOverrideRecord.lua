@@ -1,0 +1,5 @@
+---@class FComponentOverrideRecord
+---@field ComponentClass UClass
+---@field ComponentTemplate UActorComponent
+---@field ComponentKey FComponentKey
+---@field CookedComponentInstancingData FBlueprintCookedComponentInstancingData

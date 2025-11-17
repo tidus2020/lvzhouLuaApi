@@ -1,0 +1,3 @@
+---@class FAIRatingFireHitRate
+---@field FireHitRate float
+---@field SectionRightValue float

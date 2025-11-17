@@ -1,0 +1,11 @@
+---@class AEquipmentBoxActor:AActor
+---@field EquipConfig ULuaArrayHelper
+---@field BoxName FName
+---@field EquipCountMax int32
+---@field EquipCountCurrent int32
+---@field IsLoop bool
+---@field FillTime float
+---@field FaceToPlayerWidget UWidgetComponent
+---@field TipsImgPath FSoftObjectPath
+---@field ShowTipsDistThreshold float
+---@field EquipBox_M APlayerTombBox

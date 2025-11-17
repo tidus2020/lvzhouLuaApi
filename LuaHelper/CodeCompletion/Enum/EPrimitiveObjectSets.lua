@@ -1,0 +1,4 @@
+---@class EPrimitiveObjectSets
+---@field PrimitiveObjectSets_AllObjects int32
+---@field PrimitiveObjectSets_CurrentLevel int32
+---@field PrimitiveObjectSets_SelectedObjects int32

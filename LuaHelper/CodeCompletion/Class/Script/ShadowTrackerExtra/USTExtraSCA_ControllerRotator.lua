@@ -1,0 +1,42 @@
+---@class USTExtraSCA_ControllerRotator:USightActionNode
+---@field GetHandleCompleteParallelMesh:fun(InBaseMesh:USkeletalMeshComponent,InWeapon:ASTExtraShootWeapon):USkeletalMeshComponent
+---@field SetControllerRotator:fun(NodeOwner:USTextraSightScopeMgr,InNeedUpdateSpringArm:bool,InDestinHitPoint:FVector,InDistance:float):bool
+---@field CalculateDestinPoint:fun(NodeOwner:USTextraSightScopeMgr,OutDestinHitPoint:FVector,OutDiatance:float):bool,FVector,float
+---@field SetPawnViewRotation:fun()
+---@field HandleCompleteParallelAnimationEvaluationEnd:fun()
+---@field bNotHitIgnoreSet bool
+---@field bActiveRotator bool
+---@field bDisableRotator bool
+---@field bIsFirstViewScope bool
+---@field bCacheIsTPPToFirstScope bool
+---@field DoRotationFrameCount uint64
+---@field fUpdateSpringArmDeltaTime float
+---@field RotatorScopeSpringCom USTExtraScopeSpringComponent
+---@field RotatorScopeCameraCom USimpleOBCameraComponent
+---@field RotatorScopeSpringComFirst UNewFPPSpringArmComponent
+---@field RotatorScopeCameraComFirst UNewFPPCameraComponent
+---@field CacheMesh USkeletalMeshComponent
+---@field bIsTemplateScope bool
+---@field bDebugDrawLine bool
+---@field NeedWaitCacheFlagCount int32
+---@field CurrentWaitCacheFlagCount int32
+---@field fMoveVelocitySizeCheck float
+---@field fMinRotationDistance float
+---@field fSetRotationDistance float
+---@field fSetRotationNotTraceDistance float
+---@field fFirstViewSpringArmHighStand float
+---@field fFirstViewSpringArmHighCrouch float
+---@field fFirstViewSpringArmHighProne float
+---@field FirstAimUsePeekRate bool
+---@field TppLeftRightPeekOffset FVector2D
+---@field FirstLeftPeekOffset FVector
+---@field FirstRightPeekOffset FVector
+---@field OffsetMaxValue FRotator
+---@field TraceRotatioChannel ECollisionChannel
+---@field LocationOffsetWeaponAttachName FName
+---@field LocationAutoAimCenterFlagName FName
+---@field RotatorOffsetBaseBoneName FName
+---@field RotatorOffsetBaseBoneFlagName FName
+---@field RotatorOffsetBaseBoneFlagPreName FName
+---@field RotatorOffsetBaseBoneFlagPostName FName
+---@field DisableRotatorOffsetName FName

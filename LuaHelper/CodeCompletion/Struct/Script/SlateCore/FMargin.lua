@@ -1,0 +1,5 @@
+---@class FMargin
+---@field Left float
+---@field Top float
+---@field Right float
+---@field Bottom float

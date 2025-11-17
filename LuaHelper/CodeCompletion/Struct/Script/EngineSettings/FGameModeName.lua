@@ -1,0 +1,3 @@
+---@class FGameModeName
+---@field Name FString
+---@field GameMode FSoftClassPath

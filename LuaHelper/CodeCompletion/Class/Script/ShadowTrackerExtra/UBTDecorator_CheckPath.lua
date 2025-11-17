@@ -1,0 +1,7 @@
+---@class UBTDecorator_CheckPath:UBTDecorator
+---@field TargetKey FBlackboardKeySelector
+---@field FilterClass UClass
+---@field bLimitPathLength bool
+---@field PathMaxLength float
+---@field bAllowPartialPath bool
+---@field ReachableTolerance float

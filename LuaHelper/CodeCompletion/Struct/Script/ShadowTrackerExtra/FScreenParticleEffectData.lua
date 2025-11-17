@@ -1,0 +1,15 @@
+---@class FScreenParticleEffectData
+---@field EffectType EScreenParticleEffectType
+---@field bUseParticle bool
+---@field ParticleEffect UParticleSystem
+---@field ParticleParamName FName
+---@field ExtraScreenAppearanceList ULuaArrayHelper
+---@field EffectComponent UParticleSystemComponent
+---@field KeepWorldRotation bool
+---@field IsShowing bool
+---@field CurrentParamValue float
+---@field IsDisabled bool
+---@field bUseCurve bool
+---@field Curve UCurveBase
+---@field bAutoStop bool
+---@field Duration float

@@ -1,0 +1,7 @@
+---@class UVisibleDebugUtils:UBlueprintFunctionLibrary
+---@field GetObjectType fun(InBodyInstance:FBodyInstance):ECollisionChannel
+---@field ComputeLODSize fun(Origin:FVector,PC:APlayerController,SphereRadius:float):float
+---@field GetNearClipPlane fun():float
+---@field GetSKMLOD fun(SKMComp:USkinnedMeshComponent):int32
+---@field IsBound fun(PrimitiveComponent:UPrimitiveComponent):bool
+---@field GetSMLOD fun(WorldContextObject:UObject,StaticMeshComp:UStaticMeshComponent,ScreenRadiusSquared:float,bIsReplaced:bool):int32,float

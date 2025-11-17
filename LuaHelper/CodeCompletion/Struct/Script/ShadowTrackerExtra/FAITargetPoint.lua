@@ -1,0 +1,4 @@
+---@class FAITargetPoint
+---@field TargetPointLoc FVector
+---@field NextPointLoc FVector
+---@field MaxUseTime int32

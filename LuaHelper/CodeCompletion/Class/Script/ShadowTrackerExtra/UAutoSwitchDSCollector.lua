@@ -1,0 +1,2 @@
+---@class UAutoSwitchDSCollector:UObject
+---@field GameMode AUAEGameMode

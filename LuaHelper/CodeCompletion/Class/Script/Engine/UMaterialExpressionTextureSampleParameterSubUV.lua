@@ -1,0 +1,2 @@
+---@class UMaterialExpressionTextureSampleParameterSubUV:UMaterialExpressionTextureSampleParameter2D
+---@field bBlend uint8

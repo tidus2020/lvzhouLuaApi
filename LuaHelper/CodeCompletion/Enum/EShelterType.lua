@@ -1,0 +1,3 @@
+---@class EShelterType
+---@field EnemyType_Building int32
+---@field EnemyType_Vehicle int32

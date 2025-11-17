@@ -1,0 +1,5 @@
+---@class UUGCMobileMetaDataAssetLoader:UMetaDataAssetLoader
+---@field SetPropertyCache:fun(InPropertyCache:FUGCMobileBPPropertyCache)
+---@field GetPropertyCache:fun():FUGCMobileBPPropertyCache
+---@field PropertyCache FUGCMobileBPPropertyCache
+---@field MetaDataKeyWord FName

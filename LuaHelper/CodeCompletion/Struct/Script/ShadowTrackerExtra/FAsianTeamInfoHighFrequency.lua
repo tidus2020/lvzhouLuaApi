@@ -1,0 +1,8 @@
+---@class FAsianTeamInfoHighFrequency
+---@field TeamID int32
+---@field TeamCurrentPoints int32
+---@field TeamEarnPoints int32
+---@field TeamLosePoints int32
+---@field TeamOrder int32
+---@field WorstLocation FVector
+---@field WorstRotation FRotator

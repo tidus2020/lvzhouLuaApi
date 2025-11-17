@@ -1,0 +1,4 @@
+---@class FAttachTableType
+---@field ColName FString
+---@field SocketType EWeaponAttachmentSocketType
+---@field TableColNameList ULuaArrayHelper

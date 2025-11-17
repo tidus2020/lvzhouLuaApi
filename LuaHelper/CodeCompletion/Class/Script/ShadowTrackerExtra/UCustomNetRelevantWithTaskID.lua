@@ -1,0 +1,8 @@
+---@class UCustomNetRelevantWithTaskID:UCustomNetRelevantBase
+---@field ClearRelevantTaskID:fun()
+---@field RemoveRelevantTaskID:fun(TaskID:int32)
+---@field AddRelevantTaskID:fun(TaskID:int32)
+---@field bIsRelevant bool
+---@field bForceNetRelevant bool
+---@field TaskIDList ULuaArrayHelper
+---@field CacheRelevantMap ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class EDeltaRotationTest
+---@field Prone int32
+---@field KnockedDown int32

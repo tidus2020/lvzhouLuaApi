@@ -1,0 +1,15 @@
+---@class AWarGameState:ASTExtraGameStateBase
+---@field SetLastRespawnTimeUpdateTimeSecond:fun()
+---@field GetWinScore:fun():int32
+---@field GetMatchLeftTime:fun():float
+---@field GetRespawnLeftTime:fun():float
+---@field GetTeamCount:fun():int32
+---@field ScoreChangeValue FScoreChangeValue
+---@field PersistentOriginRadius float
+---@field MatchLeftTimeRepPeriod float
+---@field GameModeWinScore int32
+---@field MatchLeftTime int32
+---@field RespawnLeftTime float
+---@field ResetRespawnLeftTime bool
+---@field TeamCount int32
+---@field LastRespawnTimeUpdateTimeSecond float

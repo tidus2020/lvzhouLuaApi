@@ -1,0 +1,5 @@
+---@class FSimViewData
+---@field ViewPitchYaw uint32
+---@field ViewRoll uint8
+---@field DataExternded uint8
+---@field RelativeYawToPlayer uint16

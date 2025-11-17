@@ -1,0 +1,4 @@
+---@class ULandscapeMeshProxyComponent:UStaticMeshComponent
+---@field LandscapeGuid FGuid
+---@field ProxyComponentBases ULuaArrayHelper
+---@field ProxyLOD int8

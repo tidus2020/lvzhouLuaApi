@@ -1,0 +1,3 @@
+---@class FSwarmPongMessage
+---@field bIsEditor bool
+---@field ComputerName FString

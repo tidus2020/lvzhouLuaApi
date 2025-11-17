@@ -1,0 +1,11 @@
+---@class UPESkillEvent_DamageBase:UPESkillEventBase
+---@field eListenTimer ESkillEventDamageListenTimer
+---@field eRestrictedDamage ERestrictedDamageType
+---@field TagsMatchType EPEPassiveSkillTagsMatchType
+---@field MatchTags ULuaArrayHelper
+---@field DamagePosition EPSkillEventWeaponHitPartType
+---@field TargetCamp ESkillEventTargetCampType
+---@field DamageValue FFloatSetter
+---@field TargetActor FActorSetter
+---@field TargetCauser FActorSetter
+---@field TargetVictim FActorSetter

@@ -1,0 +1,14 @@
+---@class FMapRealTimeInfo
+---@field MapCenterToPlayer FVector
+---@field MapCenterToBlueCircle FVector
+---@field MapCenterToWhiteCircle FVector
+---@field PlayerCoord FVector2D
+---@field SpectatedPlayerCoord FVector2D
+---@field WhiteCircleCoord FVector2D
+---@field BlueCircleCoord FVector2D
+---@field WhiteCircleRadius float
+---@field BlueCircleRadius float
+---@field LastDriveVehicleCoord FVector2D
+---@field bCanPlayerSeeLastVehicle bool
+---@field PlaneRouteData FAirplaneRouteData
+---@field AirDropPathData FAirDropPathData

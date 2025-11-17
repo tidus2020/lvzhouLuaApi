@@ -1,0 +1,2 @@
+---@class UMovieScene3DConstraintTrack:UMovieSceneTrack
+---@field ConstraintSections ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class ETextureWeightTypes
+---@field AlphaLerp int32
+---@field RGB int32
+---@field ARGB int32
+---@field OneMinusARGB int32

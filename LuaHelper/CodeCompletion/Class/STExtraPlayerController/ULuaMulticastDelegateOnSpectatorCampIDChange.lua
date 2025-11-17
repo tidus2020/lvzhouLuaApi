@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSpectatorCampIDChange
+---@field Add:fun(Callback:fun(OldCampID:uint8,NewCampID:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OldCampID:uint8,NewCampID:uint8),DelegateWrapper:UObject)

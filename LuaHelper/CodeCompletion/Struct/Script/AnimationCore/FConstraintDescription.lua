@@ -1,0 +1,8 @@
+---@class FConstraintDescription
+---@field bTranslation bool
+---@field bRotation bool
+---@field bScale bool
+---@field bParent bool
+---@field TranslationAxes FFilterOptionPerAxis
+---@field RotationAxes FFilterOptionPerAxis
+---@field ScaleAxes FFilterOptionPerAxis

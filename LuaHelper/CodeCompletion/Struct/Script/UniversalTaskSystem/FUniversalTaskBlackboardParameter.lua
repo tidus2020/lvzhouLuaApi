@@ -1,0 +1,3 @@
+---@class FUniversalTaskBlackboardParameter
+---@field Name FName
+---@field Type EUniversalTaskBlackboardType

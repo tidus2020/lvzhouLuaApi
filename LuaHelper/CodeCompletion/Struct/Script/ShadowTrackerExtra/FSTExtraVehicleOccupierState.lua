@@ -1,0 +1,5 @@
+---@class FSTExtraVehicleOccupierState
+---@field OccupierCharacter ASTExtraPlayerCharacter
+---@field bUsingVehicleAnimIns bool
+---@field FPPAnimVehicleIns UAnimInstance
+---@field TPPAnimVehicleIns UAnimInstance

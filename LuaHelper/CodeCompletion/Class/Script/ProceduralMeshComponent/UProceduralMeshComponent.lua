@@ -1,0 +1,19 @@
+---@class UProceduralMeshComponent:UMeshComponent
+---@field ClearCollisionConvexMeshes:fun()
+---@field AddCollisionConvexMesh:fun(ConvexVerts:ULuaArrayHelper)
+---@field GetNumSections:fun():int32
+---@field IsMeshSectionVisible:fun(SectionIndex:int32):bool
+---@field SetMeshSectionVisible:fun(SectionIndex:int32,bNewVisibility:bool)
+---@field ClearAllMeshSections:fun()
+---@field ClearMeshSection:fun(SectionIndex:int32)
+---@field UpdateMeshSection_LinearColor:fun(SectionIndex:int32,Vertices:ULuaArrayHelper,Normals:ULuaArrayHelper,UV0:ULuaArrayHelper,VertexColors:ULuaArrayHelper,Tangents:ULuaArrayHelper)
+---@field UpdateMeshSection:fun(SectionIndex:int32,Vertices:ULuaArrayHelper,Normals:ULuaArrayHelper,UV0:ULuaArrayHelper,VertexColors:ULuaArrayHelper,Tangents:ULuaArrayHelper)
+---@field CreateMeshSection_LinearColor:fun(SectionIndex:int32,Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,Normals:ULuaArrayHelper,UV0:ULuaArrayHelper,VertexColors:ULuaArrayHelper,Tangents:ULuaArrayHelper,bCreateCollision:bool)
+---@field CreateMeshSection:fun(SectionIndex:int32,Vertices:ULuaArrayHelper,Triangles:ULuaArrayHelper,Normals:ULuaArrayHelper,UV0:ULuaArrayHelper,VertexColors:ULuaArrayHelper,Tangents:ULuaArrayHelper,bCreateCollision:bool)
+---@field bUseComplexAsSimpleCollision bool
+---@field bUseAsyncCooking bool
+---@field ProcMeshBodySetup UBodySetup
+---@field ProcMeshSections ULuaArrayHelper
+---@field CollisionConvexElems ULuaArrayHelper
+---@field LocalBounds FBoxSphereBounds
+---@field AsyncBodySetupQueue ULuaArrayHelper

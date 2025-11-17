@@ -1,0 +1,4 @@
+---@class FClothLODData
+---@field PhysicalMeshData FClothPhysicalMeshData
+---@field CollisionData FClothCollisionData
+---@field ParameterMasks ULuaArrayHelper

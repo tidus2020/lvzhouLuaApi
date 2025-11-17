@@ -1,0 +1,3 @@
+---@class FAvatarAnimOverrideData
+---@field Layer EAnimLayerType
+---@field AnimListCompClass UClass

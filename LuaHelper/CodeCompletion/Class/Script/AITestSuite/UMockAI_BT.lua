@@ -1,0 +1,2 @@
+---@class UMockAI_BT:UMockAI
+---@field BTComp UBehaviorTreeComponent

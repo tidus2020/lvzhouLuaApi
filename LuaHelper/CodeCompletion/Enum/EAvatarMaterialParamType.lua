@@ -1,0 +1,3 @@
+---@class EAvatarMaterialParamType
+---@field ScalarParameterValues int32
+---@field VectorParameterValues int32

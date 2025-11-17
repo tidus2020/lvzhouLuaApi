@@ -1,0 +1,5 @@
+---@class EPropertyUpdateGroup
+---@field InstancersPropertiesUpdate int32
+---@field ScatterUpdate int32
+---@field TracedPointsUpdate int32
+---@field EverythingUpdate int32

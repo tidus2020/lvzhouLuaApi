@@ -1,0 +1,3 @@
+---@class UParticleModuleMeshRotation:UParticleModuleRotationBase
+---@field StartRotation FRawDistributionVector
+---@field bInheritParent uint8

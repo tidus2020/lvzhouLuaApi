@@ -1,0 +1,4 @@
+---@class EUGCItemChangeType
+---@field ItemChangeType_Add int32 @ ??Ʒ״̬?ı?ö??
+---@field ItemChangeType_Update int32 @ ??Ʒ״̬?ı?ö??
+---@field ItemChangeType_Remove int32 @ ??Ʒ״̬?ı?ö??

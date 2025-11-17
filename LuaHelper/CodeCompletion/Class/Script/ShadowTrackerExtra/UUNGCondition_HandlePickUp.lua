@@ -1,0 +1,6 @@
+---@class UUNGCondition_HandlePickUp:USTNewbieGuideConditionBase
+---@field OnMeetTheCondition:fun(inItemID:int32)
+---@field PickupItemID int32
+---@field PickupType int32
+---@field PickupSubType int32
+---@field HasTag ULuaArrayHelper

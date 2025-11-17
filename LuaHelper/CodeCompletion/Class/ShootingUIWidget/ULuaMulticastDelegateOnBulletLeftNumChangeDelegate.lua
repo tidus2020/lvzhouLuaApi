@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBulletLeftNumChangeDelegate
+---@field Add:fun(Callback:fun(BulletLeftNum:FText),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BulletLeftNum:FText),DelegateWrapper:UObject)

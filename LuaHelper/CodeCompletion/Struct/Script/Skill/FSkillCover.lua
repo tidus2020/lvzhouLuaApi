@@ -1,0 +1,3 @@
+---@class FSkillCover
+---@field SkillCoverUIDArray ULuaArrayHelper
+---@field SkillCoveredUID int32

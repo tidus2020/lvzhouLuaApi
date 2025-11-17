@@ -1,0 +1,3 @@
+---@class FStateNodeForLink
+---@field LinkToMe ULuaArrayHelper
+---@field NodeInstance UActivityStateNodeBase

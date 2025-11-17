@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGameStateBeginPlay
+---@field Add:fun(Callback:fun(GameState:AGameStateBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(GameState:AGameStateBase),DelegateWrapper:UObject)

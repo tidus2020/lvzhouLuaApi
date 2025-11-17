@@ -1,0 +1,2 @@
+---@class FIntGetter
+---@field Value int32

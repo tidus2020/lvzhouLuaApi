@@ -1,0 +1,10 @@
+---@class ESkillIconStatus
+---@field IConBtnNone int32
+---@field IconBtnNormal int32
+---@field IconBtnActive int32
+---@field IconBtnInCD int32
+---@field IconBtnDown int32
+---@field IconBtnUp int32
+---@field IconBtnClick int32
+---@field IconBtnHovered int32
+---@field IconBtnUnHovered int32

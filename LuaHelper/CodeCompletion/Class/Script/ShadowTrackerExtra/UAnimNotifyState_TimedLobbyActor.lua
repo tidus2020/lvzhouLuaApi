@@ -1,0 +1,11 @@
+---@class UAnimNotifyState_TimedLobbyActor:UAnimNotifyState
+---@field RemoveDataInfo:fun(obj:UObject)
+---@field InsertDataInfo:fun(obj:UObject,tempstMesh:UStaticMesh,tempMaterial:UMaterialInterface,tempSocketName:FName,tempTransformOffset:FTransform)
+---@field StaticMesh UStaticMesh
+---@field MeshData ULuaMapHelper
+---@field SocketName FName
+---@field TransformOffset FTransform
+---@field Material UMaterialInterface
+---@field ActorTag FName
+---@field ThisActor AActor
+---@field SpawnedActorCached ULuaMapHelper

@@ -1,0 +1,5 @@
+---@class EReuseListStyle
+---@field Vertical int32
+---@field Horizontal int32
+---@field VerticalGrid int32
+---@field HorizontalGrid int32

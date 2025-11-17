@@ -1,0 +1,2 @@
+---@class UWidgetSkinImportConfig:UObject
+---@field SkinToImport UWidgetSkinBlueprint

@@ -1,0 +1,3 @@
+---@class FAsianGamesPlayerSegmentFireTlog
+---@field FireCount int32
+---@field ReloadNum int32

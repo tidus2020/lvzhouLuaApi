@@ -1,0 +1,4 @@
+---@class EUGCMobSpawnerConfigMode
+---@field Blueprint int32 @ 怪物配置类型
+---@field MobGroup int32 @ 怪物配置类型
+---@field Custom int32 @ 怪物配置类型

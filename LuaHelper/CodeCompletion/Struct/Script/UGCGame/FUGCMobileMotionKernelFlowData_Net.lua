@@ -1,0 +1,4 @@
+---@class FUGCMobileMotionKernelFlowData_Net
+---@field RelativeLocation FVector_NetQuantize100
+---@field RelativeRotation FQuat
+---@field RelativeScale FVector_NetQuantize100

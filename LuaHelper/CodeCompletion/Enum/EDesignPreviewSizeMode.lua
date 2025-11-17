@@ -1,0 +1,6 @@
+---@class EDesignPreviewSizeMode
+---@field FillScreen int32
+---@field Custom int32
+---@field CustomOnScreen int32
+---@field Desired int32
+---@field DesiredOnScreen int32

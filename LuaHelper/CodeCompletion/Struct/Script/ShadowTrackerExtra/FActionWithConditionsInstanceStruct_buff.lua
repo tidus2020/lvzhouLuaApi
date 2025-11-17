@@ -1,0 +1,1 @@
+---@class FActionWithConditionsInstanceStruct_buff

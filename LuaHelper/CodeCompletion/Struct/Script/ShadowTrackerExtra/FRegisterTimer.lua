@@ -1,0 +1,3 @@
+---@class FRegisterTimer
+---@field waveIndex int32
+---@field times ULuaArrayHelper

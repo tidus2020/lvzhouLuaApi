@@ -1,0 +1,5 @@
+---@class UBTService_Mob_DestoryShelters:UBTService
+---@field CheckDistance float
+---@field CheckDegree float
+---@field HitTime float
+---@field TagList ULuaArrayHelper

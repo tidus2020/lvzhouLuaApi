@@ -1,0 +1,3 @@
+---@class UMovieSceneAudioTrack:UMovieSceneNameableTrack
+---@field AudioSections ULuaArrayHelper
+---@field RowHeight int32

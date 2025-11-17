@@ -1,0 +1,6 @@
+---@class AChristmasAriDropRegionActor:AUAERegionActor
+---@field IsInWeatherArea:fun(Player:ASTExtraBaseCharacter):bool
+---@field OnWeatherAreaLeave:fun(OverlapActor:AActor)
+---@field OnWeatherAreaEnter:fun(OverlapActor:AActor)
+---@field WeatherAreaCapsule UCapsuleComponent
+---@field CheckOverlapInterval float

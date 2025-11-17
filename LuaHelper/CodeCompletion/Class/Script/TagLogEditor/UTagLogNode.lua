@@ -1,0 +1,2 @@
+---@class UTagLogNode:UK2Node
+---@field PinNames ULuaArrayHelper

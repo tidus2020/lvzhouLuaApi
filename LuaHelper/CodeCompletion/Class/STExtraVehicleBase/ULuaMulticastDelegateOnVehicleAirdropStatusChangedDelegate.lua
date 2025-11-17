@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleAirdropStatusChangedDelegate
+---@field Add:fun(Callback:fun(bIsAirdroppingVehicle:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsAirdroppingVehicle:bool),DelegateWrapper:UObject)

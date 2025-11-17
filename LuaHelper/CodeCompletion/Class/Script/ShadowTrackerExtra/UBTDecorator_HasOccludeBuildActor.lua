@@ -1,0 +1,1 @@
+---@class UBTDecorator_HasOccludeBuildActor:UBTDecorator

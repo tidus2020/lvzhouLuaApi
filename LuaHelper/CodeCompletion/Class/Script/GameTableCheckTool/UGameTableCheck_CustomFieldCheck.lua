@@ -1,0 +1,2 @@
+---@class UGameTableCheck_CustomFieldCheck:UGameTableCheck_FieldCheckBase
+---@field CheckIsMatch:fun(FieldValue:FString):bool

@@ -1,0 +1,3 @@
+---@class FCompareNodeClassInfo
+---@field ParamIndex int32
+---@field NodeClass UClass

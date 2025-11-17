@@ -1,0 +1,4 @@
+---@class FStreamingTextureBuildInfo
+---@field PackedRelativeBox uint32
+---@field TextureLevelIndex int32
+---@field TexelFactor float

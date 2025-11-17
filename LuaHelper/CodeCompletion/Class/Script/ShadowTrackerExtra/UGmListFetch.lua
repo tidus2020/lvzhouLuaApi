@@ -1,0 +1,3 @@
+---@class UGmListFetch:UObject
+---@field GetDevWidget fun():UAiDevWidget
+---@field LuaRefreshGmList:fun()

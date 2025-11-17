@@ -1,0 +1,22 @@
+---@class EFBXExpectedResultPreset
+---@field Error_Number int32
+---@field Warning_Number int32
+---@field Created_Staticmesh_Number int32
+---@field Created_Skeletalmesh_Number int32
+---@field Materials_Created_Number int32
+---@field Material_Slot_Imported_Name int32
+---@field Vertex_Number int32
+---@field Lod_Number int32
+---@field Vertex_Number_Lod int32
+---@field Mesh_Materials_Number int32
+---@field Mesh_LOD_Section_Number int32
+---@field Mesh_LOD_Section_Vertex_Number int32
+---@field Mesh_LOD_Section_Triangle_Number int32
+---@field Mesh_LOD_Section_Material_Name int32
+---@field Mesh_LOD_Section_Material_Index int32
+---@field Mesh_LOD_Section_Material_Imported_Name int32
+---@field LOD_UV_Channel_Number int32
+---@field Bone_Number int32
+---@field Bone_Position int32
+---@field Animation_Frame_Number int32
+---@field Animation_Length int32

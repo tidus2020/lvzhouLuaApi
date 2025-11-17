@@ -1,0 +1,18 @@
+---@class UBackpackSurfboardHandle:UBattleItemHandleBase
+---@field ReBindNewVehicle:fun(newVehicle:ASTExtraVehicleBase)
+---@field OnServerVehicleExit:fun(InCharacter:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,bSuccess:bool)
+---@field DelayDestroy:fun()
+---@field GetBackpackComponent:fun():UBackpackComponent
+---@field CheckCanEnableSurfboardHandleClient fun(PC:ASTExtraPlayerController):bool
+---@field CheckCanEnable:fun():bool
+---@field ExtractItemData:fun():FBattleItemData
+---@field HandleEnable:fun(bEnable:bool):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field BackpackComp UBackpackComponent
+---@field CreatedVehicle ASTExtraVehicleBase
+---@field IsEnabled bool
+---@field SwimFlipperTag FGameplayTag

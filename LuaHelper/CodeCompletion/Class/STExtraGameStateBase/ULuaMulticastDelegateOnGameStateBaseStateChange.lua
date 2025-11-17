@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGameStateBaseStateChange
+---@field Add:fun(Callback:fun(Newstate:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Newstate:FName),DelegateWrapper:UObject)

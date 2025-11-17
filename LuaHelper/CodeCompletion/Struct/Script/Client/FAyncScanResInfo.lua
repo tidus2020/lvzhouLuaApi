@@ -1,0 +1,4 @@
+---@class FAyncScanResInfo
+---@field bScanning bool
+---@field Class UClass
+---@field MaxNum int32

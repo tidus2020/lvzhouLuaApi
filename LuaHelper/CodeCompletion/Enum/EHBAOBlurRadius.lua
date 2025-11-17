@@ -1,0 +1,5 @@
+---@class EHBAOBlurRadius
+---@field AOBR_BlurRadius0 int32
+---@field AOBR_BlurRadius2 int32
+---@field AOBR_BlurRadius4 int32
+---@field AOBR_MAX int32

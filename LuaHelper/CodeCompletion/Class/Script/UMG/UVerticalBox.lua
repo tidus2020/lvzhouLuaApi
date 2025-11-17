@@ -1,0 +1,3 @@
+---@class UVerticalBox:UPanelWidget
+---@field InsertChild:fun(Content:UWidget,Index:int32):UVerticalBoxSlot
+---@field AddChildToVerticalBox:fun(Content:UWidget):UVerticalBoxSlot

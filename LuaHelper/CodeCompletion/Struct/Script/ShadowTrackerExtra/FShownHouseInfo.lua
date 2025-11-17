@@ -1,0 +1,3 @@
+---@class FShownHouseInfo
+---@field Distance float
+---@field Pos FVector

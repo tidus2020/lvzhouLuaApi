@@ -1,0 +1,88 @@
+---@class UNezhaLotusFloatingActorMovement:UActivityFloatingActorMovement
+---@field CheckLerpLocValid:fun(Loc:FVector,Rot:FRotator):bool
+---@field LerpMovementNew:fun(Delta:float)
+---@field LerpMovement:fun(Delta:float)
+---@field OnRep_verticalUpDis:fun()
+---@field UpdateverticalUpDis:fun(deltaTime:float,upinput:float)
+---@field PredictDistanceToLand:fun()
+---@field SubStepUpdateDistanceToLand:fun()
+---@field OnRep_isInHeightAdpatStating:fun()
+---@field SetInHeightAdpatStating:fun(NewValue:bool)
+---@field UpdateTopWingsOutput:fun(DeltaTime:float)
+---@field CalcMovementEvent:fun(DeltaTime:float):bool
+---@field CalcMovement:fun(DeltaTime:float):bool
+---@field CalcPlayerInput:fun()
+---@field SyncPlayerControlInput:fun(ControlInput:FVector)
+---@field OnRep_ServerPlayerControlInput:fun()
+---@field PlayerControlInput FVector
+---@field ServerPlayerControlInput FVector
+---@field bEnableCalcMovementEvent bool
+---@field SteerViewSpeed float
+---@field TurnViewYawValidThreshold float
+---@field bOverlapIgnoreVehicle bool
+---@field OverlapCheckRotValidIgnoreChannel ULuaArrayHelper
+---@field BoxOverlapCheckRotValid ULuaArrayHelper
+---@field IgnoreProcessViewTag FName
+---@field OffsetOverlapCheckRotValid ULuaArrayHelper
+---@field bUsePredictLocToOverlap bool
+---@field bUseTorqueRotBody bool
+---@field bTurningBodyYaw bool
+---@field bDontLerpRotOnTurningBodyYaw bool
+---@field MaxRotPowerAngel float
+---@field MaxRotTorquePower float
+---@field bEnableProcessViewRotationEvent bool
+---@field TargetViewRot FRotator
+---@field bOnLocalControl bool
+---@field bOnSpectatorOrReplayControl bool
+---@field LandHitResult FHitResult
+---@field SweepHitResult FHitResult
+---@field PredicateSweepHitResult FHitResult
+---@field nowLandSurfaceType EPhysicalSurface
+---@field MaxDistanceToLand float
+---@field MaxDistanceToLandRange float
+---@field EnterFlyStateHeight float
+---@field bDownInputResetHeightAdapt bool
+---@field ComponentLocationOffsetTrace float
+---@field LandTraceMaxHeight float
+---@field bUseBoxSweepLandAccurate bool
+---@field UseBoxSweepLandAccurateTraceHeight float
+---@field UseBoxSweepExtent FVector
+---@field BeyondMaxHeightAddaptiveExtra float
+---@field EnterAdaptiveStateSpeed float
+---@field PredictSweepDownOffsetTrace float
+---@field PredictSweepUpOffsetTrace float
+---@field CanAutoUpDistance float
+---@field bCanPredictAutoUp bool
+---@field bEnablePredictAutoUp bool
+---@field AutoPredictUpInputConfig float
+---@field CurAutoPredictUpInput float
+---@field PredictLengthByVel UCurveFloat
+---@field UseInputCheck float
+---@field nowDisToLand float
+---@field isInHeightAdpatStating bool
+---@field TopWingsAdaptOutput float
+---@field CurrentFloor UPrimitiveComponent
+---@field LastFloor UPrimitiveComponent
+---@field AutonomousverticalUpDis float
+---@field verticalUpDis float
+---@field prePosZ float
+---@field ResetFallingZVelToZeroDis float
+---@field FallingZVelByDistanceToLand UCurveFloat
+---@field FallingZVelInterpSpeed float
+---@field CorrectPitchRollSpeed float
+---@field bEnableClientSimulate bool
+---@field bLocalControlCanSimulate bool
+---@field bLocalControlDontPredict bool
+---@field bEnableLerpTrace bool
+---@field bClientCanSimulate bool
+---@field bEnableSafeMove bool
+---@field bUseSafeMoveUpdatedComponent bool
+---@field BoxOverlapCheckLerpLoc ULuaArrayHelper
+---@field LotusIgnoreViewTagCheckLerp FName
+---@field OffsetOverlapCheckLerpLoc ULuaArrayHelper
+---@field bUseUseVehiclePhysicErrorCorrection bool
+---@field ErrorCorrection FVehicleRigidBodyErrorCorrection
+---@field LotusLocInterpAlpha float
+---@field bAlwaysUpdateLerp bool
+---@field MaxSpeedDampingOnNoDriver float
+---@field CurMaxSpeed float

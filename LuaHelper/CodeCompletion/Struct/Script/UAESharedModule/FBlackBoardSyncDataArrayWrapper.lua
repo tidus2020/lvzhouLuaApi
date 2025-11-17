@@ -1,0 +1,2 @@
+---@class FBlackBoardSyncDataArrayWrapper
+---@field Array ULuaArrayHelper

@@ -1,0 +1,12 @@
+---@class UAvatarBehaviorFeature_EasterEgg:UAvatarBehaviorFeature
+---@field DeactivateParticleSystemComponents:fun()
+---@field ActivateParticleSystemComponents:fun()
+---@field OnWeaponChange:fun(bIsEquip:bool,WeaponOwner:AActor,Weapon:ASTExtraWeapon)
+---@field OnPostTakeDamage:fun(SelfRef:ASTExtraBaseCharacter,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field OnPawnStateEnter:fun(state:EPawnState)
+---@field OnSkillHit:fun(HitInfo:FUTSkillHitInfo)
+---@field OnMelee:fun(SkillIndex:int32)
+---@field MeleeCount int32
+---@field preFrameCount int32
+---@field EasterEggBehaviorParam FEasterEggBehaviorParam
+---@field ParticleSystemComponents ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FUTSkillPhaseListSynData
+---@field CurSkillUID int32
+---@field Token int32

@@ -1,0 +1,5 @@
+---@class UCollectedEventDataValueToStringFunctionLibrary:UBlueprintFunctionLibrary
+---@field ToString_Array_FItemDefineID_TypeSpecificID fun(Array_TypeSpecificID:ULuaArrayHelper):FString
+---@field ToString_FItemDefineID_TypeSpecificID fun(TypeSpecificID:int32):FString
+---@field ToString_Array_uInt64 fun(Array_Uint64:ULuaArrayHelper):FString
+---@field ToString_Array_Int32 fun(Array_Int32:ULuaArrayHelper):FString

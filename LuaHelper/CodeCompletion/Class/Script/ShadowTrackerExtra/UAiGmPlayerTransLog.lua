@@ -1,0 +1,6 @@
+---@class UAiGmPlayerTransLog:UUserWidget
+---@field OnBtnPushLoc:fun()
+---@field OnBtnPushRot:fun()
+---@field TextPlayerTrans UTextBlock
+---@field BtnPushLoc UButton
+---@field BtnPushRot UButton

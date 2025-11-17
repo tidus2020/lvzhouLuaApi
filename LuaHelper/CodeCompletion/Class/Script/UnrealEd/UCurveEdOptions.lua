@@ -1,0 +1,10 @@
+---@class UCurveEdOptions:UObject
+---@field MinViewRange float
+---@field MaxViewRange float
+---@field BackgroundColor FLinearColor
+---@field LabelColor FLinearColor
+---@field SelectedLabelColor FLinearColor
+---@field GridColor FLinearColor
+---@field GridTextColor FLinearColor
+---@field LabelBlockBkgColor FLinearColor
+---@field SelectedKeyColor FLinearColor

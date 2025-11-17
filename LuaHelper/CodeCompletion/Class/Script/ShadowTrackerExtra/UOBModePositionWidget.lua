@@ -1,0 +1,43 @@
+---@class UOBModePositionWidget:UUAEUserWidget
+---@field GetWidgetID fun():int32
+---@field SetPlayerCharacterRaw:fun(InCharacter:ASTExtraBaseCharacter)
+---@field HandleCheckCurWeaponBulletChange:fun()
+---@field HandleWeaponChange:fun()
+---@field CheckOwnWeaponStatus:fun()
+---@field RefreshWeaponBulletStatus:fun(bHasBullet:bool)
+---@field RefreshWeaponIconStatusDetail:fun(DefineItem:FItemDefineID)
+---@field RefreshOpenWeaponIconStatus:fun(IsOpen:bool)
+---@field CloseShowWeaponIcon:fun()
+---@field OpenShowWeaponIcon:fun()
+---@field RefreshTrainingWidget:fun(PlayerInfo:FPlayerInfoInOB)
+---@field ReceiveUseWeseeStyle:fun(RelationshipWithTarget:ERelationshipWithTarget)
+---@field RefreshDistance:fun(distance:int32,fovDistance:float)
+---@field OnItemClicked:fun()
+---@field RefreshRescueState:fun(isNearDeath:bool,rescueLastTime:float)
+---@field RefreshPlayerHealth:fun(hpRatio:float,breathRatio:float,isNearDeath:bool)
+---@field SetPlayerCharacter:fun(controller:ASTExtraPlayerController,idx:int32)
+---@field OBCanvasPanelSlot UCanvasPanelSlot
+---@field OBPanel UCanvasPanel
+---@field CachedCharacter ASTExtraBaseCharacter
+---@field CachedPlayerState ASTExtraPlayerState
+---@field CacheWeaponComponent UWeaponManagerComponent
+---@field CachedPlayerInfo FPlayerInfoInOB
+---@field Limit FVector4
+---@field heightPlus int32
+---@field rightPlus int32
+---@field UIOffset FVector2D
+---@field LocOffset FVector
+---@field CachedHealth float
+---@field CachedBreathPercent float
+---@field TargetDistance int32
+---@field MagnificationCoefficient float
+---@field MaxDelayDisapearTime float
+---@field bIsDead bool
+---@field bUseWeseeStyle bool
+---@field RelationshipWithRecordTarget ERelationshipWithTarget
+---@field DeathBoxUI UUserWidget
+---@field STExtraPlayerController ASTExtraPlayerController
+---@field PendingKillCharacter ASTExtraBaseCharacter
+---@field NativeWidgetID int32
+---@field bForceRefresh bool
+---@field isUsingDynamicZOrder bool

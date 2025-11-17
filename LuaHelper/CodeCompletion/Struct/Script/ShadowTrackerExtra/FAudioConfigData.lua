@@ -1,0 +1,2 @@
+---@class FAudioConfigData
+---@field AudioMap ULuaMapHelper

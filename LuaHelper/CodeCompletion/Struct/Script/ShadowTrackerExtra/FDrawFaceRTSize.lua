@@ -1,0 +1,2 @@
+---@class FDrawFaceRTSize
+---@field DrawFaceRTSize ULuaMapHelper

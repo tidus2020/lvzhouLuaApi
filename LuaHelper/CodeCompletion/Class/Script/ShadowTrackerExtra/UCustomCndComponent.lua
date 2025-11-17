@@ -1,0 +1,12 @@
+---@class UCustomCndComponent:UActorComponent
+---@field OnDyunamicAddOrRemoveToWeapon:fun(ShootWeapon:ASTExtraShootWeapon,bAdd:bool)
+---@field HandleStopFireCpp:fun()
+---@field HandleStartFireCpp:fun()
+---@field OnReceiveEvent:fun(Type:ECustomCndEventType)
+---@field RemoveCndWrapper:fun(Id:int32)
+---@field AddCndWrapper:fun(Path:FString,Id:int32)
+---@field RegisterCndWrappers:fun()
+---@field CndWrappers ULuaArrayHelper
+---@field WeaponOwnerPlayer ASTExtraPlayerCharacter
+---@field bEnableCndServerOnly bool
+---@field bIsStartFireEnabled bool

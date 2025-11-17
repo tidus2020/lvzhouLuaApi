@@ -1,0 +1,3 @@
+---@class UPlatformMediaSource:UMediaSource
+---@field PlatformMediaSources ULuaMapHelper
+---@field MediaSource UMediaSource

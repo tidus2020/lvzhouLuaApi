@@ -1,0 +1,3 @@
+---@class FSelfFollowLimitAreaItem
+---@field TopLeftVec FVector
+---@field BottomRightVec FVector

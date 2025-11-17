@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNotifyGameStateParamsChanged
+---@field Add:fun(Callback:fun(GameStateParmas:FGameStateParams),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(GameStateParmas:FGameStateParams),DelegateWrapper:UObject)

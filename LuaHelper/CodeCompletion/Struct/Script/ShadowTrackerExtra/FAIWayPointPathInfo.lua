@@ -1,0 +1,5 @@
+---@class FAIWayPointPathInfo
+---@field bEnable bool
+---@field StartWayPointActor AAIWayPointActor
+---@field LevelsToBeLoaded ULuaArrayHelper
+---@field PathOutlinePoints ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class FModifyBoneConstraintData
+---@field BoneName1 FName
+---@field BoneName2 FName
+---@field bOverrideCompliance bool
+---@field ComplianceType EXPBDComplianceType

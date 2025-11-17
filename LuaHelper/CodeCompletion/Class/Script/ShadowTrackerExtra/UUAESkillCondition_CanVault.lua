@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_CanVault:UUAESkillCondition
+---@field IgnoreStateCheck bool

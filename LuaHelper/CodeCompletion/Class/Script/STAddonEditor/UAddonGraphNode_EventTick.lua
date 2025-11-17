@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_EventTick:UAddonGraphNode_Event
+---@field Node FAddonNode_EventTick

@@ -1,0 +1,60 @@
+---@class UGameReplay:UObject
+---@field ClearReplayUI:fun()
+---@field SwitchFreeViewMode:fun()
+---@field PlayCurOverDemoWithTime:fun(Time:float):bool
+---@field SetSpectatorName:fun(SpectatorName:FString,bGm:bool,isChangeViewTarget:bool,isAutoSetName:bool)
+---@field SetTickable:fun(bTickble:bool)
+---@field HandleOnPlayerExit:fun(UAEPC:AUAEPlayerController)
+---@field GetViewCharacter:fun():ASTExtraBaseCharacter
+---@field GetCurrentReplayCurTimeInSeconds:fun():float
+---@field SetCurrentReplayTimeToSeconds:fun(Seconds:float)
+---@field GetCurrentReplayTotalTimeInSeconds:fun():float
+---@field GetReplayStartRecordTime:fun():float
+---@field IsFastForwarding:fun():bool
+---@field IsInPlayState:fun():bool
+---@field IsInRecordState:fun():bool
+---@field GetSpectatorName:fun():FString
+---@field HaveRecordingData:fun():bool
+---@field SetIsGMSpectator:fun(bGM:bool)
+---@field SetReplayTimeDilation:fun(InDilation:float):bool
+---@field PauseReplay:fun(bPaused:bool):bool
+---@field StopPlay:fun():bool
+---@field PlayReplay:fun():bool
+---@field RefreshFlags:fun(bSkipConditionCheck:bool,RecordCondition:EPBRecordCond)
+---@field StopRecordingReplay:fun():bool
+---@field StartRecordingReplay:fun(bSkipConditionCheck:bool,RecordCondition:EPBRecordCond):bool
+---@field bJumpCheckCameraView bool
+---@field GMUI UUserWidget
+---@field VolumeValueMax float
+---@field IsLive bool
+---@field SimulateLiveTotalTime float
+---@field IsLivePlayEnd bool
+---@field bSpringArmUsePawnRotation bool
+---@field bUseInterpMovement bool
+---@field bShouldFocusViewOnTombBox bool
+---@field SpringArmRotLagSpeed float
+---@field VolumeInterpolationTimeMs float
+---@field ControlRotationLagSpeed float
+---@field RecordHz int32
+---@field BufferHintSeconds float
+---@field MaxDesiredRecordTimeMS float
+---@field CheckpointSaveMaxMSPerFrame float
+---@field CheckpointUploadDelayInSeconds float
+---@field bUseCheckPoint bool
+---@field ViewDistanceFactorFlying float
+---@field ScreenSizeCullingFactorFlying float
+---@field ViewDistanceFactorLand float
+---@field ScreenSizeCullingFactorLand float
+---@field bIsPausePlaying bool
+---@field ViewCharacter ASTExtraBaseCharacter
+---@field ViewVehicle ASTExtraVehicleBase
+---@field PlayerController ASTExtraPlayerController
+---@field ReplayWidgetPtr UReplayWidgetBase
+---@field ReplayProgressWidgetPtr UReplayProgressbarWidget
+---@field isProgressChanged bool
+---@field OnReplayReadyInitUIDelegate ULuaMulticastDelegateOnReplayReadyInitUIDelegate
+---@field OnReplayGotoTimeResetUIDelegate ULuaMulticastDelegateOnReplayGotoTimeResetUIDelegate
+---@field OnReplayResetViewTargetDelegate ULuaMulticastDelegateOnReplayResetViewTargetDelegate
+---@field OnReplayChangeViewTargetDelegate ULuaMulticastDelegateOnReplayChangeViewTargetDelegate
+---@field ReplayPauseDelegate ULuaMulticastDelegateReplayPauseDelegate
+---@field CachedGamePlayerController ASTExtraPlayerController

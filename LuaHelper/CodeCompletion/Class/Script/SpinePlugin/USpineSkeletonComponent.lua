@@ -1,0 +1,26 @@
+---@class USpineSkeletonComponent:UActorComponent
+---@field GetAnimationDuration:fun(AnimationName:FString):float
+---@field HasAnimation:fun(AnimationName:FString):bool
+---@field GetAnimations:fun(Animations:ULuaArrayHelper):ULuaArrayHelper
+---@field HasSlot:fun(SlotName:FString):bool
+---@field GetSlots:fun(Slots:ULuaArrayHelper):ULuaArrayHelper
+---@field HasBone:fun(BoneName:FString):bool
+---@field GetBones:fun(Bones:ULuaArrayHelper):ULuaArrayHelper
+---@field GetScaleY:fun():float
+---@field SetScaleY:fun(scaleY:float)
+---@field GetScaleX:fun():float
+---@field SetScaleX:fun(scaleX:float)
+---@field SetSlotsToSetupPose:fun()
+---@field SetBonesToSetupPose:fun()
+---@field SetToSetupPose:fun()
+---@field UpdateWorldTransform:fun()
+---@field SetBoneWorldPosition:fun(BoneName:FString,position:FVector)
+---@field GetBoneWorldTransform:fun(BoneName:FString):FTransform
+---@field SetAttachment:fun(slotName:FString,attachmentName:FString):bool
+---@field HasSkin:fun(SkinName:FString):bool
+---@field SetSkin:fun(SkinName:FString):bool
+---@field GetSkins:fun(Skins:ULuaArrayHelper):ULuaArrayHelper
+---@field Atlas USpineAtlasAsset
+---@field SkeletonData USpineSkeletonDataAsset
+---@field BeforeUpdateWorldTransform ULuaMulticastDelegateBeforeUpdateWorldTransform
+---@field AfterUpdateWorldTransform ULuaMulticastDelegateAfterUpdateWorldTransform

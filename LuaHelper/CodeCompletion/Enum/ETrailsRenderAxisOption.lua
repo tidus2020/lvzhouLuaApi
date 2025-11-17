@@ -1,0 +1,5 @@
+---@class ETrailsRenderAxisOption
+---@field Trails_CameraUp int32
+---@field Trails_SourceUp int32
+---@field Trails_WorldUp int32
+---@field Trails_MAX int32

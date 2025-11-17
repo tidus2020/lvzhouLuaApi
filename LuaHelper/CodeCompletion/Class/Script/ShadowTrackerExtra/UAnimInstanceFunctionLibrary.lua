@@ -1,0 +1,5 @@
+---@class UAnimInstanceFunctionLibrary:UBlueprintFunctionLibrary
+---@field SetFunctionModuleValue_BP fun(AnimInstanceBase:UAnimInstanceBase,ScriptStructName:FName,Index:int32,InFM:FAnimFunctionModule):bool
+---@field GetFunctionModuleStructValue_BP fun(AnimInstanceBase:UAnimInstanceBase,ScriptStructName:FName,Index:int32,OutFM:FAnimFunctionModule):bool,FAnimFunctionModule
+---@field GetFunctionModuleObjValueArray_BP fun(OutputObjClass:UClass,FromAnimInstanceBase:UAnimInstanceBase):ULuaArrayHelper
+---@field GetFunctionModuleObjValue_BP fun(OutputObjClass:UClass,FromAnimInstanceBase:UAnimInstanceBase):UAnimFunctionModule_ObjInstance

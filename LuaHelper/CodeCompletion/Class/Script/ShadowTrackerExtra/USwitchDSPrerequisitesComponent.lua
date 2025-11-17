@@ -1,0 +1,18 @@
+---@class USwitchDSPrerequisitesComponent:UActorComponent
+---@field HasPrerequisite:fun(SwitchDSPrerequisiteType:ESwitchDSPrerequisiteType):bool
+---@field SlowTickTimeInterval float
+---@field TimeSecondsSinceLastSlowTick float
+---@field LongTimeNoInputThresholdTimeSeconds float
+---@field ReportClientLongTimeNoInputTimeInterval float
+---@field ReportClientInputTimeInterval float
+---@field InputTouchTimeStamp float
+---@field bIsTouching bool
+---@field ReportClientLongTimeNoInputTimeStamp float
+---@field ReceiveClientLongTimeNoInputTimeStamp float
+---@field ReportClientInputTimeStamp float
+---@field ReceiveClientInputTimeStamp float
+---@field LongTimeNoPlayerAroundMeThresholdTimeSeconds float
+---@field NoPlayerAroundMeTimeSeconds float
+---@field LongTimeKeepMovingThresholdTimeSeconds float
+---@field KeepMovingTimeSeconds float
+---@field OwningPC ASTExtraPlayerController

@@ -1,0 +1,5 @@
+---@class EPeaceMemoryActorState
+---@field EPMAS_WaitEndRecord int32
+---@field EPMAS_WaitUploadData int32
+---@field EPMAS_HasUploadData int32
+---@field EPMAS_Max int32

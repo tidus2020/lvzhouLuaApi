@@ -1,0 +1,21 @@
+---@class UUAESkillAction_DropItem:UUAESkillAction
+---@field picker UUTSkillLocationPicker
+---@field Offset FVector
+---@field ProductID int32
+---@field DropItemCfgTableName FString
+---@field DropItemRuleTableName FString
+---@field CustomDropRule FCustomDropRule
+---@field DropGroundEffect UParticleSystem
+---@field DropGroundEffectTransform FTransform
+---@field DropGroundItemLifeOverride float
+---@field IsAutoDrop bool
+---@field DropGroundEffectLifeSpan float
+---@field DropGroundItemLifeSpan float
+---@field DropGroundInRandomCircle bool
+---@field DropGroundCenterOffest FVector
+---@field DropGroundOuterCircleRadius float
+---@field DropGroundInnerCircleRadius float
+---@field DropGroundStartAndgle float
+---@field DropGroundEndAngle float
+---@field tempDropActor AActor
+---@field tempDropComponent UProduceDropItemComponent

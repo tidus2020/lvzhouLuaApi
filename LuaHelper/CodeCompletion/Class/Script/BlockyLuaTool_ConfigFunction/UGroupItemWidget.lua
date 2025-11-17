@@ -1,0 +1,14 @@
+---@class UGroupItemWidget:UUserWidget
+---@field EditableTextBox_GroupName UEditableTextBox
+---@field EditableTextBox_LocaleTypes UEditableTextBox
+---@field EditableTextBox_FormatString UEditableTextBox
+---@field ComboBoxString_Background UComboBoxString
+---@field ComboBoxString_BackgroundIcon UComboBoxString
+---@field ComboBoxString_BackgroundDisable UComboBoxString
+---@field ComboBoxString_Outline UComboBoxString
+---@field EditableTextBox_ListItemFormatString UEditableTextBox
+---@field ComboBoxString_ListItemBG UComboBoxString
+---@field ComboBoxString_ListItemIcon UComboBoxString
+---@field EditableTextBox_Description UEditableTextBox
+---@field ScrollBox_ParamDisplayNames UScrollBox
+---@field Main UMainWidget

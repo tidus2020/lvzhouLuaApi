@@ -1,0 +1,56 @@
+---@class UGISActorComponentBase:UActorComponent
+---@field ClearActorInstanceMap fun(WorldContextObject:UObject)
+---@field GetGISActorByInstanceID fun(InInstanceID:int32,WorldContextObject:UObject):AActor
+---@field OnActorDestrtoyed:fun(InActor:AActor)
+---@field OnRep_InstanceID:fun()
+---@field OnRep_FinishedGISActions:fun()
+---@field OnClientTrigger:fun(PlayerController:APlayerController)
+---@field FlushConditions:fun()
+---@field DoTrigger:fun(InController:APlayerController,InTypeID:int32)
+---@field IsValidForController:fun(InController:APlayerController,InTypeID:int32):bool
+---@field CanTrigger:fun(InController:APlayerController,InTypeID:int32,CheckForWaitingQueue:bool):bool
+---@field RequestCustomTrigger:fun(Params:ULuaArrayHelper)
+---@field GetBlackBoard:fun():UUAEBlackboard
+---@field OnPCCDCleared:fun(PlayerController:APlayerController,TypeID:int32)
+---@field SuspendForController:fun(PlayerController:APlayerController,bIsResume:bool)
+---@field RemoveExtraPawn:fun(InPawns:ULuaSetHelper)
+---@field AddExtraPawn:fun(InPawns:ULuaSetHelper)
+---@field Suspend:fun(bIsResume:bool)
+---@field GetIsPCInCD:fun(PlayerController:APlayerController,InTypeID:int32):bool
+---@field SetCDFlagByPC:fun(PlayerController:APlayerController,InTypeID:int32)
+---@field ResetPCByTime:fun(PlayerController:APlayerController,TypeID:int32)
+---@field Actions ULuaArrayHelper
+---@field SharedParams ULuaArrayHelper
+---@field PinnedObjects ULuaArrayHelper
+---@field OverlapComponentName FString
+---@field OverlapDistanceSecurtyCheck float
+---@field bUse2DDistSecurtyCheck bool
+---@field bFastOverlapCheck bool
+---@field ConfigPath UDataTable
+---@field bGISDisableTickOnClient bool
+---@field TypeIDArray ULuaArrayHelper
+---@field bCantriggerSkipsBoundCheck bool
+---@field bDisableClientOverlap bool
+---@field OverlapComponentCache UPrimitiveComponent
+---@field RangeActionMap ULuaMapHelper
+---@field GISActorConfigData ULuaMapHelper
+---@field PlayerCDTable ULuaMapHelper
+---@field OnGISServerTriggered ULuaMulticastDelegateOnGISServerTriggered
+---@field OnGISServeActorEntered ULuaMulticastDelegateOnGISServeActorEntered
+---@field CustomTriggerEvent ULuaMulticastDelegateCustomTriggerEvent
+---@field OnGISClientTriggered ULuaMulticastDelegateOnGISClientTriggered
+---@field InstanceIDParameterName FUAEBlackboardKeySelector
+---@field TypeIDParameterName FUAEBlackboardKeySelector
+---@field IsInMasterCD ULuaArrayHelper
+---@field InstanceID int32
+---@field FinishedGISActions FFinishedGISActions
+---@field TickQueue ULuaArrayHelper
+---@field PreviousInBoundActors ULuaArrayHelper
+---@field InstanceManager UGISActorManager
+---@field BlackBoard UUAEBlackboard
+---@field ExtraControllers ULuaSetHelper
+---@field GISPlayerComponentCache ULuaMapHelper
+---@field ControllerCacheMap ULuaMapHelper
+---@field PlayerDoneMap ULuaMapHelper
+---@field HasBroadcastedActors ULuaArrayHelper
+---@field SuspendedPlayers ULuaSetHelper

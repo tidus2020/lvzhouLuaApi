@@ -1,0 +1,2 @@
+---@class FMetaDataTextKeyPattern
+---@field Pattern FString

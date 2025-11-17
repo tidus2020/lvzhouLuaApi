@@ -1,0 +1,2 @@
+---@class FCharacterEnergyPhaseBuffNameWrapper
+---@field BuffNameList ULuaArrayHelper

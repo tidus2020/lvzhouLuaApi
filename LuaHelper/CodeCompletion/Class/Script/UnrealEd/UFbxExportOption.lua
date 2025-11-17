@@ -1,0 +1,8 @@
+---@class UFbxExportOption:UObject
+---@field FbxExportCompatibility EFbxExportCompatibility
+---@field bForceFrontXAxis uint8
+---@field VertexColor uint8
+---@field LevelOfDetail uint8
+---@field Collision uint8
+---@field WeldedVertices uint8
+---@field MapSkeletalMotionToRoot uint8

@@ -1,0 +1,4 @@
+---@class ECharacterAvatarState
+---@field NoneState int32
+---@field DefaultState int32
+---@field SpecialEmote int32

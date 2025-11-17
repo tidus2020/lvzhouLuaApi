@@ -1,0 +1,10 @@
+---@class UReflectionCaptureComponent:USceneComponent
+---@field CaptureOffsetComponent UBillboardComponent
+---@field ReflectionSourceType EReflectionSourceType
+---@field IndoorOutdoorMask EIndoorOutdoorMask
+---@field Cubemap UTextureCube
+---@field SourceCubemapAngle float
+---@field Brightness float
+---@field CaptureOffset FVector
+---@field EnabledPlatform EReflectionPlatform
+---@field StateId FGuid

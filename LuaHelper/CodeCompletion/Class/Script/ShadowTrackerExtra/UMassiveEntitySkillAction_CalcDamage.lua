@@ -1,0 +1,14 @@
+---@class UMassiveEntitySkillAction_CalcDamage:UMassiveEntitySkillAction
+---@field bCheckVisibility bool
+---@field Offset FVector
+---@field LineOffset ULuaArrayHelper
+---@field UseEnemyLocationOffset bool
+---@field Radius float
+---@field AttackHeight float
+---@field DamageAmount float
+---@field DelayStartTime float
+---@field DragonBallSize FVector
+---@field AttackAngle float
+---@field AttackType eMEDamageType
+---@field CheckLineTraceChannel ECollisionChannel
+---@field Debug bool

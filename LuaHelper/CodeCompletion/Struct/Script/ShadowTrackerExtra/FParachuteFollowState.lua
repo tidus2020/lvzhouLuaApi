@@ -1,0 +1,6 @@
+---@class FParachuteFollowState
+---@field FollowState EFollowState
+---@field LeaderIdx int32
+---@field RideLeaderIdx int32
+---@field RideOwnerIdx int32
+---@field bInVehicleCraft bool

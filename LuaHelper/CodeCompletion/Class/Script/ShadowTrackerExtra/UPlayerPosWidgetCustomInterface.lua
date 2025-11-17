@@ -1,0 +1,2 @@
+---@class UPlayerPosWidgetCustomInterface:UInterface
+---@field GetCustomMeshComponent:fun():UMeshComponent

@@ -1,0 +1,18 @@
+---@class FDriverAttachmentData
+---@field AttachType FDriverAttachmentType
+---@field AttachmentDataName FName
+---@field AttachmentMesh UObject
+---@field SkeletalAnim UAnimationAsset
+---@field bLoopAnim bool
+---@field AttachmentMeshPtr UStaticMesh
+---@field AttachmentSkeletalMeshPtr USkeletalMesh
+---@field AttachmentMeshLod UObject
+---@field AttachmentMeshLodPtr UStaticMesh
+---@field AttachSocket FName
+---@field AttachDelayTime float
+---@field DettachDelayTime float
+---@field IsShouldUpdateAttach bool
+---@field IsAttachmentShouldVisible bool
+---@field AttachDelayDeltaTime float
+---@field AttachmentComponentInstance UMeshComponent
+---@field AttachDriverCache ASTExtraPlayerCharacter

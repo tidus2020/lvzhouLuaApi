@@ -1,0 +1,11 @@
+---@class AUAESkill:AUAEBaseSkill
+---@field DelayLeaveStateForMelee:fun(SkillManagerComponent:UUTSkillManagerComponent)
+---@field TriggerFromServer bool
+---@field PawnState EPawnState
+---@field AutoEnterState bool
+---@field IsAddHealTimes bool
+---@field CastFailTipsID int32
+---@field NeedLockTime bool
+---@field CancelLockDuration float
+---@field ShouldTriggerPreSkillStartEvent bool
+---@field SkillGameplayTagData FSkillGameplayTagData

@@ -1,0 +1,3 @@
+---@class FBackpackItemCommonRecvProdConfig_Recv
+---@field SocketConfigMap ULuaMapHelper
+---@field bDropAllAttachmentsOnDrop bool

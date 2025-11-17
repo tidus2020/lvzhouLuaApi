@@ -1,0 +1,3 @@
+---@class UMeleeWeaponCtrlComponent:UWeaponLogicBaseComponent
+---@field DamageStrategyClass UClass
+---@field WeaponDamageStrategy UMeleeAttackDamageStrategyBase

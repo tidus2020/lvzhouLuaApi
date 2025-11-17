@@ -1,0 +1,1 @@
+---@class UAnimGraphNode_CustomTransitionResult:UAnimGraphNode_Root

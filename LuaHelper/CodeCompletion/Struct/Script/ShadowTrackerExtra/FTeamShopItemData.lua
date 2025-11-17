@@ -1,0 +1,7 @@
+---@class FTeamShopItemData
+---@field Index int32
+---@field ItemID int32
+---@field ItemCount int32
+---@field ItemFromTeammateIndex int32
+---@field ItemPrice int32
+---@field ItemShowWeight int32

@@ -1,0 +1,2 @@
+---@class ULevelActiveComponent:UActorComponent
+---@field IsActiveLevel bool

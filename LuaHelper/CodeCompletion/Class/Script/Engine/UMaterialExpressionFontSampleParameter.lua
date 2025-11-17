@@ -1,0 +1,4 @@
+---@class UMaterialExpressionFontSampleParameter:UMaterialExpressionFontSample
+---@field ParameterName FName
+---@field ExpressionGUID FGuid
+---@field Group FName

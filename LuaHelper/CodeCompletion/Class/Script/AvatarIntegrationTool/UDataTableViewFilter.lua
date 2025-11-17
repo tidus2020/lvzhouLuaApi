@@ -1,0 +1,5 @@
+---@class UDataTableViewFilter:UObject
+---@field CanBePassedFilter:fun(RowId:FName,ColumnIds:ULuaArrayHelper,CellData:ULuaArrayHelper):bool
+---@field MenuLabel FText
+---@field MenuToolTip FText
+---@field Category EDataTableViewFilterCategory

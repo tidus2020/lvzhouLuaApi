@@ -1,0 +1,9 @@
+---@class FWeaponSystemDataOnSimulateClient
+---@field TargetWeapon ASTExtraWeapon
+---@field Slot ESurviveWeaponPropSlot
+---@field bAutoUse bool
+---@field ID FItemDefineID
+---@field OperationIndex int32
+---@field CustomEquipAttachActor AActor
+---@field bNetSerializeWeaponState bool
+---@field WeaponState EFreshWeaponStateType

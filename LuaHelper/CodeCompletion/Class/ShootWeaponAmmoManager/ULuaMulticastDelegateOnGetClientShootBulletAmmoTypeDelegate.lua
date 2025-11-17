@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGetClientShootBulletAmmoTypeDelegate
+---@field Add:fun(Callback:fun(AmmoType:int32,ShootID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AmmoType:int32,ShootID:int32),DelegateWrapper:UObject)

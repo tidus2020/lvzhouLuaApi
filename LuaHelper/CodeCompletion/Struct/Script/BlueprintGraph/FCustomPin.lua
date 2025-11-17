@@ -1,0 +1,4 @@
+---@class FCustomPin
+---@field PinName FString
+---@field CallFuncPinName FString
+---@field bValuePin bool

@@ -1,0 +1,1 @@
+---@class BP_MachineGun_Uzi_BattleItemHandle_DBADJ_C:BP_MachineGun_Uzi_BattleItemHandle_C

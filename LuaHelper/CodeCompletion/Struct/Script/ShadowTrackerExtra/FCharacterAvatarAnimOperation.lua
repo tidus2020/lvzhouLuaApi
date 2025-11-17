@@ -1,0 +1,6 @@
+---@class FCharacterAvatarAnimOperation
+---@field bOnlyOperateByMatchedClothIDs bool
+---@field MatchedClothIDs ULuaArrayHelper
+---@field TargetAvatarSlot EAvatarSlotType
+---@field bDisableBoneSolver bool
+---@field ReplacedMontage UAnimMontage

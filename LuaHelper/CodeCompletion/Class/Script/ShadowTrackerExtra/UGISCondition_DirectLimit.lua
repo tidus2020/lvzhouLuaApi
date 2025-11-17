@@ -1,0 +1,3 @@
+---@class UGISCondition_DirectLimit:UGISObjectCondition
+---@field AngleRange float
+---@field IgnoreZAxis bool

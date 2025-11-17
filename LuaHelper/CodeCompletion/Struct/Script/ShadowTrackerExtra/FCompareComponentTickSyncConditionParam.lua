@@ -1,0 +1,2 @@
+---@class FCompareComponentTickSyncConditionParam
+---@field CheckActorList ULuaArrayHelper

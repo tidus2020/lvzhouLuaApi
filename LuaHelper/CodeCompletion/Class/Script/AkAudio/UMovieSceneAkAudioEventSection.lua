@@ -1,0 +1,8 @@
+---@class UMovieSceneAkAudioEventSection:UMovieSceneSection
+---@field SocketName FString
+---@field Event UAkAudioEvent
+---@field StopAtSectionEnd bool
+---@field EventName FString
+---@field bPlayAs2D bool
+---@field FadeOutTime int32
+---@field DrawBeat int32

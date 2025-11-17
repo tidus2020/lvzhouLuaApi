@@ -1,0 +1,17 @@
+---@class UAdditionalBackpackHandleComponent:UActorComponent
+---@field HaveAdditionalBackpack:fun():bool
+---@field ToWorld:fun(ItemID:FItemDefineID,Count:int32,AdditionalDataList:ULuaArrayHelper)
+---@field ToMainBackpack:fun(ItemID:FItemDefineID,Count:int32,AdditionalDataList:ULuaArrayHelper,bAutoEquip:bool,AutoEquipTarget:FBattleItemUseTarget)
+---@field FromMainBackpack:fun(ItemID:FItemDefineID,Count:int32,AdditionalDataList:ULuaArrayHelper)
+---@field OnRep_AdditionalBackpack:fun()
+---@field OnRep_Capacity:fun()
+---@field OnRep_Items:fun()
+---@field SetAdditionalBackpack:fun(NewAdditionalBackpack:UAdditionalBackpackComponent)
+---@field SetItems:fun(NewItems:ULuaArrayHelper)
+---@field SetCapacity:fun(NewCapacity:float)
+---@field GetBackpackComponent:fun():UBackpackComponent
+---@field Items ULuaArrayHelper
+---@field Capacity float
+---@field AdditionalBackpack UAdditionalBackpackComponent
+---@field Distance int32
+---@field Enable bool

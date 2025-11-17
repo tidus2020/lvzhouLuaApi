@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCellCapacityChangeDelegate
+---@field Add:fun(Callback:fun(NewCellCapacity:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewCellCapacity:int32),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnServerCorrectClientMove
+---@field Add:fun(Callback:fun(InServerPos:FVector,InServerRot:FRotator),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InServerPos:FVector,InServerRot:FRotator),DelegateWrapper:UObject)

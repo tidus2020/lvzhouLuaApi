@@ -1,0 +1,9 @@
+---@class EMonsterClimbPhase
+---@field None int32
+---@field Verical int32
+---@field VerticalToHorizontal int32
+---@field Horizontal int32
+---@field HorizontalToVertical int32
+---@field SingleHands int32
+---@field DoubleHands int32
+---@field CrossingWindowOrWall int32

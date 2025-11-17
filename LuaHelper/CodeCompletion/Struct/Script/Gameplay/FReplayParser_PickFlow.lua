@@ -1,0 +1,11 @@
+---@class FReplayParser_PickFlow
+---@field EventTime float
+---@field UID int64
+---@field PickUpItemID int32
+---@field PickUpItemCount int32
+---@field bIsPickUp int8
+---@field SourceType FString
+---@field LeftNum int32
+---@field Modifiers ULuaArrayHelper
+---@field ItemProperties int64
+---@field ItemInstanceID uint64

@@ -1,0 +1,4 @@
+---@class UGameModeProbeComponent:UBaseGeneratorComponent
+---@field Update:fun(DeltaTime:float)
+---@field UnInit:fun()
+---@field Init:fun()

@@ -1,0 +1,6 @@
+---@class UBTTask_UGC_SwitchWeapon:UBTTaskNode
+---@field WeaponSlot ESurviveWeaponPropSlot
+---@field bUseAnimation bool
+---@field bForceFinishPreviousSwitch bool
+---@field SwitchTimeout float
+---@field StateEndDelayTime float

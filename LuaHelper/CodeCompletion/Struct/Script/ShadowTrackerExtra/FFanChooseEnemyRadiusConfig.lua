@@ -1,0 +1,2 @@
+---@class FFanChooseEnemyRadiusConfig
+---@field FanChooseDegree float

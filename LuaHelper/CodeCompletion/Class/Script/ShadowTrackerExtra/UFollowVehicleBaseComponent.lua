@@ -1,0 +1,40 @@
+---@class UFollowVehicleBaseComponent:UVehicleComponent
+---@field WillCircleFollow:fun(InVehicle:ASTExtraVehicleBase):bool
+---@field GetLastVehicleInFollowChain:fun(InVehicle:ASTExtraVehicleBase):ASTExtraVehicleBase
+---@field TickFollowVehicle:fun(DeltaTime:float)
+---@field GetVehicleDist:fun(InVehicle:ASTExtraVehicleBase):float
+---@field CheckCanCancelFollowOtherVehicle:fun():bool
+---@field FollowVehicleChange_Both:fun(Follow:bool)
+---@field FollowVehicleChange_Client:fun(Follow:bool)
+---@field FollowVehicleChange_Server:fun(Follow:bool)
+---@field CheckCanFollowOtherVehicleBP:fun(InVehicle:ASTExtraVehicleBase,ShowTips:bool):bool
+---@field CheckCanFollowOtherVehicle:fun(InVehicle:ASTExtraVehicleBase,ShowTips:bool):bool
+---@field ShouldFollow:fun():bool
+---@field TickCheckShouldAutoCancelFollow:fun(DeltaTime:float):bool
+---@field FindCanFollowVehicle:fun():ASTExtraVehicleBase
+---@field GetVehicleFollowing:fun():ASTExtraVehicleBase
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field OnRep_VehicleFollowingBP:fun()
+---@field OnRep_VehicleFollowing:fun()
+---@field SetVehicleFollowing:fun(InVehicle:ASTExtraVehicleBase)
+---@field ForceCancelFollow:fun()
+---@field ReqCancelFollowOtherVehicle:fun()
+---@field ReqFollowOtherVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field VehicleFollowingInfo FVehicleFollowingInfo
+---@field DriverIndexAfterFollow int32
+---@field AIControllerClass UClass
+---@field FindCanFollowSphereRadius float
+---@field FindCanFollowViewValidAngle float
+---@field FindFollowVehicleCheckBoxExtend FVector
+---@field CheckAutoCancelFollowInterval float
+---@field MaxFollowDistance float
+---@field TipsID_NotAllowFollow int32
+---@field TipsID_OtherVehicleDestroyed int32
+---@field TipsID_OwnerVehicleDestroyed int32
+---@field TipsID_CircleFollow int32
+---@field TipsID_OverDist int32
+---@field OnVehicleBeginFollowingAnotherVehicle ULuaMulticastDelegateOnVehicleBeginFollowingAnotherVehicle
+---@field OnVehicleEndFollowingAnotherVehicle ULuaMulticastDelegateOnVehicleEndFollowingAnotherVehicle
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field CurrentAIController AController
+---@field CheckAutoCancelFollowTimer float

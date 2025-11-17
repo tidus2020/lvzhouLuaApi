@@ -1,0 +1,2 @@
+---@class USTExtraAnimFMObj_Check_TPose:USTExtraAnimFMObj_Check
+---@field EqualTolerance float

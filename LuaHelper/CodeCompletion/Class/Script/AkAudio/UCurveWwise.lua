@@ -1,0 +1,7 @@
+---@class UCurveWwise:UCurveBase
+---@field FloatCurve FRichCurve
+---@field bIsEventCurve bool
+---@field MaxAttenuationDist float
+---@field InterpolationMode ULuaArrayHelper
+---@field InitPoints ULuaArrayHelper
+---@field bIsInited bool

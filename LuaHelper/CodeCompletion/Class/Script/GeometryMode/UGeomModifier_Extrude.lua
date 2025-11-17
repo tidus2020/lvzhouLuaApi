@@ -1,0 +1,4 @@
+---@class UGeomModifier_Extrude:UGeomModifier_Edit
+---@field Length int32
+---@field Segments int32
+---@field SaveCoordSystem int32

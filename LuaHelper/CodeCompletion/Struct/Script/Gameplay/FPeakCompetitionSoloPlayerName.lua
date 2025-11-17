@@ -1,0 +1,4 @@
+---@class FPeakCompetitionSoloPlayerName
+---@field PlayerName FString
+---@field PlayerKey uint32
+---@field PeakSoloPlayerName FString

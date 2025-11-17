@@ -1,0 +1,5 @@
+---@class ERevivalCheckerStatisticType
+---@field PlayerEnter int32
+---@field PlayerDead int32
+---@field PlayerParachuteLanded int32
+---@field PlayerUse int32

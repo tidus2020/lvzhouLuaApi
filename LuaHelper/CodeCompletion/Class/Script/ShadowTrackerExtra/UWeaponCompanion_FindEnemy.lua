@@ -1,0 +1,9 @@
+---@class UWeaponCompanion_FindEnemy:UWeaponsCompanionFightingRule
+---@field OnTringgerEventCpp:fun(eventType:EWeaponsCompanionVoiceEvent,eventParam:UObject)
+---@field OnInitCpp:fun()
+---@field TickInterval float
+---@field TickTime float
+---@field NeedDistance float
+---@field NeedCosineValue float
+---@field MeedCondition bool
+---@field LastMeedCondition bool

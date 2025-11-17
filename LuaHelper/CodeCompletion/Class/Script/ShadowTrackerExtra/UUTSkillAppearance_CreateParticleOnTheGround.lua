@@ -1,0 +1,27 @@
+---@class UUTSkillAppearance_CreateParticleOnTheGround:UUTSkillAction
+---@field Template_Effect UParticleSystem
+---@field bOffsetRelativeOwner bool
+---@field OffsetLoc FVector
+---@field RelativeScale FVector
+---@field bUseOwnerRotation bool
+---@field NeedAdjustRelativeRot bool
+---@field RelativeRot FRotator
+---@field NeedAttachToGround bool
+---@field ParticleParams ULuaArrayHelper
+---@field bUseTargetPicker bool
+---@field bUseBBLocTargetPicker bool
+---@field TargetPicker UUAESkillPicker
+---@field bAdaptTargetOffset bool
+---@field bUseRelativeOffset bool
+---@field bUseBlackBoardTraceStart bool
+---@field TraceStartKey FUAEBlackboardKeySelector
+---@field TraceStartOffset FVector
+---@field TranceEndOffsetZ float
+---@field TraceExtent FVector
+---@field TraceChannel ECollisionChannel
+---@field LifeTime float
+---@field bAutoDestroy bool
+---@field bDestroyParticleOnUndoAction bool
+---@field bDestroyParticleOnResetAction bool
+---@field bOnlySpawnOnAutonomousClient bool
+---@field bUseObjectTypeSweep bool

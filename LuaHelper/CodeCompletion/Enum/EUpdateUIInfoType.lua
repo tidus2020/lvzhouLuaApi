@@ -1,0 +1,4 @@
+---@class EUpdateUIInfoType
+---@field Init int32
+---@field AimAndReload int32
+---@field SetUILayout int32

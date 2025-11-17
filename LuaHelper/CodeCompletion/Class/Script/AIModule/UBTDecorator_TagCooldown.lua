@@ -1,0 +1,5 @@
+---@class UBTDecorator_TagCooldown:UBTDecorator
+---@field CooldownTag FGameplayTag
+---@field CooldownDuration float
+---@field bAddToExistingDuration bool
+---@field bActivatesCooldown bool

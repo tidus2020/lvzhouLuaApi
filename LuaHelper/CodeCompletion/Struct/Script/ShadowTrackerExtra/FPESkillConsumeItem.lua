@@ -1,0 +1,3 @@
+---@class FPESkillConsumeItem
+---@field ItemID int32 @消耗物品ID
+---@field ItemNum int32 @消耗物品数量

@@ -1,0 +1,3 @@
+---@class EFracturedUV
+---@field FracturedUV_U int32
+---@field FracturedUV_V int32

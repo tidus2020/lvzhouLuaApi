@@ -1,0 +1,3 @@
+---@class FHoodStateWrapper
+---@field HoodState EHoodState
+---@field HoodAnimTime float

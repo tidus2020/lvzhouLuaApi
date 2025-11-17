@@ -1,0 +1,3 @@
+---@class FRhythmData
+---@field BPM float
+---@field TimeBeforePlay float

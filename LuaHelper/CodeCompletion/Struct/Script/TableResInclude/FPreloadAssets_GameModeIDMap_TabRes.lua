@@ -1,0 +1,3 @@
+---@class FPreloadAssets_GameModeIDMap_TabRes
+---@field ResId int32
+---@field GameModeName FString

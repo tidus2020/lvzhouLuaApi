@@ -1,0 +1,35 @@
+---@class UPreciseInteractionUIMgr:UActorComponent
+---@field CleanupAllItem:fun()
+---@field GetInteractionMode:fun():EPCInteractionMode
+---@field IsScopeInteractionMode:fun():bool
+---@field IsPreciseInteractionMode:fun():bool
+---@field HideContainerUI:fun()
+---@field CreateContainerUI:fun()
+---@field HasLoadUIClass:fun(ClassPath:FString):bool
+---@field GetActiveUIByID:fun(UID:int32):UPreciseInteractionUI
+---@field CreateInteractionUIFromPool:fun(UIPath:FString,BebaviorData:FInteractBehaviorList):UPreciseInteractionUI
+---@field OnInitialize:fun()
+---@field OnCleanup:fun()
+---@field SortInteractionUIs:fun()
+---@field PostInteractionUIRecycled:fun()
+---@field RecycleInteractionUI:fun(InteractBehavior:FInteractBehaviorList)
+---@field UpdateInteractionUI:fun(InteractBehavior:FInteractBehaviorList)
+---@field PostInteractionUICreated:fun()
+---@field CreateInteractionUI:fun(InteractBehavior:FInteractBehaviorList)
+---@field OnStateUIShown:fun(Widget:UWidget)
+---@field HideStateUI:fun(UIName:FName)
+---@field ShowStateUIWithCallback:fun(UIName:FName,Callback:ULuaDelegateCallback)
+---@field ShowStateUI:fun(UIName:FName)
+---@field ParentUIKey FName
+---@field ParentWidgetName FName
+---@field InteractionConfigTable FString
+---@field ParentUIClassPath FString
+---@field bSortInteractionUISwitch bool
+---@field DefaultInteractionUIPath FString
+---@field SearchSuperClassDepth int32
+---@field StateUIs ULuaArrayHelper
+---@field ActiveInteractionUIs ULuaArrayHelper
+---@field InteractUIPool ULuaMapHelper
+---@field PendingCreateUIList ULuaMapHelper
+---@field PendingStateUIName ULuaSetHelper
+---@field UIContainer UWidget

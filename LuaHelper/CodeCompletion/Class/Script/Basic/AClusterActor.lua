@@ -1,0 +1,9 @@
+---@class AClusterActor:AActor
+---@field AttachToFrameEnd:fun(Index:int32)
+---@field AttachToFrame:fun(LeafMesh:UObject,PlayerKey:int32):bool
+---@field FrameSkeletalMesh USkeletalMesh
+---@field AttachConfigs ULuaArrayHelper
+---@field NeedUpdateAnimEveryFrame bool
+---@field FrameSkeletalMeshComp USkeletalMeshComponent
+---@field OnAnimationPlayCompleted ULuaMulticastDelegateOnAnimationPlayCompleted
+---@field AllLeafMeshInst ULuaArrayHelper

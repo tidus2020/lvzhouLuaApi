@@ -1,0 +1,7 @@
+---@class ASoccerFieldActorBase:AActivityBaseActor
+---@field OnOverlapActor:fun(OutActors:ULuaArrayHelper)
+---@field CheckOverlapActor:fun(DeltaTime:float)
+---@field bUseAutoOverlap bool
+---@field CheckTime float
+---@field OverlapComponentName FString
+---@field OverlapComponentCache UPrimitiveComponent

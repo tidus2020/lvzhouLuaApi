@@ -1,0 +1,9 @@
+---@class UConeBuilder:UEditorBrushBuilder
+---@field Z float
+---@field CapZ float
+---@field OuterRadius float
+---@field InnerRadius float
+---@field Sides int32
+---@field GroupName FName
+---@field AlignToSide uint8
+---@field Hollow uint8

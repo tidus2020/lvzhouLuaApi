@@ -1,0 +1,3 @@
+---@class FDamageTagConfig_TabRes
+---@field DamageTag int32
+---@field DamageTagName FString

@@ -1,0 +1,15 @@
+---@class USTExtraSCC_OtherStateCheck:USightConditionNode
+---@field HandleScopeMeshLoaded:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field bCheckFalling bool
+---@field bCheckBoneLoad bool
+---@field bCheckMeshSightID bool
+---@field bCheckSightIDAndType bool
+---@field bCheckSightType bool
+---@field bCheckScopeID bool
+---@field DefSightTypeResult EConditionNodeResult
+---@field SightModifyAttrName FString
+---@field FailWeaponStateType ULuaMapHelper
+---@field FailAnimCurveNameList ULuaArrayHelper
+---@field NewFPPScopeBoltIgnoreWeaponStateTypeList ULuaArrayHelper
+---@field ScopeAttachWeaponMesh UMeshComponent

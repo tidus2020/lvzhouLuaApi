@@ -1,0 +1,2 @@
+---@class UK2Node_BreakStruct:UK2Node_StructMemberGet
+---@field bMadeAfterOverridePinRemoval bool

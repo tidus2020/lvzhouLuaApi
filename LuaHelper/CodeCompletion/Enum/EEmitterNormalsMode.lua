@@ -1,0 +1,5 @@
+---@class EEmitterNormalsMode
+---@field ENM_CameraFacing int32
+---@field ENM_Spherical int32
+---@field ENM_Cylindrical int32
+---@field ENM_MAX int32

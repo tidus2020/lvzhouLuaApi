@@ -1,0 +1,12 @@
+---@class ASTExtraGZChickenMotorBoat:ASTExtraAmphibiousVehicle
+---@field HideVehicleMeshWhenAttached bool
+---@field GZJMeshAttachSocketName FName
+---@field VehicleAttachToVehicleComponent UVehicleAttachToVehicleComponent
+---@field AmphibiousFollowVehicleComponent UAmphibiousFollowVehicleComponent
+---@field GZJChickenMeshComp UStaticMeshComponent
+---@field DriverSeatIndex int32
+---@field DriverWeaponIndex int32
+---@field AttachVehicleSeatIndex int32
+---@field AttachVehicleWeaponIndex int32
+---@field DriverSeatHideBoneName FName
+---@field AttachSeatHideBoneName FName

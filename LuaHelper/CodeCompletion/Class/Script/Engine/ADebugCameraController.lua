@@ -1,0 +1,14 @@
+---@class ADebugCameraController:APlayerController
+---@field ReceiveOnDeactivate:fun(RestoredPC:APlayerController)
+---@field ReceiveOnActivate:fun(OriginalPC:APlayerController)
+---@field SetPawnMovementSpeedScale:fun(NewSpeedScale:float)
+---@field GetSelectedActor:fun():AActor
+---@field ToggleDisplay:fun()
+---@field ShowDebugSelectedInfo:fun()
+---@field bShowSelectedInfo uint8
+---@field bIsFrozenRendering uint8
+---@field DrawFrustum UDrawFrustumComponent
+---@field SpeedScale float
+---@field InitialMaxSpeed float
+---@field InitialAccel float
+---@field InitialDecel float

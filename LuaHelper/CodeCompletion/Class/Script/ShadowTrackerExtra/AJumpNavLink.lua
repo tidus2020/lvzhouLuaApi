@@ -1,0 +1,3 @@
+---@class AJumpNavLink:ANavLinkProxy
+---@field MaxHorizonSpeed float
+---@field MaxJumpHeight float

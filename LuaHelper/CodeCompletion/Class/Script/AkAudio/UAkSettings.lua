@@ -1,0 +1,9 @@
+---@class UAkSettings:UObject
+---@field MaxSimultaneousReverbVolumes uint8
+---@field WwiseProjectPath FFilePath
+---@field WwiseWindowsInstallationPath FDirectoryPath
+---@field WwiseMacInstallationPath FFilePath
+---@field SuppressWwiseProjectPathWarnings bool
+---@field UseAlternateObstructionOcclusionFeature bool
+---@field bEnableUGCBankMgrLoading bool
+---@field bCompatibleCG14BankLoading bool

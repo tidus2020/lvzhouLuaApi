@@ -1,0 +1,19 @@
+---@class UParticleModuleCollision:UParticleModuleCollisionBase
+---@field DampingFactor FRawDistributionVector
+---@field DampingFactorRotation FRawDistributionVector
+---@field MaxCollisions FRawDistributionFloat
+---@field CollisionCompletionOption EParticleCollisionComplete
+---@field CollisionTypes ULuaArrayHelper
+---@field bApplyPhysics uint8
+---@field bIgnoreTriggerVolumes uint8
+---@field ClassesToIgnore ULuaArrayHelper
+---@field ParticleMass FRawDistributionFloat
+---@field DirScalar float
+---@field bPawnsDoNotDecrementCount uint8
+---@field bOnlyVerticalNormalsDecrementCount uint8
+---@field VerticalFudgeFactor float
+---@field DelayAmount FRawDistributionFloat
+---@field bDropDetail uint8
+---@field bCollideOnlyIfVisible uint8
+---@field bIgnoreSourceActor uint8
+---@field MaxCollisionDistance float

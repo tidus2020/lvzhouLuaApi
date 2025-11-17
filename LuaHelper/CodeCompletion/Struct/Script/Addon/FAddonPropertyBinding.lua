@@ -1,0 +1,5 @@
+---@class FAddonPropertyBinding
+---@field PropertyNames ULuaArrayHelper
+---@field Handler FName
+---@field Prop UProperty
+---@field Function UFunction

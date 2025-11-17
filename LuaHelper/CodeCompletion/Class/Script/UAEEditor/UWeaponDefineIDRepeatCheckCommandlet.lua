@@ -1,0 +1,2 @@
+---@class UWeaponDefineIDRepeatCheckCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class EEMPZoneState
+---@field None int32
+---@field Warning int32
+---@field Active int32
+---@field IsEnd int32

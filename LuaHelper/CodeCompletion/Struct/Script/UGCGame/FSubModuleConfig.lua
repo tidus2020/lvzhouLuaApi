@@ -1,0 +1,3 @@
+---@class FSubModuleConfig
+---@field SubModulePath FString
+---@field IsMultipleInstances bool

@@ -1,0 +1,30 @@
+---@class UBWPKSystemComponent:UGameModeBaseComponent
+---@field AddRoomPKTims:fun(InPlayerKey:uint32,InTime:float)
+---@field ChangeMinBeginNum:fun(InPlayerKey:uint32,playerNum:int32)
+---@field GetRoomWithRoomID:fun(InRoomID:int32):UPKRoomObj
+---@field IsInRoom:fun(InPlayerKey:uint32):bool
+---@field RequestRoomInfo:fun(playerKey:uint32):FRoomUIItemInfo
+---@field CheckCanJoinRegionRoom:fun(playerkey:uint32,roomid:int32):bool
+---@field RegisterActiavteActor:fun(PKRegion:APKActivateActor):int32
+---@field FinishPk:fun(playerkey:uint32,FinalShow:FPKRoomTempScore)
+---@field QuitPk:fun(playerkey:uint32,FinalShow:FPKRoomTempScore)
+---@field EndPKClearPlayer:fun(PlayerKey:uint32)
+---@field RemoveRoomListUI:fun(RoomID:int32)
+---@field RemoveRoom:fun(RoomID:int32)
+---@field RoomBeginPK:fun(RoomID:int32)
+---@field ChangeRoomOwner:fun(RoomID:int32,PlayerKey:uint32)
+---@field RemovePlayer:fun(InExitPlayer:APlayerController)
+---@field RemovePlayerWithKey:fun(PlayerKey:uint32):bool
+---@field AddPlayerWithOwner:fun(OwnerPlayerKey:uint32,PlayerKey:uint32):bool
+---@field AddPlayerWithRoom:fun(RoomID:int32,PlayerKey:uint32):bool
+---@field CreatePKRoom:fun(RoomClass:UClass,PC:ASTExtraPlayerController,ActivateActorID:int32):int32
+---@field RoomID2PKActivateActorID ULuaMapHelper
+---@field PlayerKey2RoomID ULuaMapHelper
+---@field RoomID2Room ULuaMapHelper
+---@field PKActivateActors ULuaArrayHelper
+---@field CurrentRoomID int32
+---@field ConfigInfoPath FString
+---@field RoomType2TotalTime ULuaMapHelper
+---@field RoomType2WaitingList ULuaMapHelper
+---@field WaitingRoomSet ULuaSetHelper
+---@field TickCountForWaitingList int32

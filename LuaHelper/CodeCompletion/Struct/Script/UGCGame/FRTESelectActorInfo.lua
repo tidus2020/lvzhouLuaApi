@@ -1,0 +1,5 @@
+---@class FRTESelectActorInfo
+---@field FingerIndex ETouchIndex
+---@field SelectActor AActor
+---@field DragOffset FVector
+---@field CurSelectNum int32

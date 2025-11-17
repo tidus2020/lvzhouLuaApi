@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarAsyncLoadFinishedDelegate
+---@field Add:fun(Callback:fun(AssetRefList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AssetRefList:ULuaArrayHelper),DelegateWrapper:UObject)

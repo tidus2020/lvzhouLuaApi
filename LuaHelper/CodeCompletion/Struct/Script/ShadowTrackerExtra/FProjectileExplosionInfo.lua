@@ -1,0 +1,4 @@
+---@class FProjectileExplosionInfo
+---@field InstanceID int32
+---@field Icon UTexture2D
+---@field ExplosionDelay float

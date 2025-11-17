@@ -1,0 +1,4 @@
+---@class USkeletalBodySetup:UBodySetup
+---@field CurrentPhysicalAnimationProfile FPhysicalAnimationProfile
+---@field bClientOnlyBody bool
+---@field PhysicalAnimationData ULuaArrayHelper

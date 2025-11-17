@@ -1,0 +1,4 @@
+---@class USplitUIBPLogic:UObject
+---@field P4ContentPath FString
+---@field CheckPath ULuaArrayHelper
+---@field CheckPackages ULuaArrayHelper

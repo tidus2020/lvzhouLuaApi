@@ -1,0 +1,5 @@
+---@class FAirAttackParams
+---@field AttackLocation FVector
+---@field AttackRadius float
+---@field AttackDelay float
+---@field bValidParams bool

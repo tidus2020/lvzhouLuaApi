@@ -1,0 +1,49 @@
+---@class USTVehicleAnimInstance:UVehicleAnimInstance
+---@field SetCanSkeletonUpdate:fun(InCanUpdate:bool)
+---@field UpdateHelicopterEffect:fun(isShow:bool)
+---@field BPPreClearAnimScriptInstance:fun()
+---@field ForceUpdateAnimation bool
+---@field RotationInputDir FVector
+---@field DriverMoveDir float
+---@field MoveInput FVector
+---@field MoveInputExt FVector
+---@field MoveInputExtInterpSpeed float
+---@field LeftWheelDir float
+---@field RightWheelDir float
+---@field BackLeftWheelDir float
+---@field BackRightWheelDir float
+---@field HelicopterEngineStarted bool
+---@field HelicopterStartAnimationRate float
+---@field HelicopterWingStartFinish bool
+---@field HelicopterWingEndFinish bool
+---@field HelicopterMoveStartUp bool
+---@field HelicopterMoveStartUpStop bool
+---@field HelicopterIsinIdle bool
+---@field MotorcycleHandleStand bool
+---@field MotorcycleHandleDirOrg FRotator
+---@field MotorcycleHandleBoneName FName
+---@field MotorcycleHandleMaxAngle float
+---@field RawSpeed float
+---@field bTickMotorbikeKickstand bool
+---@field bUseInvertedKickstandAlpha bool
+---@field KickstandOffRotation FRotator
+---@field KicstandInterpSpeed float
+---@field KickstandAlpha float
+---@field MotorSteerRoll float
+---@field CurShouldUpdateAnimDelayFrameCount int32
+---@field WindowsAnimSpeed ULuaArrayHelper
+---@field fFrontWheelAxleYawAngle float
+---@field fFrontWheelAxlePitchAngle float
+---@field RotSpeedLeft FRotator
+---@field RotSpeedRight FRotator
+---@field SpeedMin float
+---@field SpeedMax float
+---@field RotRPMLeft FRotator
+---@field RotRPMRight FRotator
+---@field RPMMin float
+---@field RPMMax float
+---@field TickIndicator bool
+---@field MPHNeedleRot FRotator
+---@field RPMNeedleRot FRotator
+---@field TickViewCameraRotation bool
+---@field ViewCameraRotation FRotator

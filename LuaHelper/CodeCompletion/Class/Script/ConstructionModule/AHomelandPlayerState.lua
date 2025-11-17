@@ -1,0 +1,67 @@
+---@class AHomelandPlayerState:AHomeBasePlayerState
+---@field OnGameModeActorBegin:fun(GameModeActor:AHomeGameModeActor)
+---@field OnMeshActorAsyncLoadFinished:fun(InUID:int64,Location:FVector)
+---@field MeshActorAsyncLoadFinishedCallBack:fun()
+---@field OnSimulatedPawnEndPlay:fun(InUID:int64)
+---@field OnSimulatedPawnBeginPlay:fun(InUID:int64)
+---@field UpdateMeshActorLocationList:fun()
+---@field UpdateMeshActorUIDList:fun(NewUIDList:ULuaArrayHelper)
+---@field UnRegistUpdateCallback:fun(Pawn:APawn)
+---@field RegistUpdateCallback:fun(Pawn:APawn)
+---@field OnUpdateRelevant:fun()
+---@field HandleLocation:fun(RealLocation:FVector):int64
+---@field UnHandleLocation:fun(CompressLocation:int64):FVector
+---@field CheckIfSimulatedPawnExisted:fun(InUID:int64):bool
+---@field SetTopWidgetVisibility:fun(InUID:int64,bVisible:bool)
+---@field SetMeshActorVisibility:fun(InUID:int64,bVisible:bool)
+---@field SetAllTopWidgetVisibility:fun(bVisible:bool)
+---@field BP_OnDestroyMeshActor:fun(InUID:int64):bool
+---@field DestroyMeshActor:fun(InUID:int64)
+---@field BP_OnUpdateMeshActor:fun(InUID:int64,Location:FVector):bool
+---@field UpdateMeshActor:fun(InUID:int64,Location:FVector)
+---@field BP_OnCreateMeshActor:fun(InUID:int64,Location:FVector):bool
+---@field CreateMeshActor:fun(InUID:int64,Location:FVector)
+---@field DelMeshActorMap:fun(InUID:int64)
+---@field GetMeshActorMap:fun(InUID:int64):AHomeNoPawnDisplayActor
+---@field SetMeshActorMap:fun(InUID:int64,MeshActor:AHomeNoPawnDisplayActor)
+---@field BP_OnRepMeshActorDataList:fun():bool
+---@field OnRep_MeshActorDataList:fun()
+---@field PSIsEmptyData:fun():bool
+---@field PSGetHouseBounds:fun():FBoxSphereBounds
+---@field PSGetHomeLocation:fun():FVector
+---@field OnRep_PickGambleAirdropExpireTS:fun()
+---@field IsHomelandOwner:fun():bool
+---@field GetHomeCoinAmount:fun(CoinType:int32):int32
+---@field UpdateHomeCoin:fun(CoinType:int32,Amount:int32)
+---@field OnRep_HomeCoinList:fun()
+---@field OnRep_HomeTimeLimitItemWhite:fun()
+---@field OnRep_OperatorHomeID:fun()
+---@field GetKoiHouseMakeWishesTimes:fun():int32
+---@field SetKoiHouseMakeWishesTimes:fun(InKoiHouseMakeWishesTimes:int32)
+---@field GetPickGambleAirdropExpireTS:fun():int64
+---@field SetPickGambleAirdropExpireTS:fun(InPickGambleAirdropExpireTS:int64)
+---@field GetOperatorHomeID:fun():uint64
+---@field SetOperatorHomeID:fun(Id:uint64)
+---@field OnHomelandHomeCoinChange ULuaMulticastDelegateOnHomelandHomeCoinChange
+---@field HomeRelation int32
+---@field HomeTimeLimitItemWhite bool
+---@field HomeCoinList ULuaArrayHelper
+---@field OperatorHomeID uint64
+---@field PickGambleAirdropExpireTS int64
+---@field KoiHouseMakeWishesTimes int32
+---@field MeshActorDataList ULuaArrayHelper
+---@field LastMeshActorDataList ULuaArrayHelper
+---@field MeshOffset FVector
+---@field CrouchMeshOffset FVector
+---@field ProneMeshOffset FVector
+---@field MeshActorWidgetTemplateID int32
+---@field MeshActorUpdateGap float
+---@field bUseLerp bool
+---@field MeshActorWidgetInstanceIDMap ULuaMapHelper
+---@field MeshActorMap ULuaMapHelper
+---@field MeshActorLocTimer FTimerHandle
+---@field MeshActorClassString FString
+---@field MeshActorClass UClass
+---@field bIsAsyncLoadingClass bool
+---@field SimulatedPawnUIDList ULuaArrayHelper
+---@field MeshActorAsyncLoadMap ULuaMapHelper

@@ -1,0 +1,2 @@
+---@class FVector4Distribution
+---@field Table FDistributionLookupTable

@@ -1,0 +1,8 @@
+---@class FSTExtraAnimFM_DriverShoot
+---@field RotatorOffset FRotator
+---@field BaseSocketName FName
+---@field LeftHandleSocketName FName
+---@field JointTargetLocation FVector
+---@field b_IsMotorDriverHoldWeapon bool
+---@field v_MotorLeftHandIKTarget FVector
+---@field VehViewYawOffset float

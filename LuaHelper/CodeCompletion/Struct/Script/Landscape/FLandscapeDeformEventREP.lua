@@ -1,0 +1,4 @@
+---@class FLandscapeDeformEventREP
+---@field Origin FVector2D
+---@field Radius float
+---@field Depth float

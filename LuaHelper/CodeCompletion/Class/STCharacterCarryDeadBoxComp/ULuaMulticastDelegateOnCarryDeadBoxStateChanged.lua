@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCarryDeadBoxStateChanged
+---@field Add:fun(Callback:fun(Character:ASTExtraBaseCharacter,LastState:ECarringState,NewState:ECarringState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraBaseCharacter,LastState:ECarringState,NewState:ECarringState),DelegateWrapper:UObject)

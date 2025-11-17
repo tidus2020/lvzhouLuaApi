@@ -1,0 +1,5 @@
+---@class UDetectBodyIconWidget:UPlayerCharacterPositionWidget
+---@field OnWidgetAlphaChange:fun(NewAlpha:float)
+---@field MaxAlpha float
+---@field MinAlpha float
+---@field AlphaCurve UCurveFloat

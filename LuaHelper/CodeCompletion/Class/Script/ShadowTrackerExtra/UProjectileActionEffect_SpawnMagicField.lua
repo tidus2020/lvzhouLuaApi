@@ -1,0 +1,5 @@
+---@class UProjectileActionEffect_SpawnMagicField:UProjectileActionEffectBase
+---@field MagicFieldClass UClass
+---@field SpawnWay EActorSpawnWay
+---@field IntervalOverride FFloatGetter
+---@field DurationOverride FFloatGetter

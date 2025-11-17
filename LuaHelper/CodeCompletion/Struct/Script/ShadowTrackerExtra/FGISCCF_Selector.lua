@@ -1,0 +1,4 @@
+---@class FGISCCF_Selector
+---@field FunctionName FName
+---@field bShowOnlyBlueprintFunctions bool
+---@field bUsedForGISConditions bool

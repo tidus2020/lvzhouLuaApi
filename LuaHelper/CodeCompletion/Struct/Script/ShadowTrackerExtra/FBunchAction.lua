@@ -1,0 +1,4 @@
+---@class FBunchAction
+---@field Effect UUTSkillEffect
+---@field bExeReset bool
+---@field bExeUndo bool

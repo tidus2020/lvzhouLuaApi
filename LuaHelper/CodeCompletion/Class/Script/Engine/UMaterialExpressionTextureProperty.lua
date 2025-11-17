@@ -1,0 +1,3 @@
+---@class UMaterialExpressionTextureProperty:UMaterialExpression
+---@field TextureObject FExpressionInput
+---@field Property EMaterialExposedTextureProperty

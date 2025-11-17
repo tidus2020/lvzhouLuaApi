@@ -1,0 +1,1 @@
+---@class UTestPawnAction_Log:UPawnAction

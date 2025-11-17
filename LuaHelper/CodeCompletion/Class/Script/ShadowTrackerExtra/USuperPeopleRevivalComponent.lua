@@ -1,0 +1,72 @@
+---@class USuperPeopleRevivalComponent:UActorComponent
+---@field OnRep_MetaphaseValidRevivalTime:fun()
+---@field OnRep_ProphaseValidRevivalTime:fun()
+---@field OnRep_MetaphaseRevivalValidity:fun()
+---@field OnRep_ProphaseRevivalValidity:fun()
+---@field ModifyRevivalParamAfterRevive:fun(Message:FString)
+---@field ModifyRevivalParamBeforeRevive:fun(Message:FString)
+---@field GetOwnerState:fun():ASTExtraPlayerState
+---@field GetOwnerController:fun():ASTExtraPlayerController
+---@field BroadcastClientRespawnCompletely:fun()
+---@field PostTrigBattleResultIfConditionMatch:fun():bool
+---@field StaticTrigAllBattleResultIfConditionMatch fun(WorldContext:UObject)
+---@field TrigAllBattleResultIfConditionMatch:fun()
+---@field TrigBattleResultIfConditionMatch:fun()
+---@field CheckCanAutoRevivalSelf:fun():bool
+---@field CustomCheckCanAutoRevivalSelf:fun():bool
+---@field CustomCheckPlayerCanReviveSelf:fun():bool
+---@field SettleImmediately:fun()
+---@field ScriptMetaphaseRevivalValidityCheck:fun(PassedTime:int32)
+---@field ScriptProphaseRevivalValidityCheck:fun(PassedTime:int32)
+---@field MetaphaseRevivalValidityCheck:fun(PassedTime:int32)
+---@field ProphaseRevivalValidityCheck:fun(PassedTime:int32)
+---@field EnterObservation:fun(PlayerController:ASTExtraPlayerController)
+---@field ExecutePlayerRevivalByOtherWay:fun():bool
+---@field CheckPlayerCanRevivalByOtherWay:fun():bool
+---@field CheckPlayerHasAliveTeammates:fun():bool
+---@field CheckPlayerCanRevivalMetaphase:fun():bool
+---@field CheckPlayerCanRevivalProphase:fun():bool
+---@field CheckPlayerCanReviveSelf:fun():bool
+---@field ScriptLeaveRevival:fun()
+---@field RevivePlayer:fun(PlayerController:ASTExtraPlayerController,RevivalLocation:FVector,bAutoInvoking:bool,RevivePlayerController:ASTExtraPlayerController):bool
+---@field OnPlayerEscapeWhenGameEnd:fun(bIsPlayerAlive:bool)
+---@field OnPlayerExitGame:fun()
+---@field LeaveRevivalState:fun(PlayerKey:uint32)
+---@field EnterRevivalState:fun()
+---@field ProphaseValidRevivalTime int32
+---@field ProphaseValidRevivalRange int32
+---@field ProphaseRevivalDelayTime int32
+---@field MetaphaseValidRevivalTime int32
+---@field MetaphaseValidRevivalRange int32
+---@field MetaphaseRevivalDelayTime float
+---@field bNotifyClientRespawnCompletely bool
+---@field RevivalHeight int32
+---@field WeatherIndex int32
+---@field SelfTipsID int32
+---@field TeammatesTipsID int32
+---@field bTipsShowName bool
+---@field bUseLocalSetting bool
+---@field ProphaseWithoutCircleRevivalBackbackCfgs ULuaArrayHelper
+---@field ProphaseWithCircleRevivalBackbackCfgs ULuaArrayHelper
+---@field MetaphaseRevivalBackbackCfgs ULuaArrayHelper
+---@field ProphaseWithoutCircleCreateAirplaneParam FCreateAirplaneParam
+---@field ProphaseWithCircleCreateAirplaneParam FCreateAirplaneParam
+---@field MetaphaseCreateAirplaneParam FCreateAirplaneParam
+---@field FunctionWhiteList ULuaArrayHelper
+---@field ProphaseRevivalValidityChanged ULuaMulticastDelegateProphaseRevivalValidityChanged
+---@field MetaphaseRevivalValidityChanged ULuaMulticastDelegateMetaphaseRevivalValidityChanged
+---@field ProphaseRevivalNumChanged ULuaMulticastDelegateProphaseRevivalNumChanged
+---@field MetaphaseRevivalNumChanged ULuaMulticastDelegateMetaphaseRevivalNumChanged
+---@field CurrRevivalTimesChanged ULuaMulticastDelegateCurrRevivalTimesChanged
+---@field bProphaseRevivalValidity bool
+---@field bMetaphaseRevivalValidity bool
+---@field ProphaseRevivalTlog int32
+---@field MetaphaseRevivalTlog int32
+---@field EnterWaitRevivalTimesTlog int32
+---@field bRepProphaseValidity bool
+---@field bRepMetaphaseValidity bool
+---@field RevivalPlaneClass UClass
+---@field OwnerState ASTExtraPlayerState
+---@field OwnerController ASTExtraPlayerController
+---@field MetaphaseCreateAirplaneParamBackup FCreateAirplaneParam
+---@field MetaphaseRevivalFlag FString

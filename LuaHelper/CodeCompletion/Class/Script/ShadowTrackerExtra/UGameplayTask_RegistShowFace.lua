@@ -1,0 +1,11 @@
+---@class UGameplayTask_RegistShowFace:UUAEGameplayTask
+---@field OnDestroyEvent:fun()
+---@field TickTaskEvent:fun()
+---@field EnableHighResFaceInGame:fun(NewState:bool,InSTExtraBaseCharacter:ASTExtraPlayerCharacter):bool
+---@field RegistShowFace fun(InTaskOwner:TScriptInterface,Characters:ULuaArrayHelper,Viewtarget:AActor,DeviceLevel:int32):UGameplayTask_RegistShowFace
+---@field WorkDeviceLevels ULuaArrayHelper
+---@field ApplyDeviceLevel int32
+---@field CacheViewtarget AActor
+---@field CacheCharacters ULuaArrayHelper
+---@field LocalController ASTExtraPlayerController
+---@field GalaxyFaceUtils UGalaxyFaceUtils

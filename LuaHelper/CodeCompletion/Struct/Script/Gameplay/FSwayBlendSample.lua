@@ -1,0 +1,4 @@
+---@class FSwayBlendSample
+---@field Axis FVector2D
+---@field Position FVector
+---@field Rotation FRotator

@@ -1,0 +1,5 @@
+---@class UNormalEscapeWidget:UUAEUserWidget
+---@field BindAlertListUpdateDelegate:fun()
+---@field LastRepAlertItemListCount int32
+---@field ItemPoolList ULuaArrayHelper
+---@field ItemPoolListUpdateInterval float

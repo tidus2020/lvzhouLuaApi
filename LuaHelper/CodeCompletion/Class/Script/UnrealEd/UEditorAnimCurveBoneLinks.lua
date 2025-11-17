@@ -1,0 +1,4 @@
+---@class UEditorAnimCurveBoneLinks:UObject
+---@field CurveName FSmartName
+---@field ConnectedBones ULuaArrayHelper
+---@field MaxLOD uint8

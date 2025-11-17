@@ -1,0 +1,2 @@
+---@class UPLatentDelegate:UObject
+---@field OnLatentCallback:fun(threadRef:int32)

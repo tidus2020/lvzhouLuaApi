@@ -1,0 +1,4 @@
+---@class FInfectableOverlapData
+---@field actor AActor
+---@field OverlapingIndex int32
+---@field bHandled bool

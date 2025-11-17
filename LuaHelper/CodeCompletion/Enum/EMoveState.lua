@@ -1,0 +1,4 @@
+---@class EMoveState
+---@field None int32
+---@field RiseUp int32
+---@field FallDown int32

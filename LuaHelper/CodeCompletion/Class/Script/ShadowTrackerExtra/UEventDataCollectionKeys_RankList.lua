@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_RankList:UEventDataCollectionKeys
+---@field GetType fun(ReturnValue:FString)
+---@field GetState fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

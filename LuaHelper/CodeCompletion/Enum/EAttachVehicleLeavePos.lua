@@ -1,0 +1,8 @@
+---@class EAttachVehicleLeavePos
+---@field EAVLP_Left int32
+---@field EAVLP_Right int32
+---@field EAVLP_Forward int32
+---@field EAVLP_Backward int32
+---@field EAVLP_Up int32
+---@field EAVLP_Down int32
+---@field EAVLP_Center int32

@@ -1,0 +1,12 @@
+---@class UProjectileEffectBase:UObject
+---@field SetReplicates:fun(bInReplicates:bool)
+---@field GetTimeStamp:fun():float
+---@field HasAuthority:fun():bool
+---@field GetSuitableWorldContextObject:fun():UObject
+---@field GetOwnerProjectile:fun():APESkillProjectileBase
+---@field GetOwnerController:fun():AController
+---@field GetOwnerActor:fun():AActor
+---@field ApplyParams:fun(Params:FProjectileParams)
+---@field bCanApplyParams bool
+---@field EffectOwnerActor AActor
+---@field bIsEnable bool

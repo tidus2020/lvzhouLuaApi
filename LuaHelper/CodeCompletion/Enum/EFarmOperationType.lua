@@ -1,0 +1,7 @@
+---@class EFarmOperationType
+---@field Plant int32
+---@field Watering int32
+---@field Weed int32
+---@field Harvest int32
+---@field DigOut int32
+---@field TakeSeed int32

@@ -1,0 +1,5 @@
+---@class FJoyStickFlow
+---@field UID FString
+---@field StickAngle int32
+---@field RoleCoordinate FString
+---@field RoleMovingState int32

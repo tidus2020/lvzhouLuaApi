@@ -1,0 +1,4 @@
+---@class FUGCMobileMotionStateChange
+---@field MotionIndex int32
+---@field OldState EUGCMobileMotionState
+---@field NewState EUGCMobileMotionState

@@ -1,0 +1,4 @@
+---@class EAIPatrolPointDebugLineShowType
+---@field AIPatrolPointDebugLineShowNone int32
+---@field AIPatrolPointDebugLineShowSelectedOnly int32
+---@field AIPatrolPointDebugLineShowAll int32

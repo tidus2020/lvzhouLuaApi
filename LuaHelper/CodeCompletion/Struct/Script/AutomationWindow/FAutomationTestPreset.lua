@@ -1,0 +1,4 @@
+---@class FAutomationTestPreset
+---@field Id FName
+---@field Name FText
+---@field EnabledTests ULuaArrayHelper

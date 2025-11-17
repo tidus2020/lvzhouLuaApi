@@ -1,0 +1,4 @@
+---@class FRawDistributionFloat
+---@field MinValue float
+---@field MaxValue float
+---@field Distribution UDistributionFloat

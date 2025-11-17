@@ -1,0 +1,2 @@
+---@class FOpenParachuteParticlesParam
+---@field OpenParachuteParticleParam ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FCakeInfo
+---@field CakeActorPath FString
+---@field CakeButtonImage FString

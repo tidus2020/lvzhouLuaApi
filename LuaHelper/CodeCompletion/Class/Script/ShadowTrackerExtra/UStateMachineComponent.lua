@@ -1,0 +1,12 @@
+---@class UStateMachineComponent:UActorComponent
+---@field StateMsgNotify__DelegateSignature:fun(State:UState,MsgType:EMsgType)
+---@field AllStateList ULuaArrayHelper
+---@field StartStateType EStateType
+---@field FinishStateType EStateType
+---@field StateMsgNotify ULuaMulticastDelegateStateMsgNotify
+---@field CurrentState UState
+---@field CurrentStateType EStateType
+---@field CurrentStateEnterTime int64
+---@field LastStateType EStateType
+---@field CurrentWatchedState UState
+---@field LastWatchedStateType EStateType

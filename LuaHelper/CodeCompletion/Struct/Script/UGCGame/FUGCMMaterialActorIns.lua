@@ -1,0 +1,3 @@
+---@class FUGCMMaterialActorIns
+---@field MID UMaterialInstanceDynamic
+---@field UseActor AActor

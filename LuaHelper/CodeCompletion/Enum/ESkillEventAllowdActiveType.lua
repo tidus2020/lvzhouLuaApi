@@ -1,0 +1,2 @@
+---@class ESkillEventAllowdActiveType
+---@field ESkillEventAllowdActiveType_Init int32

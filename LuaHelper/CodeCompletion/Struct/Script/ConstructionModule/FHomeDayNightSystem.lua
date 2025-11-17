@@ -1,0 +1,11 @@
+---@class FHomeDayNightSystem
+---@field ParentComponent UHomeDayNightComponent
+---@field HomeID int64
+---@field ControlSystem FWeatherAggregationControlSystem
+---@field NaturalPlans ULuaArrayHelper
+---@field NaturalSchedule ULuaArrayHelper
+---@field NaturalScheduleIndex int32
+---@field NatureExpireTime int64
+---@field bHasRequestedNewNature bool
+---@field CustomizedSchedule ULuaArrayHelper
+---@field CustomizedScheduleIndex int32

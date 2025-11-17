@@ -1,0 +1,3 @@
+---@class FWeaponFlowNodePinOut
+---@field PinID FGuid
+---@field FollowNodes ULuaArrayHelper

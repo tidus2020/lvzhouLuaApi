@@ -1,0 +1,1 @@
+---@class UDataTableManagerUtils:UObject

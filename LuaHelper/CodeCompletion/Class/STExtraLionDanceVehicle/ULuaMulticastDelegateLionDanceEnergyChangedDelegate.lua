@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLionDanceEnergyChangedDelegate
+---@field Add:fun(Callback:fun(Energy:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Energy:float),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ESTEAnimalDealMethod
+---@field ADM_Enter int32
+---@field ADM_Leave int32

@@ -1,0 +1,2 @@
+---@class UCustomMovementAISimpleWalking:UCustomMovementBase
+---@field KeepPhysWalkingTimeOnOverlaped float

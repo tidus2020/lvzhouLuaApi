@@ -1,0 +1,4 @@
+---@class FDropItemPerformanceSelector
+---@field PerformanceMethod EDropItemPerformanceMethod
+---@field DropItemPerformance_Parabola FDropItemPerformance_Parabola
+---@field DropItemPerformance_Invalid FDropItemPerformanceBase

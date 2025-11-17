@@ -1,0 +1,2 @@
+---@class UAnimNotifyState_EmoteTimeAkEvent:UAnimNotifyState_TimedAkEvent
+---@field AkOwners ULuaMapHelper

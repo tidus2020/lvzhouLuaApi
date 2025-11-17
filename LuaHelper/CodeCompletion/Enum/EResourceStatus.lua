@@ -1,0 +1,9 @@
+---@class EResourceStatus
+---@field CheckInstall int32
+---@field Ready int32
+---@field NeedUpdate int32
+---@field NeedInstall int32
+---@field Updating int32
+---@field UpdatingPause int32
+---@field Unziping int32
+---@field Merging int32

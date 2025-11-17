@@ -1,0 +1,6 @@
+---@class EParticleSignificanceLevel
+---@field Low int32
+---@field Medium int32
+---@field High int32
+---@field Critical int32
+---@field Num int32

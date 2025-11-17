@@ -1,0 +1,21 @@
+---@class FRCRVisualizationInfo
+---@field ViewerActorTransform FTransform
+---@field ViewerCameraTransform FTransform
+---@field ViewerLandscapeCameraTransform FTransform
+---@field ViewerConvexMeshCameraTransform FTransform
+---@field TargetTransform FTransform
+---@field TargetBoundingExtent FVector
+---@field TargetModifiedBuildingBoundingExtent FVector
+---@field TargetModifiedLandBoundingExtent FVector
+---@field bIsRCRRelevant bool
+---@field VisibilityPathBoxes ULuaArrayHelper
+---@field NonVisibilityPathBoxes ULuaArrayHelper
+---@field VisibilityPathSweepPoint ULuaArrayHelper
+---@field VisibilityPathSweepVector FVector
+---@field FullOcclusionBoxes ULuaArrayHelper
+---@field FailedRaycastStart FVector
+---@field FailedRaycastEnd FVector
+---@field LandBoxes ULuaArrayHelper
+---@field DebugRays ULuaArrayHelper
+---@field CurrentBuildingDebugName FString
+---@field SweepEVBAngleInfo FName

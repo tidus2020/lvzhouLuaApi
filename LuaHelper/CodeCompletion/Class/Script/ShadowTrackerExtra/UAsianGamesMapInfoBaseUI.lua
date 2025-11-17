@@ -1,0 +1,11 @@
+---@class UAsianGamesMapInfoBaseUI:UUAEUserWidget
+---@field GetRealAnimationTime:fun(CurCheckPointIndex:int32,CurProcess:float,OutputTime:float):bool,float
+---@field CalculateProcess:fun(PlayerLocation:FVector,CheckPointIndex:int32,Process:float):bool,float
+---@field InitAnimationTime:fun()
+---@field InitSegementInfo:fun()
+---@field CalculateLinearFunction:fun()
+---@field CheckPointLocationList ULuaArrayHelper
+---@field BinaryEquation ULuaArrayHelper
+---@field SegmentLength ULuaArrayHelper
+---@field JumpAnimationTimeMap ULuaArrayHelper
+---@field JumpAnimationTimeIncreasingMap ULuaArrayHelper

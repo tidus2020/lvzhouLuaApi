@@ -1,0 +1,5 @@
+---@class FCompressedTrack
+---@field ByteStream ULuaArrayHelper
+---@field Times ULuaArrayHelper
+---@field Mins float
+---@field Ranges float

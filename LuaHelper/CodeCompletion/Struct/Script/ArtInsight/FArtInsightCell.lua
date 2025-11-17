@@ -1,0 +1,7 @@
+---@class FArtInsightCell
+---@field TestPoints ULuaArrayHelper
+---@field CellBox FBox
+---@field ZoneIndex int32
+---@field CellIndexX int32
+---@field CellIndexY int32
+---@field CachedColor FLinearColor

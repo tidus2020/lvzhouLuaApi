@@ -1,0 +1,4 @@
+---@class FNotifyBindFailedAICStat
+---@field AIType uint8
+---@field FailedReason uint8
+---@field FailedAmount int32

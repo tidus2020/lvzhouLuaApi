@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponChangeStateCommon
+---@field Add:fun(Callback:fun(LastState:EFreshWeaponStateType,NewState:EFreshWeaponStateType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LastState:EFreshWeaponStateType,NewState:EFreshWeaponStateType),DelegateWrapper:UObject)

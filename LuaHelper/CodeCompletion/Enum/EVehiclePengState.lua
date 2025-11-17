@@ -1,0 +1,6 @@
+---@class EVehiclePengState
+---@field NoPeng int32
+---@field Opened int32
+---@field Closed int32
+---@field Opening int32
+---@field Closing int32

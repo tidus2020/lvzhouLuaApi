@@ -1,0 +1,2 @@
+---@class FTypeface
+---@field Fonts ULuaArrayHelper

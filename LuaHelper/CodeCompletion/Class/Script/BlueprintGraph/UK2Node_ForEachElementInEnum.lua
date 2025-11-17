@@ -1,0 +1,2 @@
+---@class UK2Node_ForEachElementInEnum:UK2Node
+---@field Enum UEnum

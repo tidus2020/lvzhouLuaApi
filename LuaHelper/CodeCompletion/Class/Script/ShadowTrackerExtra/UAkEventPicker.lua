@@ -1,0 +1,4 @@
+---@class UAkEventPicker:UObject
+---@field GetOwningBuffAction:fun():USTExtraBuffAction
+---@field GetOwningPawn:fun():APawn
+---@field K2_GetAkEvent:fun():UAkAudioEvent

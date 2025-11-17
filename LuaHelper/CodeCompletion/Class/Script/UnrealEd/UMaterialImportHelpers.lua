@@ -1,0 +1,3 @@
+---@class UMaterialImportHelpers:UObject
+---@field FindExistingMaterial fun(BasePath:FString,MaterialFullName:FString,OutError:FText):UMaterialInterface,FText
+---@field FindExistingMaterialFromSearchLocation fun(MaterialFullName:FString,BasePackagePath:FString,SearchLocation:EMaterialSearchLocation,OutError:FText):UMaterialInterface,FText

@@ -1,0 +1,4 @@
+---@class FGalleryInstanceInfo
+---@field InstanceID uint64
+---@field InstanceActor AGalleryInstanceActor
+---@field Status FName

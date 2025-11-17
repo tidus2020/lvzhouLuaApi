@@ -1,0 +1,3 @@
+---@class UParticleModuleVectorFieldScale:UParticleModuleVectorFieldBase
+---@field VectorFieldScale_DEPRECATED UDistributionFloat
+---@field VectorFieldScaleRaw FRawDistributionFloat

@@ -1,0 +1,5 @@
+---@class UUGCMMapSerializerV1:UObject
+---@field UUIDToActorMap ULuaMapHelper
+---@field ActorArchetypeMap ULuaMapHelper
+---@field ItemArchetypeManager FUGCMItemArchetypeManager
+---@field SpawnActorPerFrame int32

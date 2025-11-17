@@ -1,0 +1,4 @@
+---@class ERebuildMapFlags
+---@field None int32
+---@field MapNative int32
+---@field PureClient int32

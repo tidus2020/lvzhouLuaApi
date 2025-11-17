@@ -1,0 +1,2 @@
+---@class UBTTask_MobCMD_CastSkill:UBTTaskNode
+---@field SkillIndexBlackBoardKey FBlackboardKeySelector

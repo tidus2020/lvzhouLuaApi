@@ -1,0 +1,4 @@
+---@class FObjectProperties
+---@field NewObject UObject
+---@field WallOffset float
+---@field ObjectChangeVector FVector

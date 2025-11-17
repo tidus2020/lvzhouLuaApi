@@ -1,0 +1,9 @@
+---@class UCurvedStairBuilder:UEditorBrushBuilder
+---@field InnerRadius int32
+---@field StepHeight int32
+---@field StepWidth int32
+---@field AngleOfCurve int32
+---@field NumSteps int32
+---@field AddToFirstStep int32
+---@field GroupName FName
+---@field CounterClockwise uint8

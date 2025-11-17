@@ -1,0 +1,3 @@
+---@class FMovieSceneSequenceHierarchy
+---@field SubSequences ULuaMapHelper
+---@field Hierarchy ULuaMapHelper

@@ -1,0 +1,12 @@
+---@class UUAESkillAction_TurnToActor:UUAESkillAction
+---@field offset FVector
+---@field rad float
+---@field bFacingTargetAxis bool
+---@field TargetAxis ETurnToAxis
+---@field UseRotation bool
+---@field TurnToRotation FRotator
+---@field UseEaseFunction bool
+---@field Tolerance float
+---@field OnFinishEvent FString
+---@field UseCtrlRotation bool
+---@field Speed float

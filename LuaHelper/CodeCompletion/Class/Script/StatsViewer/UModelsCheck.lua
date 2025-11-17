@@ -1,0 +1,24 @@
+---@class UModelsCheck:UObject
+---@field Object UObject
+---@field Actors ULuaArrayHelper
+---@field Count int32
+---@field SubLevelBelongTo FString
+---@field Type FString
+---@field ExistenceTime FString
+---@field ModelType FString
+---@field MobilityStr FCheckProblemString
+---@field CollisionTraceFlagStr FCheckProblemString
+---@field MeshStreaming FCheckProblemBool
+---@field NumTriangles FCheckProblemInt
+---@field InstTriangles int32
+---@field MaxTrianglesDensityWhenCulling FCheckProblemFloat
+---@field LODs FCheckProblemInt
+---@field UVChannelCount FCheckProblemString
+---@field MeshMemMB float
+---@field HasUsedVertexColor FCheckProblemBool
+---@field CullingScreenSize FCheckProblemFloat
+---@field ScreenSizeCullingRoughDistance FCheckProblemFloat
+---@field UsedMaterials FCheckProblemInt
+---@field ErrorMaterials ULuaArrayHelper
+---@field UsedTextures int32
+---@field ErrorTextures ULuaArrayHelper

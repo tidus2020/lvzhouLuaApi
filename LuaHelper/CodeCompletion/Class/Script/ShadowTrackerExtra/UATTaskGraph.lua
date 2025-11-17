@@ -1,0 +1,13 @@
+---@class UATTaskGraph:UObject
+---@field ChangeState:fun(NewState:EATTaskGraphState)
+---@field RemoveTaskNode:fun(Node:UATTaskNodeBase)
+---@field AddTaskNode:fun(Node:UATTaskNodeBase)
+---@field ProcessTask:fun(Task:UATTaskNodeBase)
+---@field EndGraph:fun()
+---@field Tick:fun(DeltaTime:float)
+---@field BeginGraph:fun()
+---@field DrawHudOffsetScale FVector2D
+---@field LineOffsetY float
+---@field GraphsState EATTaskGraphState
+---@field OwnerComp UAutoTestSystemComponent
+---@field TaskNodeList ULuaArrayHelper

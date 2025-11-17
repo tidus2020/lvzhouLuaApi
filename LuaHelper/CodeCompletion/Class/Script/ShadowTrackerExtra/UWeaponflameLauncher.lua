@@ -1,0 +1,24 @@
+---@class UWeaponflameLauncher:UActorComponent
+---@field UpdateWeaponMesh:fun()
+---@field UpdateSocket:fun()
+---@field LaunchTailflame:fun(ShootWeapon:ASTExtraShootWeapon,shootPos:FTransform,AssBullet:AActor)
+---@field CachedSocket FTransform
+---@field OnTailEmission ULuaMulticastDelegateOnTailEmission
+---@field eEmitterType EmitterType
+---@field tailSocketDeltaLength float
+---@field ObjectTypesCanBeDamaged ULuaArrayHelper
+---@field tailflameLength float
+---@field tailflameRadius float
+---@field DamageFalloffInnerDistance float
+---@field DamageFalloffOuterDistance float
+---@field DamageFalloff float
+---@field BaseDamage float
+---@field MinDamage float
+---@field DispersionChannel ECollisionChannel
+---@field DamageTypeClass UClass
+---@field EnableDispersion bool
+---@field RadialDamageParams FApplyRadialDamageParams
+---@field ObjectTypesCanBlockDamage ULuaArrayHelper
+---@field OwnerActor AActor
+---@field Victims ULuaArrayHelper
+---@field WeaponMesh UMeshComponent

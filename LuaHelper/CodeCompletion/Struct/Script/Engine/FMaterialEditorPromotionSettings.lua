@@ -1,0 +1,4 @@
+---@class FMaterialEditorPromotionSettings
+---@field DefaultMaterialAsset FFilePath
+---@field DefaultDiffuseTexture FFilePath
+---@field DefaultNormalTexture FFilePath

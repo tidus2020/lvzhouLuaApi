@@ -1,0 +1,3 @@
+---@class FScreenAppearancePending
+---@field A UScreenAppearanceProvider
+---@field B UScreenAppearanceProvider

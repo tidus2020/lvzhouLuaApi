@@ -1,0 +1,3 @@
+---@class FTotalClientWeaponShootReport
+---@field GameNumber FString
+---@field TotalClientWeaponShootReport ULuaArrayHelper

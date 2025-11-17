@@ -1,0 +1,41 @@
+---@class ASTExtraKite:ASTExtraAircraftVehicleBase
+---@field UploadUseKiteCountTLog:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field HandleServerExitVehicle:fun(InCharacter:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnRep_bLosePower:fun()
+---@field OnRep_bKiteConnectToVehicle:fun()
+---@field OnRep_bKiteConnectedToPivot:fun()
+---@field CheckCanReturnToVehicle:fun():bool
+---@field ReqBackToConnectedVehicle:fun()
+---@field ReqDisconnectToPivot:fun()
+---@field GetKiteState:fun():EKiteState
+---@field GetConnectedVehicle:fun():ASTExtraVehicleBase
+---@field GetIsBackToConnectedVehicle:fun():bool
+---@field GetKiteLosePower:fun():bool
+---@field GetKiteConnectToVehicle:fun():bool
+---@field GetKiteConnectedToPivot:fun():bool
+---@field SetKiteLosePower:fun()
+---@field SetIsBackToConnectedVehicle:fun(InFlag:bool)
+---@field SetKiteConnectToVehicle:fun(InFlag:bool)
+---@field SetKiteConnectedToPivot:fun(InFlag:bool)
+---@field SetConnectedVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field SetKiteState:fun(InKiteState:EKiteState)
+---@field GetKiteWingMovement:fun():USTExtraKiteMovementComponent
+---@field KiteMovementComponent USTExtraKiteMovementComponent
+---@field PowerFireSfxLoop FSTExtraVehicleSfxLoop
+---@field Sfx_UpKite UAkAudioEvent
+---@field Sfx_DownKite UAkAudioEvent
+---@field bDisableWireOnLand bool
+---@field TimeToFlyAfterDisconnectedToPivot float
+---@field DisuseKiteHeight float
+---@field KiteStringEffectName FName
+---@field KiteAttachedVehicleSocket FName
+---@field DisBackToConnectedVehicle float
+---@field ConnectedDecorateVehicle ADecorateKite
+---@field TLogAccumulateMoveDisSingle float
+---@field TLogAccumulateMoveDisOnVehicle float
+---@field KiteState EKiteState
+---@field ConnectedVehicle ASTExtraVehicleBase
+---@field bIsBackToConnectedVehicle bool
+---@field bLosePower bool
+---@field bKiteConnectedToPivot bool
+---@field bKiteConnectToVehicle bool

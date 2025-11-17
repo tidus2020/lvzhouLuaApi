@@ -1,0 +1,4 @@
+---@class EFilterEditorType
+---@field None int32
+---@field SkillEditor int32
+---@field PassiveSkillEditor int32

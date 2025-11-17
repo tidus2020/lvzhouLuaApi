@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateApplicationRegisteredForRemoteNotificationsDelegate
+---@field Add:fun(Callback:fun(inArray:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(inArray:ULuaArrayHelper),DelegateWrapper:UObject)

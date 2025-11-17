@@ -1,0 +1,7 @@
+---@class ECommonTlogValue
+---@field None int32
+---@field EventCount int32
+---@field EventTime int32
+---@field EventTargetUID int32
+---@field EventPlayerUID int32
+---@field Max int32

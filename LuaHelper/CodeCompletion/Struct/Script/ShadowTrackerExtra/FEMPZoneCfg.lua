@@ -1,0 +1,8 @@
+---@class FEMPZoneCfg
+---@field BeginTime float
+---@field ZoneIntervalTime float
+---@field WarningDelayTime float
+---@field ZoneTime float
+---@field BisUseNewOverlapConfig bool
+---@field OuterRadius float
+---@field OuterHalfHigh float

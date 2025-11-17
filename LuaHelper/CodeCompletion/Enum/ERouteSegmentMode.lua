@@ -1,0 +1,4 @@
+---@class ERouteSegmentMode
+---@field NotCompetitionMode int32
+---@field CompetitionMode int32
+---@field CompetitionOptionalMode int32

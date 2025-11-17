@@ -1,0 +1,22 @@
+---@class UWeaponsCompanionGameModeComponent:UGameModeBaseComponent
+---@field IsInDestinyCircleList:fun(playerKey:int64):bool
+---@field GetFirstKiller_Static fun(gameMode:AActor):int64
+---@field GetFirstKiller:fun():int64
+---@field GetLastKiller_Static fun(gameMode:AActor):int64
+---@field GetLastKiller:fun():int64
+---@field GetWeaponsCompanionVoicePackTable:fun():UUAEDataTable
+---@field GetWeaponsCompanionRulesTable:fun():UUAEDataTable
+---@field GetWeaponsCompanionSkinTable:fun():UUAEDataTable
+---@field ReportErrorMessage fun(reportMessage:FString)
+---@field GetEnableSilenceTest fun():bool
+---@field GetEnableErrorReport fun():bool
+---@field WeaponsCompanionEnable bool
+---@field FirstKiller int64
+---@field LastKiller int64
+---@field OnRescueDelegate ULuaMulticastDelegateOnRescueDelegate
+---@field PlayerComponentList ULuaArrayHelper
+---@field WeaponsCompanionSkinTable UUAEDataTable
+---@field WeaponsCompanionRulesTable UUAEDataTable
+---@field WeaponsCompanionVoicePackTable UUAEDataTable
+---@field DestinyCircleList ULuaArrayHelper
+---@field OnDestinyCircleOver ULuaMulticastDelegateOnDestinyCircleOver

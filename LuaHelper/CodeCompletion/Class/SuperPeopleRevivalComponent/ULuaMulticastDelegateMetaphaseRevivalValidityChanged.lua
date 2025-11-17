@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMetaphaseRevivalValidityChanged
+---@field Add:fun(Callback:fun(bValid:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bValid:bool),DelegateWrapper:UObject)

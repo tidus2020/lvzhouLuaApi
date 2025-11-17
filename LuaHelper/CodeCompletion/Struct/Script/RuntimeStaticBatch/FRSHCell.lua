@@ -1,0 +1,3 @@
+---@class FRSHCell
+---@field Actors ULuaSetHelper
+---@field Components ULuaSetHelper

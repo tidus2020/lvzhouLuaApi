@@ -1,0 +1,13 @@
+---@class UGMDataSource_AirDrop:UGMDataSource
+---@field AirdropId int32
+---@field AirDropPlaneParams FAirDropPlaneParams
+---@field SuperAirDropPlaneParams FAirDropPlaneParams
+---@field VehicleAirDropPlaneParams FAirDropPlaneParams
+---@field ZombieAirDropPlaneParams FAirDropPlaneParams
+---@field ZombieAirDropTargetSourceID int32
+---@field AirDropConfigs ULuaArrayHelper
+---@field bCanUseDelayDrop bool
+---@field SuperAirDropRandomParams FFlareGunAirDropRandomParams
+---@field VehicleAirDropRandomParams FFlareGunAirDropRandomParams
+---@field SpotType ULuaArrayHelper
+---@field StuffBoxToWorldBoundaryMinDis float

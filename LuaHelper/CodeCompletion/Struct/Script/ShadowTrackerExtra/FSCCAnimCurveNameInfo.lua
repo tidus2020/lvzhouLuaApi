@@ -1,0 +1,6 @@
+---@class FSCCAnimCurveNameInfo
+---@field CurveValue float
+---@field AnimName FName
+---@field NodeResult EConditionNodeResult
+---@field EnterNodeResult EConditionNodeResult
+---@field FirstEnterNodeResult EConditionNodeResult

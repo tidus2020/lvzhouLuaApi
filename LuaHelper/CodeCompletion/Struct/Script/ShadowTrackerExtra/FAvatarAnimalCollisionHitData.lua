@@ -1,0 +1,4 @@
+---@class FAvatarAnimalCollisionHitData
+---@field HitBoneIndex int32
+---@field HitBoneName FName
+---@field CollisionTestData FAvatarAnimalCollisionTestData

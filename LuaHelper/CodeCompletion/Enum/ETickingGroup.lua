@@ -1,0 +1,10 @@
+---@class ETickingGroup
+---@field TG_PrePhysics int32
+---@field TG_StartPhysics int32
+---@field TG_DuringPhysics int32
+---@field TG_EndPhysics int32
+---@field TG_PostPhysics int32
+---@field TG_PostUpdateWork int32
+---@field TG_LastDemotable int32
+---@field TG_NewlySpawned int32
+---@field TG_MAX int32

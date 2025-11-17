@@ -1,0 +1,2 @@
+---@class FFollowCandidateSortData
+---@field owner ASTExtraBaseCharacter

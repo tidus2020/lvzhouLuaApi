@@ -1,0 +1,2 @@
+---@class UGSListener_ShakeCamera:USTNewbieGuideSuccessListenerBase
+---@field ReceiveCameraShake:fun()

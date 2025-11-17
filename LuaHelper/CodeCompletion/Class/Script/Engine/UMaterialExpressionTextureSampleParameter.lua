@@ -1,0 +1,5 @@
+---@class UMaterialExpressionTextureSampleParameter:UMaterialExpressionTextureSample
+---@field ParameterName FName
+---@field ExpressionGUID FGuid
+---@field Group FName
+---@field SortPriority int32

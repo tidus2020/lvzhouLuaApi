@@ -1,0 +1,5 @@
+---@class FUIOperationType
+---@field OP_Create int32
+---@field OP_Destroy int32
+---@field OP_Show int32
+---@field OP_Hide int32

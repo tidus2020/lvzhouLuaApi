@@ -1,0 +1,3 @@
+---@class FTeamPoint
+---@field TeamID int32
+---@field TeamScore int32

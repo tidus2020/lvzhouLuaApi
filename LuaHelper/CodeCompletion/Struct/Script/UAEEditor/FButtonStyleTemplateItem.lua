@@ -1,0 +1,8 @@
+---@class FButtonStyleTemplateItem
+---@field Name FString
+---@field Box bool
+---@field BoxMargin FMargin
+---@field PathNormal FString
+---@field PathHovered FString
+---@field PathPressed FString
+---@field PathDisabled FString

@@ -1,0 +1,12 @@
+---@class FTouchInputControl
+---@field Image1 UTexture2D
+---@field Image2 UTexture2D
+---@field Brush1 FSlateBrush
+---@field Brush2 FSlateBrush
+---@field Center FVector2D
+---@field VisualSize FVector2D
+---@field ThumbSize FVector2D
+---@field InteractionSize FVector2D
+---@field InputScale FVector2D
+---@field MainInputKey FKey
+---@field AltInputKey FKey

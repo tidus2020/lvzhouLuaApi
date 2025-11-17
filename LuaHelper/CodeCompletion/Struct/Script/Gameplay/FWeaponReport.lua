@@ -1,0 +1,9 @@
+---@class FWeaponReport
+---@field WeaponId int32
+---@field FireCount int32
+---@field HitCount int32
+---@field KillCount int32
+---@field TotalDamage float
+---@field TotalOwnTime int32
+---@field TotalUseTime int32
+---@field HitFlow ULuaArrayHelper

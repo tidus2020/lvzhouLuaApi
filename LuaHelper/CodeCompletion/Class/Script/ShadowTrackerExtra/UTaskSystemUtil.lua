@@ -1,0 +1,12 @@
+---@class UTaskSystemUtil:UBlueprintFunctionLibrary
+---@field GetTaskManagerByClass fun(WorldContextObject:UObject,TargetClass:UClass):AUniversalTaskMgr
+---@field QuickFireTaskUpdateEvent fun(TaskID:int32,ProgressIns:int32,OwnerController:ASTExtraPlayerController,SenderID:int32)
+---@field GetUIntStrFromBlackboard fun(OwnerTask:UUniversalTask,KeySelector:FTaskBlackboardKeySelector):FString
+---@field GetUIntStrFromEvent fun(OwnerTask:UUniversalTask,KeySelector:FTriggerEventParamKeySelector):FString
+---@field GetPlayerStateByBBKey fun(OwnerTask:UUniversalTask,PlayerKeySelector:FTaskBlackboardKeySelector):ASTExtraPlayerState
+---@field GetControllerFromBBKey fun(OwnerTask:UUniversalTask,PlayerKeySelector:FTaskBlackboardKeySelector):ASTExtraPlayerController
+---@field GetPlayerStateByEventKey fun(OwnerTask:UUniversalTask,PlayerKeySelector:FTriggerEventParamKeySelector):ASTExtraPlayerState
+---@field GetControllerFromEventKey fun(OwnerTask:UUniversalTask,PlayerKeySelector:FTriggerEventParamKeySelector):ASTExtraPlayerController
+---@field SortHuntPickerList fun(ItemList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetAllPlayerState fun(WorldContextObject:UObject,AllPlayerStates:ULuaArrayHelper,bExcluedAI:bool):ULuaArrayHelper
+---@field GetAllPlayerController fun(WorldContextObject:UObject,AllController:ULuaArrayHelper):ULuaArrayHelper

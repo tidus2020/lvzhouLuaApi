@@ -1,0 +1,3 @@
+---@class FAnimSlotInfo
+---@field SlotName FName
+---@field ChannelWeights ULuaArrayHelper

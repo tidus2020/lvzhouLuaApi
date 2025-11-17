@@ -1,0 +1,9 @@
+---@class FBTTask_Generic_SkillGroupData
+---@field SlotGameplayTag FGameplayTag
+---@field SkillTarget FBlackboardKeySelector
+---@field Weight FCustomBlackboardProperty_Int
+---@field CDMin FCustomBlackboardProperty_Float
+---@field CDMax FCustomBlackboardProperty_Float
+---@field bCanCastWithoutTarget bool
+---@field DistanceMin FCustomBlackboardProperty_Float
+---@field DistanceMax FCustomBlackboardProperty_Float

@@ -1,0 +1,2 @@
+---@class UAkAuxBus:UObject
+---@field RequiredBank UAkAudioBank

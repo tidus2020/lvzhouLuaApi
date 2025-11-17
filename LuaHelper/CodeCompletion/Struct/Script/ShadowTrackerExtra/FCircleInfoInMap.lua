@@ -1,0 +1,5 @@
+---@class FCircleInfoInMap
+---@field WhiteCircleCenter FVector2D
+---@field BlueCircleCenter FVector2D
+---@field WhiteCircleRadius float
+---@field BlueCircleRadius float

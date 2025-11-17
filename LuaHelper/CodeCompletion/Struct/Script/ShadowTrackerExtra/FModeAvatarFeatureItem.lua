@@ -1,0 +1,3 @@
+---@class FModeAvatarFeatureItem
+---@field FeatureType EModeAvatarFeatureType
+---@field FeatureClass UClass

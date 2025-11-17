@@ -1,0 +1,3 @@
+---@class UBTTaskNode_EquipOrUnWeapon:UBTTaskNode
+---@field Equip bool
+---@field FailedWhenEquipSuccess bool

@@ -1,0 +1,5 @@
+---@class UGameplayTask_LaunchMove:UUAEGameplayTask
+---@field GameplayTask_LaunchMove fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,LaunchMoveData:FGameplayTask_LaunchMove_Data,StringEvent:ULuaDelegateStringEvent):UGameplayTask_LaunchMove
+---@field LaunchMove_Data FGameplayTask_LaunchMove_Data
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field SpeedCurve UCurveFloat

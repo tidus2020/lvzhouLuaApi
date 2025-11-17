@@ -1,0 +1,5 @@
+---@class ASpotLight:ALight
+---@field SetOuterConeAngle:fun(NewOuterConeAngle:float)
+---@field SetInnerConeAngle:fun(NewInnerConeAngle:float)
+---@field SpotLightComponent USpotLightComponent
+---@field ArrowComponent UArrowComponent

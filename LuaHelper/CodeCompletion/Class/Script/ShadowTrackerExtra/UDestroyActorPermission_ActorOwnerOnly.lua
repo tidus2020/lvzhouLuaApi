@@ -1,0 +1,1 @@
+---@class UDestroyActorPermission_ActorOwnerOnly:UDestroyActorPermission

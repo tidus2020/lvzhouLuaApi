@@ -1,0 +1,3 @@
+---@class UMovieSceneSubtitleWidget:UUAEUserWidget
+---@field OnEnd:fun()
+---@field OnBegin:fun(Text:FText,Tags:ULuaArrayHelper)

@@ -1,0 +1,8 @@
+---@class UConditionEffect_CheckShootInterval:UConditionEffect
+---@field bCheckCD bool
+---@field bOnlyLocalPlayerCheckCD bool
+---@field bOnlyLocalPlayerCheckShootinterval bool
+---@field Key_LastFireLevelTime FUAEBlackboardKeySelector
+---@field Key_StartFiringLevelTime FUAEBlackboardKeySelector
+---@field Key_LastBurstFireLevelTime FUAEBlackboardKeySelector
+---@field Key_ShootLockIndex FUAEBlackboardKeySelector

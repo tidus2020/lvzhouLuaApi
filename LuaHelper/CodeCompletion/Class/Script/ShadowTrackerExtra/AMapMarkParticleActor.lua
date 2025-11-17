@@ -1,0 +1,9 @@
+---@class AMapMarkParticleActor:AActor
+---@field DestroyMarkActor:fun()
+---@field CalcuteParticleSize:fun():float
+---@field ModifyParticleSize:fun()
+---@field Initialize:fun(bShow:bool,MapMarkIndex:int32,MapMarkWorldLocation:FVector4)
+---@field MaxDistance float
+---@field MinDistance float
+---@field MaxSize float
+---@field MinSize float

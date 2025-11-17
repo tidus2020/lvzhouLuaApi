@@ -1,0 +1,9 @@
+---@class UGameplayTask_AttachToCompAndAdjustSocket:UUAEGameplayTask
+---@field AttachToCompAndAdjustSocket fun(TaskOwner:UObject,Target:USceneComponent,Parent:USceneComponent,AdjustSocketName:FName,CustomParamMatchName:FName,LocationRule:EAttachmentRule,RotationRule:EAttachmentRule,ScaleRule:EAttachmentRule,bWeldSimulatedBodies:bool,bUseParamIfNotConfig:bool):UGameplayTask_AttachToCompAndAdjustSocket
+---@field Target USceneComponent
+---@field Parent USceneComponent
+---@field OldParent USceneComponent
+---@field OldSocket FName
+---@field OldTransform FTransform
+---@field AttachedCompInfo FAdjustSocketAttachedCompInfo
+---@field TagName FName

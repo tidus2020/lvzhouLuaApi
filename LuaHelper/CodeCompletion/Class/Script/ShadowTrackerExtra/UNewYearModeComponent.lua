@@ -1,0 +1,7 @@
+---@class UNewYearModeComponent:UGameModeBaseComponent
+---@field AddBeKilledEquipmentBeastNum:fun(AddedNum:int32)
+---@field AddBeKilledWeaponBeastNum:fun(AddedNum:int32)
+---@field AddBeKilledConsumablesBeastNum:fun(AddedNum:int32)
+---@field AddBeKilledNormalBeastNum:fun(AddedNum:int32)
+---@field AddSpawnedBeastNum:fun(AddedNum:int32)
+---@field OnGameEnterFinish:fun()

@@ -1,0 +1,18 @@
+---@class UUAESkillAction_LaunchLaser:UUAESkillActionBP
+---@field ChangeLaserParticleStateByTime:fun(LaserLineParticle:UParticleSystemComponent,CurrentDamageIndex:int32)
+---@field GetCurrentDamageIndex:fun(InUTSkillManagerComponent:UUTSkillManagerComponent):int32
+---@field GetLaserLineParticle:fun(InUTSkillManagerComponent:UUTSkillManagerComponent):UParticleSystemComponent
+---@field DamagePicker UUAESkillPicker
+---@field LaserLineParticle UParticleSystem
+---@field LaserShootMuzzleParticle UParticleSystem
+---@field HitPointInfoKey FUAEBlackboardKeySelector
+---@field LaserStartPointInfoKey FUAEBlackboardKeySelector
+---@field HitActorInfoKey FUAEBlackboardKeySelector
+---@field HitBodyPart FUAEBlackboardKeySelector
+---@field HitActionFunctionName FName
+---@field DamageUpdateTickDelta float
+---@field ClientUploadHitInfoDelta float
+---@field AttachSocketName FName
+---@field ParticleAttachSocketName FName
+---@field SourceOffset FVector
+---@field TickDurationTimeArray ULuaArrayHelper

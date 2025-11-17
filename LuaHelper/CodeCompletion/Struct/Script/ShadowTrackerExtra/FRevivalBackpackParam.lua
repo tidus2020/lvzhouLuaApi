@@ -1,0 +1,3 @@
+---@class FRevivalBackpackParam
+---@field ItemCfg FRevivalWithAllItemData
+---@field Weight int32

@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_UnderEnermyAttack_Result2:UEventDataCollectionValues_UnderEnermyAttack_Result
+---@field GetWeedingOut2 fun(ReturnValue:FString)
+---@field FromPawnStates2 fun(OldPawnStates:int64,CurrentPawnStates:int64,ReturnValue:FString)

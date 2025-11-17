@@ -1,0 +1,2 @@
+---@class FImportMeshLodSectionsData
+---@field SectionOriginalMaterialName ULuaArrayHelper

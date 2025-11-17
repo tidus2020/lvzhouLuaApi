@@ -1,0 +1,4 @@
+---@class UGISCondition_HasPlayerState:UGISObjectCondition
+---@field States ULuaArrayHelper
+---@field CheckMode ECHPTMode
+---@field IsNot bool

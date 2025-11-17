@@ -1,0 +1,2 @@
+---@class FUGCMobSpawnParam
+---@field CampID int32

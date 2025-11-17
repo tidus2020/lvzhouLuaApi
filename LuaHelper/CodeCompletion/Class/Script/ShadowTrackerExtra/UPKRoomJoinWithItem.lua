@@ -1,0 +1,3 @@
+---@class UPKRoomJoinWithItem:UPKRoomJoinCondition
+---@field ItemIDs ULuaArrayHelper
+---@field bAll bool

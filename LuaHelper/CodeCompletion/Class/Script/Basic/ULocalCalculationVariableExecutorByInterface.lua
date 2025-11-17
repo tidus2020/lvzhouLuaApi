@@ -1,0 +1,2 @@
+---@class ULocalCalculationVariableExecutorByInterface:ULocalCalculationVariableExecutor
+---@field BoundObj UObject

@@ -1,0 +1,9 @@
+---@class EMaterialVectorCoordTransformSource
+---@field TRANSFORMSOURCE_Tangent int32
+---@field TRANSFORMSOURCE_Local int32
+---@field TRANSFORMSOURCE_World int32
+---@field TRANSFORMSOURCE_View int32
+---@field TRANSFORMSOURCE_Camera int32
+---@field TRANSFORMSOURCE_ParticleWorld int32
+---@field TRANSFORMSOURCE_Instance int32
+---@field TRANSFORMSOURCE_MAX int32

@@ -1,0 +1,5 @@
+---@class ABP_VH_AmphibiousTank_Turret_C:UVehWeaponAnimInstanceBase
+---@field BlueprintUpdateAnimation:fun(DeltaTimeX:float)
+---@field BlueprintBeginPlay:fun()
+---@field OwnerWeapon BF_AmphibiousTankRPG_C
+---@field FinalCameraRot FRotator

@@ -1,0 +1,3 @@
+---@class UCheatCommand_SetInvincible:UCheatCommand
+---@field UnPackCommandParams fun(InCommandInfo:FCheatCommandInfo):bool
+---@field PackCommandParams fun(InCommandInfo:FCheatCommandInfo,InIsInvincible:int32):FCheatCommandInfo

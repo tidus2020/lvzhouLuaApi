@@ -1,0 +1,3 @@
+---@class USTStrategyTiming:USTStrategyBase
+---@field TimeIsRipe:fun()
+---@field OnSpawnTimingUp ULuaMulticastDelegateOnSpawnTimingUp

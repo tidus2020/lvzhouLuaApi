@@ -1,0 +1,23 @@
+---@class AAsianGameEasyBaseTarget:AActivityBaseActor
+---@field GetTargetBelongTeamNum:fun():int32
+---@field GetTargetGrade:fun(TeamID:int32,HitComp:UPrimitiveComponent):int32
+---@field PostInstigatorPlayerStateArrayToGameMode:fun()
+---@field ResetInstigatorPlayerStateArray:fun()
+---@field AddToInstigatorPlayerStateArray:fun(PC:AController)
+---@field BP_CurHealthDOREPONCE:fun(_curHealth:float)
+---@field BP_BisAliveDOREPONCE:fun(_bisAlive:bool)
+---@field BP_ClientHealthZeroEffect:fun(Color:EAsianGamesTeamColor)
+---@field ClientHealthZeroEffect:fun(Color:EAsianGamesTeamColor)
+---@field JudgeTakeDamage_2:fun(Controller:AController):bool
+---@field S2C_RPC_HealthZeroEffect:fun(Color:EAsianGamesTeamColor)
+---@field OnRep_BisAlive:fun()
+---@field OnRep_CurHealth:fun()
+---@field AsianTargetHealthDelegate__DelegateSignature:fun(Target:AAsianGameEasyBaseTarget)
+---@field MaxHealth float
+---@field CurHealth float
+---@field BisAlive bool
+---@field BisUseForceNetUpdate bool
+---@field TargetTypeID int32
+---@field MatchStageID int32
+---@field InstigatorPlayerStateArray ULuaArrayHelper
+---@field AsianTargetHealthDelegate ULuaMulticastDelegateAsianTargetHealthDelegate

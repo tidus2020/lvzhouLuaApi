@@ -1,0 +1,127 @@
+---@class UTrackerSightWidget:UUAEUserWidget
+---@field UpdateUIVisibleInBolt:fun()
+---@field SetTargetCharacter:fun(InTarget:ASTExtraCharacter)
+---@field UpdateUIAnchorSize:fun()
+---@field UpdateAngleSight:fun(InForceUpdate:bool)
+---@field UpdateUIWidgetPos:fun()
+---@field OnAngleSightChange:fun()
+---@field OnPeekPicthValueChange:fun()
+---@field OnUpdateLockTargetDistance:fun(InDistance:int32)
+---@field GetDirectInfo:fun(Dir:FVector2D,OutDirLen:float,OutDirAngle:float):float:float
+---@field HandleLockSightDataChange:fun()
+---@field ReplaySetState:fun(InServerState:int32,InServerCharacter:ASTExtraCharacter)
+---@field SetWidgetComponentBlendMode:fun(InWidgetBlendMode:EWidgetBlendMode)
+---@field ViewSpaceToProjection:fun(InViewSpace:FVector,OutComSpacePoint:FVector):bool,FVector
+---@field CalculateUISpacePoint:fun(InCameraPoint:FVector,InDestinPoint:FVector,OutComSpacePoint:FVector,OutDiatanceToCamera:float,NeedOutDiatance:bool):bool,FVector,float
+---@field CalculateComponentSpacePointPlane:fun(InCameraPoint:FVector,InHitPoint:FVector,InDestinPoint:FVector,OutComSpacePoint:FVector,OutLinearRatio:float):bool,FVector,float
+---@field CalculateComponentSpacePoint:fun(InIsViewSpace:bool,InCameraPoint:FVector,InHitPoint:FVector,InDestinPoint:FVector,OutComSpacePoint:FVector,OutLinearRatio:float):bool,FVector,float
+---@field OnUpdatePreviewPoint:fun(WidgetSpaceH:float,WidgetSpaceW:float,PreWidgetSpacePointStart:FVector,PreWidgetSpacePointEnd:FVector)
+---@field OnUpdateBulletDropPoint:fun(PreWidgetSpacePoint:FVector)
+---@field OnCheckBoneInRange:fun(PreWidgetSpacePoint:FVector):bool
+---@field CheckRange:fun(InNeedCheckRange:bool,InForceCheckOcclusion:bool):bool
+---@field OnUpdateLockRange:fun(InRadius:float)
+---@field UpdateLockRange:fun()
+---@field CheckBaseCharacterAlive:fun():bool
+---@field LineTraceActor:fun(OutHitResult:FHitResult,InStart:FVector,InEnd:FVector):bool,FHitResult
+---@field GetHitTarget:fun():ASTExtraCharacter
+---@field UpdatePreviewPoint:fun()
+---@field UpdateBulletDropPoint:fun()
+---@field UpdateLockState:fun(InLockState:ELockTargetState,InDeltaTime:float)
+---@field UpdateShootInfo:fun()
+---@field LeaveLockState:fun(InLockState:ELockTargetState):bool
+---@field EnterLockState:fun(InLockState:ELockTargetState):bool
+---@field ChangeLockState:fun(InLockState:ELockTargetState):bool
+---@field NativeHUDTickEvent:fun(InDeltaTime:float)
+---@field HandleWeaponHitTarget:fun(InHitActor:AActor,ImpactPosDistanceToWeapon:float,Player:APawn)
+---@field HandleWeaponScopeOut:fun()
+---@field HandleWeaponScopeIn:fun()
+---@field HandlePlayerScopeOut:fun(bIsBegin:bool)
+---@field HandlePlayerScopeIn:fun(bIsBegin:bool)
+---@field BP_UpdateOnwerPlayer:fun()
+---@field BP_UnInitCustomWidget:fun()
+---@field BP_InitCustomWidget:fun()
+---@field UpdateOnwerPlayer:fun()
+---@field HandleWeaponGetOwner:fun(OwnerActor:AActor)
+---@field UnInitCustomWidget:fun()
+---@field InitCustomWidget:fun(OwnerActor:AActor,InWidgetComponent:UWidgetComponent)
+---@field OwnerWeapon ASTExtraShootWeapon
+---@field OwnerPlayer ASTExtraPlayerCharacter
+---@field WidgetComponent UWidgetComponent
+---@field TargetCharacter ASTExtraCharacter
+---@field TargetPlayerKey uint32
+---@field BulletDropPointWidget UWidget
+---@field PreviewPointWidget UWidget
+---@field RangeWidget UWidget
+---@field TargetLockRangeWidget UWidget
+---@field LockTargetState ELockTargetState
+---@field BoltActionCurveName FName
+---@field ScopePanelSocket FName
+---@field UISideAnchorName FName
+---@field UseMeshBoundTagName FName
+---@field SecondCapsuleTagName FName
+---@field bOpenBulletDropPoint bool
+---@field bOpenLockRange bool
+---@field bForceUpdateUISize bool
+---@field bDropPointUseTargetPosIfLock bool
+---@field bRayTestIgnoreTeammate bool
+---@field bRayTestIgnoreVehicle bool
+---@field TriggerEventHitTargetTime float
+---@field TriggerEventPreLockTime float
+---@field TriggerEventCurrentTime float
+---@field FixedEyeLen float
+---@field FixedEyeLenOffset float
+---@field bTraceActorIgnoreBox bool
+---@field bHandleWeaponScopeUseWeapon bool
+---@field bUIHiddenInBolt bool
+---@field bRayTestUseChannel bool
+---@field bRayTestUseChannelUseWeapon bool
+---@field RayTestChannel ECollisionChannel
+---@field RayObjectTypes ULuaArrayHelper
+---@field RayTraceDistance float
+---@field PlayerMiniDistance float
+---@field RectSizeRatioRange FVector2D
+---@field RectRoomRatioRange FVector2D
+---@field ScpoeZoomAlphaRange FVector2D
+---@field ScpoeZoomRange FVector2D
+---@field AutoScpoeZoomRange bool
+---@field LockRadiusRange FVector2D
+---@field LockRadius float
+---@field ScpoeZoom float
+---@field CurLerpAlpha float
+---@field CurRectRoomRatio float
+---@field TestBoneList ULuaArrayHelper
+---@field OcclusionTraceInterval float
+---@field OcclusionTraceLast float
+---@field TraceHitResult bool
+---@field bIsScreenSpaceUI bool
+---@field DestinHitPoint FVector
+---@field TraceHitPoint FVector
+---@field TraceStartPoint FVector
+---@field TraceEndPoint FVector
+---@field CameraLocation FVector
+---@field CameraTransform FTransform
+---@field ShootQuat FQuat
+---@field ShootDir FVector
+---@field ScopeCameraPanelTransform FTransform
+---@field ScopeRelativeTrans FTransform
+---@field UIPanelRelativeTrans FTransform
+---@field WidgetRelativeOffset FVector
+---@field FPPScale float
+---@field bIsUpdateShootInfo bool
+---@field bIsReplayGameInstance bool
+---@field LastLockTargetMetre int32
+---@field CurLockTargetDistance float
+---@field CurPeekPicthValue float
+---@field LastIsOutRange bool
+---@field IsAngleSight bool
+---@field ResetUIAnchorSize bool
+---@field UIAnchorSize float
+---@field LastFOV float
+---@field LockAkEvent UAkAudioEvent
+---@field TrackerSightShapeConsiderTag FName
+---@field BulletCollisionResponse ULuaArrayHelper
+---@field TargetDistanceToCamera float
+---@field bNeedResetUISize bool
+---@field CacheCapsuleList ULuaArrayHelper
+---@field bDebugDrawRay bool
+---@field DebugDrawRayShowTime float

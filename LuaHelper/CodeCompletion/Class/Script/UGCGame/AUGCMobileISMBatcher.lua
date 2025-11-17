@@ -1,0 +1,26 @@
+---@class AUGCMobileISMBatcher:AActor
+---@field ReceiveUGCActorMaterialLoadCompleted:fun()
+---@field SetUGCMobileMaterialManager:fun(InManager:UUGCMobileMaterialManager)
+---@field PostUpdateHISMInstanceData:fun(CurISM:UInstancedStaticMeshComponent,InstanceTransforms:FTransformsArray):FTransformsArray
+---@field CheckAndReportMaterialDIP:fun(CurrentComp:UStaticMeshComponent)
+---@field GetCurrentCompDynamicInstancingParameter:fun(CurrentComp:UStaticMeshComponent,CurHISMComp:UInstancedStaticMeshComponent):ULuaArrayHelper
+---@field GetISMCompIndex:fun(CurrentComp:UStaticMeshComponent):int32
+---@field CanBeBatched:fun(Component:UStaticMeshComponent):bool
+---@field CreateISMComponent:fun(StaticMeshComp:UStaticMeshComponent,bHISM:bool,AverageScale:FVector,ActorTransform:FTransform):UInstancedStaticMeshComponent
+---@field CreateInstancedStaticMeshComponents:fun(ToBeBatchedComps:ULuaArrayHelper,ISMIndex:int32,bHism:bool)
+---@field ConvertToInstancedStaticMeshComponents:fun(bHism:bool)
+---@field CollectToBeBatchedComponents:fun(bHism:bool,CollectedActors:ULuaArrayHelper):ULuaArrayHelper
+---@field DestroyAllISM:fun()
+---@field BatchActors2HISM:fun()
+---@field ActorTag FString
+---@field PerISMInstanceCount int32
+---@field BatchedHISMComponent ULuaMapHelper
+---@field CachedToBatchedComponents ULuaMapHelper
+---@field BatchedComps ULuaArrayHelper
+---@field NoneBatchedComps ULuaArrayHelper
+---@field BatchInfos ULuaArrayHelper
+---@field MinBatchedCount int32
+---@field ScaleSliceValue float
+---@field CustomRootComponent USceneComponent
+---@field UGCMobileMaterialManager UUGCMobileMaterialManager
+---@field bItemMaterialLoadComplete bool

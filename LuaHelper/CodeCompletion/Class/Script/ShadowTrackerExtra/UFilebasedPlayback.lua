@@ -1,0 +1,18 @@
+---@class UFilebasedPlayback:UGameReplay
+---@field DownloadReplayFile:fun(InUrl:FString,Delegate:ULuaDelegateDelegate)
+---@field UploadReplayFile:fun(FileFullPath:FString,Sponsor:int32,BattleID:FString)
+---@field GetRemoteStorageDir:fun():FString
+---@field IsPlayerExist:fun(PlayerUID:FString):bool
+---@field DeleteReplayFile:fun(FileFullPath:FString):bool
+---@field EnumerateReplayFiles:fun(OutFileInfos:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field GetReplayFileHeaderInfo:fun(InSourceFile:FString):FReplayFileHeader
+---@field GetReplayFileHeaderInfoByReplayName:fun(InReplayName:FString):FReplayFileHeader
+---@field ReplayNameToFullPath:fun(InReplayName:FString):FString
+---@field GetFileCacheDir:fun():FString
+---@field StopPlay:fun():bool
+---@field PlayReplay:fun():bool
+---@field PlayDemoWithFilename:fun(DemoName:FString,Time:float):bool
+---@field StopRecordingReplay:fun():bool
+---@field StartRecordingReplay:fun(bSkipConditionCheck:bool,RecordCondition:EPBRecordCond):bool
+---@field MaxHoursForKeepingFiles int32
+---@field ReplayHeaderInfo FReplayFileHeader

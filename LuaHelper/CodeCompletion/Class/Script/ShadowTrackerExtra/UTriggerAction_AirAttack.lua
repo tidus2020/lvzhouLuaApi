@@ -1,0 +1,4 @@
+---@class UTriggerAction_AirAttack:UTriggerAction
+---@field Cfg FMakeAirAttackCfg
+---@field PawnActor AActor
+---@field PawnLocation FVector

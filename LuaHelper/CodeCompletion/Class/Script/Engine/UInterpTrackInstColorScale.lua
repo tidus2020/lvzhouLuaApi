@@ -1,0 +1,1 @@
+---@class UInterpTrackInstColorScale:UInterpTrackInst

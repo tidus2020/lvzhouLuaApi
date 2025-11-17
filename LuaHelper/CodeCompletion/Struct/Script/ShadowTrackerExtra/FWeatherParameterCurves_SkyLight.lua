@@ -1,0 +1,4 @@
+---@class FWeatherParameterCurves_SkyLight
+---@field SkyLightIntensity UCurveFloat
+---@field SkyLightColor UCurveLinearColor
+---@field SkyLightLowerHemisphereColor UCurveLinearColor

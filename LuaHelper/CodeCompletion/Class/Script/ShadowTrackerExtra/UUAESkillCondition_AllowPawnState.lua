@@ -1,0 +1,5 @@
+---@class UUAESkillCondition_AllowPawnState:UUAESkillCondition
+---@field ArrAllowPawnState ULuaArrayHelper
+---@field bCheckBothSide bool
+---@field ShowPrompt bool
+---@field PromptID int32

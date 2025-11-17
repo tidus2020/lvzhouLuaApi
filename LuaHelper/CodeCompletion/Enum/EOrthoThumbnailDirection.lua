@@ -1,0 +1,7 @@
+---@class EOrthoThumbnailDirection
+---@field Top int32
+---@field Bottom int32
+---@field Left int32
+---@field Right int32
+---@field Front int32
+---@field Back int32

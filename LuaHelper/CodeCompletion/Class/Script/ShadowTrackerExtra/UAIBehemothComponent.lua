@@ -1,0 +1,11 @@
+---@class UAIBehemothComponent:UActorComponent
+---@field WaypointBehaviorTemplate UClass
+---@field BehemothSkillDamageToPlayersTemplate UClass
+---@field BehemothAidTemplate UClass
+---@field CastBuffTag FString
+---@field CastBuffDelayTime float
+---@field Idle2AnimTime float
+---@field BehemothPawn ACharacter
+---@field WaypointBehavior UAIWaypointBehavior
+---@field BehemothSkillDamageToPlayers UAIBehemothSkillDamageToPlayers
+---@field BehemothAid UAIBehemothAid

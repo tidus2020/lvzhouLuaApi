@@ -1,0 +1,5 @@
+---@class FUGCTaskPlayerData
+---@field TaskLineType EUGCTaskLineType
+---@field TaskLineProgress int32
+---@field LevelTaskPlayerData ULuaArrayHelper
+---@field PercentTaskPlayerData FUGCPercentTaskPlayerData

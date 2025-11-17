@@ -1,0 +1,16 @@
+---@class FMovieScenePESkillAnimationParams
+---@field DefaultAnimation UAnimSequenceBase
+---@field AnimationConfigs ULuaArrayHelper
+---@field StartOffset float
+---@field EndOffset float
+---@field PlayRate float
+---@field bReverse uint8
+---@field SlotType EPESkillAnimSlotType
+---@field CustomSlot FName
+---@field Weight FRichCurve
+---@field BlendOutTime float
+---@field BlendInTime float
+---@field bClearPose uint8
+---@field bApplySubAnim uint8
+---@field ApplyAvatarSlot ULuaArrayHelper
+---@field DisableBoneResolve ULuaArrayHelper

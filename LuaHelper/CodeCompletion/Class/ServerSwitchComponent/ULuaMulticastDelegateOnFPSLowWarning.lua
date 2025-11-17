@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFPSLowWarning
+---@field Add:fun(Callback:fun(targetFPS:float,currentFPS:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(targetFPS:float,currentFPS:float),DelegateWrapper:UObject)

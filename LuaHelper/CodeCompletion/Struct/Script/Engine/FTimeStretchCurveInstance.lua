@@ -1,0 +1,2 @@
+---@class FTimeStretchCurveInstance
+---@field bHasValidData bool

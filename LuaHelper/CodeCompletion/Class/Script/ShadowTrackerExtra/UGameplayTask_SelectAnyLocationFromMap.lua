@@ -1,0 +1,7 @@
+---@class UGameplayTask_SelectAnyLocationFromMap:UUAEGameplayTask
+---@field GetLuaModule:fun():FString
+---@field GamplayTaskCancelSelectAnyLocatioDelegate__DelegateSignature:fun()
+---@field GamplayTaskSelectedAnyLocationDelegate__DelegateSignature:fun(SelectedLocation:FVector2D)
+---@field LocationSelected ULuaMulticastDelegateLocationSelected
+---@field Canceled ULuaMulticastDelegateCanceled
+---@field MarkTypeID int32

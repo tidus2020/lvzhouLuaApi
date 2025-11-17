@@ -1,0 +1,3 @@
+---@class FVehicleSpotConfigKey
+---@field Category FString
+---@field Value FString

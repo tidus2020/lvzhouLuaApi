@@ -1,0 +1,7 @@
+---@class FRBFParams
+---@field TargetDimensions int32
+---@field Radius float
+---@field Function ERBFFunctionType
+---@field DistanceMethod ERBFDistanceMethod
+---@field TwistAxis EBoneAxis
+---@field WeightThreshold float

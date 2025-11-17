@@ -1,0 +1,5 @@
+---@class FHeightDistributionLimit
+---@field bUseHeightLimit bool
+---@field HeightLimitMin float
+---@field HeightLimitMax float
+---@field bHeightLimitInvert bool

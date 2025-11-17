@@ -1,0 +1,10 @@
+---@class UBWDynamicParaIDIPComponent:UGameModeBaseComponent
+---@field TickForDelegate:fun()
+---@field ReceivedIDIPStates:fun(IDIPStateInfos:ULuaMapHelper)
+---@field CheckIsValid:fun(ActivityActorID:int32):bool
+---@field GetIDIPStateInfo:fun(ActivityActorID:int32):FIDIPActivityActorInfo
+---@field TryEnableList ULuaArrayHelper
+---@field TryDisableList ULuaArrayHelper
+---@field DelayAddEnableList ULuaArrayHelper
+---@field DelayAddDisableList ULuaArrayHelper
+---@field IDIPStateMap ULuaMapHelper

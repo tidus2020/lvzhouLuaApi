@@ -1,0 +1,5 @@
+---@class EMixerEffectSlotType
+---@field MixerEffect_Slot0 int32
+---@field MixerEffect_Slot1 int32
+---@field MixerEffect_Slot2 int32
+---@field MixerEffect_Slot3 int32

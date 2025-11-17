@@ -1,0 +1,3 @@
+---@class FSteerDebugInfo
+---@field EntityId int32
+---@field FrameNo int32

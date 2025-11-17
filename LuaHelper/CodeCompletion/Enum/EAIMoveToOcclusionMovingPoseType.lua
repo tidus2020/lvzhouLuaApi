@@ -1,0 +1,3 @@
+---@class EAIMoveToOcclusionMovingPoseType
+---@field MovingPoseType_Normal int32
+---@field MovingPoseType_CrouchSprintIfAlreadyCrouched int32

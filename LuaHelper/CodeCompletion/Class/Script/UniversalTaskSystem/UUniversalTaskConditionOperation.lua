@@ -1,0 +1,2 @@
+---@class UUniversalTaskConditionOperation:UUniversalTaskConditionNode
+---@field ConditionList ULuaArrayHelper

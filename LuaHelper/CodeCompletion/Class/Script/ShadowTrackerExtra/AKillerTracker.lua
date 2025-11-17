@@ -1,0 +1,15 @@
+---@class AKillerTracker:AActor
+---@field CancelTrackingEnd:fun(PlayerController:AUAEPlayerController)
+---@field TargetKiller AActor
+---@field ReturnActor AActor
+---@field CameraSpringArm USpringArmComponent
+---@field ObservingCamera UCameraComponent
+---@field MinMovingSpeed float
+---@field MaxMovingTime float
+---@field ObservingTime float
+---@field TrackingDelay float
+---@field ExpectedMinObservingDistance float
+---@field CameraAdjustSpeed float
+---@field bNeedReturnImmediately bool
+---@field bShowKillerOutline bool
+---@field CachePlayerController AUAEPlayerController

@@ -1,0 +1,7 @@
+---@class FWarPlayerStateScore
+---@field Rank int32
+---@field Score int32
+---@field ScoreChangeReason EWarScoreChangeReason
+---@field ScoreChangeCauserPlayerID int32
+---@field HighestScore int32
+---@field FollowScore int32

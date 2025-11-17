@@ -1,0 +1,3 @@
+---@class FSlotAnimationTrack
+---@field SlotName FName
+---@field AnimTrack FAnimTrack

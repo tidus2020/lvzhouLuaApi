@@ -1,0 +1,13 @@
+---@class UUTSkillPhase:UActorComponent
+---@field PhaseName FString
+---@field PhaseIndex int32
+---@field TargetPhaseIndex int32
+---@field PhaseDescription FString
+---@field bPhaseEnabled bool
+---@field OwnerSkillPrivate AUTSkill
+---@field US FColor
+---@field THEM FColor
+---@field OTHER FColor
+---@field ActionsTopHalfCount int32
+---@field BaseData FUTSkillPhaseCreateData
+---@field InEffectPickerOnAction UUTSkillPicker

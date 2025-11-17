@@ -1,0 +1,16 @@
+---@class ULogVisualizerSettings:UObject
+---@field bIgnoreTrivialLogs bool
+---@field TrivialLogsThreshold int32
+---@field bStickToRecentData bool
+---@field bResetDataWithNewSession bool
+---@field bShowHistogramLabelsOutside bool
+---@field DefaultCameraDistance float
+---@field bSearchInsideLogs bool
+---@field GraphsBackgroundColor FColor
+---@field bPresistentFilters bool
+---@field bDrawExtremesOnGraphs bool
+---@field bUsePlayersOnlyForPause bool
+---@field bLogNavOctreeOnStop bool
+---@field PresistentFilters FVisualLoggerFiltersData
+---@field DebugMeshMaterialFakeLight UMaterial
+---@field DebugMeshMaterialFakeLightName FString

@@ -1,0 +1,5 @@
+---@class FEditorConfigBlenderAttributeSetLinkData
+---@field AttributeSetClass FString
+---@field TemplateName FString
+---@field AttributeSetProperty FString
+---@field AttributeSetLinkClass FString

@@ -1,0 +1,3 @@
+---@class FGameplayTagCategoryRemap
+---@field BaseCategory FString
+---@field RemapCategories ULuaArrayHelper

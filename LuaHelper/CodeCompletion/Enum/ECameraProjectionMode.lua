@@ -1,0 +1,3 @@
+---@class ECameraProjectionMode
+---@field Perspective int32
+---@field Orthographic int32

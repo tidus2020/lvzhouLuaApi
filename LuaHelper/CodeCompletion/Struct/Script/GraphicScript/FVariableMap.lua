@@ -1,0 +1,3 @@
+---@class FVariableMap
+---@field VariableMap ULuaMapHelper
+---@field WorkSpace UWorkSpace

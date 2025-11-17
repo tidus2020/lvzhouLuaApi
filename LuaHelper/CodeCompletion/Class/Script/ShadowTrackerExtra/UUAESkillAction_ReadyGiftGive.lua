@@ -1,0 +1,8 @@
+---@class UUAESkillAction_ReadyGiftGive:UUAESkillAction
+---@field OnSetGift:fun(GiverComp:USTCharacterGiftGiverComp,Character:ASTExtraBaseCharacter,bIsUnset:bool)
+---@field GiftType EUTGiftType
+---@field bTeammateOnly bool
+---@field bIsOverrideFanData bool
+---@field FanData FGiftFanPickerData
+---@field bKeepPawnStateWhenReset bool
+---@field bNeedResetReceiver bool

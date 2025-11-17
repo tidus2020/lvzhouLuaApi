@@ -1,0 +1,4 @@
+---@class FAsianGamesOBTeamData
+---@field TeamID int32
+---@field CurrentVehicle ASTExtraVehicleBase
+---@field OBPlayerDataList ULuaArrayHelper

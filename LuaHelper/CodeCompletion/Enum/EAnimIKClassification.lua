@@ -1,0 +1,4 @@
+---@class EAnimIKClassification
+---@field Invalid int32
+---@field LeftHand int32
+---@field RightHand int32

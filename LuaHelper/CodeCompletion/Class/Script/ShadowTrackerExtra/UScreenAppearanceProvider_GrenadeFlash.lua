@@ -1,0 +1,3 @@
+---@class UScreenAppearanceProvider_GrenadeFlash:UScreenAppearanceProvider_Plane
+---@field AlphaCurve UCurveVector
+---@field ParameterName FName

@@ -1,0 +1,3 @@
+---@class EPVEProjectileType
+---@field UseFixedThrowAngle int32
+---@field UseFixedGravityScale int32

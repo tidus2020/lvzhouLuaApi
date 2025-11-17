@@ -1,0 +1,4 @@
+---@class EUGCMobileMotionStartType
+---@field Default int32
+---@field ImmediateStart int32
+---@field ManualStart int32

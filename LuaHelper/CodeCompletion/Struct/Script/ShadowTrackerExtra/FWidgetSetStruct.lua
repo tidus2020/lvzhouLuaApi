@@ -1,0 +1,2 @@
+---@class FWidgetSetStruct
+---@field WidgetSet ULuaSetHelper

@@ -1,0 +1,4 @@
+---@class FBPVariableMetaDataEntry
+---@field DataKey FName
+---@field DataValue FString
+---@field Flag EVariableMetaDataFlag

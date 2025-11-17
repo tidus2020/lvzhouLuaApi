@@ -1,0 +1,3 @@
+---@class FMaterialShaderFeatureLevelQuality
+---@field FeatureLevel EMaterialCookFeatureLevel
+---@field QualityLevel EMaterialCookQualityLevel

@@ -1,0 +1,2 @@
+---@class FCaptureProtocolID
+---@field Identifier FName

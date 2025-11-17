@@ -1,0 +1,4 @@
+---@class ESimplygonDataCreationPreferce
+---@field OnlyOriginalData int32
+---@field PreferOriginalData int32
+---@field PreferOptimizeddata int32

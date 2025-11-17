@@ -1,0 +1,5 @@
+---@class FHitDamageEffectSwitch
+---@field bHitNumber bool
+---@field bHitUI bool
+---@field bDisplayDamageNumFollowPawn bool
+---@field Tags ULuaArrayHelper

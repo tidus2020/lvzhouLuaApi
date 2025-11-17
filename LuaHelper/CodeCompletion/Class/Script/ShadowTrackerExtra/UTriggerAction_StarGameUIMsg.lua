@@ -1,0 +1,7 @@
+---@class UTriggerAction_StarGameUIMsg:UTriggerAction
+---@field MsgFunction FString
+---@field ModuleName FString
+---@field StarGameEventID int32
+---@field IsAddToTotalPlayers bool
+---@field PawnActor AActor
+---@field PawnLocation FVector

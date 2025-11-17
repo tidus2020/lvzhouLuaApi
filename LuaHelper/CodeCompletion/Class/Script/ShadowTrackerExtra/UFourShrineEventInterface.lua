@@ -1,0 +1,2 @@
+---@class UFourShrineEventInterface:UInterface
+---@field DispatchEvent:fun(NewEvent:EShrineEvent)

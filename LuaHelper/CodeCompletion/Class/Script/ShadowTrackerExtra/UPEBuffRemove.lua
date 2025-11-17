@@ -1,0 +1,2 @@
+---@class UPEBuffRemove:UPEBuffEffectBase
+---@field BuffRemoveConfig FPEBuffRemoveConfig

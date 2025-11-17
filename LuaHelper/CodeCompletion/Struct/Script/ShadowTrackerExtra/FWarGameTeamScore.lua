@@ -1,0 +1,4 @@
+---@class FWarGameTeamScore
+---@field TeamID int32
+---@field TeamRank int32
+---@field TeamScore int32

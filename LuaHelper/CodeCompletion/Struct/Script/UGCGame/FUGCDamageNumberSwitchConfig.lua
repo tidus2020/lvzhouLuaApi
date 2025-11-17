@@ -1,0 +1,5 @@
+---@class FUGCDamageNumberSwitchConfig
+---@field bEnableDamageNumberForGenericCharacter bool
+---@field bEnableDamageNumberForPlayer bool
+---@field bEnableDamageNumberForPlayerRecover bool
+---@field bEnableDamageNumberForGenericCharacterRecover bool

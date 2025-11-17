@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateHomeItemStorageExpireDelegate
+---@field Add:fun(Callback:fun(HomeId:int64,ItemList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeId:int64,ItemList:ULuaArrayHelper),DelegateWrapper:UObject)

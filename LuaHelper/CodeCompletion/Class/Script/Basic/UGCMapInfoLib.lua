@@ -1,0 +1,20 @@
+---@class UGCMapInfoLib:UBlueprintFunctionLibrary
+---@field GetPIEDSPort fun():int32
+---@field GetSubWorldMountId fun(InSubWorldId:FString,OutMountId:FString):bool,FString
+---@field GetSubWorlds fun():ULuaArrayHelper
+---@field RemoveSubWorldInfo fun(InSubWorldId:FString,InMountId:FString)
+---@field AddSubWorldInfo fun(InSubWorldId:FString,InMountId:FString)
+---@field GetUGCVideoSourcePath fun():FString
+---@field GetUGCProjectAssetFolderPaths fun():ULuaArrayHelper
+---@field IsFileExists fun(InFilePath:FString):bool
+---@field FindDirectoriesByDirectoryName fun(InStartSearchPath:FString,InDirectoryName:FString,bRecursive:bool):ULuaArrayHelper
+---@field GetProjStringByContentPath fun(InContentPath:FString,SectionKeyList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetProjString fun(SectionKeyList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetProjInt fun(SectionKeyList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetMapImagePath fun():FString
+---@field GetRootLongPackagePath fun():FString
+---@field GetUGCScriptPath fun():FString
+---@field GetUGCProjectPath fun(InContentPath:FString):FString
+---@field GetRootPath fun():FString
+---@field GetIsUGCMounting fun():bool
+---@field GetMountId fun():FString

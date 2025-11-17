@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSeePawn
+---@field Add:fun(Callback:fun(Pawn:APawn),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Pawn:APawn),DelegateWrapper:UObject)

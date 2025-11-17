@@ -1,0 +1,2 @@
+---@class EHomePetGetHomeLocationType
+---@field LowHealthyStay int32

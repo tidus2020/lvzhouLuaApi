@@ -1,0 +1,10 @@
+---@class UInfiniteSystemComponent:USceneComponent
+---@field UpdateInEditor bool
+---@field FollowMethod EFollowMethod
+---@field GridSnapSize float
+---@field MaxLookAtDistance float
+---@field ScaleByDistance bool
+---@field ScaleDistanceFactor float
+---@field ScaleStartDistance float
+---@field ScaleMin float
+---@field ScaleMax float

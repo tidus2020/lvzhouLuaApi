@@ -1,0 +1,3 @@
+---@class UParamDisplayNameWidget:UUserWidget
+---@field TextBlock_Index UTextBlock
+---@field TextBlock_ParamDisplayName UTextBlock

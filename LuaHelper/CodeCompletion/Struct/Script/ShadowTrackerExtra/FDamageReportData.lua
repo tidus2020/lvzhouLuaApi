@@ -1,0 +1,3 @@
+---@class FDamageReportData
+---@field VictimActor AActor
+---@field DamageCauserMap ULuaMapHelper

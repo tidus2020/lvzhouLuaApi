@@ -1,0 +1,6 @@
+---@class EAITaskPriority
+---@field Lowest int32
+---@field Low int32
+---@field AutonomousAI int32
+---@field High int32
+---@field Ultimate int32

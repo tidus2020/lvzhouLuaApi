@@ -1,0 +1,4 @@
+---@class UAddonGraphNode_Attribute:UAddonGraphNode_Action
+---@field bUseLowLevel bool
+---@field Attribute FAddonNode_ActionAttribute
+---@field AttributeLowLevel FAddonNode_ActionAttributeLowLevel

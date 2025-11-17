@@ -1,0 +1,6 @@
+---@class FUGCMobileNetSpawnedActorInfo
+---@field NetActor AActor
+---@field Transform FTransform
+---@field Location FVector
+---@field Scale FVector
+---@field bHasApplied bool

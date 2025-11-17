@@ -1,0 +1,3 @@
+---@class EActorCacheID
+---@field ACID_Bullet int32
+---@field ACID_BulletImpactEffect int32

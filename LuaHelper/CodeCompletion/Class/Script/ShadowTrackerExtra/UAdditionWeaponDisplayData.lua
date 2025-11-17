@@ -1,0 +1,4 @@
+---@class UAdditionWeaponDisplayData:UAdditionDisplayDataBase
+---@field SetAdditionWeaponDisplayData fun(Data:UAdditionWeaponDisplayData,_WeaponItem:ULuaArrayHelper,_WeaponAttachmentSkin:ULuaArrayHelper)
+---@field WeaponItem ULuaArrayHelper
+---@field WeaponAttachmentSkin ULuaArrayHelper

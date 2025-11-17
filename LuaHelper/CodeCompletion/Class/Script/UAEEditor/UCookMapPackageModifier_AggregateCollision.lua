@@ -1,0 +1,1 @@
+---@class UCookMapPackageModifier_AggregateCollision:UCookMapPackageModifier

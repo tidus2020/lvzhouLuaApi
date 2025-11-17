@@ -1,0 +1,3 @@
+---@class FBlockRect
+---@field Position FBlockPoint
+---@field Size FBlockPoint

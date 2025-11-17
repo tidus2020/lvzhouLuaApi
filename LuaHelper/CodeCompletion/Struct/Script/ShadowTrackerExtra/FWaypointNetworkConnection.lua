@@ -1,0 +1,4 @@
+---@class FWaypointNetworkConnection
+---@field ConnectedSegment ASTExtraAIWaypointSegment
+---@field WaypointIndex float
+---@field bPathSegmentInReverse bool

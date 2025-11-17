@@ -1,0 +1,2 @@
+---@class FCollectedEventData
+---@field KeyValueMap ULuaMapHelper

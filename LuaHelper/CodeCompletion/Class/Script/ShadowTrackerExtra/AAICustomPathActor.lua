@@ -1,0 +1,4 @@
+---@class AAICustomPathActor:AActor
+---@field ShowSprite UBillboardComponent
+---@field CapsuleComponent UCapsuleComponent
+---@field AIPathComp UAIPathComponent

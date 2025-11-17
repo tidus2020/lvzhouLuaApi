@@ -1,0 +1,4 @@
+---@class AActorCacheMgr:AActor
+---@field GetActor:fun(Type:UClass):AActor
+---@field AddToPool:fun(Type:UClass,Target:AActor):bool
+---@field DataMap ULuaMapHelper

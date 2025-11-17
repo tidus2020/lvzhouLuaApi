@@ -1,0 +1,2 @@
+---@class FInteractingEscapeInfo
+---@field Location FVector

@@ -1,0 +1,3 @@
+---@class FGameSetting_Effect
+---@field HitEffect_Type int32
+---@field HitEffect_Color int32

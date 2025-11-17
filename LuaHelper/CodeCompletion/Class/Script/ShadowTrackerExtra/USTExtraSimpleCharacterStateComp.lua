@@ -1,0 +1,3 @@
+---@class USTExtraSimpleCharacterStateComp:UActorComponent
+---@field OnStateChangeTo:fun(StateName:FName)
+---@field CharacterStateList ULuaArrayHelper

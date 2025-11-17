@@ -1,0 +1,7 @@
+---@class UInterpTrackSound:UInterpTrackVectorBase
+---@field Sounds ULuaArrayHelper
+---@field bPlayOnReverse uint8
+---@field bContinueSoundOnMatineeEnd uint8
+---@field bSuppressSubtitles uint8
+---@field bTreatAsDialogue uint8
+---@field bAttach uint8

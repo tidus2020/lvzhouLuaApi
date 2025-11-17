@@ -1,0 +1,10 @@
+---@class AFishManager:AActor
+---@field flockTypes ULuaArrayHelper
+---@field numInFlock ULuaArrayHelper
+---@field minZ float
+---@field maxZ float
+---@field underwaterBoxLength float
+---@field attachToPlayer bool
+---@field DebugMode bool
+---@field playerType UClass
+---@field player AActor

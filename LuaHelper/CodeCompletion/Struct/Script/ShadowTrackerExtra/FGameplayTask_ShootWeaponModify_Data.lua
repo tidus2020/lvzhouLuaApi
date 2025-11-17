@@ -1,0 +1,5 @@
+---@class FGameplayTask_ShootWeaponModify_Data
+---@field AvailableShootNum int32
+---@field BulletEffectConfig FWeaponVisualBulletClientModeConfig
+---@field bBulletIgnoreTeammate bool
+---@field GameplayTagList ULuaArrayHelper

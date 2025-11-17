@@ -1,0 +1,6 @@
+---@class FCharWeaponAnimData
+---@field AnimType ECharWeaponAnimType
+---@field AnimTypeName FName
+---@field Anim UAnimationAsset
+---@field CrouchAnim UAnimationAsset
+---@field ProneAnim UAnimationAsset

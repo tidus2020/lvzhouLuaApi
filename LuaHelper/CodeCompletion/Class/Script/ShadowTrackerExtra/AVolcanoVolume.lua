@@ -1,0 +1,3 @@
+---@class AVolcanoVolume:ATriggerBox
+---@field OnTriggerExit:fun(OverlappedActor:AActor,Other:AActor)
+---@field OnTriggerEnter:fun(OverlappedActor:AActor,Other:AActor)

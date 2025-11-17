@@ -1,0 +1,2 @@
+---@class FInstancedStaticMeshInstanceData
+---@field Transform FMatrix

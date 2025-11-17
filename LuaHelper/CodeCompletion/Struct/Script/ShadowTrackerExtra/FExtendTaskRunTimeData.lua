@@ -1,0 +1,5 @@
+---@class FExtendTaskRunTimeData
+---@field TaskID int32
+---@field CurrentProgress int32
+---@field TargetProgress int32
+---@field TaskState FExtendTaskState

@@ -1,0 +1,3 @@
+---@class UAiGmParamBitEnumItem:UUserWidget
+---@field ItemName UTextBlock
+---@field ItemCheckBox UCheckBox

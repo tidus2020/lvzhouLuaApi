@@ -1,0 +1,7 @@
+---@class AVehicleAttachmentBase:AActor
+---@field bEnableModifyHitDamage bool
+---@field HitSelfModifier float
+---@field HitSelfImpactReduce float
+---@field HitOthersModifier float
+---@field HitOthersImpactRaise float
+---@field HitCharacterModifier float

@@ -1,0 +1,17 @@
+---@class UWarDogComp:UActorComponent
+---@field SetVehicleType:fun(InVehicleType:ESTExtraVehicleType)
+---@field SetVehicleSeatIndex:fun(InVehicleSeatIndex:int32)
+---@field SetVehicleState:fun(InVehicleState:EWarDogVehicleState)
+---@field LockLongIdle:fun(bInLockLongIdle:bool)
+---@field SetInLongIdle:fun(bInLongIdleParam:bool)
+---@field SetForcePawnState:fun(bInForcePawnState:bool)
+---@field SetPawnState:fun(InPawnState:EPawnState)
+---@field SetFollowSpeedType:fun(InAIFollowSpeedType:EAIFollowSpeedType)
+---@field SetFollowPlayer:fun(InFollowPlayer:ACharacter)
+---@field FollowPlayer ACharacter
+---@field AIFollowSpeedType EAIFollowSpeedType
+---@field bForcePawnState bool
+---@field PawnState EPawnState
+---@field bInLongIdle bool
+---@field SwitchLongIdleTime float
+---@field VehicleData FWarDogVehicleData

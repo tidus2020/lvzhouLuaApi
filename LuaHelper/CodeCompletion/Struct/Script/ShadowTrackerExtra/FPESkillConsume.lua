@@ -1,0 +1,3 @@
+---@class FPESkillConsume
+---@field ConsumeAttrItems ULuaArrayHelper @技能消耗数值Array
+---@field ConsumeItems ULuaArrayHelper @技能消耗物品Array

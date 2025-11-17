@@ -1,0 +1,4 @@
+---@class FShaderArchiveFileInfo
+---@field ShaderArchiveFileName FString
+---@field ShaderFormatName FString
+---@field bGlobalShader bool

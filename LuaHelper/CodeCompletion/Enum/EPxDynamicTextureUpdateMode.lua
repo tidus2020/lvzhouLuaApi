@@ -1,0 +1,3 @@
+---@class EPxDynamicTextureUpdateMode
+---@field UpdateRegion int32
+---@field UpdateBulkData int32

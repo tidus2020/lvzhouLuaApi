@@ -1,0 +1,14 @@
+---@class UBTTask_UGC_AnimalFindDirectedPoint:UBTTaskNode
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field OutputBlackboardKey FBlackboardKeySelector
+---@field DistanceRange FVector2D
+---@field AngleRange FVector2D
+---@field FindFloorTraceChannel ECollisionChannel
+---@field FindFloorQueryMobilityType EOverrideQueryMobilityType
+---@field FindFloorHeightOffsetUp float
+---@field FindFloorHeightOffsetDown float
+---@field bDoNavmeshProjectTest bool
+---@field ProjectFilterClass UClass
+---@field bAllowPointInWater bool
+---@field ValidTargetLocZOffset float
+---@field TryFindLocNum uint32

@@ -1,0 +1,3 @@
+---@class EPaperSpriteAtlasPadding
+---@field DilateBorder int32
+---@field PadWithZero int32

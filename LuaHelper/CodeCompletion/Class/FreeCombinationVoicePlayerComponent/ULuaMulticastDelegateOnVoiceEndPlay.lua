@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVoiceEndPlay
+---@field Add:fun(Callback:fun(VoiceID:int32,Interrupt:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(VoiceID:int32,Interrupt:bool),DelegateWrapper:UObject)

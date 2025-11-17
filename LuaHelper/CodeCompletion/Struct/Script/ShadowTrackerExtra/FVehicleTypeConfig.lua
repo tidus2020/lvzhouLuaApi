@@ -1,0 +1,3 @@
+---@class FVehicleTypeConfig
+---@field VehiclePCTipsUIType EVehiclePCTipsUIType
+---@field VehicleBaseType ESTExtraVehicleBaseType

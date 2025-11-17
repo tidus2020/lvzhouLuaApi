@@ -1,0 +1,5 @@
+---@class ESkillActionFlags
+---@field None int32
+---@field Buff int32
+---@field Debuff int32
+---@field All int32

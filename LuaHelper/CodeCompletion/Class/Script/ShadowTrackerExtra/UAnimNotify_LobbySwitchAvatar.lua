@@ -1,0 +1,6 @@
+---@class UAnimNotify_LobbySwitchAvatar:UAnimNotify
+---@field PlayExtraPartAnim:fun(MeshComp:USkeletalMeshComponent)
+---@field AvatarSuitID int32
+---@field AvatarIDList ULuaArrayHelper
+---@field PlayMontageAvatarList ULuaArrayHelper
+---@field ExtraPartAnimData ULuaMapHelper

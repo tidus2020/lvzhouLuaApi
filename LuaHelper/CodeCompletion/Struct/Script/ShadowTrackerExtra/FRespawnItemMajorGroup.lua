@@ -1,0 +1,3 @@
+---@class FRespawnItemMajorGroup
+---@field RandomTimes int32
+---@field MinorGroupList ULuaArrayHelper

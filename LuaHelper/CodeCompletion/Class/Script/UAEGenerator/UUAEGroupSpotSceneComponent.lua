@@ -1,0 +1,4 @@
+---@class UUAEGroupSpotSceneComponent:USceneComponent
+---@field GroupType EUAESpotGroupType
+---@field bNear bool
+---@field RelativeFacilityID EFacilityUniqueID

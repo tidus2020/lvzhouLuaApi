@@ -1,0 +1,5 @@
+---@class UCustomTickTaskComponent:UActorComponent
+---@field IsExistTickComponent:fun(Comp:UActorComponent):bool
+---@field RemoveFromTickComponentList:fun(TickItem:UActorComponent)
+---@field AddToTickComponentList:fun(TickItem:UActorComponent)
+---@field NeedTickComponentList ULuaArrayHelper

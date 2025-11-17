@@ -1,0 +1,13 @@
+---@class AWeaponKeroseneFurnace:ASTExtraWeapon
+---@field SetEffectMutex:fun(BMutex:bool)
+---@field OnInOutVehicle:fun(BIn:bool,InTargetVehicle:ASTExtraVehicleBase)
+---@field OnOutVehcicle:fun(InTargetVehicle:ASTExtraVehicleBase)
+---@field OnInVehcicle:fun(InTargetVehicle:ASTExtraVehicleBase)
+---@field BindVehicle:fun()
+---@field StopPhysics:fun()
+---@field StartUse:fun()
+---@field ServerStarUse:fun()
+---@field CreateEffect:fun()
+---@field OnRep_KeroseneFurnaceEffectActor:fun()
+---@field KeroseneFurnaceEffectClass UClass
+---@field KeroseneFurnaceEffectActor AActor

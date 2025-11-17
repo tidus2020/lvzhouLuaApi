@@ -1,0 +1,2 @@
+---@class UBP_PixVideoLibrary:UBlueprintFunctionLibrary
+---@field CreatePlayerWidget fun(name:FString):UUserWidget

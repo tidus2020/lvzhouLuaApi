@@ -1,0 +1,10 @@
+---@class FCustomBulletBreakthroughConfig
+---@field MaxBreakthroughCount int32
+---@field AvailableClassList ULuaArrayHelper
+---@field AvailableActorTagList ULuaArrayHelper
+---@field AvailableCompTagList ULuaArrayHelper
+---@field bUseCustomDamageScale bool
+---@field CustomDamageScale float
+---@field DamageScaleLostRate float
+---@field bApplyDamageScaleLostPostBreakthrough bool
+---@field bDestroyBulletOnImpactWithNoBreakthroughCount bool

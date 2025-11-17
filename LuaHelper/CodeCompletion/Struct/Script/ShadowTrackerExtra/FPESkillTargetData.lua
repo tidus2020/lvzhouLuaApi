@@ -1,0 +1,6 @@
+---@class FPESkillTargetData
+---@field TargetActors ULuaArrayHelper @范围Action中的Actor列表
+---@field HitResult FHitResult @碰撞结果
+---@field Origin FVector @发射起点
+---@field EndPoint FVector
+---@field HitPartType EAvatarDamagePosition

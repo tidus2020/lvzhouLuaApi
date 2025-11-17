@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOriginJoystickInputChangeDelegate
+---@field Add:fun(Callback:fun(Input:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Input:FVector),DelegateWrapper:UObject)

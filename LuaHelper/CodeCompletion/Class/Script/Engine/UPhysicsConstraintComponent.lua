@@ -1,0 +1,42 @@
+---@class UPhysicsConstraintComponent:USceneComponent
+---@field IsBroken:fun():bool
+---@field GetConstraintForce:fun(OutLinearForce:FVector,OutAngularForce:FVector):FVector:FVector
+---@field SetDisableCollision:fun(bDisableCollision:bool)
+---@field SetConstraintReferenceOrientation:fun(Frame:EConstraintFrame,PriAxis:FVector,SecAxis:FVector)
+---@field SetConstraintReferencePosition:fun(Frame:EConstraintFrame,RefPosition:FVector)
+---@field SetConstraintReferenceFrame:fun(Frame:EConstraintFrame,RefFrame:FTransform)
+---@field GetCurrentSwing2:fun():float
+---@field GetCurrentSwing1:fun():float
+---@field GetCurrentTwist:fun():float
+---@field SetAngularBreakable:fun(bAngularBreakable:bool,AngularBreakThreshold:float)
+---@field SetLinearBreakable:fun(bLinearBreakable:bool,LinearBreakThreshold:float)
+---@field SetAngularTwistLimit:fun(ConstraintType:EAngularConstraintMotion,TwistLimitAngle:float)
+---@field SetAngularSwing2Limit:fun(MotionType:EAngularConstraintMotion,Swing2LimitAngle:float)
+---@field SetAngularSwing1Limit:fun(MotionType:EAngularConstraintMotion,Swing1LimitAngle:float)
+---@field SetLinearZLimit:fun(ConstraintType:ELinearConstraintMotion,LimitSize:float)
+---@field SetLinearYLimit:fun(ConstraintType:ELinearConstraintMotion,LimitSize:float)
+---@field SetLinearXLimit:fun(ConstraintType:ELinearConstraintMotion,LimitSize:float)
+---@field SetAngularDriveParams:fun(PositionStrength:float,VelocityStrength:float,InForceLimit:float)
+---@field SetAngularVelocityTarget:fun(InVelTarget:FVector)
+---@field SetAngularOrientationTarget:fun(InPosTarget:FRotator)
+---@field SetLinearDriveParams:fun(PositionStrength:float,VelocityStrength:float,InForceLimit:float)
+---@field SetLinearVelocityTarget:fun(InVelTarget:FVector)
+---@field SetLinearPositionTarget:fun(InPosTarget:FVector)
+---@field SetAngularDriveMode:fun(DriveMode:EAngularDriveMode)
+---@field SetAngularVelocityDriveSLERP:fun(bEnableSLERP:bool)
+---@field SetAngularVelocityDriveTwistAndSwing:fun(bEnableTwistDrive:bool,bEnableSwingDrive:bool)
+---@field SetAngularVelocityDrive:fun(bEnableSwingDrive:bool,bEnableTwistDrive:bool)
+---@field SetOrientationDriveSLERP:fun(bEnableSLERP:bool)
+---@field SetOrientationDriveTwistAndSwing:fun(bEnableTwistDrive:bool,bEnableSwingDrive:bool)
+---@field SetAngularOrientationDrive:fun(bEnableSwingDrive:bool,bEnableTwistDrive:bool)
+---@field SetLinearVelocityDrive:fun(bEnableDriveX:bool,bEnableDriveY:bool,bEnableDriveZ:bool)
+---@field SetLinearPositionDrive:fun(bEnableDriveX:bool,bEnableDriveY:bool,bEnableDriveZ:bool)
+---@field BreakConstraint:fun()
+---@field SetConstrainedComponents:fun(Component1:UPrimitiveComponent,BoneName1:FName,Component2:UPrimitiveComponent,BoneName2:FName)
+---@field ConstraintActor1 AActor
+---@field ComponentName1 FConstrainComponentPropName
+---@field ConstraintActor2 AActor
+---@field ComponentName2 FConstrainComponentPropName
+---@field ConstraintSetup_DEPRECATED UPhysicsConstraintTemplate
+---@field OnConstraintBroken ULuaMulticastDelegateOnConstraintBroken
+---@field ConstraintInstance FConstraintInstance

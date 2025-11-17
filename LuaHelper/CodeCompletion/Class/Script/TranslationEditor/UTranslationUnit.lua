@@ -1,0 +1,9 @@
+---@class UTranslationUnit:UObject
+---@field Namespace FString
+---@field Key FString
+---@field Source FString
+---@field Translation FString
+---@field Contexts ULuaArrayHelper
+---@field HasBeenReviewed bool
+---@field TranslationBeforeImport FString
+---@field LocresPath FString

@@ -1,0 +1,11 @@
+---@class FMaterialSet
+---@field targetSlot EAvatarSlotType
+---@field targetMatSlotName FName
+---@field targetMat UMaterialInterface
+---@field FXLight_MaskTEX UTexture2D
+---@field FXLight_TEX UTexture2D
+---@field FXLight_Color FLinearColor
+---@field FXLight_TEXPanner FLinearColor
+---@field FXLight_TEXUV FLinearColor
+---@field UseFXLight_Scalar float
+---@field UV0or1_1 float

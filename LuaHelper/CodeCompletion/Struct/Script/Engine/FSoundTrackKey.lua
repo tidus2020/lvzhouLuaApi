@@ -1,0 +1,5 @@
+---@class FSoundTrackKey
+---@field Time float
+---@field Volume float
+---@field Pitch float
+---@field Sound USoundBase

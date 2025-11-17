@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAirDropPosLocated
+---@field Add:fun(Callback:fun(AirDropPos:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AirDropPos:FVector),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLevelInstanceRemovedFromWorld
+---@field Add:fun(Callback:fun(Level:ULevel,World:UWorld),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Level:ULevel,World:UWorld),DelegateWrapper:UObject)

@@ -1,0 +1,5 @@
+---@class FDrawCapsuleRepData
+---@field Center FVector
+---@field Rotation FRotator
+---@field CapsuleRadius float
+---@field CapsuleHeight float

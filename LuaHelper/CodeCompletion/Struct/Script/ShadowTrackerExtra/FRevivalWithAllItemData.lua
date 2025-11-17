@@ -1,0 +1,3 @@
+---@class FRevivalWithAllItemData
+---@field ItemDatas ULuaArrayHelper
+---@field WeaponDatas ULuaArrayHelper

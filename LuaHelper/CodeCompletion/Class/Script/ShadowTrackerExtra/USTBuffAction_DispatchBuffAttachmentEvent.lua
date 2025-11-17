@@ -1,0 +1,2 @@
+---@class USTBuffAction_DispatchBuffAttachmentEvent:USTExtraBuffAction
+---@field RunSides ULuaSetHelper

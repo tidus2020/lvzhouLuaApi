@@ -1,0 +1,2 @@
+---@class UNormalizeRotationRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

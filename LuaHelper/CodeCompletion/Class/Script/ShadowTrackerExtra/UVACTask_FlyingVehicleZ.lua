@@ -1,0 +1,1 @@
+---@class UVACTask_FlyingVehicleZ:UVACTContinuous

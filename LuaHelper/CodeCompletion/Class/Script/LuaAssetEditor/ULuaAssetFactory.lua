@@ -1,0 +1,1 @@
+---@class ULuaAssetFactory:UFactory

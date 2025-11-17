@@ -1,0 +1,5 @@
+---@class PassiveSkill_Commander_V2_C:PESkillPassiveSkillTemplate_C
+---@field GetLuaModule:fun():FString
+---@field ParticleEffect UParticleSystem
+---@field ParticleAttachSlot FString
+---@field ParticleTransform FTransform

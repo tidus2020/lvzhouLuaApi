@@ -1,0 +1,12 @@
+---@class UFlightPlanGenerator:UObject
+---@field OnFlyaway:fun()
+---@field OnArriveAirdropLoc:fun(Loc:FVector)
+---@field OnAirpathGenerateComplete:fun(order:FAirDropOrder)
+---@field OnAirdropConfigComplete:fun(Order:FAirDropOrder)
+---@field OnAirplaneSpawn:fun(_airplane:AAirDropPlane)
+---@field MakeFlightPlan:fun(ActorComp:UActorComponent)
+---@field FlightPathGenerator UFlightPathGenerator
+---@field AirdropFactory UAirdropFactory
+---@field AirplaneFactory UAirplaneFactory
+---@field DropLoc FVector
+---@field airplane AAirDropPlane

@@ -1,0 +1,5 @@
+---@class UUGCTakePhotoComponent:UActorComponent
+---@field AddCombinationSecurityTask:fun(InActor:AActor,ProjectionMode:ECameraProjectionMode,FovOrOrthoWidth:float,IsForceOffset:bool,InOffsetVec:FVector)
+---@field AddTakePhotoTask:fun(TakePhotoParams:ULuaArrayHelper,ProjectionMode:ECameraProjectionMode,FovOrOrthoWidth:float):ULuaArrayHelper
+---@field TakePhotoCompletedDelegate ULuaMulticastDelegateTakePhotoCompletedDelegate
+---@field CaptureComponent USceneCaptureComponent2D

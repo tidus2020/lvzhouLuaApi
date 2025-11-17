@@ -1,0 +1,12 @@
+---@class USTGISObjectAction_ShowUI:USTExtreGISActionBase
+---@field OnActionStarted:fun()
+---@field bRemoveUI bool
+---@field WidgetName FString
+---@field OuterName FString
+---@field bUseContains bool
+---@field LogicManager FName
+---@field TotalTryTimes int32
+---@field ZOrder int32
+---@field AnchorData FAnchorData
+---@field CustomMessage FString
+---@field SyncRemoveUI bool

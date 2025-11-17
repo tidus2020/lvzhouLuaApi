@@ -1,0 +1,44 @@
+---@class ASTQuadrupedCharacter:ASTExtraZombieCharacter
+---@field OnRep_BackpackItems:fun()
+---@field SetBackpackItems:fun(NewItems:ULuaArrayHelper)
+---@field GetVehicleSkillHandle:fun():UVehicleWarDogsSkillHandle
+---@field SetLeanOut:fun(InbLeanOut:bool)
+---@field SetShowInVehicle:fun(InbShow:bool)
+---@field SetVehicleSeatIndex:fun(InVehicle:ASTExtraVehicleBase,InSeatIndex:int32)
+---@field StartJumpVault:fun()
+---@field IsInNoWaterVolume:fun():bool
+---@field OnRep_WaterObj:fun()
+---@field GetWaterObj:fun():AWaterSwimActor
+---@field LeaveWater:fun(WaterObject:AWaterSwimActor)
+---@field EnterWater:fun(WaterObject:AWaterSwimActor,bForce:bool)
+---@field SetWalkSpeedDirectly:fun(InMaxWalkSpeed:float)
+---@field BodyBoxComp UBoxComponent
+---@field bApplyDamageAsAI bool
+---@field isInWater bool
+---@field WaterObj AWaterSwimActor
+---@field SwimComp USTQuadrupedCharacterSwimComp
+---@field SwimUpRate float
+---@field MaterialCheckInterval float
+---@field MinimumSpeedWhenEnableCheck float
+---@field LegBoneNames ULuaArrayHelper
+---@field NotifySurfaceMap ULuaMapHelper
+---@field MaterialSwitchGroup FString
+---@field NotifyAkEventMap ULuaMapHelper
+---@field bNeedTestVaultEndPoint bool
+---@field bWalkDownPlatform bool
+---@field bVaultEndLocationReachedPathDestination bool
+---@field OnStartJumpVault ULuaMulticastDelegateOnStartJumpVault
+---@field bPassCharacter bool
+---@field PassCharacterClasses ULuaArrayHelper
+---@field PushCharacterSpeed float
+---@field bPushCharacterJump bool
+---@field bCheckOverlapWithBox bool
+---@field CheckOverlapWithDistanceExtraValue float
+---@field bNeedPassWhenFallToCharacter bool
+---@field PassedCharacters ULuaArrayHelper
+---@field PushedCharacters ULuaArrayHelper
+---@field bShowInVehicle bool
+---@field bLeanOut bool
+---@field VehicleSeatIndex int32
+---@field Vehicle ASTExtraVehicleBase
+---@field BackpackItems ULuaArrayHelper

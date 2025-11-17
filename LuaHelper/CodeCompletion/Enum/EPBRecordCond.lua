@@ -1,0 +1,23 @@
+---@class EPBRecordCond
+---@field Default int32
+---@field RatingID int32
+---@field IDIP_OpenID int32
+---@field MatchRoom int32
+---@field IDIP_All int32
+---@field Security int32
+---@field IDIP_Single int32
+---@field CompetitionOnline int32
+---@field WeishiWonderful int32
+---@field WechatLive int32
+---@field IsRoomMode int32
+---@field WechatSocial int32
+---@field MachineLearningAI int32
+---@field TrueSight int32
+---@field Security_LiveReplay int32
+---@field IDIP_Live int32
+---@field Camp int32
+---@field LiveReplayParser int32
+---@field CampLive int32
+---@field DS_SecurityLive int32
+---@field UGCReplay int32
+---@field Max int32

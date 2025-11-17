@@ -1,0 +1,9 @@
+---@class FAnimalGroupRespawnConfig
+---@field AnimalType EAnimalType
+---@field AnimalGroupRespawnNumProbability ULuaArrayHelper
+---@field NoBlueCircleRadius float
+---@field CheckPlayerRadius float
+---@field EndRespawnTime float
+---@field TryFindSpawnLocNum int32
+---@field ValidTraceActorIncludeName ULuaArrayHelper
+---@field AnimalGenerateOffset FVector

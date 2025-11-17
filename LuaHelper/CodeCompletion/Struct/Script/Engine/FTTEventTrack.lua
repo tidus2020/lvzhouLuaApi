@@ -1,0 +1,2 @@
+---@class FTTEventTrack
+---@field CurveKeys UCurveFloat

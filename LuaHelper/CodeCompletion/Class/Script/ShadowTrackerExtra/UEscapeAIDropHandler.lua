@@ -1,0 +1,5 @@
+---@class UEscapeAIDropHandler:UObject
+---@field OnAIDeliveryConductedResult:fun(Result:int32,IsTriggeredByTimeout:bool,DeliveryAI:AFakePlayerAIController,DeliveryTarget:ASTExtraPlayerCharacter)
+---@field ReceivedPlayerEscapedSettle:fun(PlayerController:ASTExtraPlayerController,Reason:uint8)
+---@field ReceivedPlayerKilled:fun(PlayerKey:uint64,KillerKey:uint64,bIsAI:bool)
+---@field Tick:fun(DeltaTime:float)

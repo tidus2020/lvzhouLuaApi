@@ -1,0 +1,3 @@
+---@class UUAEProductionLine:UObject
+---@field Interval float
+---@field GenerateCountEveryPeriod int32

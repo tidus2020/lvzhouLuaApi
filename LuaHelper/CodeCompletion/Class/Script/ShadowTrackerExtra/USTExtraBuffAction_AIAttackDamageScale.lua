@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_AIAttackDamageScale:USTExtraBuffAction
+---@field AddValue float

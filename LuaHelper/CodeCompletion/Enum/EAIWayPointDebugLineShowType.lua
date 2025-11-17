@@ -1,0 +1,4 @@
+---@class EAIWayPointDebugLineShowType
+---@field AIWayPointDebugLineShowNone int32
+---@field AIWayPointDebugLineShowSelectedOnly int32
+---@field AIWayPointDebugLineShowAll int32

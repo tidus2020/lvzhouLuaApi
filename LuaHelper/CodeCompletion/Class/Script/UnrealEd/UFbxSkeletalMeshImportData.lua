@@ -1,0 +1,15 @@
+---@class UFbxSkeletalMeshImportData:UFbxMeshImportData
+---@field ImportContentType EFBXImportContentType
+---@field LastImportContentType EFBXImportContentType
+---@field bUpdateSkeletonReferencePose uint8
+---@field bUseT0AsRefPose uint8
+---@field bPreserveSmoothingGroups uint8
+---@field bImportMeshesInBoneHierarchy uint8
+---@field bIgnoreTriangleOrderOptimization uint8
+---@field bImportMorphTargets uint8
+---@field MaxInfluencesToClamp int32
+---@field MinWeightToClamp float
+---@field ThresholdPosition float
+---@field ThresholdTangentNormal float
+---@field ThresholdUV float
+---@field bOverrideBoneNumberLimit uint8

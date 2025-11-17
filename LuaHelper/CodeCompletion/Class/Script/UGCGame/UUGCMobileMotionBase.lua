@@ -1,0 +1,9 @@
+---@class UUGCMobileMotionBase:UObject
+---@field ReposMotion:fun(OutDeltaTransform:FTransform):FTransform
+---@field ResetMotion:fun()
+---@field TickMotion:fun(Time:float,OutMove:FVector,OutRotate:FVector,OutScale:FVector):FVector:FVector:FVector
+---@field CreateMotion fun(Outer:UObject,MotionType:EUGCMobileMotionCompType,MotionIndex:int32,MotionTickInterval:float,MotionConfigData:FUGCMobileMotionConfigData):UUGCMobileMotionBase
+---@field MotionIndex uint8
+---@field MotionSpace EUGCMobileMotionCompSpace
+---@field State EUGCMobileMotionState
+---@field StateTempTime double

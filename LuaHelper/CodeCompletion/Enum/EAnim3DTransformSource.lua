@@ -1,0 +1,3 @@
+---@class EAnim3DTransformSource
+---@field EAnim3DTransformSource_Animation int32
+---@field EAnim3DTransformSource_Manual int32

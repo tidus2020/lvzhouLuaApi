@@ -1,0 +1,4 @@
+---@class EUGCMInstigatorType
+---@field Player int32
+---@field Vehicle int32
+---@field Primitive int32

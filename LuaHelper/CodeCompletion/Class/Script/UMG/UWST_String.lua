@@ -1,0 +1,2 @@
+---@class UWST_String:UWigetSkinType
+---@field Value FString

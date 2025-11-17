@@ -1,0 +1,6 @@
+---@class UPythonProjectItem:UObject
+---@field Type EPythonProjectItemType
+---@field Name FString
+---@field Extension FString
+---@field Path FString
+---@field Children ULuaArrayHelper

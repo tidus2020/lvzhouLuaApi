@@ -1,0 +1,2 @@
+---@class AUAEActorMap:AInfo
+---@field ActorsMap ULuaMapHelper

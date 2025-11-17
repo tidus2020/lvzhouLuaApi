@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_TeamInfo:UEventDataCollectionKeys
+---@field GetTeammateUIds fun(ReturnValue:FString)
+---@field GetTeammateOpenIds fun(ReturnValue:FString)
+---@field GetTeamId fun(ReturnValue:FString)

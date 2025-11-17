@@ -1,0 +1,23 @@
+---@class BP_UGCPlayerController_C:BP_STExtraPlayerController_C
+---@field UGCPreReceiveBeginPlay_Lua:fun()
+---@field UnloadModeLogo:fun()
+---@field LoadModeLogo:fun()
+---@field RegisterUGCMainUI:fun()
+---@field LocalResponseMultiModeMatch:fun(Result:FString,SubUGCKey:int32,Address:FString,Port:int32)
+---@field LocalRequestMultiModeMatch:fun(SubUGCKey:int32)
+---@field ReturnPlayerIsGrayHideWaterMark:fun()
+---@field ReturnIsGray:fun()
+---@field OnPlayerControllerDestroyed:fun(DestroyedActor:AActor)
+---@field UnregisterPlayerControllerDestroyedDelegate:fun()
+---@field RegisterPlayerControllerDestroyedDelegate:fun()
+---@field OnPlayerPostLoginDelegate:fun(PlayerController:APlayerController)
+---@field UnregisterPlayerPostLoginDelegate:fun()
+---@field RegisterPlayerPostLoginDelegate:fun()
+---@field GetUGCPlayerNewSeasonRankInNewGameSeason:fun(GameSeasonID:int32,PlayerSeasonID:int32,OldPlayerRank:int32):int32
+---@field ResetSeasonRankInfo:fun()
+---@field LoadUGCGMModule:fun()
+---@field UserConstructionScript:fun()
+---@field Client_ShowNewSeasonRankUI_Self BP_UGCPlayerController_C
+---@field IsGray bool
+---@field IsGrayHideWaterMark bool
+---@field MainUIClass UClass

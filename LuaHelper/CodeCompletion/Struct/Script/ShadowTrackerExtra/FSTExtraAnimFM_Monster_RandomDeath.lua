@@ -1,0 +1,3 @@
+---@class FSTExtraAnimFM_Monster_RandomDeath
+---@field DeathAnimation ULuaArrayHelper
+---@field bAlsoSetDeathDelay bool

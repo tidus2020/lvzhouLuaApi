@@ -1,0 +1,4 @@
+---@class Buff_AutoAim_C:UPersistEffectBuff
+---@field GetLuaModule:fun():FString
+---@field AimNPC bool
+---@field Config FAutoAimingTaskConfig

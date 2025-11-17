@@ -1,0 +1,5 @@
+---@class EVectorArithmeticOperationType
+---@field EVOT_Addition int32
+---@field EVOT_Subtraction int32
+---@field EVOT_Multiplication int32
+---@field EVOT_Division int32

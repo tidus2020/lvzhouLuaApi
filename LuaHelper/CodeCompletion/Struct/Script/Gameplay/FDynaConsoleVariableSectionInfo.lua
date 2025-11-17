@@ -1,0 +1,5 @@
+---@class FDynaConsoleVariableSectionInfo
+---@field Description FString
+---@field Import FString
+---@field Imports ULuaArrayHelper
+---@field Infos ULuaArrayHelper

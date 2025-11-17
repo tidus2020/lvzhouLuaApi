@@ -1,0 +1,3 @@
+---@class AEscapeTunnelLightManager:AActor
+---@field TunnelLightGropClose fun(WorldContextObject:UObject,GropID:int32)
+---@field SetTunnelLightGropClose:fun(GropID:int32)

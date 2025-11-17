@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEscapeTeamTaskEndDelegate
+---@field Add:fun(Callback:fun(TeamID:int32,TaskID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TeamID:int32,TaskID:int32),DelegateWrapper:UObject)

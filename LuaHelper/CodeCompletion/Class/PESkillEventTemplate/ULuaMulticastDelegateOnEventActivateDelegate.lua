@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEventActivateDelegate
+---@field Add:fun(Callback:fun(Event:UPESkillEventBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Event:UPESkillEventBase),DelegateWrapper:UObject)

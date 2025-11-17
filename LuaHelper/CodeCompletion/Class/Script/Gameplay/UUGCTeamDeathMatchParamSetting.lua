@@ -1,0 +1,40 @@
+---@class UUGCTeamDeathMatchParamSetting:UObject
+---@field SetCharacterParam:fun(Character:UObject)
+---@field SetGameStateParam:fun(GameState:UObject)
+---@field SetGameModeParam:fun(GameMode:UObject)
+---@field SetParam:fun(Object:UObject,InParamType:EParamType)
+---@field PlayerNumPerTeam ULuaArrayHelper
+---@field bChooseEquipment bool
+---@field TeamItemConfig ULuaArrayHelper
+---@field TeamChoosableEquipmentConfig ULuaArrayHelper
+---@field ArmsTeamItemConfig ULuaArrayHelper
+---@field BattleAreaList ULuaArrayHelper
+---@field SpawnAreaList ULuaArrayHelper
+---@field TeamHealthConfig ULuaArrayHelper
+---@field TeamSpeedScaleConfig ULuaArrayHelper
+---@field TeamGravityConfig ULuaArrayHelper
+---@field HealthRecoverBuffNameConfig ULuaArrayHelper
+---@field bCustomTeamSelection bool
+---@field ReadyStateTime int32
+---@field FightStateTime int32
+---@field TargetScore int32
+---@field RespawnWaitingTime float
+---@field RespawnInvincibleTime float
+---@field MaxPlayerNumPerTeam int32
+---@field MinPlayerNumPerTeam int32
+---@field MaxHealth int32
+---@field MinHealth int32
+---@field MaxSpeedScale float
+---@field MinSpeedScale float
+---@field MaxGravityScale float
+---@field MinGravityScale float
+---@field MaxReadyTime int32
+---@field MinReadyTime int32
+---@field MaxFightTime int32
+---@field MinFightTime int32
+---@field MaxTargetScore int32
+---@field MinTargetScore int32
+---@field MaxRespawnWaitingTime float
+---@field MinRespawnWaitingTime float
+---@field MaxRespawnInvincibleTime float
+---@field MinRespawnInvincibleTime float

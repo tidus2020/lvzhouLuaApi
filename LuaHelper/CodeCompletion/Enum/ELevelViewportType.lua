@@ -1,0 +1,11 @@
+---@class ELevelViewportType
+---@field LVT_OrthoXY int32
+---@field LVT_OrthoXZ int32
+---@field LVT_OrthoYZ int32
+---@field LVT_Perspective int32
+---@field LVT_OrthoFreelook int32
+---@field LVT_OrthoNegativeXY int32
+---@field LVT_OrthoNegativeXZ int32
+---@field LVT_OrthoNegativeYZ int32
+---@field LVT_MAX int32
+---@field LVT_None int32

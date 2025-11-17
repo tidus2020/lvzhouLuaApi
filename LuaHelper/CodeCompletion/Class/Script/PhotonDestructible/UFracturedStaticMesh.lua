@@ -1,0 +1,4 @@
+---@class UFracturedStaticMesh:UStaticMesh
+---@field FracturedMesh UFracturedMesh
+---@field UseUnDestructedTriangle uint8
+---@field DistanceFieldEightBit uint8

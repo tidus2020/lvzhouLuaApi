@@ -1,0 +1,19 @@
+---@class UUGCMobileGlobalFuncManagerComponent:UActorComponent
+---@field DestroyParticleComponent:fun(ParticleSystemComponent:UParticleSystemComponent)
+---@field SetVisibilityParticle:fun(ParticleSystemComponent:UParticleSystemComponent,IsVisibility:bool):bool
+---@field SetActiveParticle:fun(ParticleSystemComponent:UParticleSystemComponent,IsActive:bool,bReset:bool):bool
+---@field SpawnEmitterAtLocation:fun(WorldContextObject:UObject,EmitterTemplate:UParticleSystem,SpawnLocation:FVector,SpawnRotation:FRotator,bAutoDestroy:bool):UParticleSystemComponent
+---@field SpawnEmitterAttachedToActor:fun(EmitterTemplate:UParticleSystem,AttachToComponent:USceneComponent,AttachPointName:FName,Location:FVector,Rotation:FRotator,Scale:FVector,LocationType:EAttachLocation,bAutoDestroy:bool):UParticleSystemComponent
+---@field OnUserQualitySettingChanged:fun(renderlevel:int32)
+---@field SetOptFinalAllItemCost:fun(Occupy:int32)
+---@field GetOptFinalAllItemCost:fun():int32
+---@field SetFinalAllItemCost:fun(Occupy:int32)
+---@field GetFinalAllItemCost:fun():int32
+---@field ShowGMPanel:fun()
+---@field PostDragToSpawnActor:fun(Actor:AActor,IsDelayCollisionDisplay:bool)
+---@field PostDragActorFinish:fun(Actor:AActor)
+---@field GetGlobalVisibility:fun():bool
+---@field GetGlobalCollisionDisplay:fun():bool
+---@field SetGlobalVisibility:fun(Flag:bool)
+---@field SetGlobalCollisionDisplay:fun(Flag:bool)
+---@field ParticleLimitConfigList ULuaArrayHelper

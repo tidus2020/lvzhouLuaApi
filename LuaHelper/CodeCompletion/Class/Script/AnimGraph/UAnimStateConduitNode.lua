@@ -1,0 +1,2 @@
+---@class UAnimStateConduitNode:UAnimStateNodeBase
+---@field BoundGraph UEdGraph

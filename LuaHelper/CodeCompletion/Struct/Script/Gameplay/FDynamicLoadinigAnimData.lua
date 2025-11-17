@@ -1,0 +1,5 @@
+---@class FDynamicLoadinigAnimData
+---@field AnimType EDynamicLoadingAnimType
+---@field PoseAnim_Stand FChararacterPoseAnimData
+---@field PoseAnim_Crouch FChararacterPoseAnimData
+---@field PoseAnim_Prone FChararacterPoseAnimData

@@ -1,0 +1,1 @@
+---@class BP_Pistol_Flaregun_BattleItemHandle_IPDJS_C:BP_Pistol_Flaregun_BattleItemHandle_C

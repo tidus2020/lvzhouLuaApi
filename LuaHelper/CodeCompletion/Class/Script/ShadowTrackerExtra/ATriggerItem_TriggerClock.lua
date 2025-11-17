@@ -1,0 +1,7 @@
+---@class ATriggerItem_TriggerClock:ATriggerBase
+---@field Start:fun()
+---@field ClockTag FString
+---@field IsStartOnBegin bool
+---@field TriggerSecondsArray ULuaArrayHelper
+---@field TimerHandle_Trigger FTimerHandle
+---@field CurSecondsArrayIndex int32

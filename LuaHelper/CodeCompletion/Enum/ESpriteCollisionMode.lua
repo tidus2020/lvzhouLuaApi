@@ -1,0 +1,4 @@
+---@class ESpriteCollisionMode
+---@field None int32
+---@field Use2DPhysics int32
+---@field Use3DPhysics int32

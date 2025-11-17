@@ -1,0 +1,4 @@
+---@class FBigWorldCrossDSTaskParams
+---@field TaskID int64
+---@field Progress int64
+---@field TargetProgress int64

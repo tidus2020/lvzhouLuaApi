@@ -1,0 +1,5 @@
+---@class UAnimNotifyState_OverrideMeshShiftParam:UAnimNotifyState
+---@field NotifyEnd_NonAnim_OverrideMeshShiftParam fun(InTriggerActor:AActor,InAnimOverrideMeshShiftParam:FMeshShiftParam)
+---@field NotifyBegin_NonAnim_OverrideMeshShiftParam fun(InTriggerActor:AActor,InAnimOverrideMeshShiftParam:FMeshShiftParam)
+---@field bEnableTickDetect bool
+---@field AnimOverrideMeshShiftParam FMeshShiftParam

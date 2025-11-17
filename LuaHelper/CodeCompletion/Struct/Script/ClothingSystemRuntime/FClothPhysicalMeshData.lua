@@ -1,0 +1,12 @@
+---@class FClothPhysicalMeshData
+---@field Vertices ULuaArrayHelper
+---@field Normals ULuaArrayHelper
+---@field Indices ULuaArrayHelper
+---@field MaxDistances ULuaArrayHelper
+---@field BackstopDistances ULuaArrayHelper
+---@field BackstopRadiuses ULuaArrayHelper
+---@field InverseMasses ULuaArrayHelper
+---@field BoneData ULuaArrayHelper
+---@field MaxBoneWeights int32
+---@field NumFixedVerts int32
+---@field SelfCollisionIndices ULuaArrayHelper

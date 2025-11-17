@@ -1,0 +1,7 @@
+---@class FUGCCommonItemSimpleStruct
+---@field SpecificID int32
+---@field Count int32
+---@field AddTime int32
+---@field ExpireTime int32
+---@field IsExpired bool
+---@field IsNew int32

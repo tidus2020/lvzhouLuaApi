@@ -1,0 +1,24 @@
+---@class UAvatarSubSystem:UObject
+---@field AvatarSubSystemIsActive:fun():bool
+---@field OnRep_Active:fun()
+---@field ExcludeTagsHasAnyTag:fun(InContainer:FGameplayTagContainer):bool
+---@field GetOwnerActor:fun():AActor
+---@field DeactiveSystem:fun()
+---@field ActiveSystem:fun()
+---@field GetWorld:fun():UWorld
+---@field ShouldTick:fun():bool
+---@field TickSubSystem:fun(DeltaTime:float)
+---@field ReleaseSubSystem:fun()
+---@field InitSubSystem:fun(InOwnerAvatarComp:UAvatarComponent)
+---@field bActive bool
+---@field bReplicatedActive bool
+---@field DefaultCreationMethod EAvatarSubSystemCreationMethod
+---@field bShouldAcitivateOnCreation bool
+---@field bShouldTick bool
+---@field AvatarSubSystemTags FGameplayTagContainer
+---@field ExcludeTags FGameplayTagContainer
+---@field OwnerAvatarComp UAvatarComponent
+---@field bOverride_InitSubSystem bool
+---@field bOverride_ReleaseSubSystem bool
+---@field bOverride_TickSubSystem bool
+---@field bOverride_ShouldTick bool

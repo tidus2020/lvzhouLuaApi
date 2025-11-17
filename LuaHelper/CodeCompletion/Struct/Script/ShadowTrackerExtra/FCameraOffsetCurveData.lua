@@ -1,0 +1,5 @@
+---@class FCameraOffsetCurveData
+---@field DataName FName
+---@field RelativeLocationOffsetCurve UCurveVector
+---@field TargetArmLengthAdditiveOffsetCurve UCurveFloat
+---@field SocketOffsetCurve UCurveVector

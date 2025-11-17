@@ -1,0 +1,32 @@
+---@class UBulletMovementComponent:UProjectileMovementComponent
+---@field IgnoreBounceReflectOnce:fun()
+---@field ResetTickDelay:fun()
+---@field ResumeMoveAfterImpactWithNoLost:fun()
+---@field ForceStop:fun()
+---@field CalculateConsistentPathPositionCommon fun(InFlyTime:float,InLaunchSpeed:FVector,InLaunchPosition:FVector,InNoGravityDistance:float,InGravityZ:float):FVector
+---@field PrepareConsistentFly:fun(InShootWeapon:ASTExtraShootWeapon,InInitLaunchSpeed:FVector,InInitLaunchPosition:FVector,InGravityScaleSpecific:float,InNoGravityDistance:float)
+---@field CheckEnableConsistentPathFlyMode:fun():bool
+---@field ComputeMoveDeltaInternal:fun(InVelocity:FVector,DeltaTime:float):FVector
+---@field PostComputeMoveDeltaInternal:fun(InVelocity:FVector,DeltaTime:float)
+---@field PreComputeMoveDeltaInternal:fun(InVelocity:FVector,DeltaTime:float)
+---@field MaxBounces int32
+---@field bEnableExtraSphereCollision bool
+---@field ExtraSphereCollisioConfig FBulletExtraSphereCollisioConfig
+---@field NumBounces_PRIVATE int32
+---@field bResumeMoveAfterImpactWithNoLostFlag bool
+---@field bHasTickDelayedOneFrame bool
+---@field bIgnoreBounceReflectOnce bool
+---@field bLaunchWithConsistentPathFlyMode bool
+---@field InitLaunchSpeed FVector
+---@field InitLaunchPosition FVector
+---@field GravityScaleSpecific float
+---@field CurTotalMoveTime float
+---@field CurTotalMoveDis float
+---@field NoGravityDistance float
+---@field bCheckBodyInstance bool
+---@field bEnableTickDelayForOneFrame bool
+---@field bNeedStopWhenImpact bool
+---@field LastUpdateComponentBeforeStop USceneComponent
+---@field LastVelocityBeforeStop FVector
+---@field mf_MovedTime float
+---@field OnBulletPhysicsVolumeChangedDelegate ULuaMulticastDelegateOnBulletPhysicsVolumeChangedDelegate

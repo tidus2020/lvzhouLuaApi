@@ -1,0 +1,3 @@
+---@class FHTML5LevelTransitions
+---@field MapFrom FFilePath
+---@field MapTo FFilePath

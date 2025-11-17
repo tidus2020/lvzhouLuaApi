@@ -1,0 +1,71 @@
+---@class UTransformTangYongSkill:UPersistEffectWithState
+---@field MulticastProjectileMovementBegin_BP:fun()
+---@field MulticastProjectileMovementBegin:fun()
+---@field OnRep_MasterSkill:fun()
+---@field GetAlongStackPlayerUIDs:fun():ULuaArrayHelper
+---@field GetTransformSkillAlongStack:fun():ULuaArrayHelper
+---@field GetGlobalData:fun():UTransformTangYongGlobalData
+---@field IsCharacterProjectileMoving:fun():bool
+---@field SimulateLerpCannonRotation:fun()
+---@field OnRep_ServerCannonRotation:fun(LastRotation:FRotator)
+---@field RequestCancelPrepareLaunch:fun()
+---@field ServerUpdateCannonRotation:fun(ClientRotation:FRotator)
+---@field RequestLaunch:fun(InRotation:FRotator)
+---@field RequestPrepareLaunch:fun()
+---@field OnRep_NetSyncData:fun()
+---@field GetCapsuleHalfHeightByStackIndex:fun(InSelfIndex:int32,InStackHeight:int32):float
+---@field BreakStack:fun()
+---@field QuitStack:fun(bTeleport:bool)
+---@field RequestQuitStack:fun(bTeleport:bool)
+---@field RequestStackOnAnotherPawn:fun()
+---@field RequestCancelTransform:fun()
+---@field GetScaledConfigCapsuleRadius:fun():float
+---@field GetScaledConfigCapsuleHalfHeight:fun():float
+---@field GetRestoreRootCapsuleSize:fun(OutHalfHeight:float,OutRadius:float):bool,float,float
+---@field RefreshCharacterRootCapsuleSize:fun()
+---@field RefreshStackMemberCapsuleSize:fun()
+---@field StackOnPlayerPawn:fun(PrevPlayerPawn:ASTExtraBaseCharacter)
+---@field CanStackOnPlayerPawn:fun(PrevPlayerPawn:ASTExtraBaseCharacter):bool
+---@field GetMeshComponentFromPlayerPawn:fun(InPlayerPawn:ASTExtraBaseCharacter):USkeletalMeshComponent
+---@field TickMeshAttachment:fun()
+---@field SetRootCapsuleSize:fun(InHalfHeight:float,InRadius:float)
+---@field SetWeaponHidden:fun(bIsHidden:bool)
+---@field SetAvatarHidden:fun(bIsHidden:bool)
+---@field bTickAvatarHidden bool
+---@field bTickWeaponHidden bool
+---@field bTickAdjustCapsuleSize bool
+---@field bTickMeshAttachment bool
+---@field bLaunchRotateCharacter bool
+---@field bLaunchRotateController bool
+---@field bSimulateLerpCannonRotation bool
+---@field bDefaultProjectileViewRotation bool
+---@field bCanCancelTransformOnProjectileMoving bool
+---@field CantStackTipID int32
+---@field CapsuleHalfHeight float
+---@field CapsuleRadius float
+---@field CanStackRadius float
+---@field AttachSocketOffset float
+---@field LaunchCDTotalTime float
+---@field DisableFallingDamageTime float
+---@field LaunchVelocity float
+---@field LaunchRotationTolerance float
+---@field LaunchAdditionalPitch float
+---@field MeshScale float
+---@field UpdateServerCannonRotationInterval float
+---@field LaunchPitchRange FVector2D
+---@field TangYongMeshTag FName
+---@field AttachSocketNameList ULuaArrayHelper
+---@field MeshAttachToSelfStates ULuaArrayHelper
+---@field CheckTransBlockChannels ULuaArrayHelper
+---@field TeleportBoxExtent FVector
+---@field DontLerpCannonDeltaRotThreshold FRotator
+---@field ProjectileAdditiveViewRotation FRotator
+---@field GlobalDataClass UClass
+---@field NetSyncData FTransformTangYongNetSyncData
+---@field MasterSkill UTransformTangYongSkill
+---@field PrevSkill UTransformTangYongSkill
+---@field PostSkill UTransformTangYongSkill
+---@field CachedSkeletalMesh USkeletalMeshComponent
+---@field ServerCannonRotation FRotator
+---@field LastServerCannonRotation FRotator
+---@field LastReceivedCannonServerRotationTime float

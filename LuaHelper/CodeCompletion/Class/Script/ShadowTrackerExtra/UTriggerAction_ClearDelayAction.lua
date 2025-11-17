@@ -1,0 +1,2 @@
+---@class UTriggerAction_ClearDelayAction:UTriggerAction
+---@field TriggerNames ULuaArrayHelper

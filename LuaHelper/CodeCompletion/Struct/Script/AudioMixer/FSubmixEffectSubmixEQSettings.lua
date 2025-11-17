@@ -1,0 +1,2 @@
+---@class FSubmixEffectSubmixEQSettings
+---@field EQBands ULuaArrayHelper

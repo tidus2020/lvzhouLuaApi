@@ -1,0 +1,2 @@
+---@class FTReuseFakeItemPool
+---@field fakeItemList ULuaArrayHelper

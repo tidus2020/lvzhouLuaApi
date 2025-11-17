@@ -1,0 +1,3 @@
+---@class UBlueprintEditorProjectSettings:UDeveloperSettings
+---@field bUseCompilationManager uint8
+---@field bSkipUnneededDependencyCompilation uint8

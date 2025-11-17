@@ -1,0 +1,5 @@
+---@class FDestructibleChunkParameters
+---@field bIsSupportChunk bool
+---@field bDoNotFracture bool
+---@field bDoNotDamage bool
+---@field bDoNotCrumble bool

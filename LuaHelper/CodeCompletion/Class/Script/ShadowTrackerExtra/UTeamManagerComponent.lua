@@ -1,0 +1,4 @@
+---@class UTeamManagerComponent:UGameModeBaseComponent
+---@field RemoveMember:fun(TeamId:int32,Member:AActor)
+---@field AddMember:fun(TeamId:int32,Member:AActor)
+---@field GetTeam:fun(TeamId:int32):APxgTeam

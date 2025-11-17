@@ -1,0 +1,39 @@
+---@class AZombieGameState:ASTExtraGameStateBase
+---@field IsValideZombieWave:fun(ZombieWaveIndex:int32):bool
+---@field BroadcastFirstPickUpFlare:fun(PlayerName:FString)
+---@field NotifyGameStatePlayerPickUpFlare:fun(PlayerName:FString)
+---@field GetHelicopterList:fun(OutList:ULuaArrayHelper):ULuaArrayHelper
+---@field RemoveEvacuationHelicopterFromArray:fun(InHelicopter:ARescueHelicopterBase)
+---@field AddEvacuationHelicopterToArray:fun(InHelicopter:ARescueHelicopterBase)
+---@field IsActorInFlareOwnerArray:fun(InActor:AActor):bool
+---@field RemoveFlareOwnerFromArray:fun(FlareOwner:AActor)
+---@field AddNewFlareOwnerToArray:fun(FlareOwner:AActor)
+---@field BroadcastHideMonsterBox:fun(MonsterBoxIndex:int32)
+---@field BroadcastShowMonsterBox:fun(MonsterBoxIndex:int32,MonsterBoxLocation:FVector)
+---@field BroadcastFinishZombieWave:fun()
+---@field BroadcastStartZombieWave:fun()
+---@field BroadcastWarningZombieWave:fun(time:float)
+---@field BroadcastZombieTimerTips:fun(TipsID:FString)
+---@field BroadcastSearchRangeConfirmed:fun()
+---@field BroadcastPlayerUseEvacuationFlare:fun(PlayerName:FString)
+---@field OnRep_EvacuationFlareLocChange:fun()
+---@field OnRep_EscapeCountingDown:fun()
+---@field OnRep_HelicopterNum:fun()
+---@field OnRep_EscapedHelicopterNum:fun()
+---@field EscapedHelicopterNum int32
+---@field HelicopterNum int32
+---@field EscapeCountingDown int32
+---@field EvacuationFlareLocArray ULuaArrayHelper
+---@field OnZombieWaveWarning ULuaMulticastDelegateOnZombieWaveWarning
+---@field OnZombieWaveStart ULuaMulticastDelegateOnZombieWaveStart
+---@field OnShowMonsterBox ULuaMulticastDelegateOnShowMonsterBox
+---@field OnHideMonsterBox ULuaMulticastDelegateOnHideMonsterBox
+---@field OnZombieWaveListChange ULuaMulticastDelegateOnZombieWaveListChange
+---@field OnZombieTimerTipsReceive ULuaMulticastDelegateOnZombieTimerTipsReceive
+---@field ShrinkMetaData UShrinkMetaData
+---@field ZombieWaveInfoList ULuaArrayHelper
+---@field RainforceGrenadeCount int32
+---@field EvacuationFlareOwnerArray ULuaArrayHelper
+---@field EvacuationHelicopterArray ULuaArrayHelper
+---@field LastUseEvacuationFlarePlayerName FString
+---@field FirstPickEvacuationFlarePlayerName FString

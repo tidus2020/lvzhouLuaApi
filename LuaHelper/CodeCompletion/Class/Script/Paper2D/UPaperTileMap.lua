@@ -1,0 +1,21 @@
+---@class UPaperTileMap:UObject
+---@field MapWidth int32
+---@field MapHeight int32
+---@field TileWidth int32
+---@field TileHeight int32
+---@field PixelsPerUnrealUnit float
+---@field SeparationPerTileX float
+---@field SeparationPerTileY float
+---@field SeparationPerLayer float
+---@field SelectedTileSet UPaperTileSet
+---@field Material UMaterialInterface
+---@field TileLayers ULuaArrayHelper
+---@field CollisionThickness float
+---@field SpriteCollisionDomain ESpriteCollisionMode
+---@field ProjectionMode ETileMapProjectionMode
+---@field HexSideLength int32
+---@field BodySetup UBodySetup
+---@field AssetImportData UAssetImportData
+---@field SelectedLayerIndex int32
+---@field BackgroundColor FLinearColor
+---@field LayerNameIndex int32

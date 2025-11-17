@@ -1,0 +1,8 @@
+---@class FCustomTeamLogoAndColor
+---@field TeamNo int32
+---@field TeamName FString
+---@field TeamLogoPath FString
+---@field TeamColor FColor
+---@field PlayerColor FColor
+---@field CornerMarkPath FString
+---@field TeamLogoTexture ULuaMapHelper

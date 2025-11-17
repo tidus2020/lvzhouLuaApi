@@ -1,0 +1,3 @@
+---@class FMonsterClimbData
+---@field ClimbPhase EMonsterClimbPhase
+---@field ClimbLocZ float

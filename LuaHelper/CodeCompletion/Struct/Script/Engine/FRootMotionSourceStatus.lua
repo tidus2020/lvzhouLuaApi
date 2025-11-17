@@ -1,0 +1,2 @@
+---@class FRootMotionSourceStatus
+---@field Flags uint8

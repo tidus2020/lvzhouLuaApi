@@ -1,0 +1,5 @@
+---@class FDeliverControlRatingConfig
+---@field Rating int32
+---@field InnerRadius1 float
+---@field InnerRadius2 float
+---@field OuterRadius float

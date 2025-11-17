@@ -1,0 +1,16 @@
+---@class FFaceController
+---@field Name FName
+---@field SymmetryBoneList ULuaArrayHelper
+---@field UnsymmetryBoneList ULuaArrayHelper
+---@field SymmetryBonePositionMinValueList ULuaArrayHelper
+---@field SymmetryBoneqRotationMinValueList ULuaArrayHelper
+---@field SymmetryBoneScaleMinValueList ULuaArrayHelper
+---@field SymmetryBonePositionMaxValueList ULuaArrayHelper
+---@field SymmetryBoneqRotationMaxValueList ULuaArrayHelper
+---@field SymmetryBoneScaleMaxValueList ULuaArrayHelper
+---@field UnsymmetryBonePositionMinValueList ULuaArrayHelper
+---@field UnsymmetryBoneqRotationMinValueList ULuaArrayHelper
+---@field UnsymmetryBoneScaleMinValueList ULuaArrayHelper
+---@field UnsymmetryBonePositionMaxValueList ULuaArrayHelper
+---@field UnsymmetryBoneqRotationMaxValueList ULuaArrayHelper
+---@field UnsymmetryBoneScaleMaxValueList ULuaArrayHelper

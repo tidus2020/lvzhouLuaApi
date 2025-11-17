@@ -1,0 +1,7 @@
+---@class UBTTask_GetRandomLocation:UBTTaskNode
+---@field AlwaysSuccess bool
+---@field Radius float
+---@field bUseRadiusBB bool
+---@field RadiusBB FBlackboardKeySelector
+---@field InOriginLoc FBlackboardKeySelector
+---@field OutTargetRandomLoc FBlackboardKeySelector

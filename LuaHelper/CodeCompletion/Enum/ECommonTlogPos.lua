@@ -1,0 +1,5 @@
+---@class ECommonTlogPos
+---@field Zero int32
+---@field EventTargetPosition int32
+---@field EventPlayerPosition int32
+---@field Max int32

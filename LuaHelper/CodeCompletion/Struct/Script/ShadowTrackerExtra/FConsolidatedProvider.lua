@@ -1,0 +1,4 @@
+---@class FConsolidatedProvider
+---@field ParentA UScreenAppearanceProvider
+---@field ParentB UScreenAppearanceProvider
+---@field ConsolidatedProvider UScreenAppearanceProvider

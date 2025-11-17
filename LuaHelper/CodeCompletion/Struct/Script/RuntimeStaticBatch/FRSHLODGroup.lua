@@ -1,0 +1,2 @@
+---@class FRSHLODGroup
+---@field Components ULuaArrayHelper

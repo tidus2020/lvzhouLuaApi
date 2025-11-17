@@ -1,0 +1,116 @@
+---@class UUGCMobileCoreDriver:UActorComponent
+---@field CleanDynamicActor:fun(InActor:AActor)
+---@field InitDynamicActor:fun(InActor:AActor)
+---@field FindCachedActorClassByItemID:fun(ItemID:int32):UClass
+---@field CacheActorClassByItemID:fun(ItemID:int32,BaseActorClass:UClass)
+---@field CreateDynamicActorWithItemID:fun(ItemID:int32,World:UWorld):AActor
+---@field CreateDynamicActor:fun(ActorClass:UClass,World:UWorld):AActor
+---@field ShutdownRSHBatcher:fun()
+---@field GetActorCombiner:fun():UUGCMobileActorCombiner
+---@field GetRSHBatcher:fun():UUGCMobileRSHBatcher
+---@field DelayInitClientInReplay:fun()
+---@field SetMapLevelInReplay:fun(InLevelInfo:FLevelInstanceInfo)
+---@field GetISMBatcher:fun():AUGCMobileISMBatcher
+---@field GetWorldKillZ:fun():int32
+---@field SetWorldKillZ:fun(KillZ:int32)
+---@field RemoveRTEActor:fun(Actor:AActor,bForceDestroy:bool)
+---@field AddRTEActor:fun(Actor:AActor)
+---@field CreateRTEActor:fun(SpawnParameters:FUGCMobileSpawnParameters):AActor
+---@field GetEventActionManager:fun(EventScopeType:EUGCMobileEventScopeType):UUGCMobileEventActionManager
+---@field GetObjectPool:fun():UUGCMobileObjectPool
+---@field GetArchiveManager:fun():UUGCMobileArchiveManager
+---@field GetMaterialManager:fun():UUGCMobileMaterialManager
+---@field GetActorManager:fun():UUGCMobileActorManager
+---@field GetConfigCenter:fun():UUGCMobileConfigCenter
+---@field GetServerTimeStamp:fun():int64
+---@field MergeUGCData:fun(InDelta:ULuaArrayHelper):EUGCMobileDataIOResult
+---@field DiffUGCData:fun(InUGCData1:ULuaArrayHelper,InUGCData2:ULuaArrayHelper,OutDelta:ULuaArrayHelper):EUGCMobileDataIOResult,ULuaArrayHelper
+---@field StringToUGCData:fun(InString:FString,OutUGCData:ULuaArrayHelper):EUGCMobileDataIOResult,ULuaArrayHelper
+---@field UGCDataToString:fun(InUGCData:ULuaArrayHelper,OutString:FString):EUGCMobileDataIOResult,FString
+---@field ImportUGCDataAsString:fun(InString:FString):EUGCMobileDataIOResult
+---@field ExportUGCDataAsString:fun(OutString:FString):EUGCMobileDataIOResult,FString
+---@field ImportUGCData:fun(InUGCData:ULuaArrayHelper):EUGCMobileDataIOResult
+---@field ExportUGCData:fun(OutUGCData:ULuaArrayHelper):EUGCMobileDataIOResult,ULuaArrayHelper
+---@field OnRep_NetSpawnedActorInfoArray:fun()
+---@field OnRep_MapActorDestroyedFlags:fun()
+---@field CleanNetSpawnedActorInfoArray:fun()
+---@field MakeNetSpawnedActorInfoArray:fun()
+---@field MarkMapActorDestroyedFlag:fun(InActor:AActor)
+---@field GetIsPlayingMap:fun():bool
+---@field HasInitialized:fun():bool
+---@field GetMapLevel:fun():ULevel
+---@field MakeMapLevelName:fun():FString
+---@field SetMapLevelVisible:fun(bVisible:bool)
+---@field BuildMapLevel:fun()
+---@field LoadTemplateLevels:fun()
+---@field GetEnvType:fun():EUGCMobileEnvType
+---@field GetPlayMapActors:fun():ULuaArrayHelper
+---@field BroadcastInitialized:fun()
+---@field OnNavmeshReady:fun(NavData:ANavigationData)
+---@field PrepareNavmesh:fun()
+---@field CanBuildNavmesh:fun():bool
+---@field CheckConditionalSpawnValid:fun(ClassPath:FString,FoundActors:ULuaArrayHelper):bool
+---@field ReceivePostRebuildMap:fun()
+---@field ReceiveEndPlayMap:fun():bool
+---@field ReceivePlayMap:fun():bool
+---@field ReceivePostInitialize:fun()
+---@field ReceiveLogout:fun(PC:APlayerController)
+---@field ReceiveLogin:fun(PC:APlayerController)
+---@field CreateAlwaysExistingActors:fun(ExistingActors:ULuaArrayHelper):ULuaArrayHelper
+---@field FinalizeInitializeEventAction:fun()
+---@field StartInitializeEventAction:fun()
+---@field FinalizeInitialize:fun()
+---@field StartInitialize:fun()
+---@field PostInitialize:fun()
+---@field PreInitialize:fun()
+---@field DispatchEndPlayMap:fun()
+---@field DispatchBeginPlayMap:fun()
+---@field EndPlayMap:fun()
+---@field PlayMap:fun()
+---@field CleanRTEMap:fun()
+---@field CleanMap:fun()
+---@field DispatchPostRebuildMap:fun(Context:FUGCMobileRebuildMapContext,Actors:ULuaArrayHelper):ULuaArrayHelper
+---@field RebuildMap:fun(Reason:EUGCMobileRebuildMapReason,Flags:ERebuildMapFlags,bMultipleFrames:bool):bool
+---@field SaveMap:fun():bool
+---@field UpdateMap:fun():bool
+---@field InitMapFailed:fun()
+---@field InitMapFinished:fun()
+---@field InitMap:fun():bool
+---@field GetCurrentArchiveStatus:fun():EUGCMMapStatus
+---@field InitClient:fun(Params:FUGCMobileCoreDriverInitClientParams)
+---@field InitDS:fun(Params:FUGCMobileCoreDriverInitDSParams)
+---@field OnGameOver:fun()
+---@field Logout:fun(PC:APlayerController)
+---@field Login:fun(PC:APlayerController)
+---@field ReceivedOpenBunch:fun()
+---@field MapLevelPackage FString
+---@field AlwaysExistingActorClasses ULuaArrayHelper
+---@field DefaultSpawnActorClasses ULuaArrayHelper
+---@field ConditionalSpawnActorClasses ULuaArrayHelper
+---@field NativeActorClasses ULuaArrayHelper
+---@field bBuildRuntimeNavmesh bool
+---@field ConfigCenter UUGCMobileConfigCenter
+---@field ConfigCenterClass UClass
+---@field ActorManager UUGCMobileActorManager
+---@field ArchiveManager UUGCMobileArchiveManager
+---@field ObjectPool UUGCMobileObjectPool
+---@field MaterialManager UUGCMobileMaterialManager
+---@field RTEEventActionManager UUGCMobileEventActionManager
+---@field GameEventActionManager UUGCMobileEventActionManager
+---@field OpenBunch FUGCMobileOpenBunch
+---@field NetSpawnedActorInfoArray ULuaArrayHelper
+---@field MapActorDestroyedFlags ULuaArrayHelper
+---@field bHasInitialized bool
+---@field bIsPlayingMap bool
+---@field MapLevel ULevel
+---@field MapLevelStreaming ULevelStreaming
+---@field EnvType EUGCMobileEnvType
+---@field bHasDispatchedBeginPlayMap bool
+---@field PreviewEpoch int32
+---@field DynamicIndex int32
+---@field ISMBatcher AUGCMobileISMBatcher
+---@field NetLoadOnClientChildActor ULuaArrayHelper
+---@field RSHBatcher UUGCMobileRSHBatcher
+---@field ActorCombiner UUGCMobileActorCombiner
+---@field CachedBaseActorClassMap ULuaMapHelper
+---@field AllLoadingUIStates ULuaArrayHelper

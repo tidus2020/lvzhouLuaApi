@@ -1,0 +1,4 @@
+---@class FCharaterAvatarMaterialEffectState
+---@field bIsPawnState bool
+---@field PawnStateValue EPawnState
+---@field CharacterAvatarStateValue ECharacterAvatarState

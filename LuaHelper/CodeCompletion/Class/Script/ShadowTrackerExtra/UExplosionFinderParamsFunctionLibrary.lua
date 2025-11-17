@@ -1,0 +1,3 @@
+---@class UExplosionFinderParamsFunctionLibrary:UBlueprintFunctionLibrary
+---@field BreakFindParams fun(FindParams:FExplosionFinderParams,Origin:FVector,Direction:FVector,Causer:AActor,Instigator:AController,RangeScale:float,EffectScale:float,IgnoredActors:ULuaArrayHelper,IgnoredComponents:ULuaArrayHelper):FVector:FVector:AActor:AController:float:float:ULuaArrayHelper:ULuaArrayHelper
+---@field MakeFindParams fun(Origin:FVector,Direction:FVector,Context:UObject,Causer:AActor,Instigator:AController,RangeScale:float,EffectScale:float,IgnoredActors:ULuaArrayHelper,IgnoredComponents:ULuaArrayHelper):FExplosionFinderParams

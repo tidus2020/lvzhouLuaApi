@@ -1,0 +1,3 @@
+---@class EEvaluationMethod
+---@field Static int32
+---@field Swept int32

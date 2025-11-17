@@ -1,0 +1,11 @@
+---@class UFlightPathGenerator:UObject
+---@field MakeFlightPath:fun():EExecuteAirDropOrderResult
+---@field Departure FVector
+---@field Destination FVector
+---@field DropLoc FVector
+---@field PreDropLength float
+---@field FlyingHeight float
+---@field FlyingSpeed float
+---@field AirDropOrder FAirDropOrder
+---@field ActorComp UActorComponent
+---@field AirpathGenerateComplete ULuaMulticastDelegateAirpathGenerateComplete

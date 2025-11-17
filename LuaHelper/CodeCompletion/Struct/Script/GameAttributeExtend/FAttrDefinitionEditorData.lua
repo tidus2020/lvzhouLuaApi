@@ -1,0 +1,6 @@
+---@class FAttrDefinitionEditorData
+---@field AttrGroupName FName
+---@field GroupEnumName FName
+---@field bIsNativeAttr bool
+---@field bSupportDerivedAttr bool
+---@field AttrCategory EGameAttributeCategory

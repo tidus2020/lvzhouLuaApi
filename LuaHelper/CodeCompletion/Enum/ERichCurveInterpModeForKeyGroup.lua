@@ -1,0 +1,3 @@
+---@class ERichCurveInterpModeForKeyGroup
+---@field Group_Continuous int32
+---@field Group_Transient int32

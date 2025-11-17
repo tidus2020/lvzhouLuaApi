@@ -1,0 +1,3 @@
+---@class FAIShootingPoseOffsetDetailInfo
+---@field shootingPose EAIShootingPose
+---@field offsetInfo FVector

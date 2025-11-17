@@ -1,0 +1,7 @@
+---@class WolfKind
+---@field wolf_Day int32
+---@field wolf_Night int32
+---@field werewolf int32
+---@field werewolf_Tank int32
+---@field werewolf_Venom int32
+---@field werewolf_Detonation int32

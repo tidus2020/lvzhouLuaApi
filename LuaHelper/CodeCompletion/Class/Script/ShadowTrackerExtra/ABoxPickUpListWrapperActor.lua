@@ -1,0 +1,2 @@
+---@class ABoxPickUpListWrapperActor:APickUpListWrapperActor
+---@field ModifyPickUpDataList:fun(DataList:ULuaArrayHelper)

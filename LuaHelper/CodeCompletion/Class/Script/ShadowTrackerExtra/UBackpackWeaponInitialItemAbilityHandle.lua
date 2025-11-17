@@ -1,0 +1,3 @@
+---@class UBackpackWeaponInitialItemAbilityHandle:UBackpackWeaponAbilityHandle
+---@field GameModeIDs ULuaArrayHelper
+---@field Items ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FHideAndSeekMainItemGroupCount_TabRes
+---@field ID int32
+---@field GroupID int32
+---@field Count int32

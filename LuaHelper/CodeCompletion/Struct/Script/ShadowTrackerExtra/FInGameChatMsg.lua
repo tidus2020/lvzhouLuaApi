@@ -1,0 +1,13 @@
+---@class FInGameChatMsg
+---@field playerName FString
+---@field playerIdentifier uint32
+---@field msgContent FString
+---@field msgID int32
+---@field audioID int32
+---@field hitValid bool
+---@field hitPosition FVector
+---@field itemIDOnGround int32
+---@field MsgType QuickChatType
+---@field BPEnumSpecificType uint8
+---@field TargetPlayerKey FString
+---@field bHighlight bool

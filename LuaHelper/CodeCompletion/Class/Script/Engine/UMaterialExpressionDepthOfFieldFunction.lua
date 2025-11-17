@@ -1,0 +1,3 @@
+---@class UMaterialExpressionDepthOfFieldFunction:UMaterialExpression
+---@field FunctionValue EDepthOfFieldFunctionValue
+---@field Depth FExpressionInput

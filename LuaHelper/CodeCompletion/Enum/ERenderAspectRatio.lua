@@ -1,0 +1,3 @@
+---@class ERenderAspectRatio
+---@field Sixteen_To_Nine int32
+---@field Three_To_Two int32

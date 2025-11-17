@@ -1,0 +1,4 @@
+---@class FNetworkFailureInfo
+---@field World UWorld
+---@field NetDriver UNetDriver
+---@field ErrorMessage FString

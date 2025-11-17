@@ -1,0 +1,3 @@
+---@class ECommMiniMapScaleType
+---@field ECM_Multiple int32
+---@field ECM_Add int32

@@ -1,0 +1,2 @@
+---@class FAvatarNamedMatSlotCutConfig
+---@field MatCutConditionMap ULuaMapHelper

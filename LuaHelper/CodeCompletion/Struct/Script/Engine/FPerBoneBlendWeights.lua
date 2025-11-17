@@ -1,0 +1,2 @@
+---@class FPerBoneBlendWeights
+---@field BoneBlendWeights ULuaArrayHelper

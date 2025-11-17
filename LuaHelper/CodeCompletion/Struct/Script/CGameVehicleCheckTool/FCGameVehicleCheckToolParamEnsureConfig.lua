@@ -1,0 +1,5 @@
+---@class FCGameVehicleCheckToolParamEnsureConfig
+---@field ObjectName FString
+---@field ParamName FString
+---@field ParamValue FString
+---@field ParamType ECustomParamType

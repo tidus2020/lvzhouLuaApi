@@ -1,0 +1,4 @@
+---@class EMoveDebugDrawFlag
+---@field MVDebugDraw_None int32
+---@field MVDebugDraw_Path int32
+---@field MVDebugDraw_Any int32

@@ -1,0 +1,9 @@
+---@class FAirDropResource
+---@field AirdropBoxMesh UStaticMesh
+---@field AirdropBoxMaterial UMaterialInstance
+---@field AirdropParachuteMesh UStaticMesh
+---@field AirdropParachuteMaterial UMaterialInstance
+---@field AirdropSmoke UParticleSystem
+---@field AirdropFlash UParticleSystem
+---@field bRandomParachuteMaterial bool
+---@field AirdropParachuteMaterialsPath ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class UAkAudioPlayErrorReport:UAkAudioErrorReportBase
+---@field TickIntervel float
+---@field FrameReportTime int32

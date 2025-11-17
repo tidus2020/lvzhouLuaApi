@@ -1,0 +1,2 @@
+---@class FJumpLimitor
+---@field ShovelAddit float

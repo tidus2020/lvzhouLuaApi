@@ -1,0 +1,2 @@
+---@class UCustomCameraComponent:UCameraComponent
+---@field InterpToTargetFov:fun(Fov:float,InterpSpeed:float)

@@ -1,0 +1,3 @@
+---@class ADocumentationActor:AActor
+---@field DocumentLink FString
+---@field Billboard UMaterialBillboardComponent

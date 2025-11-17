@@ -1,0 +1,7 @@
+---@class FIngameFriendChatMsg
+---@field name FString
+---@field content FString
+---@field isSelf bool
+---@field msgType int32
+---@field bReply bool
+---@field ExtraParams FIngameFriendChatMsgExtraParams

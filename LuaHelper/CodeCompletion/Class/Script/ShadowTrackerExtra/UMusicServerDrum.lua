@@ -1,0 +1,2 @@
+---@class UMusicServerDrum:UMusicServerCompBase
+---@field MusicPlayer UMusicClientDrum

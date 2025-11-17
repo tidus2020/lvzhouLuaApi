@@ -1,0 +1,2 @@
+---@class UTranslationPickerSettings:UObject
+---@field bSubmitTranslationPickerChangesToLocalizationService bool

@@ -1,0 +1,2 @@
+---@class AVREditorBaseActor:AActor
+---@field VRMode UVREditorMode

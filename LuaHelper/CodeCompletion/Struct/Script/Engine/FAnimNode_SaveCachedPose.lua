@@ -1,0 +1,4 @@
+---@class FAnimNode_SaveCachedPose
+---@field Pose FPoseLink
+---@field CachePoseName FName
+---@field GlobalWeight float

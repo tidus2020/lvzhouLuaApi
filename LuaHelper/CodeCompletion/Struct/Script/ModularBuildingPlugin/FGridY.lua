@@ -1,0 +1,2 @@
+---@class FGridY
+---@field GridsByY ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class EPathInterpType
+---@field PIT_Line int32
+---@field PIT_Curve int32

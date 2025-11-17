@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSingleConditionReady
+---@field Add:fun(Callback:fun(InCondition:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InCondition:FString),DelegateWrapper:UObject)

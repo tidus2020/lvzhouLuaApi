@@ -1,0 +1,5 @@
+---@class EStereoLayerShape
+---@field SLSH_QuadLayer int32
+---@field SLSH_CylinderLayer int32
+---@field SLSH_CubemapLayer int32
+---@field SLSH_MAX int32

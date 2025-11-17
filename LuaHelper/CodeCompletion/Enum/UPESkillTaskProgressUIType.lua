@@ -1,0 +1,3 @@
+---@class UPESkillTaskProgressUIType
+---@field UPESkillTaskProgressUIType_CountDown int32
+---@field UPESkillTaskProgressUIType_Bar int32

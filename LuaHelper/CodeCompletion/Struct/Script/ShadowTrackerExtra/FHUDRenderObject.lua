@@ -1,0 +1,7 @@
+---@class FHUDRenderObject
+---@field bHidden bool
+---@field RenderPriority float
+---@field Position FVector2D
+---@field Size FVector2D
+---@field RenderColor FLinearColor
+---@field RenderOpacity float

@@ -1,0 +1,6 @@
+---@class FPCWidgetConfig
+---@field bIsSelf bool
+---@field WidgetName FName
+---@field EscConfig FEscConfig
+---@field MouseCursorConfig FMouseCursorConfig
+---@field InputControlConfig FInputControlConfig

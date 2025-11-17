@@ -1,0 +1,7 @@
+---@class EWeaponSpecialSoundType
+---@field EWeaponSpecialSoundType_LoadBullet int32
+---@field EWeaponSpecialSoundType_ChangeMagazine int32
+---@field EWeaponSpecialSoundType_MagIn int32
+---@field EWeaponSpecialSoundType_MagOut int32
+---@field EWeaponSpecialSoundType_PullBolt int32
+---@field EWeaponSpecialSoundType_LocalShellDrop int32

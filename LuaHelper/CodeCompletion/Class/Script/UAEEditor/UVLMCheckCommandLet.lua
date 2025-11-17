@@ -1,0 +1,2 @@
+---@class UVLMCheckCommandLet:UCommandlet
+---@field MapsToCheck ULuaArrayHelper

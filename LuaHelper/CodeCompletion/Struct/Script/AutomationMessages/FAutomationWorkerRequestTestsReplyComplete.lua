@@ -1,0 +1,2 @@
+---@class FAutomationWorkerRequestTestsReplyComplete
+---@field Tests ULuaArrayHelper

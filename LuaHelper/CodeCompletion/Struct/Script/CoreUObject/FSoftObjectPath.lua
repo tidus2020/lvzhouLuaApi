@@ -1,0 +1,3 @@
+---@class FSoftObjectPath
+---@field AssetPathName FName
+---@field SubPathString FString

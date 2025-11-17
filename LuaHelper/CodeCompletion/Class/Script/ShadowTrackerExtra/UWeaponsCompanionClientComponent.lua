@@ -1,0 +1,14 @@
+---@class UWeaponsCompanionClientComponent:UActorComponent
+---@field TickHoldAudioEvent:fun(now:float)
+---@field HoldAudioEvent:fun(Event:UAkAudioEvent)
+---@field OnAsyncLoadVoice:fun(assPath:FSoftObjectPath,playerKey:uint32,eventName:FString)
+---@field LoadAndPlayVoice:fun(playerKey:uint32,voicePath:FString,eventName:FString)
+---@field EndPlayVoice:fun(task:FWeaponsCompanionVoiceTask)
+---@field RealPlayVoice:fun(task:FWeaponsCompanionVoiceTask):FWeaponsCompanionVoiceTask
+---@field GetPlayingTaskRemainingTime:fun(playingTask:FWeaponsCompanionVoiceTask,now:float):float
+---@field PlayVoice:fun(playerKey:uint32,voiceID:int32,voiceIndex:int32,score:int32,baseScore:int32)
+---@field WeaponsCompanionVoicePackTable UUAEDataTable
+---@field PlayingVoice ULuaMapHelper
+---@field WaitVoice ULuaMapHelper
+---@field ErrorMessageSet ULuaSetHelper
+---@field AudioEventHoldList ULuaArrayHelper

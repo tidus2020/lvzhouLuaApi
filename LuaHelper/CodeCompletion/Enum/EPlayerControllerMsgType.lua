@@ -1,0 +1,2 @@
+---@class EPlayerControllerMsgType
+---@field EPMT_MAX int32

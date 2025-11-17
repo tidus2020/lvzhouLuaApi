@@ -1,0 +1,5 @@
+---@class UFlakeOccluder:UObject
+---@field SubOccluders_Serialize ULuaArrayHelper
+---@field NumQuads int32
+---@field OcclusionWeight float
+---@field GeomKey FString

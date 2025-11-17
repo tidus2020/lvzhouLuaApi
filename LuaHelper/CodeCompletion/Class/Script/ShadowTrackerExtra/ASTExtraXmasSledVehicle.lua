@@ -1,0 +1,74 @@
+---@class ASTExtraXmasSledVehicle:ASTExtraVehicleBase
+---@field UpdateSledSeatsViewYawLimit:fun()
+---@field OnRep_CurTargetStation:fun()
+---@field CheckIfSeatsIsEmpty:fun()
+---@field OnSledHitOtherActor:fun()
+---@field DelayDestroyOnSledStop:fun()
+---@field CallServerSetSledDeparture:fun()
+---@field OnServerReceiveSledDeparture:fun(param:ULuaArrayHelper,InController:APlayerController)
+---@field OnRep_SledUniqueID:fun()
+---@field CalcFlightRouteByBusStationIdx:fun(SledStationPath:ULuaArrayHelper):bool
+---@field DestroyOrbittingBox:fun()
+---@field TrySwitchWeather:fun(Passenger:ASTExtraBaseCharacter,SwitchOn:bool)
+---@field TryOpenParachute:fun(Passenger:ASTExtraBaseCharacter)
+---@field DeactivateSledBoostEffect:fun()
+---@field OnRep_ActivateSledBoostEffect:fun()
+---@field BoostSledReset:fun()
+---@field BoostSledMaxVelocity:fun(InBoostValue:float)
+---@field S2C_ClientDrawDebugFlightRoute:fun(InFlightRoute:ULuaArrayHelper)
+---@field OnRep_CurFlyingStageChanged:fun()
+---@field ClientExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ClientEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerExitVehicle:fun(InCharacter:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field SledVelocity float
+---@field MaxVelocity float
+---@field BoostVelocity float
+---@field Acceleration float
+---@field PassingVelocity float
+---@field FlightRoute ULuaArrayHelper
+---@field RotateRadius float
+---@field FlightClimbLandCurve UCurveFloat
+---@field ClimbLandDistance float
+---@field ClimbLandHeight float
+---@field StationInOutDistance float
+---@field StationParkingTime float
+---@field CurDestIdx int32
+---@field CurFlyingStage SledFlyingStage
+---@field LastFlyingStage SledFlyingStage
+---@field OnSledStageChanged ULuaMulticastDelegateOnSledStageChanged
+---@field BoostFxTime float
+---@field BoostCameraOffset FCameraOffsetData
+---@field Sfx_SledBGM UAkAudioEvent
+---@field Sfx_SledStopBGM UAkAudioEvent
+---@field Sfx_SledRunLoop FSTExtraVehicleSfxLoop
+---@field OpenParachuteSpeed float
+---@field ParachuteMinHeight float
+---@field ParachuteMaxHeight float
+---@field OverlapOffset FVector
+---@field SledPassengers ULuaArrayHelper
+---@field ChangeWeatherHeight float
+---@field RotatingBox UClass
+---@field MaxGiftNum int32
+---@field MinOrbitRadius float
+---@field MaxOrbitRadius float
+---@field SpawnDistance float
+---@field MaxSpawnHeightOffset float
+---@field MinSpawnHeightOffset float
+---@field SpawnInterval float
+---@field MaxOrbitTime float
+---@field DebugGiftOrbit bool
+---@field EnterWithFriendEventID int32
+---@field SledUniqueID int32
+---@field SpawnedByStationIdx int32
+---@field SledSpawnRelativeLocation FVector
+---@field SledPassRelativeLocation FVector
+---@field SledStationMgr ASledStationMarkManager
+---@field DestroySledTime float
+---@field bCanInteract bool
+---@field CurTargetStation FEndStationInfo
+---@field TimeElapsedSinceSpawned float
+---@field SledHalfSize FVector
+---@field ValidSledsHitDistance float
+---@field WaitingToDestroyDelay float
+---@field bNeedDrawFlightRoute bool

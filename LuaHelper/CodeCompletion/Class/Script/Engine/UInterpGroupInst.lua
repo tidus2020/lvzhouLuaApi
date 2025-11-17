@@ -1,0 +1,4 @@
+---@class UInterpGroupInst:UObject
+---@field Group UInterpGroup
+---@field GroupActor AActor
+---@field TrackInst ULuaArrayHelper

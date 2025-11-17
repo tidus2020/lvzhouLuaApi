@@ -1,0 +1,2 @@
+---@class FUAESkillAction_BroadcastStringEventParamStruct
+---@field EventStrings ULuaArrayHelper

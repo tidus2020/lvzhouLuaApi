@@ -1,0 +1,26 @@
+---@class AConcertLight:AActor
+---@field SetEnable:fun(Enable:bool)
+---@field BPEnableFlash:fun()
+---@field BPSetFlashRate:fun()
+---@field BPSetZoom:fun()
+---@field BPSetLightingParam:fun()
+---@field BPSetRotation:fun()
+---@field bAllowRotate bool
+---@field HorizontalRotationRange FVector2D
+---@field HorizontalRotationTime float
+---@field HorizontalRotateAcceleration float
+---@field VerticalRotationRange FVector2D
+---@field VerticalRotationTime float
+---@field VerticalRotateAcceleration float
+---@field FlashFrequencyRange FVector2D
+---@field bHasRealLight bool
+---@field Yaw float
+---@field Roll float
+---@field LightColor FLinearColor
+---@field StartFlash float
+---@field FlashRate float
+---@field Intensity float
+---@field Offset float
+---@field EnableFlashConfigNum uint8
+---@field bEnableFlash bool
+---@field bEnable bool

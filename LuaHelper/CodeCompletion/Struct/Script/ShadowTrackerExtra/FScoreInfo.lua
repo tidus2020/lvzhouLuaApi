@@ -1,0 +1,3 @@
+---@class FScoreInfo
+---@field CreditsID int32
+---@field Score int32

@@ -1,0 +1,3 @@
+---@class EOwnerType
+---@field EOwnerType_Item int32
+---@field EOwnerType_Weapon int32

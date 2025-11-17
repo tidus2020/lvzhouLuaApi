@@ -1,0 +1,1 @@
+---@class BP_Sniper_Kar98k_BattleItemHandle_SDR_Lobby_C:UBackpackWeaponHandle

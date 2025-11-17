@@ -1,0 +1,3 @@
+---@class EBasicKeyOperation
+---@field Set int32
+---@field NotSet int32

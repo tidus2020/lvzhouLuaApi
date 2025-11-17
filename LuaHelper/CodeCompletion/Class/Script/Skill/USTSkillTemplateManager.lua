@@ -1,0 +1,2 @@
+---@class USTSkillTemplateManager:UObject
+---@field SkillInstancedTemplateMap ULuaMapHelper

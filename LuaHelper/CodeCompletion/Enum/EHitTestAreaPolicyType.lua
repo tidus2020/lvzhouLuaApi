@@ -1,0 +1,3 @@
+---@class EHitTestAreaPolicyType
+---@field UnknowType int32
+---@field CircularHitTestArea int32

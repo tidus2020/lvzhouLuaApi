@@ -1,0 +1,4 @@
+---@class FCACRuleSpecificFingerTypeData
+---@field CurFrameNumber uint32
+---@field CurFingerIndex int32
+---@field bIsCombinedStr bool

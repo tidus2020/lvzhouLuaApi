@@ -1,0 +1,6 @@
+---@class EMVVMBindingMode
+---@field OneTimeToDestination int32
+---@field OneWayToDestination int32
+---@field TwoWay int32
+---@field OneTimeToSource int32
+---@field OneWayToSource int32

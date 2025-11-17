@@ -1,0 +1,12 @@
+---@class UTargetKeyOperation:UObject
+---@field ToString:fun():FString
+---@field IsReachable:fun():bool
+---@field IsValidate:fun():bool
+---@field DebugDraw:fun(debugColor:FColor,isPersist:bool)
+---@field TaskRemoved:fun()
+---@field Awake:fun()
+---@field Finish:fun():EOperationRunResult
+---@field Update:fun(DeltaTime:float):EOperationRunResult
+---@field Start:fun():EOperationRunResult
+---@field PawnOwner ASTExtraBaseCharacter
+---@field Target ASTExtraBaseCharacter

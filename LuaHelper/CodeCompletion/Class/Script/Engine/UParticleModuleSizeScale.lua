@@ -1,0 +1,5 @@
+---@class UParticleModuleSizeScale:UParticleModuleSizeBase
+---@field SizeScale FRawDistributionVector
+---@field EnableX uint8
+---@field EnableY uint8
+---@field EnableZ uint8

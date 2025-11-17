@@ -1,0 +1,26 @@
+---@class UDolphinDancerAnimInstance:USubAnimInstanceBase_Activity
+---@field CalcIdle:fun()
+---@field CalcBrake:fun()
+---@field OnStateChange_C:fun(State:EDolphinDancerState)
+---@field MeshShiftCompensation FBoneRetargetMeshShiftCompensation
+---@field Pawn_C ASTExtraBaseCharacter
+---@field DolphinComponent_C UDolphinDancerComponent
+---@field OwnerCharacterMesh_C USkeletalMeshComponent
+---@field State_C EDolphinDancerState
+---@field bIsSimulated_C bool
+---@field bNeedBagMesh_C bool
+---@field TransformedVelocity_C FVector
+---@field TransformedVelocityLength_C float
+---@field LastFrameTransformedVelocity_C FVector
+---@field LastFrameTransformedVelocityNormal_C FVector
+---@field bNitrogen_C bool
+---@field bIsBrake_C bool
+---@field Acceleration_C FVector
+---@field AccelerationLength_C float
+---@field BagMesh_C USkeletalMeshComponent
+---@field bBagMeshValid_C bool
+---@field JumpCurrentCount_C int32
+---@field bInFallingState_C bool
+---@field BrakeTimestemp_C float
+---@field Now_C float
+---@field IdleTimestemp_C float

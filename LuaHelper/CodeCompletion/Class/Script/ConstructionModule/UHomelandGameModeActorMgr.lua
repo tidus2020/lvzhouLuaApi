@@ -1,0 +1,7 @@
+---@class UHomelandGameModeActorMgr:UHomeGameModeActorMgrBase
+---@field PlayerRequestExitConstructionMode:fun(PlayerController:ASTExtraPlayerController,HomeID:int64):bool
+---@field PlayerRequestEnterConstructionMode:fun(PlayerController:ASTExtraPlayerController,HomeID:int64):bool
+---@field DestroyHomelandInstance:fun(HomeID:int64)
+---@field FinalizeHomelandInstanceCreation:fun(HomeID:int64)
+---@field CreateHomelandInstance:fun(HomeID:int64)
+---@field HomelandLookupTable ULuaMapHelper

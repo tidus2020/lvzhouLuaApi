@@ -1,0 +1,12 @@
+---@class USTExtraSCA_SubmitFOVToServer:USightActionNode
+---@field SubmitSyncData:fun()
+---@field OnScopeZoomChange:fun(WeaponID:int32,ScopeID:int32,LastValue:float,NewValue:float)
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field bSyncDataImmedate bool
+---@field LastZoomValue float
+---@field LastSyncZoomTime float
+---@field ToleranceZoom float
+---@field LastFOVValue float
+---@field LastSyncFOVTime float
+---@field ToleranceFOV float
+---@field SyncInterval float

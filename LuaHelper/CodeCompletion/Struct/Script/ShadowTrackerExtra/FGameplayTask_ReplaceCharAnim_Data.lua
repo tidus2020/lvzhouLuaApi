@@ -1,0 +1,4 @@
+---@class FGameplayTask_ReplaceCharAnim_Data
+---@field AnimDataList ULuaArrayHelper
+---@field JumpAnimDataList ULuaArrayHelper
+---@field AnimLayer EAnimLayerType

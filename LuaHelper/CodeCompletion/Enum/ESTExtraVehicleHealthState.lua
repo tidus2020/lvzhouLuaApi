@@ -1,0 +1,5 @@
+---@class ESTExtraVehicleHealthState
+---@field VHS_Good int32 @ 载具健康状态
+---@field VHS_Smoking int32 @ 载具健康状态
+---@field VHS_Burning int32 @ 载具健康状态
+---@field VHS_Destroyed int32 @ 载具健康状态

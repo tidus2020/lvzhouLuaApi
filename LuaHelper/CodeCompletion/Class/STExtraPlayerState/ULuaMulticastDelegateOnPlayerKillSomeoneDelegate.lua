@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerKillSomeoneDelegate
+---@field Add:fun(Callback:fun(KillerPlayerState:ASTExtraPlayerState,VictimPlayerState:ASTExtraPlayerState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(KillerPlayerState:ASTExtraPlayerState,VictimPlayerState:ASTExtraPlayerState),DelegateWrapper:UObject)

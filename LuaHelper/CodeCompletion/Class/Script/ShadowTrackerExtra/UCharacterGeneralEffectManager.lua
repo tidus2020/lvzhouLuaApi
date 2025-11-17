@@ -1,0 +1,111 @@
+---@class UCharacterGeneralEffectManager:UAvatarSubSystem
+---@field BP_HandleCameraModeChange:fun(InNewCameraMode:EPlayerCameraMode)
+---@field BP_OnAvatarLoadingFinished:fun(AsyncLoadID:int32,LoadAvatar:UAvatarComponent)
+---@field BP_CancelAction:fun(bForce:bool,bStateChange:bool)
+---@field BP_CanDoAction:fun():bool
+---@field BP_DoAction:fun()
+---@field BP_TryServerDoActionForUI:fun(InParticleSystemID:int32)
+---@field BP_DoActionForUI:fun(InParticleSystemID:int32)
+---@field BP_DeactivateParticleSystemComponent:fun()
+---@field BP_ActiveParticleSystemComponent:fun(bReset:bool)
+---@field BP_CheckState:fun():bool
+---@field BP_CheckMode:fun():bool
+---@field BP_CheckIsInBlackSkill:fun():bool
+---@field BP_CheckIsInBlackBuff:fun():bool
+---@field BP_CheckIsInBlackDynamicPawnState:fun():bool
+---@field BP_CheckIsInBlackPawnState:fun():bool
+---@field BP_CheckIsInWhitePawnState:fun():bool
+---@field RecoverLastRingBodyEffects:fun()
+---@field SendGeneralEffectID:fun(InUID:int64,InPlayingParticleSystemID:int64)
+---@field RefreshMainUIState:fun()
+---@field OnPersistCompDynamicStateLeave:fun(PersistComp:UPersistBaseComponent,State:FGameplayTag)
+---@field OnPersistCompDynamicStateEnter:fun(PersistComp:UPersistBaseComponent,State:FGameplayTag)
+---@field HandleSkillStopEvent:fun(InSkillIndex:int32,InStopReason:UTSkillStopReason)
+---@field HandleSkillStartEvent:fun(InSkillIndex:int32)
+---@field DoActionForReconnection:fun()
+---@field CheckShowParticleCondition:fun():bool
+---@field GetNetRoleAndName:fun():FString
+---@field OnParachuteStateChanged:fun(PreState:EParachuteState,CurState:EParachuteState)
+---@field HandleCameraModeChange:fun(InNewCameraMode:EPlayerCameraMode)
+---@field IsPlaying:fun():bool
+---@field OnAvatarLoadingFinished:fun(AsyncLoadID:int32,LoadAvatar:UAvatarComponent)
+---@field OnPlayerEnterWater:fun(bIsEnter:bool)
+---@field IsTransformInBuffByFastShape:fun(InContextObj:UObject,InIsMeltToShareBuffCheckResult:bool,InTargetTM:FTransform,InBuffName:FName,InFastShapeParam:FAvatarFastShapeParam):bool
+---@field IsParticleInBuffByFastShape:fun(InRuntimePSC:UParticleSystemComponent,InBuffName:FName,InCurParticleSelector:FParticleHiddenPlayerStateSelector):bool
+---@field SetParticleHidden:fun(InRuntimePSC:UParticleSystemComponent,InSocketName:FName,InIsHidden:bool):bool
+---@field ReMatchParticleHiddenState:fun(InCallTag:FString)
+---@field RegisterAbilityResources:fun()
+---@field RegisterAbilityHandles:fun(ItemHandleList:ULuaArrayHelper)
+---@field SetPlayingParticleSystemID:fun(InPlayingParticleSystemID:int32)
+---@field CanCancelAction:fun():bool
+---@field CancelAction:fun(bForce:bool,bStateChange:bool)
+---@field CanDoAction:fun():bool
+---@field DoAction:fun(bClick:bool)
+---@field TryServerDoActionForUI:fun(InParticleSystemID:int32)
+---@field DoActionForUI:fun(InParticleSystemID:int32)
+---@field OnCharBuffRemove:fun(BuffName:FName)
+---@field OnCharBuffAdd:fun(BuffName:FName)
+---@field HandleMovementModeChange:fun(Character:ACharacter,PrevMovementMode:EMovementMode,PreviousCustomMode:uint8)
+---@field HandleLeaveState:fun(InLeavedState:EPawnState)
+---@field HandleEnterState:fun(InEnteredState:EPawnState)
+---@field BP_UnBindDelegate:fun()
+---@field UnBindDelegate:fun()
+---@field BP_InitBindDelegate:fun()
+---@field InitBindDelegate:fun()
+---@field DeactivateParticleSystemComponent:fun()
+---@field ActiveParticleSystemComponent:fun(bReset:bool)
+---@field GetCachedAbilityHandles:fun():ULuaMapHelper
+---@field RefreshUI:fun()
+---@field CreateCachedParticleComponent:fun()
+---@field GetPlayerCharacter:fun():ASTExtraPlayerCharacter
+---@field CheckState:fun():bool
+---@field CheckMode:fun():bool
+---@field CheckIsInBlackSkill:fun():bool
+---@field CheckIsInBlackBuff:fun():bool
+---@field CheckIsInBlackDynamicPawnState:fun():bool
+---@field CheckIsInBlackPawnState:fun():bool
+---@field CheckIsInWhitePawnState:fun():bool
+---@field GetLuaModule:fun():FString
+---@field BP_Tick:fun(DeltaTime:float)
+---@field ShouldTick:fun():bool
+---@field TickSubSystem:fun(DeltaTime:float)
+---@field WhitePawnStateMask uint64
+---@field BlackPawnStateMask uint64
+---@field DisableDynamicPawnState ULuaArrayHelper
+---@field DisableSkills ULuaArrayHelper
+---@field DisableBuffs ULuaArrayHelper
+---@field ParticleHiddenBehaviorParam FParticleHiddenBehaviorParam
+---@field ClientModeIDList ULuaArrayHelper
+---@field StateName ULuaArrayHelper
+---@field bEveryFrameTick bool
+---@field bCheckEnterWater bool
+---@field TLogID int32
+---@field bOpenTick bool
+---@field CachedParticleSystemComponent UParticleSystemComponent
+---@field PlayerCharacter ASTExtraPlayerCharacter
+---@field CachedAbilityHandles ULuaMapHelper
+---@field bActiveParticleSystem bool
+---@field PlayingParticleSystemID int32
+---@field ConcernObjList ULuaArrayHelper
+---@field bBuffStateDirty bool
+---@field TickCounter int32
+---@field bOnlyShowSelfParticleSystem bool
+---@field bEnterWater bool
+---@field CacheCharacterGeneralEffectConfigList ULuaArrayHelper
+---@field bActiveSystem bool
+---@field bOverride_CheckIsInWhitePawnState bool
+---@field bOverride_CheckIsInBlackPawnState bool
+---@field bOverride_CheckIsInBlackDynamicPawnState bool
+---@field bOverride_CheckIsInBlackBuff bool
+---@field bOverride_CheckIsInBlackSkill bool
+---@field bOverride_CheckMode bool
+---@field bOverride_CheckState bool
+---@field bOverride_ActiveParticleSystemComponent bool
+---@field bOverride_DeactivateParticleSystemComponent bool
+---@field bOverride_DoActionForUI bool
+---@field bOverride_TryServerDoActionForUI bool
+---@field bOverride_DoAction bool
+---@field bOverride_CanDoAction bool
+---@field bOverride_CancelAction bool
+---@field bOverride_OnAvatarLoadingFinished bool
+---@field bOverride_HandleCameraModeChange bool

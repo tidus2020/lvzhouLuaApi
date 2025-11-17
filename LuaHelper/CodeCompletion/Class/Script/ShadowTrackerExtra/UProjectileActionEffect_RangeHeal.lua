@@ -1,0 +1,3 @@
+---@class UProjectileActionEffect_RangeHeal:UProjectileActionEffect_RangeEffectBase
+---@field HealValue FGameMagnitudeWrapper
+---@field RecoverTags FGameplayTagContainer

@@ -1,0 +1,11 @@
+---@class ATurnTablePossess:AActivityBaseActor
+---@field CacheMatchRotation:fun()
+---@field IsMatch:fun():bool
+---@field RotateSpeed float
+---@field MatchEPS float
+---@field ClientSmoothMatchEPS float
+---@field RotateRate float
+---@field bEndGame bool
+---@field CacheTargetQuat FRotator
+---@field bLerping bool
+---@field MatchRotation FRotator

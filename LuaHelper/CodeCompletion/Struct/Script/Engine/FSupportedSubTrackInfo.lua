@@ -1,0 +1,4 @@
+---@class FSupportedSubTrackInfo
+---@field SupportedClass UClass
+---@field SubTrackName FString
+---@field GroupIndex int32

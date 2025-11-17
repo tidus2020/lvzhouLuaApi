@@ -1,0 +1,4 @@
+---@class UArrayLengthExpression:UExpressionBase
+---@field SetTarget fun(ptr:FBlockyLuaHandle,target:FBlockyLuaHandle)
+---@field GetTarget fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateArrayLengthExpression fun():FBlockyLuaHandle

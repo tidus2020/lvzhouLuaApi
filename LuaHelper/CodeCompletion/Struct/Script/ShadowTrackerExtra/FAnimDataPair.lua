@@ -1,0 +1,4 @@
+---@class FAnimDataPair
+---@field PoseTypeID int32
+---@field AnimSoftPtr UAnimationAsset
+---@field AnimHardPtr UAnimationAsset

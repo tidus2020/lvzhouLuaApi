@@ -1,0 +1,13 @@
+---@class EBlockyValueType
+---@field BVT_Boolean int32
+---@field BVT_String int32
+---@field BVT_Int8 int32
+---@field BVT_UInt8 int32
+---@field BVT_Int16 int32
+---@field BVT_UInt16 int32
+---@field BVT_Int32 int32
+---@field BVT_UInt32 int32
+---@field BVT_Int64 int32
+---@field BVT_UInt64 int32
+---@field BVT_Float int32
+---@field BVT_Double int32

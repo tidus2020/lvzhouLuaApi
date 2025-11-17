@@ -1,0 +1,4 @@
+---@class ATrueSightTestActor:ACharacter
+---@field Type ETrueSightTestActorType
+---@field DataType ETrueSightDataType
+---@field TextComponent UTextRenderComponent

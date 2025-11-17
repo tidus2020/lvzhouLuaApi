@@ -1,0 +1,14 @@
+---@class FWeakNetworkClientMoveData
+---@field TimeStampDis float
+---@field TimeStamp float
+---@field InAccel FVector_NetQuantize10
+---@field ClientLoc FVector_NetQuantize100
+---@field CompressedMoveFlags uint8
+---@field ClientRoll uint8
+---@field View uint32
+---@field ClientMovementBase UPrimitiveComponent
+---@field ClientBaseBoneName FName
+---@field ClientMovementMode uint8
+---@field ExtraParams FServerMoveExtraParams
+---@field ReceiveTime float
+---@field FrameCounter uint64

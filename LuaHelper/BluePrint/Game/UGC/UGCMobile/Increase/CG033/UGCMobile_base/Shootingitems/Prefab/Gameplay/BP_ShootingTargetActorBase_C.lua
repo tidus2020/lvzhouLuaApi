@@ -1,0 +1,16 @@
+---@class BP_ShootingTargetActorBase_C:AUGCShootingTargetActor
+---@field GetLuaModule:fun():FString
+---@field SetActorReceiveShadow:fun(bReceive:bool)
+---@field SetActorCastShadow:fun(bCast:bool)
+---@field AfterTakeDamage:fun(FinalDamage:float,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,HitLoc:FVector):float
+---@field DestroyImmediately:fun()
+---@field LuaShowBulletOnPhantomUI:fun(NewParam:FVector)
+---@field ConvertHitPosToRelativeCoord:fun(HitPos:FVector):float,float,bool
+---@field UserConstructionScript:fun()
+---@field HandleClientDamageEffect:fun(Damage:float,DamageCauser:AActor,ImpactLoc:FVector)
+---@field BPHandleHealthZero:fun(EventInstigator:AController)
+---@field BoxWholeTarget UBoxComponent
+---@field ShowShootingUI bool
+---@field ShowDamageNumber bool
+---@field ForceHideShootingUI bool
+---@field IsEnable bool

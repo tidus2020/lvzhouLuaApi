@@ -1,0 +1,2 @@
+---@class UNGCondition_HasSkillReady:USTNewbieGuideConditionBase
+---@field SkillClass ULuaArrayHelper

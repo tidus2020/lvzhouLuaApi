@@ -1,0 +1,5 @@
+---@class FSubInstanceBlendData
+---@field CacheInstance UAnimInstance
+---@field BlendOutTime float
+---@field BlendOutTimeCounter float
+---@field BlendOutWeight float

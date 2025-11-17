@@ -1,0 +1,2 @@
+---@class UUGCMobileWorldCleanerSettings:UObject
+---@field ObjectHandlingPolicies ULuaArrayHelper

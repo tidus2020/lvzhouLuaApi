@@ -1,0 +1,9 @@
+---@class FAirDropPathData
+---@field AirDropIndex int32
+---@field StartLoc FVector2D
+---@field TargetLoc FVector2D
+---@field RouteWidgetRotateAngle float
+---@field RouteLengthInMap float
+---@field AirDropLocs ULuaArrayHelper
+---@field AirDropLocs3D ULuaArrayHelper
+---@field bIsDrawAirDropFlightPath bool

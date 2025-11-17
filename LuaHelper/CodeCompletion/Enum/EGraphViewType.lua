@@ -1,0 +1,5 @@
+---@class EGraphViewType
+---@field WTileView int32
+---@field WTopView int32
+---@field WStateView int32
+---@field _WMax int32

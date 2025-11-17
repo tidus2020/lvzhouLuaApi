@@ -1,0 +1,3 @@
+---@class FSubtitleCue
+---@field Text FText
+---@field Time float

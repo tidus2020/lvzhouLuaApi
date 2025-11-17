@@ -1,0 +1,6 @@
+---@class FEQSParametrizedQueryExecutionRequest
+---@field QueryTemplate UEnvQuery
+---@field QueryConfig ULuaArrayHelper
+---@field EQSQueryBlackboardKey FBlackboardKeySelector
+---@field RunMode EEnvQueryRunMode
+---@field bUseBBKeyForQueryTemplate uint8

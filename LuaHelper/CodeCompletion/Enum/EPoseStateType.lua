@@ -1,0 +1,5 @@
+---@class EPoseStateType
+---@field PoseStateType_Stand int32
+---@field PoseStateType_Crouch int32
+---@field PoseStateType_Prone int32
+---@field PoseStateType_None int32

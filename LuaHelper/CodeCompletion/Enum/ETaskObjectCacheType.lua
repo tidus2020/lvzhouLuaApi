@@ -1,0 +1,4 @@
+---@class ETaskObjectCacheType
+---@field None int32
+---@field PlayerState int32
+---@field GameState int32

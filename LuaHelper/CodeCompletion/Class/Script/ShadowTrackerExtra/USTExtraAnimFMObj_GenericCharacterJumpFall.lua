@@ -1,0 +1,4 @@
+---@class USTExtraAnimFMObj_GenericCharacterJumpFall:USTExtraAnimFMObj_GenericCharacterBase
+---@field bIsJumping bool
+---@field bIsFalling bool
+---@field bIsHitFlying bool

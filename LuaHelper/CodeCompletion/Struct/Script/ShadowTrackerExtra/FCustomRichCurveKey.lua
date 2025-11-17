@@ -1,0 +1,7 @@
+---@class FCustomRichCurveKey
+---@field InterpMode ERichCurveInterpMode
+---@field TangentMode ERichCurveTangentMode
+---@field Time float
+---@field Value float
+---@field ArriveTangent float
+---@field LeaveTangent float

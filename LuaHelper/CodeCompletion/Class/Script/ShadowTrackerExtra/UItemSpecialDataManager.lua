@@ -1,0 +1,7 @@
+---@class UItemSpecialDataManager:UObject
+---@field AddOrUpdateBloodDiamondDataAndBroadCast:fun(Key:uint64,NewData:FItemSpecialData_BloodDiamondData)
+---@field OnBloodDiamondDataChangeDelegate__DelegateSignature:fun()
+---@field GetInstance fun():UItemSpecialDataManager
+---@field BloodDiamondDataMap ULuaMapHelper
+---@field OnBloodDiamondDataChanged ULuaMulticastDelegateOnBloodDiamondDataChanged
+---@field EscapeMechaDataMap ULuaMapHelper

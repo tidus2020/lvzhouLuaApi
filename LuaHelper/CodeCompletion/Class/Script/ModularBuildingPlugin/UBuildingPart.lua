@@ -1,0 +1,7 @@
+---@class UBuildingPart:UObject
+---@field CellLocation FVector
+---@field UsedObject UObject
+---@field Center FVector
+---@field Size FVector
+---@field ThisComponent USceneComponent
+---@field CellsLocationsForInstancedComponents ULuaArrayHelper

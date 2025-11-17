@@ -1,0 +1,3 @@
+---@class ECommonRevivalTriggerType
+---@field None int32
+---@field RevivalByCommonCard int32

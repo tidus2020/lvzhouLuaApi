@@ -1,0 +1,3 @@
+---@class USTGISCondition_CustomCondition:UGISObjectCondition
+---@field FunctionSelector FGISCCF_Selector
+---@field CustomMessage FString

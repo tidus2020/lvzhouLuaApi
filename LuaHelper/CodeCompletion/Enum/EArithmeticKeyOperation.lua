@@ -1,0 +1,7 @@
+---@class EArithmeticKeyOperation
+---@field Equal int32
+---@field NotEqual int32
+---@field Less int32
+---@field LessOrEqual int32
+---@field Greater int32
+---@field GreaterOrEqual int32

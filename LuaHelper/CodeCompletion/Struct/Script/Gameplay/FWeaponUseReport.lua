@@ -1,0 +1,4 @@
+---@class FWeaponUseReport
+---@field WeaponID int32
+---@field UseTime float
+---@field ReloadCount int32

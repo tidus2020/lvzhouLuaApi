@@ -1,0 +1,3 @@
+---@class FTriggerSkillEventRPC_Param
+---@field Role ENetRole
+---@field Events ULuaArrayHelper

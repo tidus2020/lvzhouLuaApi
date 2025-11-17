@@ -1,0 +1,2 @@
+---@class UBTDecorator_UGC_AttrObserver:UBTDecorator
+---@field AttrObserverList ULuaArrayHelper

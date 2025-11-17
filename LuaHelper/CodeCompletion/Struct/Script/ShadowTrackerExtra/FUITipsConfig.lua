@@ -1,0 +1,5 @@
+---@class FUITipsConfig
+---@field UITipsTime float
+---@field TipsID int32
+---@field bNeedNewbieGuide bool
+---@field bUITipsNotify bool

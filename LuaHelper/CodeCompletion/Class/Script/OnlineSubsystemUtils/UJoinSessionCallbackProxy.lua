@@ -1,0 +1,4 @@
+---@class UJoinSessionCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field JoinSession fun(WorldContextObject:UObject,PlayerController:APlayerController,SearchResult:FBlueprintSessionResult):UJoinSessionCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

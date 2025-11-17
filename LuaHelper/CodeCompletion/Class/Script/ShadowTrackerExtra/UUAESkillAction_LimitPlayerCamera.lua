@@ -1,0 +1,12 @@
+---@class UUAESkillAction_LimitPlayerCamera:UUAESkillAction
+---@field MinRotator FRotator
+---@field MaxRotator FRotator
+---@field bDisableControllerYawRotation bool
+---@field SetMinMaxEnabled bool
+---@field ForceFollowCamera bool
+---@field bDoUnDoOnReset bool
+---@field bNeedSetFreeCameraOnUnDo bool
+---@field ResetToRotation FRotator
+---@field LimitPlayerCameraViewPitchLimit FString
+---@field LimitPlayerCameraViewYawLimit FString
+---@field LimitPlayerCameraViewRollLimit FString

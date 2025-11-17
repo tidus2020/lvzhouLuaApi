@@ -1,0 +1,7 @@
+---@class ENetDormancy
+---@field DORM_Never int32
+---@field DORM_Awake int32
+---@field DORM_DormantAll int32
+---@field DORM_DormantPartial int32
+---@field DORM_Initial int32
+---@field DORN_MAX int32

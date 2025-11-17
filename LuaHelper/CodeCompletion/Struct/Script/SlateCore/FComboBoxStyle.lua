@@ -1,0 +1,6 @@
+---@class FComboBoxStyle
+---@field ComboButtonStyle FComboButtonStyle
+---@field PressedSlateSound FSlateSound
+---@field SelectionChangeSlateSound FSlateSound
+---@field PressedSound_DEPRECATED FName
+---@field SelectionChangeSound_DEPRECATED FName

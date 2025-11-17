@@ -1,0 +1,8 @@
+---@class UItemGeneratorBySingleClass:UItemGeneratorComponent
+---@field GenerateSpotOnTick:fun(DeltaTime:float)
+---@field ItemGenerateSpawnClass FItemGenerateSpawnClass
+---@field ExcludeMapName ULuaArrayHelper
+---@field SingleItemDistance int32
+---@field PreLoadedMapCount int32
+---@field ExcludeLocation FVector
+---@field ExcludeRadius int32

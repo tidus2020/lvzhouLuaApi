@@ -1,0 +1,14 @@
+---@class UWaterfallScrollView:UPanelWidget
+---@field RefreshLayout:fun(index:int32)
+---@field ScrollToStart:fun()
+---@field Clear:fun()
+---@field Fill:fun()
+---@field WidgetStyle FScrollBoxStyle
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field TemplateWidget UClass
+---@field ItemCount int32
+---@field ColumnCount int32
+---@field onReachTop ULuaMulticastDelegateonReachTop
+---@field onReachBottom ULuaMulticastDelegateonReachBottom
+---@field ConsumeMouseWheel EConsumeMouseWheel
+---@field AllowOverscroll bool

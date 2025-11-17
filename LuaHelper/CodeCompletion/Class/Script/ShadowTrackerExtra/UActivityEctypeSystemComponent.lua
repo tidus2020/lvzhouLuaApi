@@ -1,0 +1,11 @@
+---@class UActivityEctypeSystemComponent:UActorComponent
+---@field OnSwitchingOut:fun(PC:AUAEPlayerController)
+---@field GetEctypeDataMap:fun():ULuaArrayHelper
+---@field IsInEctype:fun(PC:ASTExtraPlayerController):bool
+---@field CanTriggerEctype:fun(PC:ASTExtraPlayerController):bool
+---@field QuitEctype:fun(PC:ASTExtraPlayerController)
+---@field FindOrCreateEctype:fun(PC:ASTExtraPlayerController):UActivityEctypeData
+---@field DataClass UClass
+---@field MaxCount int32
+---@field ClearEctypeDataDelegate ULuaMulticastDelegateClearEctypeDataDelegate
+---@field EctypeDataMap ULuaMapHelper

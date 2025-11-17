@@ -1,0 +1,8 @@
+---@class FAddonRuntimeContext
+---@field Controller AController
+---@field Pawn APawn
+---@field AddonManager UAddonsManagerComponent
+---@field AddonInterface TScriptInterface
+---@field AddonClass UClass
+---@field AddonObject UObject
+---@field AddonId int32

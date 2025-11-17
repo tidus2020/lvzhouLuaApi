@@ -1,0 +1,3 @@
+---@class UTopHUDPanel:UCanvasPanel
+---@field UseCacheData bool
+---@field UseCollectData bool

@@ -1,0 +1,6 @@
+---@class FViewTargetTransitionParams
+---@field BlendTime float
+---@field BlendFunction EViewTargetBlendFunction
+---@field BlendExp float
+---@field bLockOutgoing uint8
+---@field bLockLocation uint8

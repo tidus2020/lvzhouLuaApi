@@ -1,0 +1,9 @@
+---@class AHomeGameplayDataCenterActor:AActor
+---@field OnRep_HomeOwner:fun()
+---@field LuaSetHomeOwner:fun()
+---@field GetHomeOwner:fun():uint64
+---@field DeleteGameplayData:fun(CurrentHomeID:FString,ExitingUID:FString)
+---@field GetLuaModule:fun():FString
+---@field OnHomePaidServiceUpdate ULuaMulticastDelegateOnHomePaidServiceUpdate
+---@field OnHomePaidSuccess ULuaMulticastDelegateOnHomePaidSuccess
+---@field HomeOwner uint64

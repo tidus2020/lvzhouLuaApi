@@ -1,0 +1,1 @@
+---@class UNavArea_CustomArea1:UNavArea

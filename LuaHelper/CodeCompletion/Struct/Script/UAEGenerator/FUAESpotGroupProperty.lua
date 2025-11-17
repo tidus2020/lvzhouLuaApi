@@ -1,0 +1,3 @@
+---@class FUAESpotGroupProperty
+---@field SpotGroupType EUAESpotGroupType
+---@field SpotGroupPercent int32

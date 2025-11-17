@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSmartLinkReached
+---@field Add:fun(Callback:fun(MovingActor:AActor,DestinationPoint:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MovingActor:AActor,DestinationPoint:FVector),DelegateWrapper:UObject)

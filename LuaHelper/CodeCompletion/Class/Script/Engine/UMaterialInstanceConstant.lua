@@ -1,0 +1,2 @@
+---@class UMaterialInstanceConstant:UMaterialInstance
+---@field ParameterStateId FGuid

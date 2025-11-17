@@ -1,0 +1,5 @@
+---@class EVoiceSignFailedReason
+---@field SignSuccess int32
+---@field FailedFindPlayerController int32
+---@field FindItemFailed int32
+---@field FoundButBlocked int32

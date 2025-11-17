@@ -1,0 +1,3 @@
+---@class FEscapeRareItemModifiersOverdue_TabRes
+---@field ItemID int32
+---@field OverdueSeason int32

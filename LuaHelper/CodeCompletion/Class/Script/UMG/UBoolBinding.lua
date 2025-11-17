@@ -1,0 +1,2 @@
+---@class UBoolBinding:UPropertyBinding
+---@field GetValue:fun():bool

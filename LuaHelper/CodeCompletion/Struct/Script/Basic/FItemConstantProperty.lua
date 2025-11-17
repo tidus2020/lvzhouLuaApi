@@ -1,0 +1,3 @@
+---@class FItemConstantProperty
+---@field PropertyName FName
+---@field PropertyValue int32

@@ -1,0 +1,2 @@
+---@class UWST_SlateFontInfo:UWigetSkinType
+---@field Value FSlateFontInfo

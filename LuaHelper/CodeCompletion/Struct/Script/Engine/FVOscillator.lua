@@ -1,0 +1,4 @@
+---@class FVOscillator
+---@field X FFOscillator
+---@field Y FFOscillator
+---@field Z FFOscillator

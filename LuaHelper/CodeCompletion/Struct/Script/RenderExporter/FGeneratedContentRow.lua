@@ -1,0 +1,5 @@
+---@class FGeneratedContentRow
+---@field GeneratedContentType EGeneratedContentType
+---@field DateTimeString FString
+---@field ResultTag FString
+---@field RelatedPath FString

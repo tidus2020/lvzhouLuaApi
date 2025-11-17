@@ -1,0 +1,14 @@
+---@class UNewFPPAnimFMObj_Foregrip:USTExtraAnimFMObj_Foregrip
+---@field f_GripIKSocketFollowAnim_Weight float
+---@field f_GripIKSocketFollowAnim_Weight_Reverse float
+---@field bUseForegripAnimPose bool
+---@field LowerArmTwoBoneIKOffset FVector
+---@field WeaponGripSocketLocationOffset FVector
+---@field WeaponGripSocketRotationOffset FRotator
+---@field NewFPPHiddenMask EActorHiddenMask
+---@field WeaponGripSnapSocketName FName
+---@field WeaponGripSnapSocketName_TPPMesh FName
+---@field bEnableGripSnapEvenIfTransformIdentity bool
+---@field bDisableGripSnapWhenNoWeaponMesh bool
+---@field bEnableOverrideForegripParamFromMesh bool
+---@field WeaponGripAnimParamOverrideName FName

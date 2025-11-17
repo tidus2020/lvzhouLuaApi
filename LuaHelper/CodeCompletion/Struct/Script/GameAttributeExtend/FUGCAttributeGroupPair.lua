@@ -1,0 +1,6 @@
+---@class FUGCAttributeGroupPair
+---@field GroupName FString
+---@field InternalGroup bool
+---@field Description FString
+---@field ActorClass FSoftClassPath
+---@field AttributeGroupPath FString

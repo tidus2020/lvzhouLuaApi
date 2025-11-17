@@ -1,0 +1,6 @@
+---@class BackPack_ActivityMaterialsList_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field CanvasHeader UCanvasPanel
+---@field NewButton_Click UNewButton
+---@field TextBlock_Title UTextBlock
+---@field WidgetSwitcher_Arrow UWidgetSwitcher

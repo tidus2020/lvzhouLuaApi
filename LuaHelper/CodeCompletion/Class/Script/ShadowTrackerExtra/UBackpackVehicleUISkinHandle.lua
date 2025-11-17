@@ -1,0 +1,5 @@
+---@class UBackpackVehicleUISkinHandle:UBackpackVehicleAbilityHandle
+---@field ApplyVehicleUISkin:fun(Widget:UUAEUserWidget,Force:bool)
+---@field VehicleAvatarID int32
+---@field UISkinAsset UVehicleUISkin
+---@field PCVerUISkinAsset UVehicleUISkin

@@ -1,0 +1,3 @@
+---@class EManualVehicleSyncType
+---@field ClientToServerAuthorityEnd int32
+---@field EManualVehicleSyncTypeMax int32

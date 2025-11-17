@@ -1,0 +1,7 @@
+---@class UBTTask_Generic_SidesShift:UBTTaskNode
+---@field SideWay EGenericSidesShiftSideWays
+---@field RandomSide bool
+---@field TargetKey FBlackboardKeySelector
+---@field MoveSpeed FCustomBlackboardProperty_Float
+---@field MoveFactor FCustomBlackboardProperty_Float
+---@field MoveStep FCustomBlackboardProperty_Int

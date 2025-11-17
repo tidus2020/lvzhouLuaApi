@@ -1,0 +1,2 @@
+---@class FIDIPLevelRep
+---@field LevelIDList ULuaArrayHelper

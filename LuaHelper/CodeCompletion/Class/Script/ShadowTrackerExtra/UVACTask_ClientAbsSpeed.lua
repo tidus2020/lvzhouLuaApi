@@ -1,0 +1,7 @@
+---@class UVACTask_ClientAbsSpeed:UVehicleAntiCheatTask
+---@field OnDriverChanged:fun(OldChara:ASTExtraPlayerCharacter,NewChara:ASTExtraPlayerCharacter)
+---@field OnClientMove:fun(InClientTime:float,InClientPos:FVector)
+---@field MaxHorizonSpeed float
+---@field CheckInterval float
+---@field bUseConvertedTimeSpeedCheck bool
+---@field IsIncludeZDir bool

@@ -1,0 +1,3 @@
+---@class EDeathMatchPersonalNotifyReason
+---@field Kill int32
+---@field HeadShoot int32

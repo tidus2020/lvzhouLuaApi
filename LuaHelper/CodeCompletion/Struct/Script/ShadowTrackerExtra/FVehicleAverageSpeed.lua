@@ -1,0 +1,4 @@
+---@class FVehicleAverageSpeed
+---@field fTime float
+---@field fSpeedSample float
+---@field nSpeedSampleTimes int32

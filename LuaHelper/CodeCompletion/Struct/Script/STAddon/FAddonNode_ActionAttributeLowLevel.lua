@@ -1,0 +1,2 @@
+---@class FAddonNode_ActionAttributeLowLevel
+---@field AttrItem FAttrModifyItem

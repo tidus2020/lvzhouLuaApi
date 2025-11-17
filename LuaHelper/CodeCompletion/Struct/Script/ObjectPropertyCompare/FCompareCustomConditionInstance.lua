@@ -1,0 +1,4 @@
+---@class FCompareCustomConditionInstance
+---@field bEnableCheck bool
+---@field ParamIndex int32
+---@field ConditionInstance UCompareCustomCondition

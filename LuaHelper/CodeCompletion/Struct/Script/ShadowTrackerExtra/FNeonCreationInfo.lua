@@ -1,0 +1,3 @@
+---@class FNeonCreationInfo
+---@field CommandType int32
+---@field InIsOpen bool

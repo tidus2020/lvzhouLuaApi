@@ -1,0 +1,2 @@
+---@class FOverlapActorArray
+---@field OverlapActorList ULuaArrayHelper

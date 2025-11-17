@@ -1,0 +1,3 @@
+---@class FSegmentChoosableSituation
+---@field SegmentID int32
+---@field bChoosable bool

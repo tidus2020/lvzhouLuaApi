@@ -1,0 +1,11 @@
+---@class FSTQuadrupedCharacterScenePerceptionItemInfo
+---@field bIsValid bool
+---@field StartLoc FVector
+---@field ActorLoc FVector
+---@field VisibleLoc FVector
+---@field Actor AActor
+---@field MsgID FString
+---@field SignType FString
+---@field TypeSpecificID int32
+---@field Dist float
+---@field ItemType ESTQuadrupedCharacterScenePerceptionItemType

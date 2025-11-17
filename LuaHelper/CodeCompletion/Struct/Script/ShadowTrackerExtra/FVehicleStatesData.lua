@@ -1,0 +1,4 @@
+---@class FVehicleStatesData
+---@field id int32
+---@field time float
+---@field always bool

@@ -1,0 +1,7 @@
+---@class FUGCTagLogMessage
+---@field TimestampStr FString
+---@field Timestamp int64
+---@field FrameNumber int32
+---@field LogCategory FName
+---@field Verbosity uint8
+---@field Content FString

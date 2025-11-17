@@ -1,0 +1,2 @@
+---@class FMovieSceneSequenceID
+---@field Value uint32

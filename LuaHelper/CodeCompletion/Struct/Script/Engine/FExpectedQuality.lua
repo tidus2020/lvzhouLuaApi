@@ -1,0 +1,7 @@
+---@class FExpectedQuality
+---@field ExpectedRenderQuality ERenderQualityEngine
+---@field ExpectedDeviceQuality uint8
+---@field bUseRenderQualityControl uint8
+---@field bUseDeviceQualityControl uint8
+---@field bRequireAllConditionMeet uint8
+---@field PCExpectedRenderQuality ERenderQualityEngine_PC

@@ -1,0 +1,6 @@
+---@class ESuperPeopleSkillActionType
+---@field ESPSAT_None int32
+---@field ESPSAT_Immediately int32
+---@field ESPSAT_Hold int32
+---@field ESPSAT_Exec int32
+---@field ESPSAT_Cancel int32

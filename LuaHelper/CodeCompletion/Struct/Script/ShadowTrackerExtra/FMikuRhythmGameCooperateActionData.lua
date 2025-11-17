@@ -1,0 +1,6 @@
+---@class FMikuRhythmGameCooperateActionData
+---@field Timestamp float
+---@field NoteType uint8
+---@field NoteID int32
+---@field Score int32
+---@field AdditionalDataList ULuaArrayHelper

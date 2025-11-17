@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkillHit
+---@field Add:fun(Callback:fun(HitInfo:FUTSkillHitInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HitInfo:FUTSkillHitInfo),DelegateWrapper:UObject)

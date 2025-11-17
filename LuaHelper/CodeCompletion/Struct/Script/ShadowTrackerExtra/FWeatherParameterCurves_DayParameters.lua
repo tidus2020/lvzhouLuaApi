@@ -1,0 +1,2 @@
+---@class FWeatherParameterCurves_DayParameters
+---@field SunLightColor UCurveLinearColor

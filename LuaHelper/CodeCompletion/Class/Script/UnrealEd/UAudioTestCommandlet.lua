@@ -1,0 +1,1 @@
+---@class UAudioTestCommandlet:UCommandlet

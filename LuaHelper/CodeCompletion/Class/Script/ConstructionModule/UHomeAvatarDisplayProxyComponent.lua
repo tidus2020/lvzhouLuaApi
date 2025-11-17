@@ -1,0 +1,20 @@
+---@class UHomeAvatarDisplayProxyComponent:UActorComponent
+---@field OnAvatarMeshChanged:fun(ChangeEventFrom:UAvatarComponent)
+---@field SetCustomName:fun(InCustomName:FString)
+---@field SetForceClientMode:fun(InForceClientMode:bool)
+---@field CreateItemHandleAndCacheHandleByID:fun(InAvatarID:int32):UBattleItemHandleBase
+---@field GetHandleByID:fun(InAvatarID:int32):UBattleItemHandleBase
+---@field AddLoadedHandle:fun(InItemHandle:UBattleItemHandleBase)
+---@field PutOffEquipByAvatarItemID:fun(InAvatarItemID:int32)
+---@field PutOffEquipBySlotID:fun(InSlotID:int32)
+---@field PutOnEquipByAvatarItemID:fun(InGender:int32,InAvatarItemID:int32)
+---@field ClearEquipmentLogic:fun()
+---@field ClearDisplay:fun()
+---@field RefreshDisplayAvatar:fun(InAvatarList:ULuaArrayHelper,ForceClientMode:bool,Gender:int32,InHomeAvatarDisplayOperation:EHomeAvatarDisplayOperation)
+---@field GetAvatarComponent:fun():UActorComponent
+---@field TestFunc:fun()
+---@field InitProxy:fun(InDisplayMesh:USkeletalMeshComponent)
+---@field MaxCacheNumber int32
+---@field CachedAvatarComponent UActorComponent
+---@field CachedMasterPoseComponent USkeletalMeshComponent
+---@field CachedLoadedHandleList ULuaMapHelper

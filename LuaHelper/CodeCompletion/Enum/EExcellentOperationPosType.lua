@@ -1,0 +1,9 @@
+---@class EExcellentOperationPosType
+---@field IsValid int32
+---@field BasicDataErr int32
+---@field MovementBaseErr int32
+---@field NoEnoughSpace int32
+---@field MaybeFloating int32
+---@field NoItemGroundPos int32
+---@field NoItemEnoughSpace int32
+---@field EndAtWater int32

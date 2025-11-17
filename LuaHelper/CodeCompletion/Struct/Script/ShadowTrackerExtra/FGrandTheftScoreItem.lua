@@ -1,0 +1,3 @@
+---@class FGrandTheftScoreItem
+---@field ItemSpecificID int32
+---@field Score int32

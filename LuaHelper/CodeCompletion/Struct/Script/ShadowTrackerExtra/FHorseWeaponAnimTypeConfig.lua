@@ -1,0 +1,4 @@
+---@class FHorseWeaponAnimTypeConfig
+---@field HorseSubAnimCustomList ULuaArrayHelper
+---@field HorseSubAnimCustomList_FPP ULuaArrayHelper
+---@field bNeedScopeSubAnim bool

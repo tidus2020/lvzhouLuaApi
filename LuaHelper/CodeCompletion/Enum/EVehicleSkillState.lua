@@ -1,0 +1,4 @@
+---@class EVehicleSkillState
+---@field None int32
+---@field Enable int32
+---@field Disable int32

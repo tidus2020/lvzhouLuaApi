@@ -1,0 +1,5 @@
+---@class FReplayParser_EquipInfo
+---@field EventTime float
+---@field UID int64
+---@field SlotID int32
+---@field ResID int32

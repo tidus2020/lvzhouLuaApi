@@ -1,0 +1,4 @@
+---@class USTGISObjectAction_CallCustomFunctions:USTExtreGISActionBase
+---@field OnActionStarted:fun()
+---@field FunctionSelector FGISCCF_Selector
+---@field CustomMessage FString

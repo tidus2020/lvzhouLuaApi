@@ -1,0 +1,5 @@
+---@class FTeamateStateUAVChangedCompressData
+---@field Location FVector_NetQuantize100
+---@field View uint32
+---@field Roll uint8
+---@field uavType uint8

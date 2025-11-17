@@ -1,0 +1,5 @@
+---@class EBigWorldTaskOperType
+---@field ETB_None int32
+---@field ETB_SetValue int32
+---@field ETB_AddValue int32
+---@field ETB_SubValue int32

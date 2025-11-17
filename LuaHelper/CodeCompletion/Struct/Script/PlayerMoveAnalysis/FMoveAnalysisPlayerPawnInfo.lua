@@ -1,0 +1,3 @@
+---@class FMoveAnalysisPlayerPawnInfo
+---@field SelfPawnKey uint32
+---@field PlayerPawn APawn

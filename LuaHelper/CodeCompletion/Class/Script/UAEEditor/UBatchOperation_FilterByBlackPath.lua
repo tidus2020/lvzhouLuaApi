@@ -1,0 +1,2 @@
+---@class UBatchOperation_FilterByBlackPath:UBatchOperationARFilter
+---@field BlackPath ULuaArrayHelper

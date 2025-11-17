@@ -1,0 +1,5 @@
+---@class UUAESkillAction_EnableCollision:USTExtraBuffAction
+---@field IsTurnOn bool
+---@field IsRevertCollisionForReset bool
+---@field IsRevertCollisionForUndo bool
+---@field IsApplyToClient bool

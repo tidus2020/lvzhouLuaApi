@@ -1,0 +1,4 @@
+---@class FSimulatorMovementProxyConfig
+---@field MinDistance float
+---@field MaxDistance float
+---@field FPS float

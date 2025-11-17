@@ -1,0 +1,15 @@
+---@class ATeleportPipelineBase:AActivityBaseActor
+---@field OnOverlapActor:fun(OutActors:ULuaArrayHelper)
+---@field CheckOverlapActor:fun(DeltaTime:float)
+---@field CheckPawnState:fun(CurPlayer:ASTExtraBaseCharacter):bool
+---@field RejectByPawnState:fun(CurPlayer:ASTExtraBaseCharacter)
+---@field OnRecoverTime:fun(CheckPlayerInfo:FTeleportPlayerInfo)
+---@field OnTeleportCheckTime:fun(CheckPlayerInfo:FTeleportPlayerInfo)
+---@field CheckTime float
+---@field RecoverTime float
+---@field CacheTime float
+---@field RejectState ULuaArrayHelper
+---@field CacheTeleportPlayerInfos ULuaArrayHelper
+---@field bUseAutoOverlap bool
+---@field OverlapComponentName FString
+---@field OverlapComponentCache UPrimitiveComponent

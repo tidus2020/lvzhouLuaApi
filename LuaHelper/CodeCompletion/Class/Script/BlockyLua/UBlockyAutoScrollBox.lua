@@ -1,0 +1,7 @@
+---@class UBlockyAutoScrollBox:UScrollBox
+---@field SetTextPadding:fun(text:UTextBlock,boxSlot:UScrollBoxSlot,totalLength:float)
+---@field Tick:fun(DeltaTime:float)
+---@field AutoScrollType BLOCKYLUA_AUTO_SCROLL_TYPE
+---@field RollSpeed float
+---@field StayTimeWhenStart float
+---@field StayTimeWhenEnd float

@@ -1,0 +1,10 @@
+---@class EMaterialPositionTransformSource
+---@field TRANSFORMPOSSOURCE_Local int32
+---@field TRANSFORMPOSSOURCE_World int32
+---@field TRANSFORMPOSSOURCE_TranslatedWorld int32
+---@field TRANSFORMPOSSOURCE_View int32
+---@field TRANSFORMPOSSOURCE_Camera int32
+---@field TRANSFORMPOSSOURCE_Particle int32
+---@field TRANSFORMPOSSOURCE_BigWorldTranslated int32
+---@field TRANSFORMPOSSOURCE_Instance int32
+---@field TRANSFORMPOSSOURCE_MAX int32

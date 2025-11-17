@@ -1,0 +1,6 @@
+---@class FOpenAssetDialogConfig_BP
+---@field DialogTitleOverride FText
+---@field DefaultPath FString
+---@field AssetClassNames ULuaArrayHelper
+---@field WindowSizeOverride FVector2D
+---@field bAllowMultipleSelection bool

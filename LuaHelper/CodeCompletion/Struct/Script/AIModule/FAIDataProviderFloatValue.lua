@@ -1,0 +1,2 @@
+---@class FAIDataProviderFloatValue
+---@field DefaultValue float

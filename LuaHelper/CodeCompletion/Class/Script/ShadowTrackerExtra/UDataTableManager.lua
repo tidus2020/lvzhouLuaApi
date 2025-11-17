@@ -1,0 +1,10 @@
+---@class UDataTableManager:UBlueprintFunctionLibrary
+---@field GetTableByType:fun(TableType:EDataTableType):UDataTable
+---@field GetInstance fun():UDataTableManager
+---@field PickUpGlobalDataTable UDataTable
+---@field PickUpGlobalIDAndWrapperDataTable UDataTable
+---@field WeaponDataTable UDataTable
+---@field PlayerEquipmentDataTable UDataTable
+---@field WeaponComponentDataTable UDataTable
+---@field ConsumeItemDataTable UDataTable
+---@field AkEventDataTable UDataTable

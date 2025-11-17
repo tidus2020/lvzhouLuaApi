@@ -1,0 +1,3 @@
+---@class EHMDTrackingOrigin
+---@field Floor int32
+---@field Eye int32

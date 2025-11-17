@@ -1,0 +1,3 @@
+---@class FVehicleTakeDamageData
+---@field DamageType int32
+---@field fWorldRealTime float

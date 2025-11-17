@@ -1,0 +1,3 @@
+---@class ESnapshotSourceMode
+---@field NamedSnapshot int32
+---@field SnapshotPin int32

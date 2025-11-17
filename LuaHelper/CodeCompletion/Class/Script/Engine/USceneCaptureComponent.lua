@@ -1,0 +1,25 @@
+---@class USceneCaptureComponent:USceneComponent
+---@field SetCaptureSortPriority:fun(NewCaptureSortPriority:int32)
+---@field ClearHiddenComponents:fun()
+---@field ClearShowOnlyComponents:fun()
+---@field RemoveShowOnlyActorComponents:fun(InActor:AActor)
+---@field RemoveShowOnlyComponent:fun(InComponent:UPrimitiveComponent)
+---@field ShowOnlyActorComponents:fun(InActor:AActor)
+---@field ShowOnlyComponent:fun(InComponent:UPrimitiveComponent)
+---@field HideActorComponents:fun(InActor:AActor)
+---@field HideComponent:fun(InComponent:UPrimitiveComponent)
+---@field PrimitiveRenderMode ESceneCapturePrimitiveRenderMode
+---@field HiddenComponents ULuaArrayHelper
+---@field HiddenActors ULuaArrayHelper
+---@field ShowOnlyComponents ULuaArrayHelper
+---@field bShowAttachedActor bool
+---@field ShowOnlyActors ULuaArrayHelper
+---@field bCaptureEveryFrame bool
+---@field bCaptureOnMovement bool
+---@field bAlwaysPersistRenderingState bool
+---@field LODDistanceFactor float
+---@field MaxViewDistanceOverride float
+---@field CaptureSortPriority int32
+---@field ShowFlagSettings ULuaArrayHelper
+---@field LightingChannels FLightingChannels
+---@field bUseLightingChannels bool

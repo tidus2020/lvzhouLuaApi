@@ -1,0 +1,8 @@
+---@class FSTExtraAnimFM_InfectedManPeek
+---@field f_ViewRotationInterpSpeed float
+---@field f_MoveableLandHardTimeConfig float
+---@field f_ViewRotation_IN_Scoping float
+---@field f_DeltaYawBetweenViewAndActor float
+---@field f_LastViewRotationPitch float
+---@field f_LastViewRotationYaw float
+---@field LastFrameShouldNoViewRotation bool

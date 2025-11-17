@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_TriggerEventFromRole:UUAESkillCondition
+---@field fromRole ENetRole

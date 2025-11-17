@@ -1,0 +1,4 @@
+---@class EAttractorParticleSelectionMethod
+---@field EAPSM_Random int32
+---@field EAPSM_Sequential int32
+---@field EAPSM_MAX int32

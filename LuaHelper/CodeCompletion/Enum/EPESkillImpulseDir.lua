@@ -1,0 +1,3 @@
+---@class EPESkillImpulseDir
+---@field E_PESKILL_ImpulseDir_SelectTransform int32
+---@field E_PESKILL_ImpulseDir_SkillOwner int32

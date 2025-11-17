@@ -1,0 +1,4 @@
+---@class FUISwitchConfig
+---@field Desc FString
+---@field ShowEnableCVars FString
+---@field StateCVars FString

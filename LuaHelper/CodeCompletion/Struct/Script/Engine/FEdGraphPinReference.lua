@@ -1,0 +1,3 @@
+---@class FEdGraphPinReference
+---@field OwningNode UEdGraphNode
+---@field PinId FGuid

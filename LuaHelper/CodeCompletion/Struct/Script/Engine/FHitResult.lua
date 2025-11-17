@@ -1,0 +1,18 @@
+---@class FHitResult
+---@field bBlockingHit uint8
+---@field bStartPenetrating uint8
+---@field Time float
+---@field Distance float
+---@field Location FVector_NetQuantize
+---@field ImpactPoint FVector_NetQuantize
+---@field Normal FVector_NetQuantizeNormal
+---@field ImpactNormal FVector_NetQuantizeNormal
+---@field TraceStart FVector_NetQuantize
+---@field TraceEnd FVector_NetQuantize
+---@field PenetrationDepth float
+---@field Item int32
+---@field PhysMaterial UPhysicalMaterial
+---@field Actor AActor
+---@field Component UPrimitiveComponent
+---@field BoneName FName
+---@field FaceIndex int32

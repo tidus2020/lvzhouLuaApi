@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_RectificationBone:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_RectificationBone

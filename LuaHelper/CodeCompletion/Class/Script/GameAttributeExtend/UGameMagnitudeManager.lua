@@ -1,0 +1,2 @@
+---@class UGameMagnitudeManager:UObject
+---@field CalculatorPool ULuaMapHelper

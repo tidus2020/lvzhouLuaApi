@@ -1,0 +1,4 @@
+---@class EUseSWPState
+---@field IsFPP int32
+---@field GISAnim int32
+---@field HaveBackPack int32

@@ -1,0 +1,2 @@
+---@class UUAEDataModel:UObject
+---@field TagObject UObject

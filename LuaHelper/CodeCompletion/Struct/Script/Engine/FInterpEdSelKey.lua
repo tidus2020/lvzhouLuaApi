@@ -1,0 +1,5 @@
+---@class FInterpEdSelKey
+---@field Group UInterpGroup
+---@field Track UInterpTrack
+---@field KeyIndex int32
+---@field UnsnappedPosition float

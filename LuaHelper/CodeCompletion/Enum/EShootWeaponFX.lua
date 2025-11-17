@@ -1,0 +1,2 @@
+---@class EShootWeaponFX
+---@field ShellDropFX int32

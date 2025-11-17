@@ -1,0 +1,15 @@
+---@class UUGCGameModeGeneralDataAsset:UGameModeGeneralDataAsset
+---@field ActiveGamePartConfigs ULuaArrayHelper
+---@field DamageNumberSwitchConfig FUGCDamageNumberSwitchConfig
+---@field DefaultDamageNumberConfig FUGCDamageNumberConfig
+---@field DamageNumberConfig ULuaMapHelper
+---@field UGCPlayerSpawnPointSelectionMethod EUGCPlayerSpawnPointSelectionMethod
+---@field UGCPlayerRespawnPointSelectionMethod EUGCPlayerRespawnPointSelectionMethod
+---@field DesignateRespawnLocation FVector
+---@field DesignatedSpawnLocation FVector
+---@field DesignatedPlayerStartID uint8
+---@field bIsRandomPlayerStartIDWithMultiChoise bool
+---@field bIsPlayerDirectlyDie bool
+---@field CampPlayerStartInfos ULuaMapHelper
+---@field DeadDropType EUGCDeadDropType
+---@field MiniMapVoiceVisualizationFlag int32

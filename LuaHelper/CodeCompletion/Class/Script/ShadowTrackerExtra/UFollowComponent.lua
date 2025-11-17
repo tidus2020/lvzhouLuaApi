@@ -1,0 +1,18 @@
+---@class UFollowComponent:UActorComponent
+---@field ClampReLoc:fun(InLocation:FVector,InTrans:FTransform):FVector
+---@field InterpReLoc:fun(DeltaTime:float,InLocation:FVector):FVector
+---@field SelectCurCurves:fun()
+---@field CalculateTargetReLoc:fun():FVector
+---@field CalculateReLoc:fun(DeltaTime:float)
+---@field MoveComponentSelector FPrimitiveComponentSelector
+---@field PawnStateOffsetMap ULuaMapHelper
+---@field LerpSpeedCurve_X UCurveFloat
+---@field LerpSpeedCurve_Y UCurveFloat
+---@field LerpSpeedCurve_Z UCurveFloat
+---@field bOverrideRange bool
+---@field OverrideRangeList ULuaArrayHelper
+---@field MinDeltaTime float
+---@field CacheMoveComponent UPrimitiveComponent
+---@field Cur_LerpSpeedCurve_X UCurveFloat
+---@field Cur_LerpSpeedCurve_Y UCurveFloat
+---@field Cur_LerpSpeedCurve_Z UCurveFloat

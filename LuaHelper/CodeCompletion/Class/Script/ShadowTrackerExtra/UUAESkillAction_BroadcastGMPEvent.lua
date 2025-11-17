@@ -1,0 +1,6 @@
+---@class UUAESkillAction_BroadcastGMPEvent:USTExtraBuffAction
+---@field MsgKey_Do FName
+---@field MsgKey_Update FName
+---@field MsgKey_Undo FName
+---@field MsgKey_Reset FName
+---@field MsgKey FString

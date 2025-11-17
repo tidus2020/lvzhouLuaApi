@@ -1,0 +1,4 @@
+---@class ELocationBoneSocketSelectionMethod
+---@field BONESOCKETSEL_Sequential int32
+---@field BONESOCKETSEL_Random int32
+---@field BONESOCKETSEL_MAX int32

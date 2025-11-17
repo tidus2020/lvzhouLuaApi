@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChangeSecMarkTypeDegelate
+---@field Add:fun(Callback:fun(InSecMarkType:uint8),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InSecMarkType:uint8),DelegateWrapper:UObject)

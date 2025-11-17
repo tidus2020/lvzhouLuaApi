@@ -1,0 +1,4 @@
+---@class UUAESkillAction_AddRecoveryPrompt:UUAESkillAction
+---@field ShowDataKey FString
+---@field Value float
+---@field bPercent bool

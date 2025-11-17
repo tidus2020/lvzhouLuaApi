@@ -1,0 +1,2 @@
+---@class UCircleFloatInterface:UInterface
+---@field BP_GetCircleFloatMaxLength:fun():float

@@ -1,0 +1,10 @@
+---@class UAnimNotify_SpawnActor:UAnimNotify
+---@field ActorTemplate UClass
+---@field SocketName FName
+---@field TransformOffset FTransform
+---@field LifeSpan float
+---@field bDisableCollison bool
+---@field bAttachToSocket bool
+---@field LocationRule EAttachmentRule
+---@field RotationRule EAttachmentRule
+---@field ScaleRule EAttachmentRule

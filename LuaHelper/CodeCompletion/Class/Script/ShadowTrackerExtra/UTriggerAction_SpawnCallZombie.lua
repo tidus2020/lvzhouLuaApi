@@ -1,0 +1,12 @@
+---@class UTriggerAction_SpawnCallZombie:UTriggerAction
+---@field SpawnItemCfg FSpawnItemCfg
+---@field SpawnItemUtils UTriggerAction_SpawnItemUtils
+---@field PawnActor AActor
+---@field UseCheckZombieRoaring bool
+---@field UseSpawnCD bool
+---@field SpawnCD float
+---@field UseAttachHostActor bool
+---@field HostActorPath FString
+---@field FindLocationCount int32
+---@field HostActorClass UClass
+---@field HostActor AActor

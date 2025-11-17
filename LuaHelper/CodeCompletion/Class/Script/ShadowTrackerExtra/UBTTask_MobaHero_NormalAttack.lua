@@ -1,0 +1,2 @@
+---@class UBTTask_MobaHero_NormalAttack:UBTTaskNode
+---@field AttackTarget FBlackboardKeySelector

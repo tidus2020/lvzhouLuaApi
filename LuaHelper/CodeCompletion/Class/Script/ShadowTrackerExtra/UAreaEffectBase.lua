@@ -1,0 +1,13 @@
+---@class UAreaEffectBase:UObject
+---@field ExecuteEffect:fun(TargetActor:AActor,AreaComponent:UOverlapCheckAreaComponent,AreaController:ACustomAreaControllerActor)
+---@field CheckActorTags:fun(TargetActor:AActor):bool
+---@field EffectID FName
+---@field EffectName FText
+---@field EffectDescription FText
+---@field bEnabled bool
+---@field bApplyOnEnter bool
+---@field bApplyOnLeave bool
+---@field bApplyOnTick bool
+---@field RequiredTags FGameplayTagContainer
+---@field BlockedTags FGameplayTagContainer
+---@field Priority int32

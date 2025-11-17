@@ -1,0 +1,3 @@
+---@class FEditorImportWorkflowDefinition
+---@field ImportFilePath FFilePath
+---@field FactorySettings ULuaArrayHelper

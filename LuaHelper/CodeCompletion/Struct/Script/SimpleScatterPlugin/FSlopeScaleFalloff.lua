@@ -1,0 +1,5 @@
+---@class FSlopeScaleFalloff
+---@field SlopeFalloffEffect float
+---@field SlopeFalloffOffset float
+---@field SlopeFalloffContrast float
+---@field SlopeFalloffInvert bool

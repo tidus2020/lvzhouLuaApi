@@ -1,0 +1,18 @@
+---@class UBTTask_PxgGetRandomLocationDirected:UBTTaskNode
+---@field DirectionTypes ULuaArrayHelper
+---@field RadiusMin float
+---@field RadiusMax float
+---@field AlwaysSuccess bool
+---@field Distance float
+---@field MovementDirection bool
+---@field HeightOffset float
+---@field DirectMove bool
+---@field bTraceFloorBeforeProjectNavmesh bool
+---@field TraceFloorChannel ECollisionChannel
+---@field ValidFloorLocZOffset float
+---@field bTestHasPath bool
+---@field bEnsureTargetLocOnNavmesh bool
+---@field MaxSearchTime int32
+---@field DebugDrawPath bool
+---@field InOriginLoc FBlackboardKeySelector
+---@field OutTargetRandomLoc FBlackboardKeySelector

@@ -1,0 +1,1 @@
+---@class UInterface_SkipReinstanceObject:UInterface

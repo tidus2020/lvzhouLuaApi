@@ -1,0 +1,1 @@
+---@class USpawnManagerStrategy_Direct:USpawnManagerStrategyBase

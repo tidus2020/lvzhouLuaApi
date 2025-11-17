@@ -1,0 +1,5 @@
+---@class UEventDataCollectionKeys_ReducingSignalValue:UEventDataCollectionKeys
+---@field GetDistance fun(ReturnValue:FString)
+---@field GetLeftValue fun(ReturnValue:FString)
+---@field GetPlayerName fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

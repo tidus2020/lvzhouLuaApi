@@ -1,0 +1,25 @@
+---@class ASTExtraMissileVehicle:ASTExtraUAVVehicleBase
+---@field OnServerEnemyRespawn:fun(EnemyTarget:ASTExtraBaseCharacter)
+---@field OnEnemyRespawn:fun(PlayerKey:uint32,bIsAI:bool)
+---@field DoExplosion:fun()
+---@field HandleOnClientVehicleHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field HandleOnVehicleHit:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field BPOnClientHit:fun()
+---@field BPOnExplod:fun()
+---@field OnClientBoostFinished:fun()
+---@field OnClientBoost:fun()
+---@field OnRep_IsMissileBoosting:fun()
+---@field ServerBoost:fun()
+---@field OnRep_Launched:fun()
+---@field Launch:fun()
+---@field MissileVehicleMovement USTExtraMissileMovementComponent
+---@field MaxLifeTime float
+---@field HitExplosionIgnoreActors ULuaArrayHelper
+---@field DelayShutDownTime float
+---@field Launched bool
+---@field IsMissileBoosting bool
+---@field LastLocation FVector
+---@field HasExploded bool
+---@field LifeTimer float
+---@field CacheController AController
+---@field ShutDownTimer float

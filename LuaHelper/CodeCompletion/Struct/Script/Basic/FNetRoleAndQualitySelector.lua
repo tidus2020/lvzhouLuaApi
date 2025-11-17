@@ -1,0 +1,2 @@
+---@class FNetRoleAndQualitySelector
+---@field RoleAndQualityConfig int32

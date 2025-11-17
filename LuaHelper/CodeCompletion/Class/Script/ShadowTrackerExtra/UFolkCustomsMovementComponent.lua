@@ -1,0 +1,3 @@
+---@class UFolkCustomsMovementComponent:USTAntiCheatMovementComponent
+---@field CanStepUpOnVehicle bool
+---@field bUseParentSimulateMovement bool

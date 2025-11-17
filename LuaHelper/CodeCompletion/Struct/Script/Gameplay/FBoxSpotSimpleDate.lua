@@ -1,0 +1,5 @@
+---@class FBoxSpotSimpleDate
+---@field SpotGroupLoc FVector
+---@field SpotGenerateLoc FVector
+---@field SpotRotator FRotator
+---@field SpotPercent int32

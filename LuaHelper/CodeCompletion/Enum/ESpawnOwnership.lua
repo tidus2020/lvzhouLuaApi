@@ -1,0 +1,4 @@
+---@class ESpawnOwnership
+---@field InnerSequence int32
+---@field MasterSequence int32
+---@field External int32

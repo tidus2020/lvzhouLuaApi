@@ -1,0 +1,19 @@
+---@class EGMDataType
+---@field EGMDT_None int32
+---@field EGMDT_Team int32
+---@field EGMDT_DeathMatchRecord int32
+---@field EGMDT_PlayerStart int32
+---@field EGMDT_DynamicObject int32
+---@field EGMDT_SyncGameInfo int32
+---@field EGDMT_AIProbe int32
+---@field EGDMT_PxgCrowdMove int32
+---@field EGDMT_AirRoute int32
+---@field EGDMT_Navigation int32
+---@field EGMDT_GlobalSettings int32
+---@field EGDMT_AirDrop int32
+---@field EGMDT_TherionShow int32
+---@field EGDMT_PoisonCircle int32
+---@field EGDMT_AirAttack int32
+---@field EGDMT_PlayerRespawn int32
+---@field EGDMT_GameModeStateManager int32
+---@field EGDMT_LevelManager int32

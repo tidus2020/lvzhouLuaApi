@@ -1,0 +1,2 @@
+---@class FGameplayTagWrapper
+---@field TagList ULuaArrayHelper

@@ -1,0 +1,16 @@
+---@class AGalleryDataMgr:AActor
+---@field ClearData:fun()
+---@field GetRelativeRotation:fun(AbsoluteRot:FRotator):FRotator
+---@field GetAbsoluteRotation:fun(RelativeRot:FRotator):FRotator
+---@field GetRelativeLocation:fun(AbsoluteLoc:FVector):FVector
+---@field GetAbsoluteLocation:fun(RelativeLoc:FVector):FVector
+---@field GetGalleryID:fun():int64
+---@field GetInstanceID:fun():uint64
+---@field GetLuaModule:fun():FString
+---@field SetGalleryID:fun(InGalleryID:int64)
+---@field SetInstanceID:fun(InInstanceID:uint64)
+---@field SetAllTranslucentForce:fun(bReset:bool)
+---@field SetVolumetricLightOffset:fun(bReset:bool)
+---@field DestructLevelInstances:fun()
+---@field LoadLevelInstance:fun(LevelInstancePackageNames:ULuaArrayHelper)
+---@field GalleryID int64

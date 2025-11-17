@@ -1,0 +1,3 @@
+---@class UEditorQuickInputComp:UActorComponent
+---@field ReadMe FString
+---@field KeyActions ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponBlendAnim
+---@field Add:fun(Callback:fun(WeaponResID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaponResID:int32),DelegateWrapper:UObject)

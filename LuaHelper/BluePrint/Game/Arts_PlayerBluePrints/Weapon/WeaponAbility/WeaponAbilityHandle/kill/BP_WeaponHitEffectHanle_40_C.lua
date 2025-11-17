@@ -1,0 +1,1 @@
+---@class BP_WeaponHitEffectHanle_40_C:BP_WeaponHitEffectHanle_C

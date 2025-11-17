@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerEmoteBePlayedSuccessfully
+---@field Add:fun(Callback:fun(EmoteId:int32,EmoteMontage:UAnimMontage,SelfRef:ASTExtraBaseCharacter,IsEmoteLooping:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EmoteId:int32,EmoteMontage:UAnimMontage,SelfRef:ASTExtraBaseCharacter,IsEmoteLooping:bool),DelegateWrapper:UObject)

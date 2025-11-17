@@ -1,0 +1,3 @@
+---@class EReuseListSpStyle
+---@field Vertical int32
+---@field Horizontal int32

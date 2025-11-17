@@ -1,0 +1,4 @@
+---@class FUGCImportData
+---@field AssetPath FString
+---@field AssetType FString
+---@field Properties ULuaMapHelper

@@ -1,0 +1,6 @@
+---@class UShootingBodyUI:UUAEUserWidget
+---@field UpdateFireCount:fun(TotalFireCount:int32)
+---@field UpdateBodyHitCount:fun(AddedHitCountMap:ULuaMapHelper,bIsSameWeapon:bool)
+---@field UpdateShootingBodyUI:fun(NewRecord:FWeaponRecord,bIsTurnToShow:bool,bToUpdateFireCount:bool)
+---@field LastActivedRecord FWeaponRecord
+---@field SavedHitFlowMap ULuaMapHelper

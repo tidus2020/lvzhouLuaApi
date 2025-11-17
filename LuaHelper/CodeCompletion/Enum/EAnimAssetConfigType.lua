@@ -1,0 +1,4 @@
+---@class EAnimAssetConfigType
+---@field EAACT_None int32
+---@field Character int32
+---@field Monster int32

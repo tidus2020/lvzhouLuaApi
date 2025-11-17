@@ -1,0 +1,2 @@
+---@class ULightspeedPolyRemeshingPipeline:ULightspeedPolyPipeline
+---@field LightspeedPolyRemeshingSettings FLightspeedPolyRemeshingSettings

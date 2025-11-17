@@ -1,0 +1,5 @@
+---@class FTeamLogoInfoInOB
+---@field AlivePlayerCount int32
+---@field LastPlayerUID FString
+---@field LogoPicUrl FString
+---@field LogoPosWorld3D FVector

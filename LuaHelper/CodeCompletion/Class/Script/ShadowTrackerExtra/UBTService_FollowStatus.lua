@@ -1,0 +1,2 @@
+---@class UBTService_FollowStatus:UBTService
+---@field InTargetStatusKey FBlackboardKeySelector

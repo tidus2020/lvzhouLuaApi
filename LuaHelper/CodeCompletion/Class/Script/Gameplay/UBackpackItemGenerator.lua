@@ -1,0 +1,3 @@
+---@class UBackpackItemGenerator:UObject
+---@field bBackpackItemGeneratorDumpAllItemFlow bool
+---@field ItemReporters ULuaArrayHelper

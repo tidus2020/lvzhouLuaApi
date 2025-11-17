@@ -1,0 +1,11 @@
+---@class ESkillConditionType
+---@field ESCT_MyHP int32
+---@field ESCT_MyHPAndSD int32
+---@field ESCT_MyHPAndSDNoEmeny int32
+---@field ESCT_FrinedHP int32
+---@field ESCT_ExistsEnemy int32
+---@field ESCT_ExistsEnemy2 int32
+---@field ESCT_ExistsEnemyAndFriends int32
+---@field ESCT_AnyTime int32
+---@field ESCT_None int32
+---@field ESCT_MAX int32

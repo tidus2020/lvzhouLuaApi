@@ -1,0 +1,6 @@
+---@class UPESkillEventBase:UPESkillTemplateBase
+---@field ActiveEvent:fun()
+---@field IsActivated:fun():bool
+---@field OnEventActivateDelegate ULuaMulticastDelegateOnEventActivateDelegate
+---@field OwnerSkill UPersistEffectSkill
+---@field bIsActivation uint8

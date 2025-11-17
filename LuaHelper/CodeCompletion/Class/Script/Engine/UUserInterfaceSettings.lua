@@ -1,0 +1,26 @@
+---@class UUserInterfaceSettings:UDeveloperSettings
+---@field RenderFocusRule ERenderFocusRule
+---@field HardwareCursors ULuaMapHelper
+---@field SoftwareCursors ULuaMapHelper
+---@field DefaultCursor_DEPRECATED FSoftClassPath
+---@field TextEditBeamCursor_DEPRECATED FSoftClassPath
+---@field CrosshairsCursor_DEPRECATED FSoftClassPath
+---@field HandCursor_DEPRECATED FSoftClassPath
+---@field GrabHandCursor_DEPRECATED FSoftClassPath
+---@field GrabHandClosedCursor_DEPRECATED FSoftClassPath
+---@field SlashedCircleCursor_DEPRECATED FSoftClassPath
+---@field ApplicationScale float
+---@field UIScaleRule EUIScalingRule
+---@field CustomScalingRuleClass FSoftClassPath
+---@field UIScaleCurve FRuntimeFloatCurve
+---@field ExtendUIScaleCurves ULuaArrayHelper
+---@field ExtendUIScaleCurveIndex int32
+---@field DefaultUIScaleCurveIndex int32
+---@field bScreenAdaption bool
+---@field bUseFixedDPIMapping bool
+---@field FixedDPIScaleConfig ULuaArrayHelper
+---@field bLoadWidgetsOnDedicatedServer bool
+---@field FixDPIScaleCurveIndex int32
+---@field CursorClasses ULuaArrayHelper
+---@field CustomScalingRuleClassInstance UClass
+---@field CustomScalingRule UDPICustomScalingRule

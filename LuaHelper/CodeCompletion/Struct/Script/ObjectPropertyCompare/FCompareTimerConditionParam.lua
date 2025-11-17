@@ -1,0 +1,7 @@
+---@class FCompareTimerConditionParam
+---@field bNeedReset bool
+---@field bLoop bool
+---@field bRandomDelayTime bool
+---@field WaitTime float
+---@field CurrentTime float
+---@field DelayTimeRange FVector2D

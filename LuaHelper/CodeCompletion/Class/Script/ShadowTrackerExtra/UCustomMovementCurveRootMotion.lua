@@ -1,0 +1,4 @@
+---@class UCustomMovementCurveRootMotion:UCustomMovementBase
+---@field PhysCustom:fun(deltaTime:float,Iterations:int32)
+---@field AssetConfigs ULuaMapHelper
+---@field MoveRequest FCurveRootMotionMoveRequest

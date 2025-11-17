@@ -1,0 +1,4 @@
+---@class EVehicleTextureType
+---@field ForwardTexture int32
+---@field BackwardTexture int32
+---@field BoostTexture int32

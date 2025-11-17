@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCharacterInDoorStateChanged
+---@field Add:fun(Callback:fun(bIsPlayerInDoor:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsPlayerInDoor:bool),DelegateWrapper:UObject)

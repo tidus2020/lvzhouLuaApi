@@ -1,0 +1,9 @@
+---@class UBTTask_Generic_FindAReachablePosByDirection:UBTTaskNode
+---@field Center FBlackboardKeySelector
+---@field Direction EFindReachablePos_SearchDirection
+---@field Distance FCustomBlackboardProperty_Float
+---@field SerachRange FCustomBlackboardProperty_Float
+---@field Target FBlackboardKeySelector
+---@field TargetRange FCustomBlackboardProperty_Float
+---@field MaxSearchTime int32
+---@field OutputLocation FBlackboardKeySelector

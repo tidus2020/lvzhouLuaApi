@@ -1,0 +1,2 @@
+---@class FAvatarAnimalCollisionCurrentTask
+---@field CurrentAnimMontage UAnimMontage

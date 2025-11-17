@@ -1,0 +1,2 @@
+---@class USTBaseBuffEventContextBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field MakeSTBaseBuffEventContext fun(InBuffEventClass:UClass):FSTBaseBuffEventContext

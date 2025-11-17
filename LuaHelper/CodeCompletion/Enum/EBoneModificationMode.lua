@@ -1,0 +1,5 @@
+---@class EBoneModificationMode
+---@field BMM_Ignore int32
+---@field BMM_Replace int32
+---@field BMM_Additive int32
+---@field BMM_Multiply int32

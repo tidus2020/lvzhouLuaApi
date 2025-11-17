@@ -1,0 +1,3 @@
+---@class FIntervalParameterValueItem
+---@field GridIntervalType EGridIntervalType
+---@field IntervalParameterValue float

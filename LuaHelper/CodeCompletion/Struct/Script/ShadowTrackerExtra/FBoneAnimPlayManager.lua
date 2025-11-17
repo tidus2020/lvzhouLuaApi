@@ -1,0 +1,4 @@
+---@class FBoneAnimPlayManager
+---@field WorldContext UIngameMemoryPlayback
+---@field AllPlayData ULuaArrayHelper
+---@field LoadedMeshes ULuaArrayHelper

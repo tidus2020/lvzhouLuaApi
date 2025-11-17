@@ -1,0 +1,17 @@
+---@class ALightBeamManagerBaseActor:AUAERegionActor
+---@field DeactiveAllParticle:fun()
+---@field DefaultCustomClientUpdateParticleLocation:fun()
+---@field ClientRefreshParticle:fun()
+---@field DoRep_RepParticleData:fun()
+---@field SetRepParticleActiveStateByIndex:fun(Index:int32,BisActive:bool):bool
+---@field AddParticleNotifyData:fun(ActiveData:FParticleNotifyData):int32
+---@field UpdateParticleSystemCompData:fun(ParticleSystem:UParticleSystemComponent,Loc:FVector,type:ManagerParticleType,ExintTag:int32)
+---@field ClientUpdateParticleLocation:fun(ActiveData:ULuaArrayHelper)
+---@field OnRep_RepParticleData:fun()
+---@field InitManager:fun()
+---@field ReleaseInstance fun()
+---@field GetInstance fun():ALightBeamManagerBaseActor
+---@field SpawnInstance fun(WorldContextObject:UObject,LightBeamManagerClass:UClass):ALightBeamManagerBaseActor
+---@field ParticleArray ULuaArrayHelper
+---@field RepParticleData FRepParticleData
+---@field FileterType ParticleFilterType

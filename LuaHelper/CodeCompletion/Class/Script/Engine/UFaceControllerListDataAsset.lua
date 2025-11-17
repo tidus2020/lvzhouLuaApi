@@ -1,0 +1,2 @@
+---@class UFaceControllerListDataAsset:UDataAsset
+---@field FaceControllerList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FWeaponNotifyActionData
+---@field OperationIndex int32
+---@field Action EWeaponAction

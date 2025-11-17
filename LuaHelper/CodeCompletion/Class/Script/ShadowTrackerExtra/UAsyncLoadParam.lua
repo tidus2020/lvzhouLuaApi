@@ -1,0 +1,4 @@
+---@class UAsyncLoadParam:UObject
+---@field ResChannel int32
+---@field MaxCallbackDelayTime float
+---@field AdditionalResBunch ULuaArrayHelper

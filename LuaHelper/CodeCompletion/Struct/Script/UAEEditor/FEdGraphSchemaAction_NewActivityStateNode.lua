@@ -1,0 +1,2 @@
+---@class FEdGraphSchemaAction_NewActivityStateNode
+---@field NodeTemplate UEdGraphNode

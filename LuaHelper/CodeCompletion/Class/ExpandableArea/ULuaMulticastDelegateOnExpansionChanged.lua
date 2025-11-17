@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnExpansionChanged
+---@field Add:fun(Callback:fun(Area:UExpandableArea,bIsExpanded:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Area:UExpandableArea,bIsExpanded:bool),DelegateWrapper:UObject)

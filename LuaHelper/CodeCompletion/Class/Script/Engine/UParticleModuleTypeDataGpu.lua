@@ -1,0 +1,5 @@
+---@class UParticleModuleTypeDataGpu:UParticleModuleTypeDataBase
+---@field EmitterInfo FGPUSpriteEmitterInfo
+---@field ResourceData FGPUSpriteResourceData
+---@field CameraMotionBlurAmount float
+---@field bClearExistingParticlesOnInit uint8

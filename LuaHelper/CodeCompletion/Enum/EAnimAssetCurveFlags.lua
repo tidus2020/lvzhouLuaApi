@@ -1,0 +1,8 @@
+---@class EAnimAssetCurveFlags
+---@field AACF_DriveMorphTarget_DEPRECATED int32
+---@field AACF_DriveAttribute_DEPRECATED int32
+---@field AACF_Editable int32
+---@field AACF_DriveMaterial_DEPRECATED int32
+---@field AACF_Metadata int32
+---@field AACF_DriveTrack int32
+---@field AACF_Disabled int32

@@ -1,0 +1,5 @@
+---@class EGundamModelStatus
+---@field EGundamModelStatus_None int32
+---@field EGundamModelStatus_Stand int32
+---@field EGundamModelStatus_Launching int32
+---@field EGundamModelStatus_Destroyed int32

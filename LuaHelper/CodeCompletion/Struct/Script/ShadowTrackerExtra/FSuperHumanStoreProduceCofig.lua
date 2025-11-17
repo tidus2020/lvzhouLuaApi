@@ -1,0 +1,3 @@
+---@class FSuperHumanStoreProduceCofig
+---@field ItemsProduce int32
+---@field Weight int32

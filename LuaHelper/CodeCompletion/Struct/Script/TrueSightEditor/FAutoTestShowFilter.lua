@@ -1,0 +1,3 @@
+---@class FAutoTestShowFilter
+---@field LineTraceVisibleNum int32
+---@field Distance float

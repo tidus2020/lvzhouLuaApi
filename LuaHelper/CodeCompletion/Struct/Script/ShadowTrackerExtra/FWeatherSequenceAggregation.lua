@@ -1,0 +1,3 @@
+---@class FWeatherSequenceAggregation
+---@field WeatherSequenceClips ULuaArrayHelper
+---@field Background UWeatherSequence

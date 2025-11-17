@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_StateMachine:UAnimGraphNode_StateMachineBase
+---@field Node FAnimNode_StateMachine

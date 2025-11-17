@@ -1,0 +1,5 @@
+---@class EHomeItemsSortType
+---@field DefaultOrder int32
+---@field QualityFirst int32
+---@field QualityLast int32
+---@field NoOrder int32

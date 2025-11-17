@@ -1,0 +1,4 @@
+---@class UExecuteSequenceStatement:UStatementBase
+---@field SetSequence fun(ptr:FBlockyLuaHandle,sequence:ULuaArrayHelper)
+---@field GetSequence fun(ptr:FBlockyLuaHandle):ULuaArrayHelper
+---@field CreateExecuteSequenceStatement fun():FBlockyLuaHandle

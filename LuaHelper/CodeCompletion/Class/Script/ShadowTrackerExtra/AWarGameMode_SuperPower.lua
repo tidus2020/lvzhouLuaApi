@@ -1,0 +1,1 @@
+---@class AWarGameMode_SuperPower:AWarGameMode

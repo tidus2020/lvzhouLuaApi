@@ -1,0 +1,3 @@
+---@class EUAETriggerActionState
+---@field Running int32
+---@field Deactive int32

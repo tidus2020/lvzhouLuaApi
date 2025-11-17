@@ -1,0 +1,13 @@
+---@class FSubmixEffectDynamicsProcessorSettings
+---@field DynamicsProcessorType ESubmixEffectDynamicsProcessorType
+---@field PeakMode ESubmixEffectDynamicsPeakMode
+---@field LookAheadMsec float
+---@field AttackTimeMsec float
+---@field ReleaseTimeMsec float
+---@field ThresholdDb float
+---@field Ratio float
+---@field KneeBandwidthDb float
+---@field InputGainDb float
+---@field OutputGainDb float
+---@field bChannelLinked uint8
+---@field bAnalogMode uint8

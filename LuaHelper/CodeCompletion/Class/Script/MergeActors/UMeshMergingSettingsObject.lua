@@ -1,0 +1,2 @@
+---@class UMeshMergingSettingsObject:UObject
+---@field Settings FMeshMergingSettings

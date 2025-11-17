@@ -1,0 +1,2 @@
+---@class UMockGameplayTaskOwner:UObject
+---@field GTComponent UGameplayTasksComponent

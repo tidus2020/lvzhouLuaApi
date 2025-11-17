@@ -1,0 +1,2 @@
+---@class UBatchOperationRules_MeshLogicType:UBatchOperationCommandlet
+---@field MeshLogicType int32

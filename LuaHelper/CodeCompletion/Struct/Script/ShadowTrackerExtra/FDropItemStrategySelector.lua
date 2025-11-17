@@ -1,0 +1,3 @@
+---@class FDropItemStrategySelector
+---@field StrategyType EDropItemStrategyType
+---@field DropItemStrategy_Defaults FDropItemStrategy_Defaults

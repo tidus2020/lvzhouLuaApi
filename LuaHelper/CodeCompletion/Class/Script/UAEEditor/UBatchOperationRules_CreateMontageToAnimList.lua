@@ -1,0 +1,11 @@
+---@class UBatchOperationRules_CreateMontageToAnimList:UBatchOperationCommandlet
+---@field IncludeC_Default bool
+---@field IncludeSCNode bool
+---@field TargetWeaponName FString
+---@field TargetAnimRootPath FString
+---@field BatchRuleNewFPPAnimDataList ULuaArrayHelper
+---@field bAdvanced bool
+---@field BaseAnimRootPath FString
+---@field BaseWeaponName FString
+---@field BaseAnimListCompPath FString
+---@field MontageSuffix FString

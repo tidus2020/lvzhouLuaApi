@@ -1,0 +1,3 @@
+---@class UEscapeRandomEventComponent:UActorComponent
+---@field BP_TestEscapeRandomEvent:fun(BossID:int32)
+---@field SpawnSubsystem UAESpawnSubsystem

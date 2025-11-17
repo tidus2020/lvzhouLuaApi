@@ -1,0 +1,3 @@
+---@class UTriggerAction_GenerateItemsToPlayers:UTriggerAction
+---@field GenerateItemsTarget FTrigger_TargetParameter
+---@field GenerateItemsConfigList ULuaArrayHelper

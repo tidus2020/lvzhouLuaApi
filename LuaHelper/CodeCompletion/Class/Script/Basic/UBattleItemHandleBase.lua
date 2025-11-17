@@ -1,0 +1,80 @@
+---@class UBattleItemHandleBase:UItemHandleBase
+---@field CanDealyUse:fun():bool
+---@field GetInBackpackVersion:fun():EItemInBackpackVersion
+---@field GetCustomizeTargetAttrModifyComp:fun():UAttrModifyComponent
+---@field GetWeaponAttrModifyComp:fun():UAttrModifyComponent
+---@field GetCharacterAttrModifyComp:fun():UAttrModifyComponent
+---@field UpdateItemAttrModifyActivities:fun(InOperType:EItemOperationType)
+---@field GetCommonBackpackInterface:fun():TScriptInterface
+---@field HandleCommonBackpackInit:fun(InInitInfo:FCommonBackpackInfo)
+---@field UpdateItemSkillActivities:fun(InOperType:EItemOperationType)
+---@field UpdateItemFeatureActivities:fun(InOperType:EItemOperationType)
+---@field CheckIsUnique:fun(WorldContextObj:UObject):bool
+---@field GetTargetCarrier:fun():TScriptInterface
+---@field UnmountGenericAbilitiesFromCarrier:fun()
+---@field MountGenericAbilitiesToCarrier:fun()
+---@field HandleClearGenericAbilities:fun()
+---@field HandleBuildGenericAbilities:fun(PickupInfo:FBattleItemPickupInfo)
+---@field GetGenericAbilityTypesFilter:fun():ULuaArrayHelper
+---@field ShouldBuildGenericAbilities:fun():bool
+---@field IsUGCAvatarHandle:fun():bool
+---@field GetItemDetailInfo:fun():FString
+---@field GetReloadDefineID:fun(WorldContextObj:UObject):int32
+---@field GetItemStoreArea:fun():EItemStoreArea
+---@field HandleChangeItemStoreArea:fun(InItemStoreArea:EItemStoreArea)
+---@field SetClientItemContainer:fun(ItemContainer:TScriptInterface)
+---@field IsRestoreEquippingOnSwitchDS:fun():bool
+---@field IsNeedRepDefinedID:fun():bool
+---@field HanldeCleared:fun():bool
+---@field ClientHandleDeleted:fun(ItemDefineID:FItemDefineID)
+---@field ClientHandleUpdated:fun(ItemDefineID:FItemDefineID)
+---@field ClientHandleCreated:fun(ItemDefineID:FItemDefineID)
+---@field MarkItemHandleEnabled:fun(bNewEnable:bool)
+---@field HandleEnable:fun(bEnable:bool):bool
+---@field HandleTryDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field PreGroupHandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field ClientHandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field DoSomethingAfterPickup:fun(Reason:EBattleItemUseReason,ToBackpack:bool)
+---@field HandleAddAssociation:fun(Target:FBattleItemAssociationTarget):bool
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field IsUseOnServer:fun():bool
+---@field HandleTake:fun(TakeCount:int32,TotalCount:int32):bool
+---@field ConditionDropCheck:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePreDrop:fun(InCount:int32,Reason:EBattleItemDropReason,DropInfo:FBattleItemDropInfo):bool
+---@field HandleFinishPickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field HandlePostPickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field GetReadyPakItemDefineID:fun(WorldContextObj:UObject):FItemDefineID
+---@field AddOrSetAdditionalStringData:fun(InName:FName,InValue:FString)
+---@field AddOrSetAdditionalIntData:fun(InName:FName,InValue:int32)
+---@field AddOrSetAdditionalFloatData:fun(InName:FName,InValue:float)
+---@field AddOrSetAdditionalData:fun(InData:FBattleItemAdditionalData)
+---@field GetAdditionalDataAsString:fun(Name:FName,OutValue:FString):bool,FString
+---@field GetAdditionalDataAsFloat:fun(Name:FName,OutValue:float):bool,float
+---@field DoSomethingBeforeDrop:fun(Reason:EBattleItemDropReason)
+---@field GetAdditionalDataAsInt:fun(Name:FName,OutValue:int32):bool,int32
+---@field ToString:fun():FString
+---@field ExtractItemDataOpt:fun():FBattleItemData
+---@field ConstructBattleItemDataByDefineID:fun(ItemDefineID:FItemDefineID):FBattleItemData
+---@field ExtractItemData:fun():FBattleItemData
+---@field bEquipping bool
+---@field AdditionalData ULuaArrayHelper
+---@field TimeLimit FBattleItemTimeLimitInfo
+---@field bItemExpiredForbidHandleUse bool
+---@field ExpiredTipsID int32
+---@field UnitWeight float
+---@field bEquippable bool
+---@field bConsumable bool
+---@field bAutoEquipAndDrop bool
+---@field CanBeClientHandle bool
+---@field DefaultGenericAbilityIDs ULuaArrayHelper
+---@field HandleGenericAbilities ULuaMapHelper
+---@field bHandleGenericAbilityBuilt bool
+---@field bHandleGenericAbilityMounted bool
+---@field SkillV1Configs ULuaArrayHelper
+---@field SkillV2Configs ULuaArrayHelper
+---@field CommonBackpackInfo FCommonBackpackInfo
+---@field CharacterAttrModifyConfigs ULuaArrayHelper
+---@field CustomizeAttrModifyConfigs ULuaArrayHelper

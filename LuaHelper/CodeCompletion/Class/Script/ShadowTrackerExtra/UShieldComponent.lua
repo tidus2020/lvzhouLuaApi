@@ -1,0 +1,11 @@
+---@class UShieldComponent:UActorComponent
+---@field GetShieldMaxAttributeName fun():FString
+---@field GetShieldAttributeName fun():FString
+---@field ChangeShieldMax:fun(Value:float)
+---@field ChangeShield:fun(Value:float)
+---@field ShieldValueChange__DelegateSignature:fun(PrevValue:float,NewValue:float)
+---@field ShieldValue float
+---@field ShieldMax float
+---@field OnShieldValueChange ULuaMulticastDelegateOnShieldValueChange
+---@field OnShieldMaxChange ULuaMulticastDelegateOnShieldMaxChange
+---@field OwnerAttr UAttrModifyComponent

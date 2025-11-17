@@ -1,0 +1,1 @@
+---@class UAnimationTransitionSchema:UEdGraphSchema_K2

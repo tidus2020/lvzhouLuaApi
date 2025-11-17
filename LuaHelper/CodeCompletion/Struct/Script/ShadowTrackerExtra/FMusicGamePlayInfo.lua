@@ -1,0 +1,3 @@
+---@class FMusicGamePlayInfo
+---@field WorldTimeStarted float
+---@field SongPlayIndex int32

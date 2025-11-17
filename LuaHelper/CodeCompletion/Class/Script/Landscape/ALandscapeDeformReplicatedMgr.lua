@@ -1,0 +1,2 @@
+---@class ALandscapeDeformReplicatedMgr:AActor
+---@field GetServerDeformEvents fun(WorldContextObject:UObject,Box:FBox2D,OutDeformEvents:ULuaArrayHelper):ULuaArrayHelper

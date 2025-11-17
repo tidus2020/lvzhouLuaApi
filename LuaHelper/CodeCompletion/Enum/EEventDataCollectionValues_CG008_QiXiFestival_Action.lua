@@ -1,0 +1,10 @@
+---@class EEventDataCollectionValues_CG008_QiXiFestival_Action
+---@field UseGashapon int32
+---@field DropEgg0 int32
+---@field UseEgg0 int32
+---@field DropEgg1 int32
+---@field UseEgg1 int32
+---@field DropEgg2 int32
+---@field UseEgg2 int32
+---@field DropEgg3 int32
+---@field UseEgg3 int32

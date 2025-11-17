@@ -1,0 +1,8 @@
+---@class S_UGCMCameraShake
+---@field ConfigName FString
+---@field ApplyTarget EUGCSwitchTargetTrigger
+---@field ApplyTeamIDs S_TeamChoice
+---@field ShakeConfig S_UGCMCameraShakeConfig
+---@field Event_ShakeEnd FUGCMobileObjectEvent
+---@field Action_ShakeBegin FUGCMobileObjectAction
+---@field Action_ShakeEnd FUGCMobileObjectAction

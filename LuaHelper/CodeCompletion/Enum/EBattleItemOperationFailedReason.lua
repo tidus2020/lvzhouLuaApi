@@ -1,0 +1,11 @@
+---@class EBattleItemOperationFailedReason
+---@field PickupFailed_Default int32 @ 道具操作失败原因
+---@field PickupFailed_CapacityExceeded int32 @ 道具操作失败原因
+---@field PickupFailed_Limited int32 @ 道具操作失败原因
+---@field PickupFailed_HandleCountLimited int32 @ 道具操作失败原因
+---@field PickupFailed_SafetyBoxCapacityExceeded int32 @ 道具操作失败原因
+---@field DropFailed_Default int32 @ 道具操作失败原因
+---@field UseFailed_Default int32 @ 道具操作失败原因
+---@field UseFailed_CapacityExceeded int32 @ 道具操作失败原因
+---@field DisuseFailed_Default int32 @ 道具操作失败原因
+---@field DisuseFailed_CapacityExceeded int32 @ 道具操作失败原因

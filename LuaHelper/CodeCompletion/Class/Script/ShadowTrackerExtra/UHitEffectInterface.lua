@@ -1,0 +1,3 @@
+---@class UHitEffectInterface:UInterface
+---@field BlueprintGetHitEffectFXWithBodyType:fun(ImpactComponent:UPrimitiveComponent,HitBodyType:int32,bIsAutonomousClient:bool):UParticleSystem
+---@field BlueprintGetHitEffectFX:fun(ImpactComponent:UPrimitiveComponent):UParticleSystem

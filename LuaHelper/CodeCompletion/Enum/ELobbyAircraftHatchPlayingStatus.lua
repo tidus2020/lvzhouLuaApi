@@ -1,0 +1,5 @@
+---@class ELobbyAircraftHatchPlayingStatus
+---@field Play int32
+---@field PlayAndStopInTheEnd int32
+---@field JumpAndPause int32
+---@field Stopped int32

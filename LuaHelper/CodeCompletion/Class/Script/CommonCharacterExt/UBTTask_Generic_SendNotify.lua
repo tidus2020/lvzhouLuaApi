@@ -1,0 +1,2 @@
+---@class UBTTask_Generic_SendNotify:UBTTaskNode
+---@field NotifyMsg FCustomBlackboardProperty_String

@@ -1,0 +1,3 @@
+---@class FTOD_Animation
+---@field WindDegrees float
+---@field WindSpeed float

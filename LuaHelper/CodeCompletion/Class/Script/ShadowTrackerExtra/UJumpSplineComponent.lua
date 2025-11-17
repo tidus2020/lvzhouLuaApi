@@ -1,0 +1,46 @@
+---@class UJumpSplineComponent:UActorComponent
+---@field PreLaunch:fun(Actor:AActor):bool
+---@field DispatchPendingActors:fun()
+---@field AddPendingAndRemoveSyncActor:fun(PendingActor:AActor)
+---@field OnJumpFailed:fun(JumpActor:AActor)
+---@field PrintJumpSplineActorInfo:fun(NewJumpActorInfo:FJumpSplineActorInfo,functionName:FString)
+---@field FindNearlySpline:fun(Actor:AActor):USplineComponent
+---@field CalNewJumpTarget:fun(NewJumpActorInfo:FJumpSplineActorInfo,UsedSpline:USplineComponent,DeltaTime:float):bool,FJumpSplineActorInfo
+---@field ForceUpdateJumpInfo:fun(DeltaTime:float)
+---@field UpdateJumpInfo:fun(NewJumpActorInfo:FJumpSplineActorInfo,DeltaTime:float):FJumpSplineActorInfo
+---@field RemoveJumpActor:fun(NeedRemoveActor:AActor)
+---@field AddOverlapActor_Internal:fun(Actor:AActor)
+---@field AddOverlapActor:fun(Actor:AActor)
+---@field AddJumpActor:fun(NewJumpActorInfo:FJumpSplineActorInfo):bool
+---@field CanJumpActor_BP:fun(Actor:AActor):bool
+---@field CanJumpActor:fun(Actor:AActor):bool
+---@field SetEnabled:fun(bSetEnable:bool)
+---@field IsEnabled:fun():bool
+---@field OnRep_Enable:fun()
+---@field OnRep_SyncLaunchActors:fun()
+---@field ClienJumpFailed ULuaMulticastDelegateClienJumpFailed
+---@field ClienTriggerJump ULuaMulticastDelegateClienTriggerJump
+---@field SyncLaunchActors ULuaArrayHelper
+---@field LastSyncLaunchActors ULuaArrayHelper
+---@field LostRPCActors ULuaArrayHelper
+---@field bEnable bool
+---@field bBeginPlay bool
+---@field MaxJumpToken int32
+---@field OwnerSplines ULuaArrayHelper
+---@field JumpSplineActorInfos ULuaArrayHelper
+---@field PendingRemoveActors ULuaArrayHelper
+---@field bUseAutoOverlap bool
+---@field bSuspendOverlap bool
+---@field CheckOverlapInterval float
+---@field OverlapComponentName FString
+---@field SpeedCurveName FString
+---@field SpeedZCurveName FString
+---@field JumpTagetName FString
+---@field SpeedCurve UCurveFloat
+---@field SpeedZCurve UCurveFloat
+---@field skillTemplate UClass
+---@field OverlapComponentCache UPrimitiveComponent
+---@field bAutoAdjustMovingTarget float
+---@field AdjustMovingTargetThreshold float
+---@field LostRPCTime float
+---@field bCheckLostRPC bool

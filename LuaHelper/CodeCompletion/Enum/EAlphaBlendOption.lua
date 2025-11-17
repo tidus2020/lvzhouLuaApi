@@ -1,0 +1,16 @@
+---@class EAlphaBlendOption
+---@field Linear int32
+---@field Cubic int32
+---@field HermiteCubic int32
+---@field Sinusoidal int32
+---@field QuadraticInOut int32
+---@field CubicInOut int32
+---@field QuarticInOut int32
+---@field QuinticInOut int32
+---@field CircularIn int32
+---@field CircularOut int32
+---@field CircularInOut int32
+---@field ExpIn int32
+---@field ExpOut int32
+---@field ExpInOut int32
+---@field Custom int32

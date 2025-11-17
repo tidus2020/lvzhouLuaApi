@@ -1,0 +1,6 @@
+---@class EAttrVariableType
+---@field Uint8 int32
+---@field Int int32
+---@field Float int32
+---@field Resource int32
+---@field Bool int32

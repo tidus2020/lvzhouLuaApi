@@ -1,0 +1,6 @@
+---@class FAIEquipSpawnItem
+---@field ItemType EAIEquipSpawnItemType
+---@field ItemSpecificID int32
+---@field Count int32
+---@field bUseItem bool
+---@field ExtraConfigValue FVector2D

@@ -1,0 +1,4 @@
+---@class USTGISObjectAction_AddSkills:USTExtreGISActionBase
+---@field OnActionStarted:fun()
+---@field SkillList ULuaArrayHelper
+---@field bIsRemoveSkill bool

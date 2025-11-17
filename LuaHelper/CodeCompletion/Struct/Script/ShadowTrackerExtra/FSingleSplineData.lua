@@ -1,0 +1,5 @@
+---@class FSingleSplineData
+---@field SocketName FName
+---@field StartLocationOffest FVector
+---@field LengthPerPiece float
+---@field FinishedTime float

@@ -1,0 +1,5 @@
+---@class ABlockBridge:AActor
+---@field GetLuaModule:fun():FString
+---@field RunGraphicScript:fun()
+---@field SetGraphicScriptLuaCode:fun(GraphicScriptLuaCode:FString)
+---@field LuaCode FString

@@ -1,0 +1,3 @@
+---@class UCustomDefiner:UCategoryDefiner
+---@field TemplateFunc FString
+---@field TemplateImplFunc FString

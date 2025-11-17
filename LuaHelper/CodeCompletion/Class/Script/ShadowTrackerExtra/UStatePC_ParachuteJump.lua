@@ -1,0 +1,5 @@
+---@class UStatePC_ParachuteJump:UStatePC
+---@field JumpRadius float
+---@field JumpHeightMin float
+---@field JumpHeightMax float
+---@field SetViewTargetWithBlendTime float

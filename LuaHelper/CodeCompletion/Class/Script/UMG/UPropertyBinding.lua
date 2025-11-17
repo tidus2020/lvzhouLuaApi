@@ -1,0 +1,4 @@
+---@class UPropertyBinding:UObject
+---@field SourceObject UObject
+---@field SourcePath FDynamicPropertyPath
+---@field DestinationProperty FName

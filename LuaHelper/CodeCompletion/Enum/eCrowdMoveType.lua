@@ -1,0 +1,9 @@
+---@class eCrowdMoveType
+---@field None int32
+---@field GroupCrowdMove int32
+---@field LocalCrowdMove int32
+---@field OpenSteerMove int32
+---@field DetourCrowdMove int32
+---@field ForceSetLocation int32
+---@field GridMove int32
+---@field Count int32

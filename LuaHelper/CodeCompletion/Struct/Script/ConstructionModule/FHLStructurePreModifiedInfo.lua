@@ -1,0 +1,6 @@
+---@class FHLStructurePreModifiedInfo
+---@field PreModifyFaceIdx uint8
+---@field PreWallpapers ULuaArrayHelper
+---@field PreModifyQuadIndex FIntVector
+---@field bPreHasEave bool
+---@field bPreIsMirror bool

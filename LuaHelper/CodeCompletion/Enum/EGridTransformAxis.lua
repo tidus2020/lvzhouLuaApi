@@ -1,0 +1,4 @@
+---@class EGridTransformAxis
+---@field TransformAxis_X int32
+---@field TransformAxis_Y int32
+---@field TransformAxis_Z int32

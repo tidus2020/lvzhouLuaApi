@@ -1,0 +1,1 @@
+---@class BattleItemHandle_BP_Hair_408_University_C:BattleItemHandle_AvatarBP_C

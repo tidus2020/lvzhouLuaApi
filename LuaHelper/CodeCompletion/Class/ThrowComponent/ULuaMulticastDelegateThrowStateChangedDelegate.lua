@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateThrowStateChangedDelegate
+---@field Add:fun(Callback:fun(CurrentState:EThrowState,PrevState:EThrowState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurrentState:EThrowState,PrevState:EThrowState),DelegateWrapper:UObject)

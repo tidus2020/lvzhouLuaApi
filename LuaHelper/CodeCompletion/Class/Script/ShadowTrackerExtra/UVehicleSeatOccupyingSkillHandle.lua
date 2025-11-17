@@ -1,0 +1,24 @@
+---@class UVehicleSeatOccupyingSkillHandle:UVehicleSkillBaseHandle
+---@field ServerInplaceUpdateSkill:fun(OldSkill:FSeatOccupyingSkillMeta,NewSkill:FSeatOccupyingSkillMeta)
+---@field ServerRequestActivateSkill:fun(Skill:FSeatOccupyingSkillMeta)
+---@field ServerRequestDeactivateSkill:fun(Skill:FSeatOccupyingSkillMeta)
+---@field ServerRequestShowSkill:fun(Skill:FSeatOccupyingSkillMeta):int32
+---@field ServerGetFirstFreeSeatForSkillIndex:fun():int32
+---@field ServerGetAmountOfFreeSeatForSkill:fun():int32
+---@field ServerGetSkillCurrentSeat:fun(Skill:FSeatOccupyingSkillMeta):int32
+---@field ServerCheckSkillRegistered:fun(Skill:FSeatOccupyingSkillMeta):bool
+---@field OnSkillMoveSeat:fun(Skill:FSeatOccupyingSkillMeta,OldSeatIndices:int32,NewSeatIndices:int32)
+---@field OnServerSeatAvailable:fun(Skill:FSeatOccupyingSkillMeta,SeatIndices:int32)
+---@field OnSkillHide:fun(Skill:FSeatOccupyingSkillMeta,SeatIndices:int32)
+---@field OnSkillShow:fun(Skill:FSeatOccupyingSkillMeta,SeatIndices:int32)
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field OnExitVehicle:fun(Character:ASTExtraPlayerCharacter)
+---@field OnNewPlayerEnter:fun(Character:ASTExtraPlayerCharacter,HasSkill:bool)
+---@field ValidVehicleType ULuaArrayHelper
+---@field HasApplied bool
+---@field DisabledSeatBitMask uint8
+---@field NumOfValidSeatOccupiedByPlayer int32
+---@field SkillToOccupyingSeatIndices ULuaMapHelper
+---@field PlayerToSeatIndices ULuaMapHelper
+---@field SkillsActivated ULuaSetHelper
+---@field PlayerSkillSeatOccupyingContext FSeatOccupyingSkillCompleteContext

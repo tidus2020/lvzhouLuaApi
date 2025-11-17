@@ -1,0 +1,3 @@
+---@class UAnimGraphNode_HeadDodging:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_HeadDodging
+---@field bEnableDebugDraw bool

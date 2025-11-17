@@ -1,0 +1,25 @@
+---@class UDamageDrivenMeshChanger:UActorComponent
+---@field OnRPCDamage:fun(Damage:float)
+---@field ExecToClient:fun(Indicies:ULuaArrayHelper)
+---@field ResetDoneList:fun()
+---@field OnHPCustomEvent:fun(LoadedObject:UObject)
+---@field OnAssetLoaded:fun(softMtg:UObject,Index:int32)
+---@field SetHPPercentage:fun(InHPPercentage:float)
+---@field CanBroadcastDamage:fun():bool
+---@field OnRep_HPPercentage:fun()
+---@field ReInitComponentForReplay:fun()
+---@field HPPercentage float
+---@field Stuffs ULuaArrayHelper
+---@field AutoBindTakedamageEvent bool
+---@field MaxHealth float
+---@field bBreadcastDamage bool
+---@field bStopsAtZeroHP bool
+---@field BreadcastDamageInterval float
+---@field OwnerComponentTags FName
+---@field OnHPChangeCustomEvent ULuaMulticastDelegateOnHPChangeCustomEvent
+---@field OnCliendHPChanged ULuaMulticastDelegateOnCliendHPChanged
+---@field OnIndex ULuaMulticastDelegateOnIndex
+---@field OnClientDamage ULuaMulticastDelegateOnClientDamage
+---@field OnDestroyed ULuaMulticastDelegateOnDestroyed
+---@field bDefaultWalkable bool
+---@field CacheTaggedComponents ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UUAESplitPVRTCCommandlet:UCommandlet
+---@field CachedAssetManager UAssetManager

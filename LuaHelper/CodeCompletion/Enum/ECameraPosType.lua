@@ -1,0 +1,4 @@
+---@class ECameraPosType
+---@field Middle int32
+---@field Top int32
+---@field Bottom int32

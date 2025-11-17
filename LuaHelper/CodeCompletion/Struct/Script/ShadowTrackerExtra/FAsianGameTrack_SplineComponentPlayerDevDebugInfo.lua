@@ -1,0 +1,5 @@
+---@class FAsianGameTrack_SplineComponentPlayerDevDebugInfo
+---@field TargetActor AActor
+---@field SegmentedSplineFindResult uint8
+---@field LocationClosestToSpline FVector
+---@field DistanceAtSpline float

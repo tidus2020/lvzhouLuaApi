@@ -1,0 +1,3 @@
+---@class UMediaSoundComponent:USynthComponent
+---@field Channels EMediaSoundChannels
+---@field MediaPlayer UMediaPlayer

@@ -1,0 +1,4 @@
+---@class FClientLimitationSettingMap
+---@field CurrentActiveCount int32
+---@field DefaultLimitCount int32
+---@field LimitSettingMap ULuaMapHelper

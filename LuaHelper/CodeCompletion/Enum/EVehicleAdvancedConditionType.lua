@@ -1,0 +1,4 @@
+---@class EVehicleAdvancedConditionType
+---@field TPP int32
+---@field FPP int32
+---@field None int32

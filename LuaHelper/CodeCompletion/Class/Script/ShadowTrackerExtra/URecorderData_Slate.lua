@@ -1,0 +1,4 @@
+---@class URecorderData_Slate:URecorderDataInputBase
+---@field InitialState FInputInitialState
+---@field SlateEvent ULuaArrayHelper
+---@field RecorderScreenSize FVector2D

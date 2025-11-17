@@ -1,0 +1,4 @@
+---@class EGraphicsPreset
+---@field Unspecified int32
+---@field Maximum int32
+---@field Scalable int32

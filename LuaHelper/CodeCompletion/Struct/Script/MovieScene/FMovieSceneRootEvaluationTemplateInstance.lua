@@ -1,0 +1,2 @@
+---@class FMovieSceneRootEvaluationTemplateInstance
+---@field DirectorInstances ULuaMapHelper

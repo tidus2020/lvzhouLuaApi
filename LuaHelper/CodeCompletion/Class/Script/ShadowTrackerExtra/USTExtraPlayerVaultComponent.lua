@@ -1,0 +1,47 @@
+---@class USTExtraPlayerVaultComponent:UActorComponent
+---@field SetDynamicVaultAnimDataAssetPtr:fun(NewAsset:UVaultAnimDataAsset)
+---@field PawnVaultNetMulticast:fun(_ForwardBlockDist:float,_BlockHeight:float,_VaultDist:float,_VaultKey:FString,_PawnVaultStartLoc:FVector,_PawnVaultEndLoc:FVector,_PawnVaultRot:FRotator,_CheckActor:AActor,_CurJumpLandingHeight:float,_CurJumpLandingDist:float,_ForwardHitPoint:FVector,_ForwardBlockDir:FVector)
+---@field ForceCancelVaultOnServer:fun()
+---@field CancelVaultOnServer:fun(bForce:bool)
+---@field GetVaultKeyForAI:fun(_BlockHeight:float,_VaultThick:float,_bIsJumping:bool):FString
+---@field CheckCanVault:fun(bCheckPlayerState:bool,bUseCustomLocAndRot:bool,CustomLoc:FVector,CustomRot:FRotator):bool
+---@field Vault:fun(bNeedCheck:bool):bool
+---@field VaultObjectClass UClass
+---@field VaultObject UVaultObjectBase
+---@field DrawDebugType EDrawDebugTrace
+---@field DrawTime float
+---@field bNeedUpdateEveryFrame bool
+---@field UpdateEveryFrameDist float
+---@field bUseCustomCapsuleSize bool
+---@field CustomCapsuleSize FVector2D
+---@field SweepObjectTypes ULuaArrayHelper
+---@field CheckRuleList ULuaArrayHelper
+---@field CheckDeviation_BottomEdge float
+---@field CheckDeviation_Top float
+---@field TPPCheckDist float
+---@field FPPCheckDist float
+---@field InValidAngle float
+---@field MinCheckHeight float
+---@field FPPMinCheckHeight float
+---@field MaxCheckHeight float
+---@field FPPMaxCheckHeight float
+---@field LowWindowMinCheckHeight float
+---@field VaultCheckDist float
+---@field FPPVaultThickThreshold float
+---@field VaultAnimPlayRatio float
+---@field StopVaultRelativeWallDist float
+---@field FPPVaultShakeOffDeltaHeight float
+---@field FallingVaultMinHeightToFloor float
+---@field InclinationCheckHeight float
+---@field MaxLandingAreaTiltAngle float
+---@field CheckThePathIsPurePlaneBoxHalfExtent FVector
+---@field bJumpVaultSupported bool
+---@field MinJumpVaultHeightDiff float
+---@field MinJumpVaultLandingLandingDist float
+---@field MinJumpVaultLandingHeightDiff float
+---@field CheatingDist float
+---@field bVaulting bool
+---@field bVaultStaticObject bool
+---@field CheckActor AActor
+---@field CheckComponent UPrimitiveComponent
+---@field VaultWindows ULuaArrayHelper

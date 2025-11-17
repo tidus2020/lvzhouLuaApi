@@ -1,0 +1,3 @@
+---@class EEvaluateCurveTableResult
+---@field RowFound int32
+---@field RowNotFound int32

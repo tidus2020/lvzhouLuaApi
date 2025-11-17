@@ -1,0 +1,19 @@
+---@class FPDRBFParams
+---@field TargetDimensions int32
+---@field SolverType EPDRBFSolverType
+---@field bUseDoublePrecision bool
+---@field bUseCacheCoeffs bool
+---@field CacheCoeffs ULuaArrayHelper
+---@field CacheCoeffsD ULuaArrayHelper
+---@field Radius float
+---@field bAutomaticRadius bool
+---@field Function EPDRBFFunctionType
+---@field DistanceMethod EPDRBFDistanceMethod
+---@field TwistAxis EBoneAxis
+---@field WeightThreshold float
+---@field bOverridePoseWeightThreshold bool
+---@field PoseWeightThreshold float
+---@field NormalizeMethod EPDRBFNormalizeMethod
+---@field MedianReference FVector
+---@field MedianMin float
+---@field MedianMax float

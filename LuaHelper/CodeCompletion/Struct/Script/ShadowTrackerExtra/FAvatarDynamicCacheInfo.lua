@@ -1,0 +1,9 @@
+---@class FAvatarDynamicCacheInfo
+---@field CacheTriggerObj UObject
+---@field CacheCounter int32
+---@field DelayItemLoadID int32
+---@field HandleCacheLoadID int32
+---@field RenderResCacheLoadID int32
+---@field DelayLoadItemList ULuaArrayHelper
+---@field DynamicCacheHandleMap ULuaMapHelper
+---@field DynamicCacheRenderResMap ULuaMapHelper

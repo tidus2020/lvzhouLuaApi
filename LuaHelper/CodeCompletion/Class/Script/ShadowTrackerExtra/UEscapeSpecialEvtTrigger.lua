@@ -1,0 +1,14 @@
+---@class UEscapeSpecialEvtTrigger:UObject
+---@field OnGotoFightingState:fun()
+---@field OnEnterPlayOff:fun()
+---@field TriggerEvt:fun(RoundHandle:int32)
+---@field TriggerRound:fun(RoundHandle:int32)
+---@field CheckRoundToTrigger:fun():int32
+---@field StartTrigger:fun(InGameMode:AEscapeGameMode)
+---@field WaitForGameReady:fun()
+---@field InitRounds:fun()
+---@field Evts ULuaArrayHelper
+---@field Rounds ULuaArrayHelper
+---@field bEnableRoundCheck bool
+---@field CurRoundHandle int32
+---@field bForceStop bool

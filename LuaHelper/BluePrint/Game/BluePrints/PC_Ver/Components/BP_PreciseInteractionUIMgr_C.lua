@@ -1,0 +1,2 @@
+---@class BP_PreciseInteractionUIMgr_C:UPreciseInteractionUIMgr
+---@field GetLuaModule:fun():FString

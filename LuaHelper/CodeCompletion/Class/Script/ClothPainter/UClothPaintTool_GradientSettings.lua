@@ -1,0 +1,4 @@
+---@class UClothPaintTool_GradientSettings:UObject
+---@field GradientStartValue float
+---@field GradientEndValue float
+---@field bUseRegularBrush bool

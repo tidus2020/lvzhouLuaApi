@@ -1,0 +1,19 @@
+---@class USubWeaponAnimInstance:USTExtraWeaponAnimInstance
+---@field UpdateOverrideBoneTransforms:fun()
+---@field UpdateAmmoDisplay:fun(DisplayType:EAmmoDisplayType)
+---@field SetNeedHideAllIfLack:fun(bHide:bool)
+---@field SetNeedResetClip:fun(bReset:bool)
+---@field HandleWeaponEndReload:fun()
+---@field HandleBulletNumChanged:fun()
+---@field CharWeaponEditList ULuaArrayHelper
+---@field CharWeaponEditListNewFPP ULuaArrayHelper
+---@field bEnableUpdateAmmos bool
+---@field AmmoPrefix FString
+---@field bEnableUpdateChain bool
+---@field BulletNumInBarrel int32
+---@field bResetClipWhenInitialize bool
+---@field AmmoHideAllThreshold int32
+---@field bNeedResetClip bool
+---@field bNeedHideAllIfLack bool
+---@field TotalChainOffset float
+---@field ChainOffset FVector

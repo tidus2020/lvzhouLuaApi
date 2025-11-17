@@ -1,0 +1,8 @@
+---@class UGlobalAudioTickCheckFunc:UObject
+---@field DestroyCondition:fun()
+---@field InitCondition:fun(GS:AGameState)
+---@field BoradEventToCamp:fun()
+---@field EventName FName
+---@field ConditionClass UClass
+---@field bEnable bool
+---@field Condition UGlobalAudioCondition

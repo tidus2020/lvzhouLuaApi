@@ -1,0 +1,7 @@
+---@class FReplayParser_AirLineInfo
+---@field FlightGUID FString
+---@field Time float
+---@field StartPosition FVector
+---@field EndPosition FVector
+---@field Type int32
+---@field Velocity FVector

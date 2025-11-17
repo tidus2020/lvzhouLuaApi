@@ -1,0 +1,8 @@
+---@class UObjectPositionExWidget:UObjectPositionWidget
+---@field HideItem:fun()
+---@field ShowItem:fun()
+---@field flagType int32
+---@field DiatanceToScreenCenterFactor float
+---@field showItemRadius float
+---@field bShowItem bool
+---@field DistanceToScreen float

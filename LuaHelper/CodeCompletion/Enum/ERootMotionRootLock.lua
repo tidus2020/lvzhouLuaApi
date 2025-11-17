@@ -1,0 +1,4 @@
+---@class ERootMotionRootLock
+---@field RefPose int32
+---@field AnimFirstFrame int32
+---@field Zero int32

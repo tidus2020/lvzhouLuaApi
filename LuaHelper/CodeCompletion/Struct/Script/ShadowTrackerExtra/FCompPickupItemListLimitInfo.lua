@@ -1,0 +1,4 @@
+---@class FCompPickupItemListLimitInfo
+---@field ItemIDList ULuaArrayHelper
+---@field MaxPickupLimit int32
+---@field ExceedLimitTipID int32

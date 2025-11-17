@@ -1,0 +1,4 @@
+---@class FSearchViewInfo
+---@field ViewRadius float
+---@field ViewAngle float
+---@field ViewAnglePitch float

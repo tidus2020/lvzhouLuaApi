@@ -1,0 +1,9 @@
+---@class AWingPlanePlayersInfo:AInfo
+---@field NetMulticast_NotifyWingPlaneCalled:fun(PlayerKey:uint32,EffectID:int32)
+---@field CallWingPlan:fun(ThePC:ASTExtraPlayerController,EffectID:int32)
+---@field GetMyWingPlaneEffects:fun():FWingPlaneCaller
+---@field OnRep_WingPlaneCallerInfos:fun()
+---@field WingPlaneCallerInfosClientLua:fun()
+---@field OnRep_WingInfo:fun()
+---@field WingInfos FWingManInfoRep
+---@field WingPlaneCallerInfos ULuaArrayHelper

@@ -1,0 +1,16 @@
+---@class FGaussianSumBloomSettings
+---@field Intensity float
+---@field Threshold float
+---@field SizeScale float
+---@field Filter1Size float
+---@field Filter2Size float
+---@field Filter3Size float
+---@field Filter4Size float
+---@field Filter5Size float
+---@field Filter6Size float
+---@field Filter1Tint FLinearColor
+---@field Filter2Tint FLinearColor
+---@field Filter3Tint FLinearColor
+---@field Filter4Tint FLinearColor
+---@field Filter5Tint FLinearColor
+---@field Filter6Tint FLinearColor

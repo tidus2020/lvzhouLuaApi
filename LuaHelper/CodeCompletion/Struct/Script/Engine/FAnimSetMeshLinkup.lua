@@ -1,0 +1,2 @@
+---@class FAnimSetMeshLinkup
+---@field BoneToTrackTable ULuaArrayHelper

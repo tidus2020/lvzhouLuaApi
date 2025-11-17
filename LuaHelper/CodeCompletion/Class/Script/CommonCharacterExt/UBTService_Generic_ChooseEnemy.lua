@@ -1,0 +1,8 @@
+---@class UBTService_Generic_ChooseEnemy:UBTService
+---@field OutTargetEnemyActor FBlackboardKeySelector
+---@field EnableAllyForHelpStrategy bool
+---@field TargetProviderParams_AllyForHelp FTargetProviderParams
+---@field EnableEnemyHatredStrategy bool
+---@field TargetProviderParams_EnemyHatred FTargetProviderParams
+---@field EnableEnemyDistanceStrategy bool
+---@field TargetProviderParams_EnemyDistance FTargetProviderParams

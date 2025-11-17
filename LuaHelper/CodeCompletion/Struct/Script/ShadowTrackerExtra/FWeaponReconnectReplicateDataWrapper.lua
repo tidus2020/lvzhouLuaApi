@@ -1,0 +1,3 @@
+---@class FWeaponReconnectReplicateDataWrapper
+---@field WeaponReconnectReplicateData FWeaponReconnectReplicateData
+---@field Weapon ASTExtraWeapon

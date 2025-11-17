@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAnimPlaySlotAnimDelegate
+---@field Add:fun(Callback:fun(AnimSequence:UAnimSequenceBase,IsPlay:bool,SlotName:FName,InPlayRate:float,blendTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(AnimSequence:UAnimSequenceBase,IsPlay:bool,SlotName:FName,InPlayRate:float,blendTime:float),DelegateWrapper:UObject)

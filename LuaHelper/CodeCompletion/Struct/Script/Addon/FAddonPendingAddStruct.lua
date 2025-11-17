@@ -1,0 +1,2 @@
+---@class FAddonPendingAddStruct
+---@field ClassReference UClass

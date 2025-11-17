@@ -1,0 +1,6 @@
+---@class UTargetProducer_AllyForHelp:UTargetProducer
+---@field CheckIsEnemyValid:fun(InEnemyAtor:AActor):bool
+---@field CheckShouldSwitchTarget:fun(CurrentActor:AActor,NewActor:AActor):bool
+---@field CheckShouldRespondToAllyCall:fun(InAllyActor:AActor,InEnemyActor:AActor):bool
+---@field HelpAllyLockTime float
+---@field HelpAllyElapseTime float

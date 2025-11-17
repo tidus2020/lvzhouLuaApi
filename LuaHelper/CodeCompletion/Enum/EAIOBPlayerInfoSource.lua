@@ -1,0 +1,4 @@
+---@class EAIOBPlayerInfoSource
+---@field EAIOBPIS_UNKNOWN int32
+---@field EAIOBPIS_SERVER int32
+---@field EAIOBPIS_CLIENT int32

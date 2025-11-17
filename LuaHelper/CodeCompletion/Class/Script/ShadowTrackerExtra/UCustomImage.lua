@@ -1,0 +1,6 @@
+---@class UCustomImage:UImage
+---@field OnTableLoaded:fun(Table:UUAEDataTable)
+---@field SetTableImageWithString:fun(_TableName:FString,_ColName:FString,_Key:FString,_Color:FLinearColor)
+---@field SetTableImageWithInt:fun(TableName:FString,ColName:FString,Key:int32,Color:FLinearColor)
+---@field SetImageByIDWithColor:fun(LogicImageIDType:ELogicImageIDType,ID:int32,Color:FLinearColor)
+---@field SetImageByID:fun(LogicImageIDType:ELogicImageIDType,ID:int32)

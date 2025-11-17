@@ -1,0 +1,8 @@
+---@class FIOSLaunchDaemonPong
+---@field DeviceID FString
+---@field DeviceName FString
+---@field DeviceStatus FString
+---@field DeviceType FString
+---@field bCanPowerOff bool
+---@field bCanPowerOn bool
+---@field bCanReboot bool

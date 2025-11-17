@@ -1,0 +1,3 @@
+---@class FBoolTrackKey
+---@field Time float
+---@field Value uint8

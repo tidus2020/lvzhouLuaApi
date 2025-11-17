@@ -1,0 +1,3 @@
+---@class UDropWingmanStrategy:UDropStuffStrategy
+---@field Apply:fun(AirPlane:AAirDropPlane):bool
+---@field Plane AAirDropPlane

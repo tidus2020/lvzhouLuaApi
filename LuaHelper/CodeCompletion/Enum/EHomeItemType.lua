@@ -1,0 +1,4 @@
+---@class EHomeItemType
+---@field NotHomeItem int32
+---@field HomeDSItem int32
+---@field BigWorldHomeItem int32

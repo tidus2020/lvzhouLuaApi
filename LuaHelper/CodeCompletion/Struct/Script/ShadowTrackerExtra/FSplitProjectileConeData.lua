@@ -1,0 +1,2 @@
+---@class FSplitProjectileConeData
+---@field ConeAngle float

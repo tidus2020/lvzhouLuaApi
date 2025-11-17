@@ -1,0 +1,12 @@
+---@class FGameMagnitudeContext
+---@field SourceObject UObject @伤害的源对象
+---@field Instigator AController @施加者的PlayerController
+---@field Causer AActor @施加者Actor，可能为角色或者枪
+---@field TargetActor AActor @被施加者Actor，作为伤害公式时可代表受击者
+---@field SrcMagnitude float @伤害的原数值
+---@field RestrictedDamageType uint8 @伤害类型
+---@field DamageTypeTags ULuaArrayHelper @伤害的额外Tags
+---@field AdditionalDamageData FAdditionalDamageCalculationData @伤害的额外数据信息
+---@field ResultTags ULuaArrayHelper @ 伤害结果的额外数据信息，在造成伤害后有效
+---@field IsFatal bool @伤害结果的额外数据信息，在造成伤害后有效
+---@field RecoverTags ULuaArrayHelper @伤害的额外Tags

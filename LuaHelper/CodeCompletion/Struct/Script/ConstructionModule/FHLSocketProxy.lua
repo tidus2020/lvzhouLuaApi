@@ -1,0 +1,3 @@
+---@class FHLSocketProxy
+---@field Owner UHLComponent
+---@field Index int32

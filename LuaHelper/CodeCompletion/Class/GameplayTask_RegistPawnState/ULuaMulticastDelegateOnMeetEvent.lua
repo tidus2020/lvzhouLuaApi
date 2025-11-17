@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMeetEvent
+---@field Add:fun(Callback:fun(State:EPawnState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(State:EPawnState),DelegateWrapper:UObject)

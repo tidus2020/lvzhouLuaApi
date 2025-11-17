@@ -1,0 +1,3 @@
+---@class UBTDecorator_Mob_CheckHeight:UBTDecorator
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field Distance float

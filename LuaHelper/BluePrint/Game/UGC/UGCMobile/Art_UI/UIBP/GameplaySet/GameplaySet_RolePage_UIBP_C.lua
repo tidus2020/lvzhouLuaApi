@@ -1,0 +1,4 @@
+---@class GameplaySet_RolePage_UIBP_C:UUGCMobilePropertyWidget
+---@field GetLuaModule:fun():FString
+---@field CanvasPanel_Role UCanvasPanel
+---@field VerticalBox_List UVerticalBox

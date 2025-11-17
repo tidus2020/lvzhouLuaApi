@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEscapeAcidRainLevelLoadedDelegate
+---@field Add:fun(Callback:fun(LevelIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LevelIndex:int32),DelegateWrapper:UObject)

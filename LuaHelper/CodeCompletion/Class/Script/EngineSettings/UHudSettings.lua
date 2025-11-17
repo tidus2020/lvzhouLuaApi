@@ -1,0 +1,3 @@
+---@class UHudSettings:UObject
+---@field bShowHUD uint8
+---@field DebugDisplay ULuaArrayHelper

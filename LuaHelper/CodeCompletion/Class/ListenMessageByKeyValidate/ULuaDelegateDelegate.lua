@@ -1,0 +1,3 @@
+---@class ULuaDelegateDelegate
+---@field Add:fun(Callback:fun(Sender:UObject,MessageId:FName,Params:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UObject,MessageId:FName,Params:ULuaArrayHelper),DelegateWrapper:UObject)

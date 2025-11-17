@@ -1,0 +1,7 @@
+---@class FTombBoxDropProtect
+---@field BisUseKillerAndAssist bool
+---@field ProtectOpenTime int32
+---@field ProtectNotOpenTime int32
+---@field CareProtectItemSubID ULuaArrayHelper
+---@field ProtectPlayerKey ULuaArrayHelper
+---@field NotAllowPlayerKey ULuaArrayHelper

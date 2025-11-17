@@ -1,0 +1,5 @@
+---@class EBSSkillActionType
+---@field EBSSAT_START int32
+---@field EBSSAT_PLACE int32
+---@field EBSSAT_END int32
+---@field EBSSAT_NONE int32

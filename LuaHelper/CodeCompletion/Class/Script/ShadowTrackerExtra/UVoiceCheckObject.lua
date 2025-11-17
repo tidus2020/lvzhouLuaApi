@@ -1,0 +1,37 @@
+---@class UVoiceCheckObject:UObject
+---@field CheckIsDynamicOpenEnhance:fun(param:int32):bool
+---@field GetImagePivot:fun():FVector2D
+---@field CreateEnhancedDynamicImage:fun(InPanel:UCanvasPanel,InOuter:UObject)
+---@field CreateDynamicImage:fun(InPanel:UCanvasPanel,InOuter:UObject)
+---@field IsInShowParachuteClose:fun(index:int32):bool
+---@field CreateImageByPath:fun(InPath:FString):UTexture2D
+---@field GetEnhanceIconRelativeImage:fun(InBrush:FSlateBrush):FSlateBrush
+---@field AddEnhancedDynamicIcon:fun(InActor:AActor,posVector:FVector,showTime:float,InBrush:FSlateBrush,InIsWeapon:bool,InVoiceUIAction:bool)
+---@field AddDynamicIcon:fun(InActor:AActor,posVector:FVector,showTime:float,InBrush:FSlateBrush,InIsWeapon:bool,InVoiceUIAction:bool)
+---@field AddParachuteClose:fun(character:ASTExtraBaseCharacter,posVector:FVector,showTime:float)
+---@field AddGlassVoice:fun(posVector:FVector,showTime:float)
+---@field AddVehicleVoice:fun(vehicle:ASTExtraVehicleBase,posVector:FVector,showTime:float)
+---@field AddWeaponShotVoice:fun(weapon:ASTExtraShootWeapon,posVector:FVector,showTime:float,isSlience:bool,isexplosion:bool)
+---@field AddCharacterMoveVoice:fun(character:ASTExtraBaseCharacter,posVector:FVector,showTime:float)
+---@field DealMaxShowCount:fun()
+---@field VoiceTick:fun(DeltaTime:float)
+---@field bForceAcitveTrainingMode bool
+---@field maxCount int32
+---@field maxShowCount int32
+---@field maxShowAlpha float
+---@field nowViewDis float
+---@field MoveMaxShowDis float
+---@field WeaponMaxShowDis float
+---@field VehicleMaxShowDis float
+---@field glassMaxShowDis float
+---@field DynamicMaxShowDis float
+---@field parachuteCloseMaxShowDis float
+---@field imageList ULuaArrayHelper
+---@field EnhancedImageList ULuaArrayHelper
+---@field playerController ASTExtraPlayerController
+---@field PositionToCenterX float
+---@field PositionToCenterY float
+---@field PivotX float
+---@field PivotY float
+---@field OnVoiceCheckShow ULuaMulticastDelegateOnVoiceCheckShow
+---@field WidgetOffectAngle float

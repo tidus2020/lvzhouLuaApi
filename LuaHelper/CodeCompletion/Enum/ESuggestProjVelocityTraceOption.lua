@@ -1,0 +1,4 @@
+---@class ESuggestProjVelocityTraceOption
+---@field DoNotTrace int32
+---@field TraceFullPath int32
+---@field OnlyTraceWhileAscending int32

@@ -1,0 +1,4 @@
+---@class FTrainingStatisticsData
+---@field ItemList ULuaArrayHelper
+---@field Int32ItemList ULuaArrayHelper
+---@field Int64ItemList ULuaArrayHelper

@@ -1,0 +1,60 @@
+---@class USTExtraMammothVehMovementCom:USTExtraMyriapodVehMovementCom
+---@field CheckOverlapByClientPosition:fun(ClientWorldLocation:FVector,ClientRot:FRotator):bool
+---@field GetPredictVelocity:fun(PredictTime:float):FVector
+---@field GetMaxAcceleration:fun():float
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field HandleOnSeatAttached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field HandleOnSeatDetached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field GetDesireAcceleration:fun():float
+---@field CalculateVelocityWithResistance:fun(DeltaTime:float,bFluid:bool)
+---@field GetRotationAdjustNormal:fun(InRot:FRotator,InNormal:FVector):FRotator
+---@field ServerSetWalkType:fun(walkType1:EWalkType)
+---@field SetWalkType:fun(InwalkType:EWalkType)
+---@field WalkType EWalkType
+---@field MaxRunAcceleration float
+---@field MaxCanterAcceleration float
+---@field MaxSwimAcceleration float
+---@field MaxRunSpeed float
+---@field MaxCanterSpeed float
+---@field fBrakeToStopTime float
+---@field fBrakeMinSpeedToCleanSpeed float
+---@field fAllowStandByJumpSpeed float
+---@field FallAngularSpeedFactor float
+---@field TurnSpeedAttenuateFactor float
+---@field bHandJumpUseCurve bool
+---@field bCalcVelocityUseActorForward bool
+---@field bPhysRotationSucceed bool
+---@field BeforeRotationActorForward FVector
+---@field MammothOwner ASTExtraMammothVehicle
+---@field AdjustFloorSpeed float
+---@field AdjustFloorAngularSpeed float
+---@field bOpenCustomComponentMoveCheck bool
+---@field ChangeRotSpeed float
+---@field RecoverRotSpeed float
+---@field bUseLineTraceNormal bool
+---@field fSerioueInjurySpeed float
+---@field fTurnStartLerpSpeed float
+---@field fTurnEndLerpSpeed float
+---@field bPhysicsRotationUseOverlap bool
+---@field bPhysicsRotationSetActorRotation bool
+---@field JumpRotBoneName FName
+---@field bJumpRotUpdateComponent bool
+---@field fMaxVelocityAndForwardAngle float
+---@field bUseNewRotator bool
+---@field bDrawDebugPhysicsRotation bool
+---@field AdjustRotatorNormalChangeMinValue float
+---@field AdjustActorRotMinValueWithTargetRot float
+---@field bUseActorUp bool
+---@field CurFloornormal FVector
+---@field bAdjustRotUseBoxSweep bool
+---@field AdjustRotatorBoxExtent FVector
+---@field AdjustRotatorCapsuleRadius float
+---@field AdjustRotatorCapsuleLength float
+---@field AdjustRotatorOffset FVector
+---@field DrawDebugAjustRotatorCheck bool
+---@field fAdjustRotatorPitchMax float
+---@field fPhysicsRotBoxOverlapZReduce float
+---@field fAdjustRotatorNormalAngleCheck float
+---@field bAjustRotatorDoubleCheck bool
+---@field fMinAdjustRotatoSpeedInFalling float
+---@field bCustomResolvePenetrationUseSmallBox bool

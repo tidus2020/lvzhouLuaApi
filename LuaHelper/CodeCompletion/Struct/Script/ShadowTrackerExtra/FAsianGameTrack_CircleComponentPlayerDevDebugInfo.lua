@@ -1,0 +1,2 @@
+---@class FAsianGameTrack_CircleComponentPlayerDevDebugInfo
+---@field TargetActor AActor

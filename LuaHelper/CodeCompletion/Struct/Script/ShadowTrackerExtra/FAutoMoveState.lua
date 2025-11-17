@@ -1,0 +1,4 @@
+---@class FAutoMoveState
+---@field IsAutoMoving bool
+---@field AutoMoveTargets ULuaArrayHelper
+---@field Delegate ULuaDelegateDelegate

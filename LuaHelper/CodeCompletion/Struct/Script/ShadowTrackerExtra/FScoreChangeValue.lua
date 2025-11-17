@@ -1,0 +1,3 @@
+---@class FScoreChangeValue
+---@field Score_RescueOthers int32
+---@field Score_Kill int32

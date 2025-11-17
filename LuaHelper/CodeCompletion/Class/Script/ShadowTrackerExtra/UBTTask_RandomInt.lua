@@ -1,0 +1,4 @@
+---@class UBTTask_RandomInt:UBTTaskNode
+---@field RandomMin int32
+---@field RandomMax int32
+---@field OutRandomInt FBlackboardKeySelector

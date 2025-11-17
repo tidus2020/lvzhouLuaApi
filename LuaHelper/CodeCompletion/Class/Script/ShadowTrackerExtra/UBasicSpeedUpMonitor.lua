@@ -1,0 +1,7 @@
+---@class UBasicSpeedUpMonitor:UBasicMonitorBase
+---@field CheckInterval float
+---@field MaxAllowVelocityDiff float
+---@field MaxAllowLocationDiff float
+---@field MinCheckTimeThreshold float
+---@field MinMoveDistThreshold float
+---@field MaxScaleThreshold float

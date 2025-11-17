@@ -1,0 +1,5 @@
+---@class FMVVMBlueprintViewConversionPath
+---@field DestinationToSourceFunction FString
+---@field DestinationToSourceWrapper FName
+---@field SourceToDestinationFunction FString
+---@field SourceToDestinationWrapper FName

@@ -1,0 +1,11 @@
+---@class UConsoleSettings:UObject
+---@field MaxScrollbackSize int32
+---@field ManualAutoCompleteList ULuaArrayHelper
+---@field AutoCompleteMapPaths ULuaArrayHelper
+---@field BackgroundOpacityPercentage float
+---@field bOrderTopToBottom bool
+---@field InputColor FColor
+---@field HistoryColor FColor
+---@field AutoCompleteCommandColor FColor
+---@field AutoCompleteCVarColor FColor
+---@field AutoCompleteFadedColor FColor

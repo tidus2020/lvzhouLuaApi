@@ -1,0 +1,6 @@
+---@class FCacheCriticalVerifyBulletHitUploadParam
+---@field ClientFrame int32
+---@field DeviationRandomSeed int32
+---@field ShootDeviation float
+---@field ShootTracePoint FVector
+---@field ExtraInfo FString

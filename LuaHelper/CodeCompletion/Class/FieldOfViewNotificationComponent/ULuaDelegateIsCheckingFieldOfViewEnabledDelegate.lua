@@ -1,0 +1,3 @@
+---@class ULuaDelegateIsCheckingFieldOfViewEnabledDelegate
+---@field Add:fun(Callback:fun(Sender:UFieldOfViewNotificationComponent,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UFieldOfViewNotificationComponent,ReturnValue:bool),DelegateWrapper:UObject)

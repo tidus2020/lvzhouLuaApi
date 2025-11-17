@@ -1,0 +1,3 @@
+---@class FPathPoint
+---@field Path ASTExtraAIWaypointSegment
+---@field InputKey int32

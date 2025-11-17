@@ -1,0 +1,7 @@
+---@class FUIElemLayoutDetail
+---@field Type int32
+---@field Opacity float
+---@field Scale FVector2D
+---@field AnchorType FAnchors
+---@field RelativePos FVector2D
+---@field OriginSize FVector2D

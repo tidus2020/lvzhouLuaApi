@@ -1,0 +1,3 @@
+---@class FSkillUIRegistRecord
+---@field skillClassName FString
+---@field objPath FSoftObjectPath

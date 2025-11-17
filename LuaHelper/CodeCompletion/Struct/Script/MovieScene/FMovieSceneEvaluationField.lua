@@ -1,0 +1,4 @@
+---@class FMovieSceneEvaluationField
+---@field Ranges ULuaArrayHelper
+---@field Groups ULuaArrayHelper
+---@field MetaData ULuaArrayHelper

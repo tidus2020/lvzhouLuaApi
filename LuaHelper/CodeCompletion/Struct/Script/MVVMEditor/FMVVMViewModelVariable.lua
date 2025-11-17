@@ -1,0 +1,3 @@
+---@class FMVVMViewModelVariable
+---@field ShortName FName
+---@field FullName FName

@@ -1,0 +1,5 @@
+---@class UPESkillTaskBase:UMovieScenePESkillTask
+---@field IsActive:fun():bool
+---@field GetOwnerSkill:fun():UPersistEffectSkill
+---@field OwnerSkill UPersistEffectSkill
+---@field bIsActive bool

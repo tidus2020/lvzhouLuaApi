@@ -1,0 +1,12 @@
+---@class ALadderActor:AUAERegionActor
+---@field FindStepLocationByIndex:fun(StepIndex:int32):FVector
+---@field GetTopLadderStepIndex:fun():int32
+---@field CanPlayerStartClimb:fun(Character:ASTExtraBaseCharacter,OutDegree:float):bool,float
+---@field GetClimbRotation:fun():FRotator
+---@field GetClimbGroundLocation:fun():FVector
+---@field GetClimbStartLocation:fun(Character:ASTExtraBaseCharacter):FVector
+---@field QueryShouldStartOnGround:fun(Character:ASTExtraBaseCharacter):bool
+---@field QueryJumpAndVaultState:fun(CurState:ELadderClimbState,Character:ASTExtraBaseCharacter):ELadderClimbState
+---@field SceneRoot USceneComponent
+---@field LadderStepCount int32
+---@field DefaultLadderUnitHeight float

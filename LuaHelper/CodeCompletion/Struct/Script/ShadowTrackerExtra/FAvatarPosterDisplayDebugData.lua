@@ -1,0 +1,2 @@
+---@class FAvatarPosterDisplayDebugData
+---@field EditorDebugWearAvatarList ULuaArrayHelper

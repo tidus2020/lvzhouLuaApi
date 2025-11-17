@@ -1,0 +1,4 @@
+---@class UPlaySequenceAction:ULobbyBaseAction
+---@field ActionAnimSequence UAnimSequence
+---@field RevertActionAnimSequence UAnimSequence
+---@field bIsLoop bool

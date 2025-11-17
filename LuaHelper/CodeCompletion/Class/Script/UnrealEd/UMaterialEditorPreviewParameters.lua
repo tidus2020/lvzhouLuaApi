@@ -1,0 +1,5 @@
+---@class UMaterialEditorPreviewParameters:UObject
+---@field ParameterGroups ULuaArrayHelper
+---@field PreViewMaterial UMaterial
+---@field OriginalFunction UMaterialFunction
+---@field OriginalMaterial UMaterial

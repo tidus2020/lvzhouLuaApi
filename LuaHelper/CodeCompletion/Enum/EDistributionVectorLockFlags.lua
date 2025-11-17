@@ -1,0 +1,7 @@
+---@class EDistributionVectorLockFlags
+---@field EDVLF_None int32
+---@field EDVLF_XY int32
+---@field EDVLF_XZ int32
+---@field EDVLF_YZ int32
+---@field EDVLF_XYZ int32
+---@field EDVLF_MAX int32

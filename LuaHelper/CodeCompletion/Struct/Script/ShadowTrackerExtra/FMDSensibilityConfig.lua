@@ -1,0 +1,21 @@
+---@class FMDSensibilityConfig
+---@field SensibilityMaxFOVH float
+---@field SensibilityMaxFOVV float
+---@field SensibilityBaseFOVH float
+---@field SensibilityBaseFOVV float
+---@field SensibilityUseBaseFOV int32
+---@field SensibilityHorizontal float
+---@field SensibilityVertical float
+---@field SensibilityMD float
+---@field SensibilityNormalFPP float
+---@field SensibilityNormalTPP float
+---@field SensibilityNormalGunADS float
+---@field SensibilityUseSub bool
+---@field SensibilitySubNormalFPP float
+---@field SensibilitySubNormalTPP float
+---@field SensibilitySubSight1X float
+---@field SensibilitySubSight2X float
+---@field SensibilitySubSight3X float
+---@field SensibilitySubSight4X float
+---@field SensibilitySubSight6X float
+---@field SensibilitySubSight8X float

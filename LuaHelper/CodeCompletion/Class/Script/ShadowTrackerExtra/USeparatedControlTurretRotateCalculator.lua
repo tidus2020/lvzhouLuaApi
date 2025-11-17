@@ -1,0 +1,6 @@
+---@class USeparatedControlTurretRotateCalculator:UVehicleShootWeaponRotateCalculator
+---@field GetWeaponRotator_Implementation:fun(DeltaSeconds:float):FRotator
+---@field GetShootTarget_Implementation:fun():FVector
+---@field GetFinalLogicRotator_Implementation:fun(Weapon:AVehicleShootWeapon,RefSeatPlayer:ASTExtraPlayerCharacter):FRotator
+---@field CalWeaponRotator_Implementation:fun(DeltaTime:float,RefSeatPlayer:ASTExtraPlayerCharacter,Weapon:AVehicleShootWeapon):FRotator
+---@field AxisSocket FName

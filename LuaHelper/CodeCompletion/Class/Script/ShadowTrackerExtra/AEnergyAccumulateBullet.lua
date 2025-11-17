@@ -1,0 +1,3 @@
+---@class AEnergyAccumulateBullet:AProjectileBulletBase
+---@field LaunchSpeedMaxEnergy float
+---@field LaunchEnergyPercent float

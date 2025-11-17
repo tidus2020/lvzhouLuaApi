@@ -1,0 +1,21 @@
+---@class UUAEGameInstance:UGameInstance
+---@field PostFileToTGPA:fun(ExtraStr:FString,FilePath:FString)
+---@field AddCmd:fun(InCmd:FString)
+---@field LocalReplayPlaying:fun(ReplayFile:FString)
+---@field LocalReplayRecordingStop:fun()
+---@field LocalReplayRecording:fun(ReplayFile:FString)
+---@field StartLocalReplayContex:fun()
+---@field StopRecordingReplayByType:fun(ReplayType:EPlaybackType):bool
+---@field StartRecordingReplayByType:fun(ReplayType:EPlaybackType,bSkipConditionCheck:bool,RecordCondition:EPBRecordCond,TargetName:FString):bool
+---@field GetGameID:fun():FString
+---@field GetWeatherTime:fun():float
+---@field GetWeatherID:fun():int32
+---@field GetAssociatedFrontendHUD:fun():UFrontendHUD
+---@field AkBanks:fun()
+---@field AkEvents:fun()
+---@field GetDeviceLevel:fun():int32
+---@field ClientBaseInfo FClientBaseInfo
+---@field AssociatedFrontendHUD UFrontendHUD
+---@field AssociatedUIMsgRouter UUIMsgRouter
+---@field ItemUtils UObject
+---@field DynamicLevelsID ULuaArrayHelper

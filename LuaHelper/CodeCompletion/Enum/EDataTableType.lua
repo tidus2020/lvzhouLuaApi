@@ -1,0 +1,9 @@
+---@class EDataTableType
+---@field EDataTableType_None int32
+---@field EDataTableType_PickUpGlobalDataTable int32
+---@field EDataTableType_PickUpGlobalIDAndWrapperDataTable int32
+---@field EDataTableType_WeaponDataTable int32
+---@field EDataTableType_PlayerEquipmentDataTable int32
+---@field EDataTableType_WeaponComponentDataTable int32
+---@field EDataTableType_ConsumeItemDataTable int32
+---@field EDataTableType_AkEventDataTable int32

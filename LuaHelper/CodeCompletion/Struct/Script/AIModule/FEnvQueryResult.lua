@@ -1,0 +1,4 @@
+---@class FEnvQueryResult
+---@field ItemType UClass
+---@field OptionIndex int32
+---@field QueryID int32

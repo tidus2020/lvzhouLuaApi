@@ -1,0 +1,3 @@
+---@class FOnePlayerClientWeaponShootReport
+---@field PlayerUID FString
+---@field AllWeaponShootDataList ULuaArrayHelper

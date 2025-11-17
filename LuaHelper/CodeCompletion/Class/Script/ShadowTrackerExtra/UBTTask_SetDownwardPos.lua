@@ -1,0 +1,9 @@
+---@class UBTTask_SetDownwardPos:UBTTaskNode
+---@field ActorBlackboardKey FBlackboardKeySelector
+---@field PosBlackboardKey FBlackboardKeySelector
+---@field DownwardTraceDistance float
+---@field OffsetZ float
+---@field TracableObjectTemplate ULuaArrayHelper
+---@field bForceSuccess bool
+---@field SearchRadius float
+---@field bIgnoreStartPenetratingLoc bool

@@ -1,0 +1,4 @@
+---@class UAnimNotify_LobbyPreloadAsset:UAnimNotify
+---@field GetLuaModule:fun():FString
+---@field AvatarID ULuaArrayHelper
+---@field ResStringList ULuaArrayHelper

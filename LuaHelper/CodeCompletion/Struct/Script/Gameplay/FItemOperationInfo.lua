@@ -1,0 +1,7 @@
+---@class FItemOperationInfo
+---@field DefineID FItemDefineID
+---@field BattleItemOperationType EBattleItemOperationType
+---@field Reason uint8
+---@field Count int32
+---@field Source UObject
+---@field bTriggerEvent bool

@@ -1,0 +1,88 @@
+---@class ASTSpawnerBase:AActor
+---@field UpdateParamByConfig:fun(Config:ULuaArrayHelper,Num:int32,SpawnImmediately:bool)
+---@field UpdateParamAndSpawnAI:fun(Config:ULuaArrayHelper,Num:int32)
+---@field SetConfigSpawnCount:fun(NewVlaue:int32)
+---@field GetConfigSpawnCount:fun():int32
+---@field GetWaitSpawnNum:fun():int32
+---@field GetPendingAliveAINum:fun():int32
+---@field GetAliveAINum:fun():int32
+---@field BP_OnUnitDead:fun()
+---@field BP_OnUnitSpawned:fun(NewUnit:AActor,SpawnParam:FSTSpawnParam)
+---@field CheckTriggerGuest:fun(Guest:AActor):bool
+---@field CheckOwnedUnit:fun(InUnit:AActor):bool
+---@field Multicast_AlivePawnsChange:fun(Unit:APawn,IsBorn:bool,IsAllDead:bool)
+---@field Multicast_SpawnerSnapshot:fun(Timing:FString,Species:FString,Location:FString,Conditions:FString,Extra:FString,IsActive:bool,IsUsable:bool)
+---@field OnUnitDead:fun(Actor:AActor,EndPlayReason:EEndPlayReason)
+---@field OnUnitSpawned:fun(NewUnit:AActor,SpawnParam:FSTSpawnParam,Spawner:ASTSpawnerBase)
+---@field Switch:fun(IsSwitchOn:bool)
+---@field SetSpawnerID:fun(ID:uint32)
+---@field OnSpawnerSpawnDone:fun()
+---@field GetReferencedCount:fun():int32
+---@field Thinking:fun(DeltaTime:float)
+---@field ModifyMaxAlive:fun(NewAlive:int32)
+---@field GetIsForceSpawn:fun():bool
+---@field GetMaxAlive:fun():int32
+---@field GetMaxUnits:fun():int32
+---@field GetSpawnSpots:fun():ULuaArrayHelper
+---@field GetSpawnRestrictedAreaRadius:fun():float
+---@field GetSpawnRestrictedAreaExtent:fun():FVector
+---@field GetSpawnExtent:fun():FVector
+---@field GetSpawnRadius:fun():float
+---@field GetSpawnLocation:fun():FVector
+---@field GetSpawnSystem:fun():USTSpawnSubsystem
+---@field GetSpawnerSnapshot:fun():FString
+---@field GetSpawnerDesc:fun():FString
+---@field BP_GetSpawnerID:fun():int32
+---@field GetSpawnerID:fun():uint32
+---@field GetTotalDeadNum:fun():int32
+---@field GetTotalSpawnedNum:fun():int32
+---@field GetAliveUnits:fun():ULuaArrayHelper
+---@field IsPlayerEnterRegion:fun():bool
+---@field IsUsable:fun():bool
+---@field IsInitialized:fun():bool
+---@field IsActive:fun():bool
+---@field DeactivateSpawner:fun()
+---@field ActivateSpawner:fun()
+---@field InitSpawner:fun()
+---@field SpotData USTSpotDataAsset
+---@field LuaFilePath FString
+---@field bUseSpawnManager bool
+---@field SpawnTiming USTStrategyTiming
+---@field SpawnLocation USTStrategyLocation
+---@field SpawnSpecies USTStrategySpecies
+---@field SpawnConditions ULuaArrayHelper
+---@field bUseRegion uint8
+---@field bDebugDraw uint8
+---@field bUsable uint8
+---@field SpawnerCampID int32
+---@field VolumeType ESTSpawnerVolume
+---@field SphereRadius float
+---@field BoxHalfExtent FVector
+---@field RestrictedAreaVolumeType ESTSpawnerVolume
+---@field RestrictedAreaSphereRadius float
+---@field RestrictedAreaBoxHalfExtent FVector
+---@field bUseRestrictedArea bool
+---@field SpawnSpotClass UClass
+---@field OnSpawnUnitSuccessDelegate ULuaMulticastDelegateOnSpawnUnitSuccessDelegate
+---@field OnSpawnedUnitDeadDelegate ULuaMulticastDelegateOnSpawnedUnitDeadDelegate
+---@field NotifyStrategyUpdateParam ULuaMulticastDelegateNotifyStrategyUpdateParam
+---@field SpawnerID uint32
+---@field DefaultSpawnerID int32
+---@field MaxUnitsCount int32
+---@field MaxAliveCount int32
+---@field SpawnerDescString FString
+---@field bUseAsTrigger uint8
+---@field bForceSpawn uint8
+---@field bLoadAtClient bool
+---@field bShouldAlwaysRelevant bool
+---@field SpawnerSnapshot FString
+---@field SpawnSpots ULuaArrayHelper
+---@field AlivePawns ULuaArrayHelper
+---@field bActive uint8
+---@field bInitialized uint8
+---@field bTimeIsRipe uint8
+---@field TotalSpawnedUnits int32
+---@field TotalDeadUnitsNum int32
+---@field SpawnSubsystem USTSpawnSubsystem
+---@field WaitSpawn int32
+---@field bPlayerEnterRegion uint8

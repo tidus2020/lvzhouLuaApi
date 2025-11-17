@@ -1,0 +1,7 @@
+---@class ELandscapeImportHeightmapError
+---@field None int32
+---@field FileNotFound int32
+---@field InvalidSize int32
+---@field CorruptFile int32
+---@field ColorPng int32
+---@field LowBitDepth int32

@@ -1,0 +1,9 @@
+---@class AAudioVolume:AVolume
+---@field SetInteriorSettings:fun(NewInteriorSettings:FInteriorSettings)
+---@field SetReverbSettings:fun(NewReverbSettings:FReverbSettings)
+---@field SetEnabled:fun(bNewEnabled:bool)
+---@field SetPriority:fun(NewPriority:float)
+---@field Priority float
+---@field bEnabled uint8
+---@field Settings FReverbSettings
+---@field AmbientZoneSettings FInteriorSettings

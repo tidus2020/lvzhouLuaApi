@@ -1,0 +1,14 @@
+---@class UFreeCombinationVoicePlayBase:UObject
+---@field GetLogicGroup:fun():UFreeCombinationVoiceLogicGroup
+---@field EndPlayVoice:fun(Interrupt:bool)
+---@field StartPlayVoice:fun(VoiceID:int32)
+---@field IsPlaying:fun():bool
+---@field PlayVoice:fun(VoiceID:int32,Priority:int32)
+---@field Tick:fun()
+---@field Init:fun()
+---@field PlayConflictRule ULuaArrayHelper
+---@field WaitConflictRule ULuaArrayHelper
+---@field PlayerController ASTExtraPlayerController
+---@field Component UFreeCombinationVoicePlayerComponent
+---@field LogicGroup UFreeCombinationVoiceLogicGroup
+---@field PlayingVoiceID int32

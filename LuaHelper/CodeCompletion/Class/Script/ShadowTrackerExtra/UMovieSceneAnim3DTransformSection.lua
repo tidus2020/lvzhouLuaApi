@@ -1,0 +1,7 @@
+---@class UMovieSceneAnim3DTransformSection:UMovieScene3DTransformSection
+---@field TransformSource EAnim3DTransformSource
+---@field TransformType EAnim3DTransformType
+---@field EnableSlide bool
+---@field KeepFloor bool
+---@field TranslationScale FVector
+---@field InvComponentTransform FTransform

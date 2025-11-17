@@ -1,0 +1,23 @@
+---@class FSTExtraAnimFM_Accumulate
+---@field AccumulateAnimSeq UAnimSequence
+---@field AccumulateAnimSeqNew UAnimSequence
+---@field bAccumulateAnimSeqChange bool
+---@field AccumulateAnimSeqChangeTimer float
+---@field AccumulateAnimSeqChangeTimerCounter float
+---@field AccumulateRealtime float
+---@field bAccumulateRealTimeMax bool
+---@field AccumulateRate float
+---@field bAccumulateRate bool
+---@field bAccumulateRateMax bool
+---@field bHasAccumulateRate bool
+---@field BlendInSpeed float
+---@field BlendOutSpeed float
+---@field BlendOutRealSpeed float
+---@field BlendOutDelayTime float
+---@field BlendOutDelayTime_Counter float
+---@field CacheWeapon ASTExtraShootWeapon
+---@field CacheAccumulateShoot UEnergyAccumulateShootComponent
+---@field CacheAccumulateState UBowAccumulateEnergyState
+---@field CacheAccumulateRate float
+---@field ShovelingAccumulateAnimSeq UAnimSequence
+---@field bShouldPlayShovelingAccumulate bool

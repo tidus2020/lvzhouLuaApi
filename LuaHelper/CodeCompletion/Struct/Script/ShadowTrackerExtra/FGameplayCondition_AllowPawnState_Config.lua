@@ -1,0 +1,5 @@
+---@class FGameplayCondition_AllowPawnState_Config
+---@field ArrAllowPawnState ULuaArrayHelper
+---@field bCheckBothSide bool
+---@field ShowPrompt bool
+---@field PromptID int32

@@ -1,0 +1,2 @@
+---@class UMaterialExpressionLandscapeFlattenTexture:UMaterialExpression
+---@field Coordinates FExpressionInput

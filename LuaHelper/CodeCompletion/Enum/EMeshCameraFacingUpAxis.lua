@@ -1,0 +1,7 @@
+---@class EMeshCameraFacingUpAxis
+---@field CameraFacing_NoneUP int32
+---@field CameraFacing_ZUp int32
+---@field CameraFacing_NegativeZUp int32
+---@field CameraFacing_YUp int32
+---@field CameraFacing_NegativeYUp int32
+---@field CameraFacing_MAX int32

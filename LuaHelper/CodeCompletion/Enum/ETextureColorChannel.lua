@@ -1,0 +1,6 @@
+---@class ETextureColorChannel
+---@field TCC_Red int32
+---@field TCC_Green int32
+---@field TCC_Blue int32
+---@field TCC_Alpha int32
+---@field TCC_MAX int32

@@ -1,0 +1,12 @@
+---@class UBTTask_MoveToOcclusion_BTF:UBTTask_MagicMove
+---@field bChoosePointByEnemy bool
+---@field EnemyBlackboardKey FBlackboardKeySelector
+---@field SearchRadius float
+---@field UseLastPointRadius float
+---@field OcclusionPointPadAngle float
+---@field OcclusionPointMaxLockTimes int32
+---@field OcclusionPointOnceLockPeriod float
+---@field OcclusionPointObstacleQueryRadius float
+---@field bOnlyChoosePointInHardPoint bool
+---@field InHardPointBlackboardKey FBlackboardKeySelector
+---@field InIsOccupyingHardPointBlackboardKey FBlackboardKeySelector

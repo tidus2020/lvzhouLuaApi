@@ -1,0 +1,3 @@
+---@class FEditorScriptingMeshReductionSettings
+---@field PercentTriangles float
+---@field ScreenSize float

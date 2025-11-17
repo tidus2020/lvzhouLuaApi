@@ -1,0 +1,4 @@
+---@class EUGCMobileEnvType
+---@field None int32
+---@field Editor int32
+---@field Game int32

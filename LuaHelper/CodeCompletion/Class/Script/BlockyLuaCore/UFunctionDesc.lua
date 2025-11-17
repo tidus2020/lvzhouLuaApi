@@ -1,0 +1,10 @@
+---@class UFunctionDesc:UObject
+---@field KeyName FString
+---@field CodeName FString
+---@field IsNeedParamsInspection bool
+---@field Host FString
+---@field Description FString
+---@field BlockClass UClass
+---@field Parameters ULuaArrayHelper
+---@field AddEventParameters ULuaArrayHelper
+---@field ModuleRequires ULuaMapHelper

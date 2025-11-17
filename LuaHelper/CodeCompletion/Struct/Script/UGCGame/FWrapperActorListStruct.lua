@@ -1,0 +1,2 @@
+---@class FWrapperActorListStruct
+---@field Array ULuaArrayHelper

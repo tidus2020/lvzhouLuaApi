@@ -1,0 +1,3 @@
+---@class FAutomationWorkerRequestTests
+---@field DeveloperDirectoryIncluded bool
+---@field RequestedTestFlags uint32

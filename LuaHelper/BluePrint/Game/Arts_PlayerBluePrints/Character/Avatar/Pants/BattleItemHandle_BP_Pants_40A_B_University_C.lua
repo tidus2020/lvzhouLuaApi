@@ -1,0 +1,1 @@
+---@class BattleItemHandle_BP_Pants_40A_B_University_C:BattleItemHandle_AvatarBP_C

@@ -1,0 +1,4 @@
+---@class ULevelEventListener:UObject
+---@field EventName FString
+---@field ListenerEntity UObject
+---@field Params ULuaArrayHelper

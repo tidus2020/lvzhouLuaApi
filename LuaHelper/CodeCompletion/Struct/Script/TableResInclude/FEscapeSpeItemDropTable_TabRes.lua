@@ -1,0 +1,7 @@
+---@class FEscapeSpeItemDropTable_TabRes
+---@field ID int32
+---@field ModeID int32
+---@field ItemID int32
+---@field MonsterID int32
+---@field DropWeights int32
+---@field DropType int32

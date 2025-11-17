@@ -1,0 +1,6 @@
+---@class UTriggerAction_StarGameZombie:UTriggerAction
+---@field EventName FString
+---@field SpawnZombieMinCount int32
+---@field SpawnZombieMaxCount int32
+---@field PawnActor AActor
+---@field PawnLocation FVector

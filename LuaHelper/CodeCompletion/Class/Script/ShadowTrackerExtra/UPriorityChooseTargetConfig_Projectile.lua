@@ -1,0 +1,3 @@
+---@class UPriorityChooseTargetConfig_Projectile:UPriorityChooseTargetConfig
+---@field LandMinePriority int32
+---@field LandMineClass UClass

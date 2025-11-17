@@ -1,0 +1,2 @@
+---@class FPickUpItemDataList
+---@field ItemDataList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateitemUpdateDelegate
+---@field Add:fun(Callback:fun(item:UUAEUserWidget,index:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(item:UUAEUserWidget,index:int32),DelegateWrapper:UObject)

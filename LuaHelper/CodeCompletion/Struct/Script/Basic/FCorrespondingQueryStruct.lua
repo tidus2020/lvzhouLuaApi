@@ -1,0 +1,2 @@
+---@class FCorrespondingQueryStruct
+---@field SoftPathPairsMap ULuaMapHelper

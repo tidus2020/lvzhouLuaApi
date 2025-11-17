@@ -1,0 +1,9 @@
+---@class FIncNetArrayNew
+---@field IncArray ULuaArrayHelper
+---@field ArrayIndex ULuaMapHelper
+---@field UnUsePool FNetArrayUnUsePool
+---@field DirtyPool ULuaMapHelper
+---@field RepItems ULuaArrayHelper
+---@field RPCRepHistory ULuaMapHelper
+---@field RepItemsOpt FNetRPCItemArraySerializer
+---@field bOpenNetDirtyPool bool

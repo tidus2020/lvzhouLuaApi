@@ -1,0 +1,7 @@
+---@class EAIRequestPriority
+---@field SoftScript int32
+---@field Logic int32
+---@field HardScript int32
+---@field Reaction int32
+---@field Ultimate int32
+---@field MAX int32

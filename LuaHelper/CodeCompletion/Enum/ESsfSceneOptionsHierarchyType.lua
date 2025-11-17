@@ -1,0 +1,4 @@
+---@class ESsfSceneOptionsHierarchyType
+---@field SSFSOHT_CreateLevelActors int32
+---@field SSFSOHT_CreateBlueprint int32
+---@field SSFSOHT_MAX int32

@@ -1,0 +1,18 @@
+---@class FBuffApplierConditionPair
+---@field ConditionVar EBuffApplierCondition
+---@field IsShowDebugLine bool
+---@field bIsOnlyPickBaseCharacter bool
+---@field bIsOnlyPickMonster bool
+---@field InSightCheckAngle float
+---@field InnerRangeDistance float
+---@field CurveExpirePerDistance UCurveFloat
+---@field CurveExpirePerDistances ULuaArrayHelper
+---@field BuffNameArray ULuaArrayHelper
+---@field IsUseCustomCampJudgment bool
+---@field IsIgnoreOwnersTeammate bool
+---@field IsIgnoreNonTeammate bool
+---@field IsIgnoreOwner bool
+---@field bNeedRefreshBuffInRange bool
+---@field IsRemoveBuffWhenOutRange bool
+---@field DataVersion uint8
+---@field Targets ULuaArrayHelper

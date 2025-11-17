@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateResponseKillThanksDelegate
+---@field Add:fun(Callback:fun(Sender:AUAEPlayerState,Context:FRequestResponseKillThanksContext),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:AUAEPlayerState,Context:FRequestResponseKillThanksContext),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNodeStateChangeDelegate
+---@field Add:fun(Callback:fun(Node:UATTaskNodeBase,OldState:EATTaskNodeState,NewState:EATTaskNodeState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Node:UATTaskNodeBase,OldState:EATTaskNodeState,NewState:EATTaskNodeState),DelegateWrapper:UObject)

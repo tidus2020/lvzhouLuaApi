@@ -1,0 +1,3 @@
+---@class FUnitRatio
+---@field Unit FUnitConfig
+---@field Ratio float

@@ -1,0 +1,7 @@
+---@class EBuildingStateType
+---@field None int32
+---@field Idle int32
+---@field Alertness int32
+---@field Battle int32
+---@field Reload int32
+---@field Max int32

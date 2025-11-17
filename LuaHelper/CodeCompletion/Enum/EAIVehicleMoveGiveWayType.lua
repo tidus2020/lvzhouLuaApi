@@ -1,0 +1,5 @@
+---@class EAIVehicleMoveGiveWayType
+---@field None int32
+---@field LowThrottle int32
+---@field RandomSteering int32
+---@field NoSteeringBrake int32

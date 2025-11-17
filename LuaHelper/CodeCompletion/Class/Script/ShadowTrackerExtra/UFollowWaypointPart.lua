@@ -1,0 +1,2 @@
+---@class UFollowWaypointPart:UBasicLogicPart
+---@field CheckWaypointRadius float

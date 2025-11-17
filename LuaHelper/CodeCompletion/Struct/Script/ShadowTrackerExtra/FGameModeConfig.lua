@@ -1,0 +1,10 @@
+---@class FGameModeConfig
+---@field Gyroscope int32
+---@field OpenMirrorMode int32
+---@field LeftRightShoot bool
+---@field OneKeyScoreFire bool
+---@field SidewaysMode int32
+---@field AimAssist bool
+---@field MagnetAssist bool
+---@field LRShootSniperSwitch bool
+---@field HideProneBtn bool

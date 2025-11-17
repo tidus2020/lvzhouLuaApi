@@ -1,0 +1,14 @@
+---@class USingleBackpackComp:UActorComponent
+---@field GetGroupBackpackSwitch:fun():bool
+---@field DropGroupItemToWorld:fun(itemID:FItemDefineID,count:int32)
+---@field RemoveGroupItemByDrag:fun(Count:int32,itemID:FItemDefineID,AutoEquipTarget:FBattleItemUseTarget,AdditionalDataList:ULuaArrayHelper,BeReplaceDefineID:FItemDefineID,bAutoEquip:bool)
+---@field RemoveGroupItem:fun(itemID:FItemDefineID)
+---@field AddGroupItem:fun(itemID:FItemDefineID,count:int32,AdditionalDataList:ULuaArrayHelper)
+---@field OnRep_Capacity:fun()
+---@field OnRep_ItemList:fun()
+---@field OnRep_Scheme:fun()
+---@field itemList ULuaArrayHelper
+---@field capacity float
+---@field scheme EGroupBackpackScheme
+---@field GroupBack UGroupBackpackComp
+---@field EnableSingle bool

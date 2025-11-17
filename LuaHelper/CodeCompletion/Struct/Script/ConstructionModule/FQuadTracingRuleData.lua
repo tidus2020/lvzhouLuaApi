@@ -1,0 +1,5 @@
+---@class FQuadTracingRuleData
+---@field Start FVector
+---@field End FVector
+---@field SecondStart FVector
+---@field SecondEnd FVector

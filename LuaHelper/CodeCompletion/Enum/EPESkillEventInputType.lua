@@ -1,0 +1,5 @@
+---@class EPESkillEventInputType
+---@field EPESkillEventInputType_Click int32
+---@field EPESkillEventInputType_Press int32
+---@field EPESkillEventInputType_Release int32
+---@field EPESkillEventInputType_LongPress int32

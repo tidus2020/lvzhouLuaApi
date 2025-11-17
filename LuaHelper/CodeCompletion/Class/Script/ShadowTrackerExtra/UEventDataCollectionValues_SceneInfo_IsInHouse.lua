@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_SceneInfo_IsInHouse:UEventDataCollectionValues
+---@field GetNo fun(ReturnValue:FString)
+---@field GetYes fun(ReturnValue:FString)

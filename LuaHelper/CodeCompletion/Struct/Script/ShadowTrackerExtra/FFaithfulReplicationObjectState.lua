@@ -1,0 +1,8 @@
+---@class FFaithfulReplicationObjectState
+---@field TargetObject UObject
+---@field ObjectReplica UObject
+---@field ObjectArchetype UObject
+---@field SerializedBytes ULuaArrayHelper
+---@field SentReplicationPass int32
+---@field ReceivedReplicationPass int32
+---@field AckedReplicationPass int32

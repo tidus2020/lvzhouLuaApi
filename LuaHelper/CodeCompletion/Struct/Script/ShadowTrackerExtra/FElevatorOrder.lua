@@ -1,0 +1,5 @@
+---@class FElevatorOrder
+---@field ElevatorOp EElevatorOp
+---@field DesiredFloor int32
+---@field OpCharacter ASTExtraBaseCharacter
+---@field bInside bool

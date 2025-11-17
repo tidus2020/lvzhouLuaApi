@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRoomPKBeginDelegate
+---@field Add:fun(Callback:fun(Playerlist:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Playerlist:ULuaArrayHelper),DelegateWrapper:UObject)

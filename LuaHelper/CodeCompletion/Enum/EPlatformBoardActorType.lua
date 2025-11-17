@@ -1,0 +1,4 @@
+---@class EPlatformBoardActorType
+---@field EPGAT_Normal int32
+---@field EPGAT_DynamicNormal int32
+---@field EPGAT_DynamicStartTween int32

@@ -1,0 +1,5 @@
+---@class FAIDistanceType
+---@field Distance3D int32
+---@field Distance2D int32
+---@field DistanceZ int32
+---@field MAX int32

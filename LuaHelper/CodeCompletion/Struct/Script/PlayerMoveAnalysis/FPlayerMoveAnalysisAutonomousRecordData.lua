@@ -1,0 +1,9 @@
+---@class FPlayerMoveAnalysisAutonomousRecordData
+---@field SendPackNum int32
+---@field Acceleration FVector
+---@field PressJumpTime int64
+---@field bPressJump bool
+---@field TimelineDelayMS float
+---@field ServerMoveID uint16
+---@field PendingTotalDeltaTime float
+---@field TotalDeltaTime float

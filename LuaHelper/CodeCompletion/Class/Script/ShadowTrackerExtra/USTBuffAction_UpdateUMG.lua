@@ -1,0 +1,2 @@
+---@class USTBuffAction_UpdateUMG:USTExtraBuffAction
+---@field UpdateParameters ULuaArrayHelper

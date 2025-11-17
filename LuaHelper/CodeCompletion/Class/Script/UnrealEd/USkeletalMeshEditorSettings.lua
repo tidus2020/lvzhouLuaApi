@@ -1,0 +1,7 @@
+---@class USkeletalMeshEditorSettings:UObject
+---@field AnimPreviewFloorColor FColor
+---@field AnimPreviewSkyColor FColor
+---@field AnimPreviewSkyBrightness float
+---@field AnimPreviewLightBrightness float
+---@field AnimPreviewLightingDirection FRotator
+---@field AnimPreviewDirectionalColor FColor

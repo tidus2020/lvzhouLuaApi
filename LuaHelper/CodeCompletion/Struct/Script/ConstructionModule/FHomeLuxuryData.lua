@@ -1,0 +1,6 @@
+---@class FHomeLuxuryData
+---@field ItemID int32
+---@field ItemName FString
+---@field Count int32
+---@field LuxuryVar int32
+---@field SingleLuxuryVar int32

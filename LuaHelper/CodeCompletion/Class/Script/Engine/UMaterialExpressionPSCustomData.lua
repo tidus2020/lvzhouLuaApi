@@ -1,0 +1,5 @@
+---@class UMaterialExpressionPSCustomData:UMaterialExpression
+---@field DefaultValue FExpressionInput
+---@field ConstDefaultValue float
+---@field DataIndex uint32
+---@field IsScalar bool

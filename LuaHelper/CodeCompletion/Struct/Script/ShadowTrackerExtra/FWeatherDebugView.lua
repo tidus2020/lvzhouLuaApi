@@ -1,0 +1,5 @@
+---@class FWeatherDebugView
+---@field CurrentWeather FString
+---@field WeatherStage FString
+---@field TotalElapsedTime float
+---@field WeatherElapsedTime float

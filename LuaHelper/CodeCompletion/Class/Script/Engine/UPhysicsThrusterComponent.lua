@@ -1,0 +1,2 @@
+---@class UPhysicsThrusterComponent:USceneComponent
+---@field ThrustStrength float

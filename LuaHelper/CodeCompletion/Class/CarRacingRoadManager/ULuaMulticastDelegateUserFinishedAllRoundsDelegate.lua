@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateUserFinishedAllRoundsDelegate
+---@field Add:fun(Callback:fun(Controller:AController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Controller:AController),DelegateWrapper:UObject)

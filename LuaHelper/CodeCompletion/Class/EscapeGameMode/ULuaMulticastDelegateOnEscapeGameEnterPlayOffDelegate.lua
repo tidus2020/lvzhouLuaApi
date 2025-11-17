@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEscapeGameEnterPlayOffDelegate
+---@field Add:fun(Callback:fun(PlayOffTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayOffTime:float),DelegateWrapper:UObject)

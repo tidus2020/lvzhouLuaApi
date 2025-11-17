@@ -1,0 +1,5 @@
+---@class UUniversalProjectileFilter_Visibility:UUniversalProjectileFilter
+---@field IgnoreActorClasses ULuaArrayHelper
+---@field IgnoreActorSoftClasses ULuaArrayHelper
+---@field bTraceEyes uint8
+---@field BlockChannel ECollisionChannel

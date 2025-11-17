@@ -1,0 +1,2 @@
+---@class UAIDebugPanelComponent:UOnlyActorComponent
+---@field Provider UAIDebugPanelModeInfoProviderBase

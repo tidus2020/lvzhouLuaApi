@@ -1,0 +1,4 @@
+---@class FAnimOptUpdateLevel
+---@field LODThreshold int32
+---@field Distance float
+---@field UpdateRate float

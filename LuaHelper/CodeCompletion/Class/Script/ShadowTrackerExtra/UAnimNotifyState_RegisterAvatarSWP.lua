@@ -1,0 +1,10 @@
+---@class UAnimNotifyState_RegisterAvatarSWP:UAnimNotifyState
+---@field OnAvatarSkinweightChanged:fun(AvatarCmp:UCharacterAvatarComponent,SkelMesh:USkeletalMeshComponent,ChangedData:FAvatarSkinWeightChangedData,bIsSet:bool)
+---@field BindDelgate:fun(SkelMesh:USkeletalMeshComponent,bIsBind:bool)
+---@field RegisterSWP:fun(MeshComp:USkeletalMeshComponent,RegisterName:FName,bIsSetSWP:bool)
+---@field GetAvatarComp:fun(MeshComp:USkeletalMeshComponent):UCharacterAvatarComponent
+---@field SkinWeightProfileName FName
+---@field bNeedTryEnterSWPInDelegate bool
+---@field CachedAnimSequenceName FName
+---@field bIsEnd bool
+---@field bForceDisable bool

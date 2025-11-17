@@ -1,0 +1,4 @@
+---@class USTExtraBuffAction_AttrModifyExtend:USTExtraBuffAction
+---@field AuthorityOnly bool
+---@field BuffSourceKey FUAEBlackboardKeySelector
+---@field bAutoRemove bool

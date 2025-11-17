@@ -1,0 +1,6 @@
+---@class EClimbState
+---@field eClimbStart int32
+---@field eClimbing int32
+---@field eClimbCatchTop int32
+---@field eClimbCatchMoveTop int32
+---@field eClimbDefault int32

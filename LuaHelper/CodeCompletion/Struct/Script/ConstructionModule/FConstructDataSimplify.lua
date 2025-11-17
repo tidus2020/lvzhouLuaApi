@@ -1,0 +1,17 @@
+---@class FConstructDataSimplify
+---@field ConstructTransformAggr FLRAggregate
+---@field ParentInstanceID int32
+---@field InstanceID int32
+---@field HomeID int64
+---@field BuildingID int32
+---@field bMirror bool
+---@field bHasEave bool
+---@field PostOperationType EPostOperationType
+---@field RealInstanceID int32
+---@field ParentHitNormal FVector
+---@field bUndoOperation bool
+---@field bIsRootOfGroup bool
+---@field bCopyOperation bool
+---@field Wallpapers ULuaArrayHelper
+---@field CopiedInstanceID int32
+---@field DSTempInstanceID int32

@@ -1,0 +1,5 @@
+---@class EBusEffectSlotType
+---@field BusEffect_Slot0 int32
+---@field BusEffect_Slot1 int32
+---@field BusEffect_Slot2 int32
+---@field BusEffect_Slot3 int32

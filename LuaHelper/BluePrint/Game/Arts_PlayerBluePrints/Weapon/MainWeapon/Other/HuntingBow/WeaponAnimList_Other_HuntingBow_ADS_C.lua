@@ -1,0 +1,1 @@
+---@class WeaponAnimList_Other_HuntingBow_ADS_C:UUAECharacterAnimListComponent

@@ -1,0 +1,10 @@
+---@class AFracturedSkeletalMeshActor:AActor
+---@field Client_OnImpact:fun(FragmentIndex:int32,ImpactWorldPos:FVector,ImpactWorldDir:FVector,ImpulseForce:float,InFirstImpactTime:float)
+---@field Server_OnActorHitAction:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field OnRep_FSMNetData:fun()
+---@field FracturedSkinnedMeshComponent UFracturedSkinnedMeshComponent
+---@field SingleFragmentHP float
+---@field EnableImpactDamage uint8
+---@field ImpactDamageValue float
+---@field ImpactImpulseForce float
+---@field FSMNetData FFSkeletalMeshNetData

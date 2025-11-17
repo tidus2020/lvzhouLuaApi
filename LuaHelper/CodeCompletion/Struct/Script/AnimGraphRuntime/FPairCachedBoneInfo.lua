@@ -1,0 +1,4 @@
+---@class FPairCachedBoneInfo
+---@field ResetRoll bool
+---@field PreBoneCached FCachedBoneParamInfo
+---@field PostBoneCached FCachedBoneParamInfo

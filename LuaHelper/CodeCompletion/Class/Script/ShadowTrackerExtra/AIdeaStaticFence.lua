@@ -1,0 +1,1 @@
+---@class AIdeaStaticFence:AIdeaFence

@@ -1,0 +1,11 @@
+---@class USTExtraSCC_AllowPawnState:USightConditionNode
+---@field IgnoreNotAllowComposeMoveDisableMove bool
+---@field IgnoreCheckDisabledByWeapon bool
+---@field IgnoreCheckVehicleSeatState bool
+---@field IsCheckAllowScopeInTick bool
+---@field IsBeginFailNotAllowTemp bool
+---@field NotAllowStates ULuaArrayHelper
+---@field TemporaryCloseStates ULuaArrayHelper
+---@field NotAllowComposeState ULuaArrayHelper
+---@field IgnoreCheckAllowStates ULuaArrayHelper
+---@field NewFPPScopeBoltIgnoreNotAllowStates ULuaArrayHelper

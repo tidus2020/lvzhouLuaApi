@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateReplay_ReInit
+---@field Add:fun(Callback:fun(IntParam:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IntParam:int32),DelegateWrapper:UObject)

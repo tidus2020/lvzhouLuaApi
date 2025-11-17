@@ -1,0 +1,8 @@
+---@class ASimulatedSlidingBoxTrigger:AActor
+---@field OnLeaveArea:fun(Vehicle:ASTExtraVehicleBase)
+---@field OnEnterArea:fun(Vehicle:ASTExtraVehicleBase)
+---@field bServerTrigger bool
+---@field bClientTrigger bool
+---@field BoxOffset FVector
+---@field bDrawDebug bool
+---@field TriggerBox UBoxComponent

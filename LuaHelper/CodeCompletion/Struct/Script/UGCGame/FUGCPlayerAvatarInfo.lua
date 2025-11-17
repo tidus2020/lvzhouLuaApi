@@ -1,0 +1,7 @@
+---@class FUGCPlayerAvatarInfo
+---@field UID int64
+---@field PlayerKey int64
+---@field PlayerName FString
+---@field Gender int32
+---@field RealGender int32
+---@field AvatarItemList ULuaArrayHelper

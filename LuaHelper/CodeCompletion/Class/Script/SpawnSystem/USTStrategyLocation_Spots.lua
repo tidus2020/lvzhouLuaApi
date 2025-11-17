@@ -1,0 +1,3 @@
+---@class USTStrategyLocation_Spots:USTStrategyLocation
+---@field GetSpawnLocation:fun(Requester:AActor,ReferenceCount:int32,OutArr:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field bChooseUnFilteredSpots bool

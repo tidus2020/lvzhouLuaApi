@@ -1,0 +1,6 @@
+---@class EThrowState
+---@field Idle int32
+---@field Prepare int32
+---@field Aim int32
+---@field Release int32
+---@field Drop int32

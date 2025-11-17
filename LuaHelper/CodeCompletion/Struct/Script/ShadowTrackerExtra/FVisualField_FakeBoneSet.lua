@@ -1,0 +1,2 @@
+---@class FVisualField_FakeBoneSet
+---@field FakeBoneSet ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FCableCarData
+---@field CableCarState ECableCarState
+---@field CableCarActor AActor
+---@field CableCarControllerComp UCableCarControllerComp

@@ -1,0 +1,5 @@
+---@class UUAESkillAction_MovementMode:UUAESkillAction
+---@field RealDoAction_Internal:fun():bool
+---@field UndoAction_Internal:fun()
+---@field TargetMovementMode EMovementMode
+---@field bResetMovemenetModeUndo bool

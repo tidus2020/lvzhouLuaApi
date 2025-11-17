@@ -1,0 +1,3 @@
+---@class UGMDataSource_LevelManager:UGMDataSource
+---@field BornLocation FVector
+---@field BornRadius float

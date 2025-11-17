@@ -1,0 +1,21 @@
+---@class FUAESpawnActorParam
+---@field TemplateID int32
+---@field ActorClass UClass
+---@field SpawnLocation FVector
+---@field SpawnRotator FRotator
+---@field SpawnOffsetLoc FVector
+---@field CollisionHandling ESpawnActorCollisionHandlingMethod
+---@field RandomRadius float
+---@field RandomRotYaw bool
+---@field TraceAvoidClass ULuaArrayHelper
+---@field Owner AActor
+---@field Instigator APawn
+---@field MakerName FString
+---@field IsTracePos bool
+---@field IsHalfCapsulePull bool
+---@field SpawnType EActorSpawnType
+---@field FindFloorLocChannel ECollisionChannel
+---@field ZTraceOffset int32
+---@field MonsterBornType int32
+---@field MonsterFrontBornType int32
+---@field FeatureSetType EFeatureSetType

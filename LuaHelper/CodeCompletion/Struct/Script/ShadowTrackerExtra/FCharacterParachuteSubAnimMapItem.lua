@@ -1,0 +1,3 @@
+---@class FCharacterParachuteSubAnimMapItem
+---@field CharacterParachuteSubAnim ULuaMapHelper
+---@field CharacterParachuteSubAnimStr ULuaMapHelper

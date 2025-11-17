@@ -1,0 +1,6 @@
+---@class FCharAdditionalWeaponSwitchAnimData
+---@field AnimType ECharacterAdditionalWeaponSwitchAnimType
+---@field AnimTypeName FName
+---@field PoseAnim_Stand FChararacterPoseAnimData
+---@field PoseAnim_Crouch FChararacterPoseAnimData
+---@field PoseAnim_Prone FChararacterPoseAnimData

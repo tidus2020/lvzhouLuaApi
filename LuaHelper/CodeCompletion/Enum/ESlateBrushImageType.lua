@@ -1,0 +1,4 @@
+---@class ESlateBrushImageType
+---@field NoImage int32
+---@field FullColor int32
+---@field Linear int32

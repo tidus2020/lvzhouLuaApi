@@ -1,0 +1,4 @@
+---@class EMachanicalAxisType
+---@field MAT_X int32
+---@field MAT_Y int32
+---@field MAT_Z int32

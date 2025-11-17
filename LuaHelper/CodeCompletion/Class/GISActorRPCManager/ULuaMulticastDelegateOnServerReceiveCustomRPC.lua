@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnServerReceiveCustomRPC
+---@field Add:fun(Callback:fun(param:ULuaArrayHelper,Controller:APlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(param:ULuaArrayHelper,Controller:APlayerController),DelegateWrapper:UObject)

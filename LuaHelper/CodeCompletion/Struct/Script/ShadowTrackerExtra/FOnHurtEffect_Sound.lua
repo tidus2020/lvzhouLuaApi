@@ -1,0 +1,3 @@
+---@class FOnHurtEffect_Sound
+---@field AkEvent UAkAudioEvent
+---@field HeadShotAkEvent UAkAudioEvent

@@ -1,0 +1,8 @@
+---@class UViewportTransformer:UObject
+---@field OnStopDragging:fun(Interactor:UViewportInteractor)
+---@field OnStartDragging:fun(Interactor:UViewportInteractor)
+---@field ShouldCenterTransformGizmoPivot:fun():bool
+---@field CanAlignToActors:fun():bool
+---@field Shutdown:fun()
+---@field Init:fun(InitViewportWorldInteraction:UViewportWorldInteraction)
+---@field ViewportWorldInteraction UViewportWorldInteraction

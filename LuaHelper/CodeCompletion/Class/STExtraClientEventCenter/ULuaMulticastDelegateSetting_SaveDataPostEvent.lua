@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSetting_SaveDataPostEvent
+---@field Add:fun(Callback:fun(),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(),DelegateWrapper:UObject)

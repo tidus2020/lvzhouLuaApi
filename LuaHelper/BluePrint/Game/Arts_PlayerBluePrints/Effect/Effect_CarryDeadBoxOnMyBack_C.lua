@@ -1,0 +1,45 @@
+---@class Effect_CarryDeadBoxOnMyBack_C:UPersistEffectWithState
+---@field SetRareLevelEffect:fun(IsShow:bool)
+---@field OnPlayerTeleportEvent:fun(PlayerCharacter:ASTExtraBaseCharacter,FromTransform:FTransform,DestinationTransform:FTransform)
+---@field OnDynamicStateInterruptedEvent:fun(SelfRef:UPersistBaseComponent,state:FGameplayTag)
+---@field StateNameToInt:fun(StateName:FName):int32
+---@field ClientCheckStateCorrect:fun():bool
+---@field ClearActorFlag:fun()
+---@field FromStateJumpToState:fun(FromState:FName,ToState:FName)
+---@field OnPawnStateEnterWhenPuttingDown:fun(state:EPawnState)
+---@field OnPawnStateEnterWhenPuttingUp:fun(state:EPawnState)
+---@field EnableGISActorClick:fun(Enable:bool)
+---@field StopCharacterMontage:fun()
+---@field PutDownBox:fun(Interrupted:bool)
+---@field SetCarryDeadBoxRepData:fun(CarringState:ECarringState,PutDownLocOffset:FVector)
+---@field PrintLog:fun(Message:FString)
+---@field SetMoveable:fun(IsMoveable:bool,TimeLimit:float,ClearMoveInput:bool)
+---@field SetWhetherUseControllerRotation:fun(Pitch:bool,Yaw:bool,Roll:bool)
+---@field CheckPawnState:fun(Character:ASTExtraBaseCharacter):bool
+---@field ReplaceCharAnimData FGameplayTask_ReplaceCharAnim_Data
+---@field PossessTaskProxy UGameplayTask_RegistPossess
+---@field ReplaceCharAnimTaskProxy UGameplayTask_ReplaceCharAnim
+---@field ControlRotData FGameplayTask_UseControlRot_Data
+---@field PutUpMontage UAnimMontage
+---@field PutDownMontage UAnimMontage
+---@field UIStyle UUserWidgetStyle
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field FakeDeadBoxClass UClass
+---@field FakeDeadBox AActor
+---@field ShowFakeBoxTimeWhenPutUp float
+---@field HideFakeBoxTimeWhenPutDown float
+---@field EnableMovementTimeWhenPutUp float
+---@field EnableMovementTimeWhenPutDown float
+---@field DynamicStateTags FGameplayTagContainer
+---@field CarriedBox APlayerTombBox
+---@field FakeBoxVisible bool
+---@field PutDownForward FVector2D
+---@field ForceIKStateParam FAnimNotifyForceIKStateParam
+---@field HasNotifyIK bool
+---@field JumpTimer1 FTimerHandle
+---@field JumpTimer2 FTimerHandle
+---@field LoopCheckTimer FTimerHandle
+---@field PrevStateName FName
+---@field DeadBoxPickUpListWrapper APickUpListWrapperActor
+---@field ForceLeftArmAnimBP UClass
+---@field ForceLeftArmAnimBPClass UClass

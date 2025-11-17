@@ -1,0 +1,24 @@
+---@class UGCM_Examine_Main_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Button_Mask UButton
+---@field CanvasPanel_Empty UCanvasPanel
+---@field Examine_RedPoint_Error UGCM_Examine_RedPoint_UIBP_C
+---@field Examine_RedPoint_Record UGCM_Examine_RedPoint_UIBP_C
+---@field Examine_RedPoint_Warning UGCM_Examine_RedPoint_UIBP_C
+---@field HorizontalBox_But UHorizontalBox
+---@field NewButton_Close UNewButton
+---@field NewButton_Error UNewButton
+---@field NewButton_Record UNewButton
+---@field NewButton_Warning UNewButton
+---@field ReuseList2_LogInfo ReuseList2_C
+---@field TextBlock_ErrorTitle1 UTextBlock
+---@field TextBlock_ErrorTitle2 UTextBlock
+---@field TextBlock_RecordTitle1 UTextBlock
+---@field TextBlock_RecordTitle2 UTextBlock
+---@field TextBlock_WarningTitle1 UTextBlock
+---@field TextBlock_WarningTitle2 UTextBlock
+---@field WidgetSwitcher_Error UWidgetSwitcher
+---@field WidgetSwitcher_Record UWidgetSwitcher
+---@field WidgetSwitcher_Tab UWidgetSwitcher
+---@field WidgetSwitcher_Warning UWidgetSwitcher
+---@field WrapGroupBox_Examine_List UWrapGroupBox

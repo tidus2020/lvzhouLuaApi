@@ -1,0 +1,4 @@
+---@class FMassiveEntitySkillParam
+---@field StartOffset FVector
+---@field DeleyTime float
+---@field SkillAudio UAkAudioEvent

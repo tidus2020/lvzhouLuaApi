@@ -1,0 +1,5 @@
+---@class EUAETriggerActionExecPolicy
+---@field ExecOnServer int32
+---@field ExecOnFilterClientWithKeep int32
+---@field ExecOnClientWithBroadCast int32
+---@field ExecOnFilterClientsWithBroadCast int32

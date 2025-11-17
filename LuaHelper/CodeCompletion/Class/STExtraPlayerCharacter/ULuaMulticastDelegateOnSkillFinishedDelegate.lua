@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSkillFinishedDelegate
+---@field Add:fun(Callback:fun(StopReason:UTSkillStopReason,SkillID:int32,HasThrownGrenade:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(StopReason:UTSkillStopReason,SkillID:int32,HasThrownGrenade:bool),DelegateWrapper:UObject)

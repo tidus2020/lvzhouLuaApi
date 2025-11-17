@@ -1,0 +1,10 @@
+---@class ERecordAntiStrategyType
+---@field Begin int32
+---@field JumpMaxHeight int32
+---@field MoveStrategy3 int32
+---@field MoveStrategy5 int32
+---@field VehicleStrategy int32
+---@field MoveStrategy6 int32
+---@field MoveStrategy7 int32
+---@field CheatSentToLobby int32
+---@field End int32

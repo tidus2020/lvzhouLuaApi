@@ -1,0 +1,8 @@
+---@class FTeamMateStateInfo
+---@field PlayerState ASTExtraPlayerState
+---@field Location FVector
+---@field Rotation FRotator
+---@field Health float
+---@field HealthMax float
+---@field Temperature float
+---@field SignalHp float

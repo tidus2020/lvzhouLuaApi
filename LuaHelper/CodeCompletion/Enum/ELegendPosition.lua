@@ -1,0 +1,3 @@
+---@class ELegendPosition
+---@field Outside int32
+---@field Inside int32

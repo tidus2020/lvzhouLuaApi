@@ -1,0 +1,3 @@
+---@class FVehicleSpotConfig
+---@field Key FVehicleSpotConfigKey
+---@field Value FVehicleSpotConfigValue

@@ -1,0 +1,3 @@
+---@class FInterruptOtherStatesMap
+---@field AvatarActionEffectsKey FAvatarActionEffectsKey
+---@field InterruptOtherStates ULuaArrayHelper

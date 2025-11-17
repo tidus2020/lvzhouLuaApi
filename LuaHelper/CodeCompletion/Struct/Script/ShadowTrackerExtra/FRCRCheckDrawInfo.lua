@@ -1,0 +1,4 @@
+---@class FRCRCheckDrawInfo
+---@field DebugDrawLineTime float
+---@field DebugDrawLineThickness float
+---@field DebugDrawLineColor FColor

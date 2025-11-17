@@ -1,0 +1,4 @@
+---@class FProgressBarStyle
+---@field BackgroundImage FSlateBrush
+---@field FillImage FSlateBrush
+---@field MarqueeImage FSlateBrush

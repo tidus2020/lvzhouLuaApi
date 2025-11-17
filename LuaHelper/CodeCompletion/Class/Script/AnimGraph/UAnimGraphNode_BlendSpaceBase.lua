@@ -1,0 +1,1 @@
+---@class UAnimGraphNode_BlendSpaceBase:UAnimGraphNode_AssetPlayerBase

@@ -1,0 +1,4 @@
+---@class EControllerAnalogStick
+---@field CAS_LeftStick int32
+---@field CAS_RightStick int32
+---@field CAS_MAX int32

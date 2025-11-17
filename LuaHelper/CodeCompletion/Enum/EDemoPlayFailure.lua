@@ -1,0 +1,5 @@
+---@class EDemoPlayFailure
+---@field Generic int32
+---@field DemoNotFound int32
+---@field Corrupt int32
+---@field InvalidVersion int32

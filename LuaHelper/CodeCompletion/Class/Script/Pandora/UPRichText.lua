@@ -1,0 +1,13 @@
+---@class UPRichText:UWidget
+---@field GetText:fun():FText
+---@field SetText:fun(InText:FText)
+---@field Text FText
+---@field TextDelegate ULuaDelegateTextDelegate
+---@field Font FSlateFontInfo
+---@field Color FLinearColor
+---@field Justification ETextJustify
+---@field AutoWrapText bool
+---@field WrapTextAt float
+---@field Margin FMargin
+---@field LineHeightPercentage float
+---@field Decorators ULuaArrayHelper

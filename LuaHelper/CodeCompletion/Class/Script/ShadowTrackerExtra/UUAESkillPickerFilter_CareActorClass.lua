@@ -1,0 +1,2 @@
+---@class UUAESkillPickerFilter_CareActorClass:UUTSkillPickerFilter
+---@field CareActorClass ULuaArrayHelper

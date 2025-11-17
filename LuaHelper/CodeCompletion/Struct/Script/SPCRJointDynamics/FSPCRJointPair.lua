@@ -1,0 +1,3 @@
+---@class FSPCRJointPair
+---@field RootBone FBoneReference
+---@field EndBone FBoneReference

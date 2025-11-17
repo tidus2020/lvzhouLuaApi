@@ -1,0 +1,9 @@
+---@class UParticleModuleTrailSource:UParticleModuleTrailBase
+---@field SourceMethod ETrail2SourceMethod
+---@field SourceName FName
+---@field SourceStrength FRawDistributionFloat
+---@field bLockSourceStength uint8
+---@field SourceOffsetCount int32
+---@field SourceOffsetDefaults ULuaArrayHelper
+---@field SelectionMethod EParticleSourceSelectionMethod
+---@field bInheritRotation uint8

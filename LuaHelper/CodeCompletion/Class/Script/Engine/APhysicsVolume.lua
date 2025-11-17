@@ -1,0 +1,6 @@
+---@class APhysicsVolume:AVolume
+---@field TerminalVelocity float
+---@field Priority int32
+---@field FluidFriction float
+---@field bWaterVolume uint8
+---@field bPhysicsOnContact uint8

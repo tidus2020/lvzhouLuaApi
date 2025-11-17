@@ -1,0 +1,3 @@
+---@class FUGCGenerateDropItemInfo
+---@field ItemID int32 @掉落物ItemID
+---@field Count int32 @掉落物数量

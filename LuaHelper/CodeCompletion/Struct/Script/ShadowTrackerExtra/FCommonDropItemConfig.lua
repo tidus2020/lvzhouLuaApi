@@ -1,0 +1,4 @@
+---@class FCommonDropItemConfig
+---@field DropConfigItems ULuaArrayHelper
+---@field TreasureBoxName FString
+---@field ProduceID int32

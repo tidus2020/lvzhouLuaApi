@@ -1,0 +1,3 @@
+---@class FTombboxLifeSpanStruct
+---@field GameModeClass UClass
+---@field lifespan int32

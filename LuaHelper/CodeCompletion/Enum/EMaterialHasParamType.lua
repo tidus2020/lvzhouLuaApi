@@ -1,0 +1,10 @@
+---@class EMaterialHasParamType
+---@field TexScale int32
+---@field Roughtness int32
+---@field Metallicity int32
+---@field Emissive int32
+---@field Opacity int32
+---@field Gradient int32
+---@field TexChange int32
+---@field Flow int32
+---@field RimLight int32

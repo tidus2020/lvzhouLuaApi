@@ -1,0 +1,3 @@
+---@class FConvertibleCharAnimCompTagNameWrapper
+---@field ClosedHoodAnimCompTagName FName
+---@field OpenedHoodAnimCompTagName FName

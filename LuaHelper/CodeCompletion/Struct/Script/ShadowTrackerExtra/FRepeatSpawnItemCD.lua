@@ -1,0 +1,3 @@
+---@class FRepeatSpawnItemCD
+---@field Idx int32
+---@field CurrentSpawnItemCD float

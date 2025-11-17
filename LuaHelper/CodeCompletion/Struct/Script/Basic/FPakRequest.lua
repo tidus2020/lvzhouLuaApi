@@ -1,0 +1,4 @@
+---@class FPakRequest
+---@field FilePath FString
+---@field FileSizeBytes int64
+---@field Priority int32

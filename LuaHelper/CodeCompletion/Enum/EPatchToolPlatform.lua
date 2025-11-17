@@ -1,0 +1,7 @@
+---@class EPatchToolPlatform
+---@field kPatchToolPlatformiOS int32
+---@field kPatchToolPlatformAndroid int32
+---@field kPatchToolPlatform5S int32
+---@field kPatchToolPlatformWindows int32
+---@field kPatchToolPlatformDS int32
+---@field kPatchToolPlatformOpenHarmony int32

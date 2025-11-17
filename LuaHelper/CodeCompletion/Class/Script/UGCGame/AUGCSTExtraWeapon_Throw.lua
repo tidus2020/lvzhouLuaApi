@@ -1,0 +1,4 @@
+---@class AUGCSTExtraWeapon_Throw:ASTExtraWeapon_Throw
+---@field AnimListTag FGameplayTag
+---@field AnimListTagMapping ULuaMapHelper
+---@field ReloadID int32

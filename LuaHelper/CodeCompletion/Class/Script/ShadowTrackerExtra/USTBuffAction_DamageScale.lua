@@ -1,0 +1,3 @@
+---@class USTBuffAction_DamageScale:USTExtraBuffAction
+---@field DamageTypes ULuaArrayHelper
+---@field DamageScale float

@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_BlendBoneByChannel:UAnimGraphNode_Base
+---@field BlendNode FAnimNode_BlendBoneByChannel

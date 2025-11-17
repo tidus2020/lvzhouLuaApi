@@ -1,0 +1,2 @@
+---@class UPVECommonInstanceConfig:UInstanceBaseConfig
+---@field DifficultyType int32

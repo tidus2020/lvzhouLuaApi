@@ -1,0 +1,6 @@
+---@class FCACRule_ScreenMoveEnemyInfo
+---@field ScreenMoveDataIndex uint16
+---@field EnemyUid uint64
+---@field EnemyPosition FVector_NetQuantize10
+---@field PlayerPosition FVector_NetQuantize10
+---@field bIsOccluded bool

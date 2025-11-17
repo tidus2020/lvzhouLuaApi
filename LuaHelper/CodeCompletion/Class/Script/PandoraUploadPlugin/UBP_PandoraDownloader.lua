@@ -1,0 +1,6 @@
+---@class UBP_PandoraDownloader:UBlueprintAsyncActionBase
+---@field CancelDownload:fun()
+---@field DownloadFile fun(url:FString,filePath:FString):UBP_PandoraDownloader,FString,FString
+---@field onSuccess ULuaMulticastDelegateonSuccess
+---@field onFail ULuaMulticastDelegateonFail
+---@field onProgress ULuaMulticastDelegateonProgress

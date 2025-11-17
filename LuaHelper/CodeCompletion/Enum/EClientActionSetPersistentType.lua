@@ -1,0 +1,4 @@
+---@class EClientActionSetPersistentType
+---@field ECASPT_NONE int32
+---@field ECASPT_TICK_READY int32
+---@field ECASPT_TICK_NOT_READY int32

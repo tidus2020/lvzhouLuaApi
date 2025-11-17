@@ -1,0 +1,8 @@
+---@class EAssetEditorOpenLocation
+---@field Default int32
+---@field NewWindow int32
+---@field MainWindow int32
+---@field ContentBrowser int32
+---@field LastDockedWindowOrNewWindow int32
+---@field LastDockedWindowOrMainWindow int32
+---@field LastDockedWindowOrContentBrowser int32

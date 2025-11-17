@@ -1,0 +1,2 @@
+---@class FInputBlendPose
+---@field BranchFilters ULuaArrayHelper

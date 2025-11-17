@@ -1,0 +1,3 @@
+---@class UMovieSceneAkTrack:UMovieSceneTrack
+---@field Sections ULuaArrayHelper
+---@field bIsAMasterTrack uint8

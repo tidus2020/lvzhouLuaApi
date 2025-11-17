@@ -1,0 +1,17 @@
+---@class FAutoAimDebugEnemyInfo
+---@field EnemyPawn ACharacter
+---@field OutterRadius float
+---@field InnerRadius float
+---@field OutterRadiusColor FLinearColor
+---@field InnerRadiusColor FLinearColor
+---@field EnemyScreenLocation FVector2D
+---@field AimScreenLocation FVector2D
+---@field Normal FVector
+---@field Center FVector
+---@field TopLeft FVector
+---@field TopRight FVector
+---@field BottomLeft FVector
+---@field BottomRight FVector
+---@field Range FVector2D
+---@field bDrawDebug bool
+---@field bSelected bool

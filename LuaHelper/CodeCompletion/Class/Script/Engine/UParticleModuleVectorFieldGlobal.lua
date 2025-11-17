@@ -1,0 +1,4 @@
+---@class UParticleModuleVectorFieldGlobal:UParticleModuleVectorFieldBase
+---@field bOverrideGlobalVectorFieldTightness uint8
+---@field GlobalVectorFieldScale float
+---@field GlobalVectorFieldTightness float

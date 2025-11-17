@@ -1,0 +1,7 @@
+---@class UWindowsFoliageGraphicsSettings:UObject
+---@field FoliageMPC FSoftObjectPath
+---@field UseFoliageWind FString
+---@field CharaExpand_DecayStart FString
+---@field CharaExpand_DecayEnd FString
+---@field CharaExpand_Int FString
+---@field FoliageMPCInstance UMaterialParameterCollection

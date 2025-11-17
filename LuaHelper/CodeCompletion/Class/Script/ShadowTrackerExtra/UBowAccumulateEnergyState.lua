@@ -1,0 +1,17 @@
+---@class UBowAccumulateEnergyState:UWeaponStateBase
+---@field OnOwnerCharacterChangePose:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field CheckIsVehicleInFold:fun():bool
+---@field CheckAccStateReleaseAvailable:fun():bool
+---@field CheckAccStateAvailable:fun(bCheckNromalCondition:bool,bCheckCanFire:bool):bool
+---@field ForceEndState:fun(bResetAccComp:bool)
+---@field MarkDelayAccumulateToAutoFire:fun()
+---@field ResetData:fun(bResetAccComp:bool)
+---@field MaxFallingZSpeedAllowAcc float
+---@field CurEnergyAccPercent float
+---@field AccumulatingDisableTime float
+---@field AccumulatingDisableTimeOnPoseChange float
+---@field EnergyAccComp UBowEnergyAccumulateComponent
+---@field CurAccTime float
+---@field ShootWeapon ASTExtraShootWeapon
+---@field bNeedDelayAutoFire bool
+---@field bIsVehicleInFold bool

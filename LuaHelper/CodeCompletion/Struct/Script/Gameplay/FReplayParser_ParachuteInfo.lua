@@ -1,0 +1,5 @@
+---@class FReplayParser_ParachuteInfo
+---@field EventTime float
+---@field ParachuteStatus int8
+---@field Location FVector
+---@field UID int64

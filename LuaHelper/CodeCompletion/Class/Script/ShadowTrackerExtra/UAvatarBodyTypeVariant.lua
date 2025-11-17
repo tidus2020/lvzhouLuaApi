@@ -1,0 +1,32 @@
+---@class UAvatarBodyTypeVariant:UObject
+---@field GetResVariantPathBySoftRef:fun(InOriginalResSoftRef:FSoftObjectPath):FString
+---@field GetResVariantPathByPath:fun(InOriginalResPath:FString):FString
+---@field IsReleaseDelayed:fun():bool
+---@field CheckScopeOutAdapt:fun(InActionStart:bool)
+---@field CheckScopeInAdapt:fun(InActionStart:bool)
+---@field CollectVariantRes:fun(OutVariantResList:ULuaArrayHelper)
+---@field GetResVariantSoftRefBySoftRef:fun(InOriginalResSoftRef:FSoftObjectPath):FSoftObjectPath
+---@field PostAvatarRender:fun()
+---@field PreAvatarRender:fun()
+---@field IsNeedTick:fun():bool
+---@field TickVariant:fun()
+---@field IsNeedDelayRelease:fun():bool
+---@field DelayReleaseVariant:fun()
+---@field ReleaseVariant:fun()
+---@field InitVariant:fun(InOwnerAvatarComp:UAvatarComponent,InOwnerAvatarEntity:UAvatarEntity)
+---@field bOverride_InitVariant bool
+---@field bOverride_ReleaseVariant bool
+---@field bOverride_DelayReleaseVariant bool
+---@field bOverride_TickVariant bool
+---@field bOverride_IsNeedTick bool
+---@field bOverride_PreAvatarRender bool
+---@field bOverride_PostAvatarRender bool
+---@field bOverride_IsNeedDelayRelease bool
+---@field bOverride_GetResVariantSoftRefBySoftRef bool
+---@field bOverride_CollectVariantRes bool
+---@field bOverride_CheckScopeInAdapt bool
+---@field bOverride_CheckScopeOutAdapt bool
+---@field OwnerAvatarComp UAvatarComponent
+---@field OwnerAvatarEntity UAvatarEntity
+---@field ResVariantMap ULuaMapHelper
+---@field bIsReleaseDelayed bool

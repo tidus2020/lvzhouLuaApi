@@ -1,0 +1,3 @@
+---@class FSTExtraVehicleWeaponsOnSeat
+---@field WeaponsOnSeat ULuaArrayHelper
+---@field UsedVehicleWeaponFromSupportKitIndex ULuaArrayHelper

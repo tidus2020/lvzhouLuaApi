@@ -1,0 +1,8 @@
+---@class FGameplayTask_PlayMontage_Pose_Data
+---@field PoseMontageData FGameplayTask_SkillPoseMontageData
+---@field FPPPoseMontageData FGameplayTask_SkillPoseMontageData
+---@field PoseMontageData_LeftHand FGameplayTask_SkillPoseMontageData
+---@field FPPPoseMontageData_LeftHand FGameplayTask_SkillPoseMontageData
+---@field PlaySpeedRate float
+---@field MutexMontageGroupName FString
+---@field bNotStopMontageWhenDestroy bool

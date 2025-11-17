@@ -1,0 +1,5 @@
+---@class FDevTipConfig
+---@field Priority uint8
+---@field bCanBeReplaced bool
+---@field PlayLength float
+---@field Template FString

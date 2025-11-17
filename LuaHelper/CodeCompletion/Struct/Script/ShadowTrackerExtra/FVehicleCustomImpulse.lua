@@ -1,0 +1,7 @@
+---@class FVehicleCustomImpulse
+---@field IgnoreClasses ULuaArrayHelper
+---@field ImpulseFilters ULuaArrayHelper
+---@field DamageType UClass
+---@field bApplyImpulseWhileDestroyed bool
+---@field bApplyImpulseWhileStopped bool
+---@field bUseHitActorAsDamageInstigator bool

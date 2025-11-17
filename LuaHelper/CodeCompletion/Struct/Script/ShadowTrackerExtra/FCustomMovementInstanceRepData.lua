@@ -1,0 +1,10 @@
+---@class FCustomMovementInstanceRepData
+---@field CustomMovementMode uint8
+---@field MovementClassName FName
+---@field OneByteArray ULuaArrayHelper
+---@field TwoBytesArray ULuaArrayHelper
+---@field FourBytesArray ULuaArrayHelper
+---@field FloatArray ULuaArrayHelper
+---@field StringArr ULuaArrayHelper
+---@field NameArr ULuaArrayHelper
+---@field Objects ULuaArrayHelper

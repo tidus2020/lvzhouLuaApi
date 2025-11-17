@@ -1,0 +1,2 @@
+---@class UMaterialExpressionLandscapeVisibilityMask:UMaterialExpression
+---@field ExpressionGUID FGuid

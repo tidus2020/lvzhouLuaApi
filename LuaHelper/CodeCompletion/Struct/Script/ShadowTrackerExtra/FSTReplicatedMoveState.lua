@@ -1,0 +1,4 @@
+---@class FSTReplicatedMoveState
+---@field Location FVector_NetQuantize
+---@field Rotation FRotator
+---@field Velocity FVector_NetQuantize

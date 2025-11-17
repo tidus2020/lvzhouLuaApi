@@ -1,0 +1,1 @@
+---@class BP_MachineGun_Uzi_BattleItemHandle_Skin30_C:BP_MachineGun_Uzi_BattleItemHandle_C

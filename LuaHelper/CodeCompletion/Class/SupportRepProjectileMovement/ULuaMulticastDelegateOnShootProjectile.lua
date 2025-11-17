@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShootProjectile
+---@field Add:fun(Callback:fun(ShootOwner:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ShootOwner:AActor),DelegateWrapper:UObject)

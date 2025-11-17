@@ -1,0 +1,3 @@
+---@class FDestructInfo
+---@field LastHitBy AController
+---@field LastHitCauser AActor

@@ -1,0 +1,16 @@
+---@class AHomelandGamestate:AHomeBaseGameState
+---@field GetEnterDSTimeStamp:fun():int64
+---@field GetUtcNowUnixTimeStamp:fun():int64
+---@field GetHomeInAuditState:fun(HomeID:uint64):EHomeAuditState
+---@field GetHomelandPlantBatcher:fun():APlantISMBatcher
+---@field GetHomelandFarmManager:fun():UHomeFarmManager
+---@field GetHomelandDataCenterMgr:fun():UHomelandDataCenterMgr
+---@field GetSyncHomelandDataActor:fun():ASyncHomelandDataActor
+---@field DelayKickoutTime float
+---@field HomeFarmManagerClass UClass
+---@field HomePlantsBatcherClass UClass
+---@field SyncHomelandDataActor ASyncHomelandDataActor
+---@field HomelandDataCenterMgr UHomelandDataCenterMgr
+---@field HomelandFarmManager UHomeFarmManager
+---@field HomePlantsBatcher APlantISMBatcher
+---@field HomelandConfig UHomelandConfigOverrider

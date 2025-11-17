@@ -1,0 +1,2 @@
+---@class FCGameTechArtWeaponScopeFOVConfigs
+---@field FOVConfig ULuaMapHelper

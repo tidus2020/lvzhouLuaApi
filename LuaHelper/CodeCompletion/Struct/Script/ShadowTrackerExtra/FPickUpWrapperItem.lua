@@ -1,0 +1,7 @@
+---@class FPickUpWrapperItem
+---@field DefineID FItemDefineID
+---@field Count int32
+---@field AdditionalData ULuaArrayHelper
+---@field ParentIndex int32
+---@field ParentSideAssociationName FName
+---@field ItemInstanceID int32

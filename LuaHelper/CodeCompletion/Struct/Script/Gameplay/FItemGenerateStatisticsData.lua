@@ -1,0 +1,8 @@
+---@class FItemGenerateStatisticsData
+---@field AllGroupSpotCount int32
+---@field AllValidGroupSpotCount int32
+---@field AllSpotCount int32
+---@field AllValidSpotCount int32
+---@field GroupStatisticsData ULuaMapHelper
+---@field BuildingStatisticsData ULuaMapHelper
+---@field ItemStatisticsData ULuaMapHelper

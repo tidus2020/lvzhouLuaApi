@@ -1,0 +1,6 @@
+---@class FPickUpActionReplicatedData
+---@field ActionID int32
+---@field TargetPickUpItemID int32
+---@field ServerTargetActor AActor
+---@field WrapperActor AActor
+---@field ActionType EHandlePickUpActionReplicatedDataActionType

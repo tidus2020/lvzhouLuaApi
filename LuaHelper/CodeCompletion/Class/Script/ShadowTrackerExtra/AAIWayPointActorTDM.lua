@@ -1,0 +1,9 @@
+---@class AAIWayPointActorTDM:AAIWayPointActor
+---@field UID int32
+---@field Index int32
+---@field Radius int32
+---@field TargetUID ULuaArrayHelper
+---@field ReverseTargetUID ULuaArrayHelper
+---@field PassedCount int32
+---@field SphereComponent USphereComponent
+---@field TextRenderComponent UTextRenderComponent

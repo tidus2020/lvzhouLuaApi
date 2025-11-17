@@ -1,0 +1,2 @@
+---@class UUGCMobileStandaloneObjectPropertyWidgetConfig:UUGCMobilePropertyWidgetConfig
+---@field ObjectSoftClassToPropertyWidgetSoftClasses ULuaMapHelper

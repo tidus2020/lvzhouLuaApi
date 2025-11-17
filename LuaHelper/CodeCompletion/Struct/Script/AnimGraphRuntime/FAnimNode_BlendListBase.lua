@@ -1,0 +1,16 @@
+---@class FAnimNode_BlendListBase
+---@field BlendPose ULuaArrayHelper
+---@field BlendTime ULuaArrayHelper
+---@field TransitionType EBlendListTransitionType
+---@field BlendType EAlphaBlendOption
+---@field CustomBlendCurve UCurveFloat
+---@field BlendProfile UBlendProfile
+---@field ResetFrameCountSubValue int32
+---@field LastFrameCount uint64
+---@field Blends ULuaArrayHelper
+---@field BlendWeights ULuaArrayHelper
+---@field RemainingBlendTimes ULuaArrayHelper
+---@field LastActiveChildIndex int32
+---@field PerBoneSampleData ULuaArrayHelper
+---@field bResetChildOnActivation bool
+---@field bResetChildOnBlendListChange bool

@@ -1,0 +1,5 @@
+---@class FHardPointSwitchConfig
+---@field WaitTime float
+---@field HardPointID int32
+---@field ActivateTime float
+---@field WinScore int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWatchGameUIInitCompleted
+---@field Add:fun(Callback:fun(WatchGameUIObject:UObject),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WatchGameUIObject:UObject),DelegateWrapper:UObject)

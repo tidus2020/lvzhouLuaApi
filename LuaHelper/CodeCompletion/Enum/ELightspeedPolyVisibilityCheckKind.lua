@@ -1,0 +1,4 @@
+---@class ELightspeedPolyVisibilityCheckKind
+---@field NoCheck int32
+---@field DepthCheck int32
+---@field TriangleIDCheck int32

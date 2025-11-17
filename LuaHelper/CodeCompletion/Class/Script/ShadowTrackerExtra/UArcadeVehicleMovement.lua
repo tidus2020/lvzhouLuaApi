@@ -1,0 +1,193 @@
+---@class UArcadeVehicleMovement:UActorComponent
+---@field GetForwardSpeed:fun():float
+---@field GetAccDirVec:fun():FVector
+---@field InDriftState:fun():bool
+---@field ClampZVelocityWhenAllOnGround:fun(EngineState:FArcadeVehicleEngineState,OutLinearVelocity:FVector):FArcadeVehicleEngineState:FVector
+---@field UpdateArcadeDriftState:fun(RightInput:float,DriftInput:float,OnDragDriftWithReverse:bool):bool
+---@field CanDrift:fun(EngineState:FArcadeVehicleEngineState):bool
+---@field PhysicsTickEvent:fun(DeltaTime:float)
+---@field UpdateDynamicMaxSpeed:fun(EngineState:FArcadeVehicleEngineState,ReplicatedState:FArcadeVehicleReplicatedState):FArcadeVehicleEngineState:FArcadeVehicleReplicatedState
+---@field AddAccelerateData:fun(AccType:EArcadeVehicleAdditionAccelerateType,AccTime:float,AccFactor:float,AccMaxSpeed:float)
+---@field InAccelerateState:fun():bool
+---@field HaveAccelerateType:fun(AccType:EArcadeVehicleAdditionAccelerateType):bool
+---@field UpdateReplicatedStateToServer:fun(ClientState:FArcadeVehicleReplicatedState)
+---@field OnRep_ServerReplicatedState:fun()
+---@field PostTickNativeFunc:fun(DeltaTime:float)
+---@field PostPhysicsTick:fun(ThisTickFunction:FArcadeVehiclePostPhysxTick,DeltaTime:float):FArcadeVehiclePostPhysxTick
+---@field GetLocalLinearVelocity:fun():FVector
+---@field Stop:fun()
+---@field SetTurn:fun(scale:float)
+---@field SetDrift:fun(value:bool)
+---@field SetBrake:fun(scale:float)
+---@field SetAccelerate:fun(scale:float)
+---@field AfterNativeTickLogic:fun(DeltaTime:float)
+---@field OnOffGroundEnd:fun()
+---@field OnOffGroundStart:fun()
+---@field OnStop:fun()
+---@field OnCanDriftEnd:fun()
+---@field OnCanDriftStart:fun()
+---@field OnStopDrift:fun()
+---@field OnStartDrift:fun()
+---@field OnStopBrake:fun()
+---@field OnStartBrake:fun()
+---@field OnStopAccelerate:fun()
+---@field OnStartAccelerate:fun()
+---@field OpenSuspension bool
+---@field OpenTickSuspension bool
+---@field OpenAdherence bool
+---@field OpenAccelerate bool
+---@field OpenTurn bool
+---@field OpenDamping bool
+---@field OpenStabilize bool
+---@field OpenDraw bool
+---@field OpenDriftVelocityMerge bool
+---@field VehicleSkeletalMesh USkeletalMeshComponent
+---@field _suspensionPointsBones ULuaArrayHelper
+---@field _suspensionRayCastLength float
+---@field _targetSuspensionHeight float
+---@field WheelSuspension ULuaArrayHelper
+---@field WheelConfig ULuaArrayHelper
+---@field WheelRadius float
+---@field MaxCompressSuspensionClampVelocityZ int32
+---@field MaxCompressSuspensionClampRate float
+---@field MaxCompressSuspensionDeltaLength float
+---@field bUsePhysxSuspensionMode bool
+---@field ExtraJounceFactorCurve UCurveFloat
+---@field NeedReCalculateVisualJouncePitch float
+---@field VisualJounce ULuaArrayHelper
+---@field _minMaxSuspensionOffsets FVector2D
+---@field _suspensionDamping float
+---@field _adherence float
+---@field DampingAngularVelocitySpeedAdherence float
+---@field DampingAngularVelocityCurveBySlipAngel UCurveFloat
+---@field _comOffset FVector
+---@field _linearDamping float
+---@field _mass float
+---@field InertiaTensorScale FVector
+---@field _gravityScale float
+---@field bEnableCustomGravity bool
+---@field _maxSpeed int32
+---@field _acceleration float
+---@field _accelerationCurve UCurveFloat
+---@field ReverseForceDamping float
+---@field BrakeForceFactor float
+---@field _accelerateBrakeOffset FVector
+---@field _maxReverseSpeed float
+---@field _nbWheelsForOnGround int32
+---@field AccelerateConfig ULuaArrayHelper
+---@field _angularDamping float
+---@field _wheelsMaxDirectionAngle int32
+---@field _wheelsRotationToNeutralDuration float
+---@field _maxTurningAngleAtMinSpeed float
+---@field _maxTurningAngleAtFullSpeed float
+---@field TurningAngleCurveBySpeed UCurveFloat
+---@field _turningForce float
+---@field _turningForceCurve UCurveFloat
+---@field CurSlipAngel float
+---@field CurMaxSlipAngel float
+---@field CurDriftDirFactor float
+---@field CurSideSlipFactor float
+---@field CurDriftDir float
+---@field MaxSlipAngelOnDrift float
+---@field MaxSlipAngelOnDragDrift float
+---@field MinSlipAngelContinueDragDrift float
+---@field MinSpeedCanDrift float
+---@field DriftSlipAngelSpeed float
+---@field DriftAccelrateForceCurveBySlipAngel UCurveFloat
+---@field DragDriftAccelrateForceCurveBySlipAngel UCurveFloat
+---@field DriftAccelrateForceCurveByDriftTime UCurveFloat
+---@field DriftAccelrateForceCurveBySpeed UCurveFloat
+---@field TurningAngleCurveBySpeedInDrift UCurveFloat
+---@field TurningAngleCurveBySpeedInDragDrift UCurveFloat
+---@field PitchStabilizationSpeed float
+---@field PitchStabilizationAngularVelocityFactor float
+---@field RollStabilizationSpeed float
+---@field RollStabilizationAngularVelocityFactor float
+---@field AllWheelOnGroundClampZAxisVelocity float
+---@field LowSpeedThreshold float
+---@field Speed float
+---@field SpeedPercent int32
+---@field _accelerating bool
+---@field _turning bool
+---@field _braking bool
+---@field _drifting bool
+---@field _stopped bool
+---@field _turningScale float
+---@field OnGround bool
+---@field _onReverse bool
+---@field _wheelsDirection float
+---@field _nbWheelsOnGround int32
+---@field _linearVelocityLocal FVector
+---@field _angularVelocityLocal FVector
+---@field _angularVelocity FVector
+---@field _suspensionPts ULuaArrayHelper
+---@field SprungMasses ULuaArrayHelper
+---@field SpringStrengths ULuaArrayHelper
+---@field SpringDamperRates ULuaArrayHelper
+---@field SusForceCMOffset ULuaArrayHelper
+---@field _gravityForce FVector
+---@field _suspensionForces ULuaArrayHelper
+---@field SuspensionHitResults ULuaArrayHelper
+---@field ServerReplicatedSuspensionHitResults ULuaArrayHelper
+---@field PreJounce ULuaArrayHelper
+---@field Jounce ULuaArrayHelper
+---@field _suspensionOffsets ULuaArrayHelper
+---@field _lastFrameTraveledDistance float
+---@field PostTick FArcadeVehiclePostPhysxTick
+---@field CurEngineState FArcadeVehicleEngineState
+---@field CurReplicatedState FArcadeVehicleReplicatedState
+---@field ServerReplicatedState FArcadeVehicleReplicatedState
+---@field CurAdditionAccelrateList ULuaArrayHelper
+---@field OnAddAccelerateEvent ULuaMulticastDelegateOnAddAccelerateEvent
+---@field OnRemoveAccelerateEvent ULuaMulticastDelegateOnRemoveAccelerateEvent
+---@field CurDriftState EArcadeVehicleDriftState
+---@field PreDriftState EArcadeVehicleDriftState
+---@field OnDriftStateChange ULuaMulticastDelegateOnDriftStateChange
+---@field OnDriftWithReverseInput ULuaMulticastDelegateOnDriftWithReverseInput
+---@field _animInstance UArcadeVSBaseAnimInstance
+---@field _root UPrimitiveComponent
+---@field _rotationAngle float
+---@field _maxTurningAngle float
+---@field SteerCurve UCurveFloat
+---@field _accelerationScale float
+---@field _brakingScale float
+---@field _wheelsDirectionTimer float
+---@field _wheelsDirectionChangeDuration float
+---@field _wheelsTargetDirection float
+---@field _wheelsPreviousDirection float
+---@field _driftTimer float
+---@field _driftDirection int32
+---@field _canDrift bool
+---@field _driftRecoverTimer float
+---@field _accDir FVector
+---@field _linearVelocityWorld FVector
+---@field _adherenceForce FVector
+---@field _accelerationForce FVector
+---@field _tractionOffsetInWorldSpace FVector
+---@field _speedInCms float
+---@field _previousSpeedInCms float
+---@field _reverseDelayTimer float
+---@field LastRightInput float
+---@field DragCoefficient float
+---@field DebugDragMagnitude float
+---@field ChassisWidth float
+---@field ChassisHeight float
+---@field CheckStopVehicleSpeed float
+---@field DragForceVector FVector
+---@field DragForceCurveOnNoAccelerate UCurveFloat
+---@field bEnableClampRollVelocity bool
+---@field MaxRollVelocity float
+---@field bUseForwardDirSpeed bool
+---@field UsePhysTask bool
+---@field bOpenPostTick bool
+---@field bOpenAutoAccelerate bool
+---@field DSDontSimulate bool
+---@field bSimpleCalcSuspension bool
+---@field bOpenReCalcuateVisualJounce bool
+---@field bPrintScreenLog bool
+---@field bPrintSuspensionLog bool
+---@field bOpenDrawPostTick bool
+---@field bClampZVelocityBeforeIntegrate bool
+---@field bUsePhysicsBlending bool
+---@field bDrawPhysicsBlendingLoc bool
+---@field bClampSuspensionForceXY bool

@@ -1,0 +1,9 @@
+---@class EVoiceVisualizationFlag
+---@field CharacterMove int32 @ 小地图声音图标类型枚举
+---@field WeaponShot int32 @ 小地图声音图标类型枚举
+---@field Explosion int32 @ 小地图声音图标类型枚举
+---@field Vehicle int32 @ 小地图声音图标类型枚举
+---@field Glass int32 @ 小地图声音图标类型枚举
+---@field ParachuteClose int32 @ 小地图声音图标类型枚举
+---@field Dynamic int32 @ 小地图声音图标类型枚举
+---@field AllVoiceFlag int32 @ 小地图声音图标类型枚举

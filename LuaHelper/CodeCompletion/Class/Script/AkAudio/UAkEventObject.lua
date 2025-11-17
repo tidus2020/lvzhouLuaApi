@@ -1,0 +1,18 @@
+---@class UAkEventObject:UAkAudioEvent
+---@field Volume float
+---@field Pitch float
+---@field MaxAttenuationDist float
+---@field bInfinite bool
+---@field EnbaleCurveEditor bool
+---@field BlockSounds ULuaArrayHelper
+---@field VolumeControls ULuaArrayHelper
+---@field RegisteredName FString
+---@field ParentEvent UAkAudioEvent
+---@field Category FString
+---@field Wem FString
+---@field BankName FString
+---@field AttenuationCurve UCurveWwise
+---@field CurveIndex int32
+---@field CurvePointsNum int32
+---@field bCookedAsset bool
+---@field Wems ULuaArrayHelper

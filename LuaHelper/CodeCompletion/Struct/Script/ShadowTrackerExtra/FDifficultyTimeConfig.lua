@@ -1,0 +1,3 @@
+---@class FDifficultyTimeConfig
+---@field WaitTime float
+---@field RandomDeviation float

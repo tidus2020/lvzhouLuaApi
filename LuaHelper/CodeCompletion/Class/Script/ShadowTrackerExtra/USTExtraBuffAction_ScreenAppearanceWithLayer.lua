@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_ScreenAppearanceWithLayer:USTExtraBuffAction_ScreenAppearanceBase
+---@field MatParamsName FName

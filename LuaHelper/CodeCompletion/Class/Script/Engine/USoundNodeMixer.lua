@@ -1,0 +1,2 @@
+---@class USoundNodeMixer:USoundNode
+---@field InputVolume ULuaArrayHelper

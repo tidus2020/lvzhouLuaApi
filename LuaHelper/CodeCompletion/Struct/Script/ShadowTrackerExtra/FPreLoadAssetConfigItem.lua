@@ -1,0 +1,6 @@
+---@class FPreLoadAssetConfigItem
+---@field TargetAssetPtr UObject
+---@field bIsClass bool
+---@field MinDeviceMemoryLevel int32
+---@field bSupportClient bool
+---@field bSupportDS bool

@@ -1,0 +1,2 @@
+---@class UWST_ButtonListenAction:UWigetSkinType
+---@field ListenActions ULuaArrayHelper

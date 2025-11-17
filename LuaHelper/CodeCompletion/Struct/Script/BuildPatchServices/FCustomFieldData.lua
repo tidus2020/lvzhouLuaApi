@@ -1,0 +1,3 @@
+---@class FCustomFieldData
+---@field Key FString
+---@field Value FString

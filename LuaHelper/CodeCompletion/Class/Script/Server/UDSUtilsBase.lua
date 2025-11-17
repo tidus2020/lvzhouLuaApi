@@ -1,0 +1,2 @@
+---@class UDSUtilsBase:UObject
+---@field OwningDSHUD UDSHUD

@@ -1,0 +1,3 @@
+---@class FWingManFuelInfo
+---@field FuelID int32
+---@field FuelNum int32

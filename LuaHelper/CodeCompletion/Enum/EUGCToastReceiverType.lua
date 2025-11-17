@@ -1,0 +1,6 @@
+---@class EUGCToastReceiverType
+---@field All int32
+---@field InstigatorPlayer int32
+---@field InstigatorTeam int32
+---@field Enemies int32
+---@field SpecificTeam int32

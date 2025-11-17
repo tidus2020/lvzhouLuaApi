@@ -1,0 +1,6 @@
+---@class UVirtualItemWrapper:UObject
+---@field GetItemRes:fun(ReturnValue:FBattleItem_TabRes)
+---@field GetItemData:fun():FVirtualItemData
+---@field SetItemData:fun(ItemData:FVirtualItemData)
+---@field MarkItemNewFlagRemoved:fun()
+---@field mItemData FVirtualItemData

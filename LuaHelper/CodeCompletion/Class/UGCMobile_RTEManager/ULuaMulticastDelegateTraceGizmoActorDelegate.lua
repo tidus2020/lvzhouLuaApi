@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTraceGizmoActorDelegate
+---@field Add:fun(Callback:fun(InActor:AActor,InComponent:UPrimitiveComponent,InFingerIndex:ETouchIndex),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InActor:AActor,InComponent:UPrimitiveComponent,InFingerIndex:ETouchIndex),DelegateWrapper:UObject)

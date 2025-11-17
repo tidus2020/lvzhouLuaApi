@@ -1,0 +1,3 @@
+---@class FStatColorMapEntry
+---@field In float
+---@field Out FColor

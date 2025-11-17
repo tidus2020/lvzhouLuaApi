@@ -1,0 +1,10 @@
+---@class Generator_AddSubtract_Item2_UIBP_C:UUGCMobilePropertyWidget
+---@field GetLuaModule:fun():FString
+---@field NewButton_Add UNewButton
+---@field NewButton_Number UNewButton
+---@field NewButton_Reduce UNewButton
+---@field TextBlock_AddSubtract_Title UTextBlock
+---@field TextBlock_Number UTextBlock
+---@field UGCMobilePropertyBindableWidget_0 UUGCMobilePropertyBindableWidget
+---@field WidgetSwitcher_Add UWidgetSwitcher
+---@field WidgetSwitcher_Reduce UWidgetSwitcher

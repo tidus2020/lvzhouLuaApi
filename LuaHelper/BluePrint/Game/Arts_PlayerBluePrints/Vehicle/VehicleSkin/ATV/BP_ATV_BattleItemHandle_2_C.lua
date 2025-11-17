@@ -1,0 +1,2 @@
+---@class BP_ATV_BattleItemHandle_2_C:BP_ATV_BattleItemHandle_C
+---@field NewVar_0 bool

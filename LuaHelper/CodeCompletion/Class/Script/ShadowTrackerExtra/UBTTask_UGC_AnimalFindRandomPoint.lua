@@ -1,0 +1,23 @@
+---@class UBTTask_UGC_AnimalFindRandomPoint:UBTTaskNode
+---@field CenterBlackboardKey FBlackboardKeySelector
+---@field OutputBlackboardKey FBlackboardKeySelector
+---@field SearchRadiusRange FVector2D
+---@field TestTraceChannel ECollisionChannel
+---@field QueryMobilityType EOverrideQueryMobilityType
+---@field TraceHeightOffsetUp float
+---@field TraceHeightOffsetDown float
+---@field bDoNavmeshProjectTest bool
+---@field ProjectFilterClass UClass
+---@field bAllowPointInWater bool
+---@field ValidTargetLocZOffset float
+---@field bDoForwardCollisionTest bool
+---@field ForwardCollisionTestDistance float
+---@field ForwardCollisionTraceChannel ECollisionChannel
+---@field ForwardCollisionQueryMobilityType EOverrideQueryMobilityType
+---@field ForwardCollisionExcludeAngle float
+---@field bLimitResultInForwardAngle bool
+---@field LimitInForwardAngle float
+---@field TryFindLocNum uint32
+---@field bDebugDrawTargetPoint bool
+---@field DebugDrawPointTime float
+---@field bDebugDrawForwardCollisionTestLine bool

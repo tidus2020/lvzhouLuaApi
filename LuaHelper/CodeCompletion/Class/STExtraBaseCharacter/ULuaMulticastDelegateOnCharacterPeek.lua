@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterPeek
+---@field Add:fun(Callback:fun(IsPeeking:bool,IsPeekingLeft:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsPeeking:bool,IsPeekingLeft:bool),DelegateWrapper:UObject)

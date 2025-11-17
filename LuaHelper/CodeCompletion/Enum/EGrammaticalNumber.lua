@@ -1,0 +1,3 @@
+---@class EGrammaticalNumber
+---@field Singular int32
+---@field Plural int32

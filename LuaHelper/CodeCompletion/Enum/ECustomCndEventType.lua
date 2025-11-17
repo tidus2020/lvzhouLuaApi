@@ -1,0 +1,5 @@
+---@class ECustomCndEventType
+---@field OnStartFire int32
+---@field OnStopFire int32
+---@field OnFireHitServer int32
+---@field MaxType int32

@@ -1,0 +1,4 @@
+---@class EDynamicForceFeedbackAction
+---@field Start int32
+---@field Update int32
+---@field Stop int32

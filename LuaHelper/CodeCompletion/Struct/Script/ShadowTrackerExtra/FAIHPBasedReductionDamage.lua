@@ -1,0 +1,3 @@
+---@class FAIHPBasedReductionDamage
+---@field HP float
+---@field ReductionDamageScale float

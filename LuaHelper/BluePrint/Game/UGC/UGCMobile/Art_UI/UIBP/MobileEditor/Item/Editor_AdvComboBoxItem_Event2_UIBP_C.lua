@@ -1,0 +1,11 @@
+---@class Editor_AdvComboBoxItem_Event2_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field InitItemTextDisplay:fun(InString:FString)
+---@field UpdateItemDisplay:fun(InString:FString)
+---@field Construct:fun()
+---@field CanvasPanel_Select UCanvasPanel
+---@field Image_Selected UImage
+---@field Image_Wire UImage
+---@field Text_ComboBoxName UTextBlock
+---@field DisplayString FString
+---@field BeSelectedString FString

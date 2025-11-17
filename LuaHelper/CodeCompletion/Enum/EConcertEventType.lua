@@ -1,0 +1,14 @@
+---@class EConcertEventType
+---@field None int32
+---@field ConcertStart int32
+---@field ConcertEnd int32
+---@field ConcertSagmentStart int32
+---@field ConcertSagmentEnd int32
+---@field PlayVideo int32
+---@field StopVideo int32
+---@field StartCLSequence int32
+---@field StopCLSequence int32
+---@field CreateActor int32
+---@field DelActor int32
+---@field BeginBalloon int32
+---@field EndBalloon int32

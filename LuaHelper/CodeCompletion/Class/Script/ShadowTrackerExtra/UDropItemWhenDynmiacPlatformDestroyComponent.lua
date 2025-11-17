@@ -1,0 +1,13 @@
+---@class UDropItemWhenDynmiacPlatformDestroyComponent:UActorComponent
+---@field DropItem:fun(IgnoreActors:ULuaArrayHelper,OutDropDownActors:ULuaArrayHelper):ULuaArrayHelper
+---@field DropItem_Multicast:fun(OutDropDownActors:ULuaArrayHelper,TargetLocations:ULuaArrayHelper,TargetRotations:ULuaArrayHelper)
+---@field CheckFunction FDropItem_CheckFunctionName
+---@field RegionSizes ULuaArrayHelper
+---@field Range float
+---@field DownTraceDist float
+---@field MaxPutDownNum float
+---@field PutDownClassPathList ULuaArrayHelper
+---@field RelativeCenter FVector
+---@field bHasDroped bool
+---@field bAutoDropWhenActorDestroy bool
+---@field bUseTriggerDeformEffect bool

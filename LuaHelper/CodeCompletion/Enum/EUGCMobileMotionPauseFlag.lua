@@ -1,0 +1,5 @@
+---@class EUGCMobileMotionPauseFlag
+---@field NoPause int32
+---@field NormalPause int32
+---@field SplinePause int32
+---@field SplineReposPause int32

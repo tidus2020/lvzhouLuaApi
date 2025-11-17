@@ -1,0 +1,6 @@
+---@class ESuperPeopleSkillType
+---@field ESPST_None int32
+---@field ESPST_Buff int32
+---@field ESPST_Throw int32
+---@field ESPST_Shoot int32
+---@field ESPST_Build int32

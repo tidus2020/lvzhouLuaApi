@@ -1,0 +1,6 @@
+---@class FInterpCurvePointFloat
+---@field InVal float
+---@field OutVal float
+---@field ArriveTangent float
+---@field LeaveTangent float
+---@field InterpMode EInterpCurveMode

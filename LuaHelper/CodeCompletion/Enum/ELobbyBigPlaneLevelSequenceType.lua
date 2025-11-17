@@ -1,0 +1,7 @@
+---@class ELobbyBigPlaneLevelSequenceType
+---@field LobbyBigPlaneLevelSeq_Default int32
+---@field LobbyBigPlaneLevelSeq_Entrance int32
+---@field LobbyBigPlaneLevelSeq_SkyCanopy int32
+---@field LobbyBigPlaneLevelSeq_SkyCanopyShow int32
+---@field LobbyBigPlaneLevelSeq_Boarding int32
+---@field LobbyBigPlaneLevelSeq_Max int32

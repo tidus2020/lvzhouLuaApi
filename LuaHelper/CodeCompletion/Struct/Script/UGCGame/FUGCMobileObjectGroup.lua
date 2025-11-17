@@ -1,0 +1,2 @@
+---@class FUGCMobileObjectGroup
+---@field Objects ULuaArrayHelper

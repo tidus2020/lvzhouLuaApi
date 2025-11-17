@@ -1,0 +1,19 @@
+---@class ABRGameStateTeam_HardPoint:ABRGameStateTeam_DeathMatch
+---@field GetCurrentActivatedHardPoint:fun():AHardPointActor
+---@field OnActivatedHardPointEnd:fun(HardPointActor:AHardPointActor)
+---@field OnActivateNewHardPoint:fun(HardPointActor:AHardPointActor)
+---@field OnWaitActivateHardPoint:fun(InWaitTime:float)
+---@field OnCurrentActivatedHardPointChangeDelegate ULuaMulticastDelegateOnCurrentActivatedHardPointChangeDelegate
+---@field OnRemainHardPointNumChangeDelegate ULuaMulticastDelegateOnRemainHardPointNumChangeDelegate
+---@field OnWaitActivateHardPointStateChangeDelegate ULuaMulticastDelegateOnWaitActivateHardPointStateChangeDelegate
+---@field OnActivatedHardPointDataRecordListChangeDelegate ULuaMulticastDelegateOnActivatedHardPointDataRecordListChangeDelegate
+---@field OccupyHardPointScore int32
+---@field HardPointComingEndNotify_Score int32
+---@field HardPointComingEndNotify_RemainTime int32
+---@field CurrentActivatedHardPoint AHardPointActor
+---@field RemainHardPointNum int32
+---@field WaitActivateHardPointRemainTime int32
+---@field bIsWaitActivateHardPoint bool
+---@field ActivatedHardPointDataRecordList ULuaArrayHelper
+---@field HardPointList ULuaArrayHelper
+---@field HardPointTeamScoreDatas ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class ECharacterJumpPhase
+---@field EJumpPhase_PreJump int32
+---@field EJumpPhase_FallLoop0 int32
+---@field EJumpPhase_FallLoop1 int32
+---@field EJumpPhase_Land0 int32
+---@field EJumpPhase_Land1 int32
+---@field EJumpPhase_Max int32

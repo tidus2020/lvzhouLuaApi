@@ -1,0 +1,6 @@
+---@class UEventDataCollectionValues_Following_FollowType:UEventDataCollectionValues
+---@field GetCancellation fun(ReturnValue:FString)
+---@field GetRefuse fun(ReturnValue:FString)
+---@field GetAcception fun(ReturnValue:FString)
+---@field GetFollowing fun(ReturnValue:FString)
+---@field GetInvitation fun(ReturnValue:FString)

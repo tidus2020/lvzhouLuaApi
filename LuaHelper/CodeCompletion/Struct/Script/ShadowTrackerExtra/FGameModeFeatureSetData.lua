@@ -1,0 +1,4 @@
+---@class FGameModeFeatureSetData
+---@field GameModeFeatureSet_A uint32
+---@field GameModeFeatureSet_B uint32
+---@field GameModeFeatureSet_C uint32

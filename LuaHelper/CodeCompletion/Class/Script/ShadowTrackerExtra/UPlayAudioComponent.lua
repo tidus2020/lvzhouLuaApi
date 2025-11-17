@@ -1,0 +1,26 @@
+---@class UPlayAudioComponent:UActorComponent
+---@field ShowChatUI:fun(ShowID:int32)
+---@field PlayAudio3D:fun(EventName:FString,_pActor:AActor,bIsMale:bool,UseIndex:int32)
+---@field PlayAudio2D:fun(EventName:FString,bIsAttacker:bool,UseIndex:int32)
+---@field LuaReceivePlayAudio2DOnlyEvent:fun(EventName:FString)
+---@field ReceivePlayAudio2DOnlyEvent:fun(EventName:FString)
+---@field ReceivePlayAudio2D:fun(EventName:FString,bIsAttacker:bool,UseIndex:int32)
+---@field GetLuaModule:fun():FString
+---@field Audios3D ULuaMapHelper
+---@field GlobalAudios3D ULuaMapHelper
+---@field Global3DEventInfos ULuaMapHelper
+---@field Audios2D ULuaMapHelper
+---@field Audios2D_Desert ULuaMapHelper
+---@field AudiosExtra ULuaArrayHelper
+---@field AttackerLeaderName FString
+---@field DefenderLeaderName FString
+---@field WaitingEvent3DList ULuaArrayHelper
+---@field WaitingEvent2DList ULuaArrayHelper
+---@field WaitingShowStringList ULuaArrayHelper
+---@field PlayAudio2DAtGameTime float
+---@field Audio2DLength float
+---@field MyPlayKey uint32
+---@field LastPlayAKEvent2D UAkAudioEvent
+---@field LastPlayAKEvent3D UAkAudioEvent
+---@field MyChatComponent UChatComponent
+---@field IsAttacker bool

@@ -1,0 +1,5 @@
+---@class ETextHorzPos
+---@field Left int32
+---@field Center int32
+---@field Right int32
+---@field MAX int32

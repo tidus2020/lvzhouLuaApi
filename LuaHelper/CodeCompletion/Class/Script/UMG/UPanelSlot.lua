@@ -1,0 +1,3 @@
+---@class UPanelSlot:UVisual
+---@field Parent UPanelWidget
+---@field Content UWidget

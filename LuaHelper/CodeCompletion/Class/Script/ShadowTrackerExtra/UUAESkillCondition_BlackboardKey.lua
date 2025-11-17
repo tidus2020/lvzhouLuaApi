@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_BlackboardKey:UUAESkillCondition
+---@field ConditionKey FUAEBlackboardKeySelector

@@ -1,0 +1,7 @@
+---@class FTrueSightScenePreprocessCfg
+---@field IgnoreMaterials ULuaArrayHelper
+---@field IgnorePhysicalMaterials ULuaArrayHelper
+---@field IgnoreActors ULuaArrayHelper
+---@field ExcludeCopmonents ULuaArrayHelper
+---@field WhiteListActors ULuaArrayHelper
+---@field bUsingWhiteListActors bool

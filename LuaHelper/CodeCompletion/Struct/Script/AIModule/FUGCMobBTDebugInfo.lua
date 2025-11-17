@@ -1,0 +1,3 @@
+---@class FUGCMobBTDebugInfo
+---@field Trees ULuaArrayHelper
+---@field Elems ULuaArrayHelper

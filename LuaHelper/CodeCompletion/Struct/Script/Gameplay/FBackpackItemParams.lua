@@ -1,0 +1,7 @@
+---@class FBackpackItemParams
+---@field InstanceID uint64
+---@field ItemID int32
+---@field Count int32
+---@field ValidHours int32
+---@field ExpireTime int32
+---@field IsNew uint8

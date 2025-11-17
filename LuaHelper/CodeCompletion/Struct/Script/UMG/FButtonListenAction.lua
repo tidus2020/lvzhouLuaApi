@@ -1,0 +1,2 @@
+---@class FButtonListenAction
+---@field ActionName FName

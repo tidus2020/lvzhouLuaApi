@@ -1,0 +1,7 @@
+---@class UK2Node_AnimGetter:UK2Node_CallFunction
+---@field SourceNode UAnimGraphNode_Base
+---@field SourceStateNode UAnimStateNodeBase
+---@field GetterClass UClass
+---@field SourceAnimBlueprint UAnimBlueprint
+---@field CachedTitle FText
+---@field Contexts ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class EPlayerHostingState
+---@field HostingState_None int32
+---@field HostingState_Pending int32
+---@field HostingState_Hosting int32
+---@field HostingState_Hosted int32

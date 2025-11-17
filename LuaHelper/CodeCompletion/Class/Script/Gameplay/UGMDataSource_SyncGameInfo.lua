@@ -1,0 +1,26 @@
+---@class UGMDataSource_SyncGameInfo:UGMDataSource
+---@field SaveDSGameInfoToLocal:fun(GameModeName:FString):FString
+---@field IsAsianGameTrackPathIdValid:fun():bool
+---@field IDIPDynamicBlocks ULuaArrayHelper
+---@field DynamicTriggerConfigs ULuaArrayHelper
+---@field AIDataAssetClassPath FString
+---@field IDIP_LevelDirectorTriggerConfigs ULuaArrayHelper
+---@field AsianGameTrackPathId int32
+---@field ItemClassPath FString
+---@field ItemTableName FString
+---@field ItemTypeParam FString
+---@field ItemSubTypeParam FString
+---@field VehicleClassPath FString
+---@field VehicleTableName FString
+---@field VehicleTypeParam FString
+---@field VehicleSubTypeParam FString
+---@field PickupBoxConfigClassPath FString
+---@field PickupBoxConfigDataTableName FString
+---@field WeatherName FString
+---@field CurrentTime int32
+---@field AirdropId int32
+---@field MapId int32
+---@field GameId uint64
+---@field IDIPDynamicBlocks_Save ULuaArrayHelper
+---@field IDIP_LevelDirectorTriggerConfigs_Save ULuaArrayHelper
+---@field IDIP_ItemAttributeValue ULuaMapHelper

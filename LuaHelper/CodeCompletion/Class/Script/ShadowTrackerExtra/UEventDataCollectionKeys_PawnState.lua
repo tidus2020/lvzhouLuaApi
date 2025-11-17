@@ -1,0 +1,8 @@
+---@class UEventDataCollectionKeys_PawnState:UEventDataCollectionKeys
+---@field GetRotation fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)
+---@field GetChangedState fun(ReturnValue:FString)
+---@field GetStates fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)
+---@field IsInterestedPawnStates fun(PawnState:EPawnState):bool
+---@field InterestedPawnStates ULuaArrayHelper

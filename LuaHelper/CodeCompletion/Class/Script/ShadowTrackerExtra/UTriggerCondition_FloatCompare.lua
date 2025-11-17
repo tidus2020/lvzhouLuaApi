@@ -1,0 +1,1 @@
+---@class UTriggerCondition_FloatCompare:UTriggerCondition

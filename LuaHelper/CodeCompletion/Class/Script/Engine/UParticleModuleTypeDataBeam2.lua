@@ -1,0 +1,19 @@
+---@class UParticleModuleTypeDataBeam2:UParticleModuleTypeDataBase
+---@field BeamMethod EBeam2Method
+---@field TextureTile int32
+---@field TextureTileDistance float
+---@field Sheets int32
+---@field MaxBeamCount int32
+---@field Speed float
+---@field InterpolationPoints int32
+---@field bAlwaysOn uint8
+---@field UpVectorStepSize int32
+---@field BranchParentName FName
+---@field Distance FRawDistributionFloat
+---@field TaperMethod EBeamTaperMethod
+---@field TaperFactor FRawDistributionFloat
+---@field TaperScale FRawDistributionFloat
+---@field RenderGeometry uint8
+---@field RenderDirectLine uint8
+---@field RenderLines uint8
+---@field RenderTessellation uint8

@@ -1,0 +1,3 @@
+---@class EUGCMobileMotionSplinePathType
+---@field Linear int32
+---@field Curve int32

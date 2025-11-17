@@ -1,0 +1,3 @@
+---@class UVisualFieldFeature_AI:UVisualFieldFeature
+---@field UpdateVisualFieldMeta:fun()
+---@field AIVisualFieldFeatureParam FVisualFieldFeatureParam_AI

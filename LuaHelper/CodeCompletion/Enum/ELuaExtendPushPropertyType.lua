@@ -1,0 +1,4 @@
+---@class ELuaExtendPushPropertyType
+---@field Value_Def int32
+---@field Value_Copy int32
+---@field Value_Table int32

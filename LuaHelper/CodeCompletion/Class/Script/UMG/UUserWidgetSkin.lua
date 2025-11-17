@@ -1,0 +1,9 @@
+---@class UUserWidgetSkin:UUserWidget
+---@field ReceiveHide:fun()
+---@field ReceiveShow:fun()
+---@field ReceiveCleanup:fun()
+---@field ReceiveRevert:fun()
+---@field PreReceiveRevert:fun()
+---@field ReceiveApply:fun()
+---@field PreReceiveApply:fun()
+---@field WidgetSkin UWidgetSkin

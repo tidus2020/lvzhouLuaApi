@@ -1,0 +1,19 @@
+---@class ADisplayPlatformBase:AActor
+---@field DelEmotePlayer:fun()
+---@field RecordFakeEmoteState:fun(EmoteID:int32,IsCanCostSpecMotion:bool)
+---@field GetWorldRealTimeSeconds:fun():float
+---@field ModifyHasVehicleDazzlingAppearanceAbility:fun(InPlayerController:ASTExtraPlayerController)
+---@field GetCurWearIDList:fun(InCharacterAvatarComponent:UCharacterAvatarComponent,IncludeHiddenAvatar:bool):ULuaArrayHelper
+---@field GetHandlesByTypeSpecificID:fun(InPlayerController:APlayerController,TypeSpecificID:int32):ULuaArrayHelper
+---@field GetVehicleSixAbilityID:fun(InResearchAbilityList:ULuaArrayHelper,InBornlandShowCarID:int32):int32
+---@field CheckWhetherHaveSixVehicle:fun(InResearchAbilityList:ULuaArrayHelper):bool
+---@field RegisterPlayerInfo:fun(InPlayer:APlayerController)
+---@field GetPlayerInteractionParams:fun(InPlayerController:APlayerController):FDisplayPlatformPlayerInteractionInfo
+---@field IgnoreEmoteIDs ULuaArrayHelper
+---@field DisplayPlatformPlayerInteractionInfoMap ULuaMapHelper
+---@field DataTable UUAEDataTable
+---@field TableName FString
+---@field ShowType int32
+---@field bIsDebug bool
+---@field DebugDisplayPlatformPlayerInteractionInfo ULuaArrayHelper
+---@field CountNum int32

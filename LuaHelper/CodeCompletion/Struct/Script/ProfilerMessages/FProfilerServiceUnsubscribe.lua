@@ -1,0 +1,3 @@
+---@class FProfilerServiceUnsubscribe
+---@field SessionId FGuid
+---@field InstanceId FGuid

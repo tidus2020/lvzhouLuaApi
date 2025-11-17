@@ -1,0 +1,2 @@
+---@class UWeaponHitComponet:UActorComponent
+---@field OnWeaponHit:fun(_FinalImpactResult:FHitResult,OwningShootWeapon:ASTExtraShootWeapon)

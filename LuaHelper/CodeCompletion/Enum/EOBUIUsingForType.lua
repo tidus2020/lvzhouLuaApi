@@ -1,0 +1,4 @@
+---@class EOBUIUsingForType
+---@field Null int32
+---@field MatchObserve int32
+---@field ObserveReplay int32

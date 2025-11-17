@@ -1,0 +1,10 @@
+---@class UBTTask_HomePetFindFurniture:UBTTaskNode
+---@field OutFurnitureActor FBlackboardKeySelector
+---@field InFindFurnitureSubType ULuaArrayHelper
+---@field InFurnitureValueLowerLimit float
+---@field InFurniturePathTraceChannel ECollisionChannel
+---@field InFurniturePathQueryMobilityType EOverrideQueryMobilityType
+---@field InFurniturePathShapeScale float
+---@field InFurniturePathTraceStartOffset FVector
+---@field InFurniturePathTraceEndOffset FVector
+---@field CatInteractPointTag FName

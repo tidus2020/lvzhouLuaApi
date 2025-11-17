@@ -1,0 +1,2 @@
+---@class UParticleModuleAccelerationOverLifetime:UParticleModuleAccelerationBase
+---@field AccelOverLife FRawDistributionVector

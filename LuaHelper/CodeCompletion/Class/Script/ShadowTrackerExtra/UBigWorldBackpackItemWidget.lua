@@ -1,0 +1,1 @@
+---@class UBigWorldBackpackItemWidget:UItemWidget

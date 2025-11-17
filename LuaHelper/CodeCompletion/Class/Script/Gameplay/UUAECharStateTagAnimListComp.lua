@@ -1,0 +1,8 @@
+---@class UUAECharStateTagAnimListComp:UUAECharAnimListCompBase
+---@field ExecuteCharStateTagAction:fun(CharStateTag:FGameplayTag)
+---@field GetCharStateTagAnim:fun(CharStateTag:FGameplayTag,poseType:ECharacterPoseType,bIsFPP:bool):UAnimationAsset
+---@field WarningTip FString
+---@field bNeedCompareWithParentBPAnimConfig bool
+---@field CharStateTagAnimDataListDefault ULuaArrayHelper
+---@field CharStateTagAnimDataListDefault_FPP ULuaArrayHelper
+---@field CharStateTagAnimListMap ULuaMapHelper

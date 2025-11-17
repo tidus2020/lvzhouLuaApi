@@ -1,0 +1,5 @@
+---@class EOrbitChainMode
+---@field EOChainMode_Add int32
+---@field EOChainMode_Scale int32
+---@field EOChainMode_Link int32
+---@field EOChainMode_MAX int32

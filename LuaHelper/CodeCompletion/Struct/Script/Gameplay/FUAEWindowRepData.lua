@@ -1,0 +1,6 @@
+---@class FUAEWindowRepData
+---@field Transform FTransform
+---@field PathToLoad FString
+---@field ID int32
+---@field bBroken bool
+---@field LastInstigatorPawn APawn

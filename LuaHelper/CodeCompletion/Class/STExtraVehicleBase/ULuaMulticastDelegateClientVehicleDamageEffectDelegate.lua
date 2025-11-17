@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateClientVehicleDamageEffectDelegate
+---@field Add:fun(Callback:fun(OtherActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OtherActor:AActor),DelegateWrapper:UObject)

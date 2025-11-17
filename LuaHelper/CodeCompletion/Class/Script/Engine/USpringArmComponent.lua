@@ -1,0 +1,25 @@
+---@class USpringArmComponent:USceneComponent
+---@field GetExtraIgnoreCompoents:fun():ULuaArrayHelper
+---@field GetExtraIgnoreActors:fun():ULuaArrayHelper
+---@field UpdateDesiredArmLocationCustom:fun(bDoTrace:bool,bDoLocationLag:bool,bDoRotationLag:bool,DeltaTime:float)
+---@field SetActive:fun(bNewActive:bool,bReset:bool)
+---@field GetTargetRotation:fun():FRotator
+---@field TargetArmLength float
+---@field SocketOffset FVector
+---@field TargetOffset FVector
+---@field ProbeSize float
+---@field ProbeChannel ECollisionChannel
+---@field bDoCollisionTest uint8
+---@field bUsePawnControlRotation uint8
+---@field bInheritPitch uint8
+---@field bInheritYaw uint8
+---@field bInheritRoll uint8
+---@field bEnableCameraLag uint8
+---@field bEnableCameraRotationLag uint8
+---@field bUseCameraLagSubstepping uint8
+---@field bDrawDebugLagMarkers uint8
+---@field CameraLagSpeed float
+---@field CameraRotationLagSpeed float
+---@field CameraLagMaxTimeStep float
+---@field CameraLagMaxDistance float
+---@field CacheHit FHitResult

@@ -1,0 +1,2 @@
+---@class FPortalRpcServer
+---@field ServerAddress FString

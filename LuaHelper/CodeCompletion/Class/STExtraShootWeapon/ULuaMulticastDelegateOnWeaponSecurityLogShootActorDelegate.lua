@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponSecurityLogShootActorDelegate
+---@field Add:fun(Callback:fun(InHitActor:AActor,TargetInfo:FSecurityLogHitTargetInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InHitActor:AActor,TargetInfo:FSecurityLogHitTargetInfo),DelegateWrapper:UObject)

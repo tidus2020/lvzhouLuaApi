@@ -1,0 +1,3 @@
+---@class FLevelDirectorAction_IDIPParamModify
+---@field ActionIndex int32
+---@field IDIPParamModifyPairs ULuaArrayHelper

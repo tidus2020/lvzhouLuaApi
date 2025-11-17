@@ -1,0 +1,1 @@
+---@class ReplaceAnimAbilityHandle_Cowbar_WHSJ_C:UBackpackWeaponReplaceAnimAbilityHandle

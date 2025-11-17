@@ -1,0 +1,6 @@
+---@class FCreateBattleItemHandleAsyncRequest
+---@field DefineID FItemDefineID
+---@field Outer UObject
+---@field Path FString
+---@field Callback ULuaDelegateCallback
+---@field bHandleCDO bool

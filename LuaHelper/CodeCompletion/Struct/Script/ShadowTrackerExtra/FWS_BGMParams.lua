@@ -1,0 +1,2 @@
+---@class FWS_BGMParams
+---@field AkSwitchState FName

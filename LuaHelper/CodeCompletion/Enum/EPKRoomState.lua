@@ -1,0 +1,6 @@
+---@class EPKRoomState
+---@field Waiting int32
+---@field BeginCanQuit int32
+---@field BeginCanNotQuit int32
+---@field Fighting int32
+---@field End int32

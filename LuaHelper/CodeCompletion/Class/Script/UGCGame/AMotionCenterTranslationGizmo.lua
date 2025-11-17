@@ -1,0 +1,8 @@
+---@class AMotionCenterTranslationGizmo:ATranslationGizmo
+---@field MotionCenterApplyTransform:fun(DeltaTransform:FTransform):bool
+---@field GetGizmoVisibility:fun():bool
+---@field CreateTargetActorImage:fun()
+---@field MotionCenterTranslationGizmoApplyTransform:fun(DeltaTransform:FTransform,bIsFirstEdit:bool):bool
+---@field SetMotionCenter:fun(InMotionCenter:AUGCMobileMotionCenterActor)
+---@field OnGizmoVisibilityChange ULuaMulticastDelegateOnGizmoVisibilityChange
+---@field MotionCenter AUGCMobileMotionCenterActor

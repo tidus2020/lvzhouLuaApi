@@ -1,0 +1,4 @@
+---@class FAIDataProviderValue
+---@field CachedProperty UProperty
+---@field DataBinding UAIDataProvider
+---@field DataField FName

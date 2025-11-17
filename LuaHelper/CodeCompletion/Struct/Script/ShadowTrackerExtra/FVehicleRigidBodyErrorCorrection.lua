@@ -1,0 +1,8 @@
+---@class FVehicleRigidBodyErrorCorrection
+---@field VehicleLinearDeltaThresholdSq float
+---@field VehicleLinearInterpAlpha float
+---@field VehicleLinearRecipFixTime float
+---@field VehicleAngularDeltaThreshold float
+---@field VehicleAngularInterpAlpha float
+---@field VehicleAngularRecipFixTime float
+---@field VehicleBodySpeedThresholdSq float

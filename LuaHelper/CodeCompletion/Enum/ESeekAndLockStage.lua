@@ -1,0 +1,5 @@
+---@class ESeekAndLockStage
+---@field ESeekAndLockStage_None int32
+---@field ESeekAndLockStage_1 int32
+---@field ESeekAndLockStage_2 int32
+---@field ESeekAndLockStage_3 int32

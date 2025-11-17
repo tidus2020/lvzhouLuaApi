@@ -1,0 +1,3 @@
+---@class UActorFilter_RemoveTeammate:UActorFilter
+---@field SkipModeAndSwitchCheck uint8
+---@field bRemoveSelf uint8

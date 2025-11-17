@@ -1,0 +1,7 @@
+---@class UAISenseConfig_Sight:UAISenseConfig
+---@field Implementation UClass
+---@field SightRadius float
+---@field LoseSightRadius float
+---@field PeripheralVisionAngleDegrees float
+---@field DetectionByAffiliation FAISenseAffiliationFilter
+---@field AutoSuccessRangeFromLastSeenLocation float

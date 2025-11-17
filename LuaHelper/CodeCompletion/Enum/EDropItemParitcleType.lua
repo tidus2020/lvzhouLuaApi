@@ -1,0 +1,3 @@
+---@class EDropItemParitcleType
+---@field TrailParticle int32
+---@field GroundParticle int32

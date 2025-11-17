@@ -1,0 +1,4 @@
+---@class FParticleParameter
+---@field Name FName
+---@field Value FVector
+---@field Type EnumParticleParameterType

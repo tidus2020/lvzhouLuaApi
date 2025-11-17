@@ -1,0 +1,9 @@
+---@class UPawnNoiseEmitterComponent:UActorComponent
+---@field MakeNoise:fun(NoiseMaker:AActor,Loudness:float,NoiseLocation:FVector)
+---@field bAIPerceptionSystemCompatibilityMode uint8
+---@field LastRemoteNoisePosition FVector
+---@field NoiseLifetime float
+---@field LastRemoteNoiseVolume float
+---@field LastRemoteNoiseTime float
+---@field LastLocalNoiseVolume float
+---@field LastLocalNoiseTime float

@@ -1,0 +1,3 @@
+---@class ESlateSizeRule
+---@field Automatic int32
+---@field Fill int32

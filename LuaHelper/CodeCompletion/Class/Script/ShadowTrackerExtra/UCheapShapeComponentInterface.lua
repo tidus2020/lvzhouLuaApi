@@ -1,0 +1,6 @@
+---@class UCheapShapeComponentInterface:UInterface
+---@field ShouldCullout:fun(ShouldDoPlanCulling:bool,bEnableTracing:bool,owner:AActor,componentLoc:FVector,HitComp:UPrimitiveComponent,OverlapCullingData:FOverlapCullingData):bool
+---@field GetOverlapCullingData:fun():FOverlapCullingData
+---@field ShouldDoPlanCulling:fun():bool
+---@field ShouldGenerateEventWhileGenerateEventIsOff:fun():bool
+---@field ShouldDoLineTrace:fun():bool

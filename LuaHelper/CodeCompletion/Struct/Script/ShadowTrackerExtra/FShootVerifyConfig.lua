@@ -1,0 +1,3 @@
+---@class FShootVerifyConfig
+---@field ClientMuzzleHeightMax float
+---@field ClientPureMuzzleHeightMax float

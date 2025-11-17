@@ -1,0 +1,21 @@
+---@class EReplaceSlot
+---@field EReplaceType_NONE int32
+---@field EReplaceType_HeadEquipemtSlot int32
+---@field EReplaceType_HairEquipemtSlot int32
+---@field EReplaceType_HatEquipemtSlot int32
+---@field EReplaceType_FaceEquipemtSlot int32
+---@field EReplaceType_ClothesEquipemtSlot int32
+---@field EReplaceType_PantsEquipemtSlot int32
+---@field EReplaceType_ShoesEquipemtSlot int32
+---@field EReplaceType_BackpackEquipemtSlot int32
+---@field EReplaceType_HelmetEquipemtSlot int32
+---@field EReplaceType_ArmorEquipemtSlot int32
+---@field EReplaceType_ParachuteEquipemtSlot int32
+---@field EReplaceType_GlassEquipemtSlot int32
+---@field ESubSlot_HairOrnament int32
+---@field EReplaceType_VeilSlot int32
+---@field EReplaceType_HoodSlot int32
+---@field EReplaceType_SilkStockingSlot int32
+---@field EReplaceType_StockingSlot int32
+---@field EReplaceType_BootsSlot int32
+---@field EReplaceType_HighTops int32

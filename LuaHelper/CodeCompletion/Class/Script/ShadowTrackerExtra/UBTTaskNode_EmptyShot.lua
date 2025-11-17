@@ -1,0 +1,2 @@
+---@class UBTTaskNode_EmptyShot:UBTTaskNode
+---@field FireTime float

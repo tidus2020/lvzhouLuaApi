@@ -1,0 +1,3 @@
+---@class FPlayerRPCStats
+---@field AvgSendDelay float
+---@field AvgReSendTimes float

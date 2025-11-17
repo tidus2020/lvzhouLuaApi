@@ -1,0 +1,4 @@
+---@class FInterp3ControlPoint
+---@field RotationControlPoint FRotator
+---@field RotationRadius float
+---@field Interp3Method EInterp3Method

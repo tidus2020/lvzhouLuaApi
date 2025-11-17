@@ -1,0 +1,9 @@
+---@class FDSAIDropInfo
+---@field battleid uint64
+---@field nts int32
+---@field ais ULuaArrayHelper
+---@field superaicandidate int8
+---@field hassuperais int8
+---@field superais ULuaArrayHelper
+---@field superailvchange ULuaArrayHelper
+---@field initmidsuperais ULuaArrayHelper

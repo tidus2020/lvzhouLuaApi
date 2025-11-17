@@ -1,0 +1,4 @@
+---@class FKillInVehicleInfo
+---@field KillerKey FString
+---@field KillTime float
+---@field DriverKey FString

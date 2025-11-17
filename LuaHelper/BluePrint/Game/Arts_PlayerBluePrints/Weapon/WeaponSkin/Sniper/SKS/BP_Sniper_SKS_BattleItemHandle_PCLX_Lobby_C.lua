@@ -1,0 +1,1 @@
+---@class BP_Sniper_SKS_BattleItemHandle_PCLX_Lobby_C:UBackpackWeaponHandle

@@ -1,0 +1,2 @@
+---@class UExportTextContainer:UObject
+---@field ExportText FString

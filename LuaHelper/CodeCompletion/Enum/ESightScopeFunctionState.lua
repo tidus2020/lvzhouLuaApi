@@ -1,0 +1,9 @@
+---@class ESightScopeFunctionState
+---@field None int32
+---@field BindPawn int32
+---@field SwitchWeapon int32
+---@field SetScope int32
+---@field SetSightScope int32
+---@field DoNodeEnter int32
+---@field DoNodeLeave int32
+---@field WeaponHandleChange int32

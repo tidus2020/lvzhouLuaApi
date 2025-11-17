@@ -1,0 +1,2 @@
+---@class UBTTask_WaitBlackboardTime:UBTTask_Wait
+---@field BlackboardKey FBlackboardKeySelector

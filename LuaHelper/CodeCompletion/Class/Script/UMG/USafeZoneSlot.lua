@@ -1,0 +1,6 @@
+---@class USafeZoneSlot:UPanelSlot
+---@field bIsTitleSafe bool
+---@field SafeAreaScale FMargin
+---@field HAlign EHorizontalAlignment
+---@field VAlign EVerticalAlignment
+---@field Padding FMargin

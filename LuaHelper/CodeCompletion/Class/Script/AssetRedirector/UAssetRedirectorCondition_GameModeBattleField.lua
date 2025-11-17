@@ -1,0 +1,1 @@
+---@class UAssetRedirectorCondition_GameModeBattleField:UAssetRedirectorCondition_GameMode

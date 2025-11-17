@@ -1,0 +1,4 @@
+---@class USTExtraGameMagnitudeCalculation:UGameMagnitudeCalculationBase
+---@field DamageModifyMethodMask int32
+---@field bConsiderAIPlayer bool
+---@field LocalCalculationVariableOpCaches ULuaArrayHelper

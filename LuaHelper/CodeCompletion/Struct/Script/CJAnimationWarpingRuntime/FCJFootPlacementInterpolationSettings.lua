@@ -1,0 +1,7 @@
+---@class FCJFootPlacementInterpolationSettings
+---@field UnplantInterpSpeed float
+---@field UnplantAngularSpeed float
+---@field bEnableFloorInterpolation bool
+---@field FloorInterpSpeed float
+---@field FloorAngularSpeed float
+---@field ApproachDirAngularSpeed float

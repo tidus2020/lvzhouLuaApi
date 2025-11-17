@@ -1,0 +1,6 @@
+---@class UCreateObjectExpression:UExpressionBase
+---@field SetParameters fun(ptr:FBlockyLuaHandle,value:ULuaArrayHelper)
+---@field SetTypeName fun(ptr:FBlockyLuaHandle,value:FString)
+---@field GetParameters fun(ptr:FBlockyLuaHandle):ULuaArrayHelper
+---@field GetTypeName fun(ptr:FBlockyLuaHandle):FString
+---@field CreateCreateObjectExpression fun(typeName:FString):FBlockyLuaHandle

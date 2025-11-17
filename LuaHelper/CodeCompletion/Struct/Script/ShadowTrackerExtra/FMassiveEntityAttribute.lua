@@ -1,0 +1,3 @@
+---@class FMassiveEntityAttribute
+---@field AttributeMap ULuaMapHelper
+---@field DamageScale ULuaMapHelper

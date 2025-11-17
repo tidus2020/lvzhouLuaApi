@@ -1,0 +1,5 @@
+---@class EUGCAddItemReason
+---@field Default int32
+---@field Initialize int32
+---@field Transfer int32
+---@field Pickup int32

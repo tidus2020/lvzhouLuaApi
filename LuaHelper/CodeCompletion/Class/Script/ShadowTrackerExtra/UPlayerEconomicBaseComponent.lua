@@ -1,0 +1,23 @@
+---@class UPlayerEconomicBaseComponent:UActorComponent
+---@field JudgeMaxMoneyNum:fun()
+---@field GetNormalMoney:fun():int32
+---@field S2C_NormalMoneyIsAddInServer:fun(AddMoney:int32,AddType:int32,ExFlag:int32)
+---@field S2C_NormalMoneyIsUpdateInServer:fun(NewNormalMoney:int32,UpdateType:int32,ExFlag:int32)
+---@field AddNormalMoneyWithClientRPC:fun(AddMoney:int32,AddType:int32,ExFlag:int32)
+---@field UpdateNormalMoneyWithClientRPC:fun(NewNormalMoney:int32,UpdateType:int32,ExFlag:int32)
+---@field ServerUseMoney:fun(UseNum:int32):bool
+---@field UpdateNormalMoney:fun(NewNormalMoney:int32)
+---@field AddToMoneyTypeCache:fun(AddNum:int32,AddType:int32)
+---@field ClearMoneyTypeCache:fun()
+---@field AddNormalMoneyWithType:fun(AddNum:int32,AddType:int32)
+---@field AddNormalMoney:fun(AddNum:int32)
+---@field OnRep_AddMoneyCache:fun()
+---@field OnRep_NormalMoney:fun()
+---@field NormalMoney int32
+---@field AllCacheMoney ULuaArrayHelper
+---@field BisUseMaxMoney bool
+---@field MaxMoneyNum int32
+---@field PlayerNormalMoneyUpdate ULuaMulticastDelegatePlayerNormalMoneyUpdate
+---@field ClientPlayerNorMoneyUpdateWithReason ULuaMulticastDelegateClientPlayerNorMoneyUpdateWithReason
+---@field ClientPlayerNorMoneyAddWithReason ULuaMulticastDelegateClientPlayerNorMoneyAddWithReason
+---@field PlayerAllCacheMoneyUpdate ULuaMulticastDelegatePlayerAllCacheMoneyUpdate

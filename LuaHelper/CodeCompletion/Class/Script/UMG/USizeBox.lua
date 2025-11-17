@@ -1,0 +1,29 @@
+---@class USizeBox:UContentWidget
+---@field ClearMaxAspectRatio:fun()
+---@field SetMaxAspectRatio:fun(InMaxAspectRatio:float)
+---@field ClearMaxDesiredHeight:fun()
+---@field SetMaxDesiredHeight:fun(InMaxDesiredHeight:float)
+---@field ClearMaxDesiredWidth:fun()
+---@field SetMaxDesiredWidth:fun(InMaxDesiredWidth:float)
+---@field ClearMinDesiredHeight:fun()
+---@field SetMinDesiredHeight:fun(InMinDesiredHeight:float)
+---@field ClearMinDesiredWidth:fun()
+---@field SetMinDesiredWidth:fun(InMinDesiredWidth:float)
+---@field ClearHeightOverride:fun()
+---@field SetHeightOverride:fun(InHeightOverride:float)
+---@field ClearWidthOverride:fun()
+---@field SetWidthOverride:fun(InWidthOverride:float)
+---@field bOverride_WidthOverride uint8
+---@field bOverride_HeightOverride uint8
+---@field bOverride_MinDesiredWidth uint8
+---@field bOverride_MinDesiredHeight uint8
+---@field bOverride_MaxDesiredWidth uint8
+---@field bOverride_MaxDesiredHeight uint8
+---@field bOverride_MaxAspectRatio uint8
+---@field WidthOverride float
+---@field HeightOverride float
+---@field MinDesiredWidth float
+---@field MinDesiredHeight float
+---@field MaxDesiredWidth float
+---@field MaxDesiredHeight float
+---@field MaxAspectRatio float

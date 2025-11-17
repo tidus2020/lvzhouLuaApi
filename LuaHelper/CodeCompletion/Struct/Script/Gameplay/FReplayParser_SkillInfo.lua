@@ -1,0 +1,6 @@
+---@class FReplayParser_SkillInfo
+---@field EventTime float
+---@field UID int64
+---@field SkillID int32
+---@field SkillName FString
+---@field SkillType uint8

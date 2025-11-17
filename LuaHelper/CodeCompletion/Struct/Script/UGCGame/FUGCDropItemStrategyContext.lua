@@ -1,0 +1,2 @@
+---@class FUGCDropItemStrategyContext
+---@field UGCProducerComponent UUGCCommonProduceDropItemComponent

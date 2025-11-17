@@ -1,0 +1,7 @@
+---@class FClothParameterMask_PhysMesh
+---@field MaskName FName
+---@field CurrentTarget MaskTarget_PhysMesh
+---@field MaxValue float
+---@field MinValue float
+---@field Values ULuaArrayHelper
+---@field bEnabled bool

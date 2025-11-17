@@ -1,0 +1,9 @@
+---@class FDropItemListGenerator_ItemTable
+---@field DropConfigTablePath UUAEDataTable
+---@field DropRuleTablePath UUAEDataTable
+---@field ProduceID int32
+---@field IDIPReplaceID int32
+---@field CachedConfig FCommonDropItemConfig
+---@field DropConfigTable UUAEDataTable
+---@field DropRuleTable UUAEDataTable
+---@field CustomBoxName FString

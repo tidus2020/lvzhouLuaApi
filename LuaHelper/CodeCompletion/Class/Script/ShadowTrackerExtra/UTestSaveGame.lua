@@ -1,0 +1,4 @@
+---@class UTestSaveGame:USaveGame
+---@field InputTouchCacheDataList ULuaArrayHelper
+---@field SaveSlotName FString
+---@field UserIndex uint32

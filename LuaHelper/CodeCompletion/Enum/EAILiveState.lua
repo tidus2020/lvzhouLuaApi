@@ -1,0 +1,9 @@
+---@class EAILiveState
+---@field BornOnSquare int32
+---@field TakeInPlane int32
+---@field FreeFall int32
+---@field InFighting int32
+---@field NearDeath int32
+---@field Death int32
+---@field Escape int32
+---@field Max int32

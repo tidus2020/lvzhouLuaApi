@@ -1,0 +1,32 @@
+---@class USTCharacterGiftGiverComp:UActorComponent
+---@field MyReceiverReceivingStateInterrupted:fun()
+---@field GivingStateInterrupted:fun()
+---@field CanGiveStateInterrupted:fun()
+---@field SetGiftGivingDuration:fun(val:float)
+---@field ReceiverConfirmReceiving:fun():bool
+---@field WaitingConfirmState_IsConditionSatisfied:fun():bool
+---@field WaitingFroAcceptState_ActOnSatisfied:fun(DeltaTime:float)
+---@field WaitingForAcceptState_ActOnUnsatisfied:fun()
+---@field InGivingState_IsConditionSatisfied:fun():bool
+---@field InGivingState_ActOnSatisfied:fun(DeltaTime:float)
+---@field InGivingState_ActOnUnsatisfied:fun()
+---@field TickGiveComp:fun(DeltaTime:float)
+---@field GetGiftSubType:fun():int32
+---@field OnSetMyGiftGiverCandidate:fun(Owner:APawn,CurrentGiftType:FGiftTypeData,PrevType:FGiftTypeData)
+---@field GetGivingStatusDuration:fun():float
+---@field IsGiftGivingStatus:fun():bool
+---@field IsGiftCanGiveStatus:fun():bool
+---@field GetGiftReceiver:fun():ASTExtraBaseCharacter
+---@field ReceiverAccept:fun()
+---@field GivingFinished:fun()
+---@field OnRecycled:fun(bToPersistentPool:bool)
+---@field OnRespawned:fun(bFromPersistentPool:bool)
+---@field InitializeOwner:fun(_TempPawn:APawn)
+---@field WanderingRadius int32
+---@field ReturnToCheckConditionCDTimeSetting float
+---@field FanDataOrigin FGiftFanPickerData
+---@field FanData FGiftFanPickerData
+---@field Receiver ASTExtraBaseCharacter
+---@field GiftType EUTGiftType
+---@field RescueingStatusStartTimeSeconds float
+---@field PawnOwner ASTExtraBaseCharacter

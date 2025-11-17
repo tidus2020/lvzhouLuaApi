@@ -1,0 +1,6 @@
+---@class ELandscapeSetupErrors
+---@field LSE_None int32
+---@field LSE_NoLandscapeInfo int32
+---@field LSE_CollsionXY int32
+---@field LSE_NoLayerInfo int32
+---@field LSE_MAX int32

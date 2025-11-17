@@ -1,0 +1,29 @@
+---@class UPlayerCharacterPositionWidget:UObjectPositionWidget
+---@field GetPlayerKey:fun():int64
+---@field Event_ViewTargetChange:fun()
+---@field OnPlayerControllerRespawn:fun(InController:AUAEPlayerController)
+---@field OnViewTargetChange:fun()
+---@field Event_OnCharacterPostNetInit:fun()
+---@field Event_TeamIDChange:fun()
+---@field Event_PlayerCharacterHPChange:fun(InHPCurrent:float,InHPMax:float)
+---@field OnTeamIDChange:fun()
+---@field OnCharacterPostNetInit:fun()
+---@field OnPlayerCharacterHPChange:fun(InHPCurrent:float,InHPMax:float,PrevHP:float)
+---@field OnPlayerCharacterBehit:fun(BehitCharacter:ASTExtraBaseCharacter,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor)
+---@field PlayerCharacter ASTExtraBaseCharacter
+---@field IsCheckTeammate bool
+---@field IsOffsetConsiderScaleZ bool
+---@field BHideInPlane bool
+---@field BBindHPChange bool
+---@field BUseHelmetSocket bool
+---@field BDeadHide bool
+---@field BValidInReadyState bool
+---@field DeadLocOffset FVector
+---@field HelmetSocketOffset float
+---@field BeHitShowDuration float
+---@field TeammateUIOffset float
+---@field SelfUIOffset float
+---@field PlayerKey uint32
+---@field HelmetSocketName FName
+---@field OcclusionSocketName FName
+---@field MeshComponent UMeshComponent

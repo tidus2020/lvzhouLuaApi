@@ -1,0 +1,1 @@
+---@class UUAEMeshAssetUVCheckerCommandlet:UCommandlet

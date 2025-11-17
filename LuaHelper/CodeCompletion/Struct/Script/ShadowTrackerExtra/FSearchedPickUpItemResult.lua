@@ -1,0 +1,4 @@
+---@class FSearchedPickUpItemResult
+---@field Wrapper APickUpWrapperActor
+---@field MainItemData FPickUpItemData
+---@field bIsDirty bool

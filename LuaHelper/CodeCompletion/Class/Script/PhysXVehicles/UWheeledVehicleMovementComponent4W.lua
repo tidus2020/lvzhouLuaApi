@@ -1,0 +1,6 @@
+---@class UWheeledVehicleMovementComponent4W:UWheeledVehicleMovementComponent
+---@field EngineSetup FVehicleEngineData
+---@field DifferentialSetup FVehicleDifferential4WData
+---@field TransmissionSetup FVehicleTransmissionData
+---@field SteeringCurve FRuntimeFloatCurve
+---@field AckermannAccuracy float

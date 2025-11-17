@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePhysicsVolumeChangedDelegate
+---@field Add:fun(Callback:fun(NewVolume:APhysicsVolume),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewVolume:APhysicsVolume),DelegateWrapper:UObject)

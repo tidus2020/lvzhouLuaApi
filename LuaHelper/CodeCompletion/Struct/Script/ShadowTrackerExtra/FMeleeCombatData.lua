@@ -1,0 +1,3 @@
+---@class FMeleeCombatData
+---@field JumpPhaseData FMeleeCombatPhaseData
+---@field NormalPhaseDataArray ULuaArrayHelper

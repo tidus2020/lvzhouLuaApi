@@ -1,0 +1,3 @@
+---@class FCharacterAnimPlayData
+---@field DisplayCharacer ACharacterAvatarDisplayActor
+---@field SlotIDToComponentMap ULuaMapHelper

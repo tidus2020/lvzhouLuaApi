@@ -1,0 +1,2 @@
+---@class UWST_ProgressBarStyle:UWigetSkinType
+---@field Value FProgressBarStyle

@@ -1,0 +1,6 @@
+---@class FNetViewer
+---@field Connection UNetConnection
+---@field InViewer AActor
+---@field ViewTarget AActor
+---@field ViewLocation FVector
+---@field ViewDir FVector

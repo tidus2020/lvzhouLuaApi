@@ -1,0 +1,4 @@
+---@class FPlayerSimpleInfo
+---@field PlayerKey uint32
+---@field PlayerName FString
+---@field CharmValue int32

@@ -1,0 +1,47 @@
+---@class USTExtraWeaponAnimInstance:UAnimInstanceBase
+---@field CheckCanTriggerAnimNotify:fun():bool
+---@field HandleSwitchPersonPerspective:fun(bIsFPP:bool)
+---@field HandleWeaponNewFPPMeshTickEnableChange:fun(bEnable:bool)
+---@field GetAnimationByAnimType:fun(AnimType:ECharWeaponAnimType,ListType:ECharaAnimListType):UAnimationAsset
+---@field PlayPostReloadWeaponAnimation:fun(RemainBulletNumToReload:int32)
+---@field TryGetSkeletalMeshComp:fun():USkeletalMeshComponent
+---@field HandleSwitchPPEventBP:fun(bIsFPP:bool)
+---@field HandlePlayerWeaponStateChanged:fun(NewState:EFreshWeaponStateType)
+---@field TryGetPawnOwner:fun():APawn
+---@field TryGetWeaponAndCharacter:fun()
+---@field C_OwnerCharacter ASTExtraBaseCharacter
+---@field C_OwnerWeapon ASTExtraShootWeapon
+---@field C_Idle_Sequence UAnimSequence
+---@field C_SlideLock_Sequence UAnimSequence
+---@field C_Idle_Sequence_NewFPP UAnimSequence
+---@field C_Charge bool
+---@field C_Tactical bool
+---@field C_WeaponState EFreshWeaponStateType
+---@field e_LastWeaponState EFreshWeaponStateType
+---@field C_ReloadAnimRate float
+---@field C_CustomScopping bool
+---@field C_IsScoping bool
+---@field C_WeaponState_Reload bool
+---@field C_State_Reload bool
+---@field C_State_Charge bool
+---@field C_AlphaForHolder float
+---@field C_AlphaForHolderTarget float
+---@field C_AlphaForHolderLerpSpeed float
+---@field b_IsInspectingWeapon bool
+---@field bHasPlayedFirstEquipAnim bool
+---@field IsSetCustomPlayInfo bool
+---@field fReloadInterruptedBlendTime float
+---@field CurrentReloadMontage UAnimMontage
+---@field IdleAnimSequence_Override UAnimSequenceBase
+---@field IdleMontage_Override UAnimMontage
+---@field FireMontage UAnimMontage
+---@field InspectMontage UAnimMontage
+---@field DisableBoneSolver bool
+---@field bIsClipEmpty bool
+---@field ClipEmptyCheckDelayTime float
+---@field ClipEmptyCheckTime float
+---@field CanJumpClipEmpty bool
+---@field bIsNewFPPAnimInstance bool
+---@field bShouldInitRefPose bool
+---@field InitRefPose FBonesTransfromsWithFPP
+---@field NeedCheckNotify bool

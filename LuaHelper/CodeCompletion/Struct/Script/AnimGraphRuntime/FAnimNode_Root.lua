@@ -1,0 +1,2 @@
+---@class FAnimNode_Root
+---@field Result FPoseLink

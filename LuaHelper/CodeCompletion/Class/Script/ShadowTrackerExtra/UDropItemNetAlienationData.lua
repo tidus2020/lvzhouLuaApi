@@ -1,0 +1,35 @@
+---@class UDropItemNetAlienationData:UNetAlienationData
+---@field EscapeGenerateDropItemListSelectorByProduceID:fun(Produce:AActor,ProduceID:int32,DropItemData:FGenerateDropItemData):bool,FGenerateDropItemData
+---@field GenerateDropItemListSelectorByProduceID:fun(Produce:AActor,ProduceID:int32,DropItemData:FGenerateDropItemData):bool,FGenerateDropItemData
+---@field GetCurrentProducerOverrider:fun(SourceProducerID:int32):int32
+---@field RemoveProducerOverriderByTarget:fun(SourceProducerID:int32,TargetProducerID:int32):bool
+---@field RemoveProducerOverriderBySource:fun(SourceProducerID:int32):bool
+---@field AddProducerOverrider:fun(SourceProducerID:int32,TargetProducerID:int32)
+---@field SetPlanPeriodLimit:fun(ProduceID:int32,DropPlan:int32,PeriodLimit:FDropTimePeriodLimit)
+---@field SetPlanLimit:fun(ProduceID:int32,DropPlan:int32,LimitTypeNum:int32)
+---@field ConsumePlanLimit:fun(ProduceID:int32,DropPlan:int32,ConsumeNum:int32)
+---@field CheckPlanLimit:fun(ProduceID:int32,DropPlan:int32,LimitTypeNum:int32):bool
+---@field ClearDisposableProbabilityOverride:fun()
+---@field SetDisposableProbabilityOverride:fun(ProbabilityOverride:ULuaMapHelper)
+---@field GetDisposableProbabilityOverride:fun(ItemID:int32):int32
+---@field GetServerTime:fun():float
+---@field AddPIDPeriodLimit:fun(ItemID:int32,PeriodLimit:FDropTimePeriodLimit,ProducerID:int32)
+---@field AddTagPeriodLimit:fun(ItemID:int32,PeriodLimit:FDropTimePeriodLimit,LimitTag:FName)
+---@field AddGlobalPeriodLimit:fun(ItemID:int32,PeriodLimit:FDropTimePeriodLimit)
+---@field AddProducerIDLimit:fun(ItemID:int32,Limit:int32,ProducerID:int32)
+---@field AddTagLimit:fun(ItemID:int32,Limit:int32,LimitTag:FName)
+---@field AddGlobalLimit:fun(ItemID:int32,Limit:int32)
+---@field SetProducerIDProbabilityOverride:fun(ItemID:int32,ProbabilityOverride:int32,ProducerID:int32)
+---@field SetTagProbabilityOverride:fun(ItemID:int32,ProbabilityOverride:int32,LimitTag:FName)
+---@field SetGlobalProbabilityOverride:fun(ItemID:int32,ProbabilityOverride:int32)
+---@field GetDropProbabilityOverride:fun(CheckContext:FDropItemLimit_CheckContext):int32
+---@field ConsumeLimit:fun(CheckContext:FDropItemLimit_CheckContext):bool
+---@field HasLimit:fun(CheckContext:FDropItemLimit_CheckContext):bool
+---@field CheckLimit:fun(CheckContext:FDropItemLimit_CheckContext):bool
+---@field DropItemLimit_Global FDropItemLimit
+---@field DropItemLimit_Tag FDropItemLimit_FName
+---@field DropItemLimit_PID FDropItemLimit_Int
+---@field DisposableProbabilityOverride ULuaMapHelper
+---@field DropPlanLimitConfig FDropPlanLimitConfig
+---@field ProducerIDOverrides ULuaArrayHelper
+---@field CachedPID2Config ULuaMapHelper

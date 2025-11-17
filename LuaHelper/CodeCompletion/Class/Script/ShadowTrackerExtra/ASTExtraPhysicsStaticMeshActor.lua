@@ -1,0 +1,5 @@
+---@class ASTExtraPhysicsStaticMeshActor:AUAEPhysicsStaticMeshActor
+---@field GetSkillActionTakeDamageDirAndHitPoint:fun(OutDir:FVector,OutHitPoint:FVector,Attacker:AActor):bool,FVector,FVector
+---@field GetSkillActionTakeDamageDir:fun():ETakeDamageDirByPhysics
+---@field RegionSize ERegionSizeIndex
+---@field SkillActionTakeDamageDir ETakeDamageDirByPhysics

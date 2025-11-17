@@ -1,0 +1,11 @@
+---@class UEnumValueItemWidget:UUserWidget
+---@field Button_Del UButton
+---@field TextBlock_TipName UTextBlock
+---@field EditableTextBox_KeyName UEditableTextBox
+---@field EditableTextBox_Name UEditableTextBox
+---@field EditableTextBox_CodeName UEditableTextBox
+---@field ComboBoxString_Icon UComboBoxString
+---@field EditableTextBox_Menu UEditableTextBox
+---@field EditableTextBox_Category UEditableTextBox
+---@field Main UMainWidget
+---@field PresetDesc UPresetDesc

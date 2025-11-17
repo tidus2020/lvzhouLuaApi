@@ -1,0 +1,7 @@
+---@class UTriggerAction_PrintLog:UTriggerAction
+---@field GenerateItemsTarget FTrigger_TargetParameter
+---@field LogString FString
+---@field IsPrintToFile bool
+---@field IsPrintToScreen bool
+---@field TextColor FLinearColor
+---@field Duration float

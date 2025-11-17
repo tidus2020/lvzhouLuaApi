@@ -1,0 +1,4 @@
+---@class FTargetHealthPerTeam
+---@field CurHealth float
+---@field BisAlive bool
+---@field TeamID int32

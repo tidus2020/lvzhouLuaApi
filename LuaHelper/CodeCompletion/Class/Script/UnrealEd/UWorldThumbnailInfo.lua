@@ -1,0 +1,3 @@
+---@class UWorldThumbnailInfo:USceneThumbnailInfo
+---@field CameraMode ECameraProjectionMode
+---@field OrthoDirection EOrthoThumbnailDirection

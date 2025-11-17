@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnReceivePresetFromCustomSelection
+---@field Add:fun(Callback:fun(Desc:UPresetDesc),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Desc:UPresetDesc),DelegateWrapper:UObject)

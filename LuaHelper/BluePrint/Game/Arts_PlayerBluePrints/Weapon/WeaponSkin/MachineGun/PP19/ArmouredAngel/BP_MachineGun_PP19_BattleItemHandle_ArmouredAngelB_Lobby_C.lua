@@ -1,0 +1,1 @@
+---@class BP_MachineGun_PP19_BattleItemHandle_ArmouredAngelB_Lobby_C:UBackpackWeaponHandle

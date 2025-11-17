@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateMagicEmoteStopEvent
+---@field Add:fun(Callback:fun(BeUsedCharacterId:ULuaArrayHelper,InFromWho:ASTExtraLobbyCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BeUsedCharacterId:ULuaArrayHelper,InFromWho:ASTExtraLobbyCharacter),DelegateWrapper:UObject)

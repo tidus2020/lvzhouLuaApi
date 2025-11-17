@@ -1,0 +1,24 @@
+---@class UHLSimulator:UObject
+---@field SetHeight:fun(InHeight:float)
+---@field SetQuadIndex:fun(InIndex:FIntVector)
+---@field IsValid:fun():bool
+---@field IsPassed:fun():bool
+---@field SetHasEave:fun(InHasEave:bool)
+---@field SetMirror:fun(InMirror:bool)
+---@field SetWallpapers:fun(InWallpapers:ULuaArrayHelper):ULuaArrayHelper
+---@field SetPass:fun(bSetting:bool)
+---@field SetMirrorAxis:fun(Axis:int32)
+---@field UpdateMirrorAxis:fun(N:uint8)
+---@field SetFace:fun(FaceIdx:int32)
+---@field RotateN90:fun(N:int32)
+---@field Reset:fun()
+---@field AssetID int32
+---@field Sockets ULuaArrayHelper
+---@field Height float
+---@field QuadIndex FIntVector
+---@field PlacedFace uint8
+---@field MirrorAxis int32
+---@field bMirror bool
+---@field bHasEave bool
+---@field bSimulatePass bool
+---@field Wallpapers ULuaArrayHelper

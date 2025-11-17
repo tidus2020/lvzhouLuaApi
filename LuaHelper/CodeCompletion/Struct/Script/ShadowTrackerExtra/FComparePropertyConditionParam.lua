@@ -1,0 +1,26 @@
+---@class FComparePropertyConditionParam
+---@field DataOrigin ULuaArrayHelper
+---@field DataCurrent ULuaArrayHelper
+---@field DataObjectOrigin UObject
+---@field DataObjectCurrent UObject
+---@field SourceTargetOwner AActor
+---@field SourceTargetObject UObject
+---@field SourceProperty UProperty
+---@field DestinProperty UProperty
+---@field DataType EPropertyDataType
+---@field PropertyOwner EPropertyOwner
+---@field PropertyTargetOwner EPropertyTargetOwner
+---@field CompareLogic ECompareLogicType
+---@field SourcePropertyName ULuaArrayHelper
+---@field DestinPropertyName FName
+---@field ComponentClass UClass
+---@field ComponentName FName
+---@field UseStaticValue bool
+---@field StaticBooleanValue bool
+---@field StaticFloatValue float
+---@field StaticInt32Value int32
+---@field StaticUInt32Value int32
+---@field StaticInt64Value int64
+---@field StaticUInt64Value int64
+---@field StaticEnumValue int64
+---@field StaticObjectValue UObject

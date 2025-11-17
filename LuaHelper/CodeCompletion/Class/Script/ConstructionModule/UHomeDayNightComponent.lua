@@ -1,0 +1,4 @@
+---@class UHomeDayNightComponent:UGameModeBaseComponent
+---@field HomeIDToDayNightSystemMapping ULuaMapHelper
+---@field BasicWeather UWeatherSequence
+---@field WeatherTable ULuaMapHelper

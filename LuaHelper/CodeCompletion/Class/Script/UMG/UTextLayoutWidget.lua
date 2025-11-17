@@ -1,0 +1,10 @@
+---@class UTextLayoutWidget:UWidget
+---@field ShapedTextOptions FShapedTextOptions
+---@field Justification ETextJustify
+---@field VerticalJustification ETextVerticalJustify
+---@field bNeedVerticalJustificationWhenOverflow bool
+---@field AutoWrapText bool
+---@field WrapTextAt float
+---@field WrappingPolicy ETextWrappingPolicy
+---@field Margin FMargin
+---@field LineHeightPercentage float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBulletHitDelegate
+---@field Add:fun(Callback:fun(InHitActor:AActor,ImpactPosDistanceToWeapon:float,Player:APawn),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InHitActor:AActor,ImpactPosDistanceToWeapon:float,Player:APawn),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class UParticleModuleRotationRate:UParticleModuleRotationRateBase
+---@field StartRotationRate FRawDistributionFloat

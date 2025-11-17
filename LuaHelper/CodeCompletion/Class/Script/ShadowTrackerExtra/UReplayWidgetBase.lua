@@ -1,0 +1,29 @@
+---@class UReplayWidgetBase:UUAEUserWidget
+---@field GetIsResettingViewTarget:fun():bool
+---@field SetIsResettingViewTarget:fun(isResetting:bool)
+---@field UpdateIDPanel:fun()
+---@field RefreshUIInfoOnAttachCameraViewFinished:fun()
+---@field OnInitChildWidget:fun()
+---@field OnReplayFinishPlay:fun()
+---@field UpdateBulletUI:fun()
+---@field UpdateWeaponUI:fun()
+---@field ClearUIOnGotoTime:fun()
+---@field ForceRefreshUI:fun()
+---@field OnResetViewTarget_BP:fun(inSettingInfo:FOnReplaySetViewTarget)
+---@field OnWidgetReInit:fun()
+---@field SetupUIRoot_BP:fun()
+---@field OnWidgetRelease:fun()
+---@field OnWidgetInitialize:fun()
+---@field OnViewCharaterChangedVechileSeat:fun()
+---@field OnViewCharacterDetachedFromVehicle:fun(Vehicle:ASTExtraVehicleBase)
+---@field OnViewCharacterAttachedToVehicle:fun(Vehicle:ASTExtraVehicleBase)
+---@field ShowErrorMsg:fun(StrKey:FString,Content:FString)
+---@field ReplayWidgetMuntiCastDelegate__DelegateSignature:fun()
+---@field OnReadyInit ULuaMulticastDelegateOnReadyInit
+---@field LoadingCountLimit int32
+---@field pReplayExtraPC ASTExtraPlayerController
+---@field ReplayTargetPlayerName FString
+---@field ReplayTargetUIDStr FString
+---@field ReplayTargetTeamID int32
+---@field UIRecordSetting ULuaArrayHelper
+---@field GameModeIDIgnoreCheckPlayerList ULuaArrayHelper

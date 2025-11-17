@@ -1,0 +1,2 @@
+---@class FJsonHaptic
+---@field JsonValue FString

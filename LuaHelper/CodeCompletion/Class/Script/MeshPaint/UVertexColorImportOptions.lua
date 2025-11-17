@@ -1,0 +1,9 @@
+---@class UVertexColorImportOptions:UObject
+---@field UVIndex int32
+---@field LODIndex int32
+---@field bRed bool
+---@field bBlue bool
+---@field bGreen bool
+---@field bAlpha bool
+---@field bImportToInstance bool
+---@field bCanImportToInstance bool

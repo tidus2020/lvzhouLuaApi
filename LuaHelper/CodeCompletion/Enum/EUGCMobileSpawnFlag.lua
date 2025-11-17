@@ -1,0 +1,3 @@
+---@class EUGCMobileSpawnFlag
+---@field SpawnInDS int32
+---@field SpawnInClient int32

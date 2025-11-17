@@ -1,0 +1,23 @@
+---@class UPeaceMemoryGameModeComponent:UGameModeBaseComponent
+---@field LuaServerGetPlayerMemoryList:fun(InUID:uint64)
+---@field ServerGetPlayerMemoryList:fun(InPlayer:APlayerController)
+---@field LuaServerPostMemoryInfoReq:fun(InUID:uint64,InMemoryID:int32,InMemoryType:int32,InRecordTime:int64,InCustomText:FString,InPosition:FVector,InAvatarList:ULuaArrayHelper,TeamMatesUID:ULuaArrayHelper)
+---@field ServerPostMemoryInfo:fun(InUID:uint64,InMemoryID:int32)
+---@field LuaBindS2CNetProtocol:fun()
+---@field ServerReceivePeaceID:fun(InUID:uint64,UniqueID:int32)
+---@field LuaServerRequirePeaceID:fun(InUID:uint64)
+---@field ServerRequirePeaceID:fun(InUID:uint64)
+---@field ServerCreateTempPeaceMemoryActor:fun(RecordTime:int64,CustomText:FString,InType:EPeaceMemorySubType,InOwnerUID:uint64,InPostion:FVector,CurrentID:int32,AvatarList:ULuaArrayHelper)
+---@field ReceiveShowInfosFromLobby:fun(InInfos:ULuaArrayHelper)
+---@field AddGenerateActorGiveLike:fun(InUID:uint64,RecoredID:int32)
+---@field ChangeGenerateActorState:fun(InUID:uint64,RecoredID:int32,InState:int32)
+---@field CallTeamMatesBeginStartRecordMe:fun(InPC:ASTExtraPlayerController)
+---@field BeginStartRecord:fun(PC:ASTExtraPlayerController,OtherPC:ASTExtraPlayerController)
+---@field ReportClickEventWithCustomText:fun(InTypeID:int32,PC:ASTExtraPlayerController,OtherPCUIDs:ULuaArrayHelper,BeforeTimes:int32,CustomText:FString,InPositon:FVector)
+---@field ReportEventById:fun(InTypeID:int32,PC:ASTExtraPlayerController,OtherPCUIDs:ULuaArrayHelper,BeforeTimes:int32,OhterPCPlayerKeys:ULuaArrayHelper)
+---@field ChangeDiscribeText:fun(PC:ASTExtraPlayerController,InCustomText:FString,InUniqueID:int32)
+---@field GetLuaModule:fun():FString
+---@field CanRecordEventInfo ULuaMapHelper
+---@field TipsIDs ULuaArrayHelper
+---@field AllGenerateActors ULuaArrayHelper
+---@field TemplateActorClass UClass

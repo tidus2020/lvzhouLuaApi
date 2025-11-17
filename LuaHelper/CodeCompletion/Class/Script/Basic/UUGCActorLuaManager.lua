@@ -1,0 +1,3 @@
+---@class UUGCActorLuaManager:UObject
+---@field UnBindLuaPostBindUClass:fun()
+---@field BindLuaPostBindUClass:fun()

@@ -1,0 +1,35 @@
+---@class UReplay_SkeletalData_Manager:UObject
+---@field DoBatchTexture:fun(tex:UTexture)
+---@field AutoTestCompareStart:fun(replay_fullpath:FString,data_fullpath:FString):bool
+---@field AutoTestWriteStart:fun(replay_fullpath:FString):bool
+---@field PauseOrPlay:fun()
+---@field ShowGMUI:fun(IsShow:bool)
+---@field BP_SetDataFile:fun(fullpath:FString)
+---@field BP_SetReplayFile:fun(fullpath:FString)
+---@field BP_OpenReplayFile:fun():FString
+---@field BP_ShowCompare:fun()
+---@field BP_StartWriteOrCompareData:fun(compare:bool)
+---@field BP_GetCanShowCompare:fun():bool
+---@field BP_GetIsWrite:fun():bool
+---@field ReplyDemoNd UDemoNetDriver
+---@field EveryTicksBonesTransform ULuaArrayHelper
+---@field BonesName ULuaArrayHelper
+---@field EveryTicktime ULuaArrayHelper
+---@field CurCharacter ACharacter
+---@field EveryTicksErrorBonesIndex ULuaArrayHelper
+---@field ErrorLog ULuaArrayHelper
+---@field FPSLog ULuaArrayHelper
+---@field OthersLog ULuaArrayHelper
+---@field OutFileNames ULuaArrayHelper
+---@field ReadInBonesTransform ULuaArrayHelper
+---@field Meshes ULuaArrayHelper
+---@field PreMaterials ULuaArrayHelper
+---@field CurGameInstance USTExtraGameInstance
+---@field ReplaySkeletonGMUI UUserWidget
+---@field AddtionalName FString
+---@field bPauseWhenCompareError bool
+---@field bUseErrorMaterial bool
+---@field Threshold float
+---@field ErrorMaterial UMaterial
+---@field FixedFPS float
+---@field bIsDebug bool

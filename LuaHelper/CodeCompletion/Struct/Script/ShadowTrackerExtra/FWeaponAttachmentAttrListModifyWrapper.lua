@@ -1,0 +1,3 @@
+---@class FWeaponAttachmentAttrListModifyWrapper
+---@field PreSaveGroupID int32
+---@field WeaponAttachmentAttrModifys ULuaArrayHelper

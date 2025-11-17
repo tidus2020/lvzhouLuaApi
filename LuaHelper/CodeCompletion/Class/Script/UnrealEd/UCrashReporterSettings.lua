@@ -1,0 +1,4 @@
+---@class UCrashReporterSettings:UObject
+---@field UploadSymbolsPath FString
+---@field DownstreamStorage FString
+---@field RemoteStorage ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class EWidgetAnimationEvent
+---@field Started int32
+---@field Finished int32

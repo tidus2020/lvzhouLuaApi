@@ -1,0 +1,5 @@
+---@class EPayloadOperation
+---@field Add int32
+---@field Remove int32
+---@field Modify int32
+---@field Empty int32

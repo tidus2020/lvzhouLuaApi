@@ -1,0 +1,5 @@
+---@class EUGCCommonItemRepType
+---@field Insert int32
+---@field Update int32
+---@field Delete int32
+---@field UpdateReplicated int32

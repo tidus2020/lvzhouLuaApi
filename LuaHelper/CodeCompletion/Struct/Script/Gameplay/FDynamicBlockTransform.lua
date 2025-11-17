@@ -1,0 +1,7 @@
+---@class FDynamicBlockTransform
+---@field LocX float
+---@field LocY float
+---@field LocZ float
+---@field RotX float
+---@field RotY float
+---@field RotZ float

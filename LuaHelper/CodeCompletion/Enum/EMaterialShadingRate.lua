@@ -1,0 +1,9 @@
+---@class EMaterialShadingRate
+---@field MSR_1x1 int32
+---@field MSR_2x1 int32
+---@field MSR_1x2 int32
+---@field MSR_2x2 int32
+---@field MSR_4x2 int32
+---@field MSR_2x4 int32
+---@field MSR_4x4 int32
+---@field MSR_Count int32

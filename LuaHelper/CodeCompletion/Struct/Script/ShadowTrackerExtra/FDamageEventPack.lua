@@ -1,0 +1,2 @@
+---@class FDamageEventPack
+---@field DamageEventStruct UScriptStruct

@@ -1,0 +1,12 @@
+---@class UPaperFlipbook:UObject
+---@field IsValidKeyFrameIndex:fun(Index:int32):bool
+---@field GetNumKeyFrames:fun():int32
+---@field GetSpriteAtFrame:fun(FrameIndex:int32):UPaperSprite
+---@field GetSpriteAtTime:fun(Time:float,bClampToEnds:bool):UPaperSprite
+---@field GetKeyFrameIndexAtTime:fun(Time:float,bClampToEnds:bool):int32
+---@field GetTotalDuration:fun():float
+---@field GetNumFrames:fun():int32
+---@field FramesPerSecond float
+---@field KeyFrames ULuaArrayHelper
+---@field DefaultMaterial UMaterialInterface
+---@field CollisionSource EFlipbookCollisionMode

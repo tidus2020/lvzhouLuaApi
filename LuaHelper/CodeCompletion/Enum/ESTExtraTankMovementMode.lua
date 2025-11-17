@@ -1,0 +1,4 @@
+---@class ESTExtraTankMovementMode
+---@field TMM_PIVOTCIRCLE int32
+---@field TMM_LOCKTRACK int32
+---@field TMM_NOINPUTTRACK int32

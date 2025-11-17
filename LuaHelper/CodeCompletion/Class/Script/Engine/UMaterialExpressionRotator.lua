@@ -1,0 +1,7 @@
+---@class UMaterialExpressionRotator:UMaterialExpression
+---@field Coordinate FExpressionInput
+---@field Time FExpressionInput
+---@field CenterX float
+---@field CenterY float
+---@field Speed float
+---@field ConstCoordinate uint32

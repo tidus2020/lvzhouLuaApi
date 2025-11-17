@@ -1,0 +1,6 @@
+---@class FOnMeleeAttackInfoSkillV1
+---@field Victim AActor
+---@field HitAvatarPosition EAvatarDamagePosition
+---@field HitBone FName
+---@field HitPosition FVector
+---@field AttackDirection FVector

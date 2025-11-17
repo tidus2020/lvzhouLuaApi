@@ -1,0 +1,2 @@
+---@class FTeamData
+---@field TeamHeadItems ULuaArrayHelper

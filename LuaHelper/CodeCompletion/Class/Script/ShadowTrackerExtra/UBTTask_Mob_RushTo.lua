@@ -1,0 +1,8 @@
+---@class UBTTask_Mob_RushTo:UBTTaskNode
+---@field InRushTarget FBlackboardKeySelector
+---@field RushSpeed float
+---@field HeightOffset float
+---@field AcceptableRadius float
+---@field bReachTestIncludesAgentRadius uint8
+---@field bReachTestIncludesGoalRadius uint8
+---@field bPreventPenetration bool

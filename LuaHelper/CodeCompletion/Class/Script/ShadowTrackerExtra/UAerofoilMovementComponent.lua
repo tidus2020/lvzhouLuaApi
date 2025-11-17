@@ -1,0 +1,230 @@
+---@class UAerofoilMovementComponent:UPawnMovementComponent
+---@field GetMergedAndDragVelocityEvent:fun(CurVelocity:FVector,DeltaTime:float):FVector
+---@field GetMergedAndDragVelocity:fun(CurVelocity:FVector,DeltaTime:float):FVector
+---@field ApplyAerodynamics:fun(DeltaTime:float):FVector
+---@field GetTargetRotNew:fun(ControlInput:FVector,DeltaTime:float,MaxRollDegree:float,TargetZeroRollUpVector:FVector,LeftSide:bool,bAdvanceMode:bool):FQuat,FVector,bool
+---@field RotateAroundAxisQuat:fun(Rot:FQuat,RotVec:FVector,Angle:float):FQuat
+---@field RotateAroundAxis:fun(Rot:FRotator,RotVec:FVector,Angle:float):FRotator
+---@field UpdateControlEvent:fun(DeltaTime:float):FVector
+---@field UpdateControl:fun(DeltaTime:float):FVector
+---@field CalculateFireControl:fun(DiffAngel:float):FVector,float
+---@field CalculateRotateBackEvent:fun(ForwardVector:FVector,TargetUp:FVector,UpVector:FVector,OldTorque:FVector):FVector
+---@field ComputeTorqueRot:fun(CurrentRot:FQuat,TargetRot:FQuat,Stiffness:float,Damping:float,AngularVelocity:FVector,DiffAngle:float,ConstantStep:bool):FVector,float
+---@field CalculateRotateBack:fun(ForwardVector:FVector,TargetUp:FVector,UpVector:FVector,TargetQuat:FQuat):FVector,FVector,FQuat
+---@field ProcessLostSpeedToRotateBack:fun(DeltaTime:float)
+---@field ProcessLostSpeedToRotateBackEvent:fun(DeltaTime:float)
+---@field UpdateDrag:fun(DeltaTime:float):FVector
+---@field UpdateLiftEvent:fun(DeltaTime:float):FVector
+---@field UpdateLift:fun(DeltaTime:float):FVector
+---@field GetFlipAngel:fun(NewRot:FRotator,Input:float,DeltaTime:float):float
+---@field UpdateThrust:fun(DeltaTime:float):FVector
+---@field CalculateAngleOfAttack:fun()
+---@field SetFireStateViewInput:fun(Rot:FRotator,bTouchMove:bool)
+---@field ProcessLocalInput:fun(DeltaTime:float)
+---@field UpdateDisToLand:fun()
+---@field UpdateEngineStateEvent:fun()
+---@field UpdateEngineState:fun()
+---@field OnRep_EasyMode:fun()
+---@field SyncAerofoilMode:fun(NewMode:bool)
+---@field FinalSimulateEvent:fun(DeltaTime:float)
+---@field OnRep_PowerEfficiency:fun()
+---@field SetPowerEfficiency:fun(NewValue:float)
+---@field OnRep_HavePower:fun()
+---@field SetHavePower:fun(NewValue:bool)
+---@field GetTargetRot:fun():FRotator
+---@field GetCurThrottleInput:fun():float
+---@field CanRotateBack:fun():bool
+---@field GetInput:fun():FAerofoilInput
+---@field GetCurControlInput:fun():FVector
+---@field CorrectCurrentInputEvent:fun(NewInput:FAerofoilInput,Type:int32,NewVel:FVector)
+---@field CorrectCurrentInput:fun(NewInput:FAerofoilInput,Type:int32,NewVel:FVector)
+---@field SetServerInput:fun(NewInput:FAerofoilInput)
+---@field SendClientInputToServerUnReliable:fun(ClientInput:FAerofoilInput)
+---@field SendClientInputToServer:fun(ClientInput:FAerofoilInput)
+---@field OnRep_ServerInput:fun()
+---@field OnRep_SyncTag:fun()
+---@field SetSyncTag:fun(NewTag:int32)
+---@field VehicleMovementComponent4W USTExtraVehicleMovementComponent4W
+---@field OwnerVehicle ASTExtraAerofoilPlaneVehicle
+---@field AngleOfAttack float
+---@field LocalLinearVelocity FVector
+---@field CurLinearVelocity FVector
+---@field ForwardSpeed float
+---@field ForwardSpeedKmh float
+---@field VehicleUpAxis FVector
+---@field VehicleForwardAxis FVector
+---@field VehicleRightAxis FVector
+---@field LocalAngularVelocity FVector
+---@field CurAngularVelocity FVector
+---@field CurAngularVelocityRadians FVector
+---@field CurWorldTransform FTransform
+---@field CurTargetRot FRotator
+---@field AirflowNormalLocal FVector
+---@field LocalInput FAerofoilInput
+---@field CurFireBtnInput FVector
+---@field CurrentInput FAerofoilInput
+---@field CurHitResult FHitResult
+---@field CurDistanceToLand float
+---@field CheckPurePitchInput bool
+---@field bProcessRoll bool
+---@field LastCalcUpdateTotalTorque FVector
+---@field bInLostSpeedState bool
+---@field bInFireControlState bool
+---@field bOnFire bool
+---@field SyncTag int32
+---@field ServerInput FAerofoilInput
+---@field bUseUnReliableSendClientInputToServer bool
+---@field ControlValueFastToZeroTimeThreshold float
+---@field RollInterpolation FInputInterpSetting
+---@field PitchInterpolation FInputInterpSetting
+---@field YawInterpolation FInputInterpSetting
+---@field ThrottleForwardInterpolation FInputInterpSetting
+---@field ThrottleDampingInterpolation FInputInterpSetting
+---@field DampingThrottleTarget float
+---@field ThrottleAccCurve UCurveFloat
+---@field LostSpeedAngel float
+---@field LostSpeedVelocityThreshold float
+---@field LostSpeedEngineScalar float
+---@field ReverseAccCurve UCurveFloat
+---@field ComponentLocationOffsetTrace float
+---@field LandTraceMaxHeight float
+---@field MaxDistanceToLand float
+---@field MaxAltitudeHeight float
+---@field OverMaxAltitudeHeightCanInput float
+---@field MaxVelocityKmh float
+---@field SpeedThresholdLiftForce float
+---@field MinSpeedCanDeceleration float
+---@field MinHeightCanDeceleration float
+---@field DecelerationSpeedStrength float
+---@field DecelerationSpeedCurve UCurveFloat
+---@field AerofoilConfig ULuaArrayHelper
+---@field DragCurve UCurveFloat
+---@field DragMultiplier float
+---@field LiftCurve UCurveFloat
+---@field LiftFactorByAltitude UCurveFloat
+---@field LiftMultiplier float
+---@field Camber float
+---@field StallAngel float
+---@field AerofoilAreaFactor float
+---@field MinControlSpeed float
+---@field MinControlSpeedInAir float
+---@field MinHeightControlRoll float
+---@field MinHeightControlYaw float
+---@field JustControlYawFactor float
+---@field LockThreshold float
+---@field TorqueControl FVehicleTorqueControlConfig
+---@field TargetRotationControl FVehicleTargetRotationControlConfig
+---@field RollControlSpeed float
+---@field EasyModeControlStrength float
+---@field EasyModeInputToTorque FMappedData
+---@field EasyModeValidRollThreshold float
+---@field EasyModeTorqueRollThreshold float
+---@field EasyModePitchStrength float
+---@field EasyModeRollStrength float
+---@field EasyModeYawStrength float
+---@field FlipStateYawFactor float
+---@field EasyModeValidInputThreshold float
+---@field MaxRollAngel float
+---@field MaxRollAngelToDamping float
+---@field RollStiffnessDampingCurveByRollAngel UCurveFloat
+---@field MaxRollAngelOnWingDamage float
+---@field InputToRollAngelMapData FMappedData
+---@field bRotateYawWithWorldUp bool
+---@field bRotateYawUseSelfUp bool
+---@field RollStrengthMap FMappedData
+---@field MaxDelayRotateBackTime float
+---@field RotateBackImmediatelyRollThreshold float
+---@field RotateBackInputThreshold float
+---@field bCheckRotateBackFireConditionSelf bool
+---@field DontRotateBackPitchThreshold float
+---@field RotateBackTimer float
+---@field IdleForwardTorqueCurveFloat UCurveFloat
+---@field IdleRightTorqueCurveFloat UCurveFloat
+---@field IdleCurveTotalTime float
+---@field RotateBaseCalcFactor float
+---@field FireRotateBaseCalcFactor float
+---@field CentreRotateBackBaseCalcFactor float
+---@field NowIdleTime float
+---@field CanPlayIdleCurveHeight float
+---@field CanPitchDownDisToLand float
+---@field SpeedToControlStiffnessCurve UCurveVector
+---@field HeightToControlStiffnessCurve UCurveVector
+---@field AirDragCoefficient float
+---@field AirDownCoefficient float
+---@field DensityOfMedium float
+---@field AirDragCurve UCurveFloat
+---@field HeightToMaxSpeed UCurveFloat
+---@field HeightToMinSpeed UCurveFloat
+---@field AltitudeToMaxZVelocity UCurveFloat
+---@field ClampMaxZVelocityInterpSpeed float
+---@field AllForceScaleFactor float
+---@field MapSpeedInterpData FMappedData
+---@field bFireInputFirstLevel bool
+---@field bEnablePitchBalance bool
+---@field PitchBalanceThreshold float
+---@field bUseForceSimulate bool
+---@field SingleStepMaxTime float
+---@field bAdvanceModePitchReverse bool
+---@field bUseImpulseDeltaTime bool
+---@field bForceResetPitch bool
+---@field ForceResetPitchThreshold float
+---@field bAdvanceModeUseTargetCalc bool
+---@field bEasyMode bool
+---@field bHavePower bool
+---@field PowerEfficiency float
+---@field bEasyModeAutoCenter bool
+---@field bUseRollInterpCalc bool
+---@field bCanControl bool
+---@field bCanThrust bool
+---@field bCanLift bool
+---@field bCanClampVel bool
+---@field bAlwaysCalcControlDampingTorque bool
+---@field bForbidReverseVel bool
+---@field OnLandSpeedToMergeVelocity float
+---@field OnLandSpeedToMergeHeight float
+---@field bNotSimulate bool
+---@field bCanAerodynamicForce bool
+---@field Disable4WSimulateDistanceToLand float
+---@field bEnableFinalSimulateEvent bool
+---@field bEnableUpdateEngineStateEvent bool
+---@field bEnableUpdateThrustEvent bool
+---@field bEnableUpdateLiftEvent bool
+---@field bEnableUpdateControlEvent bool
+---@field bEnableUpdateControlDeltaTime bool
+---@field UpdateControlScale float
+---@field bUseDamping bool
+---@field bUseTorqueImpulse bool
+---@field bUseTorqueCalcDeltaTime bool
+---@field bEnableProcessLostSpeedEvent bool
+---@field LostSpeedContinueTimeToRotateBack float
+---@field LostSpeedStateTips int32
+---@field LostSpeedContinueTimer float
+---@field EnterLostSpeedCorrectState bool
+---@field LostSpeedExtraThrottleConfig float
+---@field bUseCalculateRotateBackEvent bool
+---@field DragConfig FAirDragConfig
+---@field EngineOnAirDragCoefficient float
+---@field ReverseThrottleDrag UCurveFloat
+---@field MergeDragCoefficient float
+---@field bEnableMergeSpeed bool
+---@field MaxForwardSpeed float
+---@field MaxVerticalSpeed float
+---@field MaxVehicleSpeed float
+---@field MaxAngularVelInDegree float
+---@field MaxLinearVel float
+---@field bEnableGetMergedAndDragVelocityEvent bool
+---@field bInHitState bool
+---@field CheckInHitStateTimeThreshold float
+---@field LeftWingPartIndex int32
+---@field RightWingPartIndex int32
+---@field bLeftWingDestroy bool
+---@field bRightWingDestroy bool
+---@field bEngineDestroy bool
+---@field WingExplodeInputOffset float
+---@field SingleWingExplodeControlDamping float
+---@field DoubleWingExplodeControlDamping float
+---@field WingExplodeControlStiffnessDamping float
+---@field DoubleWingExplodeControlStiffnessDamping float
+---@field WingExplodeControlStiffnessDampingOnAdvanceMode float
+---@field DoubleWingExplodeControlStiffnessDampingOnAdvanceMode float
+---@field FinalMoveRightRateOnWingDamage float

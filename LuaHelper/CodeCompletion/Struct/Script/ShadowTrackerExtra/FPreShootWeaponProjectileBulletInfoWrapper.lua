@@ -1,0 +1,3 @@
+---@class FPreShootWeaponProjectileBulletInfoWrapper
+---@field LaunchPos FVector
+---@field LaunchRot FRotator

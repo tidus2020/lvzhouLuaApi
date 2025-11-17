@@ -1,0 +1,4 @@
+---@class EHomeFishMoveType
+---@field Free int32
+---@field Leader int32
+---@field Follow int32

@@ -1,0 +1,2 @@
+---@class EGT_TestActivityEvent
+---@field TestOver int32

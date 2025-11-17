@@ -1,0 +1,3 @@
+---@class FRTEOperateImageList
+---@field bIsOrderOperate bool
+---@field ImageList ULuaArrayHelper

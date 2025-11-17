@@ -1,0 +1,17 @@
+---@class ASTExtraExplosionEffect:AActor
+---@field GetSpawnedFX:fun():UParticleSystemComponent
+---@field SetExplosionSoundOverride:fun(InAudioEvent:UAkAudioEvent)
+---@field SetExplosionFXOverride:fun(InTemplate:UParticleSystem)
+---@field FarComplexEffect UParticleSystem
+---@field NearSimpleEffect UParticleSystem
+---@field PCRandomSimpleEffect ULuaArrayHelper
+---@field EffectOverride UParticleSystem
+---@field NearToFarDistance float
+---@field ExplosionSound UAkAudioEvent
+---@field ExplosionSoundOverride UAkAudioEvent
+---@field bExplodesionSoundEnableEnvironment bool
+---@field PlayEffectDelayTime float
+---@field SurfaceHit FHitResult
+---@field bPlayFallbackEffectIfFailed bool
+---@field VoiceCheckDistance float
+---@field VoiceCheckLifeTime float

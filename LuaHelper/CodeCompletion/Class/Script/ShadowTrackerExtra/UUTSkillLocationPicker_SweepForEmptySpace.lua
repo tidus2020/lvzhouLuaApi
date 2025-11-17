@@ -1,0 +1,10 @@
+---@class UUTSkillLocationPicker_SweepForEmptySpace:UUTSkillLocationPicker
+---@field SweepDis float
+---@field OffsetUpwardFromActor float
+---@field OffsetUpwardFromActor_Crouch float
+---@field OffsetForwardFromActor float
+---@field SweepBoxBound FVector
+---@field SweepBoxBound_Crouch FVector
+---@field UpVectorRatio float
+---@field bNeedDebugDraw bool
+---@field debugBoxSize FVector

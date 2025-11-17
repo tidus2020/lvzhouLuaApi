@@ -1,0 +1,37 @@
+---@class AHunterTaskTeamMgr:AActor
+---@field OnRep_HuntTaskPickerInfo:fun()
+---@field PickHuntTask:fun(Picker:UObject):bool
+---@field OnNotifyHuntTargetRepInfoList:fun()
+---@field OnRep_HuntTargetRepInfoList:fun()
+---@field OnRep_TargetHuntedPlayer:fun()
+---@field OnRep_BeingHuntedPlayersInTeam:fun()
+---@field OnTaskCompleted:fun(TaskID:int32)
+---@field OnUpdateBeingHuntedTeammate:fun()
+---@field GetTaskCompletedTimes:fun(TaskID:int32):int32
+---@field HasPlayerBeingHunted:fun(PlayerState:ASTExtraPlayerState):bool
+---@field IsTaskExist:fun(TaskID:int32):bool
+---@field GetVisitedHunterStores:fun(OutList:ULuaArrayHelper):ULuaArrayHelper
+---@field HandleUseTaskItem:fun(TaskID:int32,Picker:UObject):bool
+---@field RemoveHuntTargetPlayer:fun(PlayerState:ASTExtraPlayerState)
+---@field AddOrUpdateHuntTargetPlayer:fun(RepInfo:FHuntTargetRepInfo)
+---@field SetHuntedTargetInfo:fun(TargetInfo:FHuntTargetInfo)
+---@field RemoveHuntedPlayerInTeam:fun(PlayerState:ASTExtraPlayerState)
+---@field AddHuntedPlayerInTeam:fun(PlayerState:ASTExtraPlayerState,Dist:float)
+---@field UpdateHuntedPlayerInfoInTeam:fun(PlayerState:ASTExtraPlayerState,Dist:float)
+---@field MapMarkItemID int32
+---@field MapScanerItemID int32
+---@field HuntTaskTimeOut int32
+---@field HuntTaskID int32
+---@field HuntTaskScanInterval float
+---@field bConsiderSpectator bool
+---@field HunterTaskListener UHunterTaskListener
+---@field BeingHuntedPlayersInTeam ULuaArrayHelper
+---@field TargetHuntedPlayer FHuntTargetInfo
+---@field HuntTargetRepInfoList ULuaArrayHelper
+---@field HuntPickerInfo FHuntTaskPickerInfo
+---@field LocalMapMarkIDList ULuaArrayHelper
+---@field LocalMarkInstID int32
+---@field VisitedHunterStores ULuaArrayHelper
+---@field CurrentTeamID int32
+---@field LocalMarkData FMarkSyncData
+---@field MapMarkIDSet ULuaSetHelper

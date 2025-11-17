@@ -1,0 +1,6 @@
+---@class UEntireMapExtendToolsBtn:UUAEUserWidget
+---@field OnInitTabUI:fun(TabConfig:FExtendToolsTabConfig)
+---@field GetContentUI:fun():UWidget
+---@field NotifyAndFixPerformance:fun()
+---@field ID int32
+---@field MapExtendManager UEntiremapExMgr

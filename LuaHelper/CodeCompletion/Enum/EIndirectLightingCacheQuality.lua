@@ -1,0 +1,4 @@
+---@class EIndirectLightingCacheQuality
+---@field ILCQ_Off int32
+---@field ILCQ_Point int32
+---@field ILCQ_Volume int32

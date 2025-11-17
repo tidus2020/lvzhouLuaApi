@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateIsEnterNearDeathDelegate
+---@field Add:fun(Callback:fun(IsEnter:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsEnter:bool),DelegateWrapper:UObject)

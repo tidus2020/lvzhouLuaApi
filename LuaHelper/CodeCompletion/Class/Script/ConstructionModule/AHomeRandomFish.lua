@@ -1,0 +1,58 @@
+---@class AHomeRandomFish:AHomeFishBase
+---@field SetSkeletalMeshComponentTickEnable:fun(bEnable:bool)
+---@field CleanData_S:fun():bool
+---@field CalcRandomMoveLocation_S:fun(Count:int32,outLocations:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field SetMoveTargetLocation_S:fun(TargetLocation:FVector):bool
+---@field SetTankInstance_S:fun(Fish:AHomeFishTankActor):bool
+---@field InitSpecialconfig:fun()
+---@field DoEnableSimulation:fun(bEnable:bool)
+---@field DoHideFish:fun(bHide:bool,Reason:EFishHiddenReason)
+---@field IsFlocking:fun():bool
+---@field ManhattanDistance:fun(A:FVector,B:FVector):float
+---@field GetActiveLayer:fun():EAquariumLayerType
+---@field GetHiddenState:fun():bool
+---@field LimitSpeed:fun(Speed:FVector):FVector
+---@field CalcActorAvoidanceForce:fun():FVector
+---@field TestCollision:fun(inDirection:FVector,outDirection:FVector,outDecelerationFactor:float):bool,FVector,float
+---@field ProcessMove:fun(DeltaTime:float)
+---@field UpdateNextLayer:fun()
+---@field GetNextMoveLocation:fun(LastTargetLocation:FVector):FVector,FVector
+---@field SelectRandomLocation:fun(arr:FHomeFishWaypointArray,outLoc:FVector):bool,FHomeFishWaypointArray,FVector
+---@field IsSimulation:fun():bool
+---@field SetBornLocation:fun(BornLocation:FVector)
+---@field SetStaticMesh:fun(pMesh:UStaticMeshComponent)
+---@field SpecialconfigArray ULuaArrayHelper
+---@field MaxSpeed float
+---@field MoveLerpTimes float
+---@field RotatorLerpTimes float
+---@field RotationDistance float
+---@field RandomRouteMaxDistance float
+---@field RandomRouteMinDistance float
+---@field RandomRouteMaxAngle float
+---@field RandomRouteMinAngle float
+---@field LineTraceDisance float
+---@field SelectWayPointWeights ULuaArrayHelper
+---@field CollisionKeepCount int32
+---@field ObstacleAvoidanceRadius float
+---@field ObstacleAvoidanceWeights int32
+---@field StayLayerDefaultProb float
+---@field ChangeLayerStepProb float
+---@field bOnlyRotateOnZ bool
+---@field bEnableDeviceLowSplitFrame bool
+---@field ProcessMoveSkipFrameCount int32
+---@field CurrentStayLayerProb float
+---@field CurrentDirection FVector
+---@field ObstacleAvoidanceSplitFrameCount int32
+---@field TankMeshComponent UStaticMeshComponent
+---@field SimulationSwith bool
+---@field TargetLocation FVector
+---@field TargetDirections ULuaArrayHelper
+---@field FinishInit bool
+---@field ProcessFrameCount int32
+---@field m_pTankActor AHomeFishTankActor
+---@field m_BornLocation FVector
+---@field DeviceLowLevel bool
+---@field SkeletalMeshComponent USkeletalMeshComponent
+---@field KeepDirectionCount int32
+---@field HiddenState bool
+---@field RandomSelectCount int32

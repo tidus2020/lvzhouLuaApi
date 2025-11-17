@@ -1,0 +1,1 @@
+---@class ULobbyModelWeaponPendantShowEntity:UCommonLobbyModelShowEntity

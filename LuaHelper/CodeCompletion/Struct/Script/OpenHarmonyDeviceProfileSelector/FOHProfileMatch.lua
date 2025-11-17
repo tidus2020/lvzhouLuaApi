@@ -1,0 +1,3 @@
+---@class FOHProfileMatch
+---@field Profile FString
+---@field Match ULuaArrayHelper

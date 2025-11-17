@@ -1,0 +1,1 @@
+---@class UK2Node_GetDataTableLua:UK2Node

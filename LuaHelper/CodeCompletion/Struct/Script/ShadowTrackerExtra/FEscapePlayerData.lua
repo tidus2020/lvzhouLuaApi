@@ -1,0 +1,9 @@
+---@class FEscapePlayerData
+---@field UID uint64
+---@field PlayerKey int32
+---@field Value int64
+---@field InitialValue int64
+---@field InCome int64
+---@field bHasInitialValue bool
+---@field ValidPlayerItemList ULuaArrayHelper
+---@field SettleReason EESPlayerSettleReason

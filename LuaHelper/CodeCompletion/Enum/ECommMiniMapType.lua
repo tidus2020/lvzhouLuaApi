@@ -1,0 +1,3 @@
+---@class ECommMiniMapType
+---@field Small int32
+---@field Large int32

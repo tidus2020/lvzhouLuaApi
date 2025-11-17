@@ -1,0 +1,5 @@
+---@class EPriorityChooseTargetType
+---@field PCTT_Player int32
+---@field PCTT_Vehicle int32
+---@field PCTT_Building int32
+---@field PCTT_Projectile int32

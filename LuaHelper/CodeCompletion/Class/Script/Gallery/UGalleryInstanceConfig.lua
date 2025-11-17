@@ -1,0 +1,2 @@
+---@class UGalleryInstanceConfig:UInstanceBaseConfig
+---@field GalleryID uint64

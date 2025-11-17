@@ -1,0 +1,22 @@
+---@class EShowMoveLogFlag
+---@field MVLogFlag_None int32
+---@field MVLogFlag_Base int32
+---@field MVLogFlag_PerformMovement int32
+---@field MVLogFlag_Any int32
+---@field MVLogFlag_PhysWalking int32
+---@field MVLogFlag_CustomMoveAlongFloor int32
+---@field MVLogFlag_DragOnGround int32
+---@field MVLogFlag_PhysFalling int32
+---@field MVLogFlag_SafeMoveUpdatedComponent int32
+---@field MVLogFlag_MoveUpdatedComponentImpl int32
+---@field MVLogFlag_PhysSwimming int32
+---@field MVLogFlag_ShowImpulse int32
+---@field MVLogFlag_ShowImpulseStack int32
+---@field MVLogFlag_ShowTickPrerequisite int32
+---@field MVLogFlag_ShowTeleport int32
+---@field MVLogFlag_SimulateMovement int32
+---@field MVLogFlag_ServerMove int32
+---@field MVLogFlag_CheckClientError int32
+---@field MVLogFlag_Stack int32
+---@field MVLogFlag_CustomMovement int32
+---@field MVLogFlag_ResolvePenetration int32

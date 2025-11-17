@@ -1,0 +1,9 @@
+---@class FUGCWheeledVehicleEngineData
+---@field TorqueCurve FRuntimeFloatCurve
+---@field MaxRPM float
+---@field MOI float
+---@field ForwardGears ULuaArrayHelper
+---@field FinalRatio float
+---@field bUseGearAutoBox bool
+---@field GearSwitchTime float
+---@field GearAutoBoxLatency float

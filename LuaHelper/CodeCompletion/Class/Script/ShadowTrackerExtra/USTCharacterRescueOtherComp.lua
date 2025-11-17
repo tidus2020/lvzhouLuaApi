@@ -1,0 +1,67 @@
+---@class USTCharacterRescueOtherComp:UActorComponent
+---@field IsSelfRescueReady:fun():bool
+---@field IsOtherCharacterCanSpeedUpRescue:fun(OtherCharacter:ASTExtraBaseCharacter):bool
+---@field IsCanRescue:fun(RescuedPawn:ASTExtraBaseCharacter):bool
+---@field OnIsBeingSpeedUpRescueSpeedChanged:fun(IsBeingSpeedUpRescueState:bool)
+---@field ReportRescueData:fun(OwnerPawn:ASTExtraBaseCharacter,RescuedPawn:ASTExtraBaseCharacter)
+---@field RescueFinishImmediately:fun()
+---@field ManuallyNotifyHUD:fun()
+---@field UpdateRescueSpeed:fun(SpeedRatio:float)
+---@field ClientPlayerRefuse:fun(bResetRescue:bool,bResetCarry:bool)
+---@field ClientPlayerConfirm:fun(_RescueWho:ASTExtraBaseCharacter)
+---@field ServerPlayerConfirm:fun(_RescueWho:ASTExtraBaseCharacter)
+---@field PlayerConfirmToRescueServerSide:fun(_RescueWho:ASTExtraBaseCharacter)
+---@field PlayerConfirmToRescueClientSide:fun():bool
+---@field RescueSucImmediately:fun(Target:ASTExtraBaseCharacter,HealthAddtive:int32):bool
+---@field SetIsDisableRescue:fun(_bDisableRescue:bool)
+---@field GetNearDeathComponent:fun():USTCharacterNearDeathComp
+---@field GetPawnOwner:fun():ASTExtraBaseCharacter
+---@field BeCanRescuingSelf:fun():bool
+---@field GetRescueOtherDuration:fun():float
+---@field OnRescueOtherDurationRateChanged:fun(InAttrName:FName,CurValue:float)
+---@field CancelRescueingState:fun()
+---@field bCanRescueSelfAlways bool
+---@field RescueCannotBeInterrupt bool
+---@field WanderingRadius float
+---@field FanData FanPickerData
+---@field RescueOtherDuration float
+---@field RescueReduceTime float
+---@field ToTargetHealthAddtive float
+---@field bNeedCrouchWhenRescuing bool
+---@field RescuingSelfItemDefineIDs ULuaArrayHelper
+---@field RescuingSelfCDTimeSetting float
+---@field PromptIDInRescuingSelfCD int32
+---@field RescuingSelfCircleIndexLimited int32
+---@field PromptIDInBlueCircleRadius int32
+---@field RescuingRefuseTipsCD float
+---@field LogPeroidCount int32
+---@field bAutoRescueSelf bool
+---@field bSpeedUpRescueSelfWhenTeammateNear bool
+---@field TipsIDWhenSpeedUpOther int32
+---@field TipsCDWhenSpeedUpOther float
+---@field SpeedUpRescueSelfRatio float
+---@field SpeedUpRescueSelfDistance float
+---@field bAddBuffWhenRescueSuccess bool
+---@field SwitchToLastWeaponAfterRescueFinish bool
+---@field RescueSuccessBuffName FName
+---@field ShouldAddParticleWhenEnterLastBreath bool
+---@field ParticleTemplateToAddWhenEnterLastBreath UParticleSystem
+---@field ParticleToAddOffset FTransform
+---@field ParticleTemplateAttachSocket FName
+---@field bNeedSwitchPoseAfterRescueFinish bool
+---@field RescueFinishPoseState ESTEPoseState
+---@field bForceRescueSelf bool
+---@field OverrideRescueSelfText FString
+---@field RescueWho ASTExtraBaseCharacter
+---@field OnRescueSucceed ULuaMulticastDelegateOnRescueSucceed
+---@field OnRescueInterrupted ULuaMulticastDelegateOnRescueInterrupted
+---@field OnRescueStart ULuaMulticastDelegateOnRescueStart
+---@field OnRescueEnd ULuaMulticastDelegateOnRescueEnd
+---@field OnEnterLastBreathParticleAdd ULuaMulticastDelegateOnEnterLastBreathParticleAdd
+---@field PawnOwner_Private ASTExtraBaseCharacter
+---@field ParticleToAddWhenEnterLastBreath UParticleSystemComponent
+---@field CanBeSpeedUpRescueState bool
+---@field IsBeingSpeedUpRescueSpeed bool
+---@field bDisabledSwitchWeapon bool
+---@field CurrentSpeedUpRatio float
+---@field SpeedUpRescuePlayerStateSet ULuaSetHelper

@@ -1,0 +1,16 @@
+---@class UMobaHealthRecoverAttrSetDataAsset:UDataAsset
+---@field Moba_DL_HeroLevel FGameAttributeContainer
+---@field Moba_DL_HeroHpMax FGameAttributeContainer
+---@field Moba_DL_HeroHpMaxUpgrade FGameAttributeContainer
+---@field Moba_DL_HeroHpAddtion FGameAttributeContainer
+---@field Moba_DL_HeroHpAddtionReduce FGameAttributeContainer
+---@field Moba_DL_HeroHpScale FGameAttributeContainer
+---@field Moba_DL_HeroHpScaleReduce FGameAttributeContainer
+---@field Moba_DL_HeroAutoRecoveryHP FGameAttributeContainer
+---@field Moba_DL_HeroHpRecovery FGameAttributeContainer
+---@field Moba_DL_HeroHpRecoveryUpgrade FGameAttributeContainer
+---@field Moba_DL_HeroHpRecoveryAddtion FGameAttributeContainer
+---@field Moba_DL_HeroADHealthSteal FGameAttributeContainer
+---@field Moba_DL_HeroAPHealthSteal FGameAttributeContainer
+---@field Moba_DL_HeroHpRecoveryScale FGameAttributeContainer
+---@field Moba_DL_HeroHpRecoveryReduceScale FGameAttributeContainer

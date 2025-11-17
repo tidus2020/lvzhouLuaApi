@@ -1,0 +1,7 @@
+---@class USTExtraBuffAction_ReplaceCharAnim:USTExtraBuffAction
+---@field AnimDataList ULuaArrayHelper
+---@field AnimLayer EAnimLayerType
+---@field AnimListCompTag FName
+---@field bReplaceOrRestore bool
+---@field bRestoreOnReset bool
+---@field bRestoreOnUndo bool

@@ -1,0 +1,11 @@
+---@class AFracturedStaticMeshActor:AActor
+---@field Client_OnFragmentsHPChanged:fun(FragmentsIndex:ULuaArrayHelper,FragmentsChangedHP:ULuaArrayHelper,WorldImpactPoint:FVector,Radius:float)
+---@field Client_OnFragmentHPChanged:fun(FragmentIndex:int32,FragmentHP:float,WorldImpactPoint:FVector)
+---@field Server_OnActorRadiusHitAction:fun(SelfActor:AActor,OtherActor:AActor,WorldImpactPoint:FVector,Radius:float)
+---@field Server_OnActorHitAction:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field OnRep_FSMNetData:fun()
+---@field FracturedStaticMeshComponent UFracturedStaticMeshComponent
+---@field SingleFragmentHP float
+---@field EnableImpactDamage uint8
+---@field ImpactDamageValue float
+---@field FSMNetData FFStaticMeshNetData

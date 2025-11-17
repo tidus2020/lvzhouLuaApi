@@ -1,0 +1,1 @@
+---@class UAnimInstanceUpdateCondition_IsParachuteState:UAnimInstanceUpdateCondition

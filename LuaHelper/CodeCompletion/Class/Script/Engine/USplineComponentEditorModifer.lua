@@ -1,0 +1,2 @@
+---@class USplineComponentEditorModifer:UObject
+---@field ModifyPostion:fun(InPosition:FVector):FVector

@@ -1,0 +1,12 @@
+---@class UAnimToTextureHelperObjects:UDataAsset
+---@field BakeAnimSequences ULuaArrayHelper
+---@field SKM USkeletalMesh
+---@field SM UStaticMesh
+---@field SMAnimationMaterials ULuaArrayHelper
+---@field DataAsset UAnimToTextureDataAsset
+---@field BonePoseTex UTexture2D
+---@field BoneRotTex UTexture2D
+---@field BoneWeightsTex UTexture2D
+---@field bUseSKMPath bool
+---@field AssetDirectoryPath FString
+---@field SMName FString

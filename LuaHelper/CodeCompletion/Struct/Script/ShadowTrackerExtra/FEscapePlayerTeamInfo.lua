@@ -1,0 +1,3 @@
+---@class FEscapePlayerTeamInfo
+---@field TeamID int32
+---@field UIDList ULuaArrayHelper

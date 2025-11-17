@@ -1,0 +1,5 @@
+---@class UInterface_NonCommercialAvatar_AnimAdapt:UInterface
+---@field MarkMeshShiftCompensation:fun(InMeshShiftCompensationType:EMeshShiftCompensationType,InCompensationBaseSkelComp:USkeletalMeshComponent)
+---@field IsCustomMarkMeshShiftCompensation:fun():bool
+---@field SetMeshShiftCompensationConfig:fun(InMeshShiftCompensation:FBoneRetargetMeshShiftCompensation)
+---@field IsUseMeshShiftAdaptFeature:fun():bool

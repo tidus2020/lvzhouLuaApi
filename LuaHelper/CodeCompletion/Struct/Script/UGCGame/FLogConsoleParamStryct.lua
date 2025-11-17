@@ -1,0 +1,4 @@
+---@class FLogConsoleParamStryct
+---@field BindActor AActor
+---@field bContainChildren bool
+---@field BlockId FString

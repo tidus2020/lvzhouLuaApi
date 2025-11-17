@@ -1,0 +1,3 @@
+---@class FDesertStormMiniMapData
+---@field NormalIconID int32
+---@field GrayIconID int32

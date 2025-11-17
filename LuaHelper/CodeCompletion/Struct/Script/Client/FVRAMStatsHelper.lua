@@ -1,0 +1,6 @@
+---@class FVRAMStatsHelper
+---@field bIsValid bool
+---@field TotalDedicatedVRAM float
+---@field AppUsedVRAM float
+---@field OtherVRAM float
+---@field SafeThresholdVRAM float

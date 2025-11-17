@@ -1,0 +1,5 @@
+---@class FRandomRule
+---@field ItemIDs ULuaArrayHelper
+---@field ItemCounts ULuaArrayHelper
+---@field RuleID int32
+---@field Weight int32

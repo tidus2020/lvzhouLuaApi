@@ -1,0 +1,7 @@
+---@class EBlendableLocation
+---@field BL_AfterTonemapping int32
+---@field BL_BeforeTonemapping int32
+---@field BL_BeforeTranslucency int32
+---@field BL_ReplacingTonemapper int32
+---@field BL_AfterUI int32
+---@field BL_MAX int32

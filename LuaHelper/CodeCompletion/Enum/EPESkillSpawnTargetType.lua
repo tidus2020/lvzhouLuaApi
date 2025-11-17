@@ -1,0 +1,4 @@
+---@class EPESkillSpawnTargetType
+---@field E_PESKILL_SpawnTarget_Self int32
+---@field E_PESKILL_SpawnTarget_SelectTarget int32
+---@field E_PESKILL_SpawnTarget_SelectTransform int32

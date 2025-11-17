@@ -1,0 +1,7 @@
+---@class UPoseAsset:UAnimationAsset
+---@field PoseContainer FPoseDataContainer
+---@field bAdditivePose bool
+---@field BasePoseIndex int32
+---@field RetargetSource FName
+---@field SourceAnimation UAnimSequence
+---@field bOverridePoseNameFrom_0 bool

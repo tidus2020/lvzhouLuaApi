@@ -1,0 +1,8 @@
+---@class FInputActionKeyMapping
+---@field ActionName FName
+---@field Key FKey
+---@field bShift uint8
+---@field bCtrl uint8
+---@field bAlt uint8
+---@field bCmd uint8
+---@field KeySeq uint8

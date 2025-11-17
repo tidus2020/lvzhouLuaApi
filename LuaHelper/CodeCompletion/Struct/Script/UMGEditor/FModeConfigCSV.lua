@@ -1,0 +1,4 @@
+---@class FModeConfigCSV
+---@field ModeName FString
+---@field DisplayName FString
+---@field UsingBp FString

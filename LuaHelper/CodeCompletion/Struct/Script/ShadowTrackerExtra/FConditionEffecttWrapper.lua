@@ -1,0 +1,2 @@
+---@class FConditionEffecttWrapper
+---@field ConditionEffect UConditionEffect

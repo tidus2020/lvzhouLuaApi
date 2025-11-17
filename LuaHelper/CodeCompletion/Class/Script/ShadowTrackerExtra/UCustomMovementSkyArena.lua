@@ -1,0 +1,3 @@
+---@class UCustomMovementSkyArena:UCustomMovementFlying
+---@field GetMovementOwner:fun():USTCharacterMovementComponentBase
+---@field BP_ShouldProcessHitBlockedWhenInValidLandingSpot:fun(HitResult:FHitResult,TimeSlice:float,MoveDelta:FVector):bool

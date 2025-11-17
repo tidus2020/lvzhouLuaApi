@@ -1,0 +1,7 @@
+---@class FArtInsightZone
+---@field Cells ULuaArrayHelper
+---@field ZoneBox FBox
+---@field SizeX int32
+---@field SizeY int32
+---@field CellSize3D FVector
+---@field ZoneName FString

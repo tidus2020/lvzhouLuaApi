@@ -1,0 +1,5 @@
+---@class UMapVehicleIconWidget:UUAEUserWidget
+---@field ChangeRemoteControlIcon:fun()
+---@field ChangeVehicleIcon:fun()
+---@field curVehicleType ESTExtraVehicleType
+---@field CurRemoteControlPawnType ESTRemoteControlPawnType

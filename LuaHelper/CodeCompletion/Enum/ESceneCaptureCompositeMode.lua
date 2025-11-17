@@ -1,0 +1,4 @@
+---@class ESceneCaptureCompositeMode
+---@field SCCM_Overwrite int32
+---@field SCCM_Additive int32
+---@field SCCM_Composite int32

@@ -1,0 +1,5 @@
+---@class UUAESkillAction_ShowSkillPrompt:UUAESkillAction
+---@field LastTime float
+---@field PromptText FText
+---@field RelatedItemID int32
+---@field bShowWhenSpectating bool

@@ -1,0 +1,10 @@
+---@class ABigWorldGameMode:ABattleRoyalTrainingGameMode
+---@field ReceivePostLogin:fun(NewPlayer:APlayerController)
+---@field CheckIDIPStateInfoIsValid:fun(ActivityActorID:int32):bool
+---@field GetIDIPStateInfo:fun(ActivityActorID:int32):FIDIPActivityActorInfo
+---@field UnoccupiedPlayerStarts ULuaArrayHelper
+---@field bFindPlayerStartFirstTime bool
+---@field BigWorldCheckAliveCharactersPeriod float
+---@field CheckAliveCharactersRetryCount uint32
+---@field CheckAliveCharactersRetryCountExceptionThreshold uint32
+---@field BigWorldDynamicFeatureConfigs ULuaArrayHelper

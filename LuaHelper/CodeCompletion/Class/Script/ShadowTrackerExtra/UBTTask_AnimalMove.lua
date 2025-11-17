@@ -1,0 +1,16 @@
+---@class UBTTask_AnimalMove:UBTTask_MoveTo
+---@field MovePose EAnimalMovePose
+---@field bRestorePoseWhenFinished bool
+---@field bOpenCollisionDetect bool
+---@field CollisionDetectAdvancedTime float
+---@field CollisionDetectFreq float
+---@field bUseSweep bool
+---@field TraceChannel ECollisionChannel
+---@field bRandomAcceptableRadius bool
+---@field RandomAcceptableRadiusRange FVector2D
+---@field MoveWithOutPathFinding bool
+---@field MoveFailReviseLocationInterval float
+---@field MoveFailLocationSearchRadius float
+---@field bAsyncExecuteTask bool
+---@field bShowTargetLoc bool
+---@field bShowDetectLine bool

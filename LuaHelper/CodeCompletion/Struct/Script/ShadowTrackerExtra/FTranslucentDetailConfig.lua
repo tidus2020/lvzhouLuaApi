@@ -1,0 +1,5 @@
+---@class FTranslucentDetailConfig
+---@field TranslucentDepthWriteConfig FFeatureUsageScene
+---@field TwoPassTranslucentConfig FFeatureUsageScene
+---@field TwoPassTranslucentepthWriteConfig FFeatureUsageScene
+---@field TwoPassConfig FFeatureUsageScene

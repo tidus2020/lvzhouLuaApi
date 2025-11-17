@@ -1,0 +1,1 @@
+---@class UInternationalizationConditioningCommandlet:UGatherTextCommandletBase

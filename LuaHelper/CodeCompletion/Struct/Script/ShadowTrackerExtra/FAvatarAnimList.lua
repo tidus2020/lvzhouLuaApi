@@ -1,0 +1,2 @@
+---@class FAvatarAnimList
+---@field SlotAnims ULuaArrayHelper

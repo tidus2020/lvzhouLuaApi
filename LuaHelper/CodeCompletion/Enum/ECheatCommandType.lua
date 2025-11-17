@@ -1,0 +1,14 @@
+---@class ECheatCommandType
+---@field ECCT_None int32
+---@field ECCT_MoveToLocation int32
+---@field ECCT_SpawnVehicle int32
+---@field ECCT_AddItem int32
+---@field ECCT_DesignatedLocAirDrop int32
+---@field ECCT_DesignatedLocBombingZone int32
+---@field ECCT_FreeCameraMode int32
+---@field ECCT_SetInvincible int32
+---@field ECCT_SetPlayeProperty int32
+---@field ECCT_SetVehicleMaxRPMScale int32
+---@field ECCT_SetVehicleTorqueScale int32
+---@field ECCT_SetNeonCreation int32
+---@field ECCT_SetGlobalTimeDilation int32

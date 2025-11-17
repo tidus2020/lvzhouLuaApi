@@ -1,0 +1,4 @@
+---@class UTriggerAction_UnloadLevels:UTriggerAction
+---@field LevelNames ULuaArrayHelper
+---@field bUseLevelIDValidation bool
+---@field LevelIDs ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FVehilePawnAnimData
+---@field VehAnimType ECharacterVehicleAnimType
+---@field VehAnimSoftPtr UAnimationAsset

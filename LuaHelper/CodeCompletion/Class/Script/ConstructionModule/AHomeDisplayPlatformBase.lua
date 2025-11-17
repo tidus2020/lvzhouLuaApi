@@ -1,0 +1,9 @@
+---@class AHomeDisplayPlatformBase:AUAERegionActor
+---@field IsServer:fun():bool
+---@field GetRealPlayerController:fun():ASTExtraPlayerController
+---@field CalcAABB:fun(SkeletalMesh:USkeletalMesh,MeshComponent:USkinnedMeshComponent,LocalToWorld:FTransform):FBoxSphereBounds
+---@field RefreshBoneTransforms:fun(SkeletalMeshComponent:USkeletalMeshComponent)
+---@field TestConvertMeshesToStaticMesh:fun(HomeDisplayCharacterAvatarComponent:UHomeDisplayCharacterAvatarComponent,RootTransform:FTransform,InPackageName:FString):UStaticMesh
+---@field ConvertMeshesToStaticMesh:fun(InMeshComponents:ULuaArrayHelper,InRootTransform:FTransform,InPackageName:FString):UStaticMesh
+---@field SweepSingleByChannel:fun(OutHit:FHitResult,Start:FVector,End:FVector,Rot:FQuat,CollisionChannel:ECollisionChannel,InHalfSizeBox:FVector,IgnoredActors:ULuaArrayHelper):bool,FHitResult
+---@field Init:fun()

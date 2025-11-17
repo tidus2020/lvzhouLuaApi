@@ -1,0 +1,7 @@
+---@class FDebugVehicleSpawn
+---@field SpawnCount int32
+---@field SpawnTag FName
+---@field bSpawnAtLocation bool
+---@field SpawnLocation FVector
+---@field SpawnRotation FRotator
+---@field StartingPath FWaypointNetworkConnection

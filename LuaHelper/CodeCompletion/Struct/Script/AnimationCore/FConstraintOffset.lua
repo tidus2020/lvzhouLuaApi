@@ -1,0 +1,5 @@
+---@class FConstraintOffset
+---@field Translation FVector
+---@field Rotation FQuat
+---@field Scale FVector
+---@field Parent FTransform

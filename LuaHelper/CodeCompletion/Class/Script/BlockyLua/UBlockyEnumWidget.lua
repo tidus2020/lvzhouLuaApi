@@ -1,0 +1,5 @@
+---@class UBlockyEnumWidget:UUserWidget
+---@field SetResultWithName:fun(name:FName)
+---@field SetShowDisplayItems:fun(names:ULuaMapHelper)
+---@field LinkedSlotHost UBlockBase
+---@field HostWidget UBlockyGraphData

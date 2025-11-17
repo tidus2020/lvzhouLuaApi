@@ -1,0 +1,8 @@
+---@class FLobbyBigPlaneDecalData
+---@field DecalMaterial UMaterialInterface
+---@field DecalSortOrder int32
+---@field DecalSize FVector
+---@field bUseSocketTransform bool
+---@field DecalSocketName FName
+---@field DecalSocketOffsetTransform FTransform
+---@field DecalRelativeTransform FTransform

@@ -1,0 +1,11 @@
+---@class UMysteriousEscapePointComponent:UGameModeBaseComponent
+---@field TriggerMysteriousEscapePointInit:fun(InMysteriousEscapePoint:AActor)
+---@field TriggerPlayerEvacuate:fun(InTargetController:APlayerController,InEscapePointID:int32)
+---@field TriggerPlayerPayEscapeCash:fun(InTargetController:APlayerController,InEscapePointID:int32)
+---@field OnCircleStateChanged:fun(CircleIndex:int32,MaxCircleIndex:int32,CircleStatus:uint8)
+---@field OnGameEnterFinish:fun()
+---@field OnGameEnterFight:fun()
+---@field MysteriousEscapePointActiveCircleIndex int32
+---@field MysteriousEscapePointTerminateCircleIndex int32
+---@field MysteriousEscapePointPayCashID int32
+---@field MysteriousEscapePointPayCashCount int32

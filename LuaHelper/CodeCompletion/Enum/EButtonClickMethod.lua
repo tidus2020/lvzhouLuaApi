@@ -1,0 +1,5 @@
+---@class EButtonClickMethod
+---@field DownAndUp int32
+---@field MouseDown int32
+---@field MouseUp int32
+---@field PreciseClick int32

@@ -1,0 +1,3 @@
+---@class FAIFriendlyCampItem
+---@field CampID uint8
+---@field FriendlyCampList ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class EVehicleAcclerateType
+---@field NormalType int32
+---@field DriftAccelerate int32
+---@field NIOAccelerate int32
+---@field RaceStartAccelerate int32
+---@field WakeEffectAccelerate int32

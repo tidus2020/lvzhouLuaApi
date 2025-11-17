@@ -1,0 +1,3 @@
+---@class FEditorConfigBlenderAttributeSetCategoryData
+---@field CategoryName FName
+---@field Propertys ULuaArrayHelper

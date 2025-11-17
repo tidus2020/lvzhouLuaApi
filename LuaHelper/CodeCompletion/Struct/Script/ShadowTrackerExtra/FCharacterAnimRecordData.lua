@@ -1,0 +1,9 @@
+---@class FCharacterAnimRecordData
+---@field CharacterMeshList ULuaMapHelper
+---@field CharacterMeshCompList ULuaMapHelper
+---@field WeaponMeshObject UObject
+---@field WeaponMeshComponent UMeshComponent
+---@field SkeletalMeshCacheInfos ULuaMapHelper
+---@field RecordCharacter ASTExtraPlayerCharacter
+---@field RecordMasterComponent USkeletalMeshComponent
+---@field RecordMasterMesh USkeletalMesh

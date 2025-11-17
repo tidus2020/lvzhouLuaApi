@@ -1,0 +1,23 @@
+---@class FTOD_AtmosphereParameters
+---@field ScatteringColor FLinearColor
+---@field RayleighMultiplier float
+---@field MieMultiplier float
+---@field Brightness float
+---@field Contrast float
+---@field Directionality float
+---@field Haziness float
+---@field Fogginess float
+---@field FogBrightness float
+---@field Hack_SunFaceColor FLinearColor
+---@field HazinessColor FLinearColor
+---@field HorizontalColor FLinearColor
+---@field HorizontalZenithBias float
+---@field HorizontalZenithExp float
+---@field SkyLineHeight float
+---@field SkyLineColor FLinearColor
+---@field SkyLineExp float
+---@field SkyLineIntensity float
+---@field ZenithColor FLinearColor
+---@field NightHaziness float
+---@field NightColor FLinearColor
+---@field NightHazeColor FLinearColor

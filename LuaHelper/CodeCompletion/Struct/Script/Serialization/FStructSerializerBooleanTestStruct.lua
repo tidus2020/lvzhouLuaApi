@@ -1,0 +1,4 @@
+---@class FStructSerializerBooleanTestStruct
+---@field BoolFalse bool
+---@field BoolTrue bool
+---@field Bitfield uint32

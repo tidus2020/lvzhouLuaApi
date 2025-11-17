@@ -1,0 +1,64 @@
+---@class UWeatherSequenceController:UActorComponent
+---@field ClearPlayBacks:fun()
+---@field ClearActivatedEffects:fun()
+---@field GetCurrentBlendTime:fun():float
+---@field SetCurrentBlendTime:fun(InTime:float)
+---@field StopSkyboxBGM:fun(IsOnlySetTag:bool)
+---@field PlaySkyboxBGM:fun(IsOnlySetTag:bool)
+---@field StopSkyboxAppearance:fun()
+---@field PlaySkyboxAppearance:fun()
+---@field ResumeSkyboxBlend:fun()
+---@field PauseSkyboxBlend:fun()
+---@field OnWeatherSequenceChanged__DelegateSignature:fun(NewSequence:UWeatherSequence)
+---@field ChangeWeatherSequenceMultiFactor:fun(WeatherSequence:UWeatherSequence,Factor:float):bool
+---@field Contains:fun(WeatherSequence:UWeatherSequence):bool
+---@field GetPlayPercentage:fun(WeatherSequence:UWeatherSequence):float
+---@field GetHourOfDay:fun(WeatherSequence:UWeatherSequence):float
+---@field SetPlayRate:fun(NewPlayRate:float,WeatherSequence:UWeatherSequence)
+---@field GetPlayRate:fun(WeatherSequence:UWeatherSequence):float
+---@field GetPlayTime:fun(WeatherSequence:UWeatherSequence):float
+---@field IsClientControlled:fun(WeatherSequence:UWeatherSequence):bool
+---@field IsPlaying:fun(WeatherSequence:UWeatherSequence):bool
+---@field GetCurrentSequence:fun():UWeatherSequence
+---@field RemoveSkyBox:fun(InSkyBox:ASTExtraSkyBox)
+---@field AddSkyBox:fun(InSkyBox:ASTExtraSkyBox)
+---@field Resume:fun(WeatherSequence:UWeatherSequence)
+---@field Pause:fun(WeatherSequence:UWeatherSequence)
+---@field SeekEx:fun(WeatherSequence:UWeatherSequence,NewTimePosition:float,bReplicate:bool)
+---@field Seek:fun(WeatherSequence:UWeatherSequence,NewTimePosition:float)
+---@field UnloadParameters:fun(Key:FString)
+---@field ClientUnload:fun(WeatherSequence:UWeatherSequence)
+---@field Unload:fun(WeatherSequence:UWeatherSequence)
+---@field RefreshSkyboxParameters:fun(Key:FString,WeatherParameters:FWeatherParameters,Priority:int32,bIsNeedUpdate:bool)
+---@field LoadParameters:fun(Key:FString,WeatherParameters:FWeatherParameters,Priority:int32)
+---@field ClientLoad:fun(WeatherSequence:UWeatherSequence,BlendParameters:FBlendWeatherParameters)
+---@field Load:fun(WeatherSequence:UWeatherSequence,BlendParameters:FBlendWeatherParameters)
+---@field ReplicatedPlaybacks ULuaArrayHelper
+---@field WeatherParametersPlaybacks ULuaArrayHelper
+---@field SkyBox ASTExtraSkyBox
+---@field OwningPC ASTExtraPlayerController
+---@field ReplayComponent UWeatherSequenceReplayComponent
+---@field CurrentSequence UWeatherSequence
+---@field TranscriptPlaybacks ULuaArrayHelper
+---@field OldPresentationKey FWeatherPresentationKey
+---@field NumLoadParametersCalls uint32
+---@field ActivatedEffects ULuaArrayHelper
+---@field bReceivedBattleResult bool
+---@field PersistentBGM UAkAudioEvent
+---@field BGMHandle FWS_BGMHandle
+---@field OnWeatherSequenceChanged ULuaMulticastDelegateOnWeatherSequenceChanged
+---@field SourceWeatherParameters FWeatherParameters
+---@field BlendInOutParameters FBlendWeatherParameters
+---@field BlendInOutParametersMap ULuaMapHelper
+---@field BlendDeltaTime float
+---@field TickOBInterval float
+---@field TimeSecondsSinceLastTickOB float
+---@field bIsSpectatingOther bool
+---@field StashedPlaybacks ULuaArrayHelper
+---@field OnSkyboxBlendCompletedDelegate ULuaMulticastDelegateOnSkyboxBlendCompletedDelegate
+---@field OnSkyboxBlendOverHalfDelegate ULuaMulticastDelegateOnSkyboxBlendOverHalfDelegate
+---@field IsBlending bool
+---@field IsAlreadyHalfBlend bool
+---@field IsPauseBlend bool
+---@field CanPlayAppearance bool
+---@field CanPlayBGM bool

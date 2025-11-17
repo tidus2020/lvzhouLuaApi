@@ -1,0 +1,4 @@
+---@class EVertexColorImportOption
+---@field Replace int32
+---@field Ignore int32
+---@field Override int32

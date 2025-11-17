@@ -1,0 +1,5 @@
+---@class UAnimNotify_LobbyAlphaControl:UAnimNotify
+---@field bControlByStateName bool
+---@field StateName FName
+---@field AlphaValue float
+---@field FrameNum int32

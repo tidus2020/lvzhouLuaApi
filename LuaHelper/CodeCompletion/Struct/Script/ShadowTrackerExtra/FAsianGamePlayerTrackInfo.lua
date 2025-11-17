@@ -1,0 +1,3 @@
+---@class FAsianGamePlayerTrackInfo
+---@field LastLegal FAsianGamePlayerLastLegal
+---@field AsianGameTracks ULuaArrayHelper

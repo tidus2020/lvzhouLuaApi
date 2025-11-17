@@ -1,0 +1,10 @@
+---@class FRTEObjectImage
+---@field IsActorEnableTo bool
+---@field IsActorEnableForm bool
+---@field InstanceID int32
+---@field ItemID int32
+---@field ActorTransformTo FTransform
+---@field ActorTransformFrom FTransform
+---@field TargetActor AActor
+---@field ActorRotTo FRotator
+---@field ActorRotFrom FRotator

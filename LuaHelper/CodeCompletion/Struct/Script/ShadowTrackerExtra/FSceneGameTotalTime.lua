@@ -1,0 +1,4 @@
+---@class FSceneGameTotalTime
+---@field SceneGameTime int32
+---@field SceneIndex int32
+---@field Valid bool

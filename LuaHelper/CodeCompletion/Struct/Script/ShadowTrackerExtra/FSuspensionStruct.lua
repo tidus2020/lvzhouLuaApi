@@ -1,0 +1,7 @@
+---@class FSuspensionStruct
+---@field SuspensionSpringStrength float
+---@field SuspensionNaturalFrequency float
+---@field SuspensionSpringMaxDrop float
+---@field SuspensionSpringMaxCompression float
+---@field SuspensionSpringDamperRate float
+---@field TireForceOffset FVector

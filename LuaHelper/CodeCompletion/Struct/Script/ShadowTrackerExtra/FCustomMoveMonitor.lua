@@ -1,0 +1,8 @@
+---@class FCustomMoveMonitor
+---@field bIsOpen bool
+---@field ServerTimeAddit float
+---@field PunishTimeBias float
+---@field CheckInterval float
+---@field CheckDistanceThres float
+---@field LogToken int32
+---@field SkillLimits ULuaMapHelper

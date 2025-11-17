@@ -1,0 +1,4 @@
+---@class UUniversalTaskConditionNodeBlueprint:UUniversalTaskConditionNode
+---@field GetPinDescByPinIndexBlueprint:fun(Index:int32):FString
+---@field GetPinNumberBlueprint:fun():int32
+---@field IsSatisfyBlueprint:fun():bool

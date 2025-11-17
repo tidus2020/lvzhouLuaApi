@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateGameplayStateEnterHandle
+---@field Add:fun(Callback:fun(State:FGameplayTag),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(State:FGameplayTag),DelegateWrapper:UObject)

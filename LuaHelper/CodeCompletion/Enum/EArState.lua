@@ -1,0 +1,4 @@
+---@class EArState
+---@field AR_NORMAL int32
+---@field AR_TRANSACTION int32
+---@field AR_DUPLICATE int32

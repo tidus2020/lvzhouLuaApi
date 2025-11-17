@@ -1,0 +1,2 @@
+---@class FTransformSetter
+---@field Value FTransform

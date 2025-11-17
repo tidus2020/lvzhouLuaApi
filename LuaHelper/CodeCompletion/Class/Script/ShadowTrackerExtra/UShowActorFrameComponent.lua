@@ -1,0 +1,17 @@
+---@class UShowActorFrameComponent:UActorComponent
+---@field GetDetailsWidget:fun():UActorPositionWidget
+---@field DestroyFrameUI:fun()
+---@field CreateFrameUI:fun(ParamIfNecessary:int32):bool
+---@field FrameUITransformData FFrameUITransformData
+---@field FrameUI UMaterialBillboardComponent
+---@field TranslucentSortPriority int32
+---@field Material UMaterialInterface
+---@field DistanceToOpacityCurve UCurveFloat
+---@field bSizeIsInScreenSpace bool
+---@field DistanceToSizeCurve UCurveFloat
+---@field FrameDetailsUIPath FSoftClassPath
+---@field FrameDetailsParentWidgetName FString
+---@field FrameDetailsParentOuterName FString
+---@field BPFunction_WhenWidgetCreate FString
+---@field BPFunction_WhenWidgetDestroy FString
+---@field DetailsWidget UActorPositionWidget

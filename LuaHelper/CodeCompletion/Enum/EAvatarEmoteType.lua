@@ -1,0 +1,5 @@
+---@class EAvatarEmoteType
+---@field EAvatarEmote_Run int32
+---@field EAvatarEmote_Jump int32
+---@field EAvatarEmote_Climb int32
+---@field EAvatarEmote_AddHP1 int32

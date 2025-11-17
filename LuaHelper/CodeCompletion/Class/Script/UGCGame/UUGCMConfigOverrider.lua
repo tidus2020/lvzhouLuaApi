@@ -1,0 +1,26 @@
+---@class UUGCMConfigOverrider:UObject
+---@field OnEndCoverCapture:fun()
+---@field OnBeginCoverCapture:fun()
+---@field OnEditorStatusSet:fun(Status:EUGCMobileEditorStatus)
+---@field RecoverConfig:fun(CacheCVars:ULuaArrayHelper):ULuaArrayHelper
+---@field SetConfig:fun(CacheCVars:ULuaArrayHelper):ULuaArrayHelper
+---@field InitConfigByValue:fun(Settings:ULuaArrayHelper,CacheCVars:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field InitConfig:fun(Settings:ULuaArrayHelper,CacheCVars:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field UnListenMessages:fun()
+---@field ResetConfigInCurrentType:fun(CVarString:FString)
+---@field RecoverConfigInCurrentType:fun(CVarString:FString)
+---@field OnSceneTypeChange:fun(SceneType:EUGCMobileConfigOverrideStatus)
+---@field RecoverConfigs:fun()
+---@field InitConfigs:fun()
+---@field Init fun(WorldContextObject:UObject):UUGCMConfigOverrider
+---@field EditConfigSettings ULuaArrayHelper
+---@field PreviewConfigSettings ULuaArrayHelper
+---@field CaptureConfigSettings ULuaArrayHelper
+---@field EditConfigSettingsByValue ULuaArrayHelper
+---@field PreviewConfigSettingsByValue ULuaArrayHelper
+---@field CaptureConfigSettingsByValue ULuaArrayHelper
+---@field EditCacheInfo ULuaArrayHelper
+---@field PreviewCacheInfo ULuaArrayHelper
+---@field CaptureCacheInfo ULuaArrayHelper
+---@field CurrentType EUGCMobileConfigOverrideStatus
+---@field STEGameInstance USTExtraGameInstance

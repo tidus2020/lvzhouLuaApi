@@ -1,0 +1,9 @@
+---@class FInputSlateEvent
+---@field CurrentFrameIndex int32
+---@field CurrentDelta double
+---@field EventType ESlateEventType
+---@field PointerIndex int32
+---@field UserIndex int32
+---@field TouchForce float
+---@field PositionInScreen FVector2D
+---@field LastPositionInScreen FVector2D

@@ -1,0 +1,3 @@
+---@class FIceEngravingStage
+---@field DamageThreshold float
+---@field MeshAsset UStaticMesh

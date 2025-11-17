@@ -1,0 +1,5 @@
+---@class EHomeNpcOptionType
+---@field Default int32
+---@field Infomation int32
+---@field Dialogue int32
+---@field Function int32

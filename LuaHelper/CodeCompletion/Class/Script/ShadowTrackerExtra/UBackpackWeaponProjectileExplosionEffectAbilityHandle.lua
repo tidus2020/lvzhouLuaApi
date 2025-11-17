@@ -1,0 +1,4 @@
+---@class UBackpackWeaponProjectileExplosionEffectAbilityHandle:UBackpackWeaponProjectileAbilityHandle
+---@field ExplosionTemplate UClass
+---@field ExplosionTemplateInAir UClass
+---@field ExplosionTemplateInWater UClass

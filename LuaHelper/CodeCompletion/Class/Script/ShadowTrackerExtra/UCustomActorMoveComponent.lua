@@ -1,0 +1,40 @@
+---@class UCustomActorMoveComponent:UActorComponent
+---@field GetClientSimulateMoveTime:fun():float
+---@field GetClientMoveTime:fun():float
+---@field SetCustomCurveIndex:fun(CurveIndex:int32)
+---@field IsMoving:fun():bool @生效范围：SC; 获取Actor是否在移动; return 是否在移动
+---@field LookForward:fun()
+---@field SetActorRotator:fun(InRot:FRotator)
+---@field SetActorPosition:fun(InPos:FVector)
+---@field SetSplineComponent:fun(InSplineComp:USplineComponent)
+---@field SetMoveStartTime:fun(StartTime:float)
+---@field SetPosition:fun(InStart:FVector,InEnd:FVector) @生效范围：S; 设置移动的起始点和终点; @param InStart 起点; @param InEnd 终点
+---@field SetGlideTime:fun(GlideTime:float)
+---@field SetMoveSpeed:fun(InSpeed:float) @生效范围：S; 设置移动速度; @param InSpeed 速度
+---@field StopMove:fun() @生效范围：S; 结束移动
+---@field StartMoveClient:fun()
+---@field StartMove:fun() @生效范围：S; 开始移动
+---@field OnUpdateAvatarPosWithoutAcceleration:fun(LerpTime:float)
+---@field ClientActiveBeCustom bool
+---@field ClientStopMoveToDestin bool
+---@field ActorStartLookToForward bool
+---@field ActorForwardDir ECustomActorForwardDir
+---@field MoveSpeed float
+---@field Acceleration float
+---@field UseAcceleration bool
+---@field UseNewAcceleration bool
+---@field RepTime float
+---@field PosCustomCurveList ULuaArrayHelper
+---@field PosCustomCurvePlayRate ULuaArrayHelper
+---@field bCurveMoveBaseonParentRelative bool
+---@field bClientDelayOneFrameUpdatePosition bool
+---@field AnimCurve UCurveFloat
+---@field ClientNeedJumpIntervalTime float
+---@field ClientTimeScaleRange FVector2D
+---@field TimeScaleLerpRange FVector2D
+---@field TimeScaleUseLerp bool
+---@field LerpMoveInfo FCustomActorLerpMoveInfo
+---@field ActorMoveEvent ULuaMulticastDelegateActorMoveEvent @ 移动状态改变事件委托;@param bIsMove 是否正在移动
+---@field UseGlideTimeReplaceSpeed bool
+---@field GlideTime float
+---@field CurrentMoveTime float

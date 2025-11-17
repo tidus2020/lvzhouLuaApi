@@ -1,0 +1,5 @@
+---@class USTExtraBuffAction_ActionWithConditions:USTExtraBuffAction
+---@field Conditions ULuaArrayHelper
+---@field IsUseFirstConditionResultToUpdate bool
+---@field Actions ULuaArrayHelper
+---@field FalseActions ULuaArrayHelper

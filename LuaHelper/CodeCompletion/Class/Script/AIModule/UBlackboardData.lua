@@ -1,0 +1,5 @@
+---@class UBlackboardData:UDataAsset
+---@field Parent UBlackboardData
+---@field ParentKeys ULuaArrayHelper
+---@field Keys ULuaArrayHelper
+---@field bHasSynchronizedKeys uint8

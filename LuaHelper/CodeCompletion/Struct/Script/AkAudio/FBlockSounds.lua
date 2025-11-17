@@ -1,0 +1,3 @@
+---@class FBlockSounds
+---@field TargetEvent UAkAudioEvent
+---@field bIsGlobal bool

@@ -1,0 +1,3 @@
+---@class UUNGCondition_HaveDefineIDStuff:USTNewbieGuideConditionBase
+---@field LowDefineID int32
+---@field HighDefineID int32

@@ -1,0 +1,69 @@
+---@class UNewFPPAnimFMObj_Weapon:USTExtraAnimFMObj_Weapon
+---@field HandEventOnFireMontagePlayShellDropFX:fun()
+---@field OnWeaponPartsEquipped:fun(WeaponSlotID:int32,IsEquipped:bool)
+---@field OnWeaponAvatarMeshChanged:fun(ChangeEventFrom:UAvatarComponent)
+---@field UpdateMeshToPrerequisiteWeapon:fun(InSet:bool)
+---@field UpdateDestinReloadOffsetLeftHand:fun()
+---@field HandlePlayerScopeIn:fun(bIsBegin:bool)
+---@field HandleLocalForceFinishSwitchWeapon:fun()
+---@field HandlePlayerPickUp:fun(SelfRef:ASTExtraBaseCharacter)
+---@field PlayPostReloadWeaponAnimation:fun(RemainBulletNumToReload:int32)
+---@field HandleWeaponPropSlotChange:fun(Slot:ESurviveWeaponPropSlot)
+---@field HandleWeaponFireModeChange:fun(Weapon:ASTExtraShootWeapon)
+---@field HandlePostLocalEquipWeapon:fun(IsEquip:bool,SelfRef:AActor,Weapon:ASTExtraWeapon)
+---@field HandlePlayerWeaponStateChanged:fun(NewState:EFreshWeaponStateType)
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field fReloadInterruptedBlendTime float
+---@field fReloadBufferToleranceTime float
+---@field e_LastWeaponState EFreshWeaponStateType
+---@field FireMontage UAnimMontage
+---@field PlayShellDropFireMontage UAnimMontage
+---@field FireMontagePlayShellDropFXName FString
+---@field f_FireMontagePlayShellDropFXDelayTime float
+---@field FireMontagePlayShellDropFXHandle FTimerHandle
+---@field b_C_IsWeaponReloading bool
+---@field CurrentReloadMontage UAnimMontage
+---@field ReloadBulletCachedRPCNUM int32
+---@field IsSetCustomPlayInfo bool
+---@field bIsWeaponFiring bool
+---@field b_C_UseSightTypeFireAlpha bool
+---@field f_C_SightTypeFireAlpha float
+---@field f_C_SightTypeBoltAlpha float
+---@field UseScopeFireSightTypeMap ULuaMapHelper
+---@field UseScopeBoltSightTypeMap ULuaMapHelper
+---@field ReloadOffsetUseRelative bool
+---@field UsePrerequisite bool
+---@field DestinReloadOffsetLeftHandLocation FVector
+---@field DestinReloadOffsetLeftHandRotation FRotator
+---@field CurrentReloadOffsetLeftHandLocation FVector
+---@field CurrentReloadOffsetLeftHandRotation FRotator
+---@field ReloadLeftHandOffsetName FName
+---@field PrerequisiteNewFPPWeaponMesh UMeshComponent
+---@field PrerequisiteNewFPPWeaponRoot USceneComponent
+---@field f_C_FireModeAlphaADS float
+---@field b_HasShootWeapon bool
+---@field b_HasGrenadeWeapon bool
+---@field f_C_FireModeAlpha float
+---@field b_IsInspectingWeaponLast bool
+---@field bIsDoingSkill bool
+---@field bUseDoingSkillRotatorOffset bool
+---@field bCheckUnEquipAnimPlaying bool
+---@field fCheckUnEquipAnimPlayingTime float
+---@field bUseDoingSkillRotatorOffsetBlendInTime float
+---@field bUseDoingSkillRotatorOffsetDelayTimePercent float
+---@field bUseDoingSkillRotatorOffsetDelayTime float
+---@field bUseDoingSkillRotatorOffsetBlendInTimeShort float
+---@field bUseDoingSkillRotatorOffsetBlendInTimeLone float
+---@field IgnoreCheckSkillClassName ULuaArrayHelper
+---@field IgnoreSwitchToEmpty bool
+---@field IgnoreSwitchToEmptyTime float
+---@field IgnoreSwitchToEmptySkillClassName ULuaArrayHelper
+---@field bIsPlayLeftFire bool
+---@field bIsPlayingWeaponSwitch bool
+---@field PlayWeaponSwitchAnimPercent float
+---@field LastTargetAnimType ECharacterNewFPPAnimType
+---@field SwitchAnimData FPlayerAnimData
+---@field SwitchAnimMontage UAnimMontage
+---@field SwitchWeaponMontage UAnimMontage
+---@field LastCharEquipWeaponMontage UAnimMontage
+---@field LastCharEquipWeapon ASTExtraWeapon

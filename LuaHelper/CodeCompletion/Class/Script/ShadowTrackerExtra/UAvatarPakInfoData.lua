@@ -1,0 +1,6 @@
+---@class UAvatarPakInfoData:UDataAsset
+---@field AvatarIDs ULuaArrayHelper
+---@field PakInfos ULuaArrayHelper
+---@field RelatedIDs ULuaArrayHelper
+---@field MainIDIndexs ULuaArrayHelper
+---@field AssetLabelPaths ULuaArrayHelper

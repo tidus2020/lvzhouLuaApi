@@ -1,0 +1,10 @@
+---@class UFlareGunCrossHairComponent:UCrossHairComponent
+---@field fadeInSpeed float
+---@field fadeOutSpeed float
+---@field fadeScaleMin float
+---@field fadeScaleMax float
+---@field fadeColorAlphaMin float
+---@field fadeColorAlphaMax float
+---@field DisableTexturePath FSoftObjectPath
+---@field bDisableInHouse bool
+---@field DisableTexture UTexture2D

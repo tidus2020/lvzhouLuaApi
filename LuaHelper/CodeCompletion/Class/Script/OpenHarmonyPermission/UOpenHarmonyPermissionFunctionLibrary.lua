@@ -1,0 +1,5 @@
+---@class UOpenHarmonyPermissionFunctionLibrary:UBlueprintFunctionLibrary
+---@field IsNotificationEnabled fun():bool
+---@field OpenPermissionsInSystemSettings fun()
+---@field AcquirePermissions fun(permissions:ULuaArrayHelper)
+---@field CheckPermission fun(permission:FString):bool

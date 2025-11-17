@@ -1,0 +1,29 @@
+---@class UMeleeCombatComponent:UActorComponent
+---@field OnClientSwitchToNewServerDelegate:fun()
+---@field ResetData:fun()
+---@field OnRep_MeleeCombatPhaseInfo:fun(MeleeCombatPhaseInfo:FMeleeCombatPhaseInfo):FMeleeCombatPhaseInfo
+---@field OnRep_MeleeCombatHitInfo:fun(MeleeCombatHitInfo:FMeleeCombatHitInfo):FMeleeCombatHitInfo
+---@field OnRep_EndedAttackKey:fun(EndedAttackKey:uint8)
+---@field ServerNotifyRandomSeed:fun(Seed:int32)
+---@field OnceAttackFinished:fun()
+---@field AttackOnce:fun(AttackPhase:int32)
+---@field CanAttack:fun():bool
+---@field ClientForceStopAttack:fun(_AttackKey:uint8)
+---@field ServerMeleeAttackRelease:fun()
+---@field ServerStartAttack:fun(_AttackKey:uint8,bAttackOnce:bool)
+---@field ServerInterrputAttack:fun()
+---@field ClientEndAttack:fun()
+---@field ClientStartAttack:fun(bAttackOnce:bool)
+---@field EquipMeleeWeaponDelegate__DelegateSignature:fun(WeaponActor:AActor,WeaponOwner:ASTExtraBaseCharacter)
+---@field FistCombatData FMeleeCombatData
+---@field WeaponCombatData FMeleeCombatData
+---@field bUseWeaponCombatData bool
+---@field DamageTypeClass UClass
+---@field AttackInterval float
+---@field bPressedAttackButton bool
+---@field OnEquipMeleeWeapon ULuaMulticastDelegateOnEquipMeleeWeapon
+---@field OnUnEquipMeleeWeapon ULuaMulticastDelegateOnUnEquipMeleeWeapon
+---@field CachedCharacterPtr ASTExtraBaseCharacter
+---@field CurCombatPhaseData FMeleeCombatPhaseData
+---@field PickedResultTargets ULuaArrayHelper
+---@field Origin FVector

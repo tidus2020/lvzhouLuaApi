@@ -1,0 +1,5 @@
+---@class ECustomDepthStencil
+---@field Disabled int32
+---@field Enabled int32
+---@field EnabledOnDemand int32
+---@field EnabledWithStencil int32

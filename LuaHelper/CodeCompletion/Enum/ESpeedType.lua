@@ -1,0 +1,4 @@
+---@class ESpeedType
+---@field ESpeedType_All int32
+---@field ESpeedType_Horizontal int32
+---@field ESpeedType_Vertical int32

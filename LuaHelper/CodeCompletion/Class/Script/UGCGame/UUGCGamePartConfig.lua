@@ -1,0 +1,6 @@
+---@class UUGCGamePartConfig:UPrimaryDataAsset
+---@field GamePartName FName @GamePart名称
+---@field DependentGameParts ULuaArrayHelper @依赖的的GamePart列表
+---@field GlobalActorClass UClass @GlobalActor类配置
+---@field bAllowGlobalActorClassOverride bool
+---@field PlayerComponentConfigs ULuaArrayHelper @GamePart PlayerComponent配置列表

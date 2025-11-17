@@ -1,0 +1,3 @@
+---@class FWeaponAttachFit
+---@field GunID int32
+---@field AttachID int32

@@ -1,0 +1,9 @@
+---@class FGLauncherLoginInfo
+---@field Channel FString
+---@field Token FString
+---@field UserName FString
+---@field OpenId FString
+---@field TokenExpire int64
+---@field MapleUrl FString
+---@field pf FString
+---@field pfKey FString

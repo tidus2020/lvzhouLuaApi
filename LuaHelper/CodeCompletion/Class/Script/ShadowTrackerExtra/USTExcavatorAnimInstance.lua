@@ -1,0 +1,21 @@
+---@class USTExcavatorAnimInstance:USTVehicleAnimInstance
+---@field GetShouldBucketIK:fun():bool
+---@field SimpleFloat:fun(Cur:float):float
+---@field HandleTargetFloat:fun(Cur:float,Tar:float):float
+---@field LerpPose:fun(CurRot:FRotator,TargetRot:FRotator,DeltaTime:float,RotType:EMachanicalRotType,PoseType:EExcavatorPoseType):FRotator
+---@field LocalControlExtendLerpSpeed float
+---@field LocalControlRollLerpSpeed float
+---@field LocalControlPitchLerpSpeed float
+---@field LocalControlYawLerpSpeed float
+---@field RepLerpSpeed float
+---@field CurForearmRotator FRotator
+---@field CurUpperarmRotator FRotator
+---@field CurLeftBehindClawRotator FRotator
+---@field CurRightBehindClawRotator FRotator
+---@field CurLeftFrontLegRotator FRotator
+---@field CurRightFrontLegRotator FRotator
+---@field CurBucketRotator FRotator
+---@field CurLeftBehindLegRotator FRotator
+---@field CurRightBehindLegRotator FRotator
+---@field CurForearmLocOffset float
+---@field ShouldBucketIK bool

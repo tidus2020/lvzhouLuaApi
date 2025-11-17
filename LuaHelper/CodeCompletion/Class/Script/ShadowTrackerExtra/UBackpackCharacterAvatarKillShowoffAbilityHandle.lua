@@ -1,0 +1,6 @@
+---@class UBackpackCharacterAvatarKillShowoffAbilityHandle:UBackpackCharacterAvatarAbilityHandle
+---@field ClientRestoreFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ClientModifyFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ServerRestoreFocusTarget:fun()
+---@field ServerModifyFocusTarget:fun()
+---@field KillShowEffectMap ULuaMapHelper

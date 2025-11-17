@@ -1,0 +1,5 @@
+---@class UUAESkillAction_ShowPromptToAllPlayer:UUAESkillAction
+---@field ShowPromptToTeammateAndSameCampPlayer bool
+---@field PromptIDToTeammateAndSameCampPlayer int32
+---@field ShowPromptToEnemyPlayer bool
+---@field PromptIDToEnemyPlayer int32

@@ -1,0 +1,12 @@
+---@class AScaleGizmo:ABaseGizmo
+---@field ScaleGizmoScaleGizmoScene:fun(ReferenceLocation:FVector,ReferenceLookDirection:FVector,FieldOfView:float,DeltaTransform:FTransform,Domain:ETransformationDomain,SelectedActor:AActor)
+---@field ScaleGizmoGetDeltaTransform:fun(LookingVector:FVector,RayStartPoint:FVector,RayEndPoint:FVector,Domain:ETransformationDomain,DragDomain:ETransformationDomain,Offset:FVector):FTransform
+---@field ScaleGizmoGetSnappedTransform:fun(outFinalDeltaBetweenTarAndSnapDelta:FTransform,DeltaTransform:FTransform,Domain:ETransformationDomain,SnappingValue:float):FTransform,FTransform
+---@field HideGizmoAxis:fun(HideAxis:ETransformationDomain)
+---@field ResetAxisScale:fun()
+---@field ScalingFactor float
+---@field AxisScalingFactor float
+---@field XY_PlaneBox UBoxComponent
+---@field YZ_PlaneBox UBoxComponent
+---@field XZ_PlaneBox UBoxComponent
+---@field XYZ_Sphere USphereComponent

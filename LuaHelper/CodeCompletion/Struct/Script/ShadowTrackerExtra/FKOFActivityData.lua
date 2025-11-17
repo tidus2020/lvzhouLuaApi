@@ -1,0 +1,11 @@
+---@class FKOFActivityData
+---@field ActivityHealth float
+---@field ReActivityHealthTime float
+---@field HitInterval float
+---@field SwimParticleOffset float
+---@field ActivityHealthOverAudio UAkAudioEvent
+---@field ActivityHealthOverParticle UParticleSystem
+---@field ActivityHealthHitParticle UParticleSystem
+---@field ActivityHealthOverAnim UAnimationAsset
+---@field ActivityHealthHitAnim UAnimationAsset
+---@field NeedHitAnim bool

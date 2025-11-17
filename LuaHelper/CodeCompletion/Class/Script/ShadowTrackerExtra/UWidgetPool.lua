@@ -1,0 +1,2 @@
+---@class UWidgetPool:UObject
+---@field WidgetMap ULuaMapHelper

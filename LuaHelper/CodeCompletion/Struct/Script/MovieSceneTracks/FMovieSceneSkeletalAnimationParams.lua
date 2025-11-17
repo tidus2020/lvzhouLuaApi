@@ -1,0 +1,14 @@
+---@class FMovieSceneSkeletalAnimationParams
+---@field Animation UAnimSequenceBase
+---@field StartOffset float
+---@field EndOffset float
+---@field PlayRate float
+---@field bReverse uint8
+---@field SlotName FName
+---@field Weight FRichCurve
+---@field BlendOutTime float
+---@field bClearPose uint8
+---@field bSetSequenceEvalReinitStartPosition uint8
+---@field bApplySubAnim uint8
+---@field ApplyAvatarSlot ULuaArrayHelper
+---@field DisableBoneResolve ULuaArrayHelper

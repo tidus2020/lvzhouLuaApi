@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarBodyTypeDirtyDelegate
+---@field Add:fun(Callback:fun(InOldBodyType:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InOldBodyType:int32),DelegateWrapper:UObject)

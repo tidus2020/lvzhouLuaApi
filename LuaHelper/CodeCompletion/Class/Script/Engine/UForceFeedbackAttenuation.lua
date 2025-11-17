@@ -1,0 +1,2 @@
+---@class UForceFeedbackAttenuation:UObject
+---@field Attenuation FForceFeedbackAttenuationSettings

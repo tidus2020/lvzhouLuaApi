@@ -1,0 +1,10 @@
+---@class EMapExOpenState
+---@field None int32
+---@field Closed int32
+---@field SeasonTask int32
+---@field CampTool int32
+---@field Action int32
+---@field EscapeTask int32
+---@field CommonTab int32
+---@field CommonTab1 int32
+---@field NewTabs int32

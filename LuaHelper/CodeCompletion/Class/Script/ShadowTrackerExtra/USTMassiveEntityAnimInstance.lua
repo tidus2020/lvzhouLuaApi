@@ -1,0 +1,13 @@
+---@class USTMassiveEntityAnimInstance:UAnimInstance
+---@field BP_SetEntityState:fun(EntityState:eEntityState)
+---@field BP_ClearEntityState:fun(EntityState:eEntityState)
+---@field BP_HasEntityState:fun(EntityState:eEntityState):bool
+---@field MemberAnimState eEntityMemberAnimationState
+---@field MemberNearDeathTime float
+---@field MinWalkSpeed float
+---@field MinRunSpeed float
+---@field MaxRefreshAnimDeltaTime float
+---@field MemberHitTime float
+---@field bDead bool
+---@field HitTime float
+---@field RefreshAnimDeltaTime float

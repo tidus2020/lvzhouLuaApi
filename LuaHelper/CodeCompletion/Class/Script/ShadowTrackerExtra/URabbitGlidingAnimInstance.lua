@@ -1,0 +1,8 @@
+---@class URabbitGlidingAnimInstance:USubExtraAnimInstanceBase
+---@field CalculateGlidingAnimParamC:fun(DeltaTime:float)
+---@field Config_SreenTrunRadioCurveC UCurveFloat
+---@field OwnerBaseCharacterC ASTExtraBaseCharacter
+---@field TransformedVelocityC FVector
+---@field LastScreenLookLocC FVector2D
+---@field LastVelocityDegreesC float
+---@field CurVelocityDegreesC float

@@ -1,0 +1,4 @@
+---@class UUAESkillAction_DestroyActor:USTExtraBuffAction
+---@field TargetKey FUAEBlackboardKeySelector
+---@field DestroyActorPermission UDestroyActorPermission
+---@field RemaingLifeSpan float

@@ -1,0 +1,4 @@
+---@class FAIAttrObserver
+---@field AttrType EAITriggerAttrType
+---@field CompareType EAIAttrCompareType
+---@field ComparePercentValue int32

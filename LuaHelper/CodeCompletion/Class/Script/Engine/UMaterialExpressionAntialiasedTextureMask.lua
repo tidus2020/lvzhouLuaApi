@@ -1,0 +1,3 @@
+---@class UMaterialExpressionAntialiasedTextureMask:UMaterialExpressionTextureSampleParameter2D
+---@field Threshold float
+---@field Channel ETextureColorChannel

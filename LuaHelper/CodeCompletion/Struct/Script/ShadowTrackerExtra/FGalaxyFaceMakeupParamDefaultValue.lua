@@ -1,0 +1,3 @@
+---@class FGalaxyFaceMakeupParamDefaultValue
+---@field Command FString
+---@field DefaultValue FString

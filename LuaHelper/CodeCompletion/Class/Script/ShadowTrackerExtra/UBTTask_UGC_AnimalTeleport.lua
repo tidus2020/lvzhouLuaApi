@@ -1,0 +1,18 @@
+---@class UBTTask_UGC_AnimalTeleport:UBTTaskNode
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field TeleportRange FVector2D
+---@field FindFloorTraceChannel ECollisionChannel
+---@field FindFloorQueryMobilityType EOverrideQueryMobilityType
+---@field FindFloorHeightOffsetUp float
+---@field FindFloorHeightOffsetDown float
+---@field bDoNavmeshProjectTest bool
+---@field ProjectFilterClass UClass
+---@field bAllowPointInWater bool
+---@field bAllowPointInHouse bool
+---@field ValidTargetLocZOffset float
+---@field TargetLocZOffset float
+---@field TryFindLocNum int32
+---@field bCheckOriginLocHasPlayer bool
+---@field OriginCheckRadius float
+---@field bCheckDestLocHasPlayer bool
+---@field DestCheckRadius float

@@ -1,0 +1,2 @@
+---@class UNumFromTo:UExeSequencerBase
+---@field IconBrush UBrushData

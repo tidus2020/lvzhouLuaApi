@@ -1,0 +1,5 @@
+---@class EBlendSpaceAxis
+---@field BSA_None int32
+---@field BSA_X int32
+---@field BSA_Y int32
+---@field BSA_Max int32

@@ -1,0 +1,4 @@
+---@class EPESkillCDType
+---@field CDT_NONE int32
+---@field CDT_Timer int32
+---@field CDT_Energy int32

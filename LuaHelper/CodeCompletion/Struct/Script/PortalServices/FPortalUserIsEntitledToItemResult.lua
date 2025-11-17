@@ -1,0 +1,4 @@
+---@class FPortalUserIsEntitledToItemResult
+---@field ItemId FString
+---@field IsEntitled bool
+---@field RetrievedFromCacheLevel EEntitlementCacheLevelRetrieved

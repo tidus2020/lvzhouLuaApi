@@ -1,0 +1,4 @@
+---@class UChangeSpringArmComponent:UActorComponent
+---@field DisableCustomCameraData:fun(pawn:ASTExtraPlayerCharacter)
+---@field EnableCustomCameraData:fun(pawn:ASTExtraPlayerCharacter):bool
+---@field CameraData FCameraOffsetData

@@ -1,0 +1,3 @@
+---@class EMovieSceneCompletionMode
+---@field KeepState int32
+---@field RestoreState int32

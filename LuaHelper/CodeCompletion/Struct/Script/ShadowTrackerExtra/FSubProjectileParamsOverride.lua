@@ -1,0 +1,7 @@
+---@class FSubProjectileParamsOverride
+---@field bOverrideSpeedConfig bool
+---@field Speed float
+---@field GravityScale float
+---@field bOverrideDamageConfig bool
+---@field DamageValueWrapper FGameMagnitudeWrapper
+---@field DamageTypeData FRestrictedDamageTypeData

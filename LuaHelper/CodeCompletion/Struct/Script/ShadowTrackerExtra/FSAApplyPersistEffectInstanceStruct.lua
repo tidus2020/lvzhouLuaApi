@@ -1,0 +1,2 @@
+---@class FSAApplyPersistEffectInstanceStruct
+---@field PersistEffectInstance UPersistEffectBase

@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnGameModeDamageModifyDelegate
+---@field Add:fun(Callback:fun(InDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,VictimController:AController,DamageCauser:AActor,ReturnValue:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InDamage:float,DamageEvent:FDamageEvent,EventInstigator:AController,VictimController:AController,DamageCauser:AActor,ReturnValue:float),DelegateWrapper:UObject)

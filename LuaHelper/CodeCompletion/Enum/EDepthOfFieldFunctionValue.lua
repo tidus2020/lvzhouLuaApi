@@ -1,0 +1,6 @@
+---@class EDepthOfFieldFunctionValue
+---@field TDOF_NearAndFarMask int32
+---@field TDOF_NearMask int32
+---@field TDOF_FarMask int32
+---@field TDOF_CircleOfConfusionRadius int32
+---@field TDOF_MAX int32

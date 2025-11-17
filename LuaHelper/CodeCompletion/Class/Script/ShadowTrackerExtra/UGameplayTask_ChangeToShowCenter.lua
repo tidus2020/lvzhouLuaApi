@@ -1,0 +1,4 @@
+---@class UGameplayTask_ChangeToShowCenter:UUAEGameplayTask
+---@field GameplayTask_ChangeToShowCenter fun(TaskOwner:UObject,ActivityActor:AActivityBaseActor,ShowCenterConfig:FGameplayTask_ShowBindConfig):UGameplayTask_ChangeToShowCenter
+---@field ShowBindDatas ULuaArrayHelper
+---@field ActivityActor AActivityBaseActor

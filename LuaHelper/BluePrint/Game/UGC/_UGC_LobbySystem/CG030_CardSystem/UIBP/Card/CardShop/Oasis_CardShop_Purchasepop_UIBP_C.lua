@@ -1,0 +1,20 @@
+---@class Oasis_CardShop_Purchasepop_UIBP_C:UUAEUserWidget
+---@field DX_In UWidgetAnimation
+---@field BtnClose UButton
+---@field Common_UIPopupBG_C_2 Common_UIPopupBG_C
+---@field Image_Bg_Default UImage
+---@field Image_Money UImage
+---@field Image_Quality UImage
+---@field ImageEx_Icon UImageEx
+---@field IsOwned UTextBlock
+---@field Money_Type_Img1 UImage
+---@field NewButton_Buy UNewButton
+---@field NewButton_Number UNewButton
+---@field Text_MoneyCost UTextBlock
+---@field TextBlock_Desc UUTRichTextBlock
+---@field TextBlock_Money UTextBlock
+---@field TextBlock_Name UTextBlock
+---@field TextBlock_Number UTextBlock
+---@field Title UTextBlock
+---@field UGCM_But01_UIBP UGCM_But01_UIBP_C
+---@field UGCM_Message_PopupsBG1_UIBP UGCM_Message_PopupsBG1_UIBP_C

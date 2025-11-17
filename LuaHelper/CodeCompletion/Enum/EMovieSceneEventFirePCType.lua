@@ -1,0 +1,5 @@
+---@class EMovieSceneEventFirePCType
+---@field None int32
+---@field Local int32
+---@field DS int32
+---@field All int32

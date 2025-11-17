@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_CopyPoseFromRemapping:UAnimGraphNode_Base
+---@field Node FAnimNode_CopyPoseFromRemapping

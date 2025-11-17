@@ -1,0 +1,7 @@
+---@class EMeleeDamageSubType
+---@field Fist int32
+---@field Cowbar int32
+---@field Pan int32
+---@field Machete int32
+---@field Sickle int32
+---@field BoxGlove int32

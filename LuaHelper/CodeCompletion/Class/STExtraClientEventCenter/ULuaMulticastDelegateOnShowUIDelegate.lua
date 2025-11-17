@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShowUIDelegate
+---@field Add:fun(Callback:fun(bShow:bool,UIName:FName,OwnerActor:UObject),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bShow:bool,UIName:FName,OwnerActor:UObject),DelegateWrapper:UObject)

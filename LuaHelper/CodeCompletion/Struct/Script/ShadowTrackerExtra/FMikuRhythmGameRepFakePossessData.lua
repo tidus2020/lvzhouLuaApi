@@ -1,0 +1,3 @@
+---@class FMikuRhythmGameRepFakePossessData
+---@field PossessedCharacter ASTExtraBaseCharacter
+---@field PositionActor AActivityBaseActor

@@ -1,0 +1,2 @@
+---@class UDamageHitPartInterface:UInterface
+---@field GetDamageHitPart:fun(HitPoint:FVector,DamageInstigator:AActor,DamageCauser:AActor,InHitPart:EAvatarDamagePosition):EAvatarDamagePosition

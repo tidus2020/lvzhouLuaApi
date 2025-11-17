@@ -1,0 +1,8 @@
+---@class UTriggerCondition_CollectItem:UTriggerCondition_Task
+---@field GetCollectProcess:fun():int32
+---@field SetCollectConditionParam:fun(InParams:FString)
+---@field GetItemCountFromData:fun(InDataSource:UVariableSet,outItemCount:int32):bool,int32
+---@field GetItemIDFromData:fun(InDataSource:UVariableSet,outItemID:int32):bool,int32
+---@field CollectedItemID int32
+---@field NeedToCollect int32
+---@field Collected int32

@@ -1,0 +1,6 @@
+---@class EUGCMobileEditSplinePointAddRes
+---@field Success int32
+---@field OutOfCapacity int32
+---@field Fail int32
+---@field Invalid int32
+---@field OutOfBound int32

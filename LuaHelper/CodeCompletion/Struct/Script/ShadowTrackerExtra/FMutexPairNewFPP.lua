@@ -1,0 +1,3 @@
+---@class FMutexPairNewFPP
+---@field condition UAnimMontage
+---@field mutTarget UAnimMontage

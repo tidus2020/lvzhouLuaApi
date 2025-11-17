@@ -1,0 +1,5 @@
+---@class EEnvQueryTrace
+---@field None int32
+---@field Navigation int32
+---@field Geometry int32
+---@field NavigationOverLedges int32

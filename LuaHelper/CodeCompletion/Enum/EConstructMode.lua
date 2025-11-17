@@ -1,0 +1,4 @@
+---@class EConstructMode
+---@field TO_GROUND int32
+---@field EVERYWHERE int32
+---@field BASE int32

@@ -1,0 +1,8 @@
+---@class UDamageType:UObject
+---@field bCausedByWorld uint8
+---@field bScaleMomentumByMass uint8
+---@field bRadialDamageVelChange uint8
+---@field DamageImpulse float
+---@field DestructibleImpulse float
+---@field DestructibleDamageSpreadScale float
+---@field DamageFalloff float

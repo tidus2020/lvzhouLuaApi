@@ -1,0 +1,21 @@
+---@class ULobbyModelGrenadeShowEntity:ULobbyModelShowEntity
+---@field TrailSeqEnd:fun()
+---@field StopTrailSeq:fun()
+---@field PlayTrailSeq:fun()
+---@field GetAudioPath:fun(AudioName:FString):FString
+---@field GetParticlePath:fun(ParticleName:FString,AddTime:float):FString,float
+---@field PlayParticleAudio:fun(AudioPath:FString)
+---@field PlayGrenadeParticle:fun()
+---@field StopParticle:fun()
+---@field ClearEntity:fun()
+---@field ReplayParticle:fun()
+---@field ShowParticle:fun(particleStr:FString,AddTime:float)
+---@field ShowModel:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field AudioEventID int32
+---@field EmptyActorForTrail AActor
+---@field CurSeq ULevelSequence
+---@field CurSeqActor ALevelSequenceActor
+---@field CurSeqPlayer ULevelSequencePlayer
+---@field CurGrenadeHandle ULobbyGrenadeHandle
+---@field ParticleComponent UParticleSystemComponent
+---@field MemberTimerHandle FTimerHandle

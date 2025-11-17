@@ -1,0 +1,17 @@
+---@class FGameplayTask_PlayMontage_Data
+---@field AnimMontage UAnimMontage
+---@field AnimMontageFPP UAnimMontage
+---@field AnimMontageNewFPP UAnimMontage
+---@field bFemaleUseDifferentAnim bool
+---@field FemaleAnimMontage UAnimMontage
+---@field FemaleAnimMontageFPP UAnimMontage
+---@field FemaleAnimMontageNewFPP UAnimMontage
+---@field bUseMontagePlayAll bool
+---@field AnimMontageAll UAnimMontage
+---@field FemaleAnimMontageAll UAnimMontage
+---@field bStopPrevMontage bool
+---@field bOnlySimulation bool
+---@field StartPosition float
+---@field StartSectionName FName
+---@field bNeedRePlayWhenAnimInsInit bool
+---@field bNeedRestoreStateWhenRePlayInAnimInsInit bool

@@ -1,0 +1,20 @@
+---@class EMaterialShadingModel
+---@field MSM_Unlit int32
+---@field MSM_DefaultLit int32
+---@field MSM_Subsurface int32
+---@field MSM_PreintegratedSkin int32
+---@field MSM_ClearCoat int32
+---@field MSM_SubsurfaceProfile int32
+---@field MSM_TwoSidedFoliage int32
+---@field MSM_Hair int32
+---@field MSM_Cloth int32
+---@field MSM_Eye int32
+---@field MSM_IdeaLit int32
+---@field MSM_IdeaLitS3 int32
+---@field MSM_IdeaLitS2 int32
+---@field MSM_IdeaLitS1 int32
+---@field MSM_IdeaLitS1D int32
+---@field MSM_Water int32
+---@field MSM_SingleLayerWater int32
+---@field MSM_DeferHair int32
+---@field MSM_MAX int32

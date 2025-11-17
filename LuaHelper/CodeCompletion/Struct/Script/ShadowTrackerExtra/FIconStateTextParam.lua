@@ -1,0 +1,9 @@
+---@class FIconStateTextParam
+---@field Text FText
+---@field ColorAndOpacity FSlateColor
+---@field Font FSlateFontInfo
+---@field ShadowOffset FVector2D
+---@field ShadowColorAndOpacity FLinearColor
+---@field MinDesiredWidth float
+---@field Justification ETextJustify
+---@field VerticalJustification ETextVerticalJustify

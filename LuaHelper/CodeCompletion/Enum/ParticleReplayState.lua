@@ -1,0 +1,5 @@
+---@class ParticleReplayState
+---@field PRS_Disabled int32
+---@field PRS_Capturing int32
+---@field PRS_Replaying int32
+---@field PRS_MAX int32

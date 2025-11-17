@@ -1,0 +1,18 @@
+---@class BP_DestroyablePlank_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field OnTakeDamage:fun(DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,DamageAmount:float)
+---@field BindOnTakeDamageEvents:fun()
+---@field UserConstructionScript:fun()
+---@field VehicleCollision UStaticMeshComponent
+---@field DamageableComp BP_UGCDamageableActorComponent_C
+---@field Mesh UStaticMeshComponent
+---@field EDamageType EUGCDestroyablePlankDamageType
+---@field MaxHP int32
+---@field ValidDamageType int32
+---@field VehicleDamage int32
+---@field RespawnOnDestroy bool
+---@field RespawnTime int32
+---@field Event_Destroyed FUGCMobileObjectEvent
+---@field Event_Respawned FUGCMobileObjectEvent
+---@field HP float
+---@field IsDestroyed bool

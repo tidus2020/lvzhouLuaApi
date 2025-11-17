@@ -1,0 +1,1 @@
+---@class UScreenAppearanceProvider_Water:UScreenAppearanceProvider_Plane

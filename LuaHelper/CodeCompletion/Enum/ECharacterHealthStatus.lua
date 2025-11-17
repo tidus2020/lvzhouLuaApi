@@ -1,0 +1,7 @@
+---@class ECharacterHealthStatus
+---@field HealthyAlive int32
+---@field HasLastBreath int32
+---@field ZombieState int32
+---@field WaitingForRevival int32
+---@field FinishedLastBreath int32
+---@field MAX int32

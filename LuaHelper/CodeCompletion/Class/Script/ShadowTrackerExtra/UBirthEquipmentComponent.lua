@@ -1,0 +1,11 @@
+---@class UBirthEquipmentComponent:UGameModeBaseComponent
+---@field InfiniteBullets:fun(WeaponManager:UWeaponManagerComponent,WeaponSlot:ESurviveWeaponPropSlot)
+---@field DropItems:fun(PlayerController:ASTExtraPlayerController)
+---@field EquipWeapons:fun(PlayerController:ASTExtraPlayerController,ID:int32,WeaponSlot:ESurviveWeaponPropSlot)
+---@field SetBackpackCapacity:fun(PlayerController:ASTExtraPlayerController,Capacity:float)
+---@field SetDataTable:fun(InDataTable:UDataTable)
+---@field InitVariableWithTable:fun(DataTable:UDataTable)
+---@field InitVariableWithTableName:fun(TableName:FString)
+---@field ItemDropList ULuaArrayHelper
+---@field DataTable UDataTable
+---@field WeaponConfigData ULuaMapHelper

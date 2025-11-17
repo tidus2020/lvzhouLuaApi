@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRootCurvePlayingTimerEvent
+---@field Add:fun(Callback:fun(MCPlayInfo:FRootCurvePlayer,EventName:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MCPlayInfo:FRootCurvePlayer,EventName:FName),DelegateWrapper:UObject)

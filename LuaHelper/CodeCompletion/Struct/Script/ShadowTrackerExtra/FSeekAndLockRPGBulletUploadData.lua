@@ -1,0 +1,3 @@
+---@class FSeekAndLockRPGBulletUploadData
+---@field SeekAndLockStageType uint8
+---@field SeekAndLockTarget AActor

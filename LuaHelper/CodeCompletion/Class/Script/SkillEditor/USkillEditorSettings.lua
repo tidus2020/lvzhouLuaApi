@@ -1,0 +1,7 @@
+---@class USkillEditorSettings:UObject
+---@field AddSkillEffectPositionType EAddSkillEffectPositionType
+---@field SperaterMode ESkillEditorSperatorMode
+---@field bDisplaySkillEffectDesc bool
+---@field bClearClipBoardAfterPaste bool
+---@field bLoadSkillDataFromAssetData bool
+---@field bExpandAllFolderWhenOpen bool

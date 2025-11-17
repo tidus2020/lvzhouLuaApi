@@ -1,0 +1,6 @@
+---@class UUAEDataModelManager:UActorComponent
+---@field PostInitRefDataModel:fun(DataModelClass:ULuaArrayHelper)
+---@field DataModelList ULuaArrayHelper
+---@field PendingDataModelList ULuaArrayHelper
+---@field PendingInitializeViewModel ULuaArrayHelper
+---@field InitializedViewModel ULuaArrayHelper

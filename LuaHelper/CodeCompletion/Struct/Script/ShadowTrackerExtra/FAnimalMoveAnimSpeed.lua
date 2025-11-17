@@ -1,0 +1,3 @@
+---@class FAnimalMoveAnimSpeed
+---@field PoseType AnimalAnimListType
+---@field Speed float

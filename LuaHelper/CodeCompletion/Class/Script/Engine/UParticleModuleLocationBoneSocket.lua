@@ -1,0 +1,12 @@
+---@class UParticleModuleLocationBoneSocket:UParticleModuleLocationBase
+---@field SourceType ELocationBoneSocketSource
+---@field UniversalOffset FVector
+---@field SourceLocations ULuaArrayHelper
+---@field SelectionMethod ELocationBoneSocketSelectionMethod
+---@field bUpdatePositionEachFrame uint8
+---@field bOrientMeshEmitters uint8
+---@field bInheritBoneVelocity uint8
+---@field InheritVelocityScale float
+---@field SkelMeshActorParamName FName
+---@field NumPreSelectedIndices int32
+---@field EditorSkelMesh USkeletalMesh

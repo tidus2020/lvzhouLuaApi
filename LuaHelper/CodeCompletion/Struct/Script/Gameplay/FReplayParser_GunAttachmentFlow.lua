@@ -1,0 +1,6 @@
+---@class FReplayParser_GunAttachmentFlow
+---@field EventTime float
+---@field UID uint64
+---@field WeaponID int32
+---@field SeqID uint32
+---@field AttachmentIDs ULuaArrayHelper

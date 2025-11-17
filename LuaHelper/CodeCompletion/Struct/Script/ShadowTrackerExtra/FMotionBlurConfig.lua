@@ -1,0 +1,5 @@
+---@class FMotionBlurConfig
+---@field MotionBlurName FName
+---@field MotionBlurAmount float
+---@field bOverride_MotionBlurAmount uint8
+---@field Priority int32

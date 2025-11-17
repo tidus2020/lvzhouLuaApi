@@ -1,0 +1,2 @@
+---@class UActivityStateMachineSchema:UEdGraphSchema
+---@field PC_Exec FString

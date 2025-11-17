@@ -1,0 +1,3 @@
+---@class FSeekAndLockRPGBulletLaunchParams
+---@field BaseParam FProjectileBulletLaunchParams
+---@field SeekAndLockData FRPGBulletSeekAndLockData

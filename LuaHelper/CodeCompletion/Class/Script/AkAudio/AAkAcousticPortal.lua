@@ -1,0 +1,6 @@
+---@class AAkAcousticPortal:AVolume
+---@field GetCurrentState:fun():AkAcousticPortalState
+---@field ClosePortal:fun()
+---@field OpenPortal:fun()
+---@field Gain float
+---@field InitialState AkAcousticPortalState

@@ -1,0 +1,3 @@
+---@class FDropItemModifyConfigs
+---@field LimitConfigs ULuaArrayHelper
+---@field PlanLimitConfigs ULuaArrayHelper

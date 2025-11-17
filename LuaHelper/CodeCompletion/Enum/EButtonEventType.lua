@@ -1,0 +1,6 @@
+---@class EButtonEventType
+---@field OnClick int32
+---@field Press int32
+---@field OnRelase int32
+---@field OnMouseButtonDown int32
+---@field OnMouseButtonUp int32

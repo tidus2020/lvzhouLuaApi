@@ -1,0 +1,5 @@
+---@class EGlobaleTriggerVolumeSafety
+---@field Box int32
+---@field Sphere int32
+---@field Capsule int32
+---@field Custom int32

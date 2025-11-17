@@ -1,0 +1,9 @@
+---@class ACrossActor:AStaticMeshActor
+---@field DestroySideObjects:fun()
+---@field UpdateSideMesh:fun(InPrototype:UStaticMesh,MeshRelativeLocation:FVector,MeshRelativeRotation:FRotator,MeshRelativeScale:FVector,SocketIndex:int32,IsEnable:bool,IsNormalized:bool)
+---@field PushSideMesh:fun(InPrototype:UStaticMesh,MeshRelativeLocation:FVector,MeshRelativeRotation:FRotator,MeshRelativeScale:FVector,SocketIndex:int32,IsEnable:bool,IsNormalized:bool)
+---@field UpdateSideActor:fun(InPrototype:UClass,ActorRelativeLocation:FVector,ActorRelativeRotation:FRotator,ActorRelativeScale:FVector,SocketIndex:int32,IsEnable:bool,IsNormalized:bool)
+---@field PushSideActor:fun(InPrototype:UClass,ActorRelativeLocation:FVector,ActorRelativeRotation:FRotator,ActorRelativeScale:FVector,SocketIndex:int32,IsEnable:bool,IsNormalized:bool)
+---@field UniqueKey FString
+---@field SideActors ULuaArrayHelper
+---@field SideMeshes ULuaArrayHelper

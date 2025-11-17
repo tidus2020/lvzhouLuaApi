@@ -1,0 +1,3 @@
+---@class UReportClientFieldOfViewDataComponent:UActorComponent
+---@field GetActorBoundingBox_Implementation:fun(Actor:AActor):FBox
+---@field ServerReportClientFieldOfViewData:fun(ClientFieldOfViewData:FClientFieldOfViewData)

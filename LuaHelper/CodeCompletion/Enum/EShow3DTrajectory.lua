@@ -1,0 +1,4 @@
+---@class EShow3DTrajectory
+---@field EST_OnlyWhenSelected int32
+---@field EST_Always int32
+---@field EST_Never int32

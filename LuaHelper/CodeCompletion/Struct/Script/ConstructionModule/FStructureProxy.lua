@@ -1,0 +1,4 @@
+---@class FStructureProxy
+---@field InstanceId int32
+---@field AutoColumnType EAutoColumnType
+---@field StructureColumnPoints ULuaMapHelper

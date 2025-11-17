@@ -1,0 +1,2 @@
+---@class UScriptPluginComponent:UObject
+---@field CallScriptFunction:fun(FunctionName:FString):bool

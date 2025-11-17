@@ -1,0 +1,10 @@
+---@class UPhotonDestructibleSurfaceComponent:UStaticMeshComponent
+---@field Client_OnProcessHit:fun(HitData:FPhotonDestructibleSurfaceHitData)
+---@field OnRep_SurfaceNetData:fun()
+---@field Server_ProcessHit:fun(HitData:FPhotonDestructibleSurfaceHitData)
+---@field MaskUAxis EFracturedAxis
+---@field MaskVAxis EFracturedAxis
+---@field MaskTexture2D UTexture2D
+---@field SurfaceNetData FPDSurfaceNetData
+---@field GeneratePuppetForInstance uint8
+---@field TargetPuppetGUID FGuid

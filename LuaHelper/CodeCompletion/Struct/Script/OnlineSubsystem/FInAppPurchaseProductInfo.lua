@@ -1,0 +1,12 @@
+---@class FInAppPurchaseProductInfo
+---@field Identifier FString
+---@field TransactionIdentifier FString
+---@field DisplayName FString
+---@field DisplayDescription FString
+---@field DisplayPrice FString
+---@field RawPrice float
+---@field CurrencyCode FString
+---@field CurrencySymbol FString
+---@field DecimalSeparator FString
+---@field GroupingSeparator FString
+---@field ReceiptData FString

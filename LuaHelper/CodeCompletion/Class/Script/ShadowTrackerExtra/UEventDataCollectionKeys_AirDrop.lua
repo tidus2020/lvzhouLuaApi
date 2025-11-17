@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys_AirDrop:UEventDataCollectionKeys
+---@field GetUniqueIdentifier fun(ReturnValue:FString)
+---@field GetUniqueId fun(ReturnValue:FString)
+---@field GetLandedPosition fun(ReturnValue:FString)
+---@field GetType fun(ReturnValue:FString)
+---@field GetPosition fun(ReturnValue:FString)

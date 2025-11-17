@@ -1,0 +1,17 @@
+---@class FSTExtraVehicleWeaponConfig
+---@field VehicleWeaponSocket FName
+---@field VehicleWeaponAttachPosOffset FVector
+---@field bFollowParentSocketRotation bool
+---@field VehicleWeaponClass UClass
+---@field bUseParentSocketRotationLimit bool
+---@field ConsideredParentSocketName FName
+---@field ViewYawLimit FVector2D
+---@field ViewPitchLimit FVector2D
+---@field bEnableAimAtTarget bool
+---@field bVerifyMuzzleDirection bool
+---@field MuzzleDirTor float
+---@field bVerifyMuzzleLimit bool
+---@field MuzzleVehicleTore float
+---@field bVerifyMuzzleBoxRanges bool
+---@field MuzzleRangeBox FBox
+---@field DistTorSquared float

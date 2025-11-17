@@ -1,0 +1,14 @@
+---@class FSTExtraAnimFM_Shoveling
+---@field AnimForShovel FAnimForShovel
+---@field ShovelingRotation FRotator
+---@field UpShovelingRotationAdd FRotator
+---@field ShovelingRotationCS FRotator
+---@field UpShovelingRotationAddCS FRotator
+---@field FloorRotation FRotator
+---@field ShovelEnterAnim UAnimSequence
+---@field ShovelLoopAnim UAnimSequence
+---@field ShovelLeaveAnim UAnimSequence
+---@field bIsFppAndHasGun bool
+---@field ShovelingBaseDCCFactorMin float
+---@field bUseWeaponShovelAnimInScope bool
+---@field pCharacterMovementComponent USTCharacterMovementComponent

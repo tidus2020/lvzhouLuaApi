@@ -1,0 +1,4 @@
+---@class EnumParticleParameterType
+---@field EParticleParameter_Vector int32
+---@field EParticleParameter_Float int32
+---@field EParticleParameter_Max int32

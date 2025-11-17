@@ -1,0 +1,4 @@
+---@class ECableCarRunningState
+---@field NotUsable int32
+---@field Usable int32
+---@field Running int32

@@ -1,0 +1,3 @@
+---@class FUpdateItemInterval
+---@field Distance int32
+---@field Interval float

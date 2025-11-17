@@ -1,0 +1,42 @@
+---@class USimulatedSlidingAnimInstance:USTVehicleAnimInstance
+---@field PlayEndBrakeMontage:fun()
+---@field PlayLoopBrakeMontage:fun()
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field SimulatedSlidingMovementComp USimulatedSlidingMovementComponent
+---@field C_ForwardSpeed float
+---@field C_SnowBoardState ESnowBoardState
+---@field C_HandleBrake bool
+---@field PlayingBrakeMontage bool
+---@field Ski_CurrentPlayingLandAnim UAnimSequence
+---@field Ski_CurrentPlayingJumpAnim UAnimSequence
+---@field Ski_CurrentPlayingAirStuntAnim UAnimSequence
+---@field bIsSkiJumping bool
+---@field bIsSkiLowJumping bool
+---@field bIsSkiFalling bool
+---@field bIsSkiLanding bool
+---@field bIsSkiAirStunt bool
+---@field bIsSkiPlayingLandAnimEnd bool
+---@field bIsSkiPlayingJumpAnimEnd bool
+---@field Ski_JumpStationary UAnimSequence
+---@field Ski_DownTurnLR UAnimSequence
+---@field Ski_DownTurnRL UAnimSequence
+---@field Ski_DownTurnFD UAnimSequence
+---@field Ski_Falling UAnimSequence
+---@field Ski_DownFallLandingAdditive UAnimSequence
+---@field Ski_DownFallLandingHard UAnimSequence
+---@field Ski_AirStunt1 UAnimSequence
+---@field Ski_AirStunt2 UAnimSequence
+---@field Ski_AirStunt3 UAnimSequence
+---@field Ski_AirStunt4 UAnimSequence
+---@field SkiSpeedToMaxTurnCurve UCurveFloat
+---@field SkiSpeedToMaxCrouchCurve UCurveFloat
+---@field SkiBlendSpaceXInput float
+---@field SkiBlendSpaceYInput float
+---@field SkiPlayJumpAnimRate float
+---@field SkiPlayJumpAnimRateMin float
+---@field SkiPlayJumpAnimRateMax float
+---@field SkiJumpStationaryRiseRate float
+---@field SkiDownTurnLRRate float
+---@field SkiDownTurnRLRate float
+---@field SkiDownTurnFDRate float
+---@field bCanPlayHandbrakeMontage bool

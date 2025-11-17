@@ -1,0 +1,4 @@
+---@class FPlayMontageAvatarInfo
+---@field AvatarSlot EAvatarSlotType
+---@field AvatarMontage UAnimationAsset
+---@field MontageBeginTime float

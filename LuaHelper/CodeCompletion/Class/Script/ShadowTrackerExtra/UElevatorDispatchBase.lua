@@ -1,0 +1,3 @@
+---@class UElevatorDispatchBase:UActorComponent
+---@field SortOrderList fun(OrderList:ULuaArrayHelper,ElevatorOrderSortMode:EElevatorOrderSortMode)
+---@field RemoveOneOrder:fun(OrderList:ULuaArrayHelper,PendingOrder:FElevatorOrder):bool

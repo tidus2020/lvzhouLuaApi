@@ -1,0 +1,4 @@
+---@class FFeedbackDumpInfo
+---@field KeyRegex FString
+---@field DumpFileNames ULuaArrayHelper
+---@field DumpObjectType int32

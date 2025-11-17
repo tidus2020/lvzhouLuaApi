@@ -1,0 +1,3 @@
+---@class FPerBoneInterpolation
+---@field BoneReference FBoneReference
+---@field InterpolationSpeedPerSec float

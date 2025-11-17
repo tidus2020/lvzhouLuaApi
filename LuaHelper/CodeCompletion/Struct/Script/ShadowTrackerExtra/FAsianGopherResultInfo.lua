@@ -1,0 +1,4 @@
+---@class FAsianGopherResultInfo
+---@field KilledGopherNum int32
+---@field TotalGopherNum int32
+---@field CountryGopherInfoList ULuaArrayHelper

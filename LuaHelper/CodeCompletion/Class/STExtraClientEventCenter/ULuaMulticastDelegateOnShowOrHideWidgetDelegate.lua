@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShowOrHideWidgetDelegate
+---@field Add:fun(Callback:fun(WidgetParam:UWidget,BoolParam:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WidgetParam:UWidget,BoolParam:bool),DelegateWrapper:UObject)

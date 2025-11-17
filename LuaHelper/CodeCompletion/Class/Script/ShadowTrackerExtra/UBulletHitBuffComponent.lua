@@ -1,0 +1,9 @@
+---@class UBulletHitBuffComponent:UActorComponent
+---@field OnReceiveAnyDamage:fun(Victim:AActor,Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field GetAttrModifyItemGetValueScale:fun(BuffAction:USTExtraBuffAction):float
+---@field BulletHitBuffName FString
+---@field AddBuffLayerCountOneHit int32
+---@field BuffSourceKey FString
+---@field AttrModifyListConfig ULuaArrayHelper
+---@field MeleeWeaponDamageTypeList ULuaArrayHelper
+---@field UseValueScale bool

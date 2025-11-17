@@ -1,0 +1,3 @@
+---@class UFindSceneMoveSplineComponent:UOnlyActorComponent
+---@field MoveSplineTag FName
+---@field TraceOffset float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRank
+---@field Add:fun(Callback:fun(Kills:int32,Rank:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Kills:int32,Rank:int32),DelegateWrapper:UObject)

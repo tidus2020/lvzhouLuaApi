@@ -1,0 +1,3 @@
+---@class FBlockState
+---@field BlockDistance float
+---@field BlockNormal FVector

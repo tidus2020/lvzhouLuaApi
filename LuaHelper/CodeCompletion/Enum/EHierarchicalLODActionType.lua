@@ -1,0 +1,9 @@
+---@class EHierarchicalLODActionType
+---@field InvalidAction int32
+---@field CreateCluster int32
+---@field AddActorToCluster int32
+---@field MoveActorToCluster int32
+---@field RemoveActorFromCluster int32
+---@field MergeClusters int32
+---@field ChildCluster int32
+---@field MAX int32

@@ -1,0 +1,5 @@
+---@class ELaunchControlEffectState
+---@field ELCES_Default int32
+---@field ELCES_In int32
+---@field ELCES_Out int32
+---@field ELCES_Launch int32

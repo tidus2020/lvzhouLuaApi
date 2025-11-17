@@ -1,0 +1,4 @@
+---@class UUAESkillAction_SetMoveable:UUAESkillAction
+---@field SetIsMoveable bool
+---@field TimeLimit float
+---@field bClearMoveInput bool

@@ -1,0 +1,4 @@
+---@class EModeAvatarFeatureType
+---@field EMAFT_None int32
+---@field EMAFT_Authority int32
+---@field EMAFT_Autonomous int32

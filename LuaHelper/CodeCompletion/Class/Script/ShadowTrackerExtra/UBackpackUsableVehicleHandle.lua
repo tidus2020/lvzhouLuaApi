@@ -1,0 +1,92 @@
+---@class UBackpackUsableVehicleHandle:UBattleItemHandleBase
+---@field ReBindNewVehicle:fun(newVehicle:ASTExtraVehicleBase)
+---@field GetAvatarIDFromAvatarList:fun():int32
+---@field CanSpawnWrapperByDropReason:fun(Reason:EBattleItemDropReason):bool
+---@field OnPawnStateEnter:fun(state:EPawnState)
+---@field OnExitVehicle:fun(Player:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnEnterVehicle:fun(Player:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ResetOnUsing:fun()
+---@field SetDelayResetOnUsing:fun(DelayResetTime:float)
+---@field SetOnUsingWithTime:fun(DelayResetTime:float)
+---@field DelayDestroy:fun()
+---@field SetDelayDestroyWithTime:fun(DelayTime:float)
+---@field IsVehicleItemValid:fun(TimeOutPeriod:float):bool,float
+---@field OnAttrChange:fun(HP:float,Fuel:float)
+---@field OnDestroyVehicle:fun()
+---@field OnSpawnVehicle:fun()
+---@field GetSpawnVehicleTransform:fun(Pawn:APawn):FTransform
+---@field SpawnVehicle:fun():bool
+---@field HandleCheckEnoughSpace:fun(SpawnTransform:FTransform):bool
+---@field CanSpawnVehicle:fun():bool
+---@field GetBackpackComponent:fun():UBackpackComponent
+---@field ExtractItemData:fun():FBattleItemData
+---@field HandleEnable:fun(bEnable:bool):bool
+---@field HandleDisuse:fun(Reason:EBattleItemDisuseReason):bool
+---@field InterruptDelayHandleUse:fun()
+---@field DelayHandleUse:fun()
+---@field HandleUse:fun(Target:FBattleItemUseTarget,Reason:EBattleItemUseReason):bool
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field DropIfNeeded:fun():bool
+---@field ShouldDrop:fun():bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field BackpackComp UBackpackComponent
+---@field CreatedVehicle ASTExtraVehicleBase
+---@field IsEnabled bool
+---@field bResetDirtyDataWhenRecycle bool
+---@field DelayDestroyTime float
+---@field ResetCDTime float
+---@field EnableVehicleReBind bool
+---@field bUpdateItemInfoDuringPickup bool
+---@field bRecordHPAndFuel bool
+---@field DefaultHP int32
+---@field DefaultFuel int32
+---@field RemainingHP int32
+---@field RemainingFuel int32
+---@field ShouldRecordHPAndFuelAfterDestroy bool
+---@field bForceSpawnVehicle bool
+---@field bDelayEnterVehicle bool
+---@field SpawnVehicleOffset FVector
+---@field SpawnVehicleRotation FRotator
+---@field CollisionHandlingMethod ESpawnActorCollisionHandlingMethod
+---@field SpaceCheckBounds FVector
+---@field SpaceCheckOffset FVector
+---@field SpaceCheckIgnoreParent bool
+---@field SpaceCheckFailMsgID int32
+---@field IsVehicleIndependentAfterSpawn bool
+---@field bConsumeItem bool
+---@field bAutoEnterVehicle bool
+---@field DefaultEnterSeat ESTExtraVehicleSeatType
+---@field bCheckFallingState bool
+---@field PawnStateCheckFailMsgID int32
+---@field PawnLocationCheckFailMsgID int32
+---@field AvailableStates ULuaArrayHelper
+---@field CanUsePawnStates ULuaArrayHelper
+---@field DisableUsePawnStates ULuaArrayHelper
+---@field CanUseIndoor bool
+---@field CanUseInVelocitySimulation bool
+---@field CanUseOnMoveablePlatform bool
+---@field CheckUseRegion bool
+---@field CheckInWall bool
+---@field CanUseOnlyOnWaterSurface bool
+---@field CanUseOnlyOnWaterSurfaceExclusively bool
+---@field RegionCantUseVehicleTips int32
+---@field WaterSurfaceCantUseVehicleTips int32
+---@field WaterSurfaceCantUseExclusivelyVehicleTips int32
+---@field DontSpawnWrapperDropReason ULuaArrayHelper
+---@field AvatarIDList ULuaArrayHelper
+---@field bWillDestroyedOnTimer bool
+---@field DelayDropReason EBattleItemDropReason
+---@field bDropItemWhenDestroy bool
+---@field bDropItemWhenNoFuel bool
+---@field bCheckItemDropWhenEnable bool
+---@field bApplySpeed bool
+---@field DelaySpawnTime float
+---@field MutexPawnStates ULuaArrayHelper
+---@field DelaySpawnTimerHandle FTimerHandle
+---@field bIsPendingSpawn bool
+---@field LastNotifyHP float
+---@field LastNotifyFuel float
+---@field NotifyThreshold float
+---@field ForceUpdateWhenAttrChange bool
+---@field VehicleAvatarID FItemDefineID
+---@field bCanPickUpVehicleOnForceExit bool

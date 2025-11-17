@@ -1,0 +1,1 @@
+---@class BP_ShotGun_DP12_BattleItemHandle_Skin9_Lobby_C:UBackpackWeaponHandle

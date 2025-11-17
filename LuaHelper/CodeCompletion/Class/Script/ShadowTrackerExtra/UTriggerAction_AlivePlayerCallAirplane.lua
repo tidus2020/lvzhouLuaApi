@@ -1,0 +1,5 @@
+---@class UTriggerAction_AlivePlayerCallAirplane:UTriggerAction
+---@field KeepAllItems bool
+---@field ForceCallLeavePlaneDelegate bool
+---@field CallAirplaneParam FAlivePlayerCallAirplaneParam
+---@field CurPlaneData FAirplaneData

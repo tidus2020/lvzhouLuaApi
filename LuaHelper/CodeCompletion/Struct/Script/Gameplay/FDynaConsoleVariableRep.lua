@@ -1,0 +1,4 @@
+---@class FDynaConsoleVariableRep
+---@field DynaConsoleVariableBunch_Group ULuaArrayHelper
+---@field DynaConsoleVariableBunch_BigWorld ULuaArrayHelper
+---@field DynaConsoleVariableBunch_Permanent ULuaArrayHelper

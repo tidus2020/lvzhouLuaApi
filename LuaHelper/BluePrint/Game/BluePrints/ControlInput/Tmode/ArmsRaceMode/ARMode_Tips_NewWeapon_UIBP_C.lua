@@ -1,0 +1,3 @@
+---@class ARMode_Tips_NewWeapon_UIBP_C:UUAEUserWidget
+---@field DX_In UWidgetAnimation
+---@field CanvasPanel_Tips UCanvasPanel

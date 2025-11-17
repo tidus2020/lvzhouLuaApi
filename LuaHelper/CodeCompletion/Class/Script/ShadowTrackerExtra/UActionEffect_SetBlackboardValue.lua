@@ -1,0 +1,2 @@
+---@class UActionEffect_SetBlackboardValue:UActionEffect
+---@field BlackboardParamList ULuaArrayHelper

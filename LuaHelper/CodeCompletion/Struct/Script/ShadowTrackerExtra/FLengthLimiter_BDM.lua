@@ -1,0 +1,4 @@
+---@class FLengthLimiter_BDM
+---@field bImmediately bool
+---@field MaxLength float
+---@field BeamSpeed float

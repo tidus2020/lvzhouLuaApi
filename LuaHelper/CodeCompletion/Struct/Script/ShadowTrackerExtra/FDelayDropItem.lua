@@ -1,0 +1,5 @@
+---@class FDelayDropItem
+---@field ItemData FPickUpItemData
+---@field WrapperTrans FTransform
+---@field StartPos FVector
+---@field ShowGroundEffect bool

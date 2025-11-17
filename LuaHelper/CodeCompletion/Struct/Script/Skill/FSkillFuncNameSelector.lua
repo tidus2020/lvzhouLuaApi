@@ -1,0 +1,2 @@
+---@class FSkillFuncNameSelector
+---@field SelectedKeyName FName

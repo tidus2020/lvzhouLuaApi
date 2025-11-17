@@ -1,0 +1,7 @@
+---@class FWheelConfig
+---@field StartOffset FVector
+---@field LengthRelaxed float
+---@field Radius float
+---@field Stiffness float
+---@field Damping float
+---@field ForceScale float

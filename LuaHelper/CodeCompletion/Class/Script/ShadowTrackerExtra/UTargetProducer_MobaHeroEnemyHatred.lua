@@ -1,0 +1,3 @@
+---@class UTargetProducer_MobaHeroEnemyHatred:UTargetProducer_EnemyHatred
+---@field DoLastHit bool
+---@field LastHitHpThreshold float

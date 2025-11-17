@@ -1,0 +1,22 @@
+---@class ALifeStateHomeActor:AHomeActor
+---@field GetHomelandData:fun():UHomelandData
+---@field GetHomelandDataManager:fun():UHomelandDataManager
+---@field NetMulticast_EmptyHomeLifeData:fun()
+---@field NetMulticast_UpdateHomeLifeDataWithCompressedData:fun(LifeDataInfo:FSyncHomeBuildingRspCompressedDatas)
+---@field NetMulticast_UpdateHomeLifeData:fun(LifeDataInfo:FSyncHomeBuildingRspDatas)
+---@field SetVisitType:fun(NewVisitType:int32)
+---@field CallGameStateReady:fun()
+---@field Client_InitHomelandLifeData:fun(InHomeID:int64,Data:ULuaMapHelper):ULuaMapHelper
+---@field GetHomeAnchor:fun():FVector
+---@field GetHomeRotatorYaw:fun():float
+---@field Init:fun(InHomeID:int64,InLevel:int32,InVisitType:int32,InHomeRotateYaw:float,InHomeAnchor:FVector)
+---@field SetHomelandData:fun(InHomelandData:UHomelandData)
+---@field GetLuaModule:fun():FString
+---@field bClientInitialized bool
+---@field HomelandDataManager UHomelandDataManager
+---@field HomelandData UHomelandData
+---@field PendingHomeInitData ULuaMapHelper
+---@field HomeID uint64
+---@field HomeRotateYaw float
+---@field HomeAnchorLocation FVector
+---@field VisitType int32

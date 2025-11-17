@@ -1,0 +1,2 @@
+---@class UEnvQueryTest_Overlap:UEnvQueryTest
+---@field OverlapData FEnvOverlapData

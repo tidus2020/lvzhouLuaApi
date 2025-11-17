@@ -1,0 +1,4 @@
+---@class AScreenAppearanceVolume:AVolume
+---@field EnabledScreenAppearances ULuaArrayHelper
+---@field EnabledScreenAppearanceNames ULuaArrayHelper
+---@field DisabledScreenAppearanceNames ULuaArrayHelper

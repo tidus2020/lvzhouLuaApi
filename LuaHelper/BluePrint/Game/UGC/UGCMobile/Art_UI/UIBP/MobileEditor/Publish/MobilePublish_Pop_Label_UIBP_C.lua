@@ -1,0 +1,15 @@
+---@class MobilePublish_Pop_Label_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnTouchStarted:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field CanvasPanel_Lable UCanvasPanel
+---@field Common_UIPopupBG Common_UIPopupBG_C
+---@field NewButton_Close UNewButton
+---@field NewButton_NO UNewButton
+---@field NewButton_OK UNewButton
+---@field ReuseList2_TagList ReuseListSp_C
+---@field TextBlock_Num UTextBlock
+---@field TextBlock_Title UTextBlock
+---@field UGCM_But02_Dis_UIBP UGCM_But02_Dis_UIBP_C
+---@field UGCM_But03_UIBP UGCM_But03_UIBP_C
+---@field UGCM_Message_PopupsBG1_UIBP UGCM_Message_PopupsBG1_UIBP_C
+---@field WidgetSwitcher_Btn UWidgetSwitcher

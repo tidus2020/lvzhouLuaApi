@@ -1,0 +1,3 @@
+---@class UAnimNotifyState_InverseBoneRetarget_ModeAvatarFeatureAdapt:UAnimNotifyState
+---@field AssignedInverseRetargetMesh USkeletalMesh
+---@field bIgnoreAssignedRefPose bool

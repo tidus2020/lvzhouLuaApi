@@ -1,0 +1,16 @@
+---@class AElectricArcSelectBuildActor:ASelectBuildActor
+---@field UpdatePlacementEnable:fun(bForceUpdate:bool)
+---@field SetElectricLength:fun(Length:float)
+---@field SetElectricHitResult:fun(FirstHitResult:FHitResult,SecondHitResult:FHitResult)
+---@field TickElectricArc:fun(DeltaTime:float)
+---@field TraceMiniLength float
+---@field TraceMaxLength float
+---@field ViewOffsetZ float
+---@field DefaultRotator FRotator
+---@field ElectricArcOffset float
+---@field TraceChannel ECollisionChannel
+---@field LineRootComponent USceneComponent
+---@field EndRootComponent USceneComponent
+---@field RotRootComponent USceneComponent
+---@field StartBuildEffect UParticleSystemComponent
+---@field EndBuildEffect UParticleSystemComponent

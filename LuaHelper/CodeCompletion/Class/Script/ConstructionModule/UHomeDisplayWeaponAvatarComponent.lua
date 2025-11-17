@@ -1,0 +1,3 @@
+---@class UHomeDisplayWeaponAvatarComponent:UWeaponAvatarComponent
+---@field OnAsyncLoadMeshList:fun(AssetRef:ULuaArrayHelper,AsyncLoadID:int32)
+---@field OnRep_AvatarMeshChangedForDisplay:fun()

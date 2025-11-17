@@ -1,0 +1,5 @@
+---@class FDepthWayPointLink
+---@field Depth int32
+---@field LinkTags ULuaArrayHelper
+---@field Links ULuaArrayHelper
+---@field InverseLinks ULuaArrayHelper

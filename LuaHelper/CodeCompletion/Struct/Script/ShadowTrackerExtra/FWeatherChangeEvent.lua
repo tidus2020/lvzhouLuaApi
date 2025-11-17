@@ -1,0 +1,3 @@
+---@class FWeatherChangeEvent
+---@field WeaterType EWeatherStatusType
+---@field WeaterChangeEvent EWeatherChangeEvent

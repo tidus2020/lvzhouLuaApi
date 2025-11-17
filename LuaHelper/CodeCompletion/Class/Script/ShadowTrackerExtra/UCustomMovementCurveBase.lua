@@ -1,0 +1,13 @@
+---@class UCustomMovementCurveBase:UCustomMovementBase
+---@field ShouldForceSimulatePredict:fun():bool
+---@field ShouldSkipReplicateMovement:fun():bool
+---@field PhysCustom:fun(deltaTime:float,Iterations:int32)
+---@field NetworkSimulatorSmoothTime float
+---@field AllowableCurveTimeError float
+---@field Curves ULuaArrayHelper
+---@field MaxTrustClientCnt int32
+---@field bCanStepup bool
+---@field bSimulatorAlignCurve bool
+---@field bEnableOnlyZSlide bool
+---@field CurveIdx int32
+---@field SimulatorRepData FSimulateMovementCurveBaseRepData

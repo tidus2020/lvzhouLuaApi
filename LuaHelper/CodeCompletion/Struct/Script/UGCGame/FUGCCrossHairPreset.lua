@@ -1,0 +1,3 @@
+---@class FUGCCrossHairPreset
+---@field Type EUGCCrossHairPresetType
+---@field CrossHairData ULuaArrayHelper

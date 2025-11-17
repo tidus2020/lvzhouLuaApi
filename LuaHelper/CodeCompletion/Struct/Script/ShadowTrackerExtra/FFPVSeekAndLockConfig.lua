@@ -1,0 +1,4 @@
+---@class FFPVSeekAndLockConfig
+---@field LockTotalTime float
+---@field ShrinkSpeed float
+---@field FrameColor FLinearColor

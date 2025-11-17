@@ -1,0 +1,5 @@
+---@class UGMDataSource_GameModeStateManager:UGMDataSource
+---@field ActiveStateClass UClass
+---@field ReadyStateClass UClass
+---@field FightingStateClass UClass
+---@field FinishStateClass UClass

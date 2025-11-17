@@ -1,0 +1,10 @@
+---@class USubAnimInstance_Event:USubAnimInstanceBase
+---@field HandlePlayerWeaponStateChanged_BP:fun(NewState:EFreshWeaponStateType)
+---@field HandlePlayerPoseChange_BP:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field HandleOwnerAnimEvent_BP:fun(EventMsg:FName)
+---@field RefreshAnimList_BP:fun()
+---@field HandlePlayerWeaponStateChanged:fun(NewState:EFreshWeaponStateType)
+---@field HandlePlayerPoseChange:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field HandleOwnerAnimEvent:fun(EventMsg:FName)
+---@field RefreshAnimList:fun()
+---@field C_OwnerCharacter ASTExtraBaseCharacter

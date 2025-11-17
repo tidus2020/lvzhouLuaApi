@@ -1,0 +1,2 @@
+---@class UOptionalCrossHairComponent:UCrossHairComponent
+---@field CurCrossHairDataLayer int32

@@ -1,0 +1,13 @@
+---@class ZombieKind
+---@field zombie_NomalM int32
+---@field zombie_NomalF int32
+---@field zombie_Bomb int32
+---@field zombie_Tank int32
+---@field zombie_Tyrant int32
+---@field zombie_Venom int32
+---@field zombie_Dog int32
+---@field zombie_Jump int32
+---@field zombie_Scientist int32
+---@field zombie_Squealer int32
+---@field zombie_Raven int32
+---@field zombie_Master int32

@@ -1,0 +1,7 @@
+---@class UUserWidgetUI:UUserWidget
+---@field ReceiveCleanup:fun()
+---@field ReceiveRevert:fun()
+---@field ReceiveApply:fun()
+---@field LayoutDataList ULuaMapHelper
+---@field WidgetType int32
+---@field WidgetUIBlueprintType EWidgetUIBlueprintType

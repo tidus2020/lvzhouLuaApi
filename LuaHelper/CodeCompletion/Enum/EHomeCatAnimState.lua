@@ -1,0 +1,5 @@
+---@class EHomeCatAnimState
+---@field EHomeCatAnimState_Idle int32
+---@field EHomeCatAnimState_RandomAction int32
+---@field EHomeCatAnimState_PoseSwitch int32
+---@field EHomeCatAnimState_DoAnim int32

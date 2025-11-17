@@ -1,0 +1,2 @@
+---@class UUAESkillAction_ForceDisableAim:UUAESkillAction
+---@field bForceDisableAim bool

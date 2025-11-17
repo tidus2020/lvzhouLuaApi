@@ -1,0 +1,4 @@
+---@class FMediaPlayerCacheData
+---@field MediaPlayer UMediaPlayer
+---@field MediaTexture UMediaTexture
+---@field StopTimeStamp float

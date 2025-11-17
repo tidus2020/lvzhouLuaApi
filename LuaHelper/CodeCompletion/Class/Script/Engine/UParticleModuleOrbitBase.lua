@@ -1,0 +1,2 @@
+---@class UParticleModuleOrbitBase:UParticleModule
+---@field bUseEmitterTime uint8

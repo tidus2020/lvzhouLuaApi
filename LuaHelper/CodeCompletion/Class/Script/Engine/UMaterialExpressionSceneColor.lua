@@ -1,0 +1,5 @@
+---@class UMaterialExpressionSceneColor:UMaterialExpression
+---@field InputMode EMaterialSceneAttributeInputMode
+---@field Input FExpressionInput
+---@field OffsetFraction_DEPRECATED FExpressionInput
+---@field ConstInput FVector2D

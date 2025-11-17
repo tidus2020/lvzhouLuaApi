@@ -1,0 +1,9 @@
+---@class ExtraPlayerLiveState
+---@field InDefault int32
+---@field InPlane int32
+---@field InParachute int32
+---@field InVehicle int32
+---@field InDying int32
+---@field InRevivaling int32
+---@field InDied int32
+---@field Offline int32

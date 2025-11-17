@@ -1,0 +1,17 @@
+---@class AStronghold:AActor
+---@field OnWeaponBoxOpened:fun()
+---@field ActiveStrongHold:fun()
+---@field Root USceneComponent
+---@field StrongholdMiniMapData FStrongholdMiniMapData
+---@field DelayActiveStrongholdCD float
+---@field RevivalTowerPath FString
+---@field WeaponBoxConfigs ULuaArrayHelper
+---@field VehicleTypes ULuaMapHelper
+---@field DelaySpawnVehicleCD float
+---@field FuelPercentMax int32
+---@field ActiveByStartVolume bool
+---@field bFreezeVehicle bool
+---@field UnfreezeVehicleTime int32
+---@field bRegisterGameMode bool
+---@field CircleContainMaxFloatLength float
+---@field CacheCircleMgrComponent UCircleMgrComponent

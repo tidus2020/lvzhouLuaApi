@@ -1,0 +1,6 @@
+---@class FCPUBenchmark_4Thread_TabRes
+---@field RowName FString
+---@field Vendor FString
+---@field Model int32
+---@field GPUName FString
+---@field Score int32

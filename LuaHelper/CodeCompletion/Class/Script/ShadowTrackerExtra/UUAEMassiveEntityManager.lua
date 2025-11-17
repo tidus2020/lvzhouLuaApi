@@ -1,0 +1,2 @@
+---@class UUAEMassiveEntityManager:UMassiveEntityManager
+---@field DefaultEnemyActorTemplate UClass

@@ -1,0 +1,2 @@
+---@class AVisualLoggerCameraController:ADebugCameraController
+---@field PickedActor AActor

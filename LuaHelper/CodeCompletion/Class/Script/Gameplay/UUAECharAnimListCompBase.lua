@@ -1,0 +1,6 @@
+---@class UUAECharAnimListCompBase:UUAEAnimListComponentBase
+---@field BPRequestSetChildComponent:fun(ChildComp:UUAECharAnimListCompBase,AnimLayer:EAnimLayerType,bFPP:bool,bAdd:bool,bForceLoadFPP:bool,GameModeMask:int32)
+---@field WeaponAnimTypeConfig FWeaponAnimTypeConfig
+---@field WeaponAnimTypeConfigStack ULuaArrayHelper
+---@field CharacterAsynLoadedAnims ULuaArrayHelper
+---@field bCanEditAnimList bool

@@ -1,0 +1,24 @@
+---@class UCrowdAgentComponent:UActorComponent
+---@field SetEnabled:fun(InEnabled:bool)
+---@field SetGroupInfo:fun(InGroupMask:int32,InGroupsToAvoid:int32)
+---@field IsMoving:fun():bool
+---@field SetMaxSpeed:fun(MaxSpeed:float)
+---@field GetMaxSpeed:fun():float
+---@field GetVelocity:fun():FVector
+---@field StopMove:fun()
+---@field RandomMoveToPosition:fun(Radius:float)
+---@field MoveToActor:fun(actor:AActor)
+---@field MoveToLoc:fun(Loc:FVector,StopRadius:float):EGenericMoveState
+---@field AgentRadius float
+---@field SegmentRadius float
+---@field Height float
+---@field MaxSpeed float
+---@field MaxForce float
+---@field QueryNeighborRadius float
+---@field QueryBoundaryRadius float
+---@field StopMoveDistance float
+---@field bSimulateCrowdAgent bool
+---@field FilterClass UClass
+---@field bUpdateRealDestInUpdate bool
+---@field bOpenDebugDraw bool
+---@field bNeedTick bool

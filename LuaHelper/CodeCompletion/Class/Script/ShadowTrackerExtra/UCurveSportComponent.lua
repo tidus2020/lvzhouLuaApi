@@ -1,0 +1,12 @@
+---@class UCurveSportComponent:UActorComponent
+---@field OnRepReplicatedTimer:fun()
+---@field SportTime float
+---@field MoveCurve UCurveVector
+---@field RotateCurve UCurveVector
+---@field LoopType ECurveSportLoopType
+---@field bMoveRelativeWorld bool
+---@field LoopTimes int32
+---@field IntervalReplicateTime float
+---@field DelayTime float
+---@field ReplicatedTimer float
+---@field InitLocation FVector

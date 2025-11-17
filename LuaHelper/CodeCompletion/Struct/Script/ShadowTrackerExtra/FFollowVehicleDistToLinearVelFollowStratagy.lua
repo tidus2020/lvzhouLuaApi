@@ -1,0 +1,6 @@
+---@class FFollowVehicleDistToLinearVelFollowStratagy
+---@field Distance float
+---@field SpeedKMH float
+---@field UpAccelerateKMHS float
+---@field DownAccelerateKMHS float
+---@field DownAccelerateProportion float

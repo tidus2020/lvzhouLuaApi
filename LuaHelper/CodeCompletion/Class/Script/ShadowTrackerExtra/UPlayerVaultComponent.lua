@@ -1,0 +1,80 @@
+---@class UPlayerVaultComponent:UActorComponent
+---@field NotifyDoubleVaultHUD:fun(bShow:bool)
+---@field TryStartDoubleVault:fun():bool
+---@field TryEnterPreparingPose:fun():bool
+---@field CheckCanStartDoubleVault:fun():bool
+---@field CheckCanEnterPreparingPose:fun(bIgnoreOtherChars:bool):bool
+---@field IsCanSetEndMovementMode:fun():bool
+---@field IsUnAttachToWorld:fun():bool
+---@field GetAIVaultLengthKey:fun(blockHeightTemp:float,TestHeight:float):FString
+---@field GetAIVaultKeyWithJump:fun(blockHeightTemp:float,BlockLengthTemp:float,TestHeight:float,TestBlocklength:float,bIsJump:bool):FString
+---@field GetAIVaultKey:fun(blockHeightTemp:float,BlockLengthTemp:float,TestHeight:float,TestBlocklength:float):FString
+---@field CheckCanVaultByBlockHeightAndBlockDis:fun(height:float,blockDis:float):bool
+---@field GetIsJumpByBlockHeightAndBlockLength:fun(height:float,blockLength:float):bool
+---@field GetVaultKeyByBlockHeightAndBlockLength:fun(height:float,blockLength:float):FString
+---@field GetVaultKeyByBlockHeightAndBlockLengthWithJump:fun(height:float,blockLength:float,bIsJump:bool):FString
+---@field GetVaultKeyByBlockHeight:fun(height:float):FString
+---@field SetZombieVaultAnim:fun(AnimKey:FString,playRate:float)
+---@field SetPlayerVaultAnim:fun(AnimKey:FString,playRate:float)
+---@field GetRelicateRotator:fun():FRotator
+---@field MarkBpState:fun(InStateInfo:FString)
+---@field PawnStartVault:fun(dis:float,height:float,length:float,VaultKey:FString,startPos:FVector,endPos:FVector,vaultRot:FRotator,checkActor:AActor,crossblockMaxFall:float,crossblockMaxDis:float,hitpoint:FVector,movedir:FRotator,bCheckDynamicBlock:bool)
+---@field CharacterStartVault:fun(dis:float,height:float,length:float,VaultKey:FString,startPos:FVector,checkActor:AActor,crossblockMaxFall:float,crossblockMaxDis:float,hitpoint:FVector,movedir:FRotator,AnimMontage:UAnimMontage,bCheckDynamicBlock:bool)
+---@field Vault:fun()
+---@field CheckCanVault_CPP:fun():bool
+---@field CheckCanVaultWithPosition:fun(bUsePawnPosition:bool,bCheckState:bool,WorldLocation:FVector,WorldRotation:FRotator):bool
+---@field GetVaultKeyForAutoTest:fun():FString
+---@field SetDynamicVaultAnimDataAssetPtr:fun(NewAsset:UVaultAnimDataAsset)
+---@field GetShowZombieDebugInfo:fun():bool
+---@field GetVaultFPPAnimByName:fun(AnimKey:FString):UAnimMontage
+---@field GetVaultAnimByName:fun(AnimKey:FString):UAnimMontage
+---@field FpsVaultToAll:fun(startPos:FVector,topPos:FVector,crossblockMaxFall:float,crossblockMaxDis:float,isjump:bool,movedir:FRotator,blobkthick:float)
+---@field FpsVaultServer:fun(startPos:FVector,topPos:FVector,crossblockMaxFall:float,crossblockMaxDis:float,isjump:bool,movedir:FRotator,blobkthick:float)
+---@field VaultFromCPP:fun(bNeedCheck:bool):bool
+---@field UpdateVault_BluePrint:fun()
+---@field OnRespawned_BlueprintImpl:fun(bFromPersistentPool:bool)
+---@field isInVaultingCpp bool
+---@field hasSendStopVault bool
+---@field bNeedCheckToSetMovementModeWhenExitVault bool
+---@field VaultAnimDataAssetPtr UVaultAnimDataAsset
+---@field DynamicVaultAnimDataAssetPtr UVaultAnimDataAsset
+---@field AICheckDataList ULuaArrayHelper
+---@field bUpdateFpsVaule bool
+---@field isloadAllAnim bool
+---@field VaultEndZDeviation int32
+---@field ForceSetToEndLocDis float
+---@field CacheVaultHeightHitPoint FVector
+---@field bDoStuckCheckWhenFinishVault bool
+---@field StuckCheckTraceZOffsetCapsuleTopUp float
+---@field StuckCheckTraceZOffsetCapsuleBottonDown float
+---@field bUseCharJumpWhenMonsterJumpVault bool
+---@field bEnterStateWhenMonsterVault bool
+---@field bPauseLogicWhenMonsterVault bool
+---@field bStopRepMovementWhenMonsterVault bool
+---@field bResetMeshOffsetWhenMonsterVault bool
+---@field bForceSetZToEndLocWhenMonsterVault bool
+---@field VaultMontageCacheList ULuaArrayHelper
+---@field CheckInterval float
+---@field CheckCapsuleSize FVector2D
+---@field ValidDistance float
+---@field ValidAngle float
+---@field CheckTolerance float
+---@field Lift_ForwardDistance float
+---@field Lift_SlopeHeight float
+---@field Lift_MinHeight float
+---@field Lift_MaxHeight float
+---@field Lift_BackwardDistance float
+---@field Lift_StandAreaRadius float
+---@field Lift_DistanceToWall float
+---@field LiftStartLocXYOffset FVector2D
+---@field Pull_ForwardDistance float
+---@field Pull_BackwardDistance float
+---@field Pull_SlopeHeight float
+---@field Pull_MinHeight float
+---@field Pull_MaxHeight float
+---@field Pull_DistanceToWall float
+---@field PullStartLocXYOffset FVector2D
+---@field DrawDebugType EDrawDebugTrace
+---@field DrawTime float
+---@field WallForwardDir FVector2D
+---@field TargetCharacter ASTExtraBaseCharacter

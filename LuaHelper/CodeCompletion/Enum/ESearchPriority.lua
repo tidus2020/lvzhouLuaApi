@@ -1,0 +1,5 @@
+---@class ESearchPriority
+---@field NearDistance int32
+---@field LowHealth int32
+---@field LowHealthPercent int32
+---@field CustomFunc int32

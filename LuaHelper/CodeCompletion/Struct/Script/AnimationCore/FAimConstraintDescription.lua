@@ -1,0 +1,4 @@
+---@class FAimConstraintDescription
+---@field LookAt_Axis FAxis
+---@field LookUp_Axis FAxis
+---@field bUseLookUp bool

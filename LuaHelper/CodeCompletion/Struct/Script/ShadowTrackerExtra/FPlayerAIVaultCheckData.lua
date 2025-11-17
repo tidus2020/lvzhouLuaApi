@@ -1,0 +1,6 @@
+---@class FPlayerAIVaultCheckData
+---@field VaultKey FString
+---@field blockthickLength float
+---@field blockheight float
+---@field isFallingVault bool
+---@field isJump bool

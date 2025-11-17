@@ -1,0 +1,10 @@
+---@class EHoodState
+---@field HS_Closed int32
+---@field HS_PreOpen int32
+---@field HS_Opening int32
+---@field HS_AfterOpen int32
+---@field HS_Opened int32
+---@field HS_PreClose int32
+---@field HS_Closing int32
+---@field HS_AfterClose int32
+---@field HS_Default int32

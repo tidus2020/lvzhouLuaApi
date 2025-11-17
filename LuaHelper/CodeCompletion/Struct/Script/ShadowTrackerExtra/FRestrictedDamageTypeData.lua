@@ -1,0 +1,3 @@
+---@class FRestrictedDamageTypeData
+---@field CurDamageType ERestrictedDamageType
+---@field DamageTypeTags ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class FClientSecPlayerKillFlow
+---@field ClientStartTime int64
+---@field SecPlayerKillFlowID int8
+---@field GunID int32
+---@field KilledPlayerKey uint32
+---@field RecoilInfo FRecoilInfo

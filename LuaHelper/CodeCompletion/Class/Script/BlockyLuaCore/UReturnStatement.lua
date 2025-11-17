@@ -1,0 +1,2 @@
+---@class UReturnStatement:UStatementBase
+---@field CreateReturnStatement fun():FBlockyLuaHandle

@@ -1,0 +1,5 @@
+---@class FSideMeshManager
+---@field Prototype UStaticMesh
+---@field Owner AActor
+---@field SideMeshes UHierarchicalInstancedStaticMeshComponent
+---@field SocketIndex int32

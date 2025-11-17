@@ -1,0 +1,3 @@
+---@class FItemDefineIDNet
+---@field TypeSpecificID int32
+---@field InstanceID uint64

@@ -1,0 +1,7 @@
+---@class FKawaiiPhysicsSettings
+---@field Damping float
+---@field WorldDampingLocation float
+---@field WorldDampingRotation float
+---@field Stiffness float
+---@field Radius float
+---@field LimitAngle float

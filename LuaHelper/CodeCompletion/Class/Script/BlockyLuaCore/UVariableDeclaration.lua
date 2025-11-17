@@ -1,0 +1,10 @@
+---@class UVariableDeclaration:UStatementBase
+---@field SetComment fun(ptr:FBlockyLuaHandle,comment:FBlockyLuaHandle)
+---@field SetInitValue fun(ptr:FBlockyLuaHandle,initValue:FBlockyLuaHandle)
+---@field SetVariableName fun(ptr:FBlockyLuaHandle,name:FString)
+---@field SetVisitMode fun(ptr:FBlockyLuaHandle,visitMode:EBlockyVisitMode)
+---@field GetComment fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetInitValue fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetVariableName fun(ptr:FBlockyLuaHandle):FString
+---@field GetVisitMode fun(ptr:FBlockyLuaHandle):EBlockyVisitMode
+---@field CreateVariableDeclaration fun():FBlockyLuaHandle

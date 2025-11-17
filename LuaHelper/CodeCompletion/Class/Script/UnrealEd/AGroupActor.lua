@@ -1,0 +1,4 @@
+---@class AGroupActor:AActor
+---@field bLocked uint8
+---@field GroupActors ULuaArrayHelper
+---@field SubGroups ULuaArrayHelper

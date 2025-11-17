@@ -1,0 +1,2 @@
+---@class USocketCompatibilityComponent:UActorComponent
+---@field SocketList ULuaArrayHelper

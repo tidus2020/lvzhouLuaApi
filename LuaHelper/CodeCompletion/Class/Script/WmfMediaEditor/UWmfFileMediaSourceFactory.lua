@@ -1,0 +1,1 @@
+---@class UWmfFileMediaSourceFactory:UFactory

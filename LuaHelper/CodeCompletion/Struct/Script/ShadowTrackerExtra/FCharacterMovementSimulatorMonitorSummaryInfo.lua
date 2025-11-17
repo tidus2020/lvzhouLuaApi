@@ -1,0 +1,11 @@
+---@class FCharacterMovementSimulatorMonitorSummaryInfo
+---@field PlayerKey uint32
+---@field TotalExceedSDistRepCnt uint16
+---@field TotalExceedLDistRepCnt uint16
+---@field TotalExceedBigDistOneTickCnt uint16
+---@field MaxReplicateMoveDist float
+---@field MaxTickMoveDist float
+---@field TotalWalkingCnt uint8
+---@field TotalFallingCnt uint8
+---@field TotalWalkingToFallingCnt uint8
+---@field TotalFallingToWalkingCnt uint8

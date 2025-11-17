@@ -1,0 +1,13 @@
+---@class UGameModeWeaponConfigBase:UDataAsset
+---@field BPCheckForbidDropCreateWeaponWrapper:fun(WeaponID:int32):bool
+---@field CheckForbidDropCreateWeaponWrapper:fun(WeaponID:int32):bool
+---@field GetForbidDropWeaponMsgID:fun():int32
+---@field BPCheckForbidDropWeapon:fun(WeaponID:int32):bool
+---@field CheckForbidDropWeapon:fun(WeaponID:int32):bool
+---@field EnterOrLeaveCustomGamePhase:fun(NewGamePhase:FString,bEnter:bool)
+---@field GetOverrideDamageByWeaponID:fun(ID:int32,OldVal:int32):float
+---@field OverrideWeaponConfigProperties:fun(Weapon:ASTExtraWeapon,ID:int32)
+---@field WeaponIDAndDamageOverrideMap ULuaMapHelper
+---@field CustomGamePhaseToForbidDropWeaponConfigMap ULuaMapHelper
+---@field CustomGamePhaseToForbidDropCreateWeaponWrapperConfigMap ULuaMapHelper
+---@field CurrentCustomGamePhase FString

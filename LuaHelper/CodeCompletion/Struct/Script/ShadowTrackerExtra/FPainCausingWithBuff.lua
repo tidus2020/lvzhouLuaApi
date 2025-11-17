@@ -1,0 +1,3 @@
+---@class FPainCausingWithBuff
+---@field buffName FName
+---@field addLayer int32

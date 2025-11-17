@@ -1,0 +1,16 @@
+---@class AUGCMobSpawner:AActor
+---@field SetMobConfig:fun(InMobConfig:FUGCMobSpawnerMobConfig) @生效范围 服务器; 修改怪物刷新配置; @param InMobConfig 修改后的刷新配置
+---@field CustomSpawnMob:fun(CustomParam:ULuaMapHelper):AActor @生效范围 服务器; 覆写该事件可实现自定义怪物刷出流程; @param CustomParam 自定义参数列表
+---@field SpawnMob:fun(MobClass:UClass):AActor @生效范围 服务器; 刷出指定怪物; @param MobClass 怪物的类
+---@field OnMobSpawn:fun(Mob:AActor) @生效范围 服务器; 怪物刷出事件; @param Mob 输出的怪物
+---@field bNeedSpawnerManager bool @是否刷怪点是否能独立运行，还是必须依赖刷怪管理器
+---@field MobConfig FUGCMobSpawnerMobConfig @配置刷出的怪物
+---@field bUseNavMesh bool @是否优先在有移动网格的地面上刷新
+---@field Range float @配置怪物的生成范围的半径
+---@field Height float @配置刷新点位置与实际生成位置的最大高度差
+---@field RandomRotYaw bool @怪物的出生面向是否随机，否则使用刷新点的朝向
+---@field MinSpawnCount int32 @配置总的最小刷怪数量
+---@field MaxSpawnCount int32 @配置总的最大刷怪数量
+---@field SpawnCD float @配置两次刷怪之间的时间间隔
+---@field MobCountPerSpawn int32 @配置单次刷怪的数量
+---@field bTraceGround bool @是否保证怪物刷到地面上

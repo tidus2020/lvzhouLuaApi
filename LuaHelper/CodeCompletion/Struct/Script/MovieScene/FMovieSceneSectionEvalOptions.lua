@@ -1,0 +1,3 @@
+---@class FMovieSceneSectionEvalOptions
+---@field bCanEditCompletionMode bool
+---@field CompletionMode EMovieSceneCompletionMode

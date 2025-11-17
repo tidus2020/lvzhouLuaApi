@@ -1,0 +1,8 @@
+---@class EPawnDetailInfoShowFlag
+---@field PawnDetailInfoShowFlag_Base int32
+---@field PawnDetailInfoShowFlag_Camera int32
+---@field PawnDetailInfoShowFlag_Weapon int32
+---@field PawnDetailInfoShowFlag_GameStates int32
+---@field PawnDetailInfoShowFlag_Debug int32
+---@field PawnDetailInfoShowFlag_Animation int32
+---@field PawnDetailInfoShowFlag_Any int32

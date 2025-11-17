@@ -1,0 +1,3 @@
+---@class UAvatarStrategy_Entity_Player_PC:UAvatarStrategy_Entity_Player
+---@field ReleaseStrategy:fun()
+---@field InitStrategy:fun(InTriggerProxy:UAvatarStrategyProxy)

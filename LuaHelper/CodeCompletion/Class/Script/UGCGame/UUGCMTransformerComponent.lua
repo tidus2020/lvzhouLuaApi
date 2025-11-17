@@ -1,0 +1,110 @@
+---@class UUGCMTransformerComponent:UActorComponent
+---@field GetSnappingValue:fun(TransformationType:ETransformationType):float
+---@field IsSnappingEnabled:fun(TransformationType:ETransformationType):bool
+---@field OnTransformApplied:fun()
+---@field IsGizmoForceHideOnActor:fun(Actor:AActor):bool
+---@field SetGizmoForceHideOnActor:fun(Actor:AActor,bForceHide:bool)
+---@field IsSpecGizmoForceHide:fun(GizmoType:ETransformationType):bool
+---@field SetSpecGizmoForceHide:fun(GizmoType:ETransformationType,bForceHide:bool)
+---@field IsGizmoForceHide:fun():bool
+---@field SetGizmoForceHide:fun(bForceHide:bool)
+---@field SetGizmoVisibility:fun(bVisibility:bool)
+---@field DestroyGizmoActor:fun()
+---@field CheckActorCanScale:fun(Actor:AActor,DestScale:FVector,bContainSelf:bool,bContainChild:bool):bool
+---@field SetShowAxisBitMask:fun(ShowAxis:int32)
+---@field SetShowAxis:fun(ShowAxis:FString)
+---@field GetDomainByFixedDomain:fun(InputDomain:ETransformationDomain):ETransformationDomain
+---@field ResetStartRotation:fun()
+---@field ResetRotateAngle:fun()
+---@field GetWorldOffset:fun():FVector
+---@field CacheControlLimits:fun(Actor:AActor)
+---@field UpdateStateBySelectedActors:fun()
+---@field UpdateSelectedActors:fun()
+---@field SetDomainInner:fun(Domain:ETransformationDomain)
+---@field ClearDomain:fun()
+---@field ResetDeltaTransform:fun()
+---@field UpdateGizmoPlacement:fun()
+---@field UpdateAABB:fun()
+---@field SetGizmo:fun()
+---@field SetTransform:fun(Actor:AActor,Transform:FTransform,bNotifyRTEM:bool,bCanCopy:bool,bBroadcastTransform:bool)
+---@field GetTargetScale:fun(SelectedActor:AActor,DeltaTransform:FTransform):FVector
+---@field ApplyDeltaTransform:fun(DeltaTransform:FTransform):bool
+---@field IsSingleAxisDomain:fun():bool
+---@field IsDragActorEnabled:fun():bool
+---@field UpdateTransform:fun(LookingVector:FVector,RayOrigin:FVector,RayDirection:FVector,DeltaTransform:FTransform):bool,FTransform
+---@field OnTouchReleased:fun(TouchIndex:ETouchIndex,Location:FVector,Force:float)
+---@field OnGizmoSelected:fun(HitActor:AActor,HitComponent:UPrimitiveComponent,FingerIndex:ETouchIndex)
+---@field OnPreviewActorSelected:fun(InActor:AActor,bIsSelected:bool)
+---@field OnActorSelected:fun(InActor:AActor,bIsSelected:bool)
+---@field SetActorScale:fun(Scale:FVector):bool
+---@field SetActorRelativeLocation:fun(Location:FVector):bool
+---@field SetActorRotation:fun(Angle:float):bool
+---@field SetDomainSelectedInPrecisionMode:fun(Domain:ETransformationDomain)
+---@field SetFixedDomain:fun(Domain:ETransformationDomain)
+---@field DeselectAll:fun()
+---@field FinishEditing:fun(bForceStop:bool)
+---@field GetGizmoActor:fun():ABaseGizmo
+---@field IsGizmoExist:fun():bool
+---@field OnGizmoStateChanged:fun(GizmoType:ETransformationType,bInTransformInProgress:bool,Domain:ETransformationDomain)
+---@field SetPrecisionMode:fun(b:bool)
+---@field GetIsSnapToGrid:fun():bool
+---@field SetSnapToGrid:fun(bSnap:bool)
+---@field SetSnappingValue:fun(TransformationType:ETransformationType,SnappingValue:float)
+---@field SetSnappingEnabled:fun(TransformationType:ETransformationType,bSnappingEnabled:bool)
+---@field SetTransformationType:fun(TransformationType:ETransformationType)
+---@field SetRotateOnLocalAxis:fun(bRotateLocalAxis:bool)
+---@field SetSpaceType:fun(Type:ESpaceType)
+---@field GetGizmoAttachActor:fun():AActor
+---@field GetSelectedActorRelativeLocation:fun():FVector
+---@field GetCurrentDeltaTransform:fun():float
+---@field IsTransformInProgress:fun():bool
+---@field GetCurrentTransformationType:fun():ETransformationType
+---@field GetSelectedDomain:fun():ETransformationDomain
+---@field GetCurrentDomain:fun():ETransformationDomain
+---@field GetSpaceType:fun():ESpaceType
+---@field TickProcess:fun()
+---@field OwnerPC ASTExtraPlayerController
+---@field RTEManager UUGCMobile_RTEManager
+---@field CachedInput UUGCM_RTEFunc_Input
+---@field CurrentSpaceType ESpaceType
+---@field UnitSizePrecision float
+---@field ScaleBoxMin float
+---@field AccumulatedDeltaTransform FTransform
+---@field TranslationGizmoClass UClass
+---@field RotationGizmoClass UClass
+---@field ScaleGizmoClass UClass
+---@field Gizmo ABaseGizmo
+---@field TranslationGizmo ATranslationGizmo
+---@field RotationGizmo ARotationGizmo
+---@field ScaleGizmo AScaleGizmo
+---@field CurrentDomain ETransformationDomain
+---@field FixedDomain ETransformationDomain
+---@field SelectedDomain ETransformationDomain
+---@field LastSelectedDomain ETransformationDomain
+---@field GizmoPlacement EGizmoPlacement
+---@field CurrentTransformation ETransformationType
+---@field SelectedActors ULuaArrayHelper
+---@field ScaleLimits ULuaMapHelper
+---@field ControlLimits ULuaMapHelper
+---@field SnappingValues ULuaMapHelper
+---@field SnappingEnabled ULuaMapHelper
+---@field bSnapToGird bool
+---@field bRotateOnLocalAxis bool
+---@field bTransformInProgress bool
+---@field TouchFinger ETouchIndex
+---@field bHadTransform bool
+---@field CurrentDeltaTransform FTransform
+---@field StartRotations ULuaMapHelper
+---@field RotationAngle float
+---@field RotationAxis FVector
+---@field bStartRotate bool
+---@field WorldOffset FVector
+---@field bPrecisionMode bool
+---@field LastGizmoScreenPos FVector2D
+---@field GizmoForceHideBitMask uint8
+---@field GizmoForceHideActorMap ULuaMapHelper
+---@field SpaceTypeDelegate ULuaMulticastDelegateSpaceTypeDelegate
+---@field ApplyTransformedDelegate ULuaMulticastDelegateApplyTransformedDelegate
+---@field OnSelectedActorUpdate ULuaMulticastDelegateOnSelectedActorUpdate
+---@field OnGizmoScreenPositionUpdateDelegate ULuaMulticastDelegateOnGizmoScreenPositionUpdateDelegate
+---@field OnGizmoVisibilityStateChange ULuaMulticastDelegateOnGizmoVisibilityStateChange

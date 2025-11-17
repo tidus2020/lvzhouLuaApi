@@ -1,0 +1,11 @@
+---@class FPlayerPeakInfo
+---@field LastPeakMatchScore int32
+---@field LastPeakKillScore int32
+---@field LastPeakRankScore int32
+---@field LastPeakRank int32
+---@field LastPeakKillNum int32
+---@field PeakSegmentLevel int32
+---@field TeamName FString
+---@field bIsTeamLeader bool
+---@field JoinTeamTime int64
+---@field TeamLogoID FString

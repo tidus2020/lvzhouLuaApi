@@ -1,0 +1,2 @@
+---@class FPawnFlagList
+---@field flagTypeList ULuaArrayHelper

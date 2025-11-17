@@ -1,0 +1,6 @@
+---@class UBoxComponent:UShapeComponent
+---@field GetUnscaledBoxExtent:fun():FVector
+---@field GetScaledBoxExtent:fun():FVector
+---@field SetBoxExtent:fun(InBoxExtent:FVector,bUpdateOverlaps:bool)
+---@field BoxExtent FVector
+---@field LineThickness float

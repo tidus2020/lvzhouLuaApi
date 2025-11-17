@@ -1,0 +1,2 @@
+---@class FMoveTimeLimit
+---@field bOpen bool

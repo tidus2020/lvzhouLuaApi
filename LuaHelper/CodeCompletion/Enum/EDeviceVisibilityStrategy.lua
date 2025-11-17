@@ -1,0 +1,6 @@
+---@class EDeviceVisibilityStrategy
+---@field None int32
+---@field LowLevelHiddenOnly int32
+---@field HighLevelHiddenOnly int32
+---@field SpecifyShowOnly int32
+---@field SpecifyHiddenOnly int32

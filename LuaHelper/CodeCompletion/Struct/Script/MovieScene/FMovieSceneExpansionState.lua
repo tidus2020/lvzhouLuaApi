@@ -1,0 +1,2 @@
+---@class FMovieSceneExpansionState
+---@field bExpanded bool

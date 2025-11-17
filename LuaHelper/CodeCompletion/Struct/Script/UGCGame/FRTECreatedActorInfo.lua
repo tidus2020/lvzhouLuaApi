@@ -1,0 +1,13 @@
+---@class FRTECreatedActorInfo
+---@field bCanLink bool
+---@field bCanCombine bool
+---@field bActorEnable bool
+---@field bCanbeMultiChoose bool
+---@field bCanCopy bool
+---@field bCanMove bool
+---@field ItemID int32
+---@field InstanceID int32
+---@field TargetActor AActor
+---@field ActorStateType int32
+---@field ItemVolume int32
+---@field NotDoFlag int32

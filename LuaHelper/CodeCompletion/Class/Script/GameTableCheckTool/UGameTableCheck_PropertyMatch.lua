@@ -1,0 +1,2 @@
+---@class UGameTableCheck_PropertyMatch:UGameTableCheck_PropertyCheckBase
+---@field LimitValue ULuaArrayHelper

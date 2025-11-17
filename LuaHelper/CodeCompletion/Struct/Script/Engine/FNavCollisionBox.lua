@@ -1,0 +1,3 @@
+---@class FNavCollisionBox
+---@field Offset FVector
+---@field Extent FVector

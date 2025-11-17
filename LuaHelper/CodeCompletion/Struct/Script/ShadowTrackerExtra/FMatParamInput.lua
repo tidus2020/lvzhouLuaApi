@@ -1,0 +1,18 @@
+---@class FMatParamInput
+---@field MatSlotName FString
+---@field MatParamName FString
+---@field SlotID EAvatarSlotType
+---@field bUseAllAvatar bool
+---@field ItemIdArray ULuaArrayHelper
+---@field ParticleName FString
+---@field ParticleParamName FString
+---@field bUseFloatCurve bool
+---@field ValueFloatCurve UCurveFloat
+---@field bUseLoopTime bool
+---@field LoopTime float
+---@field ValueLinearColorCurve UCurveLinearColor
+---@field CurrentPlatformTime float
+---@field DynamicMatInst UMaterialInstanceDynamic
+---@field CurrentNeedParticle UParticleSystemComponent
+---@field OriginalCurveFloatValue float
+---@field OriginalCurveLinearColor FLinearColor

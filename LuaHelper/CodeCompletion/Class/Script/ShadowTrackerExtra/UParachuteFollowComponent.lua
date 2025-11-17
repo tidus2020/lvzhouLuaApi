@@ -1,0 +1,2 @@
+---@class UParachuteFollowComponent:UActorComponent
+---@field SetIsDisableParachuteFollow:fun(bIsDisableParachuteFollow:bool)

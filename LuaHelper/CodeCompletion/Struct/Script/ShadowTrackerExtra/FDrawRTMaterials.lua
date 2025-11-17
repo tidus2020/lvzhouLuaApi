@@ -1,0 +1,5 @@
+---@class FDrawRTMaterials
+---@field DrawFaceBaseColor UMaterialInterface
+---@field DrawFaceRoughness UMaterialInterface
+---@field DrawFaceNormal UMaterialInterface
+---@field DrawEye UMaterialInterface

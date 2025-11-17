@@ -1,0 +1,2 @@
+---@class UUGCMobileMotionActionWrapper:UUGCMobileActionWrapper
+---@field GetMotionActionIndex:fun():int32

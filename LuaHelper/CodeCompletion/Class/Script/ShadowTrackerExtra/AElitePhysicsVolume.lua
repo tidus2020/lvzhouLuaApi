@@ -1,0 +1,3 @@
+---@class AElitePhysicsVolume:APhysicsVolume
+---@field bOverrideGravityZ uint8
+---@field GravityZOverride float

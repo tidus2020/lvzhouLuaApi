@@ -1,0 +1,17 @@
+---@class UHierarchicalInstancedStaticMeshComponent:UInstancedStaticMeshComponent
+---@field RemoveInstances:fun(InstancesToRemove:ULuaArrayHelper):bool
+---@field SortedInstances ULuaArrayHelper
+---@field NumBuiltInstances int32
+---@field BuiltInstanceBounds FBox
+---@field UnbuiltInstanceBounds FBox
+---@field UnbuiltInstanceBoundsList ULuaArrayHelper
+---@field UnbuiltInstanceIndexList ULuaArrayHelper
+---@field bEnableDensityScaling uint8
+---@field OcclusionLayerNumNodes int32
+---@field CacheMeshExtendedBounds FBoxSphereBounds
+---@field bDisableCollision bool
+---@field MinInstancesToSplitNode int32
+---@field OptimiMinInstancesToSplitNode int32
+---@field IsOpenTreeOptimi bool
+---@field bEnableScaleOpt bool
+---@field AverageScale FVector

@@ -1,0 +1,6 @@
+---@class FServerMoveLimitor
+---@field InspectSpan float
+---@field BigVelocityWarnThres float
+---@field BigVelocityLogCnt int32
+---@field LogCntPositionJump int32
+---@field TimeMoveRecSpan float

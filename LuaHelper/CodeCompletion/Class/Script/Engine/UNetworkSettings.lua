@@ -1,0 +1,5 @@
+---@class UNetworkSettings:UDeveloperSettings
+---@field bVerifyPeer uint8
+---@field bEnableMultiplayerWorldOriginRebasing uint8
+---@field MaxRepArraySize int32
+---@field MaxRepArrayMemory int32

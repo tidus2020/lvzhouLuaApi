@@ -1,0 +1,4 @@
+---@class FPCSkillSlotDelta
+---@field XOrY bool
+---@field Start float
+---@field DeltaValue float

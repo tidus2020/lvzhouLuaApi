@@ -1,0 +1,4 @@
+---@class EEscapeActorType
+---@field Normal int32
+---@field Helicopter int32
+---@field Minecart int32

@@ -1,0 +1,6 @@
+---@class EAIStatThrownType
+---@field FRAGGRENADE int32
+---@field STUNGRENADE int32
+---@field SMOKEGRENADE int32
+---@field MOLOTOV int32
+---@field MAX int32

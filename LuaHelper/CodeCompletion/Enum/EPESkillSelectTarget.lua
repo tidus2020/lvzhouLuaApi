@@ -1,0 +1,3 @@
+---@class EPESkillSelectTarget
+---@field E_PESKILL_PickerType_Self int32
+---@field E_PESKILL_PickerType_AllTarget int32

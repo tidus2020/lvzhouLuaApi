@@ -1,0 +1,4 @@
+---@class UAddNewSkillToOwnerInterface:UInterface
+---@field IsSpecificSkill:fun(InSkillConfig:FItemSkillsConfig):bool
+---@field GetSpecificSkillTemplateByData:fun(SpecificData:FString):FItemSkillsConfig
+---@field GetSkillTemplates:fun():ULuaArrayHelper

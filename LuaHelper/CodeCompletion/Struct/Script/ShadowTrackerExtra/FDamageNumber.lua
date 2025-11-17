@@ -1,0 +1,2 @@
+---@class FDamageNumber
+---@field NumberStyle UDamageNumberStyle

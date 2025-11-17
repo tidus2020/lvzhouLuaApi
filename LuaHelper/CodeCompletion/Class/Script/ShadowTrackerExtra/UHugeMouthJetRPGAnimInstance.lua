@@ -1,0 +1,6 @@
+---@class UHugeMouthJetRPGAnimInstance:UVehWeaponAnimInstanceBase
+---@field CalculateFinalRot:fun(JetRot:FRotator,LookRot:FRotator):FRotator
+---@field bCameraIgnoreVehicleRot bool
+---@field bUseBPCalculation bool
+---@field JetUpZThreshold float
+---@field LerpScale float

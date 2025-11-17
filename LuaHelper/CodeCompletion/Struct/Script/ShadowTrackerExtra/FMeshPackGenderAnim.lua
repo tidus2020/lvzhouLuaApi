@@ -1,0 +1,3 @@
+---@class FMeshPackGenderAnim
+---@field MeshPackConfigIndex int32
+---@field GenderAnim ULuaArrayHelper

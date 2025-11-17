@@ -1,0 +1,5 @@
+---@class FComponentMaskParameter
+---@field R uint8
+---@field G uint8
+---@field B uint8
+---@field A uint8

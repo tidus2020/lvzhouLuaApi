@@ -1,0 +1,7 @@
+---@class ESkillAddForceDirection
+---@field ESkillDir_SelfToTarget int32
+---@field ESkillDir_TargetToSelf int32
+---@field ESkillDir_SelfDir int32
+---@field ESkillDir_TargetDir int32
+---@field ESkillDir_TargetZ int32
+---@field ESkillDir_SelfZ int32

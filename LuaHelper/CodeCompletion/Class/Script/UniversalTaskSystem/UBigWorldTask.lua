@@ -1,0 +1,32 @@
+---@class UBigWorldTask:UUniversalTask
+---@field SaveWhenRestore:fun(InComp:UBigWorldTaskController)
+---@field SaveWhenCreate:fun(InComp:UBigWorldTaskController)
+---@field UpdateTickList:fun(InComp:UBigWorldTaskController,DeltaSeconds:float)
+---@field BWBeforeDestory:fun(InComp:UBigWorldTaskController)
+---@field RunTask:fun(InComp:UBigWorldTaskController)
+---@field TickTask:fun(InComp:UBigWorldTaskController,DeltaSeconds:float)
+---@field GetBWComponent:fun():UBigWorldTaskController
+---@field SetNodeStateByNodeID:fun(InComp:UBigWorldTaskController,NodeID:int32,NewNodeState:EBigWorldTaskNodeState)
+---@field StopTrace:fun(InComp:UBigWorldTaskController)
+---@field TraceTask:fun(InComp:UBigWorldTaskController)
+---@field ReceiveServerSendBlackboardInfo:fun(InComp:UBigWorldTaskController,InTaskID:int32,InNodeID:int32,InBlackboard:ULuaArrayHelper)
+---@field ReceiveClientRequestBlackboardInfo:fun(InComp:UBigWorldTaskController,InTaskID:int32,InNodeID:int32)
+---@field ReceiveVerificationMsg:fun(InComp:UBigWorldTaskController,InResult:bool,InValue:FBigWorldOperValue,CustomEvent:FBigWorldTaskCustomMsg)
+---@field ReceiveClientMsg:fun(InComp:UBigWorldTaskController,InValue:FBigWorldOperValue,CustomEvent:FBigWorldTaskCustomMsg)
+---@field ChangeOwnerComponent:fun(InComp:UBigWorldTaskController)
+---@field RestoreTask:fun(InComp:UBigWorldTaskController)
+---@field InitNodeState:fun(InComp:UBigWorldTaskController)
+---@field Title FString
+---@field BWProgressID int32
+---@field BigworldTaskPath ULuaArrayHelper
+---@field BWDisplayInPanel bool
+---@field BWTaskTitle FString
+---@field BWTaskType EBigWorldTaskType
+---@field BWTaskDesc FString
+---@field BWTaskPhaseDesc ULuaMapHelper
+---@field BWRewardList ULuaArrayHelper
+---@field AutoTrace bool
+---@field TaskVesion int32
+---@field bIsDSTask bool
+---@field HasCrossDSInfo bool
+---@field CrossDSTaskIDList ULuaMapHelper

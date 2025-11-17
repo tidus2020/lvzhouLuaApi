@@ -1,0 +1,3 @@
+---@class FWSDynamicPropContext
+---@field DynamicElements ULuaArrayHelper
+---@field DynamicProperties ULuaMapHelper

@@ -1,0 +1,2 @@
+---@class UMultiParamsBatchLODStaticMeshComponent:URSHStaticMeshComponent
+---@field MultiParamsRenderData ULuaArrayHelper

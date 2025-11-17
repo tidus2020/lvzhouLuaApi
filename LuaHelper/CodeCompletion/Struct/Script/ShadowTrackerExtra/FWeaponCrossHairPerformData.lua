@@ -1,0 +1,5 @@
+---@class FWeaponCrossHairPerformData
+---@field Crosshair ULuaArrayHelper
+---@field SpreadType ECrossHairSpreadType
+---@field bEnableOutline bool
+---@field EditorDescription FString

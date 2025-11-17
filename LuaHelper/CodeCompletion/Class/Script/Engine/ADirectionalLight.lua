@@ -1,0 +1,2 @@
+---@class ADirectionalLight:ALight
+---@field ArrowComponent UArrowComponent

@@ -1,0 +1,5 @@
+---@class UGeomModifier_Clip:UGeomModifier_Edit
+---@field bFlipNormal uint8
+---@field bSplit uint8
+---@field ClipMarkers ULuaArrayHelper
+---@field SnappedMouseWorldSpacePos FVector

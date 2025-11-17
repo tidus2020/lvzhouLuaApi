@@ -1,0 +1,10 @@
+---@class AUAERegionActor:AActor
+---@field GetRegionSize:fun():ERegionSizeIndex
+---@field DisableRegionBasedNetConsideration:fun()
+---@field SetRegionSize:fun(InRegionSize:ERegionSizeIndex)
+---@field ToggleRegionID:fun(bOn:bool)
+---@field bStatic bool
+---@field RegionSize ERegionSizeIndex
+---@field bNeedUpdateNetworkInfo bool
+---@field bIsPurelyClientObject bool
+---@field bMRegionEnabled bool

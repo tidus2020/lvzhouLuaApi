@@ -1,0 +1,3 @@
+---@class FBlastingModeFTeamPoint
+---@field TeamID int32
+---@field TeamScore int32

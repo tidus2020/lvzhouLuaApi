@@ -1,0 +1,50 @@
+---@class ABigAirShip:AActor
+---@field UpdateSwimmingPool:fun()
+---@field GotoSleep:fun()
+---@field SpawnPickUp:fun()
+---@field GetPlayerList:fun():ULuaArrayHelper
+---@field ModifyPlayerList:fun(bAdd:bool,Character:ASTExtraBaseCharacter)
+---@field DestroyActorOnGround:fun()
+---@field Leave:fun()
+---@field CanDrive:fun():bool
+---@field SetTickInterval:fun(InInterval:int32)
+---@field SetSpeedRate:fun(InSpeedRate:float)
+---@field SetMoveState:fun(bMoving:bool)
+---@field HideMeshsOnPlayerOnGround:fun()
+---@field ChangeShipDirection:fun(Type:uint8)
+---@field SceneCom USceneComponent
+---@field CurMoveType EBigAirShipMoveType
+---@field AirShipUniqueID int32
+---@field InitialMoveType EBigAirShipMoveType
+---@field ShipDirectionType ULuaMapHelper
+---@field bEnableLeave bool
+---@field ShipLeaveTime float
+---@field ShipPreLeaveTime float
+---@field LeaveSpeedRate float
+---@field MapIconID int32
+---@field PlayerStateMapIconID int32
+---@field MiniMapOffset FVector
+---@field UpdateInterval float
+---@field SpawnItemDelay float
+---@field PlayerLandDistanceMax float
+---@field PlayerLandHeightOffsetMax float
+---@field RevivalDelayTime float
+---@field RevivalItemID int32
+---@field RespawnRadiusOffset float
+---@field RespawnZOffset float
+---@field SimulateSyncSmooth USimulateSyncSmoothComponent
+---@field DynamicSplineMovementComponent UDynamicSplineMovementComponent
+---@field bEnableSleep bool
+---@field SleepDelay float
+---@field bEnableDelayRep bool
+---@field RepDelayTime float
+---@field CanOpenParachuteHeight float
+---@field ForceOpenParachuteHeight float
+---@field CloseParachuteHeight float
+---@field ParaMoveDistance float
+---@field BigAirShipPlayerList ULuaArrayHelper
+---@field MiniMapRecord ULuaMapHelper
+---@field SwimmingPoolNum int32
+---@field SwimmingPoolMainTag FString
+---@field SwimmingPoolOffset ULuaMapHelper
+---@field SwimmingPoolArray ULuaArrayHelper

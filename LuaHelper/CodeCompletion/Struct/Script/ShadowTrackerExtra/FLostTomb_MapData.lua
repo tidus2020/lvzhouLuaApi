@@ -1,0 +1,2 @@
+---@class FLostTomb_MapData
+---@field LevelList ULuaMapHelper

@@ -1,0 +1,13 @@
+---@class APVEProjectileSimple:AActor
+---@field ResumMoveAndIgonre:fun(ImpactResult:FHitResult)
+---@field CauseDamage:fun(TagActor:AActor,HitResult:FHitResult)
+---@field OnProjectileDestroy:fun()
+---@field OnImpact:fun(_ImpactResult:FHitResult)
+---@field ObjectPoolSize int32
+---@field IgonreChannel ULuaArrayHelper
+---@field ApplyDamageActorClass ULuaArrayHelper
+---@field HitDamage float
+---@field DamageClass UClass
+---@field PMComp UPVEProjectileMovementComponent
+---@field CloseSimulateCollison bool
+---@field BeginPlayAkEvent UAkAudioEvent

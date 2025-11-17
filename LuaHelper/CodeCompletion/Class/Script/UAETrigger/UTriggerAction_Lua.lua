@@ -1,0 +1,3 @@
+---@class UTriggerAction_Lua:UTriggerAction
+---@field LuaFile FString
+---@field ExPropertyList ULuaArrayHelper

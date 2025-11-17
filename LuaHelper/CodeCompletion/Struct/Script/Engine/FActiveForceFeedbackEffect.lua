@@ -1,0 +1,2 @@
+---@class FActiveForceFeedbackEffect
+---@field ForceFeedbackEffect UForceFeedbackEffect

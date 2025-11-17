@@ -1,0 +1,1 @@
+---@class BP_BloodDamageType_C:USTExtraDamageType

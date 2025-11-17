@@ -1,0 +1,8 @@
+---@class FZombieWaveConfig
+---@field WaveIndex int32
+---@field WarningTime float
+---@field SpawnTime float
+---@field SpawnNum int32
+---@field DistanceWeight int32
+---@field AngleWeight int32
+---@field MonsterRefeshPlanID int32

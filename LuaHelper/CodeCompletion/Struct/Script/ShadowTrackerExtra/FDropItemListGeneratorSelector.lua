@@ -1,0 +1,7 @@
+---@class FDropItemListGeneratorSelector
+---@field SelectType EDropItemListGeneratorType
+---@field DropItemListGenerator_ItemTable FDropItemListGenerator_ItemTable
+---@field DropItemListGenerator_BluePrint FDropItemListGenerator_BluePrint
+---@field DropItemListGenerator_CustomFunction FDropItemListGenerator_CustomFunction
+---@field DropItemListGenerator_Escape_ItemTable FDropItemListGenerator_Escape_ItemTable
+---@field GeneratorBase_Invalid FDropItemListGeneratorBase

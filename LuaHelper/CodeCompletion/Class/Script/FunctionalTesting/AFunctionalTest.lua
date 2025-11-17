@@ -1,0 +1,52 @@
+---@class AFunctionalTest:AActor
+---@field IsEnabled:fun():bool
+---@field IsRunning:fun():bool
+---@field RegisterAutoDestroyActor:fun(ActorToAutoDestroy:AActor)
+---@field OnAdditionalTestFinishedMessageRequest:fun(TestResult:EFunctionalTestResult):FString
+---@field GetCurrentRerunReason:fun():FName
+---@field AddRerun:fun(Reason:FName)
+---@field OnWantsReRunCheck:fun():bool
+---@field DebugGatherRelevantActors:fun():ULuaArrayHelper
+---@field SetTimeLimit:fun(NewTimeLimit:float,ResultWhenTimeRunsOut:EFunctionalTestResult)
+---@field LogMessage:fun(Message:FString)
+---@field FinishTest:fun(TestResult:EFunctionalTestResult,Message:FString)
+---@field AddError:fun(Message:FString)
+---@field AddWarning:fun(Message:FString)
+---@field AssertEqual_TraceQueryResults:fun(Actual:UTraceQueryTestResults,Expected:UTraceQueryTestResults,What:FString,ContextObject:UObject):bool
+---@field AssertNotEqual_String:fun(Actual:FString,NotExpected:FString,What:FString,ContextObject:UObject):bool
+---@field AssertEqual_String:fun(Actual:FString,Expected:FString,What:FString,ContextObject:UObject):bool
+---@field AssertNotEqual_Vector:fun(Actual:FVector,NotExpected:FVector,What:FString,ContextObject:UObject):bool
+---@field AssertEqual_Vector:fun(Actual:FVector,Expected:FVector,What:FString,Tolerance:float,ContextObject:UObject):bool
+---@field AssertNotEqual_Rotator:fun(Actual:FRotator,NotExpected:FRotator,What:FString,ContextObject:UObject):bool
+---@field AssertEqual_Rotator:fun(Actual:FRotator,Expected:FRotator,What:FString,Tolerance:float,ContextObject:UObject):bool
+---@field AssertNotEqual_Transform:fun(Actual:FTransform,NotExpected:FTransform,What:FString,ContextObject:UObject):bool
+---@field AssertEqual_Name:fun(Actual:FName,Expected:FName,What:FString,ContextObject:UObject):bool
+---@field AssertEqual_Int:fun(Actual:int32,Expected:int32,What:FString,ContextObject:UObject):bool
+---@field AssertEqual_Bool:fun(Actual:bool,Expected:bool,What:FString,ContextObject:UObject):bool
+---@field AssertEqual_Float:fun(Actual:float,Expected:float,What:FString,Tolerance:float,ContextObject:UObject):bool
+---@field AssertEqual_Transform:fun(Actual:FTransform,Expected:FTransform,What:FString,Tolerance:float,ContextObject:UObject):bool
+---@field AssertValue_DateTime:fun(Actual:FDateTime,ShouldBe:EComparisonMethod,Expected:FDateTime,What:FString,ContextObject:UObject):bool
+---@field AssertValue_Float:fun(Actual:float,ShouldBe:EComparisonMethod,Expected:float,What:FString,ContextObject:UObject):bool
+---@field AssertValue_Int:fun(Actual:int32,ShouldBe:EComparisonMethod,Expected:int32,What:FString,ContextObject:UObject):bool
+---@field AssertIsValid:fun(Object:UObject,Message:FString,ContextObject:UObject):bool
+---@field AssertFalse:fun(Condition:bool,Message:FString,ContextObject:UObject):bool
+---@field AssertTrue:fun(Condition:bool,Message:FString,ContextObject:UObject):bool
+---@field SpriteComponent UBillboardComponent
+---@field bIsEnabled uint8
+---@field bWarningsAsErrors uint8
+---@field Author FString
+---@field Description FString
+---@field ObservationPoint AActor
+---@field RandomNumbersStream FRandomStream
+---@field Result EFunctionalTestResult
+---@field PreparationTimeLimit float
+---@field TimeLimit float
+---@field TimesUpMessage FText
+---@field TimesUpResult EFunctionalTestResult
+---@field OnTestPrepare ULuaMulticastDelegateOnTestPrepare
+---@field OnTestStart ULuaMulticastDelegateOnTestStart
+---@field OnTestFinished ULuaMulticastDelegateOnTestFinished
+---@field AutoDestroyActors ULuaArrayHelper
+---@field RenderComp UFuncTestRenderingComponent
+---@field TestName UTextRenderComponent
+---@field bIsRunning bool

@@ -1,0 +1,7 @@
+---@class FSyncAdditionData
+---@field Name FName
+---@field FloatData float
+---@field StringData FString
+---@field IntData int32
+---@field Priority int32
+---@field bSkipEmpty bool

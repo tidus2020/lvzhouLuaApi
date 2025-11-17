@@ -1,0 +1,7 @@
+---@class EBotChannelCloseCode
+---@field Normal int32
+---@field StateTimeout int32
+---@field ChangeMLAIFail int32
+---@field DepositTimeout int32
+---@field DepositFail int32
+---@field InvalidChannel int32

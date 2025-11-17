@@ -1,0 +1,1 @@
+---@class UTestBTDecorator_CantExecute:UBTDecorator

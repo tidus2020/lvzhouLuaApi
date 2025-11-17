@@ -1,0 +1,3 @@
+---@class UBTService_TargetFightWithTeammate:UBTService
+---@field InEnemyactor FBlackboardKeySelector
+---@field OutResult FBlackboardKeySelector

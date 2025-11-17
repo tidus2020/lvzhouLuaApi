@@ -1,0 +1,3 @@
+---@class FIDIPChildActorConfig
+---@field Tag int32
+---@field ClassPath FString

@@ -1,0 +1,5 @@
+---@class EArmorTypeEnum
+---@field None int32
+---@field LevelOne int32
+---@field LevelTwo int32
+---@field LevelThree int32

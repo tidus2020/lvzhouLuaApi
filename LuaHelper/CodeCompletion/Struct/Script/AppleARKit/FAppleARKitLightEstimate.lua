@@ -1,0 +1,3 @@
+---@class FAppleARKitLightEstimate
+---@field bIsValid bool
+---@field AmbientIntensity float

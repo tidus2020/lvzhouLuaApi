@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSafeZoneTips
+---@field Add:fun(Callback:fun(SafeZoneTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SafeZoneTime:float),DelegateWrapper:UObject)

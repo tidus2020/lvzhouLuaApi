@@ -1,0 +1,3 @@
+---@class UPlayerExHealthComponent_Venom:UPlayerExHealthComponent
+---@field venomItemIDs ULuaArrayHelper
+---@field DamageTypeWhiteList ULuaArrayHelper

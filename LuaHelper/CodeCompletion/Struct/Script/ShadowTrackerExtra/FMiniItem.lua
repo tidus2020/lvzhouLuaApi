@@ -1,0 +1,3 @@
+---@class FMiniItem
+---@field Type int32
+---@field TypeSpecificID int32

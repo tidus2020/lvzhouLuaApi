@@ -1,0 +1,1 @@
+---@class BattleItemHandle_ZGSJ_BP_Hat_1170_TC_C:BattleItemHandle_AvatarBP_C

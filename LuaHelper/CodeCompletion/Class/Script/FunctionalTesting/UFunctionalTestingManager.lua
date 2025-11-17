@@ -1,0 +1,7 @@
+---@class UFunctionalTestingManager:UBlueprintFunctionLibrary
+---@field RunAllFunctionalTests fun(WorldContextObject:UObject,bNewLog:bool,bRunLooped:bool,bWaitForNavigationBuildFinish:bool,FailedTestsReproString:FString):bool
+---@field TestsLeft ULuaArrayHelper
+---@field AllTests ULuaArrayHelper
+---@field OnSetupTests ULuaMulticastDelegateOnSetupTests
+---@field OnTestsComplete ULuaMulticastDelegateOnTestsComplete
+---@field OnTestsBegin ULuaMulticastDelegateOnTestsBegin

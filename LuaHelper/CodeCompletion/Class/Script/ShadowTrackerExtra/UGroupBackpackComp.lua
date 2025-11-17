@@ -1,0 +1,15 @@
+---@class UGroupBackpackComp:UActorComponent
+---@field SpawnItemForBackpack fun(owner:APawn,capacity:float,ItemList:ULuaArrayHelper,BoxName:FName)
+---@field UpdateSingleList:fun()
+---@field FindItemCountByDefineID:fun(itemID:FItemDefineID):int32
+---@field FindIndexByDefineID:fun(itemID:FItemDefineID):int32
+---@field DropToWorld:fun(PC:ASTExtraPlayerController,ItemDefineID:FItemDefineID,count:int32)
+---@field PickupFromGroupByDrag:fun(Count:int32,BackpackComp:UBackpackComponent,itemID:FItemDefineID,AutoEquipTarget:FBattleItemUseTarget,AdditionalDataList:ULuaArrayHelper,BeReplaceDefineID:FItemDefineID,bAutoEquip:bool)
+---@field AddGroupItem:fun(itemID:FItemDefineID,count:int32,AdditionalDataList:ULuaArrayHelper,bStackable:bool,StackCount:int32):int32
+---@field IsVehicleItemValid:fun(itemID:FItemDefineID):bool
+---@field itemList ULuaArrayHelper
+---@field capacity float
+---@field occupiedCapacity float
+---@field scheme EGroupBackpackScheme
+---@field SingleList ULuaArrayHelper
+---@field GroupItemTable UUAEDataTable

@@ -1,0 +1,149 @@
+---@class USTExtraMonsterAnimInstance:UAnimInstanceBase
+---@field CacheAnimState:fun(DeltaSeconds:float)
+---@field HandleAnimEventMsg:fun(Msg:FString)
+---@field OnMonsterStateChanged:fun()
+---@field OnWeaponStateChanged:fun(CurState:EFreshWeaponStateType)
+---@field ShouldSituWalk:fun():bool
+---@field IsFightrunning:fun():bool
+---@field GetSPCState:fun():EMonsterState
+---@field OnLeaveState:fun(state:EMonsterState)
+---@field OnEnterState:fun(state:EMonsterState)
+---@field HandleStiff:fun(active:bool)
+---@field OnPawnBorn:fun(PawnState:EMonsterState,BornType:EMonsterBornType)
+---@field OnPawnDead:fun(DeadCharacter:ASTExtraCharacter,Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageType:int32,DamageTypeClass:USTExtraDamageType,IsHeadShotDamage:bool)
+---@field GetMonsterAnimArrayByPoseType:fun(PoseType:EMonsterPoseType):ULuaArrayHelper
+---@field GetMonsterAnimByPoseType:fun(PoseType:EMonsterPoseType):UAnimationAsset
+---@field OnAnimLoadedFinished:fun(MonsterAsyncloadAnimParams:FMonsterAsyncloadAnimParams)
+---@field CacheAnimVarList:fun(ForceRefreshVar:bool)
+---@field CacheParamList:fun(DeltaSeconds:float)
+---@field C_OwnerMonsterCharacter ASTExtraSimpleCharacter
+---@field C_State_IsDead bool
+---@field C_State_IsInBattle bool
+---@field C_State_IsProne bool
+---@field C_State_IsCrouch bool
+---@field C_State_IsHurting bool
+---@field C_State_HurtingDir FVector
+---@field C_State_IsHeadshot bool
+---@field C_State_HurtingPoseAlpha float
+---@field C_MoveSpeed float
+---@field C_MoveForwardSpeed float
+---@field C_MoveRightSpeed float
+---@field C_LandVerticalSpeed float
+---@field C_MoveSpeedRate float
+---@field bNegativeSpeedEnabled bool
+---@field bClientTurnEnabled bool
+---@field bCLientTurnMinDuration float
+---@field C_MoveForce FVector
+---@field C_PlayMoveAnimThreshold float
+---@field C_IsInBattleState EMonsterState
+---@field C_State_IsRunning bool
+---@field C_State_IsMoving bool
+---@field C_State_IsJumpStart bool
+---@field C_State_IsFalling bool
+---@field C_State_MovementMode EMovementMode
+---@field C_State_Observing bool
+---@field C_State_IsStuning bool
+---@field C_State_AIPathRunning bool
+---@field C_State_Climbing bool
+---@field C_State_ClimbPhase EMonsterClimbPhase
+---@field C_State_JumpExPhase EMonsterJumpExPhase
+---@field C_IsClimpPhaseVerticalToHorizontal bool
+---@field C_ShouldIdleInBattleState bool
+---@field C_ShouldUseHurtAnim bool
+---@field C_bRandomHurtDirect bool
+---@field C_HasShootWeapon bool
+---@field C_UseShootWeapon bool
+---@field C_AimRot FRotator
+---@field C_SkillAimRot FRotator
+---@field C_UseCustomAimOffset bool
+---@field C_CustomAimRot FRotator
+---@field CustomAimRotLerped FRotator
+---@field CustomAimRotInterpSpeed float
+---@field C_UseDeadSnapPose bool
+---@field StopDeathAnimSpeedThreshold float
+---@field StopDeathAnimCheckDelay float
+---@field bOnFireCheckIsPlaying bool
+---@field FireCheckStopBlend float
+---@field bAutoSetDeathDelay bool
+---@field StopFallingDeathAnimCheckDelay float
+---@field bCacheMonsterStateOnResetAnim bool
+---@field C_IdleBlendSpaceValue int32
+---@field C_LeftLegDown bool
+---@field C_FirstStopDone bool
+---@field C_SecondStopDone bool
+---@field C_Turn_Left bool
+---@field C_IsTurning bool
+---@field StopCurveName FName
+---@field C_StopCurveOutput float
+---@field C_StopLegAnimType int32
+---@field LocalIdleBreakConfig FBreakConfig
+---@field LocalCombactBreakConfig FBreakConfig
+---@field DebugStrFonsScale float
+---@field DebugStrTextLoc FVector
+---@field bOpenHeadHit bool
+---@field C_Idle UAnimSequence
+---@field C_Idle_Crouch UAnimSequence
+---@field C_Idle_Prone UAnimSequence
+---@field C_Combat_Idle UAnimSequence
+---@field C_Combat_Idle_Crouch UAnimSequence
+---@field C_Combat_Idle_Prone UAnimSequence
+---@field C_Run UAnimSequence
+---@field C_Run_Fighting UAnimSequence
+---@field C_Hit UBlendSpace
+---@field C_HitHeadshot UBlendSpace
+---@field C_Stiff UAnimMontage
+---@field C_Jump_Start UAnimSequence
+---@field C_JumpEx_Start UAnimSequence
+---@field C_JumpEx_Loop UAnimSequence
+---@field C_JumpEx_End UAnimSequence
+---@field C_Fall UBlendSpace1D
+---@field C_Fall_Stand UAnimSequence
+---@field C_Fall_Stand_Speed0 UAnimSequence
+---@field C_Fall_Stand_Speed1 UAnimSequence
+---@field C_Fall_Stand_Speed2 UAnimSequence
+---@field C_Fall_Stand_Speed3 UAnimSequence
+---@field C_FallInAir UAnimSequence
+---@field C_Climb_WallVerticalLoop UAnimSequence
+---@field C_Climb_WallVerticalToHorizontal UAnimSequence
+---@field C_Climb_WallHorizontal UAnimSequence
+---@field C_Climb_WallHorizontalToVertical UAnimSequence
+---@field C_Climb_Window UAnimSequence
+---@field C_Climb_SingleHands UAnimSequence
+---@field C_Climb_DoubleHands UAnimSequence
+---@field C_NormalDeath UAnimMontage
+---@field C_HeadShotDeath UAnimMontage
+---@field C_ImpulesDeath UAnimMontage
+---@field C_MovingDeath UAnimMontage
+---@field C_ClimbWallDeath UAnimMontage
+---@field C_BurningDeath UAnimMontage
+---@field C_MeleeDeath UAnimMontage
+---@field C_GobackDeath UAnimMontage
+---@field C_Observe UAnimSequence
+---@field C_WeaponAim UAimOffsetBlendSpace
+---@field C_WeaponAim_Crouch UAimOffsetBlendSpace
+---@field C_WeaponAim_Prone UAimOffsetBlendSpace
+---@field C_InSitu_Walk UAnimSequence
+---@field C_Backward_Walk UAnimSequence
+---@field C_BreakWallAnim UAnimMontage
+---@field C_NormalDeath_Falling UAnimMontage
+---@field C_Run_BS UBlendSpace1D
+---@field C_Run_BS_2D UBlendSpace
+---@field C_Run_Fighting_BS UBlendSpace1D
+---@field C_Run_Fighting_BS_2D UBlendSpace
+---@field C_IdleToBattle UAnimMontage
+---@field C_BattleToIdle UAnimMontage
+---@field C_Idle_BS UBlendSpace1D
+---@field C_Battle_BS UBlendSpace1D
+---@field MonsterAnimListComponent UUAEMonsterAnimListComponentBase
+---@field MonsterTurningFM FSTExtraAnimFM_Monster_Turning
+---@field EnableAdjustFloorNormal bool
+---@field C_AdjustFloorRot FRotator
+---@field AdjustFloorDelta float
+---@field EnableAdjustFloorRoll bool
+---@field bSnapToFloorWhileAdjustFloor bool
+---@field SnapToFloorDistanceMax float
+---@field SlopeAdapting_PositionLerpSpeed float
+---@field SlopeAdapting_RotationLerpSpeed float
+---@field SlopeAdapting_RotationLimit float
+---@field SlopeAdapting_RotationInvalidLimit float
+---@field C_AdjustFloorLocation FVector

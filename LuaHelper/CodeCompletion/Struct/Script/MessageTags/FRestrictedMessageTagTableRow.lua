@@ -1,0 +1,2 @@
+---@class FRestrictedMessageTagTableRow
+---@field bAllowNonRestrictedChildren bool

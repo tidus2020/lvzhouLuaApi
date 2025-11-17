@@ -1,0 +1,6 @@
+---@class UTextureRenderTargetCube:UTextureRenderTarget
+---@field SizeX int32
+---@field ClearColor FLinearColor
+---@field OverrideFormat EPixelFormat
+---@field bHDR uint8
+---@field bForceLinearGamma uint8

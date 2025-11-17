@@ -1,0 +1,3 @@
+---@class UDEPRECATED_K2Node_LocalVariable:UK2Node_TemporaryVariable
+---@field CustomVariableName FName
+---@field VariableTooltip FText

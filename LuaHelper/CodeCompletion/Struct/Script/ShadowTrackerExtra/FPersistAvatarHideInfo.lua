@@ -1,0 +1,2 @@
+---@class FPersistAvatarHideInfo
+---@field AvatarID ULuaArrayHelper

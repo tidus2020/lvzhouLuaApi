@@ -1,0 +1,3 @@
+---@class FFeaturePackLevelSet
+---@field DetailLevels ULuaArrayHelper
+---@field MountName FString

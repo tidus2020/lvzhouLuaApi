@@ -1,0 +1,4 @@
+---@class FFeatureUsageScene
+---@field CurSelector FRoleAndQualitySelector
+---@field bLod00Type bool
+---@field EnableLod00MinTCQuality int32

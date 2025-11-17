@@ -1,0 +1,6 @@
+---@class FRecorderLagFlow
+---@field FrameNum int32
+---@field PlayerDelay int32
+---@field StreamDelay int32
+---@field SimulatorDelay int32
+---@field SimulatorTick int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGSListenerBaseTrigger
+---@field Add:fun(Callback:fun(Listener:UGSListenerBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Listener:UGSListenerBase),DelegateWrapper:UObject)

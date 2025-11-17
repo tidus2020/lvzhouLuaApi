@@ -1,0 +1,3 @@
+---@class FTeamWayPointLink
+---@field TeamID int32
+---@field Links ULuaArrayHelper

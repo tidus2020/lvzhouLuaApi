@@ -1,0 +1,3 @@
+---@class ULuaDelegateCondtion
+---@field Add:fun(Callback:fun(Param1:FString,Param2:FString,Param3:FString,Param4:FString,RelativeObject:UObject,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Param1:FString,Param2:FString,Param3:FString,Param4:FString,RelativeObject:UObject,ReturnValue:bool),DelegateWrapper:UObject)

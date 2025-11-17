@@ -1,0 +1,5 @@
+---@class FDefaultLevelItem
+---@field LevelID int32
+---@field SubWorldID FString
+---@field bClosed bool
+---@field LevelPath FString

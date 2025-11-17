@@ -1,0 +1,3 @@
+---@class ERefPoseType
+---@field EIT_LocalSpace int32
+---@field EIT_Additive int32

@@ -1,0 +1,8 @@
+---@class UUTSkillAppearance_RomoveParticle:USTExtraBuffAction
+---@field Reset_Internal:fun()
+---@field UndoAction_Internal:fun()
+---@field RealDoAction_Internal:fun():bool
+---@field ParticleCompTagName FName
+---@field bPhaseFinishRemove bool
+---@field bUndoRemove bool
+---@field bKeepComp bool

@@ -1,0 +1,6 @@
+---@class FWarDogCommandConfig
+---@field CommandType EWarDogCommandType
+---@field BehaviorTree UBehaviorTree
+---@field CommandDuration float
+---@field bCanExecuteAtBR bool
+---@field bCanExecuteAtEscape bool

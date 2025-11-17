@@ -1,0 +1,4 @@
+---@class UTriggerAction_FixLevelDistance:UTriggerAction
+---@field FixLevelConfigs ULuaArrayHelper
+---@field UpdateInterval float
+---@field MaxTickTImes int32

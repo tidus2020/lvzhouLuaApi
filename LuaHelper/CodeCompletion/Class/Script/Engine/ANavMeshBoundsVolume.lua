@@ -1,0 +1,2 @@
+---@class ANavMeshBoundsVolume:AVolume
+---@field SupportedAgents FNavAgentSelector

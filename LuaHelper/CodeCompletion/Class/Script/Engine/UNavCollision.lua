@@ -1,0 +1,6 @@
+---@class UNavCollision:UObject
+---@field CylinderCollision ULuaArrayHelper
+---@field BoxCollision ULuaArrayHelper
+---@field AreaClass UClass
+---@field bIsDynamicObstacle uint8
+---@field bGatherConvexGeometry uint8

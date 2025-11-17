@@ -1,0 +1,5 @@
+---@class FPathInputPlayZoneDistanceQuery
+---@field ForwardDistance int32
+---@field bForwardQueryMade bool
+---@field ReverseDistance int32
+---@field bReverseQueryMade bool

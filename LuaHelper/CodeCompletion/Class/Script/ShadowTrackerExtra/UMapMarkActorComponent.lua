@@ -1,0 +1,23 @@
+---@class UMapMarkActorComponent:UActorComponent
+---@field GetMyPlayerState:fun(World:UWorld):ASTExtraPlayerState
+---@field GetMyPlayerController:fun(World:UWorld):ASTExtraPlayerController
+---@field DestroyAllMapMarkParticleActors:fun()
+---@field ReachParachutePlayerHeightThreshold:fun():bool
+---@field SetAllMapMarkParticleActorsVisible:fun(bVisible:bool)
+---@field GetMapMarkParticleActor:fun(Index:int32):AMapMarkParticleActor
+---@field UpdateMapMarkParticleActor:fun(World:UWorld,ActorClass:UClass)
+---@field ModifyParticleSize:fun()
+---@field ModifyMapMarkActorPath:fun(InMapMarkActorPath:FString):FString
+---@field ModifyMapMarkParticleActor:fun()
+---@field ShouldLoadMapMarkActorClass:fun(World:UWorld):bool
+---@field CanMarkParticleLocation:fun(MyPlayerState:ASTExtraPlayerState):bool
+---@field HasPlayerStateEnterFighting:fun(World:UWorld):bool
+---@field CanModifyMapMarkParticleActor:fun(World:UWorld):bool
+---@field CanModifyMapMarkParticleActorBase:fun():bool
+---@field MapMarkActorPath FString
+---@field MapMarkSoftObjectPath FSoftObjectPath
+---@field bCheckPlayerHeight bool
+---@field PlayerHeightThreshold float
+---@field TickInterval float
+---@field bSetParticleSizeEnabled bool
+---@field bComfirmHasDestroyAllActors bool

@@ -1,0 +1,7 @@
+---@class ADragonBoatMatchMgr:AActor
+---@field standbyTime float
+---@field matchTime float
+---@field MinTeamNum int32
+---@field MinPassNode int32
+---@field ProduceID int32
+---@field WinAwardItemList ULuaArrayHelper

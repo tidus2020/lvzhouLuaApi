@@ -1,0 +1,3 @@
+---@class ULuaDelegateClassLoadSuccessDelegate
+---@field Add:fun(Callback:fun(LoadClass:ULuaArrayHelper,resID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LoadClass:ULuaArrayHelper,resID:int32),DelegateWrapper:UObject)

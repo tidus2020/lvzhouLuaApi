@@ -1,0 +1,1 @@
+---@class ALandscape_ExtendData_Generator:AMyLandscape

@@ -1,0 +1,3 @@
+---@class FItemTombParticle
+---@field SoftPS UParticleSystem
+---@field PS UParticleSystemComponent

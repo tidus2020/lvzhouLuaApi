@@ -1,0 +1,4 @@
+---@class FBlueprintWarningSettings
+---@field WarningIdentifier FName
+---@field WarningDescription FText
+---@field WarningBehavior EBlueprintWarningBehavior

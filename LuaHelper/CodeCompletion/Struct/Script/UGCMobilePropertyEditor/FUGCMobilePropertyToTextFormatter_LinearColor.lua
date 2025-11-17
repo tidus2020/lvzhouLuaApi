@@ -1,0 +1,3 @@
+---@class FUGCMobilePropertyToTextFormatter_LinearColor
+---@field bSRGBOrHSV bool
+---@field bAlphaHidden bool

@@ -1,0 +1,34 @@
+---@class AAirMissile:AActor
+---@field GetDamgeEvent:fun(Damage:float,Pos:FVector):FSTAirAttackRadialDamageEvent
+---@field PlayEffectAndSound:fun()
+---@field DestroyMissile:fun()
+---@field HandleExplosion:fun(_FinalImpactResult:FHitResult)
+---@field CheckHitResult:fun()
+---@field SetTarget:fun(TargetActor:AActor)
+---@field SetCaller:fun(Caller:AActor)
+---@field SetExplosionPos:fun(Pos:FVector)
+---@field PMComp UBulletMovementComponent
+---@field ExplosionParticle UParticleSystem
+---@field ExplosionSound UAkAudioEvent
+---@field FlySound UAkAudioEvent
+---@field ExploredSound1 UAkAudioEvent
+---@field ExploredSound2 UAkAudioEvent
+---@field FlyAudioHeight float
+---@field MaxCheckNumPerFrame int32
+---@field HouseDamageRadius float
+---@field ActorDamageRadius float
+---@field PlayerNotInHouseDamagePer float
+---@field VehicleNotInHouseDamagePer float
+---@field IndoorUpperCheckDistance float
+---@field IndoorDownCheckDistance float
+---@field CollidedPlayers ULuaArrayHelper
+---@field InHousePlayers ULuaArrayHelper
+---@field NotInHousePlayers ULuaArrayHelper
+---@field CollidedVehicle ULuaArrayHelper
+---@field InHouseVehicle ULuaArrayHelper
+---@field NotInHouseVehicle ULuaArrayHelper
+---@field AirMissileCaller AActor
+---@field Target AActor
+---@field DestroyedHouse ASTExtraBreakableHouseActor
+---@field HitPos FVector
+---@field Velocity FVector

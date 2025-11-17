@@ -1,0 +1,5 @@
+---@class FMc3ClientInfo
+---@field BackSrvInfo FMc3IndexInfo
+---@field NowTime float
+---@field NowLocation FVector_NetQuantize100
+---@field MaxSpeed float

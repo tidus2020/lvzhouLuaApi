@@ -1,0 +1,7 @@
+---@class EBigWorldTaskType
+---@field MainLineQuest int32
+---@field SideLineQuest int32
+---@field DailyQuest int32
+---@field WeeklyQuest int32
+---@field AdventureQuest int32
+---@field ActiveQuest int32

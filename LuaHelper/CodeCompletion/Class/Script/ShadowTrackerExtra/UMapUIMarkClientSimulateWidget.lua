@@ -1,0 +1,6 @@
+---@class UMapUIMarkClientSimulateWidget:UMapUIMarkBaseWidget
+---@field GetWidgetCurWorldRot:fun():FRotator
+---@field GetWidgetCurWorldPos:fun():FVector
+---@field ClientSetWidgetCurRotation:fun(WorldRot3D:FRotator)
+---@field ClientSetWidgetCurPostion:fun(WorldPos3D:FVector)
+---@field IsClientSimulateNow bool

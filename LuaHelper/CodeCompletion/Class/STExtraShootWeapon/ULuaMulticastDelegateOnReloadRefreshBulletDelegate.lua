@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReloadRefreshBulletDelegate
+---@field Add:fun(Callback:fun(BulletNum:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BulletNum:int32),DelegateWrapper:UObject)

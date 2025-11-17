@@ -1,0 +1,10 @@
+---@class FPeaceMemoryReplayInfo
+---@field CustomText FString
+---@field RecordTimes int64
+---@field ReplayType EPeaceMemorySubType
+---@field OwnerUID uint64
+---@field RecordPosition FVector
+---@field CurrentID int32
+---@field AvatarList ULuaArrayHelper
+---@field RecordName FString
+---@field LikeNum int32

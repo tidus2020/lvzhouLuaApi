@@ -1,0 +1,11 @@
+---@class FMuseumMirrorCfg
+---@field MirrorPos FVector
+---@field MirrorStartRot FRotator
+---@field MirrorRot1 FRotator
+---@field MirrorRot2 FRotator
+---@field MirrorRot3 FRotator
+---@field LightPos FVector
+---@field LightStartRot1 FRotator
+---@field LightRot1 FRotator
+---@field LightRot2 FRotator
+---@field LightRot3 FRotator

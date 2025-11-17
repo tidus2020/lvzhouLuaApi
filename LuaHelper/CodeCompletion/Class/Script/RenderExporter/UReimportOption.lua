@@ -1,0 +1,12 @@
+---@class UReimportOption:UCustomizedOption
+---@field TaskType ERETaskType
+---@field bImportNewMesh bool
+---@field LODScreenSize ULuaMapHelper
+---@field bImportMaterial bool
+---@field bDoubleSideMaterial bool
+---@field bImportAll bool
+---@field ImportLODs ULuaArrayHelper
+---@field bForceInsert bool
+---@field ReimportFolder EReimportFolder
+---@field MateiralContent FString
+---@field TextureContent FString

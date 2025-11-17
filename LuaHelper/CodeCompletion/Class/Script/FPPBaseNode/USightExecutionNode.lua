@@ -1,0 +1,5 @@
+---@class USightExecutionNode:UObject
+---@field GetScopeMgr:fun():USightScopeMgr
+---@field BP_UninitNode:fun(NodeOwner:USightScopeMgr)
+---@field BP_InitNode:fun(NodeOwner:USightScopeMgr)
+---@field IsCommonNode bool

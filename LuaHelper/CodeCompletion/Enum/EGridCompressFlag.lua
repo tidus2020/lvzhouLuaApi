@@ -1,0 +1,8 @@
+---@class EGridCompressFlag
+---@field COMPRESS_None int32
+---@field COMPRESS_ZLIB int32
+---@field COMPRESS_GZIP int32
+---@field COMPRESS_ZSTD int32
+---@field COMPRESS_ZSTD_DIC int32
+---@field COMPRESS_BiasMemory int32
+---@field COMPRESS_BiasSpeed int32

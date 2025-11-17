@@ -1,0 +1,2 @@
+---@class FAnimToTextureInstancePlaybackData
+---@field CurrentState FAnimToTextureAnimState

@@ -1,0 +1,3 @@
+---@class FFuArray
+---@field GetIt ULuaArrayHelper
+---@field Size ULuaArrayHelper

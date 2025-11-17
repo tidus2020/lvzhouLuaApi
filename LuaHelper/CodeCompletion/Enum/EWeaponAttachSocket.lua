@@ -1,0 +1,11 @@
+---@class EWeaponAttachSocket
+---@field WeaponSocket_1 int32
+---@field Left int32
+---@field Right int32
+---@field SWPS_SubShootWeapon int32
+---@field SWPS_MeleeWeapon int32
+---@field SWPS_HandProp int32
+---@field SWPS_TempSpecialWeapon int32
+---@field SWPS_ShiftGrenadeWeapon int32
+---@field SWPS_VehicleWeapon int32
+---@field SWPS_TempNormalWeapon int32

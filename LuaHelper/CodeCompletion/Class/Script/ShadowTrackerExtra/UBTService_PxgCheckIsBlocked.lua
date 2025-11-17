@@ -1,0 +1,3 @@
+---@class UBTService_PxgCheckIsBlocked:UBTService
+---@field OutBlockType FBlackboardKeySelector
+---@field StopMaxTime float

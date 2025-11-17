@@ -1,0 +1,2 @@
+---@class USTBuffAction_Frozen:USTExtraBuffAction
+---@field FrozenTemplateLoadedClass UClass

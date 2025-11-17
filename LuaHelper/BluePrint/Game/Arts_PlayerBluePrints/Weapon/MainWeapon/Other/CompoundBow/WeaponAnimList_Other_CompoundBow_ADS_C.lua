@@ -1,0 +1,1 @@
+---@class WeaponAnimList_Other_CompoundBow_ADS_C:UUAECharacterAnimListComponent

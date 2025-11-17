@@ -1,0 +1,25 @@
+---@class UMaterialEditingLibrary:UBlueprintFunctionLibrary
+---@field UpdateMaterialInstance fun(Instance:UMaterialInstanceConstant)
+---@field SetMaterialInstanceStaticSwitchParameterValue fun(Instance:UMaterialInstanceConstant,ParameterName:FName,Value:bool):bool
+---@field GetMaterialInstanceStaticSwitchParameterValue fun(Instance:UMaterialInstanceConstant,ParameterName:FName):bool
+---@field SetMaterialInstanceVectorParameterValue fun(Instance:UMaterialInstanceConstant,ParameterName:FName,Value:FLinearColor):bool
+---@field GetMaterialInstanceVectorParameterValue fun(Instance:UMaterialInstanceConstant,ParameterName:FName):FLinearColor
+---@field SetMaterialInstanceTextureParameterValue fun(Instance:UMaterialInstanceConstant,ParameterName:FName,Value:UTexture):bool
+---@field GetMaterialInstanceTextureParameterValue fun(Instance:UMaterialInstanceConstant,ParameterName:FName):UTexture
+---@field SetMaterialInstanceScalarParameterValue fun(Instance:UMaterialInstanceConstant,ParameterName:FName,Value:float):bool
+---@field GetMaterialInstanceScalarParameterValue fun(Instance:UMaterialInstanceConstant,ParameterName:FName):float
+---@field ClearAllMaterialInstanceParameters fun(Instance:UMaterialInstanceConstant)
+---@field SetMaterialInstanceParent fun(Instance:UMaterialInstanceConstant,NewParent:UMaterialInterface)
+---@field UpdateMaterialFunction fun(MaterialFunction:UMaterialFunction,PreViewMaterial:UMaterial)
+---@field DeleteMaterialExpressionInFunction fun(MaterialFunction:UMaterialFunction,Expression:UMaterialExpression)
+---@field DeleteAllMaterialExpressionsInFunction fun(MaterialFunction:UMaterialFunction)
+---@field CreateMaterialExpressionInFunction fun(MaterialFunction:UMaterialFunction,ExpressionClass:UClass,NodePosX:int32,NodePosY:int32):UMaterialExpression
+---@field GetNumMaterialExpressionsInFunction fun(MaterialFunction:UMaterialFunction):int32
+---@field RecompileMaterial fun(Material:UMaterial)
+---@field ConnectMaterialExpressions fun(FromExpression:UMaterialExpression,FromOutputName:FString,ToExpression:UMaterialExpression,ToInputName:FString):bool
+---@field ConnectMaterialProperty fun(FromExpression:UMaterialExpression,FromOutputName:FString,Property:EMaterialProperty):bool
+---@field SetMaterialUsage fun(Material:UMaterial,Usage:EMaterialUsage,bNeedsRecompile:bool):bool,bool
+---@field CreateMaterialExpression fun(Material:UMaterial,ExpressionClass:UClass,NodePosX:int32,NodePosY:int32):UMaterialExpression
+---@field DeleteMaterialExpression fun(Material:UMaterial,Expression:UMaterialExpression)
+---@field DeleteAllMaterialExpressions fun(Material:UMaterial)
+---@field GetNumMaterialExpressions fun(Material:UMaterial):int32

@@ -1,0 +1,2 @@
+---@class UMaterialExpressionScreenPosition:UMaterialExpression
+---@field Mapping EMaterialExpressionScreenPositionMapping

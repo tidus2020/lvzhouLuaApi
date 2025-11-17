@@ -1,0 +1,4 @@
+---@class FHouseBPInfo
+---@field HouseName FString
+---@field ItemInfo ULuaArrayHelper
+---@field StaticMeshInfo ULuaArrayHelper

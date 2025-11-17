@@ -1,0 +1,6 @@
+---@class ESTEWeaponShootType
+---@field None int32
+---@field OneBulletBursting int32
+---@field MultiBulletsBursting int32
+---@field Auto int32
+---@field Volley int32

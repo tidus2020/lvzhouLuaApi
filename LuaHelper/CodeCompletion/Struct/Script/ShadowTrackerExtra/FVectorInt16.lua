@@ -1,0 +1,4 @@
+---@class FVectorInt16
+---@field X uint16
+---@field Y uint16
+---@field Z uint16

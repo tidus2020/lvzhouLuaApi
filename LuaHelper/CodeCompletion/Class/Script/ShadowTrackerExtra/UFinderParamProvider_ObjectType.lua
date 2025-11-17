@@ -1,0 +1,2 @@
+---@class UFinderParamProvider_ObjectType:UFinderParamProvider
+---@field ObjectTypes ULuaArrayHelper

@@ -1,0 +1,14 @@
+---@class AAnimalAIController:ABasicAIController
+---@field SetFollowTarget:fun(InBBName:FName,InFollowTarget:AActor)
+---@field SetMoveTargetLoc:fun(TargetLoc:FVector)
+---@field SetHasBorn:fun(bHasBorn:bool)
+---@field SetCaughtOwner:fun(CaughtOwner:AActor)
+---@field RunBehaviorTreeWithIndex:fun(TreeIndex:int32)
+---@field OnAirDropLandGroup:fun(AirDropBoxActor:AActor,bIsInWater:bool)
+---@field NewFollowingComponent UNewPathFollowingComponent
+---@field TurnVelocity float
+---@field SetAirDropTargetInterval float
+---@field IgnoreMoveCollisionTimeWhenBlocked float
+---@field IgnoreMoveCollisionSetInterval float
+---@field FindMovePointLimitArea ULuaArrayHelper
+---@field TickControlComp UTickControlComponent

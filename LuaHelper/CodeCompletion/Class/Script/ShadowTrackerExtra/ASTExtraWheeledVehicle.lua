@@ -1,0 +1,79 @@
+---@class ASTExtraWheeledVehicle:ASTExtraBaseWheeledVehicle
+---@field DrawDebugUnderTerrainPoint:fun(VehicleTrans:FTransform,WheelLoc:ULuaArrayHelper,UnderTerrainIdx:int32)
+---@field GetCheckUnderTerrainWheelTraceStart:fun(movementComp:USTExtraVehicleMovementComponent4W,Wheel:UVehicleWheel,index:int32):FVector
+---@field HasContact:fun():bool
+---@field GetCurrentGear:fun(MinSpeed:float):int32
+---@field VehicleCheckTLogFunc:fun()
+---@field CreateVehicleCheckTLogTimer:fun()
+---@field GetWheelLocation:fun(arrWheelLocation:ULuaArrayHelper,fWheelRadius:float):ULuaArrayHelper:float
+---@field InitVehicle:fun(FuelPercent:int32,bEngineOn:bool,bInHouse:bool,SpawnByRegonActive:bool)
+---@field OnBoostingChanged:fun()
+---@field OnEntirelyUnderWaterChanged:fun(IsUnderWater:bool)
+---@field SetAvatarMID:fun(MatDMI:UMaterialInterface)
+---@field GetVehicleSlip:fun():float
+---@field GetVehicleSpeed:fun():float
+---@field GetBoostFactor:fun():float
+---@field GetRotationInputDir:fun():FVector
+---@field BroadcastClientVehicleWheelDestroyEffect:fun()
+---@field UseWheelTerrainCheck bool
+---@field UseWheelRestLocation bool
+---@field UseWheelUpLoc bool
+---@field UseWheelUpLocExtraOffset ULuaArrayHelper
+---@field DisableTrailIndex ULuaArrayHelper
+---@field Sfx_TireExplosion UAkAudioEvent
+---@field ExtraBoostFactor float
+---@field VehicleMovement4W USTExtraVehicleMovementComponent4W
+---@field UsePrimitiveVelocityINnUI bool
+---@field ExhaustEffectName FName
+---@field FPPBoostLightNameConfig FName
+---@field EntirelyUnderWaterEffect FName
+---@field VehicleCheckTLogTime float
+---@field VehicleVelocityThreshold float
+---@field UseBoundCenterUnderTerrain bool
+---@field OpenJumpHeightLimit bool
+---@field JumpHeightThreshold float
+---@field OpenJumpHeightVelocityLimit bool
+---@field JumpHeightLimitMaxVelocity float
+---@field DriverAniTimerRefWheelIndex int32
+---@field SteerAngelInputMap FVector2D
+---@field SteerDriverAniTimerOutMap FVector2D
+---@field VehileHeightLevel1 int32
+---@field VehileHeightLevel2 int32
+---@field VehileHeightLevel3 int32
+---@field EnableXPcallVehicleZVelocityBigChange bool
+---@field ZVelUpThreshold float
+---@field ZVelDiffThreshold float
+---@field VelDiffAngleThreshold float
+---@field VelSizeScaleThreshold float
+---@field VehicleForward2VelCosThreshold float
+---@field VehicleZVelocityBigChangeNoActorHitInLastFewSeconds float
+---@field EnableXPcallVehicleJumpHigh bool
+---@field VehicleJumpHighZVelUpThreshold float
+---@field VehicleJumpHighZDistanceThreshold float
+---@field VehicleJumpHighNoActorHitInLastFewSeconds float
+---@field VehicleJumpHighVelocityBigChangeInLastFewSeconds float
+---@field EnableVehicleOverSpeedCheck bool
+---@field VehicleOverSpeedCheckThreshold float
+---@field OverSpeedThresholdScale float
+---@field VehicleOverSpeedCheckRacerScale float
+---@field VehicleOverSpeedCheckSlopeThreshold float
+---@field EnableXPcallVehicleAnomalousMove bool
+---@field AnomalousMoveVelThreshold float
+---@field VehicleAnomalousMoveForward2VelCosThreshold float
+---@field VehicleAnomalousMoveNoActorHitInLastFewSeconds float
+---@field AnomalousMoveTimeThreshold float
+---@field AnomalousMoveCheckLastFewTime float
+---@field AnomalousMoveInLastFewTimeThreshold float
+---@field AnomalousMoveInLastFewTimeCheckInterval float
+---@field AnomalousMoveTimeTimer float
+---@field AnomalousMoveInLastFewTimeTimer float
+---@field AccumulateAnomalousMoveTime float
+---@field EnableCheckVehicleAnomalousRotation bool
+---@field AnomalousRotationVelThreshold float
+---@field AnomalousRotationAngVelThreshold float
+---@field AnomalousRotationCheckLastFewTime float
+---@field AnomalousRotationInLastFewTimeThreshold float
+---@field AnomalousRotationInLastFewTimeCheckInterval float
+---@field AnomalousRotationTimeTimer float
+---@field AnomalousRotationInLastFewTimeTimer float
+---@field AccumulateAnomalousRotationTime float

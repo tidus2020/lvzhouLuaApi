@@ -1,0 +1,7 @@
+---@class UVariableReferenceExpression:UExpressionBase
+---@field SetHost fun(ptr:FBlockyLuaHandle,host:FBlockyLuaHandle)
+---@field GetHost fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field SetVariableName fun(ptr:FBlockyLuaHandle,name:FString)
+---@field GetVariableName fun(ptr:FBlockyLuaHandle):FString
+---@field CreateVariableReferenceExpression2 fun(host:FBlockyLuaHandle,variableName:FString):FBlockyLuaHandle
+---@field CreateVariableReferenceExpression fun(variableName:FString):FBlockyLuaHandle

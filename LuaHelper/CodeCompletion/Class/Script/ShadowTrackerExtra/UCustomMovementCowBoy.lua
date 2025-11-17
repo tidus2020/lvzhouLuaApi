@@ -1,0 +1,4 @@
+---@class UCustomMovementCowBoy:UCustomMovementCurveBase
+---@field PhysCustom:fun(deltaTime:float,Iterations:int32)
+---@field ForwardBackAngelArea float
+---@field LeftRightAngelArea float

@@ -1,0 +1,4 @@
+---@class FSignalGunBoxGenerator
+---@field ResID int32
+---@field Count int32
+---@field Weight int32

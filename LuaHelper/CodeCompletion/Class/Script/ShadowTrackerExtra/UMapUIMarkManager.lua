@@ -1,0 +1,32 @@
+---@class UMapUIMarkManager:UActorComponent
+---@field GetUIBPSetting:fun(MarkData:FMarkSyncData):FMarkUIBPSettings
+---@field SetIsShowingActivityTypeItem:fun(bIsShow:bool,MarkSourceID:int32,CategoryID:int32)
+---@field SetIsShowingActivityItem:fun(bIsShow:bool)
+---@field GetTeammatePlayerState:fun(InPlayerState:ASTExtraPlayerState):ULuaArrayHelper
+---@field OnFreeViewChanged:fun(bOpen:bool)
+---@field OnSpectatorChangeUpdateMark:fun()
+---@field OnUIMarkCompositeItemCreated__DelegateSignature:fun(CategoryID:int32,MarkSwitchConfig:FMapMarkSwitchConfig)
+---@field OnUIMarkItemCreated__DelegateSignature:fun(MarkSwitchConfig:FMapMarkSwitchConfig)
+---@field OnShowActivityItemDelegate__DelegateSignature:fun(pMarkManager:UMapUIMarkManager)
+---@field OnAlertItemListUpdateDelegate__DelegateSignature:fun(Counts:int32)
+---@field PreSpectatorWeakPlayerState ASTExtraPlayerState
+---@field CachedPlayerStateTeamMap ULuaMapHelper
+---@field MarkPathSettingArray ULuaArrayHelper
+---@field CompositeSwitchDesc ULuaMapHelper
+---@field UpdateNumPerBatch int32
+---@field BatchUIBPSrcIDArray ULuaArrayHelper
+---@field HideSwitchModeArray ULuaArrayHelper
+---@field m_pMiniMapWidget UMapWidgetBase
+---@field m_pEntireMapWidget UMapWidgetBase
+---@field CurMarkInstList ULuaArrayHelper
+---@field OnAlertItemListUpdateDelegate ULuaMulticastDelegateOnAlertItemListUpdateDelegate
+---@field pExtraGameState ASTExtraGameStateBase
+---@field pExtraPC ASTExtraPlayerController
+---@field TickRate_Internal float
+---@field TickRate_Callback float
+---@field IsShowingActivityTypeMarkMap ULuaMapHelper
+---@field CreatedIDAccordingToMark ULuaArrayHelper
+---@field OnUIMarkItemCreated ULuaMulticastDelegateOnUIMarkItemCreated
+---@field OnUIMarkCompositeItemCreated ULuaMulticastDelegateOnUIMarkCompositeItemCreated
+---@field bEnableModifyRemoveMarkLogic bool
+---@field MarkAsyncLoadPriority int32

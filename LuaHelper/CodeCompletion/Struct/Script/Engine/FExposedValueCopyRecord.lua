@@ -1,0 +1,18 @@
+---@class FExposedValueCopyRecord
+---@field SourceProperty_DEPRECATED UProperty
+---@field SourcePropertyName FName
+---@field SourceSubPropertyName FName
+---@field SourceArrayIndex int32
+---@field DestProperty UProperty
+---@field DestArrayIndex int32
+---@field Size int32
+---@field bInstanceIsTarget bool
+---@field bFastPathExtend bool
+---@field PostCopyOperation EPostCopyOperation
+---@field CopyType ECopyType
+---@field CachedSourceProperty UProperty
+---@field SourceSubStructPropertyNameArray ULuaArrayHelper
+---@field CachedSourceStructSubPropertyArray ULuaArrayHelper
+---@field CachedFastObj UObject
+---@field RootExposedNodeJsonStr FString
+---@field bExposedOperationValid bool

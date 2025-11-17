@@ -1,0 +1,3 @@
+---@class UBulletHitActionEffectBase:UActionEffect
+---@field ApplyBulletHitEffect:fun(HitRet:FHitResult,HitActor:AActor,HitComp:UPrimitiveComponent,ShootWeapon:ASTExtraShootWeapon)
+---@field bUseShootVerifyOnHitPlayer bool

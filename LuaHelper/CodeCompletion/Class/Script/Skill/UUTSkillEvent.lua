@@ -1,0 +1,2 @@
+---@class UUTSkillEvent:UObject
+---@field SkillEventType UTSkillEventType

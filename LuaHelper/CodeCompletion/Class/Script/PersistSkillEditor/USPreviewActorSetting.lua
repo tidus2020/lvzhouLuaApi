@@ -1,0 +1,11 @@
+---@class USPreviewActorSetting:UObject
+---@field PawnType SkillEditorPawnType
+---@field MagicFieldActor UClass
+---@field MonsterMesh USkeletalMesh
+---@field WeaponMesh UStaticMesh
+---@field AttachSocket FMeshSocketSelector
+---@field SelectDirection FVector
+---@field Transform FTransform
+---@field bShowOrderConfig bool
+---@field PreviewOrderArr ULuaArrayHelper
+---@field FilterMetaTags FFilterNodeTags

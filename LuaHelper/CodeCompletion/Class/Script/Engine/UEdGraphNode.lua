@@ -1,0 +1,22 @@
+---@class UEdGraphNode:UObject
+---@field DeprecatedPins ULuaArrayHelper
+---@field NodePosX int32
+---@field NodePosY int32
+---@field NodeWidth int32
+---@field NodeHeight int32
+---@field AdvancedPinDisplay ENodeAdvancedPins
+---@field EnabledState ENodeEnabledState
+---@field bUserSetEnabledState uint8
+---@field bIsNodeEnabled_DEPRECATED uint8
+---@field bCanResizeNode uint8
+---@field bHasCompilerMessage uint8
+---@field bCommentBubblePinned uint8
+---@field bCommentBubbleVisible uint8
+---@field bCommentBubbleMakeVisible uint8
+---@field bCanRenameNode uint8
+---@field NodeUpgradeMessage FText
+---@field NodeComment FString
+---@field ReferenceObjCategory FString
+---@field ErrorType int32
+---@field ErrorMsg FString
+---@field NodeGuid FGuid

@@ -1,0 +1,2 @@
+---@class FOperationType
+---@field Type ULuaArrayHelper

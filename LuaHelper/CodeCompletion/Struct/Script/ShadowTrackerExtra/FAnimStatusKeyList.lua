@@ -1,0 +1,2 @@
+---@class FAnimStatusKeyList
+---@field EquipWeapon ASTExtraWeapon

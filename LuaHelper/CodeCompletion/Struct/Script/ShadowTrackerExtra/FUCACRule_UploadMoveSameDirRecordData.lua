@@ -1,0 +1,11 @@
+---@class FUCACRule_UploadMoveSameDirRecordData
+---@field TotalTangentLineCounter int32
+---@field SameTangentLineCounter int32
+---@field bIsScopeWhenHit bool
+---@field StartLocationArr ULuaArrayHelper
+---@field LocationCounterArr ULuaArrayHelper
+---@field bIsInAimBtnArea bool
+---@field bIsInFireBtnArea bool
+---@field AngularVelocityMaxArr ULuaArrayHelper
+---@field AngularVelocitySameArr ULuaArrayHelper
+---@field AngularVelocitySameCounterArr ULuaArrayHelper

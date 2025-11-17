@@ -1,0 +1,3 @@
+---@class FPrimaryAssetRulesOverride
+---@field PrimaryAssetId FPrimaryAssetId
+---@field Rules FPrimaryAssetRules

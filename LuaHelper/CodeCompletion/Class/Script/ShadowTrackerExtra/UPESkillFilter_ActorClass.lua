@@ -1,0 +1,2 @@
+---@class UPESkillFilter_ActorClass:UPESkillFilter
+---@field ActorClass ULuaArrayHelper

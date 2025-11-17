@@ -1,0 +1,6 @@
+---@class FSuspendedMeshDetectorParameterData
+---@field SuspendedHeightThreshold float
+---@field MaxStackedLayers int32
+---@field CollisionBoxScale float
+---@field IgnoreComponentClasses ULuaArrayHelper
+---@field LogFilename FString

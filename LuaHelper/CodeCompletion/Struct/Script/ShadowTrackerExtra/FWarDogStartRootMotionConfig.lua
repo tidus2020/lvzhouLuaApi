@@ -1,0 +1,5 @@
+---@class FWarDogStartRootMotionConfig
+---@field StartRootMotionMinDistance float
+---@field StartRootMotionConfig ULuaMapHelper
+---@field StartRootMotionConfig_Alert ULuaMapHelper
+---@field StartRootMotionConfig_Alert_Prone FAICurveRotationConfigArray

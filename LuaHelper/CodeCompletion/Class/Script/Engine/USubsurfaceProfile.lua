@@ -1,0 +1,2 @@
+---@class USubsurfaceProfile:UObject
+---@field Settings FSubsurfaceProfileStruct

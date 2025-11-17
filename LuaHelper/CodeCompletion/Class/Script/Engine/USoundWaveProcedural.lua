@@ -1,0 +1,1 @@
+---@class USoundWaveProcedural:USoundWave

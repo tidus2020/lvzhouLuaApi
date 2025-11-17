@@ -1,0 +1,9 @@
+---@class FRandomModifyPropertyLibrary_TabRes
+---@field ModifyID int32
+---@field RandomModifyPropertyDesc FString
+---@field MaxValue int32
+---@field MinValue int32
+---@field StepValue int32
+---@field Type int32
+---@field Range FString
+---@field RangeRate FString

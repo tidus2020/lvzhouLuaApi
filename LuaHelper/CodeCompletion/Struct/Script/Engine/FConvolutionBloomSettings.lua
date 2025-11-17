@@ -1,0 +1,8 @@
+---@class FConvolutionBloomSettings
+---@field Texture UTexture2D
+---@field Size float
+---@field CenterUV FVector2D
+---@field PreFilterMin float
+---@field PreFilterMax float
+---@field PreFilterMult float
+---@field BufferScale float

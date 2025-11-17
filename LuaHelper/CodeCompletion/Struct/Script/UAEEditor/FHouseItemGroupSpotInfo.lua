@@ -1,0 +1,3 @@
+---@class FHouseItemGroupSpotInfo
+---@field ItemGroupSpotTrans FTransform
+---@field ItemSpotTransList ULuaArrayHelper

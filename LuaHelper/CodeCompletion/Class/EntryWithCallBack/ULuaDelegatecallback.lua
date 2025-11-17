@@ -1,0 +1,3 @@
+---@class ULuaDelegatecallback
+---@field Add:fun(Callback:fun(PlayerController:ASTExtraPlayerController,BuffScore:int32,SPScore:int32,TotalTime:float,bIsSucceed:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerController:ASTExtraPlayerController,BuffScore:int32,SPScore:int32,TotalTime:float,bIsSucceed:bool),DelegateWrapper:UObject)

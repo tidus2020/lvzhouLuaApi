@@ -1,0 +1,3 @@
+---@class EDriveCar
+---@field None int32
+---@field Buggy int32

@@ -1,0 +1,6 @@
+---@class UUAESkillAction_LockCameraRotation:UUAESkillAction
+---@field ResetLookInput:fun()
+---@field bLocalOnly bool
+---@field bResetCamera bool
+---@field fResetCameraRotation float
+---@field PlayAnimPawn AActor

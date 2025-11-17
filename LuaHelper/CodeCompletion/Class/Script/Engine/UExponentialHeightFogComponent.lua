@@ -1,0 +1,61 @@
+---@class UExponentialHeightFogComponent:USceneComponent
+---@field SetVolumetricFogNoiseTransform:fun(Transform:FTransform)
+---@field SetVolumetricFogNoiseTexture:fun(NewValue:UTexture2D)
+---@field SetVolumetricFogStartDistance:fun(NewValue:float)
+---@field SetVolumetricFogDistance:fun(NewValue:float)
+---@field SetVolumetricFogEmissive:fun(NewValue:FLinearColor)
+---@field SetVolumetricFogAlbedo:fun(NewValue:FColor)
+---@field SetVolumetricFogExtinctionScale:fun(NewValue:float)
+---@field SetVolumetricFogScatteringDistribution:fun(NewValue:float)
+---@field SetVolumetricFog:fun(bNewValue:bool)
+---@field SetFogCutoffDistance:fun(Value:float)
+---@field SetStartDistance:fun(Value:float)
+---@field SetFogMaxOpacity:fun(Value:float)
+---@field SetFogHeightFalloff:fun(Value:float)
+---@field SetDirectionalInscatteringColor:fun(Value:FLinearColor)
+---@field SetDirectionalInscatteringStartDistance:fun(Value:float)
+---@field SetDirectionalInscatteringExponent:fun(Value:float)
+---@field SetInscatteringTextureTint:fun(Value:FLinearColor)
+---@field SetNonDirectionalInscatteringColorDistance:fun(Value:float)
+---@field SetFullyDirectionalInscatteringColorDistance:fun(Value:float)
+---@field SetInscatteringColorCubemapAngle:fun(Value:float)
+---@field SetInscatteringColorCubemap:fun(Value:UTextureCube)
+---@field SetFogInscatteringColor:fun(Value:FLinearColor)
+---@field SetCustomFogInscatteringColor:fun(Value:FLinearColor,index:int32)
+---@field SetCustomFogDensityCoefficient:fun(Value:float,index:int32)
+---@field SetCustomFogHeight:fun(Value:float,index:int32)
+---@field SetFogDensity:fun(Value:float)
+---@field FogDensity float
+---@field CustomHightFogDensity ULuaArrayHelper
+---@field bUseCustomFog bool
+---@field CustomFogLow_Height float
+---@field CustomFogLow_DensityCoefficient float
+---@field CustomFogLow_Color FLinearColor
+---@field CustomFogHigh_Height float
+---@field CustomFogHigh_DensityCoefficient float
+---@field CustomFogHigh_Color FLinearColor
+---@field FogInscatteringColor FLinearColor
+---@field InscatteringColorCubemap UTextureCube
+---@field InscatteringColorCubemapAngle float
+---@field InscatteringTextureTint FLinearColor
+---@field FullyDirectionalInscatteringColorDistance float
+---@field NonDirectionalInscatteringColorDistance float
+---@field DirectionalInscatteringExponent float
+---@field DirectionalInscatteringStartDistance float
+---@field DirectionalInscatteringColor FLinearColor
+---@field FogHeightFalloff float
+---@field FogMaxOpacity float
+---@field StartDistance float
+---@field FogCutoffDistance float
+---@field Priority int32
+---@field bEnableVolumetricFog bool
+---@field VolumetricFogScatteringDistribution float
+---@field VolumetricFogAlbedo FColor
+---@field VolumetricFogEmissive FLinearColor
+---@field VolumetricFogExtinctionScale float
+---@field VolumetricFogDistance float
+---@field VolumetricFogStaticLightingScatteringIntensity float
+---@field bOverrideLightColorsWithFogInscatteringColors bool
+---@field VolumetricFogStartDistance float
+---@field VolumetricFogNoiseTexture UTexture2D
+---@field VolumetricFogNoiseTransform FTransform

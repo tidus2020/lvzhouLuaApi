@@ -1,0 +1,4 @@
+---@class UPESkillTask_PlaySharingAnim:UPESkillTaskBase
+---@field AnimTag FGameplayTag
+---@field PlayRate float
+---@field StartSectionName FName

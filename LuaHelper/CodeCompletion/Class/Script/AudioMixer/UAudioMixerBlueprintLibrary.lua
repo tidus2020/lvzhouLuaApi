@@ -1,0 +1,8 @@
+---@class UAudioMixerBlueprintLibrary:UBlueprintFunctionLibrary
+---@field GetNumberOfEntriesInSourceEffectChain fun(WorldContextObject:UObject,PresetChain:USoundEffectSourcePresetChain):int32
+---@field SetBypassSourceEffectChainEntry fun(WorldContextObject:UObject,PresetChain:USoundEffectSourcePresetChain,EntryIndex:int32,bBypassed:bool)
+---@field RemoveSourceEffectFromPresetChain fun(WorldContextObject:UObject,PresetChain:USoundEffectSourcePresetChain,EntryIndex:int32)
+---@field AddSourceEffectToPresetChain fun(WorldContextObject:UObject,PresetChain:USoundEffectSourcePresetChain,Entry:FSourceEffectChainEntry)
+---@field ClearMasterSubmixEffects fun(WorldContextObject:UObject)
+---@field RemoveMasterSubmixEffect fun(WorldContextObject:UObject,SubmixEffectPreset:USoundEffectSubmixPreset)
+---@field AddMasterSubmixEffect fun(WorldContextObject:UObject,SubmixEffectPreset:USoundEffectSubmixPreset)

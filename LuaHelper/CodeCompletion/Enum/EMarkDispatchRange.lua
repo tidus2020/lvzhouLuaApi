@@ -1,0 +1,9 @@
+---@class EMarkDispatchRange
+---@field EMAMDT_OWNER_ONLY int32
+---@field EMAMDT_TEAMMATE int32
+---@field EMAMDT_ENEMIES int32
+---@field EMAMDT_TEAMMATE_RANGED int32
+---@field EMAMDT_ENEMIES_RANGED int32
+---@field EMAMDT_ALL_RANGED int32
+---@field EMAMDT_ALL int32
+---@field EMAMDT_OWNER_SPECTATOR int32

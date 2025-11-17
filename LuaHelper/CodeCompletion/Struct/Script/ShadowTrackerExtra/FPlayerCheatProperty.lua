@@ -1,0 +1,8 @@
+---@class FPlayerCheatProperty
+---@field HP_Cur float
+---@field HP_Max float
+---@field EnergyHP_Cur float
+---@field EnergyHP_Max float
+---@field SignalHP_Cur float
+---@field SignalHP_Max float
+---@field SpeedScale float

@@ -1,0 +1,4 @@
+---@class USTStrategyLocation:USTStrategyBase
+---@field GetSpawnLocation:fun(Requester:AActor,ReferenceCount:int32,OutArr:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field OnGenerateSpawnLocationDelegate ULuaDelegateOnGenerateSpawnLocationDelegate
+---@field CacheSpotInfosArray ULuaArrayHelper

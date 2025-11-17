@@ -1,0 +1,3 @@
+---@class FInGameFilterChatMsg
+---@field playerName FString
+---@field isMe bool

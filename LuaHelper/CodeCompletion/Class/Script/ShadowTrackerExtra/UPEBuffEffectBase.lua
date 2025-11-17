@@ -1,0 +1,10 @@
+---@class UPEBuffEffectBase:UObject
+---@field TriggerTypeMask uint32
+---@field Interval float
+---@field EffectTriggerConditionType EPEBuffEffectTriggerConditionType
+---@field EffectTriggerConditionOptType EPEBuffEffectTriggerConditionOptType
+---@field EffectTriggerConditionValue int32
+---@field TriggerDelayTime float
+---@field bShowInterval bool
+---@field bShowStack bool
+---@field OwnerBuff UPersistEffectBuff

@@ -1,0 +1,6 @@
+---@class FAIOBPlayerInfo
+---@field Uid uint64
+---@field UidStr FString
+---@field PlayerState EAIOBPlayerState
+---@field Position FVector
+---@field PlayerInfoSourceType EAIOBPlayerInfoSource

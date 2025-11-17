@@ -1,0 +1,4 @@
+---@class USimpleWheeledVehicleMovementComponent:UWheeledVehicleMovementComponent
+---@field SetSteerAngle:fun(SteerAngle:float,WheelIndex:int32)
+---@field SetDriveTorque:fun(DriveTorque:float,WheelIndex:int32)
+---@field SetBrakeTorque:fun(BrakeTorque:float,WheelIndex:int32)

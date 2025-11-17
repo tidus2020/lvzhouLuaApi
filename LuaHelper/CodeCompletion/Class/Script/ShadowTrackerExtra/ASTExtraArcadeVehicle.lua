@@ -1,0 +1,34 @@
+---@class ASTExtraArcadeVehicle:ASTExtraVehicleBase
+---@field GetSpeedToGear:fun(SpeedKMH:float):float
+---@field GetSpeedToRPM:fun(SpeedKMH:float):float
+---@field BroadCastArcadeVehicleAccelerate:fun(AccType:EArcadeVehicleAdditionAccelerateType,AccTime:float,AccFactor:float,AccMaxSpeed:float)
+---@field ReqArcadeVehicleAccelerate:fun(AccType:EArcadeVehicleAdditionAccelerateType,AccTime:float,AccFactor:float,AccMaxSpeed:float)
+---@field UseAdditionAccelerate:fun(AccType:EArcadeVehicleAdditionAccelerateType)
+---@field AddAdditionAccelerate:fun(AccType:EArcadeVehicleAdditionAccelerateType)
+---@field OnAdditionAccelerate:fun(AccType:EArcadeVehicleAdditionAccelerateType)
+---@field CaculateDriftScore:fun(DeltaTime:float)
+---@field GetDriftFinishAccelerateNum:fun():int32
+---@field SetNitroAccelerateNum:fun(NewNitroAccelerateNum:int32)
+---@field SetDriftScorce:fun(NewValue:float)
+---@field ShouldShowTrailMark:fun():bool
+---@field ArcadeVehicleMovement UArcadeVehicleMovement
+---@field bOpenTrailMark bool
+---@field WeakTrailMarkActor ATrailMarkActor
+---@field TrailOffsetArray ULuaArrayHelper
+---@field OverrideTrailOffsetArray ULuaArrayHelper
+---@field TrailPointOffset float
+---@field bEnablePostPhysXTickClient bool
+---@field MaxDriftScoreToNitroAccelerate float
+---@field CurDriftScore float
+---@field NitroAccelerateNum int32
+---@field MaxNitroAccelerateNum int32
+---@field DriftFinishTimeStamp ULuaArrayHelper
+---@field MaxDriftFinishAccelerateNum int32
+---@field DriftFinishAccelerateValidTime float
+---@field bEnableUseDefaultPhysicState bool
+---@field Play_Vehicles_NIO UAkAudioEvent
+---@field Play_Vehicles_SmallNIO UAkAudioEvent
+---@field Play_Vehicles_Drift UAkAudioEvent
+---@field ArcadeSfxLoop FSTExtraVehicleSfxLoop
+---@field RTPC_Throttle_InterpSpeed_Up float
+---@field RTPC_Throttle_InterpSpeed_Down float

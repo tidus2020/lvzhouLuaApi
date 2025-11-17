@@ -1,0 +1,8 @@
+---@class FAIStimulus
+---@field Age float
+---@field ExpirationAge float
+---@field Strength float
+---@field StimulusLocation FVector
+---@field ReceiverLocation FVector
+---@field Tag FName
+---@field bSuccessfullySensed uint8

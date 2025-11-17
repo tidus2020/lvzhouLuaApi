@@ -1,0 +1,4 @@
+---@class FCharParachuteAnimData
+---@field ParachuteAnimType ECharacterParachuteAnimType
+---@field ParachuteAnimSoftPtr UAnimationAsset
+---@field ParachuteAnim UAnimationAsset

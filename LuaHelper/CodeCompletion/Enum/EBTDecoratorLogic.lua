@@ -1,0 +1,6 @@
+---@class EBTDecoratorLogic
+---@field Invalid int32
+---@field Test int32
+---@field And int32
+---@field Or int32
+---@field Not int32

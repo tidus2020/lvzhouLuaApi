@@ -1,0 +1,8 @@
+---@class UGameplayTask_HitBack:UUAEGameplayTask
+---@field HitBack fun(TaskOwner:UObject,InCharacter:ACharacter,Direction:FVector,HitBackEffectCfg:FOnHurtEffect_HitBack):UGameplayTask_HitBack
+---@field RegistRegistEventDelegate__DelegateSignature:fun(Character:ASTExtraBaseCharacter)
+---@field OnHitBackStart ULuaMulticastDelegateOnHitBackStart
+---@field OnHitBackEnd ULuaMulticastDelegateOnHitBackEnd
+---@field Character ACharacter
+---@field Direction FVector
+---@field HitBackEffectCfg FOnHurtEffect_HitBack

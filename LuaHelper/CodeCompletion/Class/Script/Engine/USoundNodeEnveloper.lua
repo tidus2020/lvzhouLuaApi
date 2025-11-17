@@ -1,0 +1,15 @@
+---@class USoundNodeEnveloper:USoundNode
+---@field LoopStart float
+---@field LoopEnd float
+---@field DurationAfterLoop float
+---@field LoopCount int32
+---@field bLoopIndefinitely uint8
+---@field bLoop uint8
+---@field VolumeInterpCurve_DEPRECATED UDistributionFloatConstantCurve
+---@field PitchInterpCurve_DEPRECATED UDistributionFloatConstantCurve
+---@field VolumeCurve FRuntimeFloatCurve
+---@field PitchCurve FRuntimeFloatCurve
+---@field PitchMin float
+---@field PitchMax float
+---@field VolumeMin float
+---@field VolumeMax float

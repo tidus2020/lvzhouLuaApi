@@ -1,0 +1,2 @@
+---@class FFireworkAreaReplay
+---@field FireworksActor AFireworksActor

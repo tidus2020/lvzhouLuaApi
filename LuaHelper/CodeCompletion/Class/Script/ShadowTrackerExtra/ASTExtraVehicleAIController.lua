@@ -1,0 +1,3 @@
+---@class ASTExtraVehicleAIController:AAIController
+---@field IsDestroyedBlackboardKeyName FName
+---@field AIPawnTag FName

@@ -1,0 +1,2 @@
+---@class FMovieSceneBytePropertySectionTemplate
+---@field ByteCurve FIntegralCurve

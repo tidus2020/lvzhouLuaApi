@@ -1,0 +1,5 @@
+---@class UAnimBlueprintFactory:UFactory
+---@field BlueprintType EBlueprintType
+---@field ParentClass UClass
+---@field TargetSkeleton USkeleton
+---@field PreviewSkeletalMesh USkeletalMesh

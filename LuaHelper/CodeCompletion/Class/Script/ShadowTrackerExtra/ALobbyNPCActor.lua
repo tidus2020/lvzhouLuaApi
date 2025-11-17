@@ -1,0 +1,3 @@
+---@class ALobbyNPCActor:AActor
+---@field GetVisibility:fun():bool
+---@field SetVisibility:fun(isVisible:bool)

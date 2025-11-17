@@ -1,0 +1,3 @@
+---@class UPlaneShowGlobalData:UDsGlobalNetAlienationData
+---@field GetPlaneShowTimeOfPhase1:fun():float
+---@field IsTherePlaneShow:fun():bool

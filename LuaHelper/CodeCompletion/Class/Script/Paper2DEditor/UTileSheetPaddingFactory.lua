@@ -1,0 +1,5 @@
+---@class UTileSheetPaddingFactory:UFactory
+---@field SourceTileSet UPaperTileSet
+---@field ExtrusionAmount int32
+---@field bPadToPowerOf2 bool
+---@field bFillWithTransparentBlack bool

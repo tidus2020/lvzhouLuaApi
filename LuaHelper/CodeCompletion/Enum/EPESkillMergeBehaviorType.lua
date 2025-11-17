@@ -1,0 +1,4 @@
+---@class EPESkillMergeBehaviorType
+---@field EPESkillMergeBehavior_Stack int32
+---@field EPESkillMergeBehavior_AddDuration int32
+---@field EPESkillMergeBehavior_RefreshDuration int32

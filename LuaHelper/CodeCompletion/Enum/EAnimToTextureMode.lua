@@ -1,0 +1,3 @@
+---@class EAnimToTextureMode
+---@field Vertex int32
+---@field Bone int32

@@ -1,0 +1,7 @@
+---@class UCustomRotatingMovementComponent:UMovementComponent
+---@field RotationRate FRotator
+---@field PivotTranslation FVector
+---@field bRotationInLocalSpace uint8
+---@field bRotationWithVelocity uint8
+---@field MaxSpeed float
+---@field MaxFrameRotationFriction float

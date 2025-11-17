@@ -1,0 +1,3 @@
+---@class FButtonInputActionBindingsWithName
+---@field ActionName FName
+---@field Bindings FButtonInputActionBindings

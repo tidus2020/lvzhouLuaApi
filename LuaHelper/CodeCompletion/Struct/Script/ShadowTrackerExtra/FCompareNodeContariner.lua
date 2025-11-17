@@ -1,0 +1,6 @@
+---@class FCompareNodeContariner
+---@field Describe FString
+---@field DefaultReportType FString
+---@field bEnableChack bool
+---@field ConditionList ULuaArrayHelper
+---@field ActionList ULuaArrayHelper

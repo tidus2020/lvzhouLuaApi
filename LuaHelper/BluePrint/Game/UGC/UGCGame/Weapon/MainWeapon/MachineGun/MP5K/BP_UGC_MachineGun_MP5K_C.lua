@@ -1,0 +1,4 @@
+---@class BP_UGC_MachineGun_MP5K_C:BP_UGC_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_MachineGun_MP5K WeaponAnimList_MachineGun_MP5K_C
+---@field bUseIdleAnim_0_0 bool

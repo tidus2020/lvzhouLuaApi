@@ -1,0 +1,10 @@
+---@class UStatePC_ParachuteOpen:UStatePC
+---@field LimitedSeizingTime float
+---@field LimitedSeizingDist float
+---@field ForwardDiffHeightThreshold float
+---@field FrequencyTimeRadio float
+---@field LowHeightThreshold float
+---@field LowTickTime float
+---@field HighHeightThreshold float
+---@field HighTickTime float
+---@field VehicleCheckHeight float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTextCommitted
+---@field Add:fun(Callback:fun(Text:FText,CommitMethod:ETextCommit),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Text:FText,CommitMethod:ETextCommit),DelegateWrapper:UObject)

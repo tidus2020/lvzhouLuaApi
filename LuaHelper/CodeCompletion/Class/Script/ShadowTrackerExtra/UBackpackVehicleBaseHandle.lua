@@ -1,0 +1,12 @@
+---@class UBackpackVehicleBaseHandle:UBattleItemHandleBase
+---@field GetMeshResRef:fun(handle:UBattleItemHandleBase,AssetRef:FSoftObjectPath,bUseLod00:bool,bExtraConfig:bool):bool,FSoftObjectPath
+---@field PreLoadVehicleAsset:fun(HandleBase:UBattleItemHandleBase)
+---@field GetSubSlotID:fun(InIsMale:bool):int32
+---@field GetSlotID:fun():int32
+---@field BackpackComp UBackpackComponent
+---@field MeshPackage FVehicleMeshCfg
+---@field BehaviorPackage FVehicleBehaviorCfg
+---@field SlotType EVehicleAvatarSlot
+---@field CustomNameMat UMaterialInterface
+---@field VariablesNeedCopyToDS ULuaArrayHelper
+---@field PreLoadObjects ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDeathPlaybackFileSavedDelegate
+---@field Add:fun(Callback:fun(InFilePath:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InFilePath:FString),DelegateWrapper:UObject)

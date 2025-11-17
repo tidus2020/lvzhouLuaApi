@@ -1,0 +1,12 @@
+---@class FBuffApplierFunction
+---@field BuffName FName
+---@field DurationCurve UCurveFloat
+---@field bRemoveBuffFromExpiredTargets uint8
+---@field bRefreshBuff uint8
+---@field bClearBuffsOnDisabled uint8
+---@field bDynamicAddBuffComponent uint8
+---@field bAddBuffExcludeCauser uint8
+---@field LastTimeTargets ULuaArrayHelper
+---@field AddBuffCompTargets ULuaArrayHelper
+---@field Causer AActor
+---@field Instigator AController

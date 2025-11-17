@@ -1,0 +1,5 @@
+---@class FAutoMovePoseWrapper
+---@field AutoMoveRotList ULuaMapHelper
+---@field AutoMoveExtendList ULuaMapHelper
+---@field AutoMoveAngleSpeed float
+---@field AutoMoveLinearSpeed float

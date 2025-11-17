@@ -1,0 +1,4 @@
+---@class FAIFollowLocationConfig
+---@field TickInterval float
+---@field ValidLength float
+---@field FollowRayPoints ULuaArrayHelper

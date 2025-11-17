@@ -1,0 +1,11 @@
+---@class UMeleeAttackComponent:UActorComponent
+---@field IsMeleeBlockHeadShot:fun(MeleeType:EMeleeAttackType):bool
+---@field GetCurDamageStrategy:fun():UMeleeAttackDamageStrategyBase
+---@field SocketAnimCurveAttackSyncDataList ULuaArrayHelper
+---@field CurDamageStrategy UMeleeAttackDamageStrategyBase
+---@field DefaultDamageStrategy UMeleeAttackDamageStrategyBase
+---@field bCauserAutonomousHurtAppearancePredict bool
+---@field bUseCustomHurtAnim bool
+---@field MeleeAttackInfoWrapperSkillV1 FOnMeleeAttackInfoWrapperSkillV1
+---@field bEnableMeleeBlockHeadShot bool
+---@field BlockHeadShotMeleeType ULuaArrayHelper

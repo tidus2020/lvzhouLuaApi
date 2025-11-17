@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnIsInFortressChanged
+---@field Add:fun(Callback:fun(bInIsInFortress:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bInIsInFortress:bool),DelegateWrapper:UObject)

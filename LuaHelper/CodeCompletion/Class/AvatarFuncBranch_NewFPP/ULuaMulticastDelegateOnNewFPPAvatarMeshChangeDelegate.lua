@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNewFPPAvatarMeshChangeDelegate
+---@field Add:fun(Callback:fun(InTargetSlot:EAvatarSlotType,InAvatarFuncBranch_NewFPP:UAvatarFuncBranch_NewFPP),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InTargetSlot:EAvatarSlotType,InAvatarFuncBranch_NewFPP:UAvatarFuncBranch_NewFPP),DelegateWrapper:UObject)

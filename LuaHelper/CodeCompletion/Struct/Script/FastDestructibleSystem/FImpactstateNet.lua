@@ -1,0 +1,3 @@
+---@class FImpactstateNet
+---@field Events ULuaArrayHelper
+---@field IndexLastRep int32

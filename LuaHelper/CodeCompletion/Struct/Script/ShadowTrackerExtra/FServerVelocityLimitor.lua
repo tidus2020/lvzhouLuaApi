@@ -1,0 +1,3 @@
+---@class FServerVelocityLimitor
+---@field bOpen bool
+---@field InspectSpan float

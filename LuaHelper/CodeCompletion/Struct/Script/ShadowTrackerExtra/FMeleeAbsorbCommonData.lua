@@ -1,0 +1,21 @@
+---@class FMeleeAbsorbCommonData
+---@field DataDescription FString
+---@field AbsorbFootBlockedScorePercent float
+---@field AbsorbCandidateCheckOffset float
+---@field AbsorbMaxDistance float
+---@field AbsorbMinDistance float
+---@field AbsorbStopDistance float
+---@field bAbsorbCalcAxisZ bool
+---@field bCheckDistanceWithTarget bool
+---@field AbsorbMaxAngleCurve UCurveFloat
+---@field AbsorbMaxAngle float
+---@field AbsorbMinAngle float
+---@field LaunchSpeedCurves ULuaArrayHelper
+---@field AbsorbFixedLaunchSpeed float
+---@field RotateSpeedCurves ULuaArrayHelper
+---@field AbsorbFixedRotateSpeed float
+---@field AbsorbDistToIgnoreAngCurve UCurveFloat
+---@field bUsePitchAbsorbRotate bool
+---@field bUseFreeCameraMode bool
+---@field bUseCameraLag bool
+---@field bForbidMovement bool

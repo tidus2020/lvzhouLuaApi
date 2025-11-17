@@ -1,0 +1,4 @@
+---@class ELowMemoryGCLevel
+---@field NoGC int32
+---@field FreeUnusedAndCache int32
+---@field PendingCrash int32

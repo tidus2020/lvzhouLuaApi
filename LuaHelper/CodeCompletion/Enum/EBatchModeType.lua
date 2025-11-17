@@ -1,0 +1,6 @@
+---@class EBatchModeType
+---@field EBMT_OFF int32
+---@field EBMT_1D int32
+---@field EBMT_2D int32
+---@field EBMT_SELECT int32
+---@field EBMT_GROUP int32

@@ -1,0 +1,4 @@
+---@class FSegmentedSuspensionConfig
+---@field SegmentStart float
+---@field SegmentEnd float
+---@field SegmentStiffness float

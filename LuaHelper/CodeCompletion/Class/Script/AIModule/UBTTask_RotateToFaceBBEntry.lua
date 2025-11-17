@@ -1,0 +1,2 @@
+---@class UBTTask_RotateToFaceBBEntry:UBTTask_BlackboardBase
+---@field Precision float

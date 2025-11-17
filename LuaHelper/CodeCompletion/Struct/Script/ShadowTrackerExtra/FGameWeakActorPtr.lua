@@ -1,0 +1,2 @@
+---@class FGameWeakActorPtr
+---@field WeakActorPtr AActor

@@ -1,0 +1,15 @@
+---@class UPlayerUpgradeComponent:UActorComponent
+---@field LevelUp:fun(bRestoreLevel:bool):bool
+---@field DataTableName FSoftObjectPath
+---@field LevelUpParticle UParticleSystem
+---@field LevelUpParticleSocketName FName
+---@field MaxLevel int32
+---@field CurrentLevel int32
+---@field bFullHealthWhenLevelUp bool
+---@field HealthAddedWhenLevelUp ULuaMapHelper
+---@field bEvolutionWhenMaxLevel bool
+---@field DelayInitialLevelTime float
+---@field PlayerUpgradeData ULuaMapHelper
+---@field OnPlayerLevelUp ULuaMulticastDelegateOnPlayerLevelUp
+---@field TAttrModifyComponent UAttrModifyComponent
+---@field LevelUpParticlePtr UParticleSystem

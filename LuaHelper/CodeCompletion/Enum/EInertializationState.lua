@@ -1,0 +1,4 @@
+---@class EInertializationState
+---@field Inactive int32
+---@field Pending int32
+---@field Active int32

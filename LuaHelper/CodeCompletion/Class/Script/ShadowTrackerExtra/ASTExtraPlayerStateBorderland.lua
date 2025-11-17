@@ -1,0 +1,13 @@
+---@class ASTExtraPlayerStateBorderland:ASTExtraPlayerState
+---@field OnPlayerControllerRespawned:fun(PlayerController:AUAEPlayerController)
+---@field OnRep_bBDLReviveFlag:fun()
+---@field OnRep_ReviveCount:fun()
+---@field OnRep_BDLReviveTime:fun()
+---@field OnPlayerReviveHandleRemovedDelegate__DelegateSignature:fun()
+---@field OnSelfPlayerStateReviveCountChangeDelegate__DelegateSignature:fun()
+---@field BDLReviveTime float
+---@field ReviveCount int32
+---@field bBDLCanNotRevive bool
+---@field bBDLReviveFlag bool
+---@field OnSelfPlayerStateReviveCountChangeDelegate ULuaMulticastDelegateOnSelfPlayerStateReviveCountChangeDelegate
+---@field OnPlayerReviveHandleRemovedDelegate ULuaMulticastDelegateOnPlayerReviveHandleRemovedDelegate

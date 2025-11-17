@@ -1,0 +1,16 @@
+---@class FUTSkillAppearance_ParticleSystem_Item
+---@field TargetPicker UUTSkillPicker
+---@field TemplateSelfTeam_Effect UParticleSystem
+---@field TemplateEnermyTeam_Effect UParticleSystem
+---@field TemplateSelfTeamFPP_Effect UParticleSystem
+---@field bLoop bool
+---@field Scale float
+---@field SocketName FName
+---@field LocationOffset FVector
+---@field RotationOffset FRotator
+---@field LocationOffsetTPP FVector
+---@field RotationOffsetTPP FRotator
+---@field ScaleTPP float
+---@field HurtRotationSocketName FName
+---@field AutoDispearTime float
+---@field bAttachToPawn bool

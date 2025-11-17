@@ -1,0 +1,2 @@
+---@class FHLDecorationPile
+---@field Decorations ULuaMapHelper

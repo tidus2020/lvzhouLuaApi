@@ -1,0 +1,2 @@
+---@class FSmartName
+---@field DisplayName FName

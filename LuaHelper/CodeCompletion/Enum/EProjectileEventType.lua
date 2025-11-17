@@ -1,0 +1,9 @@
+---@class EProjectileEventType
+---@field None int32
+---@field Activate int32
+---@field Bounce int32
+---@field Stop int32
+---@field Exploded int32
+---@field Damaged int32
+---@field Born int32
+---@field Destroyed int32

@@ -1,0 +1,1 @@
+---@class UChildActorSpawnCondition_AlwaysTrue:UChildActorSpawnCondition

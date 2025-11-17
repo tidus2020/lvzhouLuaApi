@@ -1,0 +1,22 @@
+---@class AUGCMobileWaterPhysicsVolume:APhysicsVolume
+---@field RemoveCameraUnderWaterEffect:fun(InActor:AActor)
+---@field AddCameraUnderWaterEffect:fun(InActor:AActor)
+---@field GetUnderWaterFogEffect:fun():UUnderWaterEffectDataAsset
+---@field SetUnderWaterFogEffect:fun(FogEffect:UUnderWaterEffectDataAsset)
+---@field SetCharacterOxygenConsumption:fun(InActor:AActor)
+---@field SetCharacterSwimSpeed:fun(InActor:AActor,IsInWater:bool)
+---@field GetWaterOxygenConsumption:fun():bool
+---@field SetWaterOxygenConsumption:fun(bBreathConsumption:bool)
+---@field GetWaterMoveSpeed:fun():float
+---@field SetWaterMoveSpeed:fun(InnerSpeed:float)
+---@field GetWaterPriority:fun():int32
+---@field SetWaterPriority:fun(WaterPriority:int32)
+---@field GetIsWaterVolume:fun():bool
+---@field SetIsWaterVolume:fun(IsWater:bool)
+---@field SetWaterVolume:fun(WaterPriority:int32,IsWater:bool,InnerSpeed:float,bBreathConsumption:bool)
+---@field SetWaterSize:fun(ScaleX:float,ScaleY:float,ScaleZ:float)
+---@field WaterMoveSpeed float
+---@field bWaterOxygenConsumption bool
+---@field UnderWaterEffectData UUnderWaterEffectDataAsset
+---@field OnUGCMWaterEnterDelegate ULuaMulticastDelegateOnUGCMWaterEnterDelegate
+---@field OnUGCMWaterLeaveDelegate ULuaMulticastDelegateOnUGCMWaterLeaveDelegate

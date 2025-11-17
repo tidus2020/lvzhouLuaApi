@@ -1,0 +1,9 @@
+---@class EAndroidScreenOrientation
+---@field Portrait int32
+---@field ReversePortrait int32
+---@field SensorPortrait int32
+---@field Landscape int32
+---@field ReverseLandscape int32
+---@field SensorLandscape int32
+---@field Sensor int32
+---@field FullSensor int32

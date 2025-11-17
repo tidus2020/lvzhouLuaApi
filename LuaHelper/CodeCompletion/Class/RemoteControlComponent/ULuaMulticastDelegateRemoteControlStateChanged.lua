@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateRemoteControlStateChanged
+---@field Add:fun(Callback:fun(InRemoteControlState:ESTRemoteControlState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InRemoteControlState:ESTRemoteControlState),DelegateWrapper:UObject)

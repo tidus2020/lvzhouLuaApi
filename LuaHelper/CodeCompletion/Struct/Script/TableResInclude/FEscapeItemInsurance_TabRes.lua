@@ -1,0 +1,3 @@
+---@class FEscapeItemInsurance_TabRes
+---@field DropCount int32
+---@field ReserveOneChance int32

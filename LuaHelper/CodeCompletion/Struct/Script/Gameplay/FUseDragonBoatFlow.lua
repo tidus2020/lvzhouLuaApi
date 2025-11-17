@@ -1,0 +1,14 @@
+---@class FUseDragonBoatFlow
+---@field open_id FString
+---@field uid uint64
+---@field seatIdx int32
+---@field dragonBoatUniqueID uint32
+---@field bDrumming uint32
+---@field perfectTime uint32
+---@field bestTime uint32
+---@field goodTime uint32
+---@field missTime uint32
+---@field bGetAward uint32
+---@field bGetBoost uint32
+---@field driveDistance uint32
+---@field driveTime uint32

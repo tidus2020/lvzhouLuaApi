@@ -1,0 +1,171 @@
+---@class UShootWeaponEffectComponent:UWeaponEffectComponent
+---@field HideFakeBulletTrackFXOnMuzzle:fun()
+---@field CreateFakeBulletTrackFXOnMuzzle:fun(ShootTrans:FTransform)
+---@field CheckAndStopLoopShootSound:fun()
+---@field GetMuzzleEffectAttachComp:fun():UMeshComponent
+---@field HandlePCPlayShellDropGroundSound:fun(bIsLocalControlled:bool)
+---@field MarkAKBankLoadAsync:fun(OutPackageList:ULuaArrayHelper):ULuaArrayHelper
+---@field LoadCacheSoundAsync:fun()
+---@field CheckReloadEffect:fun()
+---@field SetOverrideReloadEffect:fun(Template:UParticleSystem)
+---@field SetOverrideMuzzleEffect:fun(MuzzleEffectTemplate:UParticleSystem,ScopeMuzzleEffectTemplate:UParticleSystem,EffectScale:FVector2D)
+---@field CheckShellDropFX:fun(bIsFPP:bool)
+---@field ActiveLocalShellDropFX:fun()
+---@field OnActiveReloadEffect__DelegateSignature:fun(bActive:bool)
+---@field OverrideShootWeaponSpecialSoundDelegate__DelegateSignature:fun(SoundType:EWeaponSpecialSoundType):UAkAudioEvent
+---@field OverrideShootWeaponActionSoundDelegate__DelegateSignature:fun(WeaponAction:EWeaponAction):UAkAudioEvent
+---@field OnActiveOverheatEffect__DelegateSignature:fun(bActive:bool)
+---@field ShootModeFireShotSoundDataMap ULuaMapHelper
+---@field DynamicOverrideShotSoundDataMap ULuaMapHelper
+---@field bPlayShootSoundOnce bool
+---@field EnableShakeCamera bool
+---@field CameraShakeTemplate_NormalCameraMode UClass
+---@field CameraShakeTemplate_NearCameraMode UClass
+---@field CameraShakeTemplate_AimCameraMode UClass
+---@field CameraShakeInnerRadius float
+---@field CameraShakeOuterRadius float
+---@field CameraShakFalloff float
+---@field CameraShakeTemplate_NormalCameraModeNewFPP UClass
+---@field CameraShakeTemplate_NearCameraModeNewFPP UClass
+---@field CameraShakeTemplate_AimCameraModeNewFPP UClass
+---@field CameraShakeInnerRadiusNewFPP float
+---@field CameraShakeOuterRadiusNewFPP float
+---@field CameraShakFalloffNewFPP float
+---@field EnableShakeCamera_NewFPP_Normal bool
+---@field EnableShakeCamera_NewFPP_Scope bool
+---@field EnableOverrideCameraShakeConfig bool
+---@field CameraShakeConfigOverride FShootWeaponEffectCameraShakeConfig
+---@field CameraShakeConfigOverrideNewFPP FShootWeaponEffectCameraShakeConfig
+---@field OverrideShootWeaponActionSoundDelegate ULuaDelegateOverrideShootWeaponActionSoundDelegate
+---@field OverrideShootWeaponSpecialSoundDelegate ULuaDelegateOverrideShootWeaponSpecialSoundDelegate
+---@field OverheatValAddOnShot float
+---@field OverheatValDeletePerSec float
+---@field MaxOverheatVal float
+---@field ActiveOverheatEffectThreshold float
+---@field OverheatEffectTemplate UParticleSystem
+---@field ActiveOverheatEffectDelayTime float
+---@field UpdateOverheatValInterval float
+---@field CurOverheatVal float
+---@field OverheatSmokeEffectComp UParticleSystemComponent
+---@field bCurActiveOverheatEffect bool
+---@field OverheatEffectTimerHandle FTimerHandle
+---@field UpdateOverheatLoopTimerHandle FTimerHandle
+---@field MuzzleFX UParticleSystem
+---@field LocalMuzzelFXScale FVector
+---@field FPPMuzzleFX UParticleSystem
+---@field LocalFPPMuzzelFXScale FVector
+---@field ScopeMuzzleFX UParticleSystem
+---@field ScopeMuzzelFXScale FVector
+---@field ScopeFPPMuzzleFX UParticleSystem
+---@field ScopeFPPMuzzelFXScale FVector
+---@field RemoteMuzzleFX UParticleSystem
+---@field RemoteMuzzelFXScale FVector
+---@field RemoteMuzzleFXDistanceScale FFXDistancaScaleStruct
+---@field LocalSilencerMuzzleFX UParticleSystem
+---@field LocalSilencerMuzzelFXScale FVector
+---@field LocalSilencerFPPMuzzleFX UParticleSystem
+---@field LocalSilencerFPPMuzzelFXScale FVector
+---@field ScopeSilencerMuzzleFX UParticleSystem
+---@field ScopeSilencerMuzzelFXScale FVector
+---@field ScopeSilencerFPPMuzzleFX UParticleSystem
+---@field ScopeSilencerFPPMuzzelFXScale FVector
+---@field RemoteSilencerMuzzleFX UParticleSystem
+---@field RemoteSilencerMuzzelFXScale FVector
+---@field RemoteSilencerMuzzleFXDistanceScale FFXDistancaScaleStruct
+---@field LocalFiringSuppressorMuzzleFX UParticleSystem
+---@field LocalFiringSuppressorMuzzelFXScale FVector
+---@field LocalFiringSuppressorFPPMuzzleFX UParticleSystem
+---@field LocalFiringSuppressorFPPMuzzelFXScale FVector
+---@field ScopeFiringSuppressorMuzzleFX UParticleSystem
+---@field ScopeFiringSuppressorMuzzelFXScale FVector
+---@field ScopeFiringSuppressorFPPMuzzleFX UParticleSystem
+---@field ScopeFiringSuppressorFPPMuzzelFXScale FVector
+---@field RemoteFiringSuppressorMuzzleFX UParticleSystem
+---@field RemoteFiringSuppressorMuzzelFXScale FVector
+---@field RemoteSuppressorMuzzleFXDistanceScale FFXDistancaScaleStruct
+---@field LocalCompensatorMuzzleFX UParticleSystem
+---@field LocalCompensatorMuzzelFXScale FVector
+---@field LocalCompensatorFPPMuzzleFX UParticleSystem
+---@field LocalCompensatorFPPMuzzelFXScale FVector
+---@field ScopeCompensatorMuzzleFX UParticleSystem
+---@field ScopeCompensatorMuzzelFXScale FVector
+---@field ScopeCompensatorFPPMuzzleFX UParticleSystem
+---@field ScopeCompensatorFPPMuzzelFXScale FVector
+---@field RemoteCompensatorMuzzleFX UParticleSystem
+---@field RemoteCompensatorMuzzelFXScale FVector
+---@field MuzzleFXCompRelativeRotation FRotator
+---@field bApplyMuzzleFXCompRelativeRotation bool
+---@field bIsActiveShellDropFXWhenShoot bool
+---@field bEnableSimulatedShellDropFX bool
+---@field ShellDropFX UParticleSystem
+---@field ShellDropFXScale FVector
+---@field FPPShellDropFX UParticleSystem
+---@field FPPShellDropFXScale FVector
+---@field OBEffectBulletTemplate UClass
+---@field MaxMuzzleFxScaleThreshold FVector
+---@field MaxMuzzleFxScaleCorrection FVector
+---@field MaxMuzzleFxDistanceScaleCorrection float
+---@field MaxOBBulletTrackCompNum int32
+---@field bForceShowMuzzleFx bool
+---@field bOBReuseMovingBullet bool
+---@field bDestroyOldParticleInsWhenActiveShellDropFX bool
+---@field FiringPinSound UAkAudioEvent
+---@field FiringPinSoundRTPCName FName
+---@field FiringPinSoundRTPCValue float
+---@field bSilencerBuiltIn bool
+---@field ShellDropLandSoundMap ULuaMapHelper
+---@field ShellDropLandSoundMapRef ULuaMapHelper
+---@field ShellDropLandSoundDelayTime float
+---@field ShootSoundLoop UAkAudioEvent
+---@field ShootSoundLoopRef UAkAudioEvent
+---@field ShootSoundLoopEnd UAkAudioEvent
+---@field ShootSoundLoopEndRef UAkAudioEvent
+---@field ShootSoundLoopSilencer UAkAudioEvent
+---@field ShootSoundLoopSilencerRef UAkAudioEvent
+---@field ShootSoundLoopEndSilencer UAkAudioEvent
+---@field ShootSoundLoopEndSilencerRef UAkAudioEvent
+---@field ShellDropLandSoundTimerHandle FTimerHandle
+---@field CacheShellDropLandSound UAkAudioEvent
+---@field bIsPlayingPCShootSoundLoop bool
+---@field bPlayingPCShootSoundLoopIsSilence bool
+---@field SmokeBuffList ULuaArrayHelper
+---@field bForceRefreshMuzzleEffect bool
+---@field OnActiveOverheatEffectDelegate ULuaMulticastDelegateOnActiveOverheatEffectDelegate
+---@field OnActiveReloadEffectDelegate ULuaMulticastDelegateOnActiveReloadEffectDelegate
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field MuzzleFXComp UParticleSystemComponent
+---@field ReloadFXComp UParticleSystemComponent
+---@field ReloadFXOverride UParticleSystem
+---@field MuzzleFXOverride UParticleSystem
+---@field ScopeMuzzleFXOverride UParticleSystem
+---@field MuzzleFXScaleOverride FVector2D
+---@field MuzzleFXOriginalScale FVector
+---@field MuzzleFXPrevDistanceScaler float
+---@field ShellDropFXComp UParticleSystemComponent
+---@field FPPShellDropFXComp UParticleSystemComponent
+---@field bCurIsLocal bool
+---@field bCurIsScopeIn bool
+---@field bCurIsNewFPP bool
+---@field bCurIsFPP bool
+---@field bCurIsFPPMuzzleFXEnable bool
+---@field CurWeaponAttachState EWeaponAttachState
+---@field SkeletalAnimHandler FTimerHandle
+---@field OBEffectBulletsCachePool ULuaArrayHelper
+---@field TemplateContinuousMuzzleFX UParticleSystem
+---@field ContinuousMuzzleFXComp UParticleSystemComponent
+---@field bEnableContinuousFXWhileShoot bool
+---@field bIsActiveContinuousFXWhileShoot bool
+---@field bCachedNeedChangeFX bool
+---@field CachedDistanceScaler float
+---@field CachedFXScale FVector
+---@field CachedAttachComponent UMeshComponent
+---@field CachedSocketName FName
+---@field CacheEffectMap ULuaMapHelper
+---@field bCustomHandleMuzzleFXInBP bool
+---@field bEnableOBMuzzleRandOffset bool
+---@field bEnableGroundDustFXOnShoot bool
+---@field MaxActiveShootGroundDustFXDis float
+---@field ShootGroundDustFXProb float
+---@field ShootGroundDustFXComp UParticleSystemComponent
+---@field LoadedFakeBulletTrackFX UParticleSystem
+---@field FakeBulletTrackFXComp UParticleSystemComponent

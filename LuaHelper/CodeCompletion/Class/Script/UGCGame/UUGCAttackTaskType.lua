@@ -1,0 +1,3 @@
+---@class UUGCAttackTaskType:UUGCTaskTypeBase
+---@field GetTaskNode:fun():UUGCTaskBase
+---@field TaskNode UUGCAttackTask

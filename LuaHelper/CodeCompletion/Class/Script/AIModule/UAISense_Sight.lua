@@ -1,0 +1,7 @@
+---@class UAISense_Sight:UAISense
+---@field MaxTracesPerTick int32
+---@field MinQueriesPerTimeSliceCheck int32
+---@field MaxTimeSlicePerTick double
+---@field HighImportanceQueryDistanceThreshold float
+---@field MaxQueryImportance float
+---@field SightLimitQueryImportance float

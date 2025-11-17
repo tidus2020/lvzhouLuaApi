@@ -1,0 +1,4 @@
+---@class EDropItemCategory
+---@field SinglePlayer int32
+---@field MultiPlayer int32
+---@field Max int32

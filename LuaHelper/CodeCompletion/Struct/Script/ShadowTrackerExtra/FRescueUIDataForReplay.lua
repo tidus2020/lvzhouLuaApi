@@ -1,0 +1,7 @@
+---@class FRescueUIDataForReplay
+---@field bShow bool
+---@field bRescueSelf bool
+---@field bIsHelper bool
+---@field ReduceTime float
+---@field ServerTime float
+---@field InfoText FString

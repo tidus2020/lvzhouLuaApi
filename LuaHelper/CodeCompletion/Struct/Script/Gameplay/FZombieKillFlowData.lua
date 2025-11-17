@@ -1,0 +1,6 @@
+---@class FZombieKillFlowData
+---@field ZombieID int32
+---@field Count int32
+---@field bHeadShot bool
+---@field KillType int32
+---@field WeaponID int32

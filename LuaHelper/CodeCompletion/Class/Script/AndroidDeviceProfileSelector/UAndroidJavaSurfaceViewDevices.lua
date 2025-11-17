@@ -1,0 +1,2 @@
+---@class UAndroidJavaSurfaceViewDevices:UObject
+---@field SurfaceViewDevices ULuaArrayHelper

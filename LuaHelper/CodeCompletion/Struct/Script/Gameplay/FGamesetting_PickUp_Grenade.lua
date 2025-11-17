@@ -1,0 +1,5 @@
+---@class FGamesetting_PickUp_Grenade
+---@field IncendiaryBomb int32
+---@field ShockBomb int32
+---@field SmokeBomb int32
+---@field GrenadeFragmented int32

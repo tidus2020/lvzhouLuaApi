@@ -1,0 +1,4 @@
+---@class FRootMotionMovementParams
+---@field bHasRootMotion bool
+---@field BlendWeight float
+---@field RootMotionTransform FTransform

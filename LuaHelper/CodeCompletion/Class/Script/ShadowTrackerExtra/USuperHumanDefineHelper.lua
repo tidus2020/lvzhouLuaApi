@@ -1,0 +1,3 @@
+---@class USuperHumanDefineHelper:UObject
+---@field RemoveReinforcementParam fun(InParams:ULuaArrayHelper,ID:int32)
+---@field AddReinforcementParam fun(InParams:ULuaArrayHelper,ID:int32,Param1:int32,Param2:int32,Param3:int32)

@@ -1,0 +1,2 @@
+---@class UWST_Margin:UWigetSkinType
+---@field Value FMargin

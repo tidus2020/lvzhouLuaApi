@@ -1,0 +1,3 @@
+---@class UBTTask_UGC_CastSkill:UBTTask_BlackboardBase
+---@field SkillIndex int32
+---@field SkillType UTSkillEventType

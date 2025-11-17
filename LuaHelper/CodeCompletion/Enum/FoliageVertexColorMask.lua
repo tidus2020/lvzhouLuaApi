@@ -1,0 +1,6 @@
+---@class FoliageVertexColorMask
+---@field FOLIAGEVERTEXCOLORMASK_Disabled int32
+---@field FOLIAGEVERTEXCOLORMASK_Red int32
+---@field FOLIAGEVERTEXCOLORMASK_Green int32
+---@field FOLIAGEVERTEXCOLORMASK_Blue int32
+---@field FOLIAGEVERTEXCOLORMASK_Alpha int32

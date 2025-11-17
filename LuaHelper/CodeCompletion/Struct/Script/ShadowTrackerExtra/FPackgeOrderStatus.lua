@@ -1,0 +1,6 @@
+---@class FPackgeOrderStatus
+---@field CheckInterval float
+---@field ReportTlogInterval float
+---@field BadLostRateThres float
+---@field BadOrderRateThres float
+---@field BadPullCntThres uint32

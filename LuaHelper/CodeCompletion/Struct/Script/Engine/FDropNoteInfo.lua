@@ -1,0 +1,4 @@
+---@class FDropNoteInfo
+---@field Location FVector
+---@field Rotation FRotator
+---@field Comment FString

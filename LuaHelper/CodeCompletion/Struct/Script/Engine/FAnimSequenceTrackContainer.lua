@@ -1,0 +1,3 @@
+---@class FAnimSequenceTrackContainer
+---@field AnimationTracks ULuaArrayHelper
+---@field TrackNames ULuaArrayHelper

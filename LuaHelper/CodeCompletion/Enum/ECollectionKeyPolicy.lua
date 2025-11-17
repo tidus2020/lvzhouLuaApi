@@ -1,0 +1,3 @@
+---@class ECollectionKeyPolicy
+---@field ECKP_POS_XY int32
+---@field ECKP_POS_XYZ_Dispersed_Mod int32

@@ -1,0 +1,4 @@
+---@class EBattleFieldCamp
+---@field None int32
+---@field Attacker int32
+---@field Defender int32

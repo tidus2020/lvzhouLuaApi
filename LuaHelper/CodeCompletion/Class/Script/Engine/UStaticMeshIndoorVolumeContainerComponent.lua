@@ -1,0 +1,3 @@
+---@class UStaticMeshIndoorVolumeContainerComponent:USceneComponent
+---@field StaticMeshes ULuaArrayHelper
+---@field InstanceRuns ULuaArrayHelper

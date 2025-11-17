@@ -1,0 +1,16 @@
+---@class FAvatarExtraPartMeshPack
+---@field AvatarExtraPartType EABF_AvatarExtraPartType
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field bUseInLod00 bool
+---@field bHideExtraPartControlBoneParticleInTranslucentArea bool
+---@field ExtraPartControlBoneNameList ULuaArrayHelper
+---@field SkeletalMeshConfig FAvatarExtraPartSkeletalMeshConfig
+---@field SkeletalMeshConfig_LOD FAvatarExtraPartSkeletalMeshConfig
+---@field StaticMeshConfig FAvatarExtraPartStaticMeshConfig
+---@field StaticMeshConfig_LOD FAvatarExtraPartStaticMeshConfig
+---@field MeshPackOriginalIndex int32
+---@field ExtraPartMeshComp UMeshComponent
+---@field bIsInTranslucentArea bool
+---@field RuntimeParticleList ULuaArrayHelper
+---@field EnableLod00MinTCQuality int32
+---@field Lod00NotValidTCQualityList ULuaArrayHelper

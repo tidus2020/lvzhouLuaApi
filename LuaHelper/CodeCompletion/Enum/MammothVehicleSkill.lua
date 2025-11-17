@@ -1,0 +1,3 @@
+---@class MammothVehicleSkill
+---@field ENormal int32
+---@field ETrample int32

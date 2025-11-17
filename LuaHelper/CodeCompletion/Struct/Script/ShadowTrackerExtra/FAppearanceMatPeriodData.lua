@@ -1,0 +1,4 @@
+---@class FAppearanceMatPeriodData
+---@field ParamName FName
+---@field HalfPeriod float
+---@field CurrentTime float

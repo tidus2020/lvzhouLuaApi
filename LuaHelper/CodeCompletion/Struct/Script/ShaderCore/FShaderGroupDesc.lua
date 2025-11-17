@@ -1,0 +1,8 @@
+---@class FShaderGroupDesc
+---@field Name FString
+---@field Exclude ULuaArrayHelper
+---@field Include ULuaArrayHelper
+---@field IncludePath ULuaArrayHelper
+---@field Prerequisite ULuaArrayHelper
+---@field Parent ULuaArrayHelper
+---@field Quality ULuaArrayHelper

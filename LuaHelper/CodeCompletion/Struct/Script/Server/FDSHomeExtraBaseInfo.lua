@@ -1,0 +1,12 @@
+---@class FDSHomeExtraBaseInfo
+---@field NickName FString
+---@field Luxury int32
+---@field Level int32
+---@field LikesCount int32
+---@field VisitorsCount int32
+---@field WelcomeWord FString
+---@field CatNameList ULuaArrayHelper
+---@field BuildAuthList ULuaArrayHelper
+---@field CommonAuth ULuaMapHelper
+---@field bShouldShowDisclaimer bool
+---@field bIsAuditing bool

@@ -1,0 +1,25 @@
+---@class ADesertStorm:AActor
+---@field OnRep_CurGameStateChanged:fun()
+---@field AppearanceReset:fun()
+---@field HandleGameModeStateChanged:fun(params:FGameModeStateChangedParams)
+---@field HideStormMiniMapMark:fun()
+---@field ShowStormMiniMapMark:fun(IconID:int32)
+---@field CurGameState FName
+---@field StormMiniMapData FDesertStormMiniMapData
+---@field stormFadeOuterRadius float
+---@field stormFadeInnerRadius float
+---@field StormScreenAppearanceCfg FScreenAppearanceCfg
+---@field outerRadius float
+---@field playerCutRadius float
+---@field stormDensityCurve UCurveFloat
+---@field heightFog AExponentialHeightFog
+---@field fogDensityCurve UCurveFloat
+---@field fogStartDistanceCurve UCurveFloat
+---@field soundEffect UAkAudioEvent
+---@field soundComp UAkComponent
+---@field soundRTPC FString
+---@field soundCurve UCurveFloat
+---@field soundDelay float
+---@field UseSpawnAirDropBox bool
+---@field stormRotateSpeed float
+---@field bSpecialModel bool

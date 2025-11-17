@@ -1,0 +1,1 @@
+---@class BP_Pistol_SawedOff_BattleItemHandle_IPNIER1_Lobby_C:UBackpackWeaponHandle

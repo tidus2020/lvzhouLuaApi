@@ -1,0 +1,4 @@
+---@class BP_ShotGun_SawedOff_C:BP_ShootPistol_Base_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Pistol_SawedOff WeaponAnimList_Pistol_SawedOff_C
+---@field bUseIdleAnim_0_0_0 bool

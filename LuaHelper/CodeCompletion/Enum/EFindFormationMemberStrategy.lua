@@ -1,0 +1,3 @@
+---@class EFindFormationMemberStrategy
+---@field Nearest int32
+---@field Random int32

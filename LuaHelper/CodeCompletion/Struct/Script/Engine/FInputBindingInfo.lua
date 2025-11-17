@@ -1,0 +1,3 @@
+---@class FInputBindingInfo
+---@field FunctionName FName
+---@field bConsumeInput bool

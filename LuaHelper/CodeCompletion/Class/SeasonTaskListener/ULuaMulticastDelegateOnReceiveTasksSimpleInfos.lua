@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveTasksSimpleInfos
+---@field Add:fun(Callback:fun(SimpleInfos:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SimpleInfos:ULuaArrayHelper),DelegateWrapper:UObject)

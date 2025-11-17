@@ -1,0 +1,36 @@
+---@class UInputSettings:UObject
+---@field GetAxisMappings:fun():ULuaArrayHelper
+---@field GetActionMappings:fun():ULuaArrayHelper
+---@field SaveToConfig:fun()
+---@field ResetToDefaultEditorSettings:fun()
+---@field ApplySettings:fun()
+---@field ForceRebuildKeymaps:fun()
+---@field GetAxisNames:fun(AxisNames:ULuaArrayHelper):ULuaArrayHelper
+---@field GetActionNames:fun(ActionNames:ULuaArrayHelper):ULuaArrayHelper
+---@field SaveKeyMappings:fun()
+---@field RemoveAxisMapping:fun(KeyMapping:FInputAxisKeyMapping,bForceRebuildKeymaps:bool)
+---@field GetAxisMappingByName:fun(InAxisName:FName,OutMappings:ULuaArrayHelper):ULuaArrayHelper
+---@field AddAxisMapping:fun(KeyMapping:FInputAxisKeyMapping,bForceRebuildKeymaps:bool)
+---@field RemoveActionMapping:fun(KeyMapping:FInputActionKeyMapping,bForceRebuildKeymaps:bool)
+---@field GetActionMappingByName:fun(InActionName:FName,OutMappings:ULuaArrayHelper):ULuaArrayHelper
+---@field AddActionMapping:fun(KeyMapping:FInputActionKeyMapping,bForceRebuildKeymaps:bool)
+---@field GetInputSettings fun():UInputSettings
+---@field AxisConfig ULuaArrayHelper
+---@field bAltEnterTogglesFullscreen uint8
+---@field bF11TogglesFullscreen uint8
+---@field bUseMouseForTouch uint8
+---@field bEnableMouseSmoothing uint8
+---@field bEnableFOVScaling uint8
+---@field FOVScale float
+---@field DoubleClickTime float
+---@field bCaptureMouseOnLaunch bool
+---@field DefaultViewportMouseCaptureMode EMouseCaptureMode
+---@field bDefaultViewportMouseLock_DEPRECATED bool
+---@field DefaultViewportMouseLockMode EMouseLockMode
+---@field ActionMappings ULuaArrayHelper
+---@field AxisMappings ULuaArrayHelper
+---@field bAlwaysShowTouchInterface bool
+---@field bShowConsoleOnFourFingerTap bool
+---@field DefaultTouchInterface FSoftObjectPath
+---@field ConsoleKey_DEPRECATED FKey
+---@field ConsoleKeys ULuaArrayHelper

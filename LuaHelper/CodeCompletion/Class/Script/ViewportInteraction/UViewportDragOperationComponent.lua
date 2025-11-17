@@ -1,0 +1,3 @@
+---@class UViewportDragOperationComponent:UActorComponent
+---@field DragOperation UViewportDragOperation
+---@field DragOperationSubclass UClass

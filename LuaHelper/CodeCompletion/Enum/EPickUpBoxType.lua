@@ -1,0 +1,9 @@
+---@class EPickUpBoxType
+---@field EPickUpBoxType_TombBox int32
+---@field EPickUpBoxType_AirDropBox int32
+---@field EPickUpBoxType_TreasureBox int32
+---@field EPickUpBoxType_MonsterTombBox int32
+---@field EPickUpBoxType_SuperWeaponBox int32
+---@field EPickUpBoxType_ChannelBuoyBox int32
+---@field EPickUpBoxType_GiftBox int32
+---@field EPickUpBoxType_LootBox int32

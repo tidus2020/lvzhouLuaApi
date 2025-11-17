@@ -1,0 +1,3 @@
+---@class FUIExistCondition
+---@field WidgetName FString
+---@field LogicManager FName

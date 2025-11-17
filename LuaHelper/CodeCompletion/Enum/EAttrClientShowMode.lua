@@ -1,0 +1,4 @@
+---@class EAttrClientShowMode
+---@field All int32
+---@field Teammate int32
+---@field OwnerSelf int32

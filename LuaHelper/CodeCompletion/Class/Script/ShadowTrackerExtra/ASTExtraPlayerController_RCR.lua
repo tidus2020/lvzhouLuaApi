@@ -1,0 +1,5 @@
+---@class ASTExtraPlayerController_RCR:ASTExtraPlayerController
+---@field ViewerBoxExtent FVector
+---@field TargetBoxExtent FVector
+---@field AllExtraHouseActors ULuaArrayHelper
+---@field CurRandomBuilding ASTExtraHouseActor

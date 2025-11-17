@@ -1,0 +1,5 @@
+---@class EAngularConstraintMotion
+---@field ACM_Free int32
+---@field ACM_Limited int32
+---@field ACM_Locked int32
+---@field ACM_MAX int32

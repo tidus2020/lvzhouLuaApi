@@ -1,0 +1,5 @@
+---@class FCorpsBaseInfo
+---@field ID int32
+---@field CorpsName FString
+---@field CorpsHeadIconID int32
+---@field CorpsGrad int32

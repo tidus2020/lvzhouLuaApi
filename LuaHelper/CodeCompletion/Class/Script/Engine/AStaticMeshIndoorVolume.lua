@@ -1,0 +1,2 @@
+---@class AStaticMeshIndoorVolume:AActor
+---@field VolumeComponent UStaticMeshIndoorVolumeComponent

@@ -1,0 +1,1 @@
+---@class USTExtraBuffAction_SkillModifyChild:USTExtraBuffAction_SkillModify

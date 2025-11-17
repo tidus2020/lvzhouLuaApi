@@ -1,0 +1,3 @@
+---@class ULuaDelegateGetThrowLocationDelegate
+---@field Add:fun(Callback:fun(ReturnValue:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:FVector),DelegateWrapper:UObject)

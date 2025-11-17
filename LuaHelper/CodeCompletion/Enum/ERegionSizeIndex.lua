@@ -1,0 +1,6 @@
+---@class ERegionSizeIndex
+---@field Small int32
+---@field Medium int32
+---@field Large int32
+---@field SuperLarge int32
+---@field Max int32

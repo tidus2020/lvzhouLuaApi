@@ -1,0 +1,5 @@
+---@class UDEditorParameterValue:UObject
+---@field bOverride uint8
+---@field ParameterName FName
+---@field ExpressionId FGuid
+---@field SortPriority int32

@@ -1,0 +1,3 @@
+---@class EPlayerStateMsgType
+---@field EPMT_HealthChanged int32
+---@field EPMT_SignalChanged int32

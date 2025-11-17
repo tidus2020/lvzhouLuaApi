@@ -1,0 +1,2 @@
+---@class FPKRoomWaitingList
+---@field WaitingList ULuaArrayHelper

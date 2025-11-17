@@ -1,0 +1,3 @@
+---@class FCarRacingRoadVergeCelebrationInfo
+---@field RoadVergeCelebrationActor ACarRacingRoadVergeCelebrationActor
+---@field ActorDistance float

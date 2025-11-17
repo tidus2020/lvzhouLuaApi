@@ -1,0 +1,1 @@
+---@class UTriggerAction_CollectItem:UTriggerAction_Task

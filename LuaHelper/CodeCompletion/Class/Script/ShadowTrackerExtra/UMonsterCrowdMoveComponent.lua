@@ -1,0 +1,7 @@
+---@class UMonsterCrowdMoveComponent:UGameModeBaseComponent
+---@field RemoveCrowdAgent:fun(Agent:AActor)
+---@field AddCrowdAgent:fun(Agent:AActor)
+---@field GetCrowdManager:fun():UPxgCrowdManagerComponent
+---@field CrowdManager UPxgCrowdManagerComponent
+---@field DataSource UGMDataSource_PxgCrowdMove
+---@field NavMeshBounds FBox

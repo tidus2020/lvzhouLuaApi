@@ -1,0 +1,4 @@
+---@class FClientWeaponAntiCheatShootReportData
+---@field WeaponID int32
+---@field ShootID int32
+---@field ReportMsg FString

@@ -1,0 +1,4 @@
+---@class FPersistMontageInfo
+---@field bSetUp bool
+---@field TargetMontage FSoftObjectPath
+---@field PlayTime float

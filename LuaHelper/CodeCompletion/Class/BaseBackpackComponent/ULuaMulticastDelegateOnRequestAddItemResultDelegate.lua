@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRequestAddItemResultDelegate
+---@field Add:fun(Callback:fun(ReqID:int32,ErrorCode:int32,DefineID:FItemDefineID),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReqID:int32,ErrorCode:int32,DefineID:FItemDefineID),DelegateWrapper:UObject)

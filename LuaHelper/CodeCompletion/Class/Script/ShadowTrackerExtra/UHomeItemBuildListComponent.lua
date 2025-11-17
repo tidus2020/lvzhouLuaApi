@@ -1,0 +1,4 @@
+---@class UHomeItemBuildListComponent:UActorComponent
+---@field AddHomeMallItemSource:fun(Name:FString,Source:TScriptInterface)
+---@field AddHomeStorageItemSource:fun(Name:FString,Source:TScriptInterface)
+---@field HomeItemBuildListDirtyDelegate ULuaMulticastDelegateHomeItemBuildListDirtyDelegate

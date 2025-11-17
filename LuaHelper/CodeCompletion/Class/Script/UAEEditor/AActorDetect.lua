@@ -1,0 +1,13 @@
+---@class AActorDetect:AActor
+---@field HighLightActor fun(world:UWorld,x:float,y:float,z:float)
+---@field GetMeshCollisionDetectDetail:fun()
+---@field CheckIsMeshAirFloat:fun()
+---@field GetStaticMeshesInfoDetail:fun()
+---@field GetActorsInfoDetail:fun()
+---@field GetCollisionDetail:fun()
+---@field GetStaticMeshAndActorPro:fun()
+---@field ScanMapSwitch:fun()
+---@field ScanMapAround fun()
+---@field ScanMap:fun()
+---@field ScanMapParam fun(NewNumRays:int32,NewRayDistance:float,NewCheckMaxDistance:float,NewCheckMinDistance:float)
+---@field ScanMapPoint fun()

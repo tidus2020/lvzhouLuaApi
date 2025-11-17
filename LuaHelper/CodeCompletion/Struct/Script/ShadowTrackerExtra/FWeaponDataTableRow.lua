@@ -1,0 +1,4 @@
+---@class FWeaponDataTableRow
+---@field WeaponID int32
+---@field WeaponTemplate UClass
+---@field SurvivePickUpCategory ESurvivePickUpCategory

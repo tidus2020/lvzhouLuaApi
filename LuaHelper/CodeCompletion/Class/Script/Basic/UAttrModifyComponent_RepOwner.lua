@@ -1,0 +1,1 @@
+---@class UAttrModifyComponent_RepOwner:UAttrModifyComponent

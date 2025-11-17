@@ -1,0 +1,3 @@
+---@class FExcavatorMacro
+---@field PoseList ULuaArrayHelper
+---@field ShouldResetPoseAfterFinish bool

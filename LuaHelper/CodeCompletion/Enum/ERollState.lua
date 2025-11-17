@@ -1,0 +1,7 @@
+---@class ERollState
+---@field ROLL_IDLE int32
+---@field ROLL_START_Tips int32
+---@field ROLL_START_Roll int32
+---@field ROLL_RST int32
+---@field ROLL_PickUp int32
+---@field ROLL_END int32

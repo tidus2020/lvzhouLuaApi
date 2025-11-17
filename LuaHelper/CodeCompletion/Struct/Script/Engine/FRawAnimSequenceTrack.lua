@@ -1,0 +1,4 @@
+---@class FRawAnimSequenceTrack
+---@field PosKeys ULuaArrayHelper
+---@field RotKeys ULuaArrayHelper
+---@field ScaleKeys ULuaArrayHelper

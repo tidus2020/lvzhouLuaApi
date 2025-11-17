@@ -1,0 +1,4 @@
+---@class UReplayReportFunctionLibrary:UBlueprintFunctionLibrary
+---@field DS_ReportWXSurpriseGiftInfo fun(ReportPC:AUAEPlayerController,EventID:int32,EventState:int32,SourceItems:ULuaArrayHelper,PossibleItems:ULuaArrayHelper,ResultItems:ULuaArrayHelper)
+---@field DS_ReportWXReplayEvent_UIDs fun(ReportPC:AUAEPlayerController,EventID:int32,EventState:int32,UIDs:ULuaArrayHelper,SubID:int32)
+---@field DS_ReportWXReplayEvent fun(ReportPC:AUAEPlayerController,EventID:int32,EventState:int32,SubID:int32,UID1:int64,UID2:int64,UID3:int64,UID4:int64)

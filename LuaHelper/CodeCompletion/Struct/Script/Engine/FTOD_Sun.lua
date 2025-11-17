@@ -1,0 +1,10 @@
+---@class FTOD_Sun
+---@field SunColor FLinearColor
+---@field SunHaloColor FLinearColor
+---@field SunHaloSmooth float
+---@field SunRadius_Halo float
+---@field SunRimLightIntensity float
+---@field SunSize float
+---@field SunDis_DEPRECATED float
+---@field SunScale_DEPRECATED float
+---@field UseSun_DEPRECATED bool

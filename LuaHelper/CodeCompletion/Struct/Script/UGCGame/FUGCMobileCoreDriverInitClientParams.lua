@@ -1,0 +1,2 @@
+---@class FUGCMobileCoreDriverInitClientParams
+---@field UGCData ULuaArrayHelper

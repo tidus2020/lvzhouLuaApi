@@ -1,0 +1,9 @@
+---@class FRailCar
+---@field Name FName
+---@field FrontOffset float
+---@field BackOffset float
+---@field CenterPivot FVector
+---@field RailCarRot FRotator
+---@field PrevWorldTM FTransform
+---@field WorldTM FTransform
+---@field BentOffset float

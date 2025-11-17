@@ -1,0 +1,17 @@
+---@class ETeamMatchStageType
+---@field TeamMatchStageType_0 int32
+---@field TeamMatchStageType_1 int32
+---@field TeamMatchStageType_2 int32
+---@field TeamMatchStageType_3 int32
+---@field TeamMatchStageType_4 int32
+---@field TeamMatchStageType_5 int32
+---@field TeamMatchStageType_6 int32
+---@field TeamMatchStageType_7 int32
+---@field TeamMatchStageType_8 int32
+---@field TeamMatchStageType_9 int32
+---@field TeamMatchStageType_10 int32
+---@field TeamMatchStageType_11 int32
+---@field TeamMatchStageType_12 int32
+---@field TeamMatchStageType_13 int32
+---@field TeamMatchStageType_14 int32
+---@field TeamMatchStageType_15 int32

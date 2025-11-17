@@ -1,0 +1,4 @@
+---@class FVehHorseCharGrenadeAnimData
+---@field VehGrenadeAnimType ECharacterHorseAnimGrenadeType
+---@field VehGrenadeDriverAnim UAnimationAsset
+---@field VehGrenadePassengerAnim UAnimationAsset

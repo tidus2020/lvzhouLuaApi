@@ -1,0 +1,3 @@
+---@class EUVOutput
+---@field DoNotOutputChannel int32
+---@field OutputChannel int32

@@ -1,0 +1,3 @@
+---@class FActivityEventStateViewConfig
+---@field StateMachineName FName
+---@field StateView ULuaMapHelper

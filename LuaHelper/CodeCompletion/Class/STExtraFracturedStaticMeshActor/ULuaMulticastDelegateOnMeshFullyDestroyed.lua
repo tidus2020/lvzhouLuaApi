@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMeshFullyDestroyed
+---@field Add:fun(Callback:fun(LogicAreaID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LogicAreaID:int32),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FResidentResHandleInfo
+---@field CurObjRef UObject
+---@field Priority int32
+---@field ResidentObjPath FSoftObjectPath

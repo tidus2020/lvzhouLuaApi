@@ -1,0 +1,6 @@
+---@class ECustomMaterialOutputType
+---@field CMOT_Float1 int32
+---@field CMOT_Float2 int32
+---@field CMOT_Float3 int32
+---@field CMOT_Float4 int32
+---@field CMOT_MAX int32

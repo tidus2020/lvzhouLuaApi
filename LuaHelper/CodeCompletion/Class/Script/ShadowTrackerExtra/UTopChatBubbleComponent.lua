@@ -1,0 +1,15 @@
+---@class UTopChatBubbleComponent:UActorComponent
+---@field OnLastContentDelegate__DelegateSignature:fun(NewContent:FString)
+---@field SetTopChatContent:fun(newContent:FString)
+---@field ServerSetTopChatContent:fun(newContent:FString)
+---@field SetContentSetVisibility:fun(show:bool)
+---@field InitInstanceID:fun()
+---@field OnRep_LastContent:fun()
+---@field SetTopChatBubbleLastContent:fun(newContent:FString)
+---@field BubbleLastTime int32
+---@field PositionOffest FVector
+---@field TemplateID int32
+---@field InstanceID int32
+---@field bShowBubble bool
+---@field LastContent FString
+---@field TopChatLastContentDelegate ULuaMulticastDelegateTopChatLastContentDelegate

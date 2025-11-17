@@ -1,0 +1,48 @@
+---@class UUTSkillBaseWidget:UActorComponent
+---@field IsExistRotator:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistVector:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistName:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistString:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistBool:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistFloat:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistInt:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistEnum:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistClass:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistWeakObject:fun(Key:FUAEBlackboardKeySelector):bool
+---@field IsExistObject:fun(Key:FUAEBlackboardKeySelector):bool
+---@field SetValueAsRotator:fun(Key:FUAEBlackboardKeySelector,RotatorValue:FRotator)
+---@field SetValueAsVector:fun(Key:FUAEBlackboardKeySelector,VectorValue:FVector)
+---@field SetValueAsName:fun(Key:FUAEBlackboardKeySelector,NameValue:FName)
+---@field SetValueAsString:fun(Key:FUAEBlackboardKeySelector,StringValue:FString)
+---@field SetValueAsBool:fun(Key:FUAEBlackboardKeySelector,BoolValue:bool)
+---@field SetValueAsFloat:fun(Key:FUAEBlackboardKeySelector,FloatValue:float)
+---@field SetValueAsInt:fun(Key:FUAEBlackboardKeySelector,IntValue:int32)
+---@field SetValueAsEnum:fun(Key:FUAEBlackboardKeySelector,EnumValue:uint8)
+---@field SetValueAsClass:fun(Key:FUAEBlackboardKeySelector,ClassValue:UClass)
+---@field SetValueAsWeakObject:fun(Key:FUAEBlackboardKeySelector,ObjectValue:UObject)
+---@field SetValueAsObject:fun(Key:FUAEBlackboardKeySelector,ObjectValue:UObject)
+---@field GetValueAsRotator:fun(Key:FUAEBlackboardKeySelector):FRotator
+---@field GetValueAsVector:fun(Key:FUAEBlackboardKeySelector):FVector
+---@field GetValueAsName:fun(Key:FUAEBlackboardKeySelector):FName
+---@field GetValueAsString:fun(Key:FUAEBlackboardKeySelector):FString
+---@field GetValueAsBool:fun(Key:FUAEBlackboardKeySelector):bool
+---@field GetValueAsFloat:fun(Key:FUAEBlackboardKeySelector):float
+---@field GetValueAsInt:fun(Key:FUAEBlackboardKeySelector):int32
+---@field GetValueAsEnum:fun(Key:FUAEBlackboardKeySelector):uint8
+---@field GetValueAsClass:fun(Key:FUAEBlackboardKeySelector):UClass
+---@field GetValueAsWeakActor:fun(Key:FUAEBlackboardKeySelector):AActor
+---@field GetValueAsWeakObject:fun(Key:FUAEBlackboardKeySelector):UObject
+---@field GetValueAsActor:fun(Key:FUAEBlackboardKeySelector):AActor
+---@field GetValueAsObject:fun(Key:FUAEBlackboardKeySelector):UObject
+---@field GetUAEBlackboardBySkillComp:fun(InOwnerSkillManager:UUTSkillManagerComponent):UUAEBlackboard
+---@field GetUAEBlackboard:fun():UUAEBlackboard
+---@field GetOwnerSkill:fun():AUTSkill
+---@field GetOwnerPawn:fun():AActor
+---@field GetOwnerComponent:fun():UObject
+---@field GetOwnerSkillManager:fun():UUTSkillManagerComponent
+---@field bWidgetEnabled bool
+---@field WidgetDescription FString
+---@field OwnerSkillPrivate AUTSkill
+---@field ParentNodeIndex int32
+---@field Tag FString
+---@field CurOwnerActorComponent UObject

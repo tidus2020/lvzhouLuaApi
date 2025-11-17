@@ -1,0 +1,2 @@
+---@class FDropPlanLimitConfig
+---@field PlanLimitData ULuaMapHelper

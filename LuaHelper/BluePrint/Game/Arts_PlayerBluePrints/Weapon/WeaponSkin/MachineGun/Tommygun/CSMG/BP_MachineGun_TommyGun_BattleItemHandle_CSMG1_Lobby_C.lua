@@ -1,0 +1,1 @@
+---@class BP_MachineGun_TommyGun_BattleItemHandle_CSMG1_Lobby_C:UBackpackWeaponHandle

@@ -1,0 +1,3 @@
+---@class ULuaDelegateLaunchDelegate
+---@field Add:fun(Callback:fun(CharacterOwner:ASTExtraBaseCharacter,bXYOverride:bool,bZOverride:bool,bAutoRemove:bool,ReturnValue:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CharacterOwner:ASTExtraBaseCharacter,bXYOverride:bool,bZOverride:bool,bAutoRemove:bool,ReturnValue:FVector),DelegateWrapper:UObject)

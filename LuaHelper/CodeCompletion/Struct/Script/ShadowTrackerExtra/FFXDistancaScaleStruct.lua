@@ -1,0 +1,5 @@
+---@class FFXDistancaScaleStruct
+---@field FXStartScaleDistance float
+---@field FXEndScaleDistance float
+---@field FXStartScaleValue float
+---@field FXEndScaleValue float

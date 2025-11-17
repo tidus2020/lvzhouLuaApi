@@ -1,0 +1,4 @@
+---@class FBattleFieldLocalCharacterMapItem
+---@field MarkingPlayerKey uint32
+---@field MarkingPlayerPawn APawn
+---@field MarkedPlayerPawn APawn

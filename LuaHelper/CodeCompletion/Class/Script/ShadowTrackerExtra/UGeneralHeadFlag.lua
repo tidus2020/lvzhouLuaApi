@@ -1,0 +1,16 @@
+---@class UGeneralHeadFlag:UUAEUserWidget
+---@field ActivateFlag:fun(headFlagType:FString)
+---@field SetPlayerState:fun(PS:ASTExtraPlayerState,headFlagType:FString)
+---@field SetBaseCharacter:fun(BC:ASTExtraBaseCharacter,headFlagType:FString)
+---@field Limit FVector4
+---@field LocOffset FVector
+---@field UITeamOffset FVector2D
+---@field STExtraPlayerController ASTExtraPlayerController
+---@field BaseCharacter ASTExtraBaseCharacter
+---@field PlayerState AUAEPlayerState
+---@field rightPlus int32
+---@field CanvasPanel UCanvasPanelSlot
+---@field DistText UTextBlock
+---@field heightPlus int32
+---@field aside bool
+---@field ChildSockets ULuaArrayHelper

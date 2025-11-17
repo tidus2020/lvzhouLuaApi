@@ -1,0 +1,9 @@
+---@class UParachuteCharacterAvatarEntity:UCharacterAvatarEntity
+---@field EnterLogicPipeline:fun()
+---@field RefreshParachuteSign:fun()
+---@field CollectParachuteSign:fun(CollectRes:ULuaMapHelper):ULuaMapHelper
+---@field RefreshParticleState:fun()
+---@field OnMeshVisibilityChanged:fun(InSkMeshComp:USkeletalMeshComponent)
+---@field OnPostRender:fun()
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field ParachuteSignTexture FSoftObjectPath

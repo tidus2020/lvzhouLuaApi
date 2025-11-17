@@ -1,0 +1,6 @@
+---@class FSnowballSizeConfig
+---@field SnowballMeshScale FVector
+---@field SnowballMeshScaledSocketLocationOffset FVector
+---@field CollisionScaleShapeIndices ULuaArrayHelper
+---@field CollisionScaledTransform ULuaArrayHelper
+---@field WheelConfigs ULuaArrayHelper

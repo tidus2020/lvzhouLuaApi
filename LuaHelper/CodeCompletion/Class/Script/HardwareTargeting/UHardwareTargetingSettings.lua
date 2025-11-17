@@ -1,0 +1,5 @@
+---@class UHardwareTargetingSettings:UObject
+---@field TargetedHardwareClass EHardwareClass
+---@field AppliedTargetedHardwareClass EHardwareClass
+---@field DefaultGraphicsPerformance EGraphicsPreset
+---@field AppliedDefaultGraphicsPerformance EGraphicsPreset

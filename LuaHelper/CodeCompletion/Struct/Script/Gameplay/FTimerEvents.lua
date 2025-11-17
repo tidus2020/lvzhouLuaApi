@@ -1,0 +1,3 @@
+---@class FTimerEvents
+---@field EventName FString
+---@field EventTimestamp FString

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePlayerControllerRepCharacter
+---@field Add:fun(Callback:fun(RepCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(RepCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FSourceTrackerCalculator_BDM
+---@field bNeedAttachSource bool
+---@field SourceSceneName FString
+---@field SourceSocketName FString

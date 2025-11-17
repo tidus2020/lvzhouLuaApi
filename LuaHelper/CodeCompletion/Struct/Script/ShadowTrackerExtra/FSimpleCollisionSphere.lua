@@ -1,0 +1,3 @@
+---@class FSimpleCollisionSphere
+---@field Origin FVector
+---@field Radius float

@@ -1,0 +1,3 @@
+---@class ESequenceEvalTimeType
+---@field ExplicitTime int32
+---@field RelativeTime int32

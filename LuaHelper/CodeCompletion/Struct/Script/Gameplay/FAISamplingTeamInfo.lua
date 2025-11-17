@@ -1,0 +1,5 @@
+---@class FAISamplingTeamInfo
+---@field TeamId uint32
+---@field TeamDeliveredCount uint32
+---@field TeamDeliveredWaveCount uint32
+---@field Members ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FStateType
+---@field StateType EStateType
+---@field TimeStamp int64

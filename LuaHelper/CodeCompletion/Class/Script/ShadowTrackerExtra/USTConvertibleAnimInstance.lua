@@ -1,0 +1,34 @@
+---@class USTConvertibleAnimInstance:USTVehicleAnimInstance
+---@field BPPreClearAnimScriptInstance:fun()
+---@field StopHoodAudio:fun()
+---@field UpdateHoodAudio:fun(Time:float)
+---@field FixHoodAnimState:fun(TimeDiff:float)
+---@field UpdateHoodAnimState:fun(HoodStateWrapper:FHoodStateWrapper)
+---@field StateSwitchTime ULuaMapHelper
+---@field StateMachineName FName
+---@field ClosedStateName FName
+---@field OpenedStateName FName
+---@field ClosingStateName FName
+---@field OpeningStateName FName
+---@field HoodAnimFixThreshold float
+---@field RootBoneName FName
+---@field BodyShapeIndex int32
+---@field HoodCollisionIndexArray ULuaArrayHelper
+---@field DetectInterval float
+---@field EnableHoodContainerCollision bool
+---@field HoodContainerBoneName FName
+---@field HoodContainerCollisionTransformPosition bool
+---@field HoodContainerBoneOriginPosition FVector
+---@field HoodContainerCollisionUseNewRotation bool
+---@field HoodContainerBoneOriginRotation FRotator
+---@field CloseAnimSeq UAnimSequence
+---@field OpenAnimSeq UAnimSequence
+---@field HoodContainerCollisionShapeTransformConfig FHoodContainerCollisionShapeTransformConfig
+---@field HoodContainerShapeIndex int32
+---@field ShouldCleanBulletHoles bool
+---@field ShouldHandleStop bool
+---@field ConvertibleComp UConvertibleComponent
+---@field HoodState EHoodState
+---@field HoodAnimCustomPosition float
+---@field GlobalPlayRate float
+---@field CurrentHoodAudioPlayingID int32

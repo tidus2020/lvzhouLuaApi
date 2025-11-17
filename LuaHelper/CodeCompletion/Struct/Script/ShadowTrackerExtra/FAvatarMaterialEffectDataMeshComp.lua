@@ -1,0 +1,6 @@
+---@class FAvatarMaterialEffectDataMeshComp
+---@field MeshCompWeakRef UMeshComponent
+---@field SlotID int32
+---@field ExtraPartMeshCompsWeakRef ULuaMapHelper
+---@field AvatarMaterialEffectDataList ULuaMapHelper
+---@field AvatarMaterialEffectData_LerpList ULuaMapHelper

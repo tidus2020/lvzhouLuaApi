@@ -1,0 +1,4 @@
+---@class UATTaskNode_ToggleDoor:UATTaskNodeBase
+---@field WaitReplyTime float
+---@field TargetDoor APUBGDoor
+---@field PC ASTExtraPlayerController

@@ -1,0 +1,2 @@
+---@class UPossessedCameraComponent:UCameraComponent
+---@field OwnerManager UCameraPossessManager

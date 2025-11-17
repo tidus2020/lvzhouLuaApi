@@ -1,0 +1,2 @@
+---@class UTextureRenderTarget:UTexture
+---@field TargetGamma float

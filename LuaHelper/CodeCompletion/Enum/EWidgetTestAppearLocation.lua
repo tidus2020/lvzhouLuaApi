@@ -1,0 +1,3 @@
+---@class EWidgetTestAppearLocation
+---@field Viewport int32
+---@field PlayerScreen int32

@@ -1,0 +1,3 @@
+---@class FPredictLineMaterialParams
+---@field MaterialParamCollection UMaterialParameterCollection
+---@field ParamName FName

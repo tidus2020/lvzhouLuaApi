@@ -1,0 +1,4 @@
+---@class UTriggerAction_ReLocatePlayers:UTriggerAction
+---@field GenerateItemsTarget FTrigger_TargetParameter
+---@field IsRandom bool
+---@field ResetPointID int32

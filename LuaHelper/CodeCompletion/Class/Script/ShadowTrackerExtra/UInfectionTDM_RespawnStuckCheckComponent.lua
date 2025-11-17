@@ -1,0 +1,4 @@
+---@class UInfectionTDM_RespawnStuckCheckComponent:UActorComponent
+---@field GetHistoryMoveLocationsFormPlayerController:fun(PlayerController:ASTExtraPlayerController):ULuaArrayHelper
+---@field GetHistoryMoveLocations:fun(Pawn:APawn):ULuaArrayHelper
+---@field IsValidCapsuleLocation:fun(Pawn:APawn,ActorLoc:FVector,ActorRot:FQuat,CapsuleRadius:float,CapsuleHalfHeight:float):bool

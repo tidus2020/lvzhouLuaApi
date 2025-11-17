@@ -1,0 +1,7 @@
+---@class ESeasonTaskUIPage
+---@field Tracing_None int32
+---@field Total_None int32
+---@field Tracing_Zero int32
+---@field Total_Zero int32
+---@field Tracing_Tasks int32
+---@field Total_Tasks int32

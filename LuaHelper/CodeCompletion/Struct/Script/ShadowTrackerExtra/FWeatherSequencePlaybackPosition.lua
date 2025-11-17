@@ -1,0 +1,6 @@
+---@class FWeatherSequencePlaybackPosition
+---@field Status EWeatherSequencePlaybackStatus
+---@field PauseTimeCursor float
+---@field BeginPlayRealTime float
+---@field PlayRate float
+---@field SmoothPlayTime float

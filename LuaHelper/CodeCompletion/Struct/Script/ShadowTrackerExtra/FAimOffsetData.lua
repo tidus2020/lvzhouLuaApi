@@ -1,0 +1,3 @@
+---@class FAimOffsetData
+---@field AimOffsetTargetPitch float
+---@field AimOffsetVelocity float

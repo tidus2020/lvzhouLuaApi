@@ -1,0 +1,6 @@
+---@class UPlatformDataSetInterface:UInterface
+---@field PostReplacePropsByDataSet:fun():bool
+---@field PostReplaceSingleProp:fun(PropName:FString,PropComp:FString):bool
+---@field DoSkipReplaceSingleProp:fun(PropName:FString,PropComp:FString,SrcPropValue:float):bool
+---@field PreReplaceSingleProp:fun(PropName:FString,PropComp:FString):bool
+---@field PreReplacePropsByDataSet:fun():bool

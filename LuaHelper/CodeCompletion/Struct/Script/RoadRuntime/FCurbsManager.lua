@@ -1,0 +1,19 @@
+---@class FCurbsManager
+---@field Owner AActor
+---@field Prototype UStaticMesh
+---@field StartPrototype UStaticMesh
+---@field EndPrototype UStaticMesh
+---@field CurbsComp ULuaArrayHelper
+---@field Spline USplineComponent
+---@field SplineIndex int32
+---@field SocketIndex int32
+---@field Segmentation int32
+---@field StepGeneration int32
+---@field Offset FVector
+---@field Scale FVector
+---@field CurbEnable bool
+---@field StartEnable bool
+---@field EndEnable bool
+---@field SplineInfo FInterpCurveVector
+---@field StartRoll float
+---@field EndRoll float

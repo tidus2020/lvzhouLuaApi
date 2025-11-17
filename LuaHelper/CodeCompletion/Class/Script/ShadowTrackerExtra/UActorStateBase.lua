@@ -1,0 +1,2 @@
+---@class UActorStateBase:UObject
+---@field StateOwnerActor AActor

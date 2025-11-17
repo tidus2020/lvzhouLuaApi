@@ -1,0 +1,2 @@
+---@class APhotonDestructibleVolume:AVolume
+---@field VolumeType EPhotonDestructibleVolumeType

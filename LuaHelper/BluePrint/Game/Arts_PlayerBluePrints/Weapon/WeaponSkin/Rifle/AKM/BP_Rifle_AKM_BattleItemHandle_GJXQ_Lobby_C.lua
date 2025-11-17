@@ -1,0 +1,1 @@
+---@class BP_Rifle_AKM_BattleItemHandle_GJXQ_Lobby_C:UBackpackWeaponHandle

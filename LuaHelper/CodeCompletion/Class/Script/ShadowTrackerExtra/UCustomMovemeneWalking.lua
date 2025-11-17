@@ -1,0 +1,20 @@
+---@class UCustomMovemeneWalking:UCustomMovementBase
+---@field EnterState:fun()
+---@field ResetState:fun()
+---@field CanTrustClientMovementMode:fun():bool
+---@field StopMovement:fun(StopParam:FCustomMovementRequestParam):FCustomMovementRequestParam
+---@field StartMovement:fun(StartParam:FCustomMovementRequestParam,bIgnoreRole:bool)
+---@field DirType ECustomWalkingDirType
+---@field SpecifyDir FVector
+---@field MaxSpeedForwardCurve UCurveFloat
+---@field MaxSpeedLeftAndRightCurve UCurveFloat
+---@field MaxSpeedBackCurve UCurveFloat
+---@field SprintMaxSpeedCurve UCurveFloat
+---@field SprintMaxAccelearation float
+---@field RunMaxAccelearation float
+---@field JumpZVelocity float
+---@field HorizonalAccFactor float
+---@field FrictionOverride float
+---@field bCanWalkOnWater bool
+---@field AngleVelocity float
+---@field GravityZ float

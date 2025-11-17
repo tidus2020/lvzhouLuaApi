@@ -1,0 +1,8 @@
+---@class UBTTask_WayPointListMove:UBTTask_BlackboardBase
+---@field bAllowPartialPath bool
+---@field AcceptableRadius float
+---@field bAllowStrafe bool
+---@field bReachTestIncludesAgentRadius bool
+---@field bReachTestIncludesGoalRadius bool
+---@field bProjectGoalLocation bool
+---@field bUsePathfinding bool

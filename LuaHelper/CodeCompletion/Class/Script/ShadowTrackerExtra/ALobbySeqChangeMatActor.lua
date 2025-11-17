@@ -1,0 +1,2 @@
+---@class ALobbySeqChangeMatActor:AActor
+---@field ChangeMasterMaterial:fun(preMat:UMaterialInstance,newMaster:UMaterialInterface):UMaterialInstanceDynamic

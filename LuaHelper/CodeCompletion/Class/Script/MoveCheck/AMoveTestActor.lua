@@ -1,0 +1,2 @@
+---@class AMoveTestActor:ACharacter
+---@field SingleFaceWallDebugStr FString

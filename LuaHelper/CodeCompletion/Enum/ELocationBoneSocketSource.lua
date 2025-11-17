@@ -1,0 +1,4 @@
+---@class ELocationBoneSocketSource
+---@field BONESOCKETSOURCE_Bones int32
+---@field BONESOCKETSOURCE_Sockets int32
+---@field BONESOCKETSOURCE_MAX int32

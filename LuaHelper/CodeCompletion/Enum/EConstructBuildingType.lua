@@ -1,0 +1,5 @@
+---@class EConstructBuildingType
+---@field ECG_INVALID int32
+---@field ECG_STRUCTURE int32
+---@field ECG_DECORATION int32
+---@field ECG_PAINT int32

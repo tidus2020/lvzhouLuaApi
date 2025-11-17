@@ -1,0 +1,3 @@
+---@class FIngameStatusToWechatInfo
+---@field KillNum int32
+---@field LiveNum int32

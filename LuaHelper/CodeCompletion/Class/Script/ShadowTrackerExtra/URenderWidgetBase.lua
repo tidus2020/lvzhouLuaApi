@@ -1,0 +1,8 @@
+---@class URenderWidgetBase:UUAEUserWidget
+---@field OnRefreshCharmPlayerInfo:fun(PlayerInfo:FPlayerDetailInfo)
+---@field OnRefreshSeasonId:fun(SeasonId:int32)
+---@field OnRefreshCountDownValue:fun(CountDownValue:int32,TotalCountDownValue:int32)
+---@field OnRefreshRtImageResource:fun(NewResource:UObject)
+---@field OnSwitchWidgetVisibility:fun(IsVisible:bool)
+---@field OnWidgetDestroyed:fun()
+---@field OnWidgetCreated:fun()

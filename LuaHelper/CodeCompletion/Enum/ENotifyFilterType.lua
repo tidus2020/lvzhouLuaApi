@@ -1,0 +1,3 @@
+---@class ENotifyFilterType
+---@field NoFiltering int32
+---@field LOD int32

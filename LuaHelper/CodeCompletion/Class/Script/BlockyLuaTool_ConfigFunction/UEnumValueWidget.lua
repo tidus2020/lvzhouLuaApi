@@ -1,0 +1,6 @@
+---@class UEnumValueWidget:UUserWidget
+---@field Button_ADD UButton
+---@field Button_Empty UButton
+---@field ScrollBox_Value UScrollBox
+---@field Main UMainWidget
+---@field Items ULuaArrayHelper

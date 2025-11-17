@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChangeSeekAndLockStageTipDelegate
+---@field Add:fun(Callback:fun(Tip:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Tip:FString),DelegateWrapper:UObject)

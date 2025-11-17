@@ -1,0 +1,3 @@
+---@class UBTDecorator_CheckInNavMesh:UBTDecorator_BlackboardBase
+---@field Extent FVector
+---@field FilterClass UClass

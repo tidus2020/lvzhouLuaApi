@@ -1,0 +1,5 @@
+---@class EMeshLODSelectionType
+---@field AllLODs int32
+---@field SpecificLOD int32
+---@field CalculateLOD int32
+---@field LowestDetailLOD int32

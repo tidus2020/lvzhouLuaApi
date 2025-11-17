@@ -1,0 +1,16 @@
+---@class UGCMobilePCKeyStruct_Edit
+---@field PCKey_MultiSelect UGCMobilePCKeyInternalStruct
+---@field PCKey_Copy UGCMobilePCKeyInternalStruct
+---@field PCKey_Undo UGCMobilePCKeyInternalStruct
+---@field PCKey_Redo UGCMobilePCKeyInternalStruct
+---@field PCKey_Move UGCMobilePCKeyInternalStruct
+---@field PCKey_Rotation UGCMobilePCKeyInternalStruct
+---@field PCKey_Scale UGCMobilePCKeyInternalStruct
+---@field PCKey_Bind UGCMobilePCKeyInternalStruct
+---@field PCKey_Combine UGCMobilePCKeyInternalStruct
+---@field PCKey_UnCombine UGCMobilePCKeyInternalStruct
+---@field PCKey_Delete UGCMobilePCKeyInternalStruct
+---@field PCKey_Property UGCMobilePCKeyInternalStruct
+---@field PCKey_AssetList UGCMobilePCKeyInternalStruct
+---@field PCKey_FocusItem UGCMobilePCKeyInternalStruct
+---@field PCKey_EditorMoveSelect UGCMobilePCKeyInternalStruct

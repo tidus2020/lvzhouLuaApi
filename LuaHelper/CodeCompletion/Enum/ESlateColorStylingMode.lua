@@ -1,0 +1,5 @@
+---@class ESlateColorStylingMode
+---@field UseColor_Specified int32
+---@field UseColor_Specified_Link int32
+---@field UseColor_Foreground int32
+---@field UseColor_Foreground_Subdued int32

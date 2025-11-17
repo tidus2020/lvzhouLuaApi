@@ -1,0 +1,7 @@
+---@class EDolphinDancerPoseState
+---@field PoseBoard int32
+---@field PoseJump int32
+---@field PoseJump2 int32
+---@field PoseBrake int32
+---@field PoseBoost int32
+---@field PoseIdle int32

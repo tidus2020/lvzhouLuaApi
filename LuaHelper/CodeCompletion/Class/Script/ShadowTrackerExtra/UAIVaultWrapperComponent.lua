@@ -1,0 +1,5 @@
+---@class UAIVaultWrapperComponent:UAIAbilityComponent
+---@field FindFloorTraceChannel ECollisionChannel
+---@field FindFloorQueryMobilityType EOverrideQueryMobilityType
+---@field FindFloorIgnoreCollisionChannels ULuaArrayHelper
+---@field FindFloorTraceZDown float

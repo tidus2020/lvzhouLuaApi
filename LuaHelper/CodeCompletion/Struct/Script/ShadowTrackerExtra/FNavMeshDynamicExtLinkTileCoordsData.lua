@@ -1,0 +1,3 @@
+---@class FNavMeshDynamicExtLinkTileCoordsData
+---@field NavMesh ARecastNavMesh
+---@field DynamicExtLinkTileCoords ULuaSetHelper

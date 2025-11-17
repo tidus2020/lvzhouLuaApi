@@ -1,0 +1,13 @@
+---@class EWeaponGameplayStateStage
+---@field EWeaponGameplayStateStage_None int32
+---@field EWeaponGameplayStateStage_Begin int32
+---@field EWeaponGameplayStateStage_Tick int32
+---@field EWeaponGameplayStateStage_Interrupt int32
+---@field EWeaponGameplayStateStage_End int32
+---@field EWeaponGameplayStateStage_Finish int32
+---@field EWeaponGameplayStateStage_PreBegin int32
+---@field EWeaponGameplayStateStage_PostBegin int32
+---@field EWeaponGameplayStateStage_PreTick int32
+---@field EWeaponGameplayStateStage_PostTick int32
+---@field EWeaponGameplayStateStage_PreEnd int32
+---@field EWeaponGameplayStateStage_PostEnd int32

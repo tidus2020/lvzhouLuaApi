@@ -1,0 +1,4 @@
+---@class FInputActionWithPriority
+---@field InputAction FGameplayTag
+---@field Priority int32
+---@field TimeOutLimit float

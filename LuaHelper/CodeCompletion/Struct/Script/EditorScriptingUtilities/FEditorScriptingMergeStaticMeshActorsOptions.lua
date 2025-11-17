@@ -1,0 +1,4 @@
+---@class FEditorScriptingMergeStaticMeshActorsOptions
+---@field bSpawnMergedActor bool
+---@field BasePackageName FString
+---@field MeshMergingSettings FMeshMergingSettings

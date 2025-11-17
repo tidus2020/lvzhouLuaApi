@@ -1,0 +1,11 @@
+---@class USTBuffAction_PlaySCAppearance:USTExtraBuffAction
+---@field bNeedCheckViewSelf bool
+---@field bNeedCheckDeviceQuality bool
+---@field NotAllowDeviceQualityLevel ULuaArrayHelper
+---@field AppearanceKeyString FString
+---@field AppearanceMaterial UMaterialInterface
+---@field LifeSpan float
+---@field MaterialParameters_Scalar ULuaArrayHelper
+---@field MaterialParameters_Vector ULuaArrayHelper
+---@field InitialPlayedDurationFloatKeySelector FUAEBlackboardKeySelector
+---@field LoadedAppearanceMaterial UMaterialInterface

@@ -1,0 +1,2 @@
+---@class FPortalPackageInstallerUninstallResponse
+---@field Result bool

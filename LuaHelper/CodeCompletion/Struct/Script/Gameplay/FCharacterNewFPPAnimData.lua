@@ -1,0 +1,8 @@
+---@class FCharacterNewFPPAnimData
+---@field AnimType ECharacterNewFPPAnimType
+---@field AnimTypeIndex uint8
+---@field AnimTypeName FName
+---@field PoseAnim_Stand FChararacterPoseAnimData
+---@field PoseAnim_Crouch FChararacterPoseAnimData
+---@field PoseAnim_Prone FChararacterPoseAnimData
+---@field bHidden bool

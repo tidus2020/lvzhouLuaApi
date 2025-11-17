@@ -1,0 +1,2 @@
+---@class EGameMsgType
+---@field EGMT_GameModeStateChanged int32

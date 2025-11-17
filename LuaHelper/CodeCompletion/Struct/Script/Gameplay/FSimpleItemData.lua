@@ -1,0 +1,7 @@
+---@class FSimpleItemData
+---@field ItemID int32
+---@field InstanceID int32
+---@field Count int32
+---@field ItemType int32
+---@field ItemSubType int32
+---@field IsAvatar bool

@@ -1,0 +1,5 @@
+---@class FAIStatFlightInfo
+---@field StartLoc FVector
+---@field EndLoc FVector
+---@field CanJumpLoc FVector
+---@field ForceJumpLoc FVector

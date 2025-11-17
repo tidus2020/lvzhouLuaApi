@@ -1,0 +1,3 @@
+---@class UVACTask_TimeAccelerated:UVehicleAntiCheatTask
+---@field OnDriverChanged:fun(OldChara:ASTExtraPlayerCharacter,NewChara:ASTExtraPlayerCharacter)
+---@field bIsOpen bool

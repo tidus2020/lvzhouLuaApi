@@ -1,0 +1,9 @@
+---@class AItemGeneratorBase:AActor
+---@field ForceUpdate:fun()
+---@field UpdateOverlapCurve UCurveFloat
+---@field ShowWrapperMeshDistance float
+---@field IsGenerateOverlapEventsForceUpdateTime float
+---@field BoxOverlapCheckExtent FVector
+---@field bShowCheckPropsMeshVisibleBox bool
+---@field ShowCheckPropsMeshVisibleBoxTime float
+---@field PlayerController ASTExtraPlayerController

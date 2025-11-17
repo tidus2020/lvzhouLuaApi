@@ -1,0 +1,10 @@
+---@class FPlayerRouteFlow
+---@field GameAppID FString
+---@field PlatID int8
+---@field OpenID FString
+---@field UID uint64
+---@field BattleID uint64
+---@field SeasonID int8
+---@field PlayerName FString
+---@field Route ULuaArrayHelper
+---@field End FPosAndTime

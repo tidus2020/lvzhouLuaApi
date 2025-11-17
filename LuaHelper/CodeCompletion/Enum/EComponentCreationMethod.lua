@@ -1,0 +1,5 @@
+---@class EComponentCreationMethod
+---@field Native int32
+---@field SimpleConstructionScript int32
+---@field UserConstructionScript int32
+---@field Instance int32

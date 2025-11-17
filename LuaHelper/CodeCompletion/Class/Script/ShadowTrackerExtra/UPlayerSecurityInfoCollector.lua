@@ -1,0 +1,17 @@
+---@class UPlayerSecurityInfoCollector:UActorComponent
+---@field ExitParachute:fun()
+---@field EnterParachute:fun()
+---@field EnterJumping:fun()
+---@field PlayerCanJump:fun()
+---@field StartOnPlane:fun()
+---@field EnergyItemIDList ULuaArrayHelper
+---@field EnergySpeedUpPhaseIndexList ULuaArrayHelper
+---@field bEnableDetailFlowLog bool
+---@field bEnableDetailHurtFlowLog bool
+---@field CurCircleFlow FClientCircleFlow
+---@field CollectCircleFlow FClientCircleFlow
+---@field CurHurtFlow FHurtFlow
+---@field JumpFlow FClientJumpFlow
+---@field SecPlayerKillFlow FClientSecPlayerKillFlow
+---@field MaxReportMrpcsFlowINum int8
+---@field bFatalDamageNeedResetHealth bool

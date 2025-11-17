@@ -1,0 +1,8 @@
+---@class UUAESkillAction_CopyBuildData:UUAESkillAction
+---@field BuildingID int32
+---@field LocationKeySelector FUAEBlackboardKeySelector
+---@field RotationKeySelector FUAEBlackboardKeySelector
+---@field ValidKeySelector FUAEBlackboardKeySelector
+---@field bRealdoCopy bool
+---@field bUpdateCopy bool
+---@field bResetCopy bool

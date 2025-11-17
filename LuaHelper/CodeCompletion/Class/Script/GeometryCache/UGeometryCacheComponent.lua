@@ -1,0 +1,23 @@
+---@class UGeometryCacheComponent:UMeshComponent
+---@field SetStartTimeOffset:fun(NewStartTimeOffset:float)
+---@field GetStartTimeOffset:fun():float
+---@field SetGeometryCache:fun(NewGeomCache:UGeometryCache):bool
+---@field SetPlaybackSpeed:fun(NewPlaybackSpeed:float)
+---@field GetPlaybackSpeed:fun():float
+---@field SetLooping:fun(bNewLooping:bool)
+---@field IsLooping:fun():bool
+---@field IsPlayingReversed:fun():bool
+---@field IsPlaying:fun():bool
+---@field Stop:fun()
+---@field Pause:fun()
+---@field PlayReversedFromEnd:fun()
+---@field PlayReversed:fun()
+---@field PlayFromStart:fun()
+---@field Play:fun()
+---@field GeometryCache UGeometryCache
+---@field bRunning bool
+---@field bLooping bool
+---@field StartTimeOffset float
+---@field PlaybackSpeed float
+---@field NumTracks int32
+---@field ElapsedTime float

@@ -1,0 +1,4 @@
+---@class EVehicleAIAvoidanceMode
+---@field Off int32
+---@field SingleTrace int32
+---@field MultiTrace int32

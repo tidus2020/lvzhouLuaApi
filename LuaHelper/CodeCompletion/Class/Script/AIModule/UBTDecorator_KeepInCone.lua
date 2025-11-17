@@ -1,0 +1,6 @@
+---@class UBTDecorator_KeepInCone:UBTDecorator
+---@field ConeHalfAngle float
+---@field ConeOrigin FBlackboardKeySelector
+---@field Observed FBlackboardKeySelector
+---@field bUseSelfAsOrigin uint8
+---@field bUseSelfAsObserved uint8

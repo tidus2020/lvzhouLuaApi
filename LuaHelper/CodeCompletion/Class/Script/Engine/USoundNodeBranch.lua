@@ -1,0 +1,2 @@
+---@class USoundNodeBranch:USoundNode
+---@field BoolParameterName FName

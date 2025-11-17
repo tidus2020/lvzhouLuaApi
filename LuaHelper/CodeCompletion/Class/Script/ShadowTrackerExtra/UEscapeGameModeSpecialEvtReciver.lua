@@ -1,0 +1,3 @@
+---@class UEscapeGameModeSpecialEvtReciver:UGameModeBaseComponent
+---@field EvtClass ULuaArrayHelper
+---@field Evts ULuaArrayHelper

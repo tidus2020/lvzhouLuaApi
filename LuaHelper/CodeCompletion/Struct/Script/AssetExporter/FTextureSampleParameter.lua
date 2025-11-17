@@ -1,0 +1,2 @@
+---@class FTextureSampleParameter
+---@field ParameterNameAndColorChannel ULuaMapHelper

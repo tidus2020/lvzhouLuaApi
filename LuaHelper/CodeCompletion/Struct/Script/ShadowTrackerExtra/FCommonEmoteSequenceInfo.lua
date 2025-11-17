@@ -1,0 +1,4 @@
+---@class FCommonEmoteSequenceInfo
+---@field EmoteIDs ULuaArrayHelper
+---@field Loop bool
+---@field CurrentIndex int32

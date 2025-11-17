@@ -1,0 +1,17 @@
+---@class UNewFPPAnimFMObj_Grenade:UAnimFunctionModule_ObjInstance
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field BasePoseAnim UAnimSequence
+---@field ThrowState EThrowState
+---@field bEnableEnterPrepareAnimState bool
+---@field bEnableEnterReleaseAnimState bool
+---@field bIsAiming bool
+---@field bIsSprinting bool
+---@field bIsProneMoving bool
+---@field bNeedInterupt bool
+---@field ThrowModeHigh float
+---@field PrepareBlendSpace UBlendSpace1D
+---@field AimBlendSpace UBlendSpace1D
+---@field ReleaseBlendSpace UBlendSpace1D
+---@field DropBlendSpace UBlendSpace1D
+---@field PrepareStartPosition float
+---@field ReleaseStartPosition float

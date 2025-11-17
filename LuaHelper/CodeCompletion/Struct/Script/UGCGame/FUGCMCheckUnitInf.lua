@@ -1,0 +1,10 @@
+---@class FUGCMCheckUnitInf
+---@field CheckName FName
+---@field LogType ELogTypes
+---@field LogCategory ELogCategory
+---@field LogTile FString
+---@field ErrorInf FString
+---@field bHasObj bool
+---@field CachedLogId FString
+---@field LogParam FLogConsoleParamStryct
+---@field CachedParms ULuaArrayHelper

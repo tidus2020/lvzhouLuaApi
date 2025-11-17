@@ -1,0 +1,4 @@
+---@class EGenericAbilityWorkSide
+---@field WorkOnSimulatedClient int32
+---@field WorkOnAutonomousClient int32
+---@field WorkOnServer int32

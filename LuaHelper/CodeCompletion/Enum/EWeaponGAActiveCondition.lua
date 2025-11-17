@@ -1,0 +1,4 @@
+---@class EWeaponGAActiveCondition
+---@field ActiveOnEquip int32
+---@field ActiveOnUse int32
+---@field ActiveOnManual int32

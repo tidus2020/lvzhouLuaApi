@@ -1,0 +1,8 @@
+---@class UFunctionInvokeArgumentExpression:UExpressionBase
+---@field SetAdditionPostCode fun(ptr:FBlockyLuaHandle,value:FString)
+---@field SetOperationType fun(ptr:FBlockyLuaHandle,value:EBlockyFunctionArgumentAttribute)
+---@field SetExpression fun(ptr:FBlockyLuaHandle,value:FBlockyLuaHandle)
+---@field GetAdditionPostCode fun(ptr:FBlockyLuaHandle):FString
+---@field GetOperationType fun(ptr:FBlockyLuaHandle):EBlockyFunctionArgumentAttribute
+---@field GetExpression fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateFunctionInvokeArgumentExpression fun():FBlockyLuaHandle

@@ -1,0 +1,3 @@
+---@class FUTSkillLastCastInfo
+---@field skillID int32
+---@field LastCastTime float

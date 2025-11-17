@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterHiddenChange
+---@field Add:fun(Callback:fun(IsHidden:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsHidden:bool),DelegateWrapper:UObject)

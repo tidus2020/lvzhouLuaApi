@@ -1,0 +1,3 @@
+---@class UEquipBoxGeneratorGroup:USpotSceneComponent
+---@field GeneratorTemplate UClass
+---@field GeneratedCount int32

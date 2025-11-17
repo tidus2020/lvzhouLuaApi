@@ -1,0 +1,4 @@
+---@class FTokenWrapper
+---@field Type int32
+---@field Value FString
+---@field Expiration int64

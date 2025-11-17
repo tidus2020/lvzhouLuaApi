@@ -1,0 +1,10 @@
+---@class FMultiLevelWeaponConfig_TabRes
+---@field MultiLevelWeaponID int32
+---@field OriginWeaponID int32
+---@field Power int32
+---@field ShootingRange int32
+---@field ShootingRate int32
+---@field Capacity int32
+---@field Stability int32
+---@field BaseImpactDamage int32
+---@field AttrModifyList FString

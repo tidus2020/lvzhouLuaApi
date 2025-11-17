@@ -1,0 +1,7 @@
+---@class UPivotRotationGizmoHandleGroup:UAxisGizmoHandleGroup
+---@field RootFullRotationHandleComponent USceneComponent
+---@field FullRotationHandleMeshComponent UGizmoHandleMeshComponent
+---@field StartRotationIndicatorMeshComponent UGizmoHandleMeshComponent
+---@field RootStartRotationIdicatorComponent USceneComponent
+---@field DeltaRotationIndicatorMeshComponent UGizmoHandleMeshComponent
+---@field RootDeltaRotationIndicatorComponent USceneComponent

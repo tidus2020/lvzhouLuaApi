@@ -1,0 +1,4 @@
+---@class FRadialDamageEvent
+---@field Params FRadialDamageParams
+---@field Origin FVector
+---@field ComponentHits ULuaArrayHelper

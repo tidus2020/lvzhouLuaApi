@@ -1,0 +1,2 @@
+---@class URSHStaticMeshComponent:UStaticMeshComponent
+---@field BodyInstanceMap ULuaMapHelper

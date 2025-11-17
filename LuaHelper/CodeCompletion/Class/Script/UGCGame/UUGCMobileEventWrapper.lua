@@ -1,0 +1,10 @@
+---@class UUGCMobileEventWrapper:UObject
+---@field IsMotionEvent:fun():bool
+---@field SetEnable:fun(Able:bool)
+---@field IsEnable:fun():bool
+---@field GetEventCategory:fun():FName
+---@field IsGlobalEvent:fun():bool
+---@field GetUUID:fun():uint32
+---@field GetOuterObject:fun():UObject
+---@field GetDisplayName:fun():FName
+---@field DispatchEvent:fun()

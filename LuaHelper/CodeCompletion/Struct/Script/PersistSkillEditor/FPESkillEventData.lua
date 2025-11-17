@@ -1,0 +1,5 @@
+---@class FPESkillEventData
+---@field EventName FName
+---@field EventIndex int32
+---@field SkillEvent FPESkillEventContainer
+---@field CachedLastEventName FName

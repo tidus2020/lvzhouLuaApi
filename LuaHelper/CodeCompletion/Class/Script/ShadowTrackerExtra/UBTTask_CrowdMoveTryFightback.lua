@@ -1,0 +1,6 @@
+---@class UBTTask_CrowdMoveTryFightback:UBTTask_CrowdMove
+---@field MaxTraceRadius float
+---@field MaxTraceTime float
+---@field CheckTargetVisableTimeIntervel float
+---@field bIsCheckHasWeapon bool
+---@field MinEnemyInSightTime float

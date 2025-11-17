@@ -1,0 +1,2 @@
+---@class ALobbySceneMgrActor:ALobbyBaseSceneActor
+---@field TriggerActionByTags:fun(ActorTag:FName,ActionTag:FName,InParam:ULuaArrayHelper):FActionReturnValue

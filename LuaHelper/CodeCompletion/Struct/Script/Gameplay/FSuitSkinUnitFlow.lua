@@ -1,0 +1,8 @@
+---@class FSuitSkinUnitFlow
+---@field UID uint64
+---@field ElapseTime int32
+---@field State int32
+---@field SuitID int32
+---@field LocationX int32
+---@field LocationY int32
+---@field LocationZ int32

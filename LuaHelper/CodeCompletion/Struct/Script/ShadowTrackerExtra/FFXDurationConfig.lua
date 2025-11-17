@@ -1,0 +1,4 @@
+---@class FFXDurationConfig
+---@field FXTemplate UParticleSystem
+---@field FXActiveDuration float
+---@field FXDeActiveDuration float

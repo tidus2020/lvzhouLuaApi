@@ -1,0 +1,4 @@
+---@class EATTaskNodeState
+---@field EATTaskNodeState_Init int32
+---@field EATTaskNodeState_Process int32
+---@field EATTaskNodeState_End int32

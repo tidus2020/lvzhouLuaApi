@@ -1,0 +1,5 @@
+---@class FArtInsightTestPoint
+---@field Location FVector
+---@field Rotation FRotator
+---@field CellIndex int32
+---@field PerformanceSnapshotMap ULuaMapHelper

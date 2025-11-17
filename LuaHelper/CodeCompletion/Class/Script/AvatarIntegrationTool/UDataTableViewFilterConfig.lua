@@ -1,0 +1,2 @@
+---@class UDataTableViewFilterConfig:UObject
+---@field ViewFilters ULuaArrayHelper

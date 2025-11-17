@@ -1,0 +1,2 @@
+---@class FCAM_ExternalActorItem
+---@field ExternalActor AActor

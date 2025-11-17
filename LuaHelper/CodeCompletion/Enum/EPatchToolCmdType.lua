@@ -1,0 +1,5 @@
+---@class EPatchToolCmdType
+---@field kPatchToolNone int32
+---@field kPatchToolGenGameFileList int32
+---@field kPatchToolCheckPatchFileList int32
+---@field kPatchToolAddMaterialRef int32

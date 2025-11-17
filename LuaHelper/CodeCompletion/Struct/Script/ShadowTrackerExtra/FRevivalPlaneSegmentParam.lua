@@ -1,0 +1,3 @@
+---@class FRevivalPlaneSegmentParam
+---@field CircleIndex int32
+---@field SpecificRad float

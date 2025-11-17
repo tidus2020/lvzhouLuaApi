@@ -1,0 +1,9 @@
+---@class FDestructibleObject
+---@field DestructibleComponent UFastDestructibleComponent
+---@field InstanceID int32
+---@field InstanceCenter FVector
+---@field InstanceTransform FTransform
+---@field State EFastDestructibleState
+---@field FragmentComponents ULuaArrayHelper
+---@field CachedDestructibleTransforms ULuaArrayHelper
+---@field TextComponent UTextRenderComponent

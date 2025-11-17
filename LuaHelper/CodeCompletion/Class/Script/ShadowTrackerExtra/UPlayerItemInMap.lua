@@ -1,0 +1,50 @@
+---@class UPlayerItemInMap:UUAEUserWidget
+---@field MarkNoTickForLerp:fun()
+---@field SetParentMapWidget:fun(MapWidget:UMapWidgetBase)
+---@field ReceiveUseWeSeeStyle:fun(bUseStyle:bool)
+---@field GetTargetCharacter:fun():APawn
+---@field SetTargetCharater:fun(Character:APawn)
+---@field ShowDataForReplay:fun(inPlayerState:ASTExtraPlayerState,isReset:bool)
+---@field SetupWidgetOffset:fun(isSingleTeam:bool)
+---@field RefreshEagleWatchStyle:fun(isEagleWatch:bool)
+---@field ShowNameBp:fun(isFull:bool)
+---@field ShowDataBp:fun(PlayerInfo:FPlayerInfoInOB,isSingle:bool,isObing:bool,isShowName:bool)
+---@field OnInitWidgetBp:fun()
+---@field SetWidgetAngleInMap:fun(inRotationZ:float,bIsShow:bool)
+---@field SetWidgetPostionInMap:fun(inLoc3D:FVector,inMapScale:float,bForceUpdatePos:bool)
+---@field UpdateItemByPlayerPawn:fun(inPawn:APawn,inMapScale:float,bForceUpdatePos:bool)
+---@field UpdateItemByWorldLocation:fun(inLoc3D:FVector,inMapScale:float,bForceUpdatePos:bool)
+---@field ResetToDefaultData:fun()
+---@field InitByMapData:fun(inLandScapeCenter:FVector,inLevelToMapScale:float,isMiniNotEntireMap:bool,isBuildWinOB:bool)
+---@field Tick_Internal:fun(InDeltaTime:float)
+---@field isBindedSelected bool
+---@field bUseWeSeeStyle bool
+---@field RelationshipWithTarget ERelationshipWithTarget
+---@field PlayerMoveState EPlayerMoveState
+---@field PlayerMarkIcon UUserWidget
+---@field CanvasPanel_ItemArrow UCanvasPanel
+---@field PlayerTeamIDWidget UTextBlock
+---@field PlayerNameWidget UGridPanel
+---@field LandScapeCenterWhenInit FVector
+---@field LevelToMapScaleWhenInit float
+---@field bIsMiniNotEntireMap bool
+---@field MapScaleCached float
+---@field CurrentWidgetPos2D FVector2D
+---@field DestItemPosition2D FVector2D
+---@field DestPositionWorld3D FVector
+---@field CurrentPositionWorld3D FVector
+---@field LerpAlpha float
+---@field DataSyncCD float
+---@field bDisableLerpSwitcher bool
+---@field DistanceWithoutLerp float
+---@field CurRotationZ float
+---@field Offset2DInMap FVector2D
+---@field CheckTickCDTime float
+---@field bIsCompleteReplay bool
+---@field PlayerStateInReplay ASTExtraPlayerState
+---@field PlayerControllerInReplay ASTExtraPlayerController
+---@field bIsSingular bool
+---@field bIsEagleWatch bool
+---@field bIsCurrentViewer bool
+---@field pParentMapWidget UMapWidgetBase
+---@field TargetCharacter APawn

@@ -1,0 +1,2 @@
+---@class UUAESkillAction_MeleeAttackDamageFromClient:UUAESkillAction_MeleeAttackDamage
+---@field DamagePickerFromClient UUAESkillPicker_MeleeAttackFromClient

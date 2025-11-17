@@ -1,0 +1,4 @@
+---@class FAIStatRescuedInfo
+---@field RescuedCnt int32
+---@field bIsBeingRescued bool
+---@field RescuedByWho uint32

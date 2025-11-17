@@ -1,0 +1,13 @@
+---@class FSimplygonRemeshingSettings
+---@field bActive bool
+---@field ScreenSize int32
+---@field bRecalculateNormals bool
+---@field HardAngleThreshold float
+---@field MergeDistance int32
+---@field bUseClippingPlane bool
+---@field ClippingLevel float
+---@field AxisIndex int32
+---@field bPlaneNegativeHalfspace bool
+---@field bUseMassiveLOD bool
+---@field bUseAggregateLOD bool
+---@field MaterialLODSettings FSimplygonMaterialLODSettings

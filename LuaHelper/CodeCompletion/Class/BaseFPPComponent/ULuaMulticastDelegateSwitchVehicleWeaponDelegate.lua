@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSwitchVehicleWeaponDelegate
+---@field Add:fun(Callback:fun(ThirdPersonSpringArm:UCustomSpringArmComponent,OldVehWeapon:ASTExtraShootWeapon,NewVehWeapon:ASTExtraShootWeapon),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ThirdPersonSpringArm:UCustomSpringArmComponent,OldVehWeapon:ASTExtraShootWeapon,NewVehWeapon:ASTExtraShootWeapon),DelegateWrapper:UObject)

@@ -1,0 +1,12 @@
+---@class UWeaponWarmUpState:UWeaponStateBase
+---@field BarrelRotateAccSpeed float
+---@field BarrelRotateDesSpeed float
+---@field BarrelRotateMaxSpeed float
+---@field CurBarrelRotateSpeed float
+---@field CurBarrelRotateVal float
+---@field OnWarmUpFinishAndStartFire ULuaMulticastDelegateOnWarmUpFinishAndStartFire
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field WeaponOwner ASTExtraBaseCharacter
+---@field CurWarmUpTime float
+---@field bIsWarming bool
+---@field bWarmUpFinished bool

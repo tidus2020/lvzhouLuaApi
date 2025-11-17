@@ -1,0 +1,2 @@
+---@class FImpactMapValueData
+---@field ImpactEffectList ULuaArrayHelper

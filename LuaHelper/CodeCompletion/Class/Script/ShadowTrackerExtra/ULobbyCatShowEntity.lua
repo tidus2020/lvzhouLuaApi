@@ -1,0 +1,3 @@
+---@class ULobbyCatShowEntity:ULobbyModelShowEntity
+---@field ApplyAnimInstance:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field ShowModel:fun(battleItemHandleBase:UBattleItemHandleBase)

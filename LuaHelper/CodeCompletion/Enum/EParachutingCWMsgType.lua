@@ -1,0 +1,6 @@
+---@class EParachutingCWMsgType
+---@field E_Msg_Base int32
+---@field E_Msg_ShowUI int32
+---@field E_Msg_HideUI int32
+---@field E_Msg_ReleaseUI int32
+---@field E_Msg_Guide int32

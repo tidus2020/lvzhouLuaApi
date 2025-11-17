@@ -1,0 +1,3 @@
+---@class EAIAvoidPlayerPathDir
+---@field Path_Dir_4 int32
+---@field Path_Dir_8 int32

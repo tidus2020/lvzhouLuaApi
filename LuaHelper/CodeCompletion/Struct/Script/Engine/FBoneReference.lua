@@ -1,0 +1,2 @@
+---@class FBoneReference
+---@field BoneName FName

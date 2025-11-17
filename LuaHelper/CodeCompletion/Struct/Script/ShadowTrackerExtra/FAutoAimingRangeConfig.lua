@@ -1,0 +1,19 @@
+---@class FAutoAimingRangeConfig
+---@field Speed float
+---@field RangeRate float
+---@field SpeedRate float
+---@field RangeRateSight float
+---@field SpeedRateSight float
+---@field CrouchRate float
+---@field ProneRate float
+---@field DyingRate float
+---@field DriveVehicleRate float
+---@field InVehicleRate float
+---@field FreeFallRate float
+---@field OpeningRate float
+---@field LandingRate float
+---@field adsorbMaxRange float
+---@field adsorbMinRange float
+---@field adsorbMinAttenuationDis float
+---@field adsorbMaxAttenuationDis float
+---@field adsorbActiveMinRange float

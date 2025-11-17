@@ -1,0 +1,11 @@
+---@class FDropItemStrategyContext
+---@field DropItemsProducer AActor
+---@field ProducerComponent UCommonProduceDropItemComponent
+---@field DropItemActor AActor
+---@field KillerPawn ACharacter
+---@field IgnoreActors ULuaArrayHelper
+---@field DropItemData FGenerateDropItemData
+---@field PositionInfo ULuaArrayHelper
+---@field PerformanceInfos ULuaArrayHelper
+---@field ProduceID int32
+---@field AttachComponent USceneComponent

@@ -1,0 +1,3 @@
+---@class UK2Node_DelegateSet:UK2Node
+---@field DelegatePropertyName FName
+---@field DelegatePropertyClass UClass

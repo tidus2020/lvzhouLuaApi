@@ -1,0 +1,1 @@
+---@class BP_Rifle_M417_BattleItemHandle_IPZZX_Lobby_C:UBackpackWeaponHandle

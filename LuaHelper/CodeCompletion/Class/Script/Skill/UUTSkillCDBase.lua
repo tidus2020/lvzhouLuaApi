@@ -1,0 +1,11 @@
+---@class UUTSkillCDBase:UObject
+---@field GetMaxEnergy:fun():float
+---@field IsCDReady:fun():bool
+---@field OwnerSkillManager UUTSkillManagerComponent
+---@field OwnerSkill AUTSkill
+---@field cdType ECDType
+---@field cdTypeStr FString
+---@field bAlwaysCDReady bool
+---@field cdFullHandle FTimerHandle
+---@field MyWorld UWorld
+---@field pingFromCToS float

@@ -1,0 +1,18 @@
+---@class UBackpackCharacterAvatarAbilityHandle:UBattleItemHandleBase
+---@field OnNewbieGuideSpawn:fun(InNewbieGuideComponent:UNewbieGuideComponent)
+---@field UnRegisterNewbieGuide:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field RegisterNewbieGuide:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field CollectResources:fun(InCharacter:ASTExtraPlayerCharacter):ULuaArrayHelper
+---@field ClientRestoreFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field ClientModifyFocusTarget:fun(InCharacter:ASTExtraPlayerCharacter)
+---@field IsFocusOnTargetObject:fun(InFocusTarget:UObject):bool
+---@field ServerRestoreFocusTarget:fun()
+---@field ServerModifyFocusTarget:fun()
+---@field FocusTarget ASTExtraPlayerCharacter
+---@field bUseForClient bool
+---@field NewbieGuideItems ULuaArrayHelper
+---@field TlogID int32
+---@field ParentHandleID int32
+---@field AvatarAbilityAttrModifyConfigs ULuaArrayHelper
+---@field bIsResearchInfo bool
+---@field bClientCanActiveWhenNotDownloadPak bool

@@ -1,0 +1,2 @@
+---@class UMaterialExpressionChromaticAberrationCustomOutput:UMaterialExpressionCustomOutput
+---@field Input FExpressionInput

@@ -1,0 +1,23 @@
+---@class USkillFlowNode:UObject
+---@field IsNodeActive:fun():bool
+---@field GetNodeState:fun():ESkillFlowNodeState
+---@field SetNodeState:fun(NewState:ESkillFlowNodeState)
+---@field GetTimeSeconds:fun():float
+---@field IsDedicatedServer:fun():bool
+---@field GetOuterComponent:fun():UActorComponent
+---@field GetOuterActor:fun():AActor
+---@field GetSkillID:fun():int32
+---@field GetOwner:fun():USkillFlow
+---@field GetRuntimeOutputPinNumber:fun():int32
+---@field GetParentNode:fun():USkillFlowNode
+---@field GetFollowNodesByPinIndex:fun(PinIndex:int32):ULuaArrayHelper
+---@field GoToNext:fun(PinIndex:int32)
+---@field ExecuteNext:fun(PinIndex:int32)
+---@field OnEndPlay:fun()
+---@field OnTick:fun(DeltaSeconds:float)
+---@field OnBeginPlay:fun()
+---@field NodeGuid FGuid
+---@field OwnerSkillFlow USkillFlow
+---@field ParentNode USkillFlowNode
+---@field OutputPinList ULuaArrayHelper
+---@field CurrentState ESkillFlowNodeState

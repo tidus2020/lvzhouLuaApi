@@ -1,0 +1,4 @@
+---@class FItemPool
+---@field PoolId int32
+---@field ItemIds ULuaArrayHelper
+---@field ItemWeights ULuaArrayHelper

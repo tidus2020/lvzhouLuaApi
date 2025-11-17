@@ -1,0 +1,9 @@
+---@class UMovieSceneCameraCutSection:UMovieSceneSection
+---@field CameraGuid FGuid
+---@field BlendInTime float
+---@field BlendInType EMovieSceneBuiltInEasing
+---@field BlendOutTime float
+---@field BlendOutType EMovieSceneBuiltInEasing
+---@field bUseAutoFixupConsecutive bool
+---@field bLockControlRotation bool
+---@field ThumbnailReferenceOffset float

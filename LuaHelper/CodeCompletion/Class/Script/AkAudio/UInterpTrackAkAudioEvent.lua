@@ -1,0 +1,3 @@
+---@class UInterpTrackAkAudioEvent:UInterpTrackVectorBase
+---@field Events ULuaArrayHelper
+---@field bContinueEventOnMatineeEnd uint8

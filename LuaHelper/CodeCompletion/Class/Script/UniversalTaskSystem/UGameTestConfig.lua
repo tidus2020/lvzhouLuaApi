@@ -1,0 +1,3 @@
+---@class UGameTestConfig:UObject
+---@field TestMap UWorld
+---@field SubLevelsToLoad ULuaArrayHelper

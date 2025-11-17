@@ -1,0 +1,1 @@
+---@class UMeleeAttackDamageStrategy_ServerCalcPeriodicCommon:UMeleeAttackDamageStrategy_CalcPeriodicCommon

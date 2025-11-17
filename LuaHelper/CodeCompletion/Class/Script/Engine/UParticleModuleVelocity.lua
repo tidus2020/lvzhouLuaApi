@@ -1,0 +1,3 @@
+---@class UParticleModuleVelocity:UParticleModuleVelocityBase
+---@field StartVelocity FRawDistributionVector
+---@field StartVelocityRadial FRawDistributionFloat

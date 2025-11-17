@@ -1,0 +1,6 @@
+---@class FSkinDynamicElemKey
+---@field UniqueElemID int32
+---@field ParentName FName
+---@field WidgetClass UClass
+---@field RuntimeWidget UWidget
+---@field DisplayName FName

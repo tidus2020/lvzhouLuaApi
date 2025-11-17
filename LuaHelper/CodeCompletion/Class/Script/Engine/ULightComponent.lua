@@ -1,0 +1,53 @@
+---@class ULightComponent:ULightComponentBase
+---@field SetLocalLightDisableDiffuse:fun(NewValue:bool)
+---@field SetSpecularScale:fun(NewValue:float)
+---@field ForceUpdateShadowState:fun()
+---@field SetShadowBias:fun(NewValue:float)
+---@field SetIESTexture:fun(NewValue:UTextureLightProfile)
+---@field SetBloomTint:fun(NewValue:FColor)
+---@field SetBloomThreshold:fun(NewValue:float)
+---@field SetBloomScale:fun(NewValue:float)
+---@field SetEnableLightShaftBloom:fun(bNewValue:bool)
+---@field SetAffectTranslucentLighting:fun(bNewValue:bool)
+---@field SetAffectDynamicIndirectLighting:fun(bNewValue:bool)
+---@field SetLightFunctionDisabledBrightness:fun(NewValue:float)
+---@field SetLightFunctionFadeDistance:fun(NewLightFunctionFadeDistance:float)
+---@field SetLightFunctionScale:fun(NewLightFunctionScale:FVector)
+---@field SetLightFunctionMaterial:fun(NewLightFunctionMaterial:UMaterialInterface)
+---@field SetTemperature:fun(NewTemperature:float)
+---@field SetLightColor:fun(NewLightColor:FLinearColor,bSRGB:bool)
+---@field SetVolumetricScatteringIntensity:fun(NewIntensity:float)
+---@field SetIndirectLightingIntensity:fun(NewIntensity:float)
+---@field SetIntensity:fun(NewIntensity:float)
+---@field Temperature float
+---@field MaxDrawDistance float
+---@field MaxDistanceFadeRange float
+---@field bUseTemperature uint8
+---@field ShadowMapChannel_DEPRECATED int32
+---@field MinRoughness float
+---@field SpecularScale float
+---@field bLocalLightDisableDiffuse uint8
+---@field ShadowResolutionScale float
+---@field LightPriority int32
+---@field ShadowBias float
+---@field ShadowSharpen float
+---@field ContactShadowLength float
+---@field InverseSquaredFalloff_DEPRECATED uint8
+---@field bCacheStaticShadows uint8
+---@field CastTranslucentShadows uint8
+---@field bCastShadowsFromCinematicObjectsOnly uint8
+---@field bAffectDynamicIndirectLighting uint8
+---@field LightingChannels FLightingChannels
+---@field LightFunctionMaterial UMaterialInterface
+---@field LightFunctionScale FVector
+---@field IESTexture UTextureLightProfile
+---@field bUseIESBrightness uint8
+---@field IESBrightnessScale float
+---@field LightFunctionFadeDistance float
+---@field DisabledBrightness float
+---@field bEnableLightShaftBloom uint8
+---@field BloomScale float
+---@field BloomThreshold float
+---@field BloomTint FColor
+---@field bUseRayTracedDistanceFieldShadows bool
+---@field RayStartOffsetDepthScale float

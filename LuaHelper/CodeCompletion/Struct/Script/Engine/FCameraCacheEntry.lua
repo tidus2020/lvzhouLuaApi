@@ -1,0 +1,3 @@
+---@class FCameraCacheEntry
+---@field TimeStamp float
+---@field POV FMinimalViewInfo

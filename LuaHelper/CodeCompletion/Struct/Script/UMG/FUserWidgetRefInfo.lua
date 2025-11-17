@@ -1,0 +1,6 @@
+---@class FUserWidgetRefInfo
+---@field RefWidget UWidget
+---@field SimpleName FName
+---@field bAdvanceHide bool
+---@field bAdvanceRemove bool
+---@field bNeedInsertInvBox bool

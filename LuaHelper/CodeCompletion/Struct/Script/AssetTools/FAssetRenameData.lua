@@ -1,0 +1,7 @@
+---@class FAssetRenameData
+---@field Asset UObject
+---@field NewPackagePath FString
+---@field NewName FString
+---@field OldObjectPath FSoftObjectPath
+---@field NewObjectPath FSoftObjectPath
+---@field bOnlyFixSoftReferences bool

@@ -1,0 +1,3 @@
+---@class FBorderItemData
+---@field Location FVector
+---@field BuildingID int32

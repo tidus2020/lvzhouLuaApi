@@ -1,0 +1,2 @@
+---@class UDynamicStateTagRelationshipSet:UObject
+---@field PETagRelationships ULuaArrayHelper

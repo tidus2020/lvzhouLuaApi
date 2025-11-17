@@ -1,0 +1,8 @@
+---@class FSTExtraAnimFM_Weapon_M2
+---@field v_LeftHandLocation FVector
+---@field v_RightHandLocation FVector
+---@field r_LeftHandRotation FRotator
+---@field r_RightHandRotation FRotator
+---@field b_ShouldApplyHandsIK bool
+---@field LeftHandIndex int32
+---@field RightHandIndex int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSelectedActorDelegate
+---@field Add:fun(Callback:fun(ChooserInfos:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ChooserInfos:ULuaArrayHelper),DelegateWrapper:UObject)

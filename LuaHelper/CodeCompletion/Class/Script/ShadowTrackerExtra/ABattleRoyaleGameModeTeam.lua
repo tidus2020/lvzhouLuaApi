@@ -1,0 +1,32 @@
+---@class ABattleRoyaleGameModeTeam:ABattleRoyaleGameMode
+---@field RoomModeCheckBisGoFinishState:fun(TeamID:int32)
+---@field GetChickenDinnerNum:fun():int32
+---@field GetIsGameEnded:fun():bool
+---@field OnAvatarPickupFinished:fun(PickupPC:ASTExtraPlayerController)
+---@field CheckChickenDinnerExisted:fun():bool
+---@field GetRealTeamNum:fun():int32
+---@field CheckMatchGoalAchieved:fun()
+---@field CheckIsTeamOutGame:fun(TeamID:int32):bool
+---@field GetTeamBattleResultReason:fun(TeamID:int32):FString
+---@field ShouldSendTeamBattleResult:fun(TeamID:int32):bool
+---@field IsPlayerCanSelfRevival:fun(PlayerState:ASTExtraPlayerState):bool
+---@field IsPlayerAlive:fun(PlayerState:ASTExtraPlayerState):bool
+---@field HasAliveTeamMate:fun(PlayerKey:uint32,TeamID:int32,ShouldCheckGodSon:bool):bool
+---@field IsAllTeamDead:fun(PlayerKey:uint32,TeamID:int32,ShouldCheckGodSon:bool):bool
+---@field GetTeamates:fun(TeamId:int32):ULuaArrayHelper
+---@field HandleGameEnd:fun()
+---@field ScriptOnTeamDataChanged:fun(TeamID:int32)
+---@field OnTeamDataChanged:fun(TeamID:int32)
+---@field bSupportHeroPawn bool
+---@field bEnableRebornWithLastWeapon bool
+---@field bSupportChangeTeam bool
+---@field IsReviveMode bool
+---@field TeamModeComponent UTeamModeComponent
+---@field AvatarEffect1 FItemBindUnion
+---@field AvatarEffect2 FItemBindUnion
+---@field AvatarEffect3 int32
+---@field AvatarEffect4 int32
+---@field AvatarEffect5 FItemBindUnion
+---@field CurrentAvatarList ULuaArrayHelper
+---@field CheckNoHumanExistInterfaces ULuaArrayHelper
+---@field DelayedSettlement bool

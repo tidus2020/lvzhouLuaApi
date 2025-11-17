@@ -1,0 +1,4 @@
+---@class UInterpTrackInstAnimControl:UInterpTrackInst
+---@field LastUpdatePosition float
+---@field InitPosition FVector
+---@field InitRotation FRotator

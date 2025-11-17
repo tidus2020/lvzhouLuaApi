@@ -1,0 +1,10 @@
+---@class AFloatingText:AActor
+---@field SceneComponent USceneComponent
+---@field FirstLineComponent UStaticMeshComponent
+---@field JointSphereComponent UStaticMeshComponent
+---@field SecondLineComponent UStaticMeshComponent
+---@field TextComponent UTextRenderComponent
+---@field MaskedTextMaterial UMaterialInterface
+---@field TranslucentTextMaterial UMaterialInterface
+---@field LineMaterial UMaterialInterface
+---@field LineMaterialMID UMaterialInstanceDynamic

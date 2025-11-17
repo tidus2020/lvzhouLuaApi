@@ -1,0 +1,17 @@
+---@class FCustomShopListInfo
+---@field ItemID int32
+---@field CoinTypeID int32
+---@field SalePrice uint8
+---@field StartTime FString
+---@field EndTime FString
+---@field Category uint8
+---@field Weight uint8
+---@field IsAddBackpack uint8
+---@field RecyclePrice uint8
+---@field TotalStockCount int32
+---@field ShopLevel uint8
+---@field LevelOneStockCount int32
+---@field LevelTwoStockCount int32
+---@field LevelThreeStockCount int32
+---@field KitItemID int32
+---@field KitItemCount int32

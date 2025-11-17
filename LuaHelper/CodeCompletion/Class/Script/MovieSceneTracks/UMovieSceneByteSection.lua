@@ -1,0 +1,2 @@
+---@class UMovieSceneByteSection:UMovieSceneSection
+---@field ByteCurve FIntegralCurve

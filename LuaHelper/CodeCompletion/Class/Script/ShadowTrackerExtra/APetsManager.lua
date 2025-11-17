@@ -1,0 +1,11 @@
+---@class APetsManager:AInfo
+---@field PetClass UClass
+---@field SpawnOffsetFromOwner FVector
+---@field MutexVariableNames ULuaArrayHelper
+---@field MutexPawnStates ULuaArrayHelper
+---@field LinetraceStartOffset FVector
+---@field LinetraceEndOffset FVector
+---@field InvalidAreaTags ULuaArrayHelper
+---@field PetInfoMap ULuaMapHelper
+---@field Pets ULuaMapHelper
+---@field ObservedMutexVariables ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class BP_MachineGun_P90_C:BP_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_MachineGun_P90 WeaponAnimList_MachineGun_P90_C
+---@field bUseIdleAnim_0_0 bool

@@ -1,0 +1,5 @@
+---@class ELandscapeConvertMode
+---@field Invalid int32
+---@field Expand int32
+---@field Clip int32
+---@field Resample int32

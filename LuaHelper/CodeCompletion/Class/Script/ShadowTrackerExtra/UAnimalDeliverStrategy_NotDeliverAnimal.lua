@@ -1,0 +1,2 @@
+---@class UAnimalDeliverStrategy_NotDeliverAnimal:UAnimalDeliverStrategy
+---@field AnimalType EAnimalType

@@ -1,0 +1,8 @@
+---@class UVACTask_AccelerationControl:UVehicleAntiCheatTask
+---@field OnDriverChanged:fun(OldChara:ASTExtraPlayerCharacter,NewChara:ASTExtraPlayerCharacter)
+---@field OnClientMove:fun(InClientTime:float,InClientPos:FVector)
+---@field StartCheckSpeed float
+---@field MaxAccelerationSpeed float
+---@field CheckInterval float
+---@field MyVehicleOwner ASTExtraVehicleBase
+---@field MyVehicleOwnerMovement4W USTExtraVehicleMovementComponent4W

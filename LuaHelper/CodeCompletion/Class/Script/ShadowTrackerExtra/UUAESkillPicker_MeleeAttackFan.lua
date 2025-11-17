@@ -1,0 +1,4 @@
+---@class UUAESkillPicker_MeleeAttackFan:UUAESkillPicker_Fan
+---@field bUseShapeBaseAlgorithm bool
+---@field bIgnoreNearDeathVictim bool
+---@field bIgnoreNonHitPosDamage bool

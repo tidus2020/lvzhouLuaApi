@@ -1,0 +1,12 @@
+---@class UBTTask_SimpleFindEnemyByType:UBTTaskNode
+---@field OutTargetEnemyActor FBlackboardKeySelector
+---@field SenseDistance float
+---@field SenseLoseDistance float
+---@field bSenseInvisibleEnemy bool
+---@field bSetEnemy bool
+---@field TraceStartOffset FVector
+---@field TraceEndOffset FVector
+---@field MinTimeLockTarget float
+---@field ChooseEnemyTypes ULuaArrayHelper
+---@field ChooseEnemyActorTagsWhitelist ULuaArrayHelper
+---@field ChooseEnemyActorTagsBlacklist ULuaArrayHelper

@@ -1,0 +1,27 @@
+---@class BP_UGCBillboard_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field Billboard UStaticMeshComponent
+---@field TextWidget UWidget3DInstancedComponent
+---@field Scene USceneComponent
+---@field Text FString
+---@field ActivationPhase EUGCTriggerListeningBattlePhase
+---@field ShowBillboard bool
+---@field TextSize float
+---@field TextColor FLinearColor
+---@field TextHoriAlign EUGCTextHoriAlign
+---@field TextVertAlign EUGCTextVertAlign
+---@field TextCharSpace float
+---@field TextBorderWidth float
+---@field TextBorderColor FLinearColor
+---@field TextBorderAlpha float
+---@field TextBold bool
+---@field BGColor FLinearColor
+---@field BGAlpha float
+---@field OccludeDistance float
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction
+---@field ShowTextAction FUGCMobileObjectAction
+---@field HideTextAction FUGCMobileObjectAction
+---@field TextEnable bool
+---@field BillboardEnable bool

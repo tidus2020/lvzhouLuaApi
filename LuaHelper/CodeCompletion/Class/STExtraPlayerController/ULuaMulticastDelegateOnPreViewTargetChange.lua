@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPreViewTargetChange
+---@field Add:fun(Callback:fun(NewTarget:AActor,PrevTarget:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewTarget:AActor,PrevTarget:AActor),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class eAttackState
+---@field None int32
+---@field TraceTarget int32
+---@field AttackTarget int32

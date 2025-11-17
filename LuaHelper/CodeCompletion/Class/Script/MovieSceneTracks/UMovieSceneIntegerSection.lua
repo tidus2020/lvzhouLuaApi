@@ -1,0 +1,2 @@
+---@class UMovieSceneIntegerSection:UMovieSceneSection
+---@field IntegerCurve FIntegralCurve

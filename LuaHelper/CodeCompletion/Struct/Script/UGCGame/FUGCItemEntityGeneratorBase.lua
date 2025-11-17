@@ -1,0 +1,2 @@
+---@class FUGCItemEntityGeneratorBase
+---@field bNeedPerformance bool

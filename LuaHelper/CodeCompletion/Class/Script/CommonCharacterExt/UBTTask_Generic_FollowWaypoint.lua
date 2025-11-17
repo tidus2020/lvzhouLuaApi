@@ -1,0 +1,2 @@
+---@class UBTTask_Generic_FollowWaypoint:UBTTaskNode
+---@field StopRadiusScale float

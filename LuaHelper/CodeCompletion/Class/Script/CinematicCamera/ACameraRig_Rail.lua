@@ -1,0 +1,9 @@
+---@class ACameraRig_Rail:AActor
+---@field CurrentPositionOnRail float
+---@field TransformComponent USceneComponent
+---@field RailSplineComponent USplineComponent
+---@field RailCameraMount USceneComponent
+---@field PreviewMesh_Rail USplineMeshComponent
+---@field PreviewRailMeshSegments ULuaArrayHelper
+---@field PreviewRailStaticMesh UStaticMesh
+---@field PreviewMesh_Mount UStaticMeshComponent

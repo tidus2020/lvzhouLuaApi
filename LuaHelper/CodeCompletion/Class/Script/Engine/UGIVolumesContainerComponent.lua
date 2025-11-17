@@ -1,0 +1,4 @@
+---@class UGIVolumesContainerComponent:USceneComponent
+---@field Intensities ULuaArrayHelper
+---@field ColorSettings ULuaArrayHelper
+---@field AutomaticCaptureIndices ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FVehicleFeatureUsageScene
+---@field CurSelector FNetRoleAndQualitySelector
+---@field bLod00Type bool
+---@field EnableLod00MinTCQuality int32

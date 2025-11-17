@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGameStartCountDownDelegate
+---@field Add:fun(Callback:fun(CountDownTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CountDownTime:float),DelegateWrapper:UObject)

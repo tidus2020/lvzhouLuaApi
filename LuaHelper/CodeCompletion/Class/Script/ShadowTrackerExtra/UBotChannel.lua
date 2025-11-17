@@ -1,0 +1,20 @@
+---@class UBotChannel:UObject
+---@field StateRequest:fun():bool
+---@field SetRunning:fun(bForceRunning:bool):bool
+---@field IsAI:fun():bool
+---@field GetRPC:fun():UBotRPC
+---@field UpdateSuccessTime:fun(Now:float)
+---@field UpdateSendTime:fun(Now:float)
+---@field Close:fun(Code:EBotChannelCloseCode):bool
+---@field Tick:fun(DeltaTime:float)
+---@field InitWithPlayerKey:fun(InBotConnection:UBotConnection,InController:AController,InPlayerKey:int32):bool
+---@field Init:fun(InBotConnection:UBotConnection,InController:AController):bool
+---@field Controller AController
+---@field BotModeComponent UBotModeComponent
+---@field BotConnection UBotConnection
+---@field PlayerKey uint32
+---@field ChannelTimeout float
+---@field LastSendTime float
+---@field LastSuccessTime float
+---@field ChannelState EBotChannelState
+---@field CloseCode EBotChannelCloseCode

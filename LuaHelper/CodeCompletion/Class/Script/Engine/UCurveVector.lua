@@ -1,0 +1,3 @@
+---@class UCurveVector:UCurveBase
+---@field GetVectorValue:fun(InTime:float):FVector
+---@field FloatCurves FRichCurve

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateDisplayPercentageChanged
+---@field Add:fun(Callback:fun(DiplayPercentage:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DiplayPercentage:float),DelegateWrapper:UObject)

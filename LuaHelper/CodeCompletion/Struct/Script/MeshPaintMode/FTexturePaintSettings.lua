@@ -1,0 +1,10 @@
+---@class FTexturePaintSettings
+---@field PaintColor FLinearColor
+---@field EraseColor FLinearColor
+---@field bWriteRed bool
+---@field bWriteGreen bool
+---@field bWriteBlue bool
+---@field bWriteAlpha bool
+---@field UVChannel int32
+---@field bEnableSeamPainting bool
+---@field PaintTexture UTexture2D

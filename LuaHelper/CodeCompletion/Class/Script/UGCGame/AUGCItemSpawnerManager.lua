@@ -1,0 +1,22 @@
+---@class AUGCItemSpawnerManager:AActor
+---@field UnRegisterEvent:fun()
+---@field RegisterEvent:fun()
+---@field CleanAllItemConfigOverride:fun() @生效范围 服务器; 清除刷新点的物资配置设置，调用后将使用刷新点本身的配置
+---@field SetItemConfigOverride:fun(InItemConfig:FUGCItemSpawnerItemConfig) @生效范围 服务器; 修改所有刷新点的物资配置; @param InItemConfig 新的物资刷新配置
+---@field SetItemConfigOverrideForSpawner:fun(InItemConfig:FUGCItemSpawnerItemConfig,SpawnerIndex:int32) @生效范围 服务器; 修改特定刷新点的物资配置; @param InItemConfig 新的物资刷新配置; @param 物资刷新点编号
+---@field ResumeSpawnerManager:fun() @生效范围 服务器; 恢复物资刷新管理器
+---@field PauseSpawnerManager:fun() @生效范围 服务器; 暂停物资刷新管理器
+---@field CleanAllItem:fun() @生效范围 服务器; 清理刷出的物资
+---@field ResetSpawnerManager:fun() @生效范围 服务器; 重置管理器
+---@field StartSpawnerManager:fun() @生效范围 服务器; 启动管理器
+---@field OnItemsSpawn:fun(Items:ULuaArrayHelper) @生效范围 服务器; 物品刷新; @param Items 本轮刷新的物品
+---@field StartCondition EUGCItemSpawnerManagerStartCondition @管理器的启动方式
+---@field EventName FString @启动方式选择事件触发时，监听的GMP事件名
+---@field ItemSpawners ULuaArrayHelper @配置刷新点
+---@field MaxWaveInternalTime float @配置两次刷新之间的最大时间间隔
+---@field MinWaveInternalTime float @配置两次刷新之间的最小时间间隔
+---@field MaxSpawnerNumPerWave int32 @配置同一时间有物资刷出的刷新点的最大数量
+---@field MinSpawnerNumPerWave int32 @配置同一时间有物资刷出的刷新点的最小数量
+---@field TotalSpawnWaveCount int32 @物资刷新的总轮数，设为-1则无限刷新
+---@field bOverrideItemConfig bool @是否覆盖所有刷新点上的物资配置
+---@field ItemConfig FUGCItemSpawnerItemConfig @配置所有刷新点上的物资配置

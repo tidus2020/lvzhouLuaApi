@@ -1,0 +1,1 @@
+---@class UEdGraphNode_Reference:UEdGraphNode

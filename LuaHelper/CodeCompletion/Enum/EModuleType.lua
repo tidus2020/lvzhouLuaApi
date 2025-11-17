@@ -1,0 +1,11 @@
+---@class EModuleType
+---@field EPMT_General int32
+---@field EPMT_TypeData int32
+---@field EPMT_Beam int32
+---@field EPMT_Trail int32
+---@field EPMT_Spawn int32
+---@field EPMT_Required int32
+---@field EPMT_Event int32
+---@field EPMT_Light int32
+---@field EPMT_SubUV int32
+---@field EPMT_MAX int32

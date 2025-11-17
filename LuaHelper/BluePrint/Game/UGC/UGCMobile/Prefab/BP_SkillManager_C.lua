@@ -1,0 +1,21 @@
+---@class BP_SkillManager_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field SetMultiJumpSkillActive:fun(Pawn:BP_PlayerPawn_UGCMobileBase_C,Active:bool)
+---@field LuaCheckCanChange:fun()
+---@field ReceiveDisable:fun()
+---@field ReceiveEnable:fun()
+---@field UserConstructionScript:fun()
+---@field UGCPrefabBillBoard UUGCPrefabBillBoardComponent
+---@field ChooseEnum EUGCSwitchTargetTrigger
+---@field TeamIDs S_TeamChoice
+---@field EnableByDefault bool
+---@field Action_Enable FUGCMobileObjectAction
+---@field Action_Disable FUGCMobileObjectAction
+---@field EnbaledPlayerKeys ULuaArrayHelper
+---@field Action_UpdateParams FUGCMobileObjectAction
+---@field EnableMultiJump bool
+---@field MultiJumpCount EUGCMultiJumpCount
+---@field MultiJumpCD float
+---@field DisableLandSquat bool
+---@field MultiJumpSkillClass UClass
+---@field IsEnable bool

@@ -1,0 +1,4 @@
+---@class EClimbResult
+---@field eClimbSucceed int32
+---@field eClimbFailed int32
+---@field eClimbResultDefault int32

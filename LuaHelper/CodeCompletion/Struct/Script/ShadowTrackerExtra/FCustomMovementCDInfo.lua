@@ -1,0 +1,3 @@
+---@class FCustomMovementCDInfo
+---@field ID ECustomMovmentModeCD
+---@field PassedTime float

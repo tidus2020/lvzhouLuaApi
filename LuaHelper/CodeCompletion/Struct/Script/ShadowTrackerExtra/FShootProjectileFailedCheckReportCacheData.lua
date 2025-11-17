@@ -1,0 +1,7 @@
+---@class FShootProjectileFailedCheckReportCacheData
+---@field ShootID int32
+---@field LaunchPos FVector
+---@field LaunchCacheWorldTime float
+---@field bClientLaunchSuccess bool
+---@field LaunchSequenceFlag int32
+---@field LaunchRealDateTime FString

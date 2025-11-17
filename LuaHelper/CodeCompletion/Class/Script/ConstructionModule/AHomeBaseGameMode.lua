@@ -1,0 +1,7 @@
+---@class AHomeBaseGameMode:ABattleRoyaleGameMode
+---@field GetGameModeActorMgr:fun():UHomeGameModeActorMgrBase
+---@field SetGameModeActorMgr:fun(InGameModeActorMgr:UHomeGameModeActorMgrBase)
+---@field ReceivePostLogin:fun(NewPlayer:APlayerController)
+---@field bHomelandEnableDamage bool
+---@field PIEHomeInstanceMaxPlayers int32
+---@field GameModeActorMgrPrivate UHomeGameModeActorMgrBase

@@ -1,0 +1,17 @@
+---@class FSkillAction_CurveRootMotionBlackBoardKey
+---@field EnableRotationWarping bool
+---@field UseRotBlackboardKey bool
+---@field UseRotFunction bool
+---@field WarpingRot FRotator
+---@field WarpingRotKeyName FName
+---@field WarpingRotFunction FSkillFuncNameSelector
+---@field EnableTranslationWarping bool
+---@field UseActorLocation bool
+---@field UseLocBlackboardKey bool
+---@field UseLocFunction bool
+---@field WarpingLocation FVector
+---@field WarpingLocKeyName FName
+---@field WarpingLocTargetPicker UUAESkillPicker
+---@field WarpingTargetOffset FVector
+---@field AdaptOffsetRelative bool
+---@field WarpingLocFunction FSkillFuncNameSelector

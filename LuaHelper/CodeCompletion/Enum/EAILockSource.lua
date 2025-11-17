@@ -1,0 +1,6 @@
+---@class EAILockSource
+---@field Animation int32
+---@field Logic int32
+---@field Script int32
+---@field Gameplay int32
+---@field MAX int32

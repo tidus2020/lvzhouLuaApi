@@ -1,0 +1,5 @@
+---@class ETimeLimitStatus
+---@field None int32
+---@field Inactive int32
+---@field Active int32
+---@field Expired int32

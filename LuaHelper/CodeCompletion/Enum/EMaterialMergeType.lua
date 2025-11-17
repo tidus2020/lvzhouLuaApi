@@ -1,0 +1,3 @@
+---@class EMaterialMergeType
+---@field MaterialMergeType_Default int32
+---@field MaterialMergeType_Simplygon int32

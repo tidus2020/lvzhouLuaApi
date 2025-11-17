@@ -1,0 +1,2 @@
+---@class UBasePositioningRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

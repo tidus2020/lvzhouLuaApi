@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSlotUpdate
+---@field Add:fun(Callback:fun(SlotUpdate:FSlotUpdate),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SlotUpdate:FSlotUpdate),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FGameFeatureContainerNode
+---@field Method EGameFeatureContainerModifyMethod
+---@field FeatureNodesList ULuaArrayHelper
+---@field FeatureContainerNodeStringList ULuaMapHelper

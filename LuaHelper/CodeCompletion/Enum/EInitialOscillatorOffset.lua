@@ -1,0 +1,4 @@
+---@class EInitialOscillatorOffset
+---@field EOO_OffsetRandom int32
+---@field EOO_OffsetZero int32
+---@field EOO_MAX int32

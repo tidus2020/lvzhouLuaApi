@@ -1,0 +1,10 @@
+---@class FFollowMoveForwardData
+---@field MoveForwardTimeThreshold float
+---@field MoveForwardTimeThreshold_Smooth float
+---@field MoveForwardDistance float
+---@field MoveForwardDistance_Vehicle float
+---@field MoveForwardTime float
+---@field CheckMoveForwardDistance float
+---@field MoveForwardVelocityScale float
+---@field MoveForwardLeaveMaxDistance float
+---@field MoveForwardLeaveMinTime float

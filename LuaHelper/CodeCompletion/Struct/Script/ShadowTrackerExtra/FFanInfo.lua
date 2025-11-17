@@ -1,0 +1,3 @@
+---@class FFanInfo
+---@field Radius float
+---@field Angle float

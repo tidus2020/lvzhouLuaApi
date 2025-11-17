@@ -1,0 +1,1 @@
+---@class UWindowsGraphicsSettings:UObject

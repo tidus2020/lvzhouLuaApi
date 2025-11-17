@@ -1,0 +1,9 @@
+---@class AHomeFarmPlantActor:AActor
+---@field SetPlantEmpty:fun()
+---@field UpdatePlant:fun()
+---@field PlantGrowthState EFarmPlantState
+---@field PlantData FFarmItemData
+---@field GridData FFarmGridData
+---@field IsEmpty bool
+---@field IsGrowWeed bool
+---@field IsNeedWatering bool

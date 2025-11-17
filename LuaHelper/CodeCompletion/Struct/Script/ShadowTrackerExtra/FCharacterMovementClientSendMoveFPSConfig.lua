@@ -1,0 +1,4 @@
+---@class FCharacterMovementClientSendMoveFPSConfig
+---@field MinTriggerFPS float
+---@field MaxTriggerFPS float
+---@field SendMoveTargetFPS float

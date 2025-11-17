@@ -1,0 +1,38 @@
+---@class UBlockySearchWidget:UUAEUserWidget
+---@field SaveSearchHistories:fun()
+---@field LoadSearchHistories:fun()
+---@field IsSearchUseCase:fun():bool
+---@field HasAnyHistory:fun():bool
+---@field GetHistoryNums:fun():int32
+---@field GetHistoryStoreNum:fun():int32
+---@field GetSearchHistories:fun():ULuaArrayHelper
+---@field ClearSearchHistories:fun()
+---@field AddSearchHistory:fun(NewHistory:FString)
+---@field FilterSearchResultVisible:fun(InSearchResultVisibleType:ESearchResultVisibleType)
+---@field SetGraphWidget:fun(InGraphWidget:UBlockyGraphWidget)
+---@field EmptyListItemSeleceted:fun()
+---@field RefreshTabContainerView:fun()
+---@field ScrollToTabContent:fun(NewSelectedTab:UBlockySearchResultsTab)
+---@field DoSearching:fun(SearchStr:FString)
+---@field HasAnySearchResults:fun():bool
+---@field GetTotalSearchedNums:fun():int32
+---@field GetGraphSearchedNums:fun():int32
+---@field GetBlockSearchedNums:fun():int32
+---@field RefreshSearchResultsView:fun()
+---@field SearchMatchingResults:fun(SearchStr:FString):bool
+---@field HasMenuSelected:fun():bool
+---@field ClearMenuSelectionStore:fun()
+---@field RevertLastSelectedMenuItem:fun()
+---@field StoreLastSelectedMenuItems:fun(OverrideLastData:bool)
+---@field ShouldCommitString:fun(value:FText):bool
+---@field MenuItemVisibility ULuaMapHelper
+---@field CategoriesVisibility ULuaMapHelper
+---@field BlockItemsVisibility ULuaMapHelper
+---@field TabContainer UScrollBox
+---@field SearchResultPanel UBlockySearchResultPanel
+---@field ContentTabText FText
+---@field SearchResultsTabType UClass
+---@field SearchResults UBlockyMenuItemObject_Search
+---@field HostGraphWidget UBlockyGraphWidget
+---@field SearchResultVisibleType ESearchResultVisibleType
+---@field SearchHistories ULuaArrayHelper

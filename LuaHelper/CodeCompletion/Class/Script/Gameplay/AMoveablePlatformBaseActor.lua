@@ -1,0 +1,3 @@
+---@class AMoveablePlatformBaseActor:AActor
+---@field GetRelativeMoveMgrComponent:fun():URelativeMoveMgrComponent
+---@field RelativeMoveMgrComp URelativeMoveMgrComponent

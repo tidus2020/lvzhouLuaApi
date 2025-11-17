@@ -1,0 +1,8 @@
+---@class ENoiseFunction
+---@field NOISEFUNCTION_SimplexTex int32
+---@field NOISEFUNCTION_GradientTex int32
+---@field NOISEFUNCTION_GradientTex3D int32
+---@field NOISEFUNCTION_GradientALU int32
+---@field NOISEFUNCTION_ValueALU int32
+---@field NOISEFUNCTION_VoronoiALU int32
+---@field NOISEFUNCTION_MAX int32

@@ -1,0 +1,19 @@
+---@class ASTPopkartAreaTrigger:AActor
+---@field NotifySeatStateChange:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field LeaveAreaEffect:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field EnterAreaEffect:fun(Vehicle:ASTExtraWheeledVehicle)
+---@field AreaType ESTPopkartAreaTriggerType
+---@field RaceGroup uint8
+---@field NodeIndex uint8
+---@field RacePathNameID int32
+---@field MapIconID int32
+---@field ShowMapMarkDistance int32
+---@field Sfx_EnterArea UAkAudioEvent
+---@field Sfx_AreaBGM UAkAudioEvent
+---@field ExcludeVehicleType ULuaSetHelper
+---@field CheckSeatChange bool
+---@field VehicleAcceMaxSpeed ULuaMapHelper
+---@field NeedServerTick bool
+---@field BoxExtent FVector
+---@field BoxOffset FVector
+---@field DrawDebug bool

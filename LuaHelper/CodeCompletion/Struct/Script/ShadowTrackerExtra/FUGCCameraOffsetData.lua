@@ -1,0 +1,13 @@
+---@class FUGCCameraOffsetData
+---@field DataName FName
+---@field SocketOffset FVector
+---@field TargetOffset FVector
+---@field TargetArmLength float
+---@field AdditiveOffsetFov float
+---@field bUsePawnControlRotationModify bool
+---@field bUsePawnControlRotation bool
+---@field SpringArmRotation FRotator
+---@field bCameraLagSpeedModify bool
+---@field CameraLagSpeed float
+---@field bCameraRotationLagSpeedModify bool
+---@field CameraRotationLagSpeed float

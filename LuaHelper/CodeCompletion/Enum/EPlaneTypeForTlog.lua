@@ -1,0 +1,8 @@
+---@class EPlaneTypeForTlog
+---@field None int32
+---@field BeginPlane int32
+---@field RevivalCardPlane int32
+---@field RecallPlane int32
+---@field EmergencyCallPlane int32
+---@field AliveCallPlane int32
+---@field OtherPlane int32

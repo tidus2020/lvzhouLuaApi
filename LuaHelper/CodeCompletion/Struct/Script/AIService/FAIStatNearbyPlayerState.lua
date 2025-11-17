@@ -1,0 +1,5 @@
+---@class FAIStatNearbyPlayerState
+---@field PlayerState FAIStatPlayerState
+---@field WeaponState ULuaArrayHelper
+---@field EquipmentState ULuaArrayHelper
+---@field bVisible bool

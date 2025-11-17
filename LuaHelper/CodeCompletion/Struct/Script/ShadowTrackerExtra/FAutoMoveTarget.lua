@@ -1,0 +1,10 @@
+---@class FAutoMoveTarget
+---@field MechanicalArmType EMechanicalArmType
+---@field ForceMove bool
+---@field AutoMoveRot bool
+---@field TargetRotator FRotator
+---@field RotSpeed float
+---@field AutoMoveExtend bool
+---@field TargetExtend FVector
+---@field ExtendSpeed float
+---@field Finished bool

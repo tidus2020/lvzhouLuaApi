@@ -1,0 +1,8 @@
+---@class FSGLuaUnitTestReference
+---@field Str FString
+---@field Struct FSGLuaUnitTestReferenceInner
+---@field ArrayStruct ULuaArrayHelper
+---@field SetStruct ULuaSetHelper
+---@field MapKStruct ULuaMapHelper
+---@field MapVStruct ULuaMapHelper
+---@field MapKVStruct ULuaMapHelper

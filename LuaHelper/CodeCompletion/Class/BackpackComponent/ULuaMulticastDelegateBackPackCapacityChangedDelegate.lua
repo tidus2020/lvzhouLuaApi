@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateBackPackCapacityChangedDelegate
+---@field Add:fun(Callback:fun(Capacity:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Capacity:float),DelegateWrapper:UObject)

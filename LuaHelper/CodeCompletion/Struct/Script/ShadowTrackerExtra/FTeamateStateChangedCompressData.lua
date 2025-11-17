@@ -1,0 +1,8 @@
+---@class FTeamateStateChangedCompressData
+---@field Location FVector_NetQuantize
+---@field View uint32
+---@field Roll uint8
+---@field Health float
+---@field HealthMax float
+---@field Temperature float
+---@field SignalHp float

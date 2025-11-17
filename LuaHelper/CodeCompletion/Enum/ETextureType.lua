@@ -1,0 +1,6 @@
+---@class ETextureType
+---@field Diffuse int32
+---@field Normal int32
+---@field RMA int32
+---@field FX int32
+---@field MASK int32

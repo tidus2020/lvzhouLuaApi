@@ -1,0 +1,6 @@
+---@class FBattleItemTimeLimitInfo
+---@field TimeLimitType ETimeLimitType
+---@field TimeStart float
+---@field TimeEnd float
+---@field CircleStart int32
+---@field CircleEnd int32

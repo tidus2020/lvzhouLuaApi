@@ -1,0 +1,6 @@
+---@class FZombieModeGuideInfo
+---@field isLanded bool
+---@field isMonsterWarning bool
+---@field isBossComing bool
+---@field isFortressCloseWarning bool
+---@field isFortressOpenWarning bool

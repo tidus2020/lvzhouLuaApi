@@ -1,0 +1,4 @@
+---@class UAIFormationDataMgr:UObject
+---@field UnRegisterAIFormationMember:fun(FormationMember:UAIFormationComponent,FormationID:int32):bool
+---@field RegisterAIFormationMember:fun(FormationMember:UAIFormationComponent,AutoFormedRadius:float):int32
+---@field GetInstance fun(World:UWorld,bCreateIfNull:bool):UAIFormationDataMgr

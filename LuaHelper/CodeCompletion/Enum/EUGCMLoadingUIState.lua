@@ -1,0 +1,3 @@
+---@class EUGCMLoadingUIState
+---@field MAP int32
+---@field MATERIAL int32

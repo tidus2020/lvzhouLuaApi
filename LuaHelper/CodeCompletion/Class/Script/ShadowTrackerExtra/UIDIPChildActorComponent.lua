@@ -1,0 +1,3 @@
+---@class UIDIPChildActorComponent:UChildActorComponent
+---@field Tag int32
+---@field ChildActorPath FString

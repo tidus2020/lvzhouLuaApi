@@ -1,0 +1,2 @@
+---@class FAIFollowStatusDebugInfo
+---@field CurveAnimation FString

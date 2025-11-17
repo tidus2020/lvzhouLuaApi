@@ -1,0 +1,4 @@
+---@class FBPActorCollisionChannelCheckData
+---@field CollisionChannelIndex int32
+---@field Count int32
+---@field BPPathList ULuaArrayHelper

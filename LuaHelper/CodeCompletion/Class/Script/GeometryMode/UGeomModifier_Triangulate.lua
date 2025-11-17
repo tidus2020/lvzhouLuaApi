@@ -1,0 +1,1 @@
+---@class UGeomModifier_Triangulate:UGeomModifier_Edit

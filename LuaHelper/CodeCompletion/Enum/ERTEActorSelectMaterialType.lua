@@ -1,0 +1,11 @@
+---@class ERTEActorSelectMaterialType
+---@field None int32
+---@field Create int32
+---@field SelectNormal int32
+---@field SelectBind int32
+---@field SelectBindChild int32
+---@field SelectCombine int32
+---@field SelectCombineChild int32
+---@field OutBound int32
+---@field SelectLockMove int32
+---@field LockMove int32

@@ -1,0 +1,6 @@
+---@class FChunkInfoData
+---@field Guid FGuid
+---@field Hash uint64
+---@field ShaHash FSHAHashData
+---@field FileSize int64
+---@field GroupNumber uint8

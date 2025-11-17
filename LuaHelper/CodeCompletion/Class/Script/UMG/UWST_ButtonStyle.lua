@@ -1,0 +1,2 @@
+---@class UWST_ButtonStyle:UWigetSkinType
+---@field Value FButtonStyle

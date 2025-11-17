@@ -1,0 +1,6 @@
+---@class FItemGroupStatisticsData
+---@field SpotGroupType ESpotGroupType
+---@field AllGroupSpotCount int32
+---@field AllValidGroupSpotCount int32
+---@field AllSpotCount int32
+---@field AllValidSpotCount int32

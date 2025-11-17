@@ -1,0 +1,4 @@
+---@class EOPPathType
+---@field All int32
+---@field Avatar int32
+---@field Weapon int32

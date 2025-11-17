@@ -1,0 +1,3 @@
+---@class EDistributionMode
+---@field RandomDistribution int32
+---@field GridDistribution int32

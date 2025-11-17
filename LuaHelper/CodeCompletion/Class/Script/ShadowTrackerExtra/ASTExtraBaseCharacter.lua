@@ -1,0 +1,1907 @@
+---@class ASTExtraBaseCharacter:ASTExtraCharacter
+---@field IsAvailableForUpdatingPickUp:fun(bConsiderWrapper:bool,bConsiderBox:bool,bConsiderOB:bool):bool
+---@field EnterCreatingWeaponState:fun(bEnter:bool)
+---@field HasDyingUsingWeapon:fun():bool
+---@field OnRep_AvatarCustomSyncData:fun()
+---@field RemoveMoveRightInputRateLimit:fun(LimitKey:FName)
+---@field SetMoveRightInputRateLimit:fun(LimitKey:FName,MinRate:float,MaxRate:float,Priority:EMoveInputRateLimitPriority)
+---@field RemoveMoveForwardInputRateLimit:fun(LimitKey:FName)
+---@field SetMoveForwardInputRateLimit:fun(LimitKey:FName,MinRate:float,MaxRate:float,Priority:EMoveInputRateLimitPriority)
+---@field DyingCameraSensibilityDecrease:fun(InRate:FRotator):FRotator
+---@field ModifyControlRotation:fun(NewControlRotation:FRotator,DeltaTime:float):FRotator
+---@field CheckFaceRotationEnable:fun(NewControlRotation:FRotator,bEnableChangeBlendType:bool):EFaceRotCheckRetType
+---@field HandleNianSkillDamage:fun(Player:ACharacter,Monster:ACharacter,PlayerLoc:FVector,SkillRadius:float,bSkipDamage:bool,SkillActor:AActor)
+---@field RPC_Server_NianMonsterSkillReport:fun(Monster:ACharacter,ClientPlayLoc:FVector,Radius:float,bSkipDamage:bool,DamageCauser:AActor)
+---@field SetMeleeAttackLaunchMode:fun(bEnter:bool,LaunchTag:FName)
+---@field RPC_Server_CutParachute:fun()
+---@field OnRep_EnableCutParachute:fun()
+---@field SetCutParachutingFallingProtect:fun(InCutParachutingFallingProtect:bool)
+---@field SetEnableCutParachute:fun(InEnableCutParachute:bool)
+---@field MultiExecGMCommand:fun(cmd:FString)
+---@field GetRecycledPlayerUID:fun():FString
+---@field GetRecycledPlayerName:fun():FString
+---@field RevertToSafeMoveState:fun():bool
+---@field CallReplayTipsNotify:fun()
+---@field GetBuildSystemCom:fun():UBuildSystemComponent
+---@field GetStandActorLocation:fun():FVector
+---@field BPPlay3DAudioAtLocation:fun(EventName:FString)
+---@field Play3DAudioAtLocation:fun(EventName:FString)
+---@field SetIsOperatingMachineForceFPP:fun(bIsForceFPP:bool)
+---@field IsOperatingMachineForceFPP:fun():bool
+---@field IsSimulateNoRecentlyRendered:fun():bool
+---@field OnAbilityHandleListLoaded:fun(ItemHandles:ULuaArrayHelper,AsyncLoadID:int32)
+---@field OnRep_EnableWeaponAbilityDataArray:fun()
+---@field Server_OnEnableWeaponAbility:fun(Enable:bool,Handle:UBackpackWeaponAbilityHandle)
+---@field ContainsWeaponAbility:fun(AbilityID:int32):bool
+---@field GetWeaponAbilityIndex:fun(AbilityID:int32):int32
+---@field OnRefreshCharacterGARole:fun(character:ASTExtraBaseCharacter)
+---@field CharacterUpdateGARepData:fun()
+---@field OnRep_CharacterGARepData:fun()
+---@field OnLeaveLaunchAntiCheat:fun()
+---@field OnEnterLaunchAntiCheat:fun(XYVelocity:float,ZVelocity:float,bXYOverride:bool,bZOverride:bool)
+---@field ClientFlushLevelStraming:fun()
+---@field IsEnableDynamicBaseOpenSimulateMovementTickOptimize:fun():bool
+---@field SetEnableDynamicBaseOpenSimulateMovementTickOptimize:fun(Value:bool)
+---@field HandlePlayerInventoryWeaponChange:fun(Slot:ESurviveWeaponPropSlot)
+---@field ProcessPendingReplicatedMovement:fun()
+---@field OnPostNetDriverTickDispatch:fun()
+---@field IsEnableReplicatedMovementOptimize:fun(bCheckCVar:bool):bool
+---@field SetEnableReplicatedMovementOptimize:fun(Value:bool)
+---@field OnRep_IllegalDropItemTime:fun()
+---@field OnRep_IllegalAirAttackTime:fun()
+---@field OnRep_IllegalTransfromTime:fun()
+---@field OnRep_IllegalDanceTime:fun()
+---@field OnRep_IllegalMoveState:fun()
+---@field ReportMyselfIllegalTeam:fun(BeginTims:int64)
+---@field ClientTickCheckIllegalTeam:fun(DelayTimes:float)
+---@field OnOthersVisibilityChanged:fun(ChangedToVisible:ULuaArrayHelper,ChangedToInvisible:ULuaArrayHelper)
+---@field EndRepTimesCount:fun()
+---@field StartRepTimesCount:fun(DeltaTime:float)
+---@field OnRep_ReplicateMovement:fun()
+---@field HandleReserveClientRPC:fun(ReserveParam:FString,ReserveActor:AActor)
+---@field ReserveClientRPC:fun(ReserveParam:FString,ReserveActor:AActor)
+---@field ReserveServerRPC:fun(ReserveParam:FString,ReserveActor:AActor)
+---@field HandleClientResponseVerifyPoseState:fun(ClientPoseState:ESTEPoseState,ServerPoseState:ESTEPoseState)
+---@field OnRep_ToClientScopeZoomValue:fun()
+---@field OnRep_CriticalVerifyFailedCountRepOnReplay:fun()
+---@field CheckDelayKillReportOnPostDamage:fun(ShootID:int32,ImpactPoint:FVector,HitLocalFrame:int32,Killer:ASTExtraBaseCharacter)
+---@field GetLocalPlayerMoveCacheDataByFrame:fun(FrameID:int32,OutCacheData:FLocalPlayerMoveCacheData):bool,FLocalPlayerMoveCacheData
+---@field PushLocalPlayerMoveCacheData:fun(CacheData:FLocalPlayerMoveCacheData)
+---@field InitLocalPlayerMoveCacheData:fun()
+---@field OnCallServerMove:fun(SendLocation:FVector)
+---@field RPC_OwnerClient_FlushPlayerHealthChangeHistoryNew:fun(ChangeHistory:ULuaArrayHelper)
+---@field RPC_OwnerClient_FlushPlayerHealthChangeHistory:fun(ChangeHistory:ULuaArrayHelper)
+---@field SetTeammateForbidRecoverServer:fun(bForbid:bool,ForbidKey:FString,bForceClearAllKey:bool)
+---@field SetTeammateForbidOBTransformServer:fun(bForbid:bool,ForbidKey:FString,bForceClearAllKey:bool)
+---@field OnRep_ObservedItemList_OnReplay:fun()
+---@field OnPlayerItemListUpdate:fun()
+---@field OnPlayerItemUpdate:fun(handle:UItemHandleBase)
+---@field ActivityActorFindNearByPoint:fun(OutLocation:FVector,ActivityBaseActor:AActor,Radius:float,TryFindLocNum:uint8):bool,FVector
+---@field CharacterFindNearByPoint:fun(OutLocation:FVector,Radius:float,TryFindLocNum:uint8):bool,FVector
+---@field FindRandomPositionNearByTest:fun(OutLocation:FVector,Radius:float,TryFindLocNum:uint8):bool,FVector
+---@field FindRandomPositionNearBy:fun(OutLocation:FVector,Radius:float,TryFindLocNum:uint8):bool,FVector
+---@field HiddenMySelf:fun(bIsNewHidden:bool)
+---@field OnRep_Redundant_ModeAvatarFeature:fun()
+---@field OnRep_Redundant_FaceState:fun()
+---@field OnRep_Redundant_FaceData:fun()
+---@field OnRep_Redundant_ThrowComponent_ThrowObjectData:fun(PrevData:FThrowObjectData)
+---@field OnRep_Redundant_NetFacialEmoteData:fun()
+---@field OnRep_Redundant_NetEmoteData:fun()
+---@field OnRep_Redundant_GlideGlobalVisible:fun()
+---@field OnRep_Redundant_PlayerBackPackCapacity:fun()
+---@field OnRep_Redundant_AvatarSyncData:fun()
+---@field SubmitMeleeAttackHitResult:fun(SubmitInfo:FMeleeAttackDamageSubmitInfo)
+---@field UpdateCheckPlayerStateCharacter:fun()
+---@field LerpFOV:fun(TargetFOV:float,Enable:bool)
+---@field GetScaleProneHalfHeight:fun():float
+---@field GetScaleCrouchHalfHeight:fun():float
+---@field GetScaleStandHalfHeight:fun():float
+---@field OnShoot:fun(Weapon:ASTExtraWeapon)
+---@field IsClientSwitchSuitEnabled:fun():bool
+---@field ClearCustomNetRelevantInterface:fun()
+---@field RemoveCustomNetRelevantInterface:fun(Interface:TScriptInterface)
+---@field AddCustomNetRelevantInterface:fun(Interface:TScriptInterface)
+---@field RPC_Client_ApplyVelocityOnVehicle:fun(Velocity:FVector,PushOnHeight:float)
+---@field SetShowWeapon:fun(InShowWeaponSlot:ESurviveWeaponPropSlot)
+---@field SetHideWeapon:fun(InHideWeaponSlot:ESurviveWeaponPropSlot)
+---@field OnRep_ShowWeaponSlot:fun(PreviousSlot:ESurviveWeaponPropSlot)
+---@field OnRep_HideWeaponSlot:fun(PreviousSlot:ESurviveWeaponPropSlot)
+---@field ReportItemEquipmentInfo:fun(SlotID:int32,EquipmentInfo:FString)
+---@field ReportItemAvatarInfo:fun(SlotType:EAvatarSlotType,EquipmentInfo:FString)
+---@field ReportWeaponSlotDataChange:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field OnExitCirclePainVolume:fun(Msg:FString)
+---@field UpdateCirclePainVolumeStatus:fun(bIgnoreParachuting:bool)
+---@field OnEnterCirclePainVolume:fun(Msg:FString,bIgnoreParachuting:bool)
+---@field GetBisAllTeammateDiedWithPawn:fun():bool
+---@field GetBisAllTeammateDied:fun():bool
+---@field OnSwitchPersonPerspective:fun(bIsFPP:bool)
+---@field LocalExitCustomFlying:fun()
+---@field LocalEnterCustomFlyingInServerMove:fun(Mode:ECustomFlyingMoveMode,MoveFlag:ECustomFlyingMoveFlag):bool
+---@field LocalEnterCustomFlying:fun(Mode:ECustomFlyingMoveMode,MoveFlag:ECustomFlyingMoveFlag):bool
+---@field ExitCustomFlying:fun()
+---@field CanEnterCustomFlying:fun(Mode:ECustomFlyingMoveMode,MoveFlag:ECustomFlyingMoveFlag):bool
+---@field EnterCustomFlying:fun(Mode:ECustomFlyingMoveMode,MoveFlag:ECustomFlyingMoveFlag):bool
+---@field UGC_TakeDamageOverrideEvent:fun(Damage:float,DamageType:EDamageType,EventInstigator:AController,DamageCauser:AActor,Hit:FHitResult):float @ 重载伤害事件，返回值为修改后的伤害;生效范围S;@return 修改后伤害值;@param Damage 伤害类型;@param DamageType 造成伤害的玩家;@param EventInstigator 造成伤害的玩家;@param DamageCauser 把该角色淘汰的玩家;@param Hit 伤害命中信息
+---@field UGC_PlayerDeadEvent:fun(Killer:AController,DamageType:EDamageType) @ 玩家死亡事件;生效范围SC;@param Killer 把该角色淘汰的玩家;@param DamageType 伤害类型
+---@field UGC_PlayerPickUpEvent:fun() @ 玩家拾取事件;生效范围SC
+---@field UGC_LeavePawnStateEvent:fun(PawnState:EPawnState) @ 离开某个PawnState事件;生效范围SC;@param PawnState 离开的PawnState
+---@field UGC_EnterPawnStateEvent:fun(PawnState:EPawnState) @ 进入某个PawnState事件;生效范围SC;@param PawnState 进入的PawnState
+---@field UGC_CloseScopeEvent:fun() @ 开镜结束事件;生效范围C
+---@field UGC_OpenScopeEvent:fun() @ 开镜事件;生效范围C
+---@field UGC_ReloadEndEvent:fun() @ 换弹结束事件;生效范围SC
+---@field UGC_ReloadStartEvent:fun() @ 开始换弹事件;生效范围SC
+---@field UGC_WeaponSwitchEvent:fun() @ 切换武器事件;生效范围C
+---@field UGC_WeaponStopFireEvent:fun() @ 停火调用事件;生效范围SC
+---@field UGC_WeaponStartFireEvent:fun(isAuto:ESTEWeaponShootType) @ 开火调用事件，仅在按下开火时调用一次;生效范围SC;@param isAuto 是否自动开火
+---@field UGC_EquipWeaponEvent:fun(Slot:ESurviveWeaponPropSlot) @ 装备武器事件，仅装备在身上，非当前手持武器;生效范围SC;@param UsingWeaponSlot 当前武器插槽;@param LastSlot 上次武器插槽
+---@field UGC_ChangeCurrentUsingWeaponEvent:fun(UsingWeaponSlot:ESurviveWeaponPropSlot,LastSlot:ESurviveWeaponPropSlot) @ 当前武器变化事件;生效范围SC;@param UsingWeaponSlot 当前武器插槽;@param LastSlot 上次武器插槽
+---@field UGC_WeaponBulletHitEvent:fun(ShootWeapon:ASTExtraShootWeapon,Bullet:ASTExtraShootWeaponBulletBase,HitInfo:FHitResult) @ 子弹命中事件;生效范围SC;@param ShootWeapon 射击武器;@param Bullet 子弹;@param HitInfo 命中信息
+---@field UGC_WeaponShootBulletEvent:fun(ShootWeapon:ASTExtraShootWeapon,Bullet:ASTExtraShootWeaponBulletBase) @ 发射子弹事件;生效范围C;@param ShootWeapon 射击武器;@param Bullet 子弹
+---@field OnRep_WeaponSightStateChanged:fun()
+---@field SetWeaponSightStateServer:fun(IsOpenWeaponSight:bool)
+---@field SetWeaponSightStateLocal:fun(IsOpenWeaponSight:bool)
+---@field SetWeaponSightState:fun(IsOpenWeaponSight:bool)
+---@field ServerHandleForceClearClientCreateWeaponCacheLocal:fun()
+---@field CheckInitShootWeaponShootIDAndClipID:fun()
+---@field HandleCurWeaponMeshUnVisible:fun()
+---@field CheckPickupAvailableActorPoolMissInternal:fun(TargetActor:AActor,PickUpComp:UPickupManagerComponent,OutInfo:FString):FString
+---@field CheckSwitchWeaponStateLeak:fun(DeltaTime:float)
+---@field CheckAutoFire:fun(DeltaTime:float)
+---@field CheckPickupAvailableActorPoolMiss:fun(DeltaTime:float)
+---@field CheckPlayerHitBoxPositionOffset:fun(DeltaTime:float)
+---@field CheckCurWeaponMeshVisibleCondition:fun():bool
+---@field CheckCurWeaponMeshVisibleInner:fun(Weapon:ASTExtraWeapon,TargetMesh:UMeshComponent):FString
+---@field CheckCurWeaponMeshVisible:fun(DeltaTime:float)
+---@field RPC_Client_PickUpListDataReport:fun(FailedListWrapper:APickUpListWrapperActor)
+---@field RPC_Server_PlayerPickUpErrorRsp:fun(ListWrapper:APickUpListWrapperActor,InstanceID:int32,TypeSpesificID:int32,Count:int32,bInUIList:bool,SearchTargetData:ULuaArrayHelper,ListWrapperData:ULuaArrayHelper)
+---@field RPC_Client_PlayerPickUpErrorReq:fun(ListWrapper:APickUpListWrapperActor,InstanceID:int32,TypeSpesificID:int32,Count:int32)
+---@field SetGravityScale:fun(NewGravity:float)
+---@field OnRep_CurrentGravityScale:fun()
+---@field SafetyTeleportTo:fun(TargetPos:FVector,TargetRot:FRotator)
+---@field CheckDisableImpact:fun(_FinalImpactResult:FHitResult):bool
+---@field GetFieldLogicLinearVelocity:fun():FVector
+---@field HasFieldLogicLinearVelocityNode:fun():bool
+---@field GetSimulatedVelocity:fun():FVector
+---@field GetAdditiveVelocity:fun():FVector
+---@field ClearAdditiveVelocity:fun(AdditiveVelocityID:int32)
+---@field SetAdditiveVelocity:fun(InAdditiveVelocity:FVector):int32
+---@field IsVelocitySimulated:fun():bool
+---@field MarkAnimInstanceChanged:fun()
+---@field CheckAnimInstanceChange:fun()
+---@field OnRep_Breath:fun(Prev:float)
+---@field OnJumpZSpeedChanged:fun(InAttrName:FName,CurValue:float)
+---@field OnJumpCountLimitChanged:fun(InAttrName:FName,CurValue:float)
+---@field OnRep_JumpZSpeed:fun(PrevJumpZSpeed:FGameAttributeProperty)
+---@field OnRep_JumpCountLimit:fun(PrevJumpCountLimit:FGameAttributeProperty)
+---@field OnRep_RescueOtherDurationRate:fun(PrevRescueOtherDurationRate:FGameAttributeProperty)
+---@field OnRep_UGCGeneralMoveSpeedScale:fun(PrevUGCGeneralMoveSpeedScale:FGameAttributeProperty)
+---@field OnRep_CoverAllAvatarMeshInfo:fun()
+---@field GetUGCGeneralMoveSpeedScale:fun():float
+---@field UGCRecoverAvatarMesh:fun()
+---@field UGCSetCharacterMeshCoverAvatarMesh:fun(InMesh:USkeletalMesh)
+---@field GetActivityMoveSpeedScale:fun():float
+---@field SetActivityMoveSpeedScale:fun(speed:float)
+---@field UpdateUGCMoveSpeedScale:fun()
+---@field GetUGCMoveSpeedScale:fun():float
+---@field ResetUGCMoveSpeedScale:fun()
+---@field SetUGCMoveSpeedScaleByName:fun(Scale:float,AttrModifyItemName:FString)
+---@field GetUGCMoveSpeedScaleByName:fun(AttrModifyItemName:FString):float
+---@field SetSwimSpeedScale:fun(Scale:float)
+---@field GetSwimSpeedScale:fun():float
+---@field SetProneSpeedScale:fun(Scale:float)
+---@field GetProneSpeedScale:fun():float
+---@field SetCrouchSpeedScale:fun(Scale:float)
+---@field GetCrouchSpeedScale:fun():float
+---@field SetSpeedScaleUGC:fun(Scale:float)
+---@field GetSpeedScaleUGC:fun():float
+---@field SetEnergySpeedScaleUGC:fun(Scale:float)
+---@field GetEnergySpeedScaleUGC:fun():float
+---@field SetSprintSpeedScale:fun(Scale:float)
+---@field GetSprintSpeedScale:fun():float
+---@field GetJumpHeight:fun():float
+---@field SetJumpHeightModifier:fun(NewModifier:float)
+---@field GetSwimSpeedModifier:fun():float
+---@field SetSwimSpeedModifier:fun(NewModifier:float)
+---@field GetMoveSpeedModifier:fun():float
+---@field SetMoveSpeedModifier:fun(NewModifier:float)
+---@field GetHealthMax:fun():float
+---@field SetHealthMax:fun(NewHealthMax:float,bAllowHealthReduce:bool)
+---@field GetHealth:fun():float
+---@field SetHealth:fun(NewHealth:float,Reason:ERecoveryReasonType)
+---@field OverrideDamageValueWhenTakeDamage:fun(Damage:float,DamageType:int32,EventInstigator:AController,DamageCauser:AActor,Hit:FHitResult):float
+---@field OnRep_bIgnoreBlueCircle:fun()
+---@field SetIgnoreBlueCircle:fun(bIgnore:bool)
+---@field IsNotRelevantInScript:fun(RealViewer:AActor,ViewTarget:AActor,SrcLocation:FVector):bool
+---@field GetActorFeatureSetType:fun():EFeatureSetType
+---@field GetPersistentRole:fun():ENetRole
+---@field ReadDefaultFov:fun()
+---@field SetCameraDataEnable:fun(CameraDataType:ECameraDataType,IsEnable:bool)
+---@field CheckActivitySyncData:fun()
+---@field OnRep_CurrentNetCullDistanceSquared:fun()
+---@field OnPostFlushHealthChangeHistoryOnServer:fun()
+---@field OnFlushHealthChangeHistoryOnClient:fun(ChangeHistory:ULuaArrayHelper)
+---@field RefreshPlayerMeshPCShadowConfig:fun()
+---@field ShouldClearWeaponDelegatesOnRecycleInner:fun():bool
+---@field ShouldClearWeaponDelegatesOnRecycle:fun():bool
+---@field OnCharacterAvatarLoadFinish:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field SwitchWeaponModuleSystemModificationScheme:fun(ThemeID:int32)
+---@field TakeoutWeapons:fun()
+---@field PackupWeapons:fun()
+---@field ReportUIStyleDSException:fun()
+---@field GetPlayerPersistClientState:fun():UPersistClientStateComponent
+---@field GMTestUIStyleServer:fun(bSetUp:bool,UserWidgetStyle:UUserWidgetStyle)
+---@field SetUpUIStyleServer:fun(bSetUp:bool,UserWidgetStyle:UUserWidgetStyle)
+---@field ClearActivityActionServer:fun()
+---@field SetUpActivityActionServer:fun(bDo:bool,ActionName:ULuaArrayHelper,OwningActor:AActor):ULuaArrayHelper
+---@field SetUpUIMaskServer:fun(bSetUp:bool,param:FString)
+---@field SetUpSubViewTargetServer:fun(bSetUp:bool,TargetActor:AActor,BlendTime:float)
+---@field SetUpSubAnimInstanceServer:fun(bSetUp:bool,SubInstanceClass:UClass,SlotName:FName,OwningActor:AActor,SubAnimTypes:int32)
+---@field ReceiveAddRadialImpulse:fun(Origin:FVector,Radius:float,Strength:float,DamageTypeClass:UClass,bLinearFalloff:bool,bVelChange:bool)
+---@field GetAnimInstanceLOD:fun():int32
+---@field UnlockAnimInstanceLOD:fun(LODLevel:int32,ForceUpdate:bool,LockKeyName:FName)
+---@field LockAnimInstanceLOD:fun(LODLevel:int32,ForceUpdate:bool,LockKeyName:FName)
+---@field GetAnimInstanceBaseByPerspective:fun(bisFPP:bool,bIsNewFPP:bool):UAnimInstanceBase
+---@field GetExtraAnimInstanceBase:fun(bisFPP:bool,bIsNewFPP:bool):USTExtraAnimInstanceBase
+---@field GetActiveCameraRotation:fun():FRotator
+---@field GetActiveCameraLocation:fun():FVector
+---@field GetActiveCameraTransform:fun():FTransform
+---@field GetActiveCamera:fun():UCameraComponent
+---@field CanHearWeaponLockSound:fun():bool
+---@field ReportLocationError:fun()
+---@field CheckLocationError:fun():bool
+---@field CheckNearLocation:fun(TargetLoc:FVector,Range:float):bool
+---@field ClientSetActorLocation:fun(location:FVector,bDeactiveMov:bool)
+---@field SetClientLocationOrRotationAndAttach:fun(location:FVector,rotation:FRotator,AttachScene:USceneComponent,SocketName:FName)
+---@field SetClientLocationOrRotationToAutonomousProxy:fun(location:FVector,rotation:FRotator,setLoc:bool,setRot:bool,ResetVelocity:bool)
+---@field SetClientLocationOrRotationMulticast:fun(location:FVector,rotation:FRotator,setLoc:bool,setRot:bool,ResetVelocity:bool)
+---@field SetClientLocationOrRotation:fun(location:FVector,rotation:FRotator,setLoc:bool,setRot:bool,ResetVelocity:bool)
+---@field SetSimClientLocationOrRotation:fun(location:FVector,rotation:FRotator,setLoc:bool,setRot:bool)
+---@field DSTeleportToLocationOrRotation:fun(location:FVector,rotation:FRotator,setLoc:bool,setRot:bool,ResetVelocity:bool,bRecordTeleportInfo:bool)
+---@field CheckPickWeaponCanAutoUse:fun():bool
+---@field OnLoadActivityAnimationCompleted:fun(SoftObjectPath:FSoftObjectPath)
+---@field OnLoadActivityParticleCompleted:fun(SoftObjectPath:FSoftObjectPath,NeedOffset:bool)
+---@field OnLoadActivityAudioCompleted:fun()
+---@field Client_All_ShowActivityHPOverUI:fun(CurrentAH:int32,attacher:ASTExtraBaseCharacter,DamageDir:FVector)
+---@field TakeOtherDamage:fun(attacher:ASTExtraBaseCharacter,InDamageVal:float,DamageDir:FVector):bool
+---@field EnableStanbyAnim:fun(bIsEnable:bool)
+---@field PlayScreenEffects:fun(ParticleSystem:UParticleSystem,bIgnoreInterval:bool):UParticleSystemComponent
+---@field GetUAVState:fun():EUAVUseType
+---@field OnServerCheckWarnSoundUAV:fun(soundType:EUAVCharacterMsgType)
+---@field OnRep_SmoothNetUpdateRotationTime:fun()
+---@field ConversionESTExtraVehicleTypeToESVehAnimVehicleType:fun(InSTExtraVehicleType:ESTExtraVehicleType):ESVehAnimVehicleType
+---@field OnRep_ShowNicknameChangeEx:fun()
+---@field OnPlayerFinished:fun()
+---@field OnRep_SignalHPRemainingTime:fun()
+---@field OnRep_ShowRevivalPointIcon:fun()
+---@field DrawTraceEnemyLine:fun(StartPos:FVector,EndPos:FVector,bCanNotSeeTarget:bool)
+---@field OnRep_AIHostReplicatedBasedMovement:fun()
+---@field OnRep_AIHostReplicatedMovement:fun()
+---@field OnRep_AIReplicatedMovementMode:fun(LastReplicatedMovementMode:uint8)
+---@field ForceSetTargetWeaponBulletNumOnServer:fun(ShootWeapon:ASTExtraShootWeapon,BulletNum:int32)
+---@field SetTargetWeaponBulletNumToMaxOnServer:fun(ShootWeapon:ASTExtraShootWeapon,bCheckHasExtendDJ:bool,bCheckAndConsumeBullet:bool)
+---@field SetAllWeaponBulletNumToMaxOnServer:fun(bCheckHasExtendDJ:bool,bCheckAndConsumeBullet:bool)
+---@field ReceiveInitPlayerOrAI:fun(bInIsAI:bool)
+---@field BPLua_OnRepbIsAIHosting:fun()
+---@field OnRep_bIsAIHosting:fun()
+---@field OnRep_bIsAI:fun()
+---@field ShowInjuryScreenEffect:fun()
+---@field GetHearRadius:fun():float
+---@field GetExtraDamageBySignalHP:fun(InDamge:float,EventInstigator:AController):float
+---@field ResetSignalOnServer:fun(bRescued:bool)
+---@field HandleClientNetShutDownOnShowResultUI:fun()
+---@field UpdateCurrentShootWeaponTick:fun()
+---@field ForceSwitchWeaponBySlotOnServer:fun(Slot:ESurviveWeaponPropSlot,bUseAnimation:bool,SwitchWeaponFlag:int32)
+---@field UnRegisterPlayerPickUpList:fun()
+---@field RegisterPlayerPickUpList:fun()
+---@field GetWeaponShotIgnoreTargetList:fun(ShootWeapon:ASTExtraShootWeapon,ShootRot:FRotator,bLineTrace:bool):ULuaArrayHelper
+---@field CalShootTargetLocationBP:fun(OwnerShootWeapon:ASTExtraShootWeapon,ShootRot:FRotator,Ret:FVector):FVector
+---@field GetShootLineTraceExtraIgnoreActors:fun(OwnerShootWeapon:ASTExtraShootWeapon,ShootRot:FRotator):ULuaArrayHelper
+---@field IsGivenCameraMode:fun(CamMode:EPlayerCameraMode):bool
+---@field ReceiveLocalEquipWeapon:fun(Weapon:ASTExtraWeapon,slot:ESurviveWeaponPropSlot)
+---@field OnPostGetWeapon:fun(Weapon:ASTExtraWeapon)
+---@field OnPostEquipOrUnEquipWeapon:fun(Weapon:ASTExtraWeapon,bEquip:bool)
+---@field PostLocalEquipWeaponLeanInOutBP:fun(Weapon:ASTExtraWeapon,slot:ESurviveWeaponPropSlot)
+---@field GetCurrentWeapon:fun():ASTExtraWeapon
+---@field NotifyClientStopFire:fun()
+---@field GetCurrentFOV:fun():float
+---@field GetOutlineType:fun():int32
+---@field SetEnableOutline:fun(bEnable:bool)
+---@field GetExtraDisplayMeshComps:fun():ULuaArrayHelper
+---@field RefreshAvatar:fun(SlotType:int32,isEquipped:bool)
+---@field GetCorpName:fun():FString
+---@field IsTeammateWith:fun(InPC:ASTExtraPlayerController):bool
+---@field ShouldShowCommonData:fun():bool
+---@field ShouldShowLiked:fun():bool
+---@field ShouldShowEnjoyCard:fun():bool
+---@field ShouldShowCorp:fun():bool
+---@field ShouldShowMedal:fun():bool
+---@field ShouldShowPassCardBuyType:fun():bool
+---@field ShouldShowAnchor:fun():bool
+---@field ShouldShowHeadWidget:fun():bool
+---@field RefreshHeadWidget:fun(IsAdd:bool,InParam:int32)
+---@field OnRep_CharacterFallingVelocityZFactor:fun()
+---@field GetCharacterXYPlaneVelocity:fun():float
+---@field ClearClientJump:fun()
+---@field GMTestZengzuo:fun()
+---@field HideNightVisionFrame:fun()
+---@field ShowNightVisionFrame:fun()
+---@field EquipZoomScope:fun(WeaponID:int32,ScopeID:int32)
+---@field SetParachuteServerAuthorized:fun()
+---@field SetExitingParachute:fun(ExitParachute:bool)
+---@field IsExitingParachute:fun():bool
+---@field RPC_Client_ReportPlayerKillFlow:fun(killedPlayer:ASTExtraBaseCharacter)
+---@field HaveAngledSight:fun():bool
+---@field IsUseWeaponSight:fun():bool
+---@field IsNormalSight:fun():bool
+---@field IsAngledSight:fun():bool
+---@field GetFPPComp:fun():UBaseFPPComponent
+---@field HandleOpenPickUpBoxAction:fun()
+---@field ServerNightVisionUse:fun(bUse:bool)
+---@field UpdateNightVisionRenderState:fun()
+---@field UpdateNightVisionUse:fun(InIgnoreController:bool)
+---@field IsDisableNightVision:fun(InType:ENightVisionType):bool
+---@field IsExistNightVision:fun(InType:ENightVisionType):bool
+---@field IsOpenNightVision:fun(InType:ENightVisionType):bool
+---@field DisableNightVisionMulti:fun(InType:ENightVisionType,InDisableType:ENightVisionDisableType,InAddDisable:bool)
+---@field DisableNightVision:fun(InType:ENightVisionType,InAddDisable:bool,InDisableType:ENightVisionDisableType)
+---@field RemoveNightVision:fun(InType:ENightVisionType)
+---@field AddNightVision:fun(InType:ENightVisionType)
+---@field OnRep_DisableNightVisionTypes:fun()
+---@field OnRep_NightVisionTypes:fun()
+---@field OnRep_bNightVisionUseTest:fun()
+---@field OnRep_bNightVisionUse:fun()
+---@field GetIsOldFPPAnimMode:fun():bool
+---@field GetEnableNewFPPMode:fun():bool
+---@field GetNewFPPControllerComponent:fun():UNewFPPControllerComponent
+---@field GetIsNewFPP:fun():bool
+---@field GetIsFPP:fun():bool
+---@field GetSkinIdByItemId:fun(ItemId:int32,BattleItemDataList:ULuaArrayHelper):int32
+---@field CustomSetEquipmentData:fun():FEquipmentData
+---@field SetFreeCameraStateSever:fun(bEnterFreeCamera:bool)
+---@field DoFootEffectTarget:fun(bStart:bool)
+---@field IsValidFootEffectTarget:fun(OutEnd:FVector):bool,FVector
+---@field IsValidPaintDecalTarget_Simple:fun():bool
+---@field IsDetectingPaintDecalTarget:fun():bool
+---@field CheckCanPaintDecalOnServer:fun():bool
+---@field OnDetectPaintDecalTarget:fun(bStart:bool)
+---@field DoDetectPaintDecalTarget:fun(bStart:bool)
+---@field IsValidPaintDecalTarget:fun(OutvalidationType:EPaintDecalTargetValidationType,OutStart:FVector,OutEnd:FVector):bool,EPaintDecalTargetValidationType,FVector,FVector
+---@field CanPaintDecal:fun(DecalId:int32):bool
+---@field ServerSendToLobbyServerUseGiftItem:fun(ItemId:int32,count:int32,receiver:ASTExtraBaseCharacter,bUseDirectly:bool)
+---@field ServerSendToLobbyServerUseItem:fun(ItemId:int32,count:int32,bUseDirectly:bool)
+---@field ClientPaintDecalResponse:fun(DecalID:int32,FancyDecalDyeNum:int32)
+---@field ServerRequestPaintDecal:fun(DecalId:int32,DecalData:FPlayerDecalData)
+---@field RequestPaintDecal:fun(DecalId:int32):bool
+---@field PlayEmoteClient:fun(EmoteId:int32)
+---@field GetIsPlayingEmote:fun():bool
+---@field GetEmoteHandle:fun(ItemID:int32):UBackpackEmoteHandle
+---@field OnInterruptCurrentEmote:fun()
+---@field HasItemFromBackPack:fun(InItemDefineID:int32):bool
+---@field IsPlayingEmoteSequence:fun():bool
+---@field OnPlayEmoteSequence:fun(PlayEmoteIDList:ULuaArrayHelper,Loop:bool)
+---@field CanDirectPlayEmoteWhenInterruptDuoActionPerformance:fun():bool
+---@field IsPlayingDuoActionPerformance:fun():bool
+---@field ServerCloseDuoActionPerformancePhotoUI:fun(InPlayerKey:int64,bFromUI:bool)
+---@field ServerInterruptDuoActionPerformance:fun()
+---@field ServerPlayDuoActionPerformance:fun(EmoteID:int32)
+---@field OnPlayEmote:fun(EmoteId:int32)
+---@field IsSkipSpawnDeadTombBox:fun(EventInstigater:AController):bool
+---@field CostEmoteSpecMotion:fun(IsCost:bool,ItemID:int32)
+---@field CanCollectPlayerRouteFlow:fun():bool
+---@field EndPlayerRoute:fun()
+---@field InitPlayerRouteFlow:fun()
+---@field UpdateDynamicHoldGunOption:fun()
+---@field PrintAIPolicyDecisionData:fun()
+---@field RPC_NetMulticast_HandlePlayerPickUpActor:fun(TargetZLoc:float)
+---@field UseSimulateView:fun():bool
+---@field GetEmergencyCallActor:fun():AEmergencyCallActor
+---@field ExecFollowTeammate:fun(Name:FString)
+---@field ServerCancelRideTogether:fun(TargetName:FString,bIgnoreStateCheck:bool)
+---@field ServerCancelFollow:fun()
+---@field ServerFollowTeammate:fun(Name:FString,bCheckCanBeFollowed:bool)
+---@field ClientShowAutoGroupParachuteTeamTips:fun(bDoGroupSuccessfully:bool)
+---@field ClientResponseFeedback:fun(Res:EInviteResponceType)
+---@field ClientSomeOneResponseMe:fun(BeInvitedName:FString,Res:EInviteResponceType,InivationType:EParachuteInvitationType)
+---@field ServerResponseInvite:fun(Someone:FString,Res:EInviteResponceType,InviteType:EParachuteInvitationType,NotAllowInvitedLater:bool)
+---@field RPC_CollideByTeamMate:fun(pOtherChar:ASTExtraBaseCharacter)
+---@field ClientSomeOneInviteMe:fun(SomeOne:FString,InvitationType:EParachuteInvitationType)
+---@field ServerInviteTeammate:fun(Name:FString,InvitationType:EParachuteInvitationType)
+---@field CancelRideTogether:fun(TargetName:FString,bIgnoreStateCheck:bool)
+---@field CancelFollow:fun()
+---@field FollowTeammate:fun(Name:FString,bCheckCanBeFollowed:bool)
+---@field TryFollowInitialParachuteLeader:fun(Name:FString)
+---@field ResponceInvite:fun(SomeOne:FString,Res:EInviteResponceType,InviteType:EParachuteInvitationType,NotAllowInvitedLater:bool)
+---@field InviteTeammate:fun(Name:FString,InvitationType:EParachuteInvitationType)
+---@field SetIsDuringTransferDriver:fun(bIsTransfer:bool)
+---@field SetIsDuringTransferLeader:fun(isTransfer:bool)
+---@field IsInFlyingTeam:fun():bool
+---@field GetLatestInviter:fun():FString
+---@field OnRep_ParachuteRideInvitationList:fun()
+---@field OnRep_FollowState:fun()
+---@field GetParachuteRideInvitationList:fun(ReturnValue:FParachuteRideInvitationList)
+---@field GetTeammateParachuteFollowStateList:fun(ReturnValue:ULuaArrayHelper)
+---@field GetParachuteFollowStateByPlayerIndex:fun(InPlayerIndex:int32):FParachuteFollowState
+---@field GetFollowerLocOffset:fun(follower:ASTExtraBaseCharacter):FVector
+---@field OnFollowStateChange:fun()
+---@field GetTeammateIndex:fun(Teammate:ASTExtraBaseCharacter):int32
+---@field GetPlayerTeamIndex:fun():int32
+---@field ForceCorrectClient:fun(Postion:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendServerMoveToClientReliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendServerMoveToClientUnreliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendClientMoveToServerReliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendClientMoveToServerUnreliabyNew:fun(Timestamp:float,Position:FVector_NetQuantize,Rotation:FRotator,Velocity:FVector_NetQuantize)
+---@field SendClientMoveToServerUnreliabyOld:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendClientMoveToServerUnreliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field STServerUpdateState_New:fun(InThrottleInput:FFloat_NetQuantize8,InSteeringInput:FFloat_NetQuantize8,State:int8,ControlRotation:FRotator)
+---@field STServerUpdateState:fun(InThrottleInput:float,InSteeringInput:float,State:int8,ControlRotation:FRotator)
+---@field RecordFinalParachuteLeader:fun()
+---@field SetEnableManualParachute:fun(bEnable:bool)
+---@field OnRep_ParaglidingMode:fun()
+---@field SetParaglidingMode:fun(NewParaglidingMode:bool)
+---@field OnRep_ReplicatedIsStartParachute:fun()
+---@field OnRep_ReplicatedMoveState_New:fun()
+---@field OnRep_ReplicatedMoveState:fun()
+---@field GetCharParachuteAnimListComponent:fun():UUAEChaParachuteAnimListComponent
+---@field OnRep_ReplicatedParachuteState:fun()
+---@field OnRep_DamageMagnifierIdx:fun()
+---@field MustGoDie:fun()
+---@field OnReconnectOnClient:fun()
+---@field SetDelayStateSwitchTime:fun(DelayTime:float)
+---@field InsertDelayStateRelation:fun(OldState:EPawnState,NewState:EPawnState)
+---@field OnRep_AngleSightRotOffsetChanged:fun()
+---@field HasAnyDynamicStates:fun(States:FGameplayTagContainer):bool
+---@field EnterStateFail:fun(state:EPawnState)
+---@field EnterServerState:fun(state:EPawnState)
+---@field LeaveServerState:fun(state:EPawnState,bForce:bool)
+---@field LeaveState:fun(state:EPawnState):bool
+---@field EnterState:fun(state:EPawnState):bool
+---@field StopAutonomousSprint:fun()
+---@field StopMove:fun()
+---@field LogWeaponsDataInWeaponManagerAndBackpack:fun()
+---@field ClientSetLeaveVehicleLocation:fun(LeaveLocation:FVector,Floor:UPrimitiveComponent)
+---@field ProcessDragonBoatDrumSeat:fun(enterDrumSeat:bool)
+---@field InDragonBoatDrumSeat:fun():bool
+---@field IsOnVehicleNotUAV:fun():bool
+---@field IsOnVehicle:fun():bool
+---@field ForceNetUpdateAttachmentReplication:fun()
+---@field HandleRemoteControlChanged:fun()
+---@field OnRep_CurRemoteControlPawn:fun()
+---@field HandleUnmannedVehicleChanged:fun()
+---@field OnRep_UnmannedVehicleSyncData:fun()
+---@field OnRep_CurrentVehicle:fun(LastVehicle:ASTExtraVehicleBase)
+---@field HandleUnmannedVehicleControlAnimLoadFinished:fun(InAnimType:ECharacterVehicleAnimType,Vehicle:ASTExtraVehicleBase,PlayRate:float)
+---@field RefreshCharacterMovementOnVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field ServerSendPreDetachFromVehicleToAllClinet:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType,LeavePos:FVector)
+---@field ServerSendPreAttachToVehicleToAllClinet:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType)
+---@field ChangeVehWeaponCameraData:fun(Enable:bool)
+---@field AsyncAnimOpenDoorCallback:fun(retAsset:UAnimationAsset)
+---@field OnOpenDoor:fun(door:APUBGDoor,doorState:int32)
+---@field ServerForceStopVaultBluePrint:fun()
+---@field ServerForceStopVaultCPP:fun()
+---@field PawnVaultStopBluePrint:fun()
+---@field PawnVaultStopCPP:fun()
+---@field PawnVaultServerStopCheckBluePrint:fun()
+---@field PawnVaultServerStopCheckCPP:fun()
+---@field PawnVaultAllBluePrint:fun(dis:float,height:float,length:float,VaultKey:FString,startPos:FVector,checkActor:AActor,crossblockMaxFall:float,crossblockMaxDis:float,hitpoint:FVector,movedir:FRotator)
+---@field PawnVaultAllCPP:fun(dis:float,height:float,length:float,VaultKey:FString,startPos:FVector,checkActor:AActor,CheckActorName:FName,crossblockMaxFall:float,crossblockMaxDis:float,hitpoint:FVector,movedir:FRotator)
+---@field PawnVaultServerBluePrint:fun(dis:float,height:float,length:float,VaultKey:FString,startPos:FVector,checkActor:AActor,crossblockMaxFall:float,crossblockMaxDis:float,hitpoint:FVector,WindowActor:AActor,movedir:FRotator)
+---@field PawnVaultServerCPP:fun(dis:float,height:float,length:float,VaultKey:FString,startPos:FVector,checkActor:AActor,CheckActorName:FName,crossblockMaxFall:float,crossblockMaxDis:float,hitpoint:FVector,WindowActor:AActor,movedir:FRotator)
+---@field VaultFailPawnBluePrint:fun(content:FString)
+---@field VaultFailPawnCPP:fun(content:FString)
+---@field FpsPawnVaultToAll:fun(startPos:FVector,topPos:FVector,crossblockMaxFall:float,crossblockMaxDis:float,isjump:bool,movedir:FRotator,blobkthick:float)
+---@field FpsPawnVaultToServer:fun(startPos:FVector,topPos:FVector,crossblockMaxFall:float,crossblockMaxDis:float,isjump:bool,movedir:FRotator,blobkthick:float)
+---@field ServerUpdateShovelingHoldState:fun(ishold:bool)
+---@field UpdateShovelingHoldStateRelease:fun()
+---@field UpdateShovelingHoldStatePressed:fun()
+---@field ClientStopShoveling:fun()
+---@field ClientCheckStartShovelingFail:fun()
+---@field ClientUpdateShovelingState:fun(StartPos:FVector,ShovelingRotation:FRotator,ConsecutivelyShovelingCount:int32)
+---@field ServerUpdateShovelingState:fun(StartPos:FVector,ShovelingRotation:FRotator,ConsecutivelyShovelingCount:int32,TimeStamp:float)
+---@field ServerMoveOldExRotator:fun(OldTimeStamp:float,OldAccel:FRotator_NetQuantize2,OldClientLoc:FVector_NetQuantize100,OldMoveFlags:uint8,OldClientRoll:uint8,OldView:uint32,OldClientMovementBase:UPrimitiveComponent,OldClientBaseBoneName:FName,OldClientMovementMode:uint8,OldExtraParams:FServerMoveExtraParams)
+---@field ServerMoveDualExRotator:fun(TimeStamp0:float,InAccel0:FRotator_NetQuantize2,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FRotator_NetQuantize2,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FServerMoveDualExtraParams)
+---@field ServerMoveExRotator:fun(TimeStamp:float,InAccel:FRotator_NetQuantize2,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FServerMoveExtraParams)
+---@field ServerMoveOldEx:fun(OldTimeStamp:float,OldAccel:FVector_NetQuantize10,OldClientLoc:FVector_NetQuantize100,OldMoveFlags:uint8,OldClientRoll:uint8,OldView:uint32,OldClientMovementBase:UPrimitiveComponent,OldClientBaseBoneName:FName,OldClientMovementMode:uint8,OldExtraParams:FServerMoveExtraParams)
+---@field ServerMoveDualEx:fun(TimeStamp0:float,InAccel0:FVector_NetQuantize10,PendingFlags:uint8,View0:uint32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,NewFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FServerMoveDualExtraParams)
+---@field ServerMoveEx:fun(TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,ExtraParams:FServerMoveExtraParams)
+---@field ClientAckGoodMove:fun(TimeStamp:float)
+---@field UpdateShovelingState:fun():bool
+---@field IsHideOnVehicle:fun():bool
+---@field getGalaxyComponent:fun():UGalaxyFaceUtils
+---@field ResetAvatarAssembleInfo:fun()
+---@field SetAvatarAssembleInfo:fun(InAvatarIDList:ULuaArrayHelper)
+---@field UnlockAvatarDisassemblingState:fun()
+---@field LockToAvatarDisassemblingState:fun():bool
+---@field UnlockAvatarAssemblingState:fun(InIsCheckDefaultFallback:bool)
+---@field LockToAvatarAssemblingState:fun():bool
+---@field UnLockAvatarAssemblingDisuseReason:fun(InLockDisuseReason:EBattleItemDisuseReason)
+---@field LockAvatarAssemblingDisuseReason:fun(InLockDisuseReason:EBattleItemDisuseReason):bool
+---@field GetAvatarAppearanceGender:fun():int32
+---@field getAvatarComponent:fun():UCharacterAvatarComponent
+---@field OnVehicleLaunchControlEffectFadeOutFinish:fun()
+---@field SetVehicleLaunchControlEffectData:fun(Data:FVehicleLaunchControlEffectData)
+---@field OnRep_VehicleLaunchControlEffectDataBP:fun()
+---@field OnRep_VehicleLaunchControlEffectData:fun()
+---@field ClientEnablePassengerCameraOffsetOnVehicle:fun(Enable:bool,InCameraDataType:ECameraDataType)
+---@field ServerClearAttachedPassengerCameraOffsetOnVehicle:fun()
+---@field ServerEnableAttachedPassengerCameraOffsetOnVehicle:fun(InName:ECameraDataType)
+---@field OnRep_CurActivePassengerAttachedCameraOffsetOnVehicleBP:fun()
+---@field OnRep_CurActivePassengerAttachedCameraOffsetOnVehicle:fun()
+---@field SetCrouchHalfHeight:fun(InputHalfHeight:float)
+---@field SetStandHalfHeight:fun(InputHalfHeight:float)
+---@field GetDyingRadius:fun():float
+---@field GetProneHalfHeight:fun():float
+---@field GetCrouchHalfHeight:fun():float
+---@field GetStandRadius:fun():float
+---@field GetStandHalfHeight:fun():float
+---@field CheckImmuneRadiation:fun():bool
+---@field SetEnergySpeedScale:fun(InEnergySpeedScale:float)
+---@field RemoveDynamicArmorPartCoverCfg:fun(RemoveCfg:FArmorPartCoverCfg)
+---@field AddDynamicArmorPartCoverCfg:fun(AddCfg:FArmorPartCoverCfg)
+---@field RemoveDynamicExtraDamageReduceCfg:fun(AttachmentID:FString)
+---@field AddDynamicExtraDamageReduceCfg:fun(AddCfg:FExtraDamageReduceCfg)
+---@field RemoveBodyPartDamageScale:fun(DamageType:EDamageType,InPosition:EAvatarDamagePosition)
+---@field GetBodyPartDamageScale:fun(DamageType:EDamageType,InPosition:EAvatarDamagePosition):float
+---@field SetBodyPartDamageScale:fun(DamageType:EDamageType,InPosition:EAvatarDamagePosition,InScale:float)
+---@field UpdateAttrRegisteredData:fun()
+---@field UpdateOverlapsMannually:fun()
+---@field BP_RegisterModifiedAttributes:fun()
+---@field GetTickDelayScopeInHandleValid:fun():bool
+---@field ShouldAutoScopeWhenPeek:fun():bool
+---@field AutoScopeWhenPeek:fun()
+---@field OnRep_PeekHasCollision:fun()
+---@field ServerSetPeekCollision:fun(HasCollision:bool)
+---@field StopPeek:fun()
+---@field LocalPeek:fun(Enable:bool,IsLeft:bool)
+---@field RPC_Client_VerifyPeekState:fun(PeekFrame:uint32,Enable:bool,IsLeft:bool,bForceSync:bool)
+---@field RPC_Multicast_SetPeekState:fun(Enable:bool,IsLeft:bool)
+---@field RPC_Server_TryPeek:fun(PeekFrame:uint32,IsLeft:bool,ButtonDown:bool,SprintStopPeek:bool,IgnoreAlreadyPeekCheck:bool,ForceStopPeek:bool)
+---@field NM_SetPeekState:fun(Enable:bool,IsLeft:bool)
+---@field ServerSetPeekState:fun(IsLeft:bool,ButtonDown:bool,SprintStopPeek:bool,IgnoreAlreadyPeekCheck:bool)
+---@field TryPeek:fun(IsLeft:bool,ButtonDown:bool,IsManual:bool,IgnoreAlreadyPeekCheck:bool)
+---@field RemoveSignalHPPredictShowData:fun(KeyString:FString):bool
+---@field AddSignalHPPredictShowData:fun(DataToAdd:FHealthPredictShowData)
+---@field AddHealthPredictShowDataValue:fun(KeyString:FString,ValueToAdd:float)
+---@field RemoveHealthPredictShowData:fun(KeyString:FString):bool
+---@field AddHealthPredictShowData:fun(DataToAdd:FHealthPredictShowData)
+---@field CanEnterState:fun(NewState:EPawnState):bool
+---@field CanChangeThrowMode:fun():bool
+---@field OnRep_EnergyAntiAgingTime:fun()
+---@field OnAttr_Energy:fun(PrevValue:float)
+---@field OnRep_EnergyChange:fun()
+---@field ResetCharacterEnergy:fun()
+---@field SetCharacterMaxEnergy:fun(InEnergyMax:float,InIsUpdatePhase:bool)
+---@field FreshEnergyPhaseEffact:fun()
+---@field AddOrRemoveBuffToEnergyPhaseEffact:fun(bAddBuff:bool,PhaseIndex:int32,BuffName:FName)
+---@field SetCharacterEnergy:fun(InEnergy:float)
+---@field GetEnergyCurrent:fun():float
+---@field GetCharacterEnergy:fun():FCharacterEnergyData
+---@field PlayMountAccessoriesSound:fun()
+---@field PlaySwitchSightSound:fun()
+---@field PlaySwitchFireModeSound:fun()
+---@field PlaySelfThrowAwayWeaponSound:fun()
+---@field IsWeaponSkinKillNeedReportBattleResult:fun(InCauserWeaponAvatarHandle:UBattleItemHandleBase):bool
+---@field CalculateKillDataAdditional:fun(KillerPlayer:ASTExtraBaseCharacter,VictimPlayer:ASTExtraBaseCharacter,RealKillerPlayerState:ASTExtraPlayerState,DamageCauser:AActor,AdditionalData:FKillDataAdditional)
+---@field HanlePlayerFinishPickUpTombBox:fun(WrapperItem:FPickUpWrapperItem,Count:int32,BoxType:EPickUpBoxType,OwnerUniqeID:int32)
+---@field IsSameCampWithLocal:fun():bool
+---@field SetHasCallGameModeKill:fun(bInHasCallGameModeKill:bool)
+---@field GetJoystickInputState:fun(OutJoystickInputState:FVector):FVector
+---@field GetMoveInputState:fun(OutMoveInputState:FVector):FVector
+---@field GetMoveInputLocalDir:fun():FVector
+---@field PutDownAllPropAndGenerateInventoryBox:fun(EventInstigater:AController,DamageEvent:FDamageEvent)
+---@field ClearSprintToProneDelayTimer:fun()
+---@field GetEmote:fun(itemDefineID:int32):FString
+---@field IsTeammateWithReplayTarget:fun():bool
+---@field IsReplayViewTarget:fun():bool
+---@field IsUsingGrenade:fun():bool
+---@field IsInNoWaterVolume:fun():bool
+---@field SetCheatSpeedModifier:fun(NewModifier:float)
+---@field OnRep_HandFolderRatio:fun()
+---@field SetDelayNotifyDeadEnd:fun(val:bool)
+---@field SetAnimParamCallingForRevival:fun(bIsCalling:bool)
+---@field SetAnimParamCarringState:fun(bEnter:bool,bCarried:bool)
+---@field SetAnimParamIsRescueing:fun(bIsRescuing:bool,bIsRescuingSelf:bool,bNeedCrouchWhenRescuing:bool)
+---@field SetAnimParamIsNearDeathStatus:fun(val:bool)
+---@field SetHandFoldRatio:fun(Ratio:int32,bSkipCheckTryLeanInOut:bool)
+---@field SetEightWayUniformSpeedEnabled:fun(bIsEnabled:bool)
+---@field GetMovementAttrModifier:fun(Value:float,Dir:int32,OutValue:FString,PoseType:ECharacterPoseType):bool,FString
+---@field SetPoseStateAttrModifierEnable:fun(InPoseState:ESTEPoseState,Enable:bool)
+---@field SetCharacterAttrModifierEnable:fun(ModifierName:FString,IsEnable:bool)
+---@field EnableAllMoveAttrModifier:fun()
+---@field DisableAllMoveAttrModifier:fun(PoseType:ECharacterPoseType)
+---@field RefreshHandFoldRatio:fun(Ratio:int32)
+---@field RefreshMoveAttrModifier:fun()
+---@field CheckOnMoveablePlatform:fun():bool
+---@field BlueprintUpdateMoveSpeed:fun(OutMaxSpeed:float):bool,float
+---@field GetDamageCameraShakeConfig:fun(Hit:FHitResult,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):UClass
+---@field SetHighWalkSpeed:fun(WalkSpeed:float)
+---@field RPC_Client_OnNearDeathRecordingNotify:fun(VictimName:FString,VictimUID:FString,SpectatorName:FString,AttackerUID:FString,bSpectatorIsAI:bool,bAttackerIsMLAI:bool)
+---@field RPC_Client_OnDeathStopRecordingNotify:fun(VictimName:FString,VictimUID:FString,SpectatorName:FString,AttackerUID:FString,bSpectatorIsAI:bool,bAttackerIsMLAI:bool,bForce:bool)
+---@field RPC_Client_OnDamageNotifyRecord:fun(DamagerID:int32,bAI:bool,fHealth:float,OtherHealthStatus:int32,ShootDistance:float,damageType:int32,CauserName:FName,ItemID:int32)
+---@field GetShootWeaponNameByWeapon:fun(itemDefineID:int32):FString
+---@field ClientOnPossessBy:fun(NewController:AController)
+---@field BroadcastOtherClientsDie:fun(Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageEvent:FDamageEvent,bIsPointDamage:bool)
+---@field OnBPMoneyChange:fun()
+---@field OnBPHealthChange:fun()
+---@field SetCanEnableRagdollOnce:fun(CanEnable:bool)
+---@field ResetPawnCollision:fun()
+---@field StopShoveling:fun()
+---@field Shoveling:fun()
+---@field EnableGameModeOverrideAttrs:fun()
+---@field IsEnterWaterSuface:fun():bool
+---@field IsSwimOnWaterSuface:fun():bool
+---@field IsNowUpWater:fun():bool
+---@field ClientSyncServerTagsChange:fun(newTags:ULuaArrayHelper,oldTags:ULuaArrayHelper)
+---@field SyncServerTagsChange:fun(newTags:ULuaArrayHelper,oldTags:ULuaArrayHelper)
+---@field ClientBulletLineTrace:fun(BornPos:FVector,EndPos:FVector,InstigatorCharacter:ASTExtraBaseCharacter)
+---@field BulletLineTrace:fun(BornPos:FVector,EndPos:FVector,MeshComp:UPrimitiveComponent,BulletActor:AActor)
+---@field IsLocalViewed:fun():bool
+---@field VaultStartPosNotifyBPToCpp:fun(isvaultting:bool,IsValidVault:bool,vaultCharacter:ASTExtraBaseCharacter,startPos:FVector)
+---@field SetIsAutoFollow:fun(val:bool,IFollowWho:ASTExtraBaseCharacter)
+---@field DynamicSetupMoveInputStateExRep:fun(bForceOpenWithReplay:bool)
+---@field OnRep_JoystickInputStateNormal8:fun()
+---@field ServerSetJoystickStateNormal8:fun(Input:FVector_NetQuantizeNormal8)
+---@field ServerSetMovementStateNormal8:fun(Input:FVector_NetQuantizeNormal8)
+---@field ServerSetJoystickState:fun(Input:FVector)
+---@field ServerSetMovementState:fun(Input:FVector)
+---@field IsVehicleHandleInFold:fun():bool
+---@field IsHandleInFold:fun():bool
+---@field HandleCheckGrenadeShowStateDelay:fun()
+---@field HandleAutoSwitchWeaponDelay:fun()
+---@field HandleConsumeItemSkillBreak:fun()
+---@field EnableCurrentWeaponInfiniteBullets:fun(bEnable:bool)
+---@field OnWeaponEquipmentUpdate:fun()
+---@field OnStateDisabled:fun(NewDisabledState:EPawnState)
+---@field OnStateLeave:fun(LeavedState:EPawnState)
+---@field OnStateEnter:fun(EnteredState:EPawnState)
+---@field OnStateInterrupted:fun(stateID:int32,interruptedBy:int32)
+---@field PreSkillCacheWeaponSolt:fun()
+---@field TriggerEntryEvent_Implementation:fun(EntryEvent:EUTSkillEntry):bool
+---@field GetSkillIndicesByTag:fun(Tag:FName):ULuaArrayHelper
+---@field CalculateActivityEventDistinctFlow:fun(InEventID:FTLog_ActivityEventType,InCount:int32)
+---@field CalculateActivityEventFlowExt:fun(EventID:int32,InCount:int32,ExtraParam:int32,Loc:FVector,Str:FString)
+---@field CalculateActivityEventFlow:fun(InEventID:FTLog_ActivityEventType,InCount:int32)
+---@field CalculatePickUpItemFlow:fun(SpesificID:int32,Count:int32,Location:FVector,SourceType:int32,AdditionalParam:int32)
+---@field GetPlayerStateSafety:fun():ASTExtraPlayerState
+---@field GetPlayerControllerInReplay:fun():ASTExtraPlayerController
+---@field SwitchBackToPreviousDiffSlotWeaponOnServer:fun()
+---@field DestroyGrenadeAndSwitchBackToPreviousWeaponOnServer:fun()
+---@field SpawnAndSwitchToGrenadeOnClient:fun(SpesificLogicGrenadeSlot:FName,GrenadeID:int32):ASTExtraWeapon
+---@field SpawnAndSwitchToGrenadeOnServer:fun(SpesificLogicGrenadeSlot:FName,GrenadeID:int32,UseSwitchAnim:bool):ASTExtraWeapon
+---@field SwitchWeaponBySlot:fun(Slot:ESurviveWeaponPropSlot,bUseAnimation:bool,bForceFinishPreviousSwitch:bool,ignoreState:bool,bAllowSwitch:bool,SwitchWeaponFlag:int32)
+---@field SetLastUseWeaponSlotOnServer:fun(Slot:ESurviveWeaponPropSlot)
+---@field GetThrowGrenadeMode:fun():EThrowGrenadeMode
+---@field GetRandomPutDownLocation:fun(OverrideFindPutDownPointZThreshold:float,ShouldPutDownOffset:bool):FVector
+---@field OnRep_ThrowGrenadeMode:fun(PrevMode:EThrowGrenadeMode)
+---@field ServerChangeThrowGrenadeMode:fun(ThrowMode:EThrowGrenadeMode)
+---@field SetThrowGrenadeMode:fun(ThrowMode:EThrowGrenadeMode)
+---@field IsNearDeath:fun():bool
+---@field TryToBroadcastFatalDamageEvent:fun(causer:AController,HSChangeMargin:int32,DamageEvent:FDamageEvent,IsHeadshot:bool,DamageCauser:AActor,deadToFinished:bool)
+---@field AddOneDamageCauserRecord:fun(causer:AController,HSChangeMargin:int32,DamageEvent:FDamageEvent,IsHeadshot:bool,DamageCauser:AActor)
+---@field IsHealthAlive:fun():bool
+---@field IsFatalDead:fun():bool
+---@field IsAlive:fun():bool
+---@field EscapePickUpWrapperActor:fun(Target:AActor,ItemData:FPickUpItemData,PickupAdditionalInfo:FEscapePickupAdditionalInfo,pickCount:int32)
+---@field PCSpecialPickUpWrapperActor:fun(Target:AActor,ItemData:FPickUpItemData,PickupAdditionalInfo:FCustomPickupAdditionalInfo,pickCount:int32)
+---@field PickUpWrapperActor:fun(Target:AActor,ItemData:FPickUpItemData,pickCount:int32)
+---@field ClientPrePickUpActorCheckVehicle:fun(Target:AActor,AdditionalParam:int32,PickCount:int32):bool
+---@field ClientPrePickUpActorCheck:fun(Target:AActor,AdditionalParam:int32,pickCount:int32):bool
+---@field PickUpActor:fun(Target:AActor,AdditionalParam:int32,pickCount:int32)
+---@field HandlePlayerPickUpActor:fun(WrapperActor:AActor,TargetZLoc:float)
+---@field HandlePlayerPoseChanged:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field GetPlayerVehAnimParam:fun(DeltaTime:float,ReturnValue:FAnimVehParamList)
+---@field GetPlayerJumpType:fun():ECharacterJumpType
+---@field CanPlayPairEmote:fun():bool
+---@field BornIslandFollowPlayEmoteSwitch:fun():bool
+---@field GlobalFollowPlayEmoteSwitch:fun():bool
+---@field EnableFollowPlayEmote:fun(Enable:bool)
+---@field OnFollowNearPlayerEmote:fun()
+---@field ServerAnimationSpawnActor:fun(AnimName:FName,ActorTemplateIndex:int32,Rotation:FQuat,RelativeLocation:FVector)
+---@field RefreshPersonPerspective:fun()
+---@field SetViewTargetAgainForOB:fun()
+---@field LocalSwitchPersonPerspective:fun(IsNewFPP:bool,IsUseLerp:bool,IsForceSwitch:bool,CustomCameraTypeName:FName,bIsEnableCustomCameraType:bool):bool
+---@field OnRep_CurrentCameraMode:fun()
+---@field DoRepOnceFPP:fun()
+---@field OnRep_IsFPPChanged:fun()
+---@field CheckCanSwitchPP:fun():bool
+---@field UnLockTPP:fun(LockReason:ELockTPPReason)
+---@field LockTPP:fun(LockReason:ELockTPPReason)
+---@field SetCurrentPersonPerspective:fun(IsNewFPP:bool,IsInitSetting:bool,bMustUpdateSetting:bool,bVehicleForceTPP:bool):bool
+---@field LocalHandlePlayerDisuseFixWeapon:fun(bCurIsFpp:bool)
+---@field RPC_Client_PlayerDisuseFixWeapon:fun(bCurIsFpp:bool)
+---@field ServerSetCurrentCameraMode:fun(InCameraMode:EPlayerCameraMode)
+---@field LocallySetCurrentCameraMode:fun(InCameraMode:EPlayerCameraMode)
+---@field IsCharacterSprinting:fun():bool
+---@field GetPlayerMovementDir:fun():FVector
+---@field ConvertCharacterPoseStateToPoseType:fun(InPoseState:ESTEPoseState):ECharacterPoseType
+---@field FillPlayerAnimRate:fun(InAnimList:FPlayerAnimList):FPlayerAnimList
+---@field PostGetPlayerAnimation:fun()
+---@field SetPlayerVehAnimationNeedUpdate:fun()
+---@field GetPlayerVehAnimation:fun(ReturnValue:FPlayerVehAnimList)
+---@field GetPlayerAnimationByEventType:fun(AnimEventType:ECharAnimEventType,AnimListOverride:ECharaAnimListType,PoseTypeOverride:ECharacterPoseType):FPlayerAnimData
+---@field GetPlayerAnimation:fun(ReturnValue:FPlayerAnimList)
+---@field ForceUpdateSpringArm:fun()
+---@field ForcePlayerUpdateAnimation:fun()
+---@field CheckPlayerNeedUpdateAnimation:fun(OutForceUpdateFlag:uint8):bool,uint8
+---@field HandleOnCharAnimLoadingFinished:fun()
+---@field ClearAnimListChild:fun(AnimLayer:EAnimLayerType)
+---@field SetAnimListComponentChild:fun(ChildComp:UUAECharAnimListCompBase,Add:bool,AddLayer:EAnimLayerType,AnimOverrideType:ECharacterAnimOverrideType)
+---@field GetCharacterParachuteComponent:fun():UCharacterParachuteComponent
+---@field GetCharacterRescueOtherComponent:fun():USTCharacterRescueOtherComp
+---@field GetCharacterNearDeathComponent:fun():USTCharacterNearDeathComp
+---@field GetCharacterMovementComponent:fun():USTCharacterMovementComponent
+---@field GetSpecificCharAnimComponent:fun(CompTagName:FName):UUAECharAnimListCompBase
+---@field GetCharacterAnimComponent:fun():UUAECharacterAnimListComponent
+---@field IsCarrierAI:fun():bool
+---@field GetCarrier:fun():ASTExtraCharacter
+---@field GetCarriedDeadBox:fun():APlayerTombBox
+---@field GetCarriedPawn:fun():ASTExtraBaseCharacter
+---@field ClearMoveAntiCheat:fun()
+---@field DelayMove:fun(time:float)
+---@field ResetCamera:fun()
+---@field OnRep_AKEventNotify:fun()
+---@field CheckSimulatePoseState:fun()
+---@field OnNotifyHurt:fun()
+---@field OnShowName:fun(_IsShow:bool,_Name:FString)
+---@field GMShowName:fun()
+---@field RefreshAllWeaponVisibility:fun()
+---@field UnequipWeaponFinish:fun()
+---@field DettachWeapon:fun()
+---@field UnequipWeapon:fun(slot:ESurviveWeaponPropSlot,bSwitchWeapon:bool)
+---@field EquipWeaponFinish:fun()
+---@field AttachWeapon:fun()
+---@field EquipWeapon:fun(slot:ESurviveWeaponPropSlot,bSwitchWeapon:bool)
+---@field OnCurEquipedShootWeaponChangeState:fun(LastState:EFreshWeaponStateType,State:EFreshWeaponStateType)
+---@field AddMoveOffSet:fun(forward:float,right:float,up:float)
+---@field ClearMoveInput:fun()
+---@field OnChangeCurrentUsingWeapon:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field ToggleCurWeaponMultiFunctionalShootModeType:fun()
+---@field SetWeaponShootType:fun(shootType:ESTEWeaponShootType,TargetWeapon:ASTExtraShootWeapon)
+---@field GetCurrentAdditionalWeaponSafety:fun():ASTExtraWeapon
+---@field GetWeaponManager:fun():UWeaponManagerComponent
+---@field GetCurrentWeaponSafety:fun():ASTExtraWeapon
+---@field PlayLocalShellDropFX:fun()
+---@field HandlePlayOperateItemSoundOnServer:fun(BankName:FString,SoundName:FString)
+---@field PlayOperateItemSound:fun(BankName:FString,SoundName:FString)
+---@field IsInEditor:fun():bool
+---@field SetAmbientRTPC:fun(RTPC:FString,Value:float)
+---@field SpawnFootprint:fun(FootprintType:EFootprintType)
+---@field GetSoundComponent:fun():UAkComponent
+---@field PlaySpecialAmbientSound:fun(TargetSound:UAkAudioEvent)
+---@field PlayAmbientSound:fun()
+---@field PlayShootWeaponSpecialSound:fun(SoundType:EWeaponSpecialSoundType,ShootWeapon:ASTExtraShootWeapon,TppSound:UAkAudioEvent,NewFppSound:UAkAudioEvent):int32
+---@field PlayPullBoltSound:fun()
+---@field PlayMagOUTSound:fun()
+---@field PlayMagINSound:fun()
+---@field PlayChangeMagazineSound:fun()
+---@field PlayLoadBulletSound:fun()
+---@field ReportFootStepException:fun(ErrorMsg:FString)
+---@field RecordFootstepSoundSkipReason:fun(Reason:int32,Extra:FString)
+---@field BPCheckFootStepSound:fun():bool
+---@field CheckFootstepSound:fun(DeltaTime:float)
+---@field PlayFootstepSound:fun(FootStepState:EFootStepState,DSNotifyLocation:FVector)
+---@field SearchGroundWrappersAndTombBoxes:fun(OutGroundWrappers:ULuaArrayHelper,OutTombBoxes:ULuaArrayHelper):bool,ULuaArrayHelper,ULuaArrayHelper
+---@field CustomFilterSearchedTombBoxs:fun(In:ULuaArrayHelper):ULuaArrayHelper,ULuaArrayHelper
+---@field SearchTombBoxes:fun():ULuaArrayHelper
+---@field SearchPickUpWrapperActors:fun(bIncludeWrapprsOnGround:bool,bIncludeWrapprsInBox:bool):ULuaArrayHelper
+---@field ClientForceStopAttack:fun(AttackKey:uint8)
+---@field ServerNotifyMeleeCombatCompRandomSeed:fun(Seed:int32)
+---@field ServerMeleeAttackRelease:fun()
+---@field ServerStartMeleeAttack:fun(AttachKey:uint8,bAttackOnce:bool)
+---@field OnRep_EndedAttackKey:fun()
+---@field OnRep_MeleeCombatPhaseInfo:fun()
+---@field OnRep_MeleeCombatHitInfo:fun()
+---@field ParsePlayerNameFromRemoteURL:fun(RemoteURL:FString):FString
+---@field BulletChange:fun()
+---@field OnRep_BreathAmmountChange:fun()
+---@field ReloadCurrentWeapon:fun():bool
+---@field OnRep_MoneyNotify:fun()
+---@field HandleWeaponOnShoot:fun()
+---@field RestoreMeshUpdateFlag:fun()
+---@field SaveMeshUpdateFlag:fun()
+---@field OnBeforeGetUp:fun()
+---@field DelayCustomDepth:fun(time:float)
+---@field OnUnEquipWeapon:fun()
+---@field OnEquipWeapon:fun(slot:ESurviveWeaponPropSlot)
+---@field OnStopFire:fun()
+---@field OnStartFire:fun(isAuto:ESTEWeaponShootType)
+---@field UpdatePoseCollisionShapes:fun(InPoseState:ESTEPoseState)
+---@field SetProneBoxOverlapEventEnable:fun(InIsEnable:bool)
+---@field UpdatePoseCollisionCpp:fun(curState:ESTEPoseState,preState:ESTEPoseState)
+---@field SimulatedUpdatePoseCollisionForceUpdateLocation:fun():bool
+---@field CheckCanStand:fun():bool
+---@field CheckCanCrouch:fun():bool
+---@field CheckSwitchPoseStateFailedResponseValidate:fun(FailedPoseState:ESTEPoseState,CurPoseState:ESTEPoseState):bool
+---@field SwitchPoseStateClient:fun(TargetCharacter:ASTExtraBaseCharacter,InPoseState:ESTEPoseState)
+---@field SwitchPoseStateFailedResponse:fun(TargetCharacter:ASTExtraBaseCharacter,FailedPoseState:ESTEPoseState,CurPoseState:ESTEPoseState)
+---@field SwitchPoseStateServer:fun(TargetCharacter:ASTExtraBaseCharacter,InPoseState:ESTEPoseState,TimeStamp:float)
+---@field SwitchPoseState:fun(state:ESTEPoseState,bIgnoreCD:bool,bIgnoreCheck:bool,ShouldShowPrompt:bool,IsTriggerByPressBtn:bool):bool
+---@field CheckPoseStateChange:fun(state:ESTEPoseState,ShouldShowPrompt:bool):bool
+---@field StopFireFilter:fun():bool
+---@field FixPawnCollisionResponses:fun()
+---@field StartFireFilter:fun():bool
+---@field PossessedBy:fun(NewController:AController)
+---@field MeleeReleased:fun()
+---@field Melee:fun(isforce:bool):bool
+---@field IsSameTeamWithPlayerState:fun(otherPS:APlayerState):bool
+---@field IsInFallingState:fun():bool
+---@field IsFirstPerson:fun():bool
+---@field IsProneMove:fun():bool
+---@field OnPlayerSwimStateChange:fun(bIsSwimming:bool)
+---@field UseVehWeaponView:fun(OldVehWeapon:ASTExtraShootWeapon,NewVehWeapon:ASTExtraShootWeapon)
+---@field SetIsAutoAimEnabled:fun(IsEnable:bool)
+---@field GetIsAutoAimEnabled:fun():bool
+---@field OpenScope:fun(IsOpenScope:bool)
+---@field BPResetCharacter:fun()
+---@field IsAllowScopeIn:fun():bool
+---@field Scoping:fun(NewType:ESTEScopeType)
+---@field ScopeOut:fun(NewType:ESTEScopeType,bIsOB:bool)
+---@field InvalidDelayScopeIn:fun()
+---@field DelayScopeIn:fun(DeltaTime:float):bool
+---@field ScopeIn:fun(NewType:ESTEScopeType,InCheckDelayFlag:int32):bool
+---@field OnScopeNotHandFold:fun()
+---@field OnScopeHandFold:fun()
+---@field ScopeInterrupt:fun(NewType:ESTEScopeType,ForceInterrupt:bool)
+---@field BPReceiveDamage:fun(Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor,DamageEventFlags:EDamageEventFlags)
+---@field BPReceiveMeleeDamage:fun(Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field BPReceivePointDamage:fun(Damage:float,DamageType:UDamageType,HitLocation:FVector,HitNormal:FVector,HitComponent:UPrimitiveComponent,BoneName:FName,ShotFromDirection:FVector,InstigatedBy:AController,DamageCauser:AActor,HitInfo:FHitResult)
+---@field BPReceiveRadialDamage:fun(DamageReceived:float,DamageType:UDamageType,Origin:FVector,Radius:float,HitInfo:FHitResult,InstigatedBy:AController,DamageCauser:AActor,ImpulseDir:FVector)
+---@field BPNotifyDeathEnd:fun(Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,KillingHitDamageType:UClass)
+---@field BPNotifyStartDying:fun(Killer:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,KillingHitDamageType:UClass)
+---@field BPDie:fun(KillingDamage:float,EventInstigator:AController,DamageCauser:AActor,KillingHitInfo:FHitResult,KillingHitImpulseDir:FVector,DamageEvent:FDamageEvent,IsClient:bool,IsPointDamage:bool,IsHeadShotDamage:bool,damageTypeID:int32)
+---@field BPTakeDamage:fun(Damage:float,EventInstigator:AController,DamageCauser:AActor,DamageEvent:FDamageEvent):float
+---@field GetActiveSpringArm:fun():USpringArmComponent
+---@field GetViewRotation:fun():FRotator
+---@field GotoDie:fun(EventInstigator:AController,DamageCauser:AActor,DamageEvent:FDamageEvent,_finalDamage:float,_hitImpulseDir:FVector,_hitInfo:FHitResult,bIsHeadShot:bool)
+---@field SyncComponentsActiveAndTickEnable:fun(ComponentClass:UClass)
+---@field SetComponentsActive:fun(ComponentClass:UClass,IsActive:bool)
+---@field ResetJumpZVelocity:fun()
+---@field SetJumpZVelocity:fun(JumpZVelocity:float)
+---@field IsDynamicMovementBase:fun(Component:UPrimitiveComponent):bool
+---@field HasDynamicMovementBase:fun():bool
+---@field OnGamemodeStateChanged:fun(State:FName)
+---@field OnGameEnterFightServer:fun()
+---@field OnGameEnterFightMulticast:fun()
+---@field ServerTriggerJump:fun()
+---@field GetIsTurning:fun(bOutIsTurning:bool,bOutIsTurningLeft:bool):bool:bool
+---@field CreateCapsuleComponentForDeltaRotation:fun(Why:EDeltaRotationTest):UCapsuleComponent
+---@field UGCClientTakeDamage:fun(DamageType:int32,Damage:float,InstiagatorPawn:APawn,CurHealth:float,bFatalDamage:bool,bHeadShot:bool,HitLocation:FVector,HitFromDirection:FVector)
+---@field BroadcastClientsSimulateDamage_ShootWeapon_BP:fun(BaseDamage:float,DamageInstigatorPawn:APawn)
+---@field BroadcastClientsSimulateCampCaptainDeadDamageEvent:fun(BaseDamage:float,DamageEvent:FCampCaptainDeadDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateDamage_UGCRadialDamage:fun(BaseDamage:float,DamageEvent:FUGCRadialDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateDamage_UGCPointDamage:fun(BaseDamage:float,DamageEvent:FUGCPointDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateDamage_LowTemperature:fun(BaseDamage:float,DamageEvent:FLowTemperatureDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulatePoisonWaterDamage:fun(BaseDamage:float,PoisonWaterDamageEvent:FSTPoisonWaterDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateAirAttackDamage:fun(BaseDamage:float,AirAttackDamageEvent:FSTAirAttackRadialDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateDamage_STRadial:fun(BaseDamage:float,DamageEvent:FSTRadialDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateSTCustomRadialDamage:fun(BaseDamage:float,DamageEvent:FSTCustomRadialDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field LocalHandleDSNotifyShootDamage:fun(CurHP:float,ShootWeapon:ASTExtraShootWeapon,DamageCauserPlayer:ASTExtraCharacter,ImpactPoint:FVector_NetQuantize,ImpactNormal:FVector_NetQuantizeNormal8,SurfaceType:int32,HitBodyType:int32,bIsUnderWater:bool,HitBoneName:FName,RelativeHitPos:FVector_NetQuantize,ShootID:int32,HitLocalFrame:int32,DSTimestamp:float)
+---@field RPC_OwnerClient_NotifyShootDamage:fun(CurHP:float,ShootWeapon:ASTExtraShootWeapon,DamageCauserPlayer:ASTExtraCharacter,ImpactPoint:FVector_NetQuantize,ImpactNormal:FVector_NetQuantizeNormal8,SurfaceType:int8,HitBodyType:uint8,bIsUnderWater:bool,HitBoneName:FName,RelativeHitPos:FVector_NetQuantize,ShootID:uint32,HitLocalFrame:uint16,DSTimestamp:float)
+---@field HandleSyncInstigatorDamagePackageList:fun(VictimTargetPackageList:ULuaArrayHelper)
+---@field RPC_Owner_SyncInstigatorDamagePackageList:fun(VictimTargetPackageList:ULuaArrayHelper)
+---@field BroadcastClientsSimulateDamage_ShootWeaponNew:fun(BaseDamage:float,DamageInstigatorPawn:APawn,ServerCurHealth:float,DamageEventFlags:uint8,AvatarDamagePosition:uint8,ImpactPoint:FVector_NetQuantize,DamageTypeClass:UClass,ShootDir:FVector_NetQuantizeNormal,HitBone:FName)
+---@field BroadcastClientsSimulateDamage_ShootWeapon:fun(BaseDamage:float,DamageEvent:FShootWeaponDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,DamageEventFlags:EDamageEventFlags)
+---@field BroadcastClientsSimulateDamage_Electric:fun(BaseDamage:float,DamageEvent:FElectricDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateDamage_LastBreathWithoutRescue:fun(BaseDamage:float,DamageEvent:FLastBreathWithoutRescueDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateVehicleDamage:fun(BaseDamage:float,VehicleDamageEvent:FVehicleDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateMeleeDamage:fun(BaseDamage:float,MeleeDamageEvent:FMeleeDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateBurningDamage:fun(BaseDamage:float,BurningDamageEvent:FSTBurningDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateFallingDamage:fun(BaseDamage:float,FallingDamageEvent:FFallingDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateDrowningDamage:fun(BaseDamage:float,DrowningDamageEvent:FDrowningDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulatePoisonDamage:fun(BaseDamage:float,PoisonDamageEvent:FPoisonDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulatePointDamage:fun(BaseDamage:float,PointDamageEvent:FSTPointDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientsSimulateRadialDamage:fun(BaseDamage:float,PointDamageEvent:FRadialDamageEvent,DamageInstigatorPawn:APawn,ServerCurHealth:float,_isFatalHealthCost:bool,IsHeadShotDamage:bool)
+---@field BroadcastClientDeath_ShootWeaponDamageNew:fun(Damage:float,DamageInstigatorPawn:APawn,IsHeadShotDamage:bool,AvatarDamagePosition:uint8,ImpactPoint:FVector_NetQuantize,DamageTypeClass:UClass,ShootDir:FVector_NetQuantizeNormal,HitBone:FName,DamageEventFlags:uint8,bClientSimulateDamage:bool)
+---@field BroadcastClientDeath_ShootWeaponDamage:fun(Damage:float,DamageEvent:FShootWeaponDamageEvent,DamageInstigatorPawn:APawn,IsHeadShotDamage:bool)
+---@field BroadcastClientsDeath:fun(Damage:float,DamageEvent:FDamageEvent,DamageInstigatorPawn:APawn,IsHeadShotDamage:bool)
+---@field UpdateLocalHealthHistoryList:fun()
+---@field UpdateCachedControlRotAndActorRot:fun(InControlRot:FRotator,InActorRot:FRotator)
+---@field GetCachedActorRotation:fun():FRotator
+---@field GetCachedControlRotation:fun():FRotator
+---@field ResetDamageReductionData:fun()
+---@field RemoveDamageReductionData:fun(Key:int32)
+---@field AddDamageReductionData:fun(Rule:FDamageReductionRule,Key:int32):int32
+---@field Montage_GetPosition:fun(AnimMontage:UAnimMontage):float
+---@field Montage_IsPlaying:fun(AnimMontage:UAnimMontage):bool
+---@field StopSlotAnim:fun(AnimSequence:UAnimSequenceBase,SlotName:FName,blendTime:float):float
+---@field PlaySlotAnim:fun(AnimSequence:UAnimSequenceBase,SlotName:FName,InPlayRate:float,blendTime:float):float
+---@field OnRep_NewReplicatedMovement:fun()
+---@field OnRep_ReplicatedBasedMovement:fun()
+---@field GetAnimMontagePlayRate:fun(AnimMontage:UAnimMontage):float
+---@field SetAnimMontagePlayRate:fun(AnimMontage:UAnimMontage,InPlayRate:float)
+---@field GetVelocitySize:fun():float
+---@field GetVelocitySafety:fun():FVector
+---@field PlayAnimMontageWithPlayType_Internal:fun(AnimMontage:UAnimMontage,InPlayRate:float,InStartPosition:float,StartSectionName:FName,PlayType:EMainCharMontagePlayType)
+---@field PlayAnimMontageWithPlayType:fun(AnimMontage:UAnimMontage,InPlayRate:float,InStartPosition:float,StartSectionName:FName,PlayType:EMainCharMontagePlayType)
+---@field ClientPlayAnimMontage:fun(AnimMontage:UAnimMontage,InPlayRate:float,StartSectionName:FName)
+---@field ClientForceSetBase:fun(NewBase:UPrimitiveComponent,BoneName:FName,bNotifyActor:bool)
+---@field SetBaseSlow:fun(NewBase:UPrimitiveComponent,BoneName:FName,bNotifyActor:bool)
+---@field CheckBaseIsClear:fun()
+---@field BPLua_PostNetInit:fun()
+---@field OnPlayerUnderAttacked:fun(bNewUnderAttack:bool)
+---@field TakeDamage:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field OnRep_TeamID:fun()
+---@field BPCanSetActorHiddenInGame:fun(bNewHidden:bool):bool
+---@field BPCanSetWeaponActorHiddenInGame:fun(bNewHidden:bool):bool
+---@field CheckDisableShootImpact:fun():bool
+---@field UpdateCommonFlagData:fun()
+---@field GetCommonFlagDataItemBoolean:fun(InFlagName:FString,OutBool:bool):bool,bool
+---@field GetCommonFlagDataItemInt64:fun(InFlagName:FString,OutInt64:int64):bool,int64
+---@field GetCommonFlagDataItemString:fun(InFlagName:FString,OutStr:FString):bool,FString
+---@field OnRep_CommonFlagData:fun()
+---@field RemoveOneCommonFlagDataCustom:fun(InFlagData:FCommonFlagData)
+---@field AddOneCommonFlagDataCustom:fun(InFlagData:FCommonFlagData)
+---@field SetCommonFlagData:fun(InFlagDataList:ULuaArrayHelper)
+---@field OnRep_ReplicatedMovementCriticalFrame:fun()
+---@field OnRep_PassCardBuyType:fun()
+---@field OnRep_AnchorPlat:fun()
+---@field OnRep_MedalPicUrl:fun()
+---@field OnRep_VehicleViewPitchYaw:fun()
+---@field ReportAimCameraRotatorOffset:fun(InOffset:FRotator)
+---@field OnRep_AimCameraRotatorOffset:fun()
+---@field OnRep_SimulateViewData:fun()
+---@field GetReplicatedControlRotation:fun():FRotator
+---@field GetFieldApply:fun():UFieldApplyBaseComponent
+---@field GetProneShapeComponent:fun():UBoxComponent
+---@field IsUseCameraProcess:fun():int32
+---@field SetTPPDefaultFov:fun(InFov:float)
+---@field SetFPPDefaultFov:fun(InFov:float)
+---@field GetTPPDefaultFov:fun():float
+---@field GetFPPDefaultFov:fun():float
+---@field GetFPPSpringArm_CPP:fun():UFPPSpringArmComponent
+---@field GetTPPSpringArm_CPP:fun():UCustomSpringArmComponent
+---@field GetNewFirstPersonSpringArm:fun():UNewFPPSpringArmComponent
+---@field GetNewFirstPersonCamera:fun():UNewFPPCameraComponent
+---@field GetThirdPersonSpringArm:fun():USpringArmComponent
+---@field GetThirdPersonCamera:fun():UCameraComponent
+---@field GetScopeSpringArm:fun():USpringArmComponent
+---@field GetScopeCamera:fun():UCameraComponent
+---@field GetFirstPersonSpringArm:fun():USpringArmComponent
+---@field GetFirstPersonCamera:fun():UCameraComponent
+---@field SetScopeZoomValue:fun(NewZoomIndex:float)
+---@field SetCurScopeFov:fun(InFov:float)
+---@field OnCameraModeChange:fun(oldMode:EPlayerCameraMode,newMode:EPlayerCameraMode)
+---@field OnRescueOtherEnd:fun(bRescueOther:bool,Self:ASTExtraBaseCharacter,Other:ASTExtraBaseCharacter)
+---@field OnRescueOtherStart:fun(bRescueOther:bool,Self:ASTExtraBaseCharacter,Other:ASTExtraBaseCharacter)
+---@field OnRescueOtherSucceed:fun()
+---@field WhetherShowSuicideBtnOnDying:fun():bool
+---@field WhetherShowAbandonBtnOnCarring:fun():bool
+---@field PlayerConfirmToPutDownDeadBox:fun():bool
+---@field PlayerConfirmToCarryDeadBox:fun():bool
+---@field PlayerConfirmToPutDown:fun(Vehicle:ASTExtraVehicleBase):bool
+---@field PlayerConfirmToCarry:fun():bool
+---@field PlayerConfirmToRescue:fun():bool
+---@field ShouldUpdateHPOnUI:fun():bool
+---@field ClearHPUI:fun()
+---@field GetIsEffectMotionEmote:fun(EmoteID:int32):bool
+---@field GetGrenadeNameByGrenadeType:fun(grenadeType:int32):FString
+---@field SpawnAndSwithToGrenadeServerCallWithID:fun(ID:FItemDefineID)
+---@field SpawnAndSwithToGrenadeServerCall:fun(grenadeID:int32)
+---@field GrenadeBackToWeaponServerCall:fun()
+---@field GetBonfireLinkComp:fun():USTCharacterBonfireLinkComp
+---@field OnRep_CurBonFire:fun()
+---@field SetCurBonfire:fun(newBonfire:ABonfireActor)
+---@field OnRep_GiftGiverCandidateTypeChanged:fun()
+---@field OnRep_GiftGiverCandidateChanged:fun()
+---@field SetMyGiftGiverCandidate:fun(candidate:ASTExtraBaseCharacter,tempGiftType:EUTGiftType,SubGiftType:int32)
+---@field CanStartReceive:fun():bool
+---@field OnRep_bIsCallingForRevival:fun()
+---@field OnRep_BeCarriedByWho:fun()
+---@field OnRep_VoiceGenderNotify:fun()
+---@field OnRep_CarryDeadBoxRepData:fun()
+---@field OnRep_CarryRepData:fun()
+---@field OnRep_RescueUIDataForReplay:fun()
+---@field OnRep_IsBeingRescuedStatusChange:fun()
+---@field OnRep_IsRescuingOtherStatusChange:fun()
+---@field bShouldDumpCallstackWhenMovingfast_Tofalse:fun()
+---@field bShouldDumpCallstackWhenMovingfast_ToTrue:fun()
+---@field ResetRescueAndCarryPawnAndCarryDeadBoxData:fun(bResetRescue:bool,bResetCarryPawn:bool,bResetCarryDeadBox:bool)
+---@field ResetRescueAndCarryData:fun(bResetRescue:bool,bResetCarry:bool)
+---@field IsCarringDeadBox:fun():bool
+---@field IsBeingCarried:fun():bool
+---@field IsCarringOther:fun():bool
+---@field SetIsBeingRescued:fun(bIsBeingRescued:bool)
+---@field HandleRescueInterrupted:fun(Rescuer:ASTExtraBaseCharacter,TheRescued:ASTExtraBaseCharacter)
+---@field RequestUserCancleRescue:fun()
+---@field UserCancelRescue:fun()
+---@field OnLoadCDBarAnimCompleted:fun(SoftObjectPath:FSoftObjectPath)
+---@field UserPressCancelBtnInCDBarUI:fun()
+---@field ClientShowCDBarUI:fun(bShow:bool,PromptText:FString,LeftTime:float,Duration:float,SoftAnimMontagePath:FSoftObjectPath)
+---@field ForceHideCDBarUI:fun()
+---@field ShowCDBarUI:fun(FinishDelegate:ULuaDelegateFinishDelegate,CancelDelegate:ULuaDelegateCancelDelegate,TickConditionDelegate:ULuaDelegateTickConditionDelegate,bShow:bool,PromptText:FText,LeftTime:float,Duration:float,SoftAnimMontagePath:FSoftObjectPath):bool
+---@field OnRep_WaterObj:fun()
+---@field SetDoubleVaultMate:fun(VaultMate:ASTExtraBaseCharacter)
+---@field SetDoubleVaultLocAndRot:fun(Location:FVector,Rotation:FRotator)
+---@field SetDoubleVaultState:fun(NewState:EDoubleVaultState,bLift:bool,Height:float)
+---@field Onrep_DoubleVaultParam:fun(PrevParam:FDoubleVaultParam)
+---@field SetVaultOpening:fun(_bVaultIsOpen:bool,_bDoubleVaultIsOpen:bool)
+---@field SkipFallLandingSoundForPeriod:fun(Duration:float)
+---@field GetMeleeCombatComp:fun():UMeleeCombatComponent
+---@field GetLastStartFireTime:fun():float
+---@field ServerHandlePlayBulletFlyPassEarSoundCheck:fun(ShootWeapon:ASTExtraShootWeapon,Victim:ASTExtraCharacter)
+---@field IsAutoVaultBtnPressed:fun():bool
+---@field OnRep_ThePlane:fun()
+---@field IsProning:fun():bool
+---@field IsCrouching:fun():bool
+---@field IsStanding:fun():bool
+---@field TryManualEnterParachute:fun()
+---@field OnRepFRRUserData:fun(InUserData:ULuaArrayHelper)
+---@field ResetValueLimitForHealthPredict:fun()
+---@field SetValueLimitForHealthPredict:fun(PredictValueLimit:float)
+---@field GetValueLimitForHealthPredict:fun():float
+---@field SetAllowUserToggleADS:fun(InAllow:bool)
+---@field ServerSetOpenCostSpecMotion:fun(InOpenCostSpecMotion:bool)
+---@field SameInterestRelationship:fun(FirstPS:ASTExtraPlayerState,SecondPS:ASTExtraPlayerState):bool
+---@field StopForcePunish:fun()
+---@field StartForcePunish:fun(InTag:FString,InTime:float)
+---@field ResumeBigHomeMoveAcc:fun()
+---@field PauseBigHomeMoveAcc:fun(InTime:float)
+---@field OnPlayerTeleport ULuaMulticastDelegateOnPlayerTeleport
+---@field OnPlayerHealthStatusChangedDelegate ULuaMulticastDelegateOnPlayerHealthStatusChangedDelegate
+---@field OnBulletChange ULuaMulticastDelegateOnBulletChange
+---@field OnPlayerEnterRescueingStatus ULuaMulticastDelegateOnPlayerEnterRescueingStatus
+---@field OnPlayerEnterBeRescueingStatus ULuaMulticastDelegateOnPlayerEnterBeRescueingStatus
+---@field OnPlayerCarringStatus ULuaMulticastDelegateOnPlayerCarringStatus
+---@field OnPlayerEnterCallingForRevivalStatus ULuaMulticastDelegateOnPlayerEnterCallingForRevivalStatus
+---@field OnPlayerPickUp ULuaMulticastDelegateOnPlayerPickUp
+---@field OnPlayerFinishPickUpAnim ULuaMulticastDelegateOnPlayerFinishPickUpAnim
+---@field OnPlayerWeaponChangeState ULuaMulticastDelegateOnPlayerWeaponChangeState
+---@field OnPlayerStandByIdleAnimChangeState ULuaMulticastDelegateOnPlayerStandByIdleAnimChangeState
+---@field OnPlayerWeaponReloadLastBullet ULuaMulticastDelegateOnPlayerWeaponReloadLastBullet
+---@field OnBulletHitOnceDelegate ULuaMulticastDelegateOnBulletHitOnceDelegate
+---@field OnWeaponFireModeChangeDelegate ULuaMulticastDelegateOnWeaponFireModeChangeDelegate
+---@field OnWeaponShootIntervalModeChangeDelegate ULuaMulticastDelegateOnWeaponShootIntervalModeChangeDelegate
+---@field OnHideUIAfterPlayerDeadDelegate ULuaMulticastDelegateOnHideUIAfterPlayerDeadDelegate
+---@field OnPreAttachmentReplication ULuaMulticastDelegateOnPreAttachmentReplication
+---@field OnPostAttachmentReplication ULuaMulticastDelegateOnPostAttachmentReplication
+---@field OnPlayerHandFoldedChanged ULuaMulticastDelegateOnPlayerHandFoldedChanged
+---@field IsEnterNearDeathDelegate ULuaMulticastDelegateIsEnterNearDeathDelegate
+---@field OnCharacterAimModeChanged ULuaMulticastDelegateOnCharacterAimModeChanged
+---@field OnDeathDelegate ULuaMulticastDelegateOnDeathDelegate
+---@field OnEnterOrLeaveInteractivingState ULuaMulticastDelegateOnEnterOrLeaveInteractivingState
+---@field OnCharacterMoveVoiceCheckDisModify ULuaDelegateOnCharacterMoveVoiceCheckDisModify
+---@field OnTakeDamageModify_Override ULuaDelegateOnTakeDamageModify_Override
+---@field OnTakeDamageModify_ExHealth ULuaDelegateOnTakeDamageModify_ExHealth
+---@field OnModifyBodyPartDurability ULuaDelegateOnModifyBodyPartDurability
+---@field OnPostTakeDamage ULuaMulticastDelegateOnPostTakeDamage
+---@field OnPostTakeDamageNew ULuaMulticastDelegateOnPostTakeDamageNew
+---@field OnNotifyAddHealth ULuaMulticastDelegateOnNotifyAddHealth
+---@field OnTakeFallingDamageModify_Override ULuaDelegateOnTakeFallingDamageModify_Override
+---@field OnTakeVehicleDamageModify_Override ULuaDelegateOnTakeVehicleDamageModify_Override
+---@field bBroadcastNotifyInitialDamageDelegate bool
+---@field OnNotifyInitialDamage ULuaMulticastDelegateOnNotifyInitialDamage
+---@field OnSelfEnterState ULuaMulticastDelegateOnSelfEnterState
+---@field OnSelfLeaveState ULuaMulticastDelegateOnSelfLeaveState
+---@field OnReconnectNotifyDelegate ULuaMulticastDelegateOnReconnectNotifyDelegate
+---@field OnStartInitDelegate ULuaMulticastDelegateOnStartInitDelegate
+---@field AnimMontagePlayDelegate ULuaMulticastDelegateAnimMontagePlayDelegate
+---@field SequenceMontagePlayDelegate ULuaMulticastDelegateSequenceMontagePlayDelegate
+---@field AnimMontageJumpSectionDelegate ULuaMulticastDelegateAnimMontageJumpSectionDelegate
+---@field AnimPlaySlotAnimDelegate ULuaMulticastDelegateAnimPlaySlotAnimDelegate
+---@field NotifyHurtDetailsDelegate ULuaMulticastDelegateNotifyHurtDetailsDelegate
+---@field OnCharacterStartFireDelegate ULuaMulticastDelegateOnCharacterStartFireDelegate
+---@field OnCharacterStopFireDelegate ULuaMulticastDelegateOnCharacterStopFireDelegate
+---@field OnCharacterShootDelegate ULuaMulticastDelegateOnCharacterShootDelegate
+---@field OnChangedFlyWingStateDelegate ULuaMulticastDelegateOnChangedFlyWingStateDelegate
+---@field OnCharacterBecomeViewTarget ULuaMulticastDelegateOnCharacterBecomeViewTarget
+---@field OnCharacterEndViewTarget ULuaMulticastDelegateOnCharacterEndViewTarget
+---@field OnPostLocalEquipWeapon ULuaMulticastDelegateOnPostLocalEquipWeapon
+---@field OnPostEquipWeaponCommon ULuaMulticastDelegateOnPostEquipWeaponCommon
+---@field OnPostLocalEquipWeaponSimulate ULuaMulticastDelegateOnPostLocalEquipWeaponSimulate
+---@field OnWeaponEquipmentUpdateDelegate ULuaMulticastDelegateOnWeaponEquipmentUpdateDelegate
+---@field OnCharacterHpChange ULuaMulticastDelegateOnCharacterHpChange
+---@field OnCharacterReceiveHealthChangeHistory ULuaMulticastDelegateOnCharacterReceiveHealthChangeHistory
+---@field OnCharacterHpMaxChange ULuaMulticastDelegateOnCharacterHpMaxChange
+---@field OnCharacterTeamIDChange ULuaMulticastDelegateOnCharacterTeamIDChange
+---@field OnCharacterTeamIDChangeWithPtr ULuaMulticastDelegateOnCharacterTeamIDChangeWithPtr
+---@field OnCharacterNameChanged ULuaMulticastDelegateOnCharacterNameChanged
+---@field OnCharacterSignalHPChange ULuaMulticastDelegateOnCharacterSignalHPChange
+---@field OnPlayerSwitchWeaponDelegate ULuaMulticastDelegateOnPlayerSwitchWeaponDelegate
+---@field OnCharacterHiddenChange ULuaMulticastDelegateOnCharacterHiddenChange
+---@field ShowActicityUIDelegate ULuaMulticastDelegateShowActicityUIDelegate
+---@field OnPlayerOpenDoorDelegate ULuaMulticastDelegateOnPlayerOpenDoorDelegate
+---@field ServerOnPlayerOpenDoorDelegate ULuaMulticastDelegateServerOnPlayerOpenDoorDelegate
+---@field OnPlayerPreStartFireDelegate ULuaMulticastDelegateOnPlayerPreStartFireDelegate
+---@field OnPlayerPreScopeInDelegate ULuaMulticastDelegateOnPlayerPreScopeInDelegate
+---@field bDisableOpenDoorAnim bool
+---@field bRefreshHPWithCache bool
+---@field DeathSound UAkAudioEvent
+---@field PickupSound UAkAudioEvent
+---@field ThrowawayWeaponSound UAkAudioEvent
+---@field SwitchFireModeSound UAkAudioEvent
+---@field SwitchSightSound UAkAudioEvent
+---@field MountAccessoriesSound UAkAudioEvent
+---@field bShowName uint8
+---@field bShowDamageToOther uint8
+---@field NetDelayMinAniCompensate float
+---@field bIsFPPOnVehicle bool
+---@field Money float
+---@field bHasHandleDead bool
+---@field bDying uint8
+---@field bIgnoreInput uint8
+---@field FriendThread bool
+---@field bUseSameTeamDamage bool
+---@field MaxSwimSprintSpeed float
+---@field IsFiveTimesWalkSpeed uint8
+---@field OverrideTombBox UClass
+---@field bIsDrawLocation bool
+---@field bOpenCostSpecMotion bool
+---@field bAllowUserToggleADS bool
+---@field bAllowToggleADS bool
+---@field AllowToggleADSCoolDown float
+---@field AllowToggleADSCoolDownLength float
+---@field PreviousValueToSetForHealthPredict float
+---@field ValueLimitForHealthPredict float
+---@field ValueLimitForSignalHPPredict float
+---@field ValueForSignalHPPredict float
+---@field bShouldReplicatedServerLastTransformUpdateTimeStamp bool
+---@field CurEnableEffectShootWeaponList ULuaArrayHelper
+---@field HeadSocketName FName
+---@field LFootSocketName FName
+---@field RFootSocketName FName
+---@field MoveAntiCheatComponent UMoveAntiCheatComponent
+---@field LagCompensationComponent ULagCompensationComponent
+---@field ParachuteComponent UCharacterParachuteComponent
+---@field bHasReportCriticalRepMoveCheckFailed bool
+---@field NavigationInvokerComponent UNavigationInvokerComponent
+---@field DeltaRotationTestCapusle UCapsuleComponent
+---@field bIsWeaponFiring bool
+---@field ServerControlRotation FRotator
+---@field PoseState ESTEPoseState
+---@field ThePlane AActor
+---@field CurEquipWeapon ASTExtraWeapon
+---@field CurEquipBodyDurability float
+---@field CurEquipHeadDurability float
+---@field CurVehicleVelocity float
+---@field ReplicatedNowShovelingSpeed float
+---@field ReplicatedShovelingRotation FRotator
+---@field AdditiveVelocity FVector
+---@field SkipOpenParachute bool
+---@field IsDoingPickUp bool
+---@field bIsDoingRightHandPickUp bool
+---@field bIsOpenShovelAbility bool
+---@field CurBulletFlyPassEarCount int32
+---@field bHasTriggeredBulletFlyPassEarCheckReport bool
+---@field RadialDamageScale float
+---@field OverrideVoiceGender int32
+---@field LastPoseState ESTEPoseState
+---@field bEnablePoseStateChangeOptimize bool
+---@field bEnableSwoop bool
+---@field AnimDeathLifeSpan float
+---@field AnimDeathLifeSpan_PC float
+---@field RequestPaintDecalCD float
+---@field MaxRequestPaintDecalCD float
+---@field SwitchSlotTimeDataList ULuaArrayHelper
+---@field PlayerSlotData ULuaArrayHelper
+---@field InventoryData ULuaArrayHelper
+---@field SoundComp UAkComponent
+---@field AmbientSoundComp UAkComponent
+---@field FootStepSoundComp UAkComponent
+---@field MoveableBaseSmooth UMoveableBaseSmoothComp
+---@field VelocitySimulatorSmooth UVelocitySimulatorSmoothComp
+---@field MeleeCombatComponent UMeleeCombatComponent
+---@field IsAmbientSoundPlaying bool
+---@field bUseFootPrint bool
+---@field FootstepSound UAkAudioEvent
+---@field FallLandingSound UAkAudioEvent
+---@field AmbientSound UAkAudioEvent
+---@field SpecialMapAmbientSoundConfig ULuaMapHelper
+---@field bUpdateContainerLocation bool
+---@field MeshContainer USceneComponent
+---@field bVaultIsOpen bool
+---@field bDoubleVaultIsOpen bool
+---@field bEnableDoubleVault bool
+---@field DoubleVaultParam FDoubleVaultParam
+---@field bIsUseFpsVault bool
+---@field bEnableAutoVaultWhenJumpBtnPressed bool
+---@field AutoVaultFirstCheckDelay float
+---@field AutoVaultCheckInterval float
+---@field CachedAutoVaultCheckInterval float
+---@field WaterObj AWaterSwimActor
+---@field UseShootVerifyEx bool
+---@field bForbidAiPronePull bool
+---@field Temp_ChangeSwitchLogic_VehSeat bool
+---@field CachedCDBarUIAnimMontage UAnimMontage
+---@field FinishCDBarUIMultiDelegate ULuaMulticastDelegateFinishCDBarUIMultiDelegate
+---@field CancelCDBarUIMultiDelegate ULuaMulticastDelegateCancelCDBarUIMultiDelegate
+---@field NearDeatchComponent USTCharacterNearDeathComp
+---@field RescueOtherComponent USTCharacterRescueOtherComp
+---@field CarryOtherComponent USTCharacterCarryOtherComp
+---@field CarryRepData FCarryRepData
+---@field CarryDeadBoxRepData FCarryDeadBoxRepData
+---@field BeCarriedByWho ASTExtraCharacter
+---@field AutoFollowComponent USTCharacterFollowComp
+---@field NewAutoFollowFollowComp USTNewCharacterFollowComp
+---@field EnterNearDeathCDTimeInitValue float
+---@field EnterNearDeathCDServerTime float
+---@field bIsRescuingOther bool
+---@field IsBeingRescued bool
+---@field RescueUIDataForReplay FRescueUIDataForReplay
+---@field RescueOtherDuration float
+---@field bRescueSelfForbidden bool
+---@field BreathDecreasingSpeed float
+---@field bInRescuingDelayTime bool
+---@field DetectionInterval float
+---@field CachedDetectionInterval float
+---@field bIsCallingForRevival bool
+---@field MyCandidateGiftGiver ASTExtraBaseCharacter
+---@field GiftType FGiftTypeData
+---@field CurBonfire ABonfireActor
+---@field BuiltBonfire ABonfireActor
+---@field OnEnterLandingHeavy ULuaMulticastDelegateOnEnterLandingHeavy
+---@field OnEnterLandingCombat ULuaMulticastDelegateOnEnterLandingCombat
+---@field OnEnterLanding ULuaMulticastDelegateOnEnterLanding
+---@field OnCharacterHpGoZero ULuaMulticastDelegateOnCharacterHpGoZero
+---@field ScopeNewIdleLoc FVector
+---@field ScopeNewAimLoc FVector
+---@field ScopeMoveInOutSpeed float
+---@field ScopeAimShootSpreadDir FVector
+---@field ScopeAimShootSpreadAddDirValSpeed float
+---@field ScopeAimShootSpreadDecDirValSpeed float
+---@field ScopeAimShootSpreadDirValMax float
+---@field ScopeAimShootSpreadRot FRotator
+---@field ScopeAimShootSpreadAddRotValSpeed float
+---@field ScopeAimShootSpreadDecRotValSpeed float
+---@field ScopeAimShootSpreadRotValMax float
+---@field ScopeLagScale float
+---@field ScopeAimCrosshairUIScale float
+---@field TempFPPDefaultFov float
+---@field TempTPPDefaultFov float
+---@field TempScopeFov float
+---@field TempScopeZoomValue float
+---@field DeadInventoryBoxOverrideFindPutDownPointZThreshold float
+---@field FirstDamageTypeSpesificID int32
+---@field RefreshUITimeAfterSpawn float
+---@field RefreshUITimeAfterSpawnInterval float
+---@field FistIconOverride int32
+---@field ScopeNewTargetLoc FVector
+---@field bMarkScopeLocDirty bool
+---@field SpringArmComp UCustomSpringArmComponent
+---@field NewFPPCameraComp UNewFPPCameraComponent
+---@field NewFPPSpringArmComp UNewFPPSpringArmComponent
+---@field FPPSpringArmComp USpringArmComponent
+---@field FPPCameraComp UCameraComponent
+---@field ScopeSpringArmComp USpringArmComponent
+---@field ScopeCameraComp UCameraComponent
+---@field ShoulderCameraRoot USceneComponent
+---@field CameraPriorityMap ULuaMapHelper
+---@field CallServerMoveFrame int32
+---@field bHasStuckOperation bool
+---@field SyncAKEvent FSyncAKEvent
+---@field OnJoyStickInteruptDelegate ULuaMulticastDelegateOnJoyStickInteruptDelegate
+---@field OnPlayerAttrChangeDelegate ULuaMulticastDelegateOnPlayerAttrChangeDelegate
+---@field OnCharacterAttrChangedWithDetail ULuaMulticastDelegateOnCharacterAttrChangedWithDetail
+---@field OnCharacterAttrChangedWithDetailExtra ULuaMulticastDelegateOnCharacterAttrChangedWithDetailExtra
+---@field OnMovementBaseChanged ULuaMulticastDelegateOnMovementBaseChanged
+---@field bIsDelayingMove bool
+---@field bDebugNewWeaponSystem bool
+---@field ProneBoxComponent UBoxComponent
+---@field ProneBoxRelativeLocation FVector
+---@field IsProneBoxOverlapEventEnable bool
+---@field SecondCapsuleCollision UCapsuleComponent
+---@field bCreateSecondCapsule bool
+---@field DamageCauserRecords ULuaArrayHelper
+---@field DamageRecords ULuaArrayHelper
+---@field STCharacterMovement USTCharacterMovementComponent
+---@field ObserverSmooth UObserverSmoothComponent
+---@field FieldApply UFieldApplyBaseComponent
+---@field PickUpRadius float
+---@field SimulateViewData FSimViewData
+---@field LastRepSimulateViewData FSimViewData
+---@field VehicleViewPitchYaw uint32
+---@field RepControlRotationCompressed uint32
+---@field CacheMeshOffsetOnRepMove FVector
+---@field CacheWorldTimeOnRepMove float
+---@field AimCameraRotatorOffset FRotator
+---@field MedalClubID FString
+---@field MedalClubLevel int32
+---@field AnchorPlat FAnchorPlatData
+---@field PassCardBuyType int32
+---@field PassCardBuyLevel int32
+---@field NeedShowEnjoyCard bool
+---@field Likedlevel int32
+---@field ShouldShowLikeLevel int32
+---@field OnRepCommonFlagDataNeedUpdate bool
+---@field ShoudldCheckFlagData ULuaArrayHelper
+---@field CommonFlagData ULuaArrayHelper
+---@field CommonFlagDataCustom ULuaArrayHelper
+---@field CommonFlagDataMap ULuaMapHelper
+---@field SceneFlagIDMap ULuaMapHelper
+---@field CommonFlagDataChange ULuaMulticastDelegateCommonFlagDataChange
+---@field OnCarryDelegate ULuaMulticastDelegateOnCarryDelegate
+---@field OnStartCarryDelegate ULuaMulticastDelegateOnStartCarryDelegate
+---@field OnCarryDeadBoxDelegate ULuaMulticastDelegateOnCarryDeadBoxDelegate
+---@field OnStartCarryDeadBoxDelegate ULuaMulticastDelegateOnStartCarryDeadBoxDelegate
+---@field OnCameraModeChangeDelegate ULuaMulticastDelegateOnCameraModeChangeDelegate
+---@field TheWorld UWorld
+---@field bIsSkipCheckMeshRotate bool
+---@field OnPlayerUnderAttackedDelegate ULuaMulticastDelegateOnPlayerUnderAttackedDelegate
+---@field IgnoreCheckCanSetBase bool
+---@field NewReplicatedMovement FRepMovementNew
+---@field ProneTrailMarkActor ATrailMarkActor
+---@field DamageReductionComponent UDamageReductionComponent
+---@field LocalHealthChangePostShotHitSimulateMaxCount int32
+---@field LocalHealthHistoryListPostShotHit ULuaArrayHelper
+---@field LocalHealthHistoryListPostShotHitNew ULuaArrayHelper
+---@field LocalHealthHistoryListNoneShotHit ULuaArrayHelper
+---@field LocalHealthHistoryListNoneShotHitNew ULuaArrayHelper
+---@field ClientGetShotBuffName FName
+---@field SmoothRotateMeshYawSpeed float
+---@field DynamicMovementBaseTags ULuaArrayHelper
+---@field HoldADSState ULuaArrayHelper
+---@field OnScopeInComplete ULuaMulticastDelegateOnScopeInComplete
+---@field OnScopeOutComplete ULuaMulticastDelegateOnScopeOutComplete
+---@field bCheckSwim bool
+---@field bPossessCharacter bool
+---@field bHasReportSimulateSwitchPoseStateException bool
+---@field MeleeCombatHitInfo FMeleeCombatHitInfo
+---@field MeleeCombatPhaseInfo FMeleeCombatPhaseInfo
+---@field EndedAttackKey uint8
+---@field FootStepSoundCheckNotWalkStates ULuaArrayHelper
+---@field CheckFootStepSoundInterval float
+---@field LastTimeUIUpdateFootStep float
+---@field LastTimeFootStepSoundPlayed float
+---@field LastTimeCallPlayFootStepSound float
+---@field LastFootSoundTypeCalled EFootStepState
+---@field LastFootSoundTypePlayed EFootStepState
+---@field LastTimeBeginMoving float
+---@field NoSoundPlayTime float
+---@field MaxNoSoundPlayTime float
+---@field IsHasReportedNoSoundException bool
+---@field FootStepSoundMissingReason ULuaMapHelper
+---@field FootSoundIgnoreDist float
+---@field FootSoundTraceDist float
+---@field CacheFootstepSurfaceType EPhysicalSurface
+---@field FootprintMap ULuaMapHelper
+---@field MaxDispalyFootprintDistance float
+---@field DefaultMeshRot FRotator
+---@field MainCharAnimClass UClass
+---@field MainCharTPPAnimClass UClass
+---@field SimulateMeshUpdateFlag EMeshComponentUpdateFlag
+---@field SimulateMeshUpdateFlag_ByCVar EMeshComponentUpdateFlag
+---@field SimulateMeshUpdateFlag_WinRelease EMeshComponentUpdateFlag
+---@field IsFPP bool
+---@field CurrentCameraMode EPlayerCameraMode
+---@field CurrentCameraModeSaved EPlayerCameraMode
+---@field bSkillLockTPP bool
+---@field EmoteComponent UEmoteComponent
+---@field ThrowComponent UThrowComponent
+---@field PredictLineComponent UPredictLineComponent
+---@field EmoteMontageFinishedEvent ULuaMulticastDelegateEmoteMontageFinishedEvent
+---@field OnPlayerTryToPlayEmote ULuaMulticastDelegateOnPlayerTryToPlayEmote
+---@field OnPlayerEmoteBePlayedSuccessfully ULuaMulticastDelegateOnPlayerEmoteBePlayedSuccessfully
+---@field OnPlayerStartPlayEmoteDS ULuaMulticastDelegateOnPlayerStartPlayEmoteDS
+---@field TempEmoteResource UAnimationAsset
+---@field isInWater bool
+---@field HurtByBulletAnimCDTime float
+---@field bDotDamageTriggerHurtAim bool
+---@field JoystickInputState FVector
+---@field JoystickInputStateNormal8 FVector_NetQuantizeNormal8
+---@field MoveInputState FVector
+---@field MoveInputStateNormal8 FVector_NetQuantizeNormal8
+---@field IsAutoFollow bool
+---@field WhoFollowMe ASTExtraBaseCharacter
+---@field bPressedShoveling uint8
+---@field ShovelingKeyHoldTime float
+---@field bHasEnteredShoveling uint8
+---@field CurInputVector FVector
+---@field bEnableSpringArmOptimization bool
+---@field ScopComp UStaticMeshComponent
+---@field PhysicsAssetOverride_Dead UPhysicsAsset
+---@field PhysicsAssetOverride_DeadForReplay UPhysicsAsset
+---@field RefreshMoveAttrCacheContext FRefreshMoveAttrCacheContext
+---@field bIsEightWayUniformSpeedEnabled bool
+---@field voiceCheckCD float
+---@field voiceCheckShowCD float
+---@field voiceCheckDis float
+---@field voiceDistScale float
+---@field VoiceCheckDistance float
+---@field voiceBeginCheckDisWhenUAV int32
+---@field DanyinCompletedIDSet ULuaSetHelper
+---@field PlayerGunCollosionComp UPlayerGunCollosionComp
+---@field STExtraPlayerState ASTExtraPlayerState
+---@field MovementModeBeforeNearDeath EMovementMode
+---@field MoveableSwitchPoseTime float
+---@field WhoKillMeRecord ASTExtraPlayerState
+---@field WhoKillMeRecordData FDamageCauserRecordData
+---@field KnockDownMeRecord ASTExtraPlayerState
+---@field HandFolderRatio int32
+---@field bIsVehicleHandFolder bool
+---@field bIsIgnoreRecoverty bool
+---@field IgnoreRecovertyPropertyName FString
+---@field SwimUpRate float
+---@field swimComponet UPlayerSwimComponent
+---@field OceanManager AOceanManager
+---@field CandidateWaterBoxes ULuaArrayHelper
+---@field SprintToProneDelayTimerHandle FTimerHandle
+---@field SwitchPoseCD float
+---@field bIsInBlueCircle bool
+---@field AbsolutelyMovingFollowTargetComp UPrimitiveComponent
+---@field hHasCallGameModeKill bool
+---@field CollideByTeammateCDConfig float
+---@field LandedLogCDConfig float
+---@field SwitchPoseTime FPoseChangeTime
+---@field HitBoxLeanTransL FTransform
+---@field HitBoxLeanTransR FTransform
+---@field PickupProxy UBaseCharacterPickupProxy
+---@field WeaponManagerComponent UCharacterWeaponManagerComponent
+---@field DelaySpawnDeadTombBox float
+---@field bHideInventoryBox bool
+---@field bUsePCDeadDataInWinClient bool
+---@field DelayHideDuration float
+---@field bEnableRagdollAfterDead bool
+---@field bForceOpenMeshPhysicTick bool
+---@field DelayEnableRagdollDuration float
+---@field MaxRagdollActiveDuration float
+---@field MaxRagdollActiveDuration_PC float
+---@field DelayHideDuration_SimulatePhysicsDead float
+---@field DelayHideDuration_SimulatePhysicsDead_PC float
+---@field bShouldGenerateOffset bool
+---@field CurPlayerAnimList FPlayerAnimList
+---@field CurPlayerVehAnimList FPlayerVehAnimList
+---@field CurAnimVehParamList FAnimVehParamList
+---@field CacheVehicleControlRot FRotator
+---@field CheckNeedUpdate_LastIsOB bool
+---@field LastUpdateStatusKeyList FAnimStatusKeyList
+---@field CurUpdateStatusKeyList FAnimStatusKeyList
+---@field ThrowGrenadeModeChangedDelegate ULuaMulticastDelegateThrowGrenadeModeChangedDelegate
+---@field ThrowGrenadeMode EThrowGrenadeMode
+---@field PrevThrowGrenadeMode EThrowGrenadeMode
+---@field PeekMark EPeekMark
+---@field IsPeekLeft bool
+---@field bSprintStopPeek bool
+---@field PeekCheckAdditionalLen float
+---@field IsEnablePeek bool
+---@field PeekCheckCollisionTimer float
+---@field PeekCheckCollisionTimerFPP float
+---@field PeekHasCollision bool
+---@field AutoScopeDelayTimeWhenPeek float
+---@field IsEnableReportPlayerBehavior int32
+---@field OnCharacterPeek ULuaMulticastDelegateOnCharacterPeek
+---@field bHitEnemyHeadFlag bool
+---@field RegAttrCache ULuaArrayHelper
+---@field UnusualDeadReportTime float
+---@field HighWalkSpeed float
+---@field WalkSpeedChangeRate float
+---@field WalkSpeedThreshold float
+---@field MaxCrouchSpeed float
+---@field MaxProneSpeed float
+---@field MaxSprintSpeed float
+---@field MaxSprintCrouchSpeed float
+---@field MaxSwimSpeed float
+---@field HealthPredict float
+---@field BreathAmount float
+---@field bIsUnderMaxBreath bool
+---@field Breath float
+---@field TurnInPlaceAngel float
+---@field NearDeathYawLimit float
+---@field NearDeathYawOffset float
+---@field NearDeathYawTurnRate float
+---@field NearDeathYawTurnRateDefault float
+---@field HealthStatus ECharacterHealthStatus
+---@field DamageScale ULuaMapHelper
+---@field BodyPartDamageScaleMap ULuaMapHelper
+---@field BodyPartConfigMap ULuaMapHelper
+---@field ExtraDamageReduceList ULuaArrayHelper
+---@field ArmorCoverAvatarPositionDataMap ULuaMapHelper
+---@field bIsLastTwoCircle bool
+---@field ExplosionRangeScale float
+---@field EnergySpeedScale float
+---@field bEnableAdditionalSpeedAttribute bool
+---@field AdditiveSpeedValueWrapper FGameAttributeProperty
+---@field PawnBackpackCapacity float
+---@field SkillBackpackCapacity float
+---@field SuitBackpackCapacity float
+---@field ArmorDurableReducePercent float
+---@field ArmorDamageReduceIgnore float
+---@field bShouldDisableFaceRotation bool
+---@field CurRadiationImmuneTime float
+---@field RadiationImmuneAbsoluteLayerCount int32
+---@field SignalImmuneLayerCount int32
+---@field Energy FCharacterEnergyData
+---@field EnergyAntiAgingTime float
+---@field TemperaturePhaseList ULuaArrayHelper
+---@field bCheckRelevantWithFOV bool
+---@field FarDistanceAimFOV float
+---@field FarRelevantDistanceSqured float
+---@field MiddleDistanceAimFOV float
+---@field MiddleRelevantDistanceSqured float
+---@field ReplicatedAndOverridedSwimSpeed float
+---@field DelayNotifyDeathEnd float
+---@field bDelayNotifyDeathEndNextTime bool
+---@field bIsInTheInvincible int32
+---@field VerticalSpeedFallingDamageThrehod float
+---@field VerticalFallingDamageCoefficient float
+---@field HorizontalSpeedFallingDamageThrehod float
+---@field HorizontalFallingDamageCoefficient float
+---@field CurveHorizontalSpeedFallingDamage UCurveFloat
+---@field DamageShakeClass UClass
+---@field StandHalfHeight float
+---@field CrouchHalfHeight float
+---@field ProneHalfHeight float
+---@field CrouchEnableCheckTolerance float
+---@field FPPCollisionRadius float
+---@field StandRadius float
+---@field DyingRadius float
+---@field CollisionRadiusOverride float
+---@field HealthPredictShowDataList ULuaArrayHelper
+---@field SignalHPPredictShowDataList ULuaArrayHelper
+---@field SecuryComponent USecuryInfoComponent
+---@field bIsDetachingFromVehicleNoFall bool
+---@field OverlapsOnVehicleTimerInterval float
+---@field bWasOnVehicle bool
+---@field VehicleSeatIdx int32
+---@field bForceSetRepMovLocationOnAttachmentRep bool
+---@field LeaveVehicleVelocityKeepTime float
+---@field bCanCharacterHideOnVehicle bool
+---@field bHideOnVehicle bool
+---@field CurActivePassengerAttachedCameraOffsetOnVehicle ECameraDataType
+---@field LocalActivePassengerAttachedCameraOffsetOnVehicle ECameraDataType
+---@field VehicleLaunchControlEffectData FVehicleLaunchControlEffectData
+---@field LaunchControlCameraShakeInstance UCameraShake
+---@field CurLaunchControllEffectVehicle ASTExtraBaseWheeledVehicle
+---@field LocalActiveCurActivePassengerLaunchControllCameraOffsetOnVehicle ECameraDataType
+---@field VehicleLaunchControlEffectFadeOutHandle FTimerHandle
+---@field AvatarComponent UCharacterAvatarComponent
+---@field GalaxyComponent UGalaxyFaceUtils
+---@field PreAttachedToVehicle ULuaMulticastDelegatePreAttachedToVehicle
+---@field OnAttachedToVehicle ULuaMulticastDelegateOnAttachedToVehicle
+---@field PreDetachedFromVehicle ULuaMulticastDelegatePreDetachedFromVehicle
+---@field OnDetachedFromVehicle ULuaMulticastDelegateOnDetachedFromVehicle
+---@field OnChangedVehicleSeat ULuaMulticastDelegateOnChangedVehicleSeat
+---@field OnPlayerStateUpdated ULuaMulticastDelegateOnPlayerStateUpdated
+---@field OnSimulateViewDataUpdated ULuaMulticastDelegateOnSimulateViewDataUpdated
+---@field CharacterOffsetOnVehicle FVector
+---@field fCalcUseCustomSpringArmOffsetZ float
+---@field bUniqCapsuleSize bool
+---@field SwitchAngledSightEventDelegate ULuaMulticastDelegateSwitchAngledSightEventDelegate
+---@field AngledSightRotOffset FRotator
+---@field bHasInitOnClientWithGameState bool
+---@field CurrentReloadWeapon ASTExtraWeapon
+---@field EnableSprintSync bool
+---@field NetCullingDistanceOnVeryLowDevice float
+---@field DamageMagnifierIdx int32
+---@field STReplicateParchuteState FSTParachuteState
+---@field CharParachuteAnimListComponentCache UUAEChaParachuteAnimListComponent
+---@field STReplicatedMoveState FSTReplicatedMoveState
+---@field STReplicatedMoveState_New FSTReplicatedMoveState_New
+---@field bReplicatedIsStartParachute bool
+---@field bParaglidingMode bool
+---@field bEnableManualParachute bool
+---@field bCanAutoForceOpenParachute bool
+---@field MoveForwardInputValue float
+---@field MoveRightInputValue float
+---@field bIsParachuteLandingAnimEnabled bool
+---@field ParachuteLandingHeightAdded float
+---@field bIsParachuteLanding bool
+---@field TargetPlayerAIPolicyDecisionLogInterval float
+---@field RelevantPlayerAIPolicyDecisionLogInterval float
+---@field ParachuteFollowComp UParachuteFollowComponent
+---@field FlyingTeam ULuaArrayHelper
+---@field Leader ASTExtraBaseCharacter
+---@field RideLeader ASTExtraBaseCharacter
+---@field RideTogetherTeam ULuaArrayHelper
+---@field AircraftOwner ASTExtraBaseCharacter
+---@field FollowState EFollowState
+---@field TeammateParachuteFollowState ULuaArrayHelper
+---@field ParachuteRideInvitationList FParachuteRideInvitationList
+---@field LatestInviter FString
+---@field IsDuringTransferLeader bool
+---@field bIsDuringTransferDriver bool
+---@field MaxTemporaryNotAllowInvitedTime float
+---@field bIsConnectedWithEmergencyCallActor bool
+---@field maxShowAlpha float
+---@field MoveMaxShowDis float
+---@field WeaponMaxShowDis float
+---@field VehicleMaxShowDis float
+---@field FPPPutDownWeaponCoolingStart float
+---@field FPPPutDownWeaponCoolingEnd float
+---@field FPPSprintWeaponSmoothTime float
+---@field FPPSwitchPoseWeaponSmoothTime float
+---@field bDynamicHoldGun bool
+---@field IsEnableReportRoute int32
+---@field IsEnableLogAIPlayerPos int32
+---@field PaintDecalClientCallBackDelegate ULuaMulticastDelegatePaintDecalClientCallBackDelegate
+---@field PaintDecalMaxDistance float
+---@field bDetectingPaintDecalTarget bool
+---@field bValidPaintDecalTarget bool
+---@field bSkillFreeCamera bool
+---@field bEnableMoveExitSkillFreeCamera bool
+---@field bInFreeCamera bool
+---@field NewFPPControllerCom UNewFPPControllerComponent
+---@field bEnableCompVisionOptimization bool
+---@field bBPEnableCompVisionOptimization bool
+---@field bNightVisionUse bool
+---@field OnNightVersionTypeChange ULuaMulticastDelegateOnNightVersionTypeChange
+---@field NightVisionTypes int32
+---@field DisableNightVisionTypes int32
+---@field ClientNightVisionTypes int32
+---@field ClientDisableNightVisionTypes int32
+---@field NightVisionTypesDisableMap ULuaMapHelper
+---@field ShowNightFrameType int32
+---@field MaxRelavantDistance float
+---@field IsEnableReportPlayerKillFlow int32
+---@field IsEnableReportGameSetting int32
+---@field EnableReportGameSettingLevel int32
+---@field bEnableMainMeshAnimNodeInitOptimization bool
+---@field IsEnableReportMrpcsInCircleFlow int32
+---@field IsEnableReportMrpcsInPartCircleFlow int32
+---@field IsEnableReportMrpcsFlow int32
+---@field FPPComp UBaseFPPComponent
+---@field OwnedCharacterAnimComp UUAECharacterAnimListComponent
+---@field EquipingScopeDelay float
+---@field OnEquipZoomScope ULuaMulticastDelegateOnEquipZoomScope
+---@field OnScopeZoomValueChange ULuaMulticastDelegateOnScopeZoomValueChange
+---@field OnOriginJoystickInputChangeDelegate ULuaMulticastDelegateOnOriginJoystickInputChangeDelegate
+---@field DistSquaredInterruptRevival float
+---@field WeaponOverrideAttrs FWeaponOverrideAttrs
+---@field CharacterOverrideAttrs FCharacterOverrideAttrs
+---@field CharacterFallingVelocityZFactor float
+---@field LandVelocityZSpeed_LightMax float
+---@field LandVelocityZSpeed_HardMax float
+---@field LandStopTime_Light float
+---@field LandStopTime_Hard float
+---@field ShowingHeadWidgetParam int32
+---@field EnableOutline bool
+---@field bDisableDrawDying bool
+---@field WeaponOwnerComponent UWeaponOwnerComponent
+---@field bHasFinishedRegisterPlayerPickUpList bool
+---@field BuildUIHideState ULuaArrayHelper
+---@field bDieInHeadShot bool
+---@field CurrentTaskTriggerAreaID int32
+---@field SignalHPBeforeEnterBreath float
+---@field bProduceSoundOnServer bool
+---@field ProduceSoundInterval float
+---@field ProduceSoundVelocitySquared float
+---@field ProduceWeaponSoundInterval float
+---@field HearRadius float
+---@field bUsedAsAMonster bool
+---@field bMonsterShowKillInfo bool
+---@field bClassicModeGuard bool
+---@field AIReplicatedMovementMode uint8
+---@field AIHostReplicatedMovement FRepMovement
+---@field AIHostReplicatedBasedMovement FBasedMovementInfo
+---@field FirstGuide_SafeZoneCountDownTime float
+---@field isUsingEnergyPoison bool
+---@field IsShowRevivalPointIcon bool
+---@field bSupplyBulletOnBorn bool
+---@field bIsGiveupWhenMatchGoalAchieved bool
+---@field SignalHPRemainingTime float
+---@field MurderWeaponID int32
+---@field SmoothNetUpdateRotationTime float
+---@field bAddPoseStateCheckResponse bool
+---@field bTemperoryDisableFallingDamage bool
+---@field FixMovementOnVehicleInterval float
+---@field voiceCheckUAVOperatorDeltaTime float
+---@field DefaultParticleAttachTransform FTransform
+---@field DefaultParticleAttachLocationType EAttachLocation
+---@field ParticleAttachOffsetArray ULuaArrayHelper
+---@field ParticleShowingInterval float
+---@field bIsShowingInjuryEffect bool
+---@field bIsShowingToxicEffect bool
+---@field InjuryAndToxicParticleEffect UParticleSystem
+---@field ProtectedInjuryAndToxicParticleEffect UParticleSystem
+---@field bLogAIFloatInfo bool
+---@field ObjectPoolCheckIgnorePropertyNames ULuaArrayHelper
+---@field bDisableAutoUsePickWeapon bool
+---@field JoystickSensitivity float
+---@field SwitchWeaponCD float
+---@field CurSwitchWeaponCD float
+---@field bIsInFortress bool
+---@field ShouldPauseAnim bool
+---@field OnClientBeFallDownHurtDelegate ULuaMulticastDelegateOnClientBeFallDownHurtDelegate
+---@field MainAnimInstance UAnimInstance
+---@field TPPAnimInstance UAnimInstanceBase
+---@field FPPAnimInstance UAnimInstanceBase
+---@field NewFPPAnimInstance UAnimInstanceBase
+---@field OnLockAnimInstanceLOD ULuaMulticastDelegateOnLockAnimInstanceLOD
+---@field OnUnlockAnimInstanceLOD ULuaMulticastDelegateOnUnlockAnimInstanceLOD
+---@field OnGetAnimInstanceLOD ULuaDelegateOnGetAnimInstanceLOD
+---@field VehicleDetailedTraceDist float
+---@field SpringArmTraceDist float
+---@field BodyRelativeOffsetConfig ULuaMapHelper
+---@field OnDSSkillStartDelegate ULuaMulticastDelegateOnDSSkillStartDelegate
+---@field VehicleSpeedDeviationFactorCurve UCurveFloat
+---@field bUseCustomAnimUpdateRateParams bool
+---@field MaxDistFromMainChar float
+---@field BaseNonRenderedUpdateRate int32
+---@field BaseNonRenderedUpdateRateHigh int32
+---@field CustomAnimUpdateRateParams ULuaArrayHelper
+---@field bUseCustomAnimUpdateRateParams_WinRelease bool
+---@field MaxDistFromMainChar_WinRelease float
+---@field BaseNonRenderedUpdateRate_WinRelease int32
+---@field BaseNonRenderedUpdateRateHigh_WinRelease int32
+---@field CustomAnimUpdateRateParams_WinRelease ULuaArrayHelper
+---@field ShootWeaponADSTime float
+---@field ShootWeaponFireAnimAlphaRate float
+---@field ShootWeaponFireAnimADSAlphaRate float
+---@field DonotPlayFootstepSound bool
+---@field DonotPlayNotSprintSound bool
+---@field PersistClientStateComponent UPersistClientStateComponent
+---@field MontageQueue ULuaSetHelper
+---@field IsHelmetFightingHide bool
+---@field IsBackpackFightingHide bool
+---@field bSkipLandSkill bool
+---@field bCanBeControlledByLimitZone uint8
+---@field AssociatedHelicoptor AActor
+---@field AssociatedLion AActor
+---@field TempViewerForReplay AActor
+---@field CurrentNetCullDistanceSquared float
+---@field IsBunkerEscaped bool
+---@field IsCanHiddenInReplay bool
+---@field HealthChangeHistoryPerFrame ULuaArrayHelper
+---@field HealthChangeHistoryPerFrameNew ULuaArrayHelper
+---@field LastSyncHealthChange float
+---@field DefaultCharacterMesh USkeletalMesh
+---@field CheckNetRelevantInScript bool
+---@field ReplicationPausedInScript bool
+---@field bIgnoreBlueCircle bool
+---@field CheckCircleIndex int32
+---@field CheckTLogMoveDist_Duration float
+---@field OnMainCharAnimInstanceInit ULuaMulticastDelegateOnMainCharAnimInstanceInit
+---@field OnClientPlayerLanded ULuaMulticastDelegateOnClientPlayerLanded
+---@field ActivityMoveSpeedScale float
+---@field UGCGeneralMoveSpeedScale FGameAttributeProperty
+---@field RescueOtherDurationRate FGameAttributeProperty
+---@field JumpCountLimit FGameAttributeProperty
+---@field JumpZSpeed FGameAttributeProperty
+---@field UGCMoveSpeedScale float
+---@field UGCMoveSpeedModifyList ULuaArrayHelper
+---@field UGCMoveSpeedModifyValueItemList ULuaArrayHelper
+---@field bSkipDeadBox bool
+---@field bUGCDeadBoxItemScattered bool
+---@field OnBecomeOBViewTarget ULuaMulticastDelegateOnBecomeOBViewTarget
+---@field OnLeaveOBViewTarget ULuaMulticastDelegateOnLeaveOBViewTarget
+---@field DefaultModifys ULuaArrayHelper
+---@field CoverAllAvatarMeshInfo FCoverAllAvatarMeshInfo
+---@field CoverAllMeshAnimBPPath FSoftClassPath
+---@field OnAnimInstanceChangeEvent ULuaMulticastDelegateOnAnimInstanceChangeEvent
+---@field LastSkeletalMesh USkeletalMeshComponent
+---@field LastAnimInstance UAnimInstance
+---@field bHasLastAnimChange bool
+---@field CurrentGravityScale float
+---@field CheckCurWeaponMeshVisibleInterval float
+---@field CheckCurWeaponMaxFailedCount int32
+---@field CurCheckCurWeaponMeshVisibleInterval float
+---@field bHasReportWeaponMeshVisibleCheck bool
+---@field DistanceBetweenLastShootHitPosAndSelfLoc float
+---@field PlayerHitBoxPositionOffsetCheckInterval float
+---@field PlayerHitBoxPositionOffsetCheckThreshold float
+---@field CheckPlayerHitBoxPositionOffsetFailedCntThreshold int32
+---@field ReportPlayerHitBoxPositionOffsetCheckColdTimeSecs float
+---@field ReportPlayerHitBoxPositionMaxDisToCamera float
+---@field PhysBoxBoneName FString
+---@field CurCheckPlayerHitBoxPositionOffsetInterval float
+---@field CurCheckPlayerHitBoxPositionOffsetFailedCnt int32
+---@field CurCheckPlayerHitBoxPositionOffsetFailedInfoList ULuaArrayHelper
+---@field LastReportPlayerHitBoxPositionOffsetCheckTimeSecs float
+---@field PlayerPickupAvailableActorPoolCheckInterval float
+---@field CheckPlayerPickupAvailableActorPoolFailedCntThreshold int32
+---@field CurCheckPlayerPickupAvailableActorPoolInterval float
+---@field bHasReportPlayerPickupAvailableActorPoolMiss bool
+---@field CachePlayerPickupAvailableActorPoolMissData ULuaMapHelper
+---@field CheckAutoFireFailedCntThreshold int32
+---@field bHasReportCheckAutoFire bool
+---@field CurCheckAutoFireFailedCnt int32
+---@field SwitchWeaponStateLeakCheckFailedCnt int32
+---@field CurSwitchWeaponStateLeakCheckInterval float
+---@field bHasReportBulletIgnoreDiffBPTeammate bool
+---@field bLockAddControllerInput bool
+---@field CameraDebugReportCount int32
+---@field CameraLocationErrorThreshold float
+---@field bCalcCameraIgnoreAbsolute bool
+---@field SuddenDeathDamageTypes ULuaArrayHelper
+---@field bIsOpenWeaponSight bool
+---@field f_MaxFallingSpeed float
+---@field HideWeaponSlot ESurviveWeaponPropSlot
+---@field ShowWeaponSlot ESurviveWeaponPropSlot
+---@field EnterCirclePainVolume ULuaMulticastDelegateEnterCirclePainVolume
+---@field LeaveCirclePainVolume ULuaMulticastDelegateLeaveCirclePainVolume
+---@field EnergyChangeEvent ULuaMulticastDelegateEnergyChangeEvent
+---@field bInCirclePainVolume bool
+---@field ReplaceCustomNetRelevant TScriptInterface
+---@field AddtiveCustomNetRelevant ULuaArrayHelper
+---@field ClientOverwriteSuits ULuaMapHelper
+---@field bIsClientOverwriteSuits bool
+---@field LerpFOVCameraData FCameraOffsetData
+---@field LerpFOVModify FCameraModifyData
+---@field bCheckPlayerStateCharacter bool
+---@field SwitchPPEventDelegate ULuaMulticastDelegateSwitchPPEventDelegate
+---@field ShotGunDamageCacheDataMap ULuaMapHelper
+---@field bTakingDamageByShootWeapon bool
+---@field MeleeAttackComponent UMeleeAttackComponent
+---@field MeleeAttackController UMeleeAttackController
+---@field AbsorbRepData FMeleeAttackAbsorbRepData
+---@field MeleeDamageIgnoreHurtAnimStates ULuaArrayHelper
+---@field MeleeAttackControllerCls UClass
+---@field ViewRotErrorTime float
+---@field ViewRotErrorTimeThreshold float
+---@field Redundant_AvatarSyncData ULuaArrayHelper
+---@field Redundant_PlayerBackPackCapacity float
+---@field Redundant_GlideGlobalVisible bool
+---@field Redundant_NetEmoteData FNetEmoteData
+---@field Redundant_NetFacialEmoteData FNetEmoteData
+---@field Redundant_ThrowComponent_ThrowObjectData FThrowObjectData
+---@field Redundant_FaceInfoData FGalaxyFaceReplicatedData
+---@field Redundant_FaceState FFaceState
+---@field Redundant_ModeAvatarFeaturePtr UModeAvatarFeature
+---@field OnOpenTreasureBox ULuaMulticastDelegateOnOpenTreasureBox
+---@field bOverlapForHandCart bool
+---@field CriticalVerifyFailedCountRepOnReplay int32
+---@field TeammateOBTransformForbidKeys ULuaArrayHelper
+---@field TeammateOBRecoverForbidKeys ULuaArrayHelper
+---@field LocalPlayerMoveCacheDataList ULuaArrayHelper
+---@field CurrentCheckArea ULuaArrayHelper
+---@field CheckAreaPath ULuaArrayHelper
+---@field OBItemList ULuaArrayHelper
+---@field bPendingExitHidden bool
+---@field ToClientScopeZoomValue float
+---@field LastActiveReplicateMovementTime float
+---@field IllegalTeamTickCounts uint8
+---@field CheckIllegalTeamInfo ULuaMapHelper
+---@field CheckIllegalTeamBeginTime ULuaMapHelper
+---@field bStillCheck bool
+---@field bHasReportIlleaglTeam bool
+---@field bIllegalMoveState bool
+---@field IllegalDanceTime float
+---@field IllegalTransformTime float
+---@field IllegalAirAttackTime float
+---@field IllegalDropItemTime float
+---@field OnReceiveIllegalPunishEvent ULuaMulticastDelegateOnReceiveIllegalPunishEvent
+---@field OnVaultStateChange ULuaMulticastDelegateOnVaultStateChange
+---@field bInCounterDownTime bool
+---@field LastNonVisibilityForLineTraceTime double
+---@field InstigateDamageOBControllersMap ULuaMapHelper
+---@field bEnableReplicatedMovementOptimize bool
+---@field bEnableDynamicBaseOpenSimulateMovementTickOptimize bool
+---@field MyPkComponent UBWPKControllerComponent
+---@field ShovelingModifyCameraDataName FName
+---@field CharacterGARepData FGenericAbilityRepData
+---@field MountedGenericAbilities ULuaMapHelper
+---@field vehicleHitData FVehicleHitData
+---@field b_EnableAnimSpeedScale bool
+---@field f_AnimSpeedScale float
+---@field EnableWeaponAbilityDataArray ULuaArrayHelper
+---@field EnableWeaponAbilityDataMap ULuaMapHelper
+---@field EnableWeaponAbility ULuaMapHelper
+---@field bIsOperatingMachineForceFPP bool
+---@field bInBattleFieldDeath bool
+---@field bIsEscapeUnderCover bool
+---@field bIsMechaUnderCover bool
+---@field bIsLeader bool
+---@field bAddDamageInstigatorAnyWay bool
+---@field bIsFindBuildSystemCom bool
+---@field BuildSystemCom UBuildSystemComponent
+---@field NewFPPUpperBodyMeshTag FName
+---@field NewFPPMesh USkeletalMeshComponent
+---@field EnableCutParachute bool
+---@field IsCutParachutingFallingProtect bool
+---@field IgnoreFellOutOfWorld bool
+---@field GotoDieHandleAssistsDelegate ULuaMulticastDelegateGotoDieHandleAssistsDelegate
+---@field TmpGotoDieAssists ULuaArrayHelper
+---@field OnCharacterEnterTurnDelegate ULuaMulticastDelegateOnCharacterEnterTurnDelegate
+---@field CheckCanProneComponentList ULuaArrayHelper
+---@field LowFrequencyTickDeltaTime float
+---@field LowFrequencyTickInterval float
+---@field DefaultGroundDust UGroundDustEffectDataAsset
+---@field GroundDustEffectFXComp UParticleSystemComponent
+---@field GroundDustTraceDist float
+---@field GroundDustSocketName FString
+---@field GroundDustEffectDataAsset UGroundDustEffectDataAsset
+---@field DyingWithPistolCameraYawThs float
+---@field DyingCameraRotSensibilityDecreaseThs float
+---@field MinDyingCameraSensDecreaseTime float
+---@field DyingCameraSensDecreaseCD float
+---@field CurDyingFaceRotBlendType EDyingFaceRotBlendType
+---@field FaceRotBlendSpeedMove float
+---@field FaceRotBlendSpeedOutThs float
+---@field FaceRotBlendSpeedUnEquip float
+---@field bHasDisableFaceRotOnDying bool
+---@field DyingCameraRotSensibilityScale float
+---@field AvatarCustomSyncData FAvatarCustomSyncData
+---@field bSimulatorForceUseObserverSmoothMove bool
+---@field CachedWanderingEarthDogComponent UWanderingEarthDogComponent
+---@field OnCharacterVehAnimNeedUpdateDelegate ULuaMulticastDelegateOnCharacterVehAnimNeedUpdateDelegate
+---@field OnCharacterWeaponTriggerEventDelegate ULuaMulticastDelegateOnCharacterWeaponTriggerEventDelegate
+---@field bOpenKillTrackerZOffset bool
+---@field KillTrackerZOffset float
+---@field ShootDamageInOneFrameMap ULuaMapHelper

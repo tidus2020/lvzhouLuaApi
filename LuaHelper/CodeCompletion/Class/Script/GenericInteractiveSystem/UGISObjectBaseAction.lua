@@ -1,0 +1,14 @@
+---@class UGISObjectBaseAction:UGISObjectBase
+---@field UnPinAction:fun()
+---@field PinAction:fun()
+---@field OnActionTick:fun(dt:float)
+---@field OnActionFinishedBP:fun(NewStatus:EGISActionStatus)
+---@field OnActionStartedBP:fun()
+---@field OnActionResetsBP:fun()
+---@field OnActionFinished:fun()
+---@field OnActionStarted:fun()
+---@field TickAction:fun(dt:float)
+---@field OnActionResets:fun()
+---@field Execute:fun(InComponentBase:UActorComponent,InInteractingActor:AActor,InMasterIndex:int32,Params:ULuaArrayHelper,bInSoloMode:bool,bIsTest:bool,bRebuildCache:bool):EGISActionStatus
+---@field ChildActions ULuaArrayHelper
+---@field ActionDuration float

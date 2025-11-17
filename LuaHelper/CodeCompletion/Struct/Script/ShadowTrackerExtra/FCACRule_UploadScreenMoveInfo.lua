@@ -1,0 +1,5 @@
+---@class FCACRule_UploadScreenMoveInfo
+---@field TempUploadScreenMoveData FCACRule_ScreenMoveInfoTouchList
+---@field FireBulletInfoList ULuaArrayHelper
+---@field BeginTouchPointInfoList ULuaArrayHelper
+---@field UploadRecordIndex uint16

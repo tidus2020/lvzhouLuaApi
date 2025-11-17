@@ -1,0 +1,10 @@
+---@class FSTExtraAnimFM_Parachute_IK
+---@field ReadSocketNameLeft FName
+---@field ReadSocketNameRight FName
+---@field v_LeftHandLocation FVector
+---@field v_RightHandLocation FVector
+---@field r_LeftHandRotation FRotator
+---@field r_RightHandRotation FRotator
+---@field bLeftHandNeedSet bool
+---@field bRightHandNeedSet bool
+---@field b_ShouldApplyHandsIK bool

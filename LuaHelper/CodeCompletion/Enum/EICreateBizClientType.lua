@@ -1,0 +1,4 @@
+---@class EICreateBizClientType
+---@field Game int32
+---@field WeGame int32
+---@field Launcher int32

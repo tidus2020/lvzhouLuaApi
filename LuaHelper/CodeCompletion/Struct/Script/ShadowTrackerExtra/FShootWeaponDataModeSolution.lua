@@ -1,0 +1,9 @@
+---@class FShootWeaponDataModeSolution
+---@field AttachmentHandle UBackpackWeaponAttachHandle
+---@field WeaponLogicCompList ULuaArrayHelper
+---@field bEnableAmmoManager bool
+---@field ClipAmmoID int32
+---@field ClipAmmoCount int32
+---@field ClipAmmoTypeData ULuaMapHelper
+---@field ShootType int32
+---@field bDisableScopeIn bool

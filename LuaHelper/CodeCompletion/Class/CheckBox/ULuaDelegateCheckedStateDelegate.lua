@@ -1,0 +1,3 @@
+---@class ULuaDelegateCheckedStateDelegate
+---@field Add:fun(Callback:fun(ReturnValue:ECheckBoxState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ReturnValue:ECheckBoxState),DelegateWrapper:UObject)

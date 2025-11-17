@@ -1,0 +1,8 @@
+---@class EUpdateAnimAssetEvent
+---@field Event_None int32
+---@field Event_UpdateAll int32
+---@field Event_PoseChange int32
+---@field Event_SwitchWeapon int32
+---@field Event_SwitchPerspective int32
+---@field Event_PawnStateChange int32
+---@field Event_Turn int32

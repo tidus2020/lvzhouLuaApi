@@ -1,0 +1,14 @@
+---@class FBodyPartCfg
+---@field ItemLevel int32
+---@field HitPosType int32
+---@field Durability float
+---@field DamageReduceScale float
+---@field DamageReduceScaleEmptyDur float
+---@field BreakthroughReduce float
+---@field BreakthroughReduceScale float
+---@field ExplosionDamageReduceScale float
+---@field ExplosionDamageReduceScaleEmptyDur float
+---@field BodyDurabilityIndexName FString
+---@field ImpactEffectOverride UClass
+---@field HitEffectTagOverride FName
+---@field bDamageReduceScaleClamped bool

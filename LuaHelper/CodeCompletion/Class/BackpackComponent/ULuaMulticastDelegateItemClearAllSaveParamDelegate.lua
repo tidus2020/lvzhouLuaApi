@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateItemClearAllSaveParamDelegate
+---@field Add:fun(Callback:fun(SaveItems:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SaveItems:ULuaArrayHelper),DelegateWrapper:UObject)

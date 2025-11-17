@@ -1,0 +1,2 @@
+---@class FPlanarLimitData
+---@field Plane FPlane

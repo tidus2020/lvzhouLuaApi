@@ -1,0 +1,12 @@
+---@class FIdeaGrassFieldData
+---@field ForceTextureRT UTextureRenderTarget2D
+---@field TramplerPositionList ULuaArrayHelper
+---@field TramplerDirectionList ULuaArrayHelper
+---@field TramplerCutoff ULuaArrayHelper
+---@field TrampleTexture UTexture
+---@field TrampleScale float
+---@field SkillTexture UTexture
+---@field CleanTextureScale ULuaArrayHelper
+---@field GrassSpringness float
+---@field GrassFieldRect FVector4
+---@field FeatureLevel uint8

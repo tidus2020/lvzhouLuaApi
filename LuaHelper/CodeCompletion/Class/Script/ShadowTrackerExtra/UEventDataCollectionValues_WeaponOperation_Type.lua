@@ -1,0 +1,7 @@
+---@class UEventDataCollectionValues_WeaponOperation_Type:UEventDataCollectionValues
+---@field GetReload fun(ReturnValue:FString)
+---@field GetGet fun(ReturnValue:FString)
+---@field GetHit fun(ReturnValue:FString)
+---@field GetFire fun(ReturnValue:FString)
+---@field GetDetach fun(ReturnValue:FString)
+---@field GetAttach fun(ReturnValue:FString)

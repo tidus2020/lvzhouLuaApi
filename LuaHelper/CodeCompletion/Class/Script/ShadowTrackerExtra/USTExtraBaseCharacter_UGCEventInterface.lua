@@ -1,0 +1,17 @@
+---@class USTExtraBaseCharacter_UGCEventInterface:UInterface
+---@field UGC_TakeDamageOverrideEvent:fun(Damage:float,DamageType:EDamageType,EventInstigator:AController,DamageCauser:AActor,Hit:FHitResult):float @ 重载伤害事件，返回值为修改后的伤害;生效范围：S;@param Damage 原始伤害值;@param DamageType 伤害类型;@param EventInstigator 造成伤害的玩家;@param DamageCauser 造成伤害的对象 Actor，依据触发伤害的场景而不同，如果是枪械造成伤害，则为子弹 Actor；如果是平底锅近战造成伤害为玩家 Pawn，而投掷命中造成伤害则是平底锅 Actor;@param Hit 伤害命中信息;@return 修改后伤害值
+---@field UGC_PlayerDeadEvent:fun(Killer:AController,DamageType:EDamageType) @ 玩家死亡事件;生效范围：SC;@param Killer 把该角色淘汰的玩家;@param DamageType 伤害类型
+---@field UGC_PlayerPickUpEvent:fun() @ 玩家拾取事件;生效范围：SC
+---@field UGC_LeavePawnStateEvent:fun(PawnState:EPawnState) @ 离开某个PawnState事件;生效范围：SC;@param PawnState 离开的PawnState
+---@field UGC_EnterPawnStateEvent:fun(PawnState:EPawnState) @ 进入某个PawnState事件;生效范围：SC;@param PawnState 进入的PawnState
+---@field UGC_CloseScopeEvent:fun() @ 开镜结束事件;生效范围：C
+---@field UGC_OpenScopeEvent:fun() @ 开镜事件;生效范围：C
+---@field UGC_ReloadEndEvent:fun() @ 换弹结束事件;生效范围：SC
+---@field UGC_ReloadStartEvent:fun() @ 开始换弹事件;生效范围：SC
+---@field UGC_WeaponSwitchEvent:fun() @ 切换武器事件;生效范围：C
+---@field UGC_WeaponStopFireEvent:fun() @ 停火调用事件;生效范围：SC
+---@field UGC_WeaponStartFireEvent:fun(isAuto:ESTEWeaponShootType) @ 开火调用事件，仅在按下开火时调用一次;生效范围：SC;@param isAuto 是否自动开火
+---@field UGC_EquipWeaponEvent:fun(Slot:ESurviveWeaponPropSlot) @ 装备武器事件，仅装备在身上，非当前手持武器;生效范围：SC;@param UsingWeaponSlot 当前武器插槽;@param LastSlot 上次武器插槽
+---@field UGC_ChangeCurrentUsingWeaponEvent:fun(UsingWeaponSlot:ESurviveWeaponPropSlot,LastSlot:ESurviveWeaponPropSlot) @ 当前武器变化事件;生效范围：SC;@param UsingWeaponSlot 当前武器插槽;@param LastSlot 上次武器插槽
+---@field UGC_WeaponBulletHitEvent:fun(ShootWeapon:ASTExtraShootWeapon,Bullet:ASTExtraShootWeaponBulletBase,HitInfo:FHitResult) @ 子弹命中事件;生效范围：SC;@param ShootWeapon 射击武器;@param Bullet 子弹;@param HitInfo 命中信息
+---@field UGC_WeaponShootBulletEvent:fun(ShootWeapon:ASTExtraShootWeapon,Bullet:ASTExtraShootWeaponBulletBase) @ 发射子弹事件;生效范围：C;@param ShootWeapon 射击武器;@param Bullet 子弹

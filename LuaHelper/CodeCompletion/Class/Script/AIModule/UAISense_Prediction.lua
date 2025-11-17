@@ -1,0 +1,4 @@
+---@class UAISense_Prediction:UAISense
+---@field RequestPawnPredictionEvent fun(Requestor:APawn,PredictedActor:AActor,PredictionTime:float)
+---@field RequestControllerPredictionEvent fun(Requestor:AAIController,PredictedActor:AActor,PredictionTime:float)
+---@field RegisteredEvents ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class FItemDefineID
+---@field Type int32 @物品类型
+---@field TypeSpecificID int32 @物品ID
+---@field bValidItem bool @是否有效道具
+---@field bValidInstance bool @是否实体道具（已放入背包生成InstanceID）
+---@field InstanceID uint64 @ 实例ID

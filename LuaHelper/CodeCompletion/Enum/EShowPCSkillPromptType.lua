@@ -1,0 +1,4 @@
+---@class EShowPCSkillPromptType
+---@field HUDSkill int32
+---@field BackpackPrompt int32
+---@field VehicleRepairPrompt int32

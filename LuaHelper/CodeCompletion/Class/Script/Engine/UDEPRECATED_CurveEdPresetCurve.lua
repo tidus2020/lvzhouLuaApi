@@ -1,0 +1,1 @@
+---@class UDEPRECATED_CurveEdPresetCurve:UObject

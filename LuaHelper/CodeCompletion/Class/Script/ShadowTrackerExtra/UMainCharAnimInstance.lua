@@ -1,0 +1,29 @@
+---@class UMainCharAnimInstance:UAnimInstanceBase
+---@field UpdateCheckTPose:fun(bCheck:bool)
+---@field NeedCheckTPose:fun():bool
+---@field HandleMontageEnded:fun(FinishedMontage:UAnimMontage,bInterrupted:bool)
+---@field HandleMontageStarted:fun(StartedMontage:UAnimMontage)
+---@field HandleAnimPlaySlotAnimDelegate:fun(AnimSequence:UAnimSequenceBase,bWantsPlay:bool,SlotName:FName,PlayRate:float,BlendTime:float)
+---@field HandlePlayerAnimMontageJumpSectionDelegate:fun(StartSection:FName,MontageToPlay:UAnimMontage)
+---@field HandlePlayerAnimMontagePlayDelegate:fun(MontageToPlay:UAnimMontage,bWantsPlay:bool,PlayRate:float,StartSection:FName,MontagePlayType:EMainCharMontagePlayType,StartPosition:float,PlayDirectly:bool)
+---@field ParachuteAnimSlotName FName
+---@field C_AssignedInverseRetargetMesh USkeletalMesh
+---@field C_IgnoreAssignedRefPose bool
+---@field C_IsInverseRetargetDynamicMontage bool
+---@field ParachuteAnimClassStrongRefForPC UClass
+---@field MoveAnimSlotName FName
+---@field OwnerCharacter ASTExtraPlayerCharacter
+---@field bIsFPPMode bool
+---@field bIsNewFPPMode bool
+---@field bIsInOldFPPAnimMode bool
+---@field bIsInTPPMeshRenderFlexMode bool
+---@field bIsParachuteState bool
+---@field bNeedCheckTPose bool
+---@field C_UseDefaultRigidBodyAnim bool
+---@field OverrideRigidBodyAsset UPhysicsAsset
+---@field DynamicMontageCached ULuaSetHelper
+---@field bEnableCheckAI bool
+---@field bEnableCheckLocallyControlled bool
+---@field NotCheckGameModeIDs ULuaArrayHelper
+---@field SubAnimReplacer_Weapon FSTExtraAnimFM_SubAnimMapReplacer_Weapon
+---@field MontagePlayQueue ULuaArrayHelper

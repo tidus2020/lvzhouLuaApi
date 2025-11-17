@@ -1,0 +1,13 @@
+---@class ATeslaChargingPile:AActor
+---@field OnRep_InCharging:fun()
+---@field OnChargingPileStateChanged:fun(bEnable:bool)
+---@field bCachedState bool
+---@field ChargingPercent float
+---@field ChargingRadius float
+---@field ChargingInterval float
+---@field TypeSpecificIDArr ULuaArrayHelper
+---@field PosOffset float
+---@field ChargingTarget ASTExtraVehicleBase
+---@field objectTypes ULuaArrayHelper
+---@field TempHitReses ULuaArrayHelper
+---@field IgnoreActors ULuaArrayHelper

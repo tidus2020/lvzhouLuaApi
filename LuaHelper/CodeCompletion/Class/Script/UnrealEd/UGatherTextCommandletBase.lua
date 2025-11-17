@@ -1,0 +1,1 @@
+---@class UGatherTextCommandletBase:UCommandlet

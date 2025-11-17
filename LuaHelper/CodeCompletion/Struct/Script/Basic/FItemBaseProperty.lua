@@ -1,0 +1,3 @@
+---@class FItemBaseProperty
+---@field ModifierID int32
+---@field BasePropertyVaule float

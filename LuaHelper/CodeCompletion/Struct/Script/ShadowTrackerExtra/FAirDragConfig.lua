@@ -1,0 +1,15 @@
+---@class FAirDragConfig
+---@field SpeedToForwardForceMap FMappedData
+---@field ForwardVelocityDotToForwardForceMap FMappedData
+---@field SpeedToForwardMergeCurve UCurveFloat
+---@field ZeroLocalInputDragCurve UCurveFloat
+---@field EngineDestroyDragCurve UCurveFloat
+---@field SpeedDragCurve UCurveVector
+---@field bShouldClampDragFactor bool
+---@field HeightToSpeedCurve UCurveVector
+---@field EngineOffDragScale float
+---@field ZeroThrottleDragThreshold float
+---@field ZeroThrottleRelAltitudeDragThreshold float
+---@field ZeroThrottleDrag FMappedData
+---@field bEngineOffIgnoreFallVelZ bool
+---@field EngineOffFallGravityScale float

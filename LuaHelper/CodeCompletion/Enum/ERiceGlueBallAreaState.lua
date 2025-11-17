@@ -1,0 +1,5 @@
+---@class ERiceGlueBallAreaState
+---@field ERGBAS_None int32
+---@field ERGBAS_CoolingDown int32
+---@field ERGBAS_Waiting int32
+---@field ERGBAS_Battle int32

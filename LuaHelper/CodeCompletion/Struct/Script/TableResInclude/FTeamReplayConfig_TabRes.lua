@@ -1,0 +1,7 @@
+---@class FTeamReplayConfig_TabRes
+---@field EventId int32
+---@field Priority FString
+---@field EventName FString
+---@field BeginTime_f float
+---@field EndTime_f float
+---@field param FString

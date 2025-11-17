@@ -1,0 +1,11 @@
+---@class ERevivalCardTipsType
+---@field Invalid int32
+---@field HasRevivaled int32
+---@field NearOverTime int32
+---@field OverTime int32
+---@field HasRevivalCard int32
+---@field HasUsedSameTypeCard int32
+---@field UsedOut int32
+---@field EnableCard int32
+---@field DisableCard int32
+---@field AutoGiveRevivalCard int32

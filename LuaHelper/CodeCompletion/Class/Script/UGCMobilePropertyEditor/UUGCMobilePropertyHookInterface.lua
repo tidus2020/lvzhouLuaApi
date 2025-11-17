@@ -1,0 +1,3 @@
+---@class UUGCMobilePropertyHookInterface:UInterface
+---@field PostPropertyChanged:fun(EventArgs:FUGCMobilePropertyChangedEventArgs)
+---@field PrePropertyChanged:fun(EventArgs:FUGCMobilePropertyChangedEventArgs)

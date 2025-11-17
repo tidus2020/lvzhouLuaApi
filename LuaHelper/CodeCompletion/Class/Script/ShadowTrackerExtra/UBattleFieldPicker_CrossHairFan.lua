@@ -1,0 +1,35 @@
+---@class UBattleFieldPicker_CrossHairFan:UActorComponent
+---@field GetIsAiming:fun():bool
+---@field StartAiming:fun(bStart:bool)
+---@field bNeedAiming bool
+---@field TargetResults ULuaArrayHelper
+---@field TraceDistance float
+---@field CenterTraceChannel ECollisionChannel
+---@field SweepTraceChannel ECollisionChannel
+---@field angle float
+---@field section float
+---@field startRadius float
+---@field MaxTraceDistance float
+---@field bCheckTraceBlock bool
+---@field bCheckFilters bool
+---@field ActorFilterList ULuaArrayHelper
+---@field bSortResult bool
+---@field DebugLineNetMode EDebugLineNetMode
+---@field DebugLineLifeTime float
+---@field DebugPointSize float
+---@field bDrawDebugLine bool
+---@field bDrawSweepLine bool
+---@field bDrawDebugLine_TraceBlock bool
+---@field StandHalfHeight float
+---@field CrouchHalfHeight float
+---@field ProneHalfHeight float
+---@field CrouchCameraData FCameraOffsetData
+---@field ProneCameraData FCameraOffsetData
+---@field PeekLeftCameraData FCameraOffsetData
+---@field PeekRightCameraData FCameraOffsetData
+---@field IndoorLowerCameraStand FCameraOffsetData
+---@field IndoorLowerCameraCrouch FCameraOffsetData
+---@field IndoorLowerCameraProne FCameraOffsetData
+---@field SocketOffset FVector
+---@field TargetOffset FVector
+---@field bHandleIndoor bool

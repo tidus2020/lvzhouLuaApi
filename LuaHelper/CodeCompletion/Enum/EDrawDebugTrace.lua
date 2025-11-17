@@ -1,0 +1,5 @@
+---@class EDrawDebugTrace
+---@field None int32
+---@field ForOneFrame int32
+---@field ForDuration int32
+---@field Persistent int32

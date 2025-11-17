@@ -1,0 +1,29 @@
+---@class APlantISMBatcher:AActor
+---@field GetCacheFarmMgrActor:fun():AHomeFarmManagerActor
+---@field InitialHomeFarmManagerActor:fun()
+---@field AddFarmPlantInstance:fun(GridID:int32,GrowthState:EFarmPlantState,PlantLocation:FVector,FlowerID:int32)
+---@field InitializePlantISMCompAndAddInstance:fun(ISMComp:UPlantInstancedStaticMeshComponent,StaticMesh:UStaticMesh,GridID:int32,PlantLocation:FVector)
+---@field AddFarmWeedInstance:fun(GridID:int32,InstanceLocation:FVector)
+---@field HandlePlantWeedStateChange:fun(GridID:int32,PreviousState:bool,CurrentState:bool,InstanceLocation:FVector)
+---@field HandlePlantStateChange:fun(GridID:int32,PreviousState:EFarmPlantState,CurrentState:EFarmPlantState,InstanceLocation:FVector,FlowerID:int32)
+---@field AddFlowerInstance:fun(GridID:int32,FlowerID:int32,MeshPath:FString,InstanceLocation:FVector)
+---@field DestroyAllISM:fun()
+---@field OnHomeFarmDestroyed:fun()
+---@field OnHomeFarmUpdate:fun()
+---@field OnHomeFarmFinishInitialization:fun()
+---@field Init:fun()
+---@field CacheFarmManagerActor AHomeFarmManagerActor
+---@field FlowerISMComps ULuaMapHelper
+---@field LastPlantActorState ULuaMapHelper
+---@field LastPlantWeedState ULuaMapHelper
+---@field GrassISMComp UPlantInstancedStaticMeshComponent
+---@field WeedISMComp UPlantInstancedStaticMeshComponent
+---@field SeedISMComp UPlantInstancedStaticMeshComponent
+---@field bInitialized bool
+---@field GrassMesh UStaticMesh
+---@field WeedMesh UStaticMesh
+---@field SeedMesh UStaticMesh
+---@field HomeID int64
+---@field MeshCache ULuaMapHelper
+---@field FlowerTableCache UUAEDataTable
+---@field ISMCompCullDistance float

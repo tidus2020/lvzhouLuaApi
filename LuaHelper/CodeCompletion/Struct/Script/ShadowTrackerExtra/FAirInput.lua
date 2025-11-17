@@ -1,0 +1,3 @@
+---@class FAirInput
+---@field Throttle float
+---@field AxisControls FVector

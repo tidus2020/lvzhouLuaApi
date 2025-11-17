@@ -1,0 +1,10 @@
+---@class UCompareBlueprintCondition:UCompareBaseCondition
+---@field Event_ResetParamList:fun()
+---@field Event_ModifyNodeParam:fun(InParamIndex:int32)
+---@field Event_PickNodeParam:fun(InParamIndex:int32):bool
+---@field Event_SaveNodeParam:fun(InNode:UCompareBaseNode):int32
+---@field Event_ResetCondition:fun()
+---@field Event_GetConditionInfo:fun(OutString:FString):FString
+---@field Event_CalculateConditionResult:fun(InDeltaTime:float):ECompareConditionResult
+---@field GetConditionInfo:fun(OutString:FString)
+---@field ResetCondition:fun()

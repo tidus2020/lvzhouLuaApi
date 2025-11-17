@@ -1,0 +1,8 @@
+---@class UDestructibleFractureSettings:UObject
+---@field CellSiteCount int32
+---@field FractureMaterialDesc FFractureMaterial
+---@field RandomSeed int32
+---@field VoronoiSites ULuaArrayHelper
+---@field OriginalSubmeshCount int32
+---@field Materials ULuaArrayHelper
+---@field ChunkParameters ULuaArrayHelper

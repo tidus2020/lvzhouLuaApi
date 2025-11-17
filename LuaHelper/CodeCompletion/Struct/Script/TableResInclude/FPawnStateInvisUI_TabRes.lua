@@ -1,0 +1,3 @@
+---@class FPawnStateInvisUI_TabRes
+---@field UIClassName FString
+---@field InvisPawnState_a ULuaArrayHelper

@@ -1,0 +1,18 @@
+---@class FAvatarPosterDisplayMeta
+---@field DisplayFrame int32
+---@field RenderFrame int32
+---@field FrameCounter int32
+---@field bStartDisplay bool
+---@field TargetTexture UTextureRenderTarget2D
+---@field LowQualityTextureDeviceLevel int32
+---@field TargetTexture_LowQuality UTextureRenderTarget2D
+---@field TargetMatSlotName FName
+---@field TargetTextureParamName FName
+---@field RTDisplayMeshActor AActor
+---@field SetPlayerNameFunc FName
+---@field UIInfoActor AActor
+---@field BG_Material UMaterialInterface
+---@field bUseCustomCameraParam bool
+---@field CameraLocalTransform FTransform
+---@field CameraFOV float
+---@field ParticleEffect UParticleSystem

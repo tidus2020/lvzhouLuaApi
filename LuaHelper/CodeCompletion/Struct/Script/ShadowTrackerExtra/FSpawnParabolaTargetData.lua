@@ -1,0 +1,4 @@
+---@class FSpawnParabolaTargetData
+---@field InitialSpeed float
+---@field MaxSpeed float
+---@field BeginVelocity FVector

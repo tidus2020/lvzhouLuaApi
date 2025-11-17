@@ -1,0 +1,4 @@
+---@class ELightmapType
+---@field Default int32
+---@field ForceSurface int32
+---@field ForceVolumetric int32

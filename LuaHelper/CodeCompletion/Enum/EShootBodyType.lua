@@ -1,0 +1,7 @@
+---@class EShootBodyType
+---@field Missing int32
+---@field Head int32
+---@field Body int32
+---@field Limb int32
+---@field Hand int32
+---@field Foot int32

@@ -1,0 +1,5 @@
+---@class ClassicTeamCompetitionCharacter_C:BP_PlayerPawn_TDM_C
+---@field SetSpeedScaleSync:fun(InScale:float)
+---@field SetCharacterParam:fun()
+---@field UserConstructionScript:fun()
+---@field SpeedScaleSync float

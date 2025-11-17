@@ -1,0 +1,6 @@
+---@class FEditableTextStyle
+---@field Font FSlateFontInfo
+---@field ColorAndOpacity FSlateColor
+---@field BackgroundImageSelected FSlateBrush
+---@field BackgroundImageComposing FSlateBrush
+---@field CaretImage FSlateBrush

@@ -1,0 +1,20 @@
+---@class UWeaponModuleManager:UObject
+---@field CalcShootWeaponFireAnimAlphaRate:fun(ShootWeapon:ASTExtraWeapon,ScopeID:int32)
+---@field CalcShootWeaponADSTime:fun(ShootWeapon:ASTExtraWeapon,ScopeID:int32)
+---@field SwitchModificationScheme:fun(Player:ASTExtraBaseCharacter,Type:EGameModeWeaponModuleSchemeType)
+---@field RemoveWeaponAllModifies:fun(Weapon:ASTExtraWeapon,OnDestroy:bool)
+---@field EnableWeaponModuleModificationSystemOnServer:fun(Weapon:ASTExtraWeapon,bEnable:bool)
+---@field EnableWeaponModuleModificationSystemOnServerAsWeaponExist:fun(Weapon:ASTExtraWeapon,bEnable:bool)
+---@field GenerateAttrModifyItemIDByWeaponModuleAttrItemID:fun(Weapon:ASTExtraWeapon,ModuleAttrItemID:int32,MulVal:int32):int32
+---@field InitWeaponModuleSystemOnServer:fun(Weapon:ASTExtraWeapon)
+---@field DynamicEnablePlayerWeaponModuleSystemOnServer:fun(Player:ASTExtraBaseCharacter,bEnable:bool)
+---@field Get fun(Context:UObject):UWeaponModuleManager
+---@field MgrClassPath FString
+---@field WeaponMuduleConfigTablePath FString
+---@field WeaponAttrConfigTablePath FString
+---@field GameModeWeaponModuleSchemeConfigList ULuaArrayHelper
+---@field WeaponMuduleConfigTable UUAEDataTable
+---@field WeaponAttrConfigTable UUAEDataTable
+---@field ShootWeaponADSTimeConfig ULuaMapHelper
+---@field ShootWeaponADSFireAnimAlphaRateConfig ULuaMapHelper
+---@field ShootWeaponNOTADSFireAnimAlphaRateID int32

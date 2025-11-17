@@ -1,0 +1,5 @@
+---@class AFunctionalUIScreenshotTest:AScreenshotFunctionalTestBase
+---@field WidgetClass UClass
+---@field SpawnedWidget UUserWidget
+---@field WidgetLocation EWidgetTestAppearLocation
+---@field ScreenshotRT UTextureRenderTarget2D

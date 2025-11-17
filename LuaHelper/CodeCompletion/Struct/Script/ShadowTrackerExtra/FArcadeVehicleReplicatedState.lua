@@ -1,0 +1,14 @@
+---@class FArcadeVehicleReplicatedState
+---@field LinearVelocity FVector
+---@field AngularVelocity FVector
+---@field CarTransform FTransform
+---@field DriftState EArcadeVehicleDriftState
+---@field PreDriftState EArcadeVehicleDriftState
+---@field RightInput float
+---@field ForwardInput float
+---@field BrakeInput float
+---@field CurDriftDir float
+---@field DriftInput bool
+---@field CurSlipAngel float
+---@field PreJounce ULuaArrayHelper
+---@field DriftTime float

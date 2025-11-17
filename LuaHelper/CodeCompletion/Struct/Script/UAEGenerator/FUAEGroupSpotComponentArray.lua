@@ -1,0 +1,3 @@
+---@class FUAEGroupSpotComponentArray
+---@field GroupType EUAESpotGroupType
+---@field AllGroupComponents ULuaArrayHelper

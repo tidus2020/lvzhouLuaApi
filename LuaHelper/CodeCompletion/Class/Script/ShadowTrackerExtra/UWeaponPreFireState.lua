@@ -1,0 +1,2 @@
+---@class UWeaponPreFireState:UWeaponStateBase
+---@field OwnerShootWeapon ASTExtraShootWeapon

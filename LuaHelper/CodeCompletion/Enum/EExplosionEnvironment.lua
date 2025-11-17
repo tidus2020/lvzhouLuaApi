@@ -1,0 +1,5 @@
+---@class EExplosionEnvironment
+---@field Explosion_InValid int32
+---@field Explosion_InNormal int32
+---@field Explosion_InAir int32
+---@field Explosion_InWater int32

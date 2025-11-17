@@ -1,0 +1,2 @@
+---@class FLogicEffectSequenceWrapper
+---@field EffectWrapperList ULuaArrayHelper

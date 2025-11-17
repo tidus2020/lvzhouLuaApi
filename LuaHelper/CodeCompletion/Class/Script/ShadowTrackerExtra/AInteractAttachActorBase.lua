@@ -1,0 +1,1 @@
+---@class AInteractAttachActorBase:AActor

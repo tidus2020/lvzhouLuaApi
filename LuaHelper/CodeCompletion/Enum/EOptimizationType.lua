@@ -1,0 +1,4 @@
+---@class EOptimizationType
+---@field OT_NumOfTriangles int32
+---@field OT_MaxDeviation int32
+---@field OT_MAX int32

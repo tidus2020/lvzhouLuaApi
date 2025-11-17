@@ -1,0 +1,39 @@
+---@class UWeaponAvatarEntity:UAvatarEntity
+---@field RefreshForAvatarVisibilityFreature:fun(InTargetVisibility:bool)
+---@field UpdateRenderQualityApply:fun()
+---@field HandleWeaponUnequipped:fun()
+---@field HandleWeaponEquipped:fun()
+---@field ReleaseAvatarBehaviorFeature:fun()
+---@field InitAvatarBehaviorFeature:fun()
+---@field ApplyMeshOffsetAdaptation:fun()
+---@field SetLobbyLODBias:fun()
+---@field ClearEntity:fun(ForceClear:bool)
+---@field BroadcastWeaponEquipEvent:fun(IsEquipped:bool)
+---@field SetWeaponEntityVisibility:fun(visibie:bool)
+---@field NeedSyncWithCharacter:fun():bool
+---@field IsForceEnableAnim:fun():bool
+---@field SetSocketName:fun()
+---@field GetDefineID:fun():FItemDefineID
+---@field GetMeshType:fun(SelfMesh:USkeletalMesh):EMeshType
+---@field Clear3DUI_Implementation:fun()
+---@field Apply3DUI_Implementation:fun()
+---@field RemoveParticleEffect:fun()
+---@field ApplyMaterialParameters:fun()
+---@field ShowParticleEffect:fun()
+---@field HideParticleEffect:fun()
+---@field ApplyParticleEffect:fun()
+---@field OnPostRender:fun()
+---@field CreateAndApplyResource:fun(SoftPath:FSoftObjectPath):bool,FSoftObjectPath
+---@field RenderEntity:fun(SoftPath:FSoftObjectPath):FSoftObjectPath
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field ClearEquipmentLogic:fun(PutDefault:bool)
+---@field EnterLogicPipeline:fun()
+---@field PutOnEquipmentLogic:fun(ItemHandle:UBattleItemHandleBase):bool
+---@field Init:fun(InSlotID:int32,InSubSlotID:int32,AvatarComp:UAvatarComponent)
+---@field MeshCfg FWeaponMeshCfg
+---@field bOffhandEntity bool
+---@field bUseOverridedMat bool
+---@field OverridedMeshMat UMaterialInterface
+---@field OverridedMeshMatParams ULuaMapHelper
+---@field CachedPathForFPP ULuaArrayHelper
+---@field CurrentParticleEffects ULuaArrayHelper

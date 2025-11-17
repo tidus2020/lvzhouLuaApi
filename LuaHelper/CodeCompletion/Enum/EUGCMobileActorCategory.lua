@@ -1,0 +1,3 @@
+---@class EUGCMobileActorCategory
+---@field RTEActor int32
+---@field MapActor int32

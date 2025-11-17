@@ -1,0 +1,3 @@
+---@class EActorSpawnWay
+---@field SpawnAtLocation int32
+---@field SpawnAtGround int32

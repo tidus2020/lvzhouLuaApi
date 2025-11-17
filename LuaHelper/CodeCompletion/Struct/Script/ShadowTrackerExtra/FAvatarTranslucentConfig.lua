@@ -1,0 +1,7 @@
+---@class FAvatarTranslucentConfig
+---@field SkeletalMeshTranslucentMap ULuaMapHelper
+---@field StaticMeshTranslucentMap ULuaMapHelper
+---@field SetTranslucentDepthWriteMeshObj UMeshComponent
+---@field SetTwoPassTranslucentMeshObj UMeshComponent
+---@field SetTwoPassMeshObj UMeshComponent
+---@field SetTwoPassTranslucentDepthWriteMeshObj UMeshComponent

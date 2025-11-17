@@ -1,0 +1,8 @@
+---@class FConsumableData
+---@field HealthPriority1 float
+---@field HealthPriority2 float
+---@field HealthPriority3 float
+---@field SignalPriority1 int32
+---@field SignalPriority2 int32
+---@field SignalPriority3 int32
+---@field ConsumableSortTime float

@@ -1,0 +1,18 @@
+---@class UEscapeMonsterTurnAnimConfig:UDataAsset
+---@field Has180TurnAnimConfig bool
+---@field IdleTurnLeft90Montage UAnimMontage
+---@field IdleTurnLeft90Curve UCurveVector
+---@field IdleTurnRight90Montage UAnimMontage
+---@field IdleTurnRight90Curve UCurveVector
+---@field IdleTurnLeft180Montage UAnimMontage
+---@field IdleTurnLeft180Curve UCurveVector
+---@field IdleTurnRight180Montage UAnimMontage
+---@field IdleTurnRight180Curve UCurveVector
+---@field CombatTurnLeft90Montage UAnimMontage
+---@field CombatTurnLeft90Curve UCurveVector
+---@field CombatTurnRight90Montage UAnimMontage
+---@field CombatTurnRight90Curve UCurveVector
+---@field CombatTurnLeft180Montage UAnimMontage
+---@field CombatTurnLeft180Curve UCurveVector
+---@field CombatTurnRight180Montage UAnimMontage
+---@field CombatTurnRight180Curve UCurveVector

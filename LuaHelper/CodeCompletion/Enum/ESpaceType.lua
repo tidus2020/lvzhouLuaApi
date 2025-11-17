@@ -1,0 +1,4 @@
+---@class ESpaceType
+---@field ST_None int32
+---@field ST_Local int32
+---@field ST_World int32

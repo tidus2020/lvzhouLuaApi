@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateGarageDoorBeginCloseOrOpen
+---@field Add:fun(Callback:fun(Sender:AFortress),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:AFortress),DelegateWrapper:UObject)

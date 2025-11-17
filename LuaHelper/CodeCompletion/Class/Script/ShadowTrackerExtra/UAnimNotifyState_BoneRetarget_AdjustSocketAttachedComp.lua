@@ -1,0 +1,10 @@
+---@class UAnimNotifyState_BoneRetarget_AdjustSocketAttachedComp:UAnimNotifyState
+---@field NotifyEnd_NonAnim fun(InTriggerActor:AActor,InAdjustSocketAttachedCompInfo:FAdjustSocketAttachedCompInfo)
+---@field NotifyBegin_NonAnim fun(InTriggerActor:AActor,InAdjustSocketAttachedCompInfo:FAdjustSocketAttachedCompInfo)
+---@field AdjustType E_AnimNotifyState_AdaptType
+---@field AdjustFromSlot EAvatarSlotType
+---@field bFromSlotMustUseAdjustSocketAttachedCompFeature bool
+---@field AdjustToSlot EAvatarSlotType
+---@field bToSlotMustUseAdjustSocketAttachedCompFeature bool
+---@field AdjustSocketName FName
+---@field CustomParamMatchName FName

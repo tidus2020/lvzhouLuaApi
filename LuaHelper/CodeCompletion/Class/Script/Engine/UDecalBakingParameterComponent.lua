@@ -1,0 +1,11 @@
+---@class UDecalBakingParameterComponent:USceneComponent
+---@field GetDecalBounds:fun():FBoxSphereBounds
+---@field GetCropUVScaleBias:fun():FLinearColor
+---@field GetUVScaleBias:fun():FLinearColor
+---@field DecalTexture UTexture2D
+---@field DecalSize FVector
+---@field UVScaleBias FVector4
+---@field TintColor FLinearColor
+---@field CropUVScaleBias FVector4
+---@field CropRotation float
+---@field bEnableDepthCompare bool

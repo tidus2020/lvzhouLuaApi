@@ -1,0 +1,61 @@
+---@class UItemGeneratorComponent:UBaseGeneratorComponent
+---@field GetItemSubTypeParamValueByName:fun(Name:FString):int32
+---@field GetItemTypeParamValueByName:fun(Name:FString):int32
+---@field InitItemGenerator:fun(InItemTableName:FString,InItemTypeParam:ULuaMapHelper,InItemSubTypeParam:ULuaMapHelper):FString:ULuaMapHelper:ULuaMapHelper
+---@field WriteItemClassStatisticsDatas:fun()
+---@field WriteBuildingStatisticsDatas:fun()
+---@field WriteGroupStatisticsDatas:fun()
+---@field RandomSingleGroup:fun(Groups:ULuaArrayHelper,GroupProperty:FSpotGroupProperty):UItemGroupSpotSceneComponent,ULuaArrayHelper
+---@field RandomGroupsByType:fun(GroupProperty:FSpotGroupProperty)
+---@field RandomItemGenerateSpawnData:fun(Items:ULuaArrayHelper):FItemGenerateSpawnData,ULuaArrayHelper
+---@field InitCatetorysEx:fun()
+---@field InitCatetorys:fun()
+---@field GetHistroyCatetoryRate:fun(Catetory:FString):float
+---@field GetCatetoryRate:fun(Catetory:FString):float
+---@field IsCatetoryEnabled:fun():bool
+---@field WriteAllStatisticsDatasToLog:fun()
+---@field WriteAllStatisticsDatas:fun()
+---@field RandomGroups:fun()
+---@field RandomBornIslandGroups:fun()
+---@field GetSpotGroupPropertyByGroupType:fun(SpotGroupType:ESpotGroupType):FSpotGroupProperty
+---@field SetCatetoryRateConfig:fun(Scale:float,Rates:ULuaMapHelper):ULuaMapHelper
+---@field SetCatetoryRate:fun(Rates:ULuaMapHelper)
+---@field GenerateSpotOnTick:fun(DeltaTime:float)
+---@field GetRandomItemClassArray:fun(Value:FString,Category:FString,Results:ULuaArrayHelper,RepeatGenerateItem:bool):bool,FString,FString,ULuaArrayHelper
+---@field RegisterBornIslandItem:fun(Item:AActor)
+---@field RegisterItemGenerateSpawnData:fun(Data:FItemGenerateSpawnData)
+---@field DeleteValidGroups:fun()
+---@field DeleteBornIslandItems:fun()
+---@field LoadItemGenerateTable:fun()
+---@field GetSimpleBoxSpotDateInSphereRange:fun(SpherePoint:FVector,R:float,Spots:ULuaArrayHelper):ULuaArrayHelper
+---@field InitialMilitaryBoxSpot:fun()
+---@field MilitaryBoxSpotFilePath FString
+---@field ItemGenerateOffset FVector
+---@field bUseCookedSpreadPoint bool
+---@field BornIslandGroupType ESpotGroupType
+---@field bStatisticsValid bool
+---@field ItemStatisticsData FItemGenerateStatisticsData
+---@field SpotGroupPropertys ULuaArrayHelper
+---@field UseSpotGroupPropertysEx bool
+---@field UseAreaID bool
+---@field AreaIDList ULuaArrayHelper
+---@field SpotGroupPropertysEx ULuaArrayHelper
+---@field SpotGroupPropertysDic ULuaMapHelper
+---@field DefaultSpotGroupProperty FSpotGroupProperty
+---@field SpotRateCurve UCurveFloat
+---@field ItemRateCurve UCurveFloat
+---@field CategoryRates ULuaMapHelper
+---@field HistroyCategoryRates ULuaMapHelper
+---@field ItemGenerateSpawnDatas ULuaMapHelper
+---@field BornIslandItems ULuaArrayHelper
+---@field AllValidGroups ULuaArrayHelper
+---@field bIsGenerateBornIslandItems bool
+---@field bIsGenerateMainlandItems bool
+---@field GenerateBornIslandTime FDateTime
+---@field GenerateMainlandTime FDateTime
+---@field ItemTypeParam ULuaMapHelper
+---@field ItemSubTypeParam ULuaMapHelper
+---@field DelayGenerateTime float
+---@field AllItemSpotDataToTick ULuaArrayHelper
+---@field AllItemSpotDataToTickFixInfo ULuaArrayHelper
+---@field TotalGeneratedPickup int32

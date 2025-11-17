@@ -1,0 +1,16 @@
+---@class UUAESkillAction_PickAndLaunch:UUAESkillAction
+---@field GetLaunchVelocityFunc:fun(CharacterOwner:ASTExtraBaseCharacter,bXYOverride:bool,bZOverride:bool,bAutoRemove:bool):FVector,bool,bool,bool
+---@field DamagePicker UUAESkillPicker
+---@field bUseCenterLoc bool
+---@field CenterLoc FVector
+---@field LaunchPower float
+---@field LaunchPowerNotStand float
+---@field LaunchPowerFalling float
+---@field LaunchRadius float
+---@field bDecreaseByDist bool
+---@field bHasLowestSpeed bool
+---@field LaunchPowerLeast float
+---@field ClampZ float
+---@field bShouldXYOverride bool
+---@field bShouldZOverride bool
+---@field bShouldAutoRemove bool

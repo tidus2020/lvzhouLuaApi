@@ -1,0 +1,7 @@
+---@class FPlayerMoveAnalysisSimulatedRecordData
+---@field ReceivePackTime int64
+---@field ReceivePackNum int32
+---@field ReplicatedMovement FPlayerMoveAnalysisRepMovement
+---@field MeshTransform FTransform
+---@field BaseTranslationOffset FVector
+---@field TimelineDelayMS float

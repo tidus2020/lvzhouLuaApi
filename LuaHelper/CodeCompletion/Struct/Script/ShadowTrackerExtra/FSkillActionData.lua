@@ -1,0 +1,3 @@
+---@class FSkillActionData
+---@field ActionName FName
+---@field Action UUTSkillAction

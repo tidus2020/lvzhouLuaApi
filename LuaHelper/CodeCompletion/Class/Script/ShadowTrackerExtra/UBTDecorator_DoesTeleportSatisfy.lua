@@ -1,0 +1,4 @@
+---@class UBTDecorator_DoesTeleportSatisfy:UBTDecorator
+---@field CheckSrcRadius float
+---@field CheckTarRadius float
+---@field TargetBlackboardKey FBlackboardKeySelector

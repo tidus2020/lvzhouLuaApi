@@ -1,0 +1,27 @@
+---@class USTCharacterFollowComp:UActorComponent
+---@field PlayerStopFollow:fun():bool
+---@field PlayerConfirmToFollow:fun():bool
+---@field WaitingConfirmState_IsConditionSatisfied:fun():bool
+---@field WaitingConfirmState_ActOnSatisfied:fun(DeltaTime:float)
+---@field WaitingConfirmState_ActOnUnsatisfied:fun()
+---@field FollowingState_IsConditionSatisfied:fun():bool
+---@field FollowingState_ActOnSatisfied:fun(DeltaTime:float)
+---@field FollowingState_ActOnUnsatisfied:fun()
+---@field FollowingTargetChangeNotifyHUD:fun(previousTarget:APawn)
+---@field SelectedPickedTargetChangeNotifyHUD:fun(previousTarget:APawn)
+---@field SetInterruptAutoFollowByInput:fun(InterrupteReason:int32)
+---@field TargetStartVault:fun(vaultStartPos:FVector):UTargetJumpOperation
+---@field InitializeOwner:fun(_TempPawn:APawn)
+---@field CurRecordingVaultOperation UTargetJumpOperation
+---@field CurPlayingVaultOperation UTargetJumpOperation
+---@field Target ASTExtraBaseCharacter
+---@field CanFollowDist float
+---@field QuitFollowAngleInput float
+---@field QuitFollowDist float
+---@field PointDensityTimeInterval float
+---@field DistThrehold float
+---@field IsEnableAutoFollow bool
+---@field PawnOwner ASTExtraBaseCharacter
+---@field ParentNDComp USTCharacterNearDeathComp
+---@field TargetOps ULuaArrayHelper
+---@field CurOp UTargetKeyOperation

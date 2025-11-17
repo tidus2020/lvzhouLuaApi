@@ -1,0 +1,5 @@
+---@class FMonsterIndependentWeaknessConfig
+---@field WeaknessBone FName
+---@field WeaknessPosition EAvatarDamagePosition
+---@field WeaknessHP float
+---@field WeaknessEffectTime float

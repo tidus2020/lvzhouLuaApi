@@ -1,0 +1,2 @@
+---@class FRuntimeMergingOverrideMaterial
+---@field OverrideMaterials ULuaArrayHelper

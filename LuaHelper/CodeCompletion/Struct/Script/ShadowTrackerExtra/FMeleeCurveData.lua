@@ -1,0 +1,4 @@
+---@class FMeleeCurveData
+---@field bDistanceMode bool
+---@field ValueThreshold float
+---@field SpeedCurve UCurveFloat

@@ -1,0 +1,1 @@
+---@class FUGCDropTrackCollisionDetection_Parabola

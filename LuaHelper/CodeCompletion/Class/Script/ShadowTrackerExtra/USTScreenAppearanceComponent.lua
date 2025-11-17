@@ -1,0 +1,28 @@
+---@class USTScreenAppearanceComponent:UActorComponent
+---@field StopAllScreenParticleEffect:fun()
+---@field StopScreenParticleEffect:fun(EffectType:EScreenParticleEffectType)
+---@field HandleEffectLoadFinish:fun(EffectType:EScreenParticleEffectType)
+---@field SetScreenParticleParam:fun(EffectType:EScreenParticleEffectType,InEffectValue:float)
+---@field PlayScreenParticleEffect:fun(EffectType:EScreenParticleEffectType,InEffectValue:float)
+---@field OnPlayScreenEffect_Internal:fun(InKey:int32)
+---@field StopScreenEffect:fun(InKey:int32)
+---@field PlayScreenEffect:fun(InKey:int32,InEffectData:FScreenParticleEffectData)
+---@field IsScreenAppearancePlaying:fun(AppearanceName:FString):bool
+---@field StopAllScreenAppearance:fun()
+---@field StopScreenAppearance:fun(AppearanceName:FString,StopFromPlayFunc:bool)
+---@field SetTextureParameterValue:fun(AppearanceName:FString,ParamName:FName,Tex:UTexture)
+---@field OnAsyncLoadingFinished:fun(AppearancePresentIndex:int32)
+---@field SetAllAppearancesActive:fun(bNewActive:bool,bReset:bool)
+---@field SetAppearanceActive:fun(AppearanceName:FName,bNewActive:bool,bReset:bool)
+---@field PlayPresentScreenAppearance:fun(AppearanceName:FString):UMaterialInstanceDynamic
+---@field PlayCustomScreenAppearance:fun(AppearanceName:FString,MatToPlay:UMaterialInterface,LifeSpan:float,HideUI:bool):UMaterialInstanceDynamic
+---@field AppearanceMeshTemplate UStaticMesh
+---@field AppearancePresentList ULuaArrayHelper
+---@field AppearanceMeshRelativeTransform FTransform
+---@field NearClipToFOVCurve UCurveVector
+---@field OwnerAppearanceMesh UStaticMeshComponent
+---@field AppearanceMeshDataList ULuaArrayHelper
+---@field ScreenParticleEffectList ULuaArrayHelper
+---@field CustomScreenEffectMap ULuaMapHelper
+---@field CurAppearanceList ULuaArrayHelper
+---@field CurActiveCameraCache UCameraComponent

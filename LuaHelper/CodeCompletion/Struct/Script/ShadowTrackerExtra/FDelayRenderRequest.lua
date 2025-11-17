@@ -1,0 +1,5 @@
+---@class FDelayRenderRequest
+---@field RenderRequestId int32
+---@field RequestHandle UBattleItemHandleBase
+---@field DelayRenderEntity UAvatarEntity
+---@field CurRequestState EDelayRenderRequestState

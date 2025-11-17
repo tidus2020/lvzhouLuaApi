@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnOBEffectBulletMoveEnd
+---@field Add:fun(Callback:fun(Bullet:AOBEffectBullet),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Bullet:AOBEffectBullet),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class FLevelSequenceObject
+---@field ObjectOrOwner UObject
+---@field ComponentName FString
+---@field CachedComponent UObject

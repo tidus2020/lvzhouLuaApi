@@ -1,0 +1,3 @@
+---@class UPESkillTask_StateBranch:UPESkillTaskBase
+---@field EventContainerList FPESkillEventContainerList
+---@field StateName FName

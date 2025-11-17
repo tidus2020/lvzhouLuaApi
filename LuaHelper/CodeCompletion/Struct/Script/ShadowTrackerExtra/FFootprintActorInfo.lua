@@ -1,0 +1,2 @@
+---@class FFootprintActorInfo
+---@field PhysicalSurface EPhysicalSurfaceDescription

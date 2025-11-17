@@ -1,0 +1,10 @@
+---@class EParticleDrawEffect
+---@field None int32
+---@field NoBlending int32
+---@field PreMultipliedAlpha int32
+---@field NoGamma int32
+---@field InvertAlpha int32
+---@field NoPixelSnapping int32
+---@field DisabledEffect int32
+---@field IgnoreTextureAlpha int32
+---@field ReverseGamma int32

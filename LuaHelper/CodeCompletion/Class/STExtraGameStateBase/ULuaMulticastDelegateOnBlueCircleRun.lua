@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBlueCircleRun
+---@field Add:fun(Callback:fun(BlueCircleRunTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BlueCircleRunTime:float),DelegateWrapper:UObject)

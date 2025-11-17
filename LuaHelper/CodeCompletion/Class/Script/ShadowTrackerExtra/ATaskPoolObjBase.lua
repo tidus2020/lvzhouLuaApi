@@ -1,0 +1,4 @@
+---@class ATaskPoolObjBase:AUniversalTaskMgr
+---@field CreatePlayerBornTaskFormDataTable:fun():bool
+---@field OnEventCenterCreated:fun(EnableTriggersName:ULuaArrayHelper)
+---@field bHasLoadBornTask bool

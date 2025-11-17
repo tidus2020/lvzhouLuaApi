@@ -1,0 +1,3 @@
+---@class ACineCameraActor:ACameraActor
+---@field GetCineCameraComponent:fun():UCineCameraComponent
+---@field LookatTrackingSettings FCameraLookatTrackingSettings

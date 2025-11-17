@@ -1,0 +1,6 @@
+---@class AEscapeNoWaterPhysicsVolume:APhysicsVolume
+---@field AddTags:fun()
+---@field SetIsWaterVolume:fun(bIsWaterVolume:bool)
+---@field SetPriority:fun(InPriority:int32)
+---@field SetVolumeSize:fun(ScaleX:float,ScaleY:float,ScaleZ:float)
+---@field NoWaterTags ULuaArrayHelper

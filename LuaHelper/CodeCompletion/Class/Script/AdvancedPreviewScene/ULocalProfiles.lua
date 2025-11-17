@@ -1,0 +1,2 @@
+---@class ULocalProfiles:UObject
+---@field Profiles ULuaArrayHelper

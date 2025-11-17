@@ -1,0 +1,4 @@
+---@class EWeaponSlot
+---@field Primary int32
+---@field Secondary int32
+---@field Pistol int32

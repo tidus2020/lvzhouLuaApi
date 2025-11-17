@@ -1,0 +1,3 @@
+---@class FCacheComponent
+---@field bIsActive bool
+---@field CacheComponent UObject

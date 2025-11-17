@@ -1,0 +1,2 @@
+---@class ASTCustomDataSpot:ASTSpawnSpot
+---@field CustomData FCustomSpawnSpotInfo

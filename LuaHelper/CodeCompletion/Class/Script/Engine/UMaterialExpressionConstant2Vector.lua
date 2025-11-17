@@ -1,0 +1,3 @@
+---@class UMaterialExpressionConstant2Vector:UMaterialExpression
+---@field R float
+---@field G float

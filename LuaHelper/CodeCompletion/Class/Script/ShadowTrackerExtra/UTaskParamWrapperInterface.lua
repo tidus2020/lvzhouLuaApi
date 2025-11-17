@@ -1,0 +1,1 @@
+---@class UTaskParamWrapperInterface:UInterface

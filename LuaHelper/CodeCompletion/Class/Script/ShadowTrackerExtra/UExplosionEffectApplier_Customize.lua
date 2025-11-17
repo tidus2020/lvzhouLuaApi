@@ -1,0 +1,2 @@
+---@class UExplosionEffectApplier_Customize:UExplosionEffectApplier
+---@field CustomizeApplierFunction FCustomizeApplierFunction

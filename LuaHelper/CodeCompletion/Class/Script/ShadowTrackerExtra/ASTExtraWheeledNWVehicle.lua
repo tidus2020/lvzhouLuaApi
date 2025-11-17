@@ -1,0 +1,2 @@
+---@class ASTExtraWheeledNWVehicle:ASTExtraWheeledVehicle
+---@field VehicleMovementNW USTExtraVehicleMovementComponentNW

@@ -1,0 +1,2 @@
+---@class FMarkCachedTeamList
+---@field TeamList ULuaArrayHelper

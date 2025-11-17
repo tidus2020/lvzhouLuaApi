@@ -1,0 +1,6 @@
+---@class FSingleAnimationPlayData
+---@field AnimToPlay UAnimationAsset
+---@field bSavedLooping uint8
+---@field bSavedPlaying uint8
+---@field SavedPosition float
+---@field SavedPlayRate float

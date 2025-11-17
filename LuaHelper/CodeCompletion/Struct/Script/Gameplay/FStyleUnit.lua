@@ -1,0 +1,7 @@
+---@class FStyleUnit
+---@field stype_type int32
+---@field slot int32
+---@field style_id int32
+---@field lock bool
+---@field ItemList ULuaArrayHelper
+---@field wearInfo FGameModePlayer_WearInfo

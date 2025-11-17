@@ -1,0 +1,5 @@
+---@class FGameplayCondition_PlayerState_Config
+---@field ArrPlayerState ULuaArrayHelper
+---@field bOnlyHasCurrentStates bool
+---@field bMustHasAllStates bool
+---@field ArrFatalPlayerState ULuaArrayHelper

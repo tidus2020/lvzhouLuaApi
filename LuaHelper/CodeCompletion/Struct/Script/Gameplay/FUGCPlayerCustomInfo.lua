@@ -1,0 +1,3 @@
+---@class FUGCPlayerCustomInfo
+---@field PropKey FString
+---@field PropValue float

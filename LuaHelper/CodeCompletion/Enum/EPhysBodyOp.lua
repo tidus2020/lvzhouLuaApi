@@ -1,0 +1,4 @@
+---@class EPhysBodyOp
+---@field PBO_None int32
+---@field PBO_Term int32
+---@field PBO_MAX int32

@@ -1,0 +1,2 @@
+---@class FRawDistribution
+---@field Table FDistributionLookupTable

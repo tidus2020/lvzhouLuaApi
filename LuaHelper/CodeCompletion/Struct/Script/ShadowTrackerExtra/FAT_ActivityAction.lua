@@ -1,0 +1,4 @@
+---@class FAT_ActivityAction
+---@field ActionID int32
+---@field KeyTime float
+---@field PCIndexList ULuaArrayHelper

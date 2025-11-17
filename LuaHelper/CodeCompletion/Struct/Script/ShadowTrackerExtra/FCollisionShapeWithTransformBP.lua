@@ -1,0 +1,4 @@
+---@class FCollisionShapeWithTransformBP
+---@field Shape FVehicleCollisionShapeBP
+---@field bShapePoseLocal bool
+---@field ShapePose FTransform

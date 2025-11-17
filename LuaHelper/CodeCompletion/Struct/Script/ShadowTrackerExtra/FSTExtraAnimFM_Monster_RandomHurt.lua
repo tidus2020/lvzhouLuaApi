@@ -1,0 +1,4 @@
+---@class FSTExtraAnimFM_Monster_RandomHurt
+---@field HurtAnimConfig ULuaArrayHelper
+---@field HurtAnim UBlendSpace
+---@field OwnerMonsterCharacter ASTExtraSimpleCharacter

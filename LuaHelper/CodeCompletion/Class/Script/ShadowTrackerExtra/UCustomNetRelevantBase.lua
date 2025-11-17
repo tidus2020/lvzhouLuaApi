@@ -1,0 +1,6 @@
+---@class UCustomNetRelevantBase:UActorComponent
+---@field bAutoRegister bool
+---@field bReplace bool
+---@field bForceFlushChild bool
+---@field bIgnoreRelevantTimeout bool
+---@field RegistActor ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class EWarDogVehicleState
+---@field None int32
+---@field InVehicle int32
+---@field LeanOut int32

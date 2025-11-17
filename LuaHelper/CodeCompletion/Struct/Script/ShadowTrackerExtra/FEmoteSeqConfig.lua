@@ -1,0 +1,4 @@
+---@class FEmoteSeqConfig
+---@field NameTag FName
+---@field Seq ULevelSequence
+---@field LowLevelSeq ULevelSequence

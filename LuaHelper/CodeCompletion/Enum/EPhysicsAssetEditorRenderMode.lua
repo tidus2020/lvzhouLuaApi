@@ -1,0 +1,4 @@
+---@class EPhysicsAssetEditorRenderMode
+---@field Solid int32
+---@field Wireframe int32
+---@field None int32

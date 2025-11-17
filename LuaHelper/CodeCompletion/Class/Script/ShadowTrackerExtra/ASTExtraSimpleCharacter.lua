@@ -1,0 +1,194 @@
+---@class ASTExtraSimpleCharacter:ASTExtraCharacter
+---@field FindRandomPosition:fun(OriLocation:FVector,OutLocation:FVector,Radius:float,TryTimes:int32):bool,FVector
+---@field GetTraceRangeBoneNameList:fun(ReturnValue:ULuaArrayHelper)
+---@field SetShouldDumpCallstackWhenMovingfast:fun(bSet:bool)
+---@field StopAIAndCrouch:fun()
+---@field OnRep_Health:fun(PrevHealth:float)
+---@field OnPathInterpStatusChanged:fun(bIsStart:bool,bIsVault:bool)
+---@field OnRep_JumpingToTarget:fun()
+---@field OnJumpToTargetImpact:fun(ImpactResult:FHitResult)
+---@field StartJump_Multicast:fun(Vel:FVector,GravityScale:float,bIsSkill:bool,bRotFollowVel:bool)
+---@field StartJumpToTarget:fun(TargetLocation:FVector,GravityScale:float,Speed:float,bIsSkill:bool,bIsLowArc:bool)
+---@field SetAnimInstanceFromMesh:fun()
+---@field BroadcastClientAnimMsg:fun(AnimMsg:FString)
+---@field GetUIDisplayName:fun():FString
+---@field CalculateUniqueIDOnServer:fun()
+---@field ForceUpdateAnimationList:fun()
+---@field GetHurtResetTime:fun():float
+---@field GetFrontBornType:fun():EMonsterBornType
+---@field GetBornType:fun():EMonsterBornType
+---@field EnterFrontBronOrBornState:fun(IsFron:bool)
+---@field SetBornType:fun(InFrontBornType:EMonsterBornType,InBornType:EMonsterBornType)
+---@field HandleReceiveBornType:fun()
+---@field GetSimpleCharacterPhysics:fun():USTExtraSimpleCharacterPhysics
+---@field ShouldStopMontageBeforePlayAnimMontage:fun():bool
+---@field OnCanControlByPlayerChangeEvent:fun()
+---@field On_RepCanControlByPlayer:fun()
+---@field SetCanControlByPlayer:fun(InCanControlByPlayer:bool)
+---@field GetPlayerControllerSafety:fun():ASTExtraPlayerController
+---@field StopMove:fun(reason:FString)
+---@field SetIsOnGround:fun(onGround:bool)
+---@field RefreshBoneTransformsAndTick:fun()
+---@field GetWeaponAttachComp:fun(InWeaponSlot:ESurviveWeaponPropSlot):USceneComponent
+---@field GetWeaponAttachMesh:fun(Weapon:ASTExtraWeapon):USkeletalMeshComponent
+---@field OnStateLeave:fun(EnteredState:EMonsterState)
+---@field OnStateEnter:fun(EnteredState:EMonsterState)
+---@field OnRep_MonsterAnimListRandomSeed:fun()
+---@field OnStateInterrupted:fun(stateID:int32,interruptedBy:int32)
+---@field LeaveState:fun(state:EMonsterState):bool
+---@field HasState:fun(state:EMonsterState):bool
+---@field EnterState:fun(state:EMonsterState):bool
+---@field AllowState:fun(state:EMonsterState,withLog:bool):bool
+---@field OnRep_ReplicatedMovement:fun()
+---@field OnRep_IdleBlendSpaceValue:fun()
+---@field GetWeaponShotIgnoreTargetList:fun(ShootWeapon:ASTExtraShootWeapon,ShootRot:FRotator,bLineTrace:bool):ULuaArrayHelper
+---@field NormalWalkSpeed float
+---@field IdleWalkSpeedRatio float
+---@field AttackWalkSpeedRatio float
+---@field SprintRunSpeedRatio float
+---@field SidewaysSpeedRatio float
+---@field MaxSpeedModeRatio float
+---@field GlobalTlogID int32
+---@field PersonalTlogID int32
+---@field bRecordPosition bool
+---@field bRecordTime bool
+---@field bEnableIgnoreActorForBullet bool
+---@field IdleBlendSpaceValue int32
+---@field OnChangeAnimParam ULuaMulticastDelegateOnChangeAnimParam
+---@field jumpCheckOnGroundProtect float
+---@field bTakeCirclePoisonDamage bool
+---@field CirclePoisonDamage float
+---@field CirclePoisonDamageInterval float
+---@field bBroadTakeCirclePoisonDamage bool
+---@field bBroadTakeDrowningDamage bool
+---@field bBroadTakeFallingDamage bool
+---@field bBroadTakeAirAttackDamage bool
+---@field MomentumFactor float
+---@field RootCapsule UCapsuleComponent
+---@field HitBox_Stand UCapsuleComponent
+---@field bDeactivationEnabled bool
+---@field SimpleCharacterRegionSize ERegionSizeIndex
+---@field OnTakeDamageModify_Override ULuaDelegateOnTakeDamageModify_Override
+---@field OnMonsterPostTakeDamage ULuaMulticastDelegateOnMonsterPostTakeDamage
+---@field OnSimplePostTakeDamage ULuaMulticastDelegateOnSimplePostTakeDamage
+---@field OnSimplePostTakePointDamage ULuaMulticastDelegateOnSimplePostTakePointDamage
+---@field MonsterStateEnterHandler ULuaMulticastDelegateMonsterStateEnterHandler
+---@field MonsterStateLeaveHandler ULuaMulticastDelegateMonsterStateLeaveHandler
+---@field MonsterViewData FMonsterViewData
+---@field bNeedCustomAOSocket bool
+---@field CustomAOOffsetFromCenter FVector
+---@field bUseZombieFlyMode bool
+---@field bActivePhysWhenZombieFlyDie bool
+---@field bIsOnGround bool
+---@field OnResumeMoveHandle FTimerHandle
+---@field bCanControlByPlayer bool
+---@field bUseCrowdMove bool
+---@field bAvoidedWhenUseCharMove bool
+---@field bSetWalkStandState bool
+---@field CanBeHiddenMesh bool
+---@field ImpluseScale float
+---@field bIgnoreMonsters bool
+---@field bHoldWeaponHorizontal bool
+---@field ImpluseZScale float
+---@field DelayRemoveDeadBody float
+---@field EnableRagdoll bool
+---@field MaxRagdollActiveDuration float
+---@field ShowKillStreak bool
+---@field bCanMoveAfterDeath bool
+---@field deadTypeConfigs ULuaMapHelper
+---@field PlayerFirstProbability float
+---@field HatredRevolution float
+---@field AnimUpdateRateParams ULuaArrayHelper
+---@field bUseCustomAnimUpdateRateParams bool
+---@field CustomAnimUpdateRateParams ULuaArrayHelper
+---@field bCanSwimming bool
+---@field bDisableMontageOnDeath uint8
+---@field HitBoxComponent USceneComponent
+---@field SimpleCharacterBirthEvent ULuaMulticastDelegateSimpleCharacterBirthEvent
+---@field OnPostMonsterBorn ULuaMulticastDelegateOnPostMonsterBorn
+---@field SimpleCharacterPhysics USTExtraSimpleCharacterPhysics
+---@field CrowdAgent UCrowdAgentComponent
+---@field bEnableImpluse bool
+---@field SimulateSyncSmooth USimulateSyncSmoothComponent
+---@field PathInterpSync UPathInterpSyncComponent
+---@field InterpMovement UInterpMovementComponent
+---@field monsterAnimInstance USTExtraMonsterAnimInstance
+---@field OpenShootVertify bool
+---@field LagCompensationComponent USimpleLagCompensationComponent
+---@field WalkSpeed float
+---@field RunSpeed float
+---@field SpawnType EActorSpawnType
+---@field BornStateType FMonsterBornStateConfig
+---@field MonsterDamageEXP float
+---@field MonsterKillEXP float
+---@field MonsterLevel int32
+---@field AttackTarget AActor
+---@field OwnerTreasureBox AActor
+---@field SpeedValueFight float
+---@field SpeedValueClimb float
+---@field StunHealthPercentageThreshold float
+---@field StunProbability float
+---@field StunDuration float
+---@field NoBattleEnterStun bool
+---@field MonsterStunAttrModitfyName FString
+---@field MonsterStunAttrModitfyConfigList ULuaArrayHelper
+---@field MonsterUniqueID int32
+---@field DamagePos_HeadOffset FVector
+---@field bEnableTurnAnimation bool
+---@field IsHurting bool
+---@field IsTurning bool
+---@field HurtDir FVector
+---@field HurtDistance float
+---@field IsHeadshot bool
+---@field HurtResetDefaultTime float
+---@field ZombieSleepToDie float
+---@field bEnableSimpleCharacterCompVisionOptimization bool
+---@field OnSimpleCharacterWeaponStateChanged ULuaMulticastDelegateOnSimpleCharacterWeaponStateChanged
+---@field MonsterInfoWidget UWidgetComponent
+---@field OnSimpleCharacterAnimEvent ULuaMulticastDelegateOnSimpleCharacterAnimEvent
+---@field InitDurationData ULuaArrayHelper
+---@field FallSpeedSetting ULuaArrayHelper
+---@field CurrentClimbData FMonsterClimbData
+---@field CurrentJumpExPhase EMonsterJumpExPhase
+---@field IsInAIPathLinkRunning bool
+---@field MeshMaxVisibleDelay float
+---@field DelayOpenCollisionTime float
+---@field BornCollisitionTag FName
+---@field bPlayHitEvenIfPlayingMontage bool
+---@field BornCollision UPrimitiveComponent
+---@field BornCollisionTrans FTransform
+---@field BornCollisionAttach FName
+---@field BoxModel UStaticMesh
+---@field bEnabledForceFalling bool
+---@field DamageSyncFrameFrequency int32
+---@field EnableDamageSyncFrequencyControl bool
+---@field LastDamageSyncFrameCount uint64
+---@field PartDamageComponent UPartDamageComponent
+---@field MonsterAnimListComponent UUAEMonsterAnimListComponentBase
+---@field MainAnimListTag FName
+---@field MonsterAnimListRandomSeed uint8
+---@field MonsterAnimListNum ULuaArrayHelper
+---@field HearRadius float
+---@field MinTimeLockHeardPos float
+---@field bFilterSoundType bool
+---@field SoundTypes ULuaArrayHelper
+---@field IsShowDamageNum bool
+---@field bOpenHitFeedback bool
+---@field IsShowRadialDamageHurtAnim bool
+---@field bIsShowHealthBar bool
+---@field bIsShowKillInfo bool
+---@field OnFinishJumpToTarget ULuaMulticastDelegateOnFinishJumpToTarget
+---@field bIsJumpingToTarget bool
+---@field DisableCollisionPeriod float
+---@field bDisableCollisionBothSide bool
+---@field DrawDebugInfoContentList ULuaArrayHelper
+---@field OnSimpleCharacterHpChange ULuaMulticastDelegateOnSimpleCharacterHpChange
+---@field DamageScale ULuaMapHelper
+---@field MeshResourceForHighendDevice USkeletalMesh
+---@field MeshResourceForLowendDevice USkeletalMesh
+---@field bNeedDestroyOnDeath bool
+---@field DisappearOnDeathLifeSpan float
+---@field bShootingCanBreakWindow bool
+---@field TraceRangeBoneNameList ULuaArrayHelper
+---@field RepCurveRootMotionMoveParams FCurveRootMotionMoveRequest
+---@field MeleeAttackComponent UMeleeAttackComponent

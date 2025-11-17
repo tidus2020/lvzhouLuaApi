@@ -1,0 +1,2 @@
+---@class UMovieSceneNameableTrack:UMovieSceneTrack
+---@field DisplayName FText

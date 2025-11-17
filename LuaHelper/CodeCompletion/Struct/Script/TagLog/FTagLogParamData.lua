@@ -1,0 +1,9 @@
+---@class FTagLogParamData
+---@field ArgumentName FString
+---@field ArgumentValueType ETagLogParamType
+---@field ObjectPtrValue UObject
+---@field StringValue FString
+---@field IntValue int32
+---@field FloatValue float
+---@field BoolValue bool
+---@field StructWrapper FTagLogStructBinary

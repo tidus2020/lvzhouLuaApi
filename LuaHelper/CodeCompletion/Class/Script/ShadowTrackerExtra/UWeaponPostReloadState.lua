@@ -1,0 +1,3 @@
+---@class UWeaponPostReloadState:UWeaponStateBase
+---@field EndToChangeToPreFire bool
+---@field OwnerShootWeapon ASTExtraShootWeapon

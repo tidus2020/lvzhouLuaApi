@@ -1,0 +1,48 @@
+---@class UMovablePlatformVehBaseAdapter:UObject
+---@field SetLandTraceInterval:fun(InInterval:float)
+---@field GetLandTraceInterval:fun():float
+---@field GetOwnerMovementComp:fun():UMovementComponent
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field TraceFloor:fun()
+---@field AfterCurrentFloorChange:fun()
+---@field TickDelayOutCurrentFloor:fun(DeltaTime:float)
+---@field TickTraceFloor:fun(DeltaTime:float)
+---@field ShouldDelayOutCurrentFloor:fun():bool
+---@field OnDelayOutCurrentFloor:fun()
+---@field CheckFloorShouldFollow:fun(Floor:UPrimitiveComponent):bool
+---@field OnVehicleFloorChangeFunctionBP:fun()
+---@field OnVehicleFloorChangeFunction:fun()
+---@field UpdateBasedMovement:fun(DeltaTime:float):bool
+---@field Init:fun(InOwnerVehicle:ASTExtraVehicleBase,InOwnerMovment:UMovementComponent)
+---@field bEnableFollowMoveFromBase bool
+---@field bEnableFollowRotationFromBase bool
+---@field MovedBaseActorTag FName
+---@field ComponentLocationZOffsetTrace float
+---@field LandTraceMaxHeight float
+---@field LandTraceInterval float
+---@field TraceChannel ECollisionChannel
+---@field BeginPlayTrace bool
+---@field bDynamicChangeTraceInterval bool
+---@field TraceIntervalOnDynamicBase float
+---@field bAddTickDependencyOnFloor bool
+---@field bDisableAdaptHeightWhenFollowed bool
+---@field bDisableServerPreventPenetratingWhenFollowed bool
+---@field DelayDontFollowCurrentFloorTime float
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field OwnerMovementComp UMovementComponent
+---@field CurrentFloor UPrimitiveComponent
+---@field CurrentFloorBoneName FName
+---@field LastFloor UPrimitiveComponent
+---@field LastFloorShouldFollowedTag bool
+---@field FloorToDelaySet UPrimitiveComponent
+---@field CurrentFloorHasFollowedTag bool
+---@field OnVehicleFloorChange ULuaMulticastDelegateOnVehicleFloorChange
+---@field LastFrameBaseTransform FTransform
+---@field DelayDontFollowCurrentFloorTimer float
+---@field NowLandSurfaceType EPhysicalSurface
+---@field NowDistToLand float
+---@field OriginLandTraceInterval float
+---@field LandTraceTimer float
+---@field EnableCharacterFix bool
+---@field VehicleOriginCanBeBaseForChar bool
+---@field VehicleOriginCanCharacterStepUpOn ECanBeCharacterBase

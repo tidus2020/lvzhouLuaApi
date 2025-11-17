@@ -1,0 +1,18 @@
+---@class ZD_Vehicle_Aircraft_UIBP_C:UActivityUIWidget
+---@field Calculatecountdown:fun()
+---@field Construct:fun()
+---@field Init_BP:fun(Actor:UObject,InUIIndex:int32)
+---@field CanvasPanel_CD UCanvasPanel
+---@field Image_Time UImage
+---@field Image_ViewMask UImage
+---@field NewButton_Change UNewButton
+---@field TextBlock_Time UTextBlock
+---@field WidgetSwitcher_stat UWidgetSwitcher
+---@field ShowButtonBuff BP_ShowButtonForAircraft_C
+---@field Countdown float
+---@field CurrentCountdown float
+---@field CalculatecountdownTimer FTimerHandle
+---@field CountdownInterval float
+---@field CountdownMaterialInatance UMaterialInstanceDynamic
+---@field bCanClick bool
+---@field Character ASTExtraPlayerCharacter

@@ -1,0 +1,5 @@
+---@class ETexturesCheckObjectSets
+---@field TexturesCheckObjectSets_AllLevels int32
+---@field TexturesCheckObjectSets_CurrentLevel int32
+---@field TexturesCheckObjectSets_RuntimeClientLevel int32
+---@field TexturesCheckObjectSets_SelectedActors int32

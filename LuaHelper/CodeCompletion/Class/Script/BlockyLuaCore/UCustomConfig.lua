@@ -1,0 +1,16 @@
+---@class UCustomConfig:UObject
+---@field UpdateDesc:fun()
+---@field GetCustomGraphName:fun():FString
+---@field CopyFrom:fun(Other:UCustomConfig)
+---@field InitResult:fun():UCustomParam
+---@field GetParam:fun(idx:int32):UCustomParam
+---@field SetParamNum:fun(paramNum:int32)
+---@field Init:fun()
+---@field Name FGuid
+---@field DisplayName FString
+---@field Type ECustomBlockType
+---@field Description FString
+---@field Params ULuaArrayHelper
+---@field Return UCustomParam
+---@field CustomDesc UFunctionDesc
+---@field CustomImplDesc UFunctionDesc

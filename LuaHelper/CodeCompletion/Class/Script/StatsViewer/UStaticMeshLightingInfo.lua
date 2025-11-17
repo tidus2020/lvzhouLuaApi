@@ -1,0 +1,14 @@
+---@class UStaticMeshLightingInfo:UObject
+---@field StaticMeshActor AActor
+---@field StaticMesh UStaticMesh
+---@field LevelName FString
+---@field TextureMapping FString
+---@field bTextureMapping bool
+---@field bHasLightmapTexCoords bool
+---@field StaticLightingResolution int32
+---@field TextureLightMapMemoryUsage float
+---@field VertexLightMapMemoryUsage float
+---@field LightMapLightCount int32
+---@field TextureShadowMapMemoryUsage float
+---@field VertexShadowMapMemoryUsage float
+---@field ShadowMapLightCount int32

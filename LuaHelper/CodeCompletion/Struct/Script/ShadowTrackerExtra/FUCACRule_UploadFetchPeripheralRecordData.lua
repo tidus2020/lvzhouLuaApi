@@ -1,0 +1,4 @@
+---@class FUCACRule_UploadFetchPeripheralRecordData
+---@field CacheDeviceID int32
+---@field CacheDeviceName FString
+---@field CacheDeviceProductID FString

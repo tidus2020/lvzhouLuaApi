@@ -1,0 +1,2 @@
+---@class UAvatarPoseAnimInstance:UAnimInstance
+---@field CopyPoseMesh USkeletalMeshComponent

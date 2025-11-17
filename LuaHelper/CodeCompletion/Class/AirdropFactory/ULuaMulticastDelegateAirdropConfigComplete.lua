@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAirdropConfigComplete
+---@field Add:fun(Callback:fun(Order:FAirDropOrder),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Order:FAirDropOrder),DelegateWrapper:UObject)

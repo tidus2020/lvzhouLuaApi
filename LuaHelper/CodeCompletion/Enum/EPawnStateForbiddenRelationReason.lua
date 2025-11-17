@@ -1,0 +1,5 @@
+---@class EPawnStateForbiddenRelationReason
+---@field PawnStateForbiddenRelationReason_Base int32
+---@field PawnStateForbiddenRelationReason_Extend int32
+---@field PawnStateForbiddenRelationReason_OnCondition int32
+---@field PawnStateForbiddenRelationReason_FatalError int32

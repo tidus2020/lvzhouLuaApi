@@ -1,0 +1,14 @@
+---@class UBTService_SuperAIShooting:UBTService
+---@field ShootRandomDeviation FVector2D
+---@field ShootAllDistanceConfigs FSuperAIShootAllDistanceConfig
+---@field bUseDifficultyLevel bool
+---@field DifficultyShootConfigs ULuaMapHelper
+---@field ReloadBlackBoardKey FBlackboardKeySelector
+---@field bSetCanSeeTargetFlag bool
+---@field bCheckShootingAngle bool
+---@field TolerateShootingAngle int32
+---@field RememberHitCountTime float
+---@field bDebugLog bool
+---@field bDrawDebugShootingArea bool
+---@field DebugShootingAreaLineWidth float
+---@field DebugShootingTargetSphereRadius float

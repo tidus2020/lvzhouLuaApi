@@ -1,0 +1,6 @@
+---@class FUGCMCacheInfo
+---@field GameCVar FString
+---@field OverrideCvar FString
+---@field OverrideValue float
+---@field CacheValue float
+---@field bHadSetCVar bool

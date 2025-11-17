@@ -1,0 +1,4 @@
+---@class UBTDecorator_CompareBBEntries:UBTDecorator
+---@field Operator EBlackBoardEntryComparison
+---@field BlackboardKeyA FBlackboardKeySelector
+---@field BlackboardKeyB FBlackboardKeySelector

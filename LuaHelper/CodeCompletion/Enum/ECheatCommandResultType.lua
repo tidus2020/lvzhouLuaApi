@@ -1,0 +1,18 @@
+---@class ECheatCommandResultType
+---@field ECCRT_None int32
+---@field ECCRT_Success int32
+---@field ECCRT_Success_Max int32
+---@field ECCRT_Failed_NotSupportCommand int32
+---@field ECCRT_Failed_BadCommand int32
+---@field ECCRT_Failed_Banned int32
+---@field ECCRT_Failed_CoolingDown int32
+---@field ECCRT_Failed_InvalidParam int32
+---@field ECCRT_Failed_ExceedCountThreshold int32
+---@field ECCRT_Failed_NotEnoughCapacity int32
+---@field ECCRT_Failed_InvalidItemID int32
+---@field ECCRT_Failed_CreatingWeapon int32
+---@field ECCRT_Failed_ExceedWeaponLimit int32
+---@field ECCRT_Failed_InvalidItemPath int32
+---@field ECCRT_Failed_InvalidTriggerLocation int32
+---@field ECCRT_Failed_ForbiddenPawnState int32
+---@field ECCRT_Failed_Unknown int32

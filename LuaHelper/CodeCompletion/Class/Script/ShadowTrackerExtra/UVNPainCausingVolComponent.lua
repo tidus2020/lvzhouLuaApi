@@ -1,0 +1,21 @@
+---@class UVNPainCausingVolComponent:UBoxComponent
+---@field SetInfinateLifeTime:fun(bResume:bool)
+---@field GetVNInstigator:fun():AController
+---@field OnDamagePulse:fun(Damage:float)
+---@field DamagePerSec float
+---@field DamageType UClass
+---@field DamageEventType EDamageType
+---@field PainInterval float
+---@field BACKUP_bPainCausing uint8
+---@field bShouldUseTraceMethod uint8
+---@field bToOwnerOnly bool
+---@field bTryGrandparent bool
+---@field Duration float
+---@field bSingleInstanceOnly bool
+---@field SpecificItemID int32
+---@field ItemType int32
+---@field bInstantDamage bool
+---@field bApplyToOwner bool
+---@field bInitSelfDestroyTimer bool
+---@field SubDamageType EMeleeDamageSubType
+---@field DamagebleActorTemplate ULuaArrayHelper

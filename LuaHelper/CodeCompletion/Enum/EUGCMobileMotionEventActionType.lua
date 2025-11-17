@@ -1,0 +1,6 @@
+---@class EUGCMobileMotionEventActionType
+---@field Start int32
+---@field Pause int32
+---@field Reset int32
+---@field SplineRepos int32
+---@field Undefined int32

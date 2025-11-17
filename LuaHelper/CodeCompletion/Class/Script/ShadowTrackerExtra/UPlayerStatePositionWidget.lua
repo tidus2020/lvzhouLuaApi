@@ -1,0 +1,33 @@
+---@class UPlayerStatePositionWidget:UObjectPositionWidget
+---@field GetTeamMateNameTextIsVisibility:fun():bool
+---@field OnWidgetAlphaChange:fun(NewAlpha:float)
+---@field OnRepEagleWatch:fun(isEagleWatch:bool)
+---@field Event_ViewTargetChange:fun()
+---@field OnPlayerControllerRespawn:fun(InController:AUAEPlayerController)
+---@field OnViewTargetChange:fun()
+---@field Event_TeamIDChange:fun()
+---@field OnTeamIDChange:fun()
+---@field OnPlayerRevivalTimeChanged:fun(RemainingRevivalTime:int32,MaxRevivalTime:int32)
+---@field OnPlayerRevivalStateChanged:fun(InRevivalState:bool,IsIDCapPick:bool,PlayAniAndSound:bool)
+---@field UpdatePlayerRevivalTime:fun(RemainingRevivalTime:int32,MaxRevivalTime:int32)
+---@field UpdatePlayerRevivalState:fun(InRevivalState:bool,IsIDCapPick:bool)
+---@field UpdatePlayerInfo_BP:fun(InIndexID:int32,InPlayerName:FString)
+---@field UpdatePlayerInfo:fun()
+---@field IsOffsetConsiderScaleZ bool
+---@field HelmetSocketName FName
+---@field OcclusionSocketName FName
+---@field PlayerState ASTExtraPlayerState
+---@field LocalPlayerState ASTExtraPlayerState
+---@field BNeedShowSelfOnPanel bool
+---@field BUseHelmetSocket bool
+---@field DeadLocOffset FVector
+---@field HelmetSocketOffset float
+---@field DeadHideTime float
+---@field MaxShowDistance float
+---@field MaxAlpha float
+---@field MinAlpha float
+---@field curve UCurveFloat
+---@field SelfCanvasSlot UCanvasPanelSlot
+---@field UIOffset FVector2D
+---@field TextBlockName UTextBlock
+---@field MeshComponent UMeshComponent

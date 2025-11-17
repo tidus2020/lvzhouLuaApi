@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_AirDrop_Type:UEventDataCollectionValues
+---@field GetSuper fun(ReturnValue:FString)
+---@field GetNormal fun(ReturnValue:FString)

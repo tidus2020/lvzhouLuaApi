@@ -1,0 +1,10 @@
+---@class AnimationCompressionFormat
+---@field ACF_None int32
+---@field ACF_Float96NoW int32
+---@field ACF_Fixed48NoW int32
+---@field ACF_IntervalFixed32NoW int32
+---@field ACF_Fixed32NoW int32
+---@field ACF_Float32NoW int32
+---@field ACF_Identity int32
+---@field ACF_VariableBitNoW int32
+---@field ACF_MAX int32

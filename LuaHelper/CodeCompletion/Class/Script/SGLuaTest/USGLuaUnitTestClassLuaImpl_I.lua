@@ -1,0 +1,2 @@
+---@class USGLuaUnitTestClassLuaImpl_I:USGLuaUnitTestClassLuaImpl
+---@field GetClassName:fun():FString

@@ -1,0 +1,14 @@
+---@class FAIFollowPartnerWalkSpeed
+---@field MaxWalkSpeed float
+---@field SpeedTypeScale ULuaMapHelper
+---@field SmallSpeedModifyScale float
+---@field FollowSpeedTranslates ULuaMapHelper
+---@field IdleFormationSpeed float
+---@field UseFollowerSpeedScale FVector2D
+---@field FollowRangeConfig FAIFollowRangeConfig
+---@field FollowToTargetConfig FAIFollowToTargetConfig
+---@field FollowerSpeedAdapterConfig FAIFollowerSpeedAdapterConfig
+---@field InterpAcceCurveFloat UCurveFloat
+---@field InterpDcceCurveFloat UCurveFloat
+---@field InterpAcceCurveFloat_Vehicle UCurveFloat
+---@field InterpDcceCurveFloat_Vehicle UCurveFloat

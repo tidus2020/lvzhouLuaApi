@@ -1,0 +1,5 @@
+---@class UMonsterIndependentWeaknessComponent:UActorComponent
+---@field OnSimplePostTakePointDamage:fun(Victim:AActor,Damage:float,HitResult:FHitResult,EventInstigator:AController,DamageCauser:AActor,DamageHitPosition:EAvatarDamagePosition)
+---@field OnIndependentWeaknessDestroyed ULuaMulticastDelegateOnIndependentWeaknessDestroyed
+---@field IndependentWeaknessConfig ULuaArrayHelper
+---@field WeaknessDestroyedCustomTimeDilation float

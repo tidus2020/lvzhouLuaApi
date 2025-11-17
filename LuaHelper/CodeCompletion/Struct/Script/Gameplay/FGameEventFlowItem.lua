@@ -1,0 +1,12 @@
+---@class FGameEventFlowItem
+---@field TriggerInfo FGameEventFlowHostInfo
+---@field BattleId uint64
+---@field GameTimeElapsed float
+---@field EventType FString
+---@field MajorIntValues1 int64
+---@field MajorIntValues2 int64
+---@field MajorIntValues3 int64
+---@field MajorStringValues1 FString
+---@field MajorStringValues2 FString
+---@field MajorStringValues3 FString
+---@field ExtendedData FString

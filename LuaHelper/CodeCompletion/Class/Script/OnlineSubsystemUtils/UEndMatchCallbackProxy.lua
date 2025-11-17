@@ -1,0 +1,4 @@
+---@class UEndMatchCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field EndMatch fun(WorldContextObject:UObject,PlayerController:APlayerController,MatchActor:TScriptInterface,MatchID:FString,LocalPlayerOutcome:EMPMatchOutcome,OtherPlayersOutcome:EMPMatchOutcome):UEndMatchCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

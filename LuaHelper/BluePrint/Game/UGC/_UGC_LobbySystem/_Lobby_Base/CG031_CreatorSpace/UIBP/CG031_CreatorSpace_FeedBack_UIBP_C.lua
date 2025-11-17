@@ -1,0 +1,10 @@
+---@class CG031_CreatorSpace_FeedBack_UIBP_C:UUAEUserWidget
+---@field Construct:fun()
+---@field CanvasPanel_Tips UCanvasPanel
+---@field Common_UIPopupBG Common_UIPopupBG_C
+---@field DX_Chicken DX_Chicken_C
+---@field FeedBack_Detail_UIBP CG031_CreatorSpace_FeedBack_Desc_UIBP_C
+---@field NewButton_Close UNewButton
+---@field NewButton_Help UNewButton
+---@field ScaleBox_IPX UScaleBox
+---@field WidgetSwitcher_State UWidgetSwitcher

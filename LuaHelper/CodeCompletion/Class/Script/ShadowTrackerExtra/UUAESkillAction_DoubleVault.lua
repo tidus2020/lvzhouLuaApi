@@ -1,0 +1,9 @@
+---@class UUAESkillAction_DoubleVault:UUAESkillAction
+---@field UpwardCurve UCurveFloat
+---@field ForwardCurve UCurveFloat
+---@field RightOffset float
+---@field bUseSelfAsBenchMarkTarget bool
+---@field bUseSelfLocZAsBenchMark bool
+---@field bRecoverToFallingMovementMode bool
+---@field bEnableCapsuleCheck bool
+---@field CheckCapsuleShirnkSize FVector2D

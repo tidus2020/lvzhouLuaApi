@@ -1,0 +1,6 @@
+---@class UBuildingCell:UStaticMeshComponent
+---@field X int32
+---@field Y int32
+---@field ChangeVector FVector
+---@field BuildingWallsOnIt ULuaArrayHelper
+---@field BuildingFloorsOnIt ULuaArrayHelper

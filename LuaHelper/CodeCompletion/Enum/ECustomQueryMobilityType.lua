@@ -1,0 +1,4 @@
+---@class ECustomQueryMobilityType
+---@field CustomAny int32
+---@field CustomStatic int32
+---@field CustomDynamic int32

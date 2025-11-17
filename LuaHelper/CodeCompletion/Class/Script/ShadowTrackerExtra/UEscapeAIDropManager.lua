@@ -1,0 +1,10 @@
+---@class UEscapeAIDropManager:UObject
+---@field RequestEscapeWarmAIDrop:fun()
+---@field ReceivedPlayerEscapedSettle:fun(PlayerController:ASTExtraPlayerController,Reason:EESPlayerSettleReason)
+---@field ReceivedPlayerKilled:fun(PlayerKey:uint32,KillerKey:uint32,bIsAI:bool)
+---@field OnAIDeliveryConductedResult:fun(Result:int8,IsTriggeredByTimeout:bool,DeliveryAI:AFakePlayerAIController,DeliveryTarget:ASTExtraPlayerCharacter)
+---@field Tick:fun(DeltaTime:float)
+---@field Destroy:fun()
+---@field Init:fun()
+---@field EscapeAIDropHandler UEscapeAIDropHandler
+---@field RequestEscapeWarmAIDropLeftTime float

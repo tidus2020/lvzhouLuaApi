@@ -1,0 +1,1 @@
+---@class UInterpTrackAkAudioEventHelper:UInterpTrackHelper

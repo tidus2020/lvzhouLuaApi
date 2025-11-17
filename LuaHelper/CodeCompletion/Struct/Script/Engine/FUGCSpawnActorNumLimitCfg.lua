@@ -1,0 +1,3 @@
+---@class FUGCSpawnActorNumLimitCfg
+---@field ActorName FString
+---@field NumLimit int32

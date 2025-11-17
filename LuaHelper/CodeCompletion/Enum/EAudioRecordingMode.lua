@@ -1,0 +1,3 @@
+---@class EAudioRecordingMode
+---@field None int32
+---@field AudioTrack int32

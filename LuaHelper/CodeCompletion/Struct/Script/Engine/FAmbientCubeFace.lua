@@ -1,0 +1,4 @@
+---@class FAmbientCubeFace
+---@field Color FColor
+---@field Tint FLinearColor
+---@field FaceSaturation float

@@ -1,0 +1,29 @@
+---@class UBattleDisplayPawnProxyComponent:UActorComponent
+---@field RefreshDisplayByBattleWearAndLightChannel:fun(InGender:int32,InLightChannelBitPack:int32)
+---@field RefreshDisplayByBattleGameWear:fun(InGender:int32)
+---@field SetBattleGameWearAvatarList:fun(InBattleGameWearAvatarList:ULuaArrayHelper)
+---@field CheckDisplayAvatarGender:fun(InDisplaySampleChar:ASTExtraBaseCharacter)
+---@field GetAvatarComponent:fun():UCharacterAvatarComponent
+---@field SetAnimInstance:fun(InAnimInst:UClass)
+---@field ClearDisplay:fun()
+---@field PutOffEquipBySlot:fun(InSlotID:int32)
+---@field PutOffEquipByID:fun(InItemID:int32)
+---@field PutOnEquipByHandle:fun(InAvatarHandle:UBattleItemHandleBase):bool
+---@field PutOnEquipByID:fun(InItemID:int32):bool
+---@field RefreshDisplayBySampleCharLobbyWear:fun(InDisplaySampleChar:ASTExtraBaseCharacter)
+---@field RefreshDisplayBySampleComp:fun(InDisplaySampleAvatarComp:UCharacterAvatarComponent)
+---@field RefreshDisplayBySampleChar:fun(InDisplaySampleChar:ASTExtraBaseCharacter)
+---@field InitProxy:fun(InDisplayMesh:USkeletalMeshComponent)
+---@field BattleGameWearAvatarList ULuaArrayHelper
+---@field EditorDebugTest bool
+---@field EditorTestOBCharLobbyWearList ULuaArrayHelper
+---@field EditorTestOBCharLobbyWearHelmetInfoList ULuaArrayHelper
+---@field EditorTestOBCharLobbyWearBackpackInfoList ULuaArrayHelper
+---@field ExcludeAvatarSlotList ULuaArrayHelper
+---@field CachedDisplayAvatarComponent UCharacterAvatarComponent
+---@field CachedSampleAvatarComponent UCharacterAvatarComponent
+---@field MeshContainer USceneComponent
+---@field CurDisplayData ULuaArrayHelper
+---@field CachedLocalController ASTExtraPlayerController
+---@field CachedMasterPoseComponent USkeletalMeshComponent
+---@field TrainingRangePlayerOBInfo FPlayerOBInfo

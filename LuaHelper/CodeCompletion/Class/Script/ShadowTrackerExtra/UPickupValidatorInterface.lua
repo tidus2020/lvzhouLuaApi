@@ -1,0 +1,2 @@
+---@class UPickupValidatorInterface:UInterface
+---@field BisCanSearch:fun(TargetPlayer:ASTExtraCharacter):bool

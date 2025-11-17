@@ -1,0 +1,3 @@
+---@class BP_Grenade_Weapon_Wrapper_MagicDance_20_01_C:APickUpWrapperActor
+---@field UserConstructionScript:fun()
+---@field ST_Prop_ChinkenBomb2 UStaticMeshComponent

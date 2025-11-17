@@ -1,0 +1,27 @@
+---@class UBackpackVehicleHandle:UBackpackVehicleBaseHandle
+---@field GetVehicleSpawnClass:fun():UClass
+---@field IsVirtualAvatarHandle:fun(WorldContextObj:UObject):bool
+---@field ParentResList ULuaArrayHelper
+---@field SiblingAvatarConfig FSiblingAvatarConfig
+---@field LobbyInteraction ULuaArrayHelper
+---@field LicensePlateOffsetMap ULuaMapHelper
+---@field PlateID int32
+---@field DazzlingAppearanceTipID int32
+---@field VehicleIntroLevelSeq ULevelSequence
+---@field VehicleLevelSeqMount FString
+---@field CirclePlaneLevelSeqMount FString
+---@field LevelSeqMountInfo ULuaArrayHelper
+---@field CharacterMeshClipDatas ULuaArrayHelper
+---@field MotorbikeConfigOverride FVehicleMotorbikeConfigOverride
+---@field VehicleAvatarBehaviorFeatureParamList ULuaArrayHelper
+---@field CanTankTurn bool
+---@field LobbyTankTurn_YawSpeedInDegrees float
+---@field LobbyUTurnAudio UAkAudioEvent
+---@field LobbyUTurnStopAudio UAkAudioEvent
+---@field CanVehicleShowHolographicEffect bool
+---@field CanVehicleShowDissolveEffect bool
+---@field DynamicVehiclePendant int32
+---@field EnableDynamicShowVehiclePendant bool
+---@field VehicleSkillHandleList ULuaArrayHelper
+---@field VehicleAbilityHandleList ULuaArrayHelper
+---@field CanLaunchControl bool

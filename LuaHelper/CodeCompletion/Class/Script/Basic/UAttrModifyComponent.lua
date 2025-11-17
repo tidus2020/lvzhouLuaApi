@@ -1,0 +1,92 @@
+---@class UAttrModifyComponent:UActorComponent
+---@field GetLocalCalculationVariableExecutor:fun(ExecutorUniqueID:int32):ULocalCalculationVariableExecutor
+---@field UnregisterLocalCalculationVariableExecutor:fun(ExecutorUniqueID:int32)
+---@field RegisterLocalCalculationVariableExecutorByObject:fun(CalculationClass:UClass,InterfaceObj:UObject):int32
+---@field RegisterLocalCalculationVariableExecutorByDelegate:fun(CalculationClass:UClass,Delegate:ULuaDelegateDelegate):int32
+---@field RegisterLocalCalculationVariableExecutorByClass:fun(CalculationClass:UClass,ExecutorClass:UClass):int32
+---@field RemoveNewGameAttributeGroupByClass:fun(InClass:UClass)
+---@field AddNewGameAttributeGroupByClass:fun(InClass:UClass):bool
+---@field GetNewGameAttributeGroupInstances:fun(ReturnValue:ULuaArrayHelper)
+---@field RemoveAttrValueChangedDelegate:fun(AttrName:FName,Delegate:ULuaDelegateDelegate)
+---@field AddAttrValueChangedDelegate:fun(AttrName:FName,Delegate:ULuaDelegateDelegate)
+---@field OnSwitchingDS:fun(InPC:APlayerController)
+---@field UpdateCurClientModifierResValue:fun(ConfigAttrModifier:FAttrModifyItem):bool
+---@field AddConfigAttrModifyItem:fun(NewItem:FAttrModifyItem)
+---@field GetDynamicModifierRepList:fun(ReturnValue:ULuaArrayHelper)
+---@field GetAttrModifyItemByItemName:fun(AttrModifyItemName:FString,OutItem:FAttrModifyItem):bool,FAttrModifyItem
+---@field GetAttributeValueMin:fun(AttrName:FString):float
+---@field GetAttributeValueMax:fun(AttrName:FString):float
+---@field ClientLocalAddCacheModifierList:fun()
+---@field ClientLocalRemoveModifierListAndCache:fun()
+---@field ServerAddCacheModifierList:fun()
+---@field ServerRemoveModifierListAndCache:fun()
+---@field ServerSetAttributeInitialValueSimple:fun(AttrName:FString,NewValue:float):bool
+---@field SetAttributeInitialValue:fun(AttrName:FString,NewValue:float):bool
+---@field GetAttributeInitialValue:fun(AttrName:FString):float
+---@field GetAttributeOriginValue:fun(AttrName:FString):float
+---@field GetAttributeValue:fun(AttrName:FString):float
+---@field SetValueToAttributeSafety:fun(AttrName:FString,value:float)
+---@field AddValueToAttribute:fun(AttrName:FString,value:float)
+---@field GetAffectedInfosByAttrName:fun(AttrName:FString,ModifyItemNameToAddedValue:ULuaMapHelper):ULuaMapHelper
+---@field HasDynamicModifier:fun(AttrModifyId:FString):bool
+---@field RemoveAllDynamicClientSimulateModifier:fun()
+---@field RemoveDynamicModifier:fun(AttrModifyId:FString,IntAttrModifyID:int32)
+---@field AddDynamicModifierBySimpleData:fun(AttrName:FString,ModifierOp:EAttrOperator,ModifierValue:float,OptionalModifyItemNameID:FString,bRepAttrModify:bool):FString
+---@field AddDynamicModifierBySimpleConfig:fun(ModifyConfig:FAttrModifyItemSimple,OptionalModifyItemNameID:FString):FString
+---@field AddDynamicModifier:fun(AttrModifyItem:FAttrModifyItem)
+---@field HasRegisterAttr:fun(AttrName:FString):bool
+---@field GetConfigAttrModifyGroupList:fun():ULuaArrayHelper
+---@field DisableAllClientSimulateAttrModifier:fun()
+---@field DisableAttrModifierGroupByIndex:fun(GroupIndex:int32):bool
+---@field DisableAttrModifierByIndex:fun(ModifyConfigIndex:int32,bForceNetUpdate:bool,bRecycled:bool):bool
+---@field EnableAttrModifierGroupByIndex:fun(GroupIndex:int32):bool
+---@field EnableAttrModifierByIndex:fun(ModifyConfigIndex:int32,bForceNetUpdate:bool):bool
+---@field ClientDisableDynimacModifierToActor:fun(TargetActor:AActor):bool
+---@field DisableModifierToActor:fun(TargetActor:AActor):bool
+---@field DisableAllAttrModifier:fun(bRecycled:bool):bool
+---@field EnableAllAttrModifier:fun():bool
+---@field DisableAttrModifiers:fun(AttrModifyItemNames:ULuaArrayHelper,bForceNetUpdate:bool,ModifierSuffix:FString)
+---@field DisableAttrModifier:fun(AttrModifyItemName:FString,bForceNetUpdate:bool):bool
+---@field EnableAttrModifiers:fun(AttrModifyItemNames:ULuaArrayHelper,bForceNetUpdate:bool,ModifierSuffix:FString)
+---@field EnableAttrModifier:fun(AttrModifyItemName:FString,bForceNetUpdate:bool):bool
+---@field ReplaceModifyAbleAttr:fun(AttrRegist:FAttrRegisterItem):bool
+---@field UpdateRegisteredModifyAbleAttr:fun(AttrRegistItem:FAttrRegisterItem):bool
+---@field UnregisterModifyAbleAttr:fun(AttrRegists:ULuaArrayHelper):bool
+---@field UnRegisterAllModifyAbleAttr:fun()
+---@field UpdateModifyAbleAttrMaxValue:fun(Name:FString,Value:float)
+---@field SetAttributeValueRange:fun(Name:FString,InMinValue:float,InMaxValue:float)
+---@field RegisterBPModifyAbleAttr:fun(InOwner:UObject,RegistName:FString,ValueName:FName,ValueType:EAttrVariableType,InHasReplicatedTag:bool,InMaxValue:float,InMinValue:float):bool
+---@field RegisterModifyAbleAttr:fun(AttrRegists:ULuaArrayHelper,bSetAttrByOrigin:bool):bool
+---@field RegisterAttributesFromTable:fun(InGroup:int32):bool
+---@field SetAttributeGroup:fun(InGroup:int32,InRegister:bool)
+---@field OnOwnerPreRecycled:fun(InRecycledActor:AActor,bPersistentPool:bool)
+---@field OnBatchResLoaded__DelegateSignature:fun(ReqID:int32,AttrName:FString)
+---@field OnAttrModifiedEvent__DelegateSignature:fun(AffectedAttrS:ULuaArrayHelper)
+---@field OnAttrModified ULuaMulticastDelegateOnAttrModified
+---@field AttrValueChangedDelegates ULuaMapHelper
+---@field EnabledAttrSetModifyItemArray ULuaArrayHelper
+---@field AppliedAttrModifyItemArray ULuaMapHelper
+---@field bIsResBunchModify bool
+---@field AttrDataTable UDataTable
+---@field AttrGroup int32
+---@field ConfigAttrModifyList ULuaArrayHelper
+---@field ConfigAttrModifyGroupList ULuaArrayHelper
+---@field AttrModifyStateList ULuaArrayHelper
+---@field AttrModifyStateBitList uint32
+---@field AttrModifyGroupStateList ULuaArrayHelper
+---@field DynamicModifierRepList ULuaArrayHelper
+---@field DynamicModifierRepListTempCache ULuaArrayHelper
+---@field DynamicModifierList ULuaArrayHelper
+---@field DynamicModifierListTempCache ULuaArrayHelper
+---@field DynamicModifierClientList ULuaArrayHelper
+---@field DynamicModifierRepList_WithID ULuaArrayHelper
+---@field DynamicModifierRepList_WithIDTempCache ULuaArrayHelper
+---@field AttrRegisterItemMap ULuaMapHelper
+---@field bIsAttrMetaDataItemMapSaved bool
+---@field AttrMetaDataItemMap ULuaMapHelper
+---@field NewGameAttributeGroupClasses ULuaArrayHelper
+---@field NewGameAttributeConfigs ULuaArrayHelper
+---@field GameAttributeInitialConfigs ULuaArrayHelper
+---@field NewGameAttributeGroupInstances ULuaArrayHelper
+---@field LocalCalculationVariableExecutors ULuaMapHelper
+---@field DynamicDataHandlers ULuaMapHelper

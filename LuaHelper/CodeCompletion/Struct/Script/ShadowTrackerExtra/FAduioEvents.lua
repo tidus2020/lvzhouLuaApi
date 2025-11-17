@@ -1,0 +1,4 @@
+---@class FAduioEvents
+---@field Events ULuaArrayHelper
+---@field ShowID1 int32
+---@field ShowID2 int32

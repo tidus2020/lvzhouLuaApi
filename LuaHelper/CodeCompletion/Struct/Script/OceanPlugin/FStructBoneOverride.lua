@@ -1,0 +1,4 @@
+---@class FStructBoneOverride
+---@field BoneName FName
+---@field Density float
+---@field TestRadius float

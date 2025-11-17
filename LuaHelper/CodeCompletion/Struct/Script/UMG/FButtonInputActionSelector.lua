@@ -1,0 +1,2 @@
+---@class FButtonInputActionSelector
+---@field ActionName FName

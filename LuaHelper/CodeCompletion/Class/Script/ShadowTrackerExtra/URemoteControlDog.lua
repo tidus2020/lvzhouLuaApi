@@ -1,0 +1,31 @@
+---@class URemoteControlDog:URemoteControlComponent
+---@field TickOpenDoor:fun()
+---@field PlayWalkSound:fun()
+---@field OnRecycled:fun()
+---@field SetMaxFuel:fun(fuel:float)
+---@field SetCurFuel:fun(fuel:float)
+---@field GetMaxFuel:fun():float
+---@field GetCurFuel:fun():float
+---@field SetMaxHP:fun(hp:float)
+---@field SetCurHP:fun(hp:float)
+---@field GetMaxHP:fun():float
+---@field GetCurHP:fun():float
+---@field OnRep_InWater:fun()
+---@field MaxFuel float
+---@field FuleConsumeFactor float
+---@field MoveRightVelocityThreshold float
+---@field WaterFuelConsumeFactor float
+---@field InWater bool
+---@field DogInWater ULuaMulticastDelegateDogInWater
+---@field CurFuel float
+---@field CurHP float
+---@field OnContactWater ULuaMulticastDelegateOnContactWater
+---@field OceanManager AOceanManager
+---@field TestPointRadius float
+---@field TestPoints ULuaArrayHelper
+---@field DrawDebugPoints bool
+---@field LocalWalkSound UAkAudioEvent
+---@field RemoteWalkSound UAkAudioEvent
+---@field OpenDoorRange float
+---@field CheckDoorFrameRate int32
+---@field AIController AAIController

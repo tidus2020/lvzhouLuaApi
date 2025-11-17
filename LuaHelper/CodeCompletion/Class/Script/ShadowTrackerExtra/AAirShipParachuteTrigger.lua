@@ -1,0 +1,6 @@
+---@class AAirShipParachuteTrigger:ABigAirShipActor
+---@field KillPlayerDirectly:fun(Player:ASTExtraBaseCharacter)
+---@field ForcePlayerToOpenParachute:fun(Player:ASTExtraBaseCharacter)
+---@field LaunchedPlayer ULuaArrayHelper
+---@field LaunchedPlayerMap ULuaMapHelper
+---@field bCanTriggerTick bool

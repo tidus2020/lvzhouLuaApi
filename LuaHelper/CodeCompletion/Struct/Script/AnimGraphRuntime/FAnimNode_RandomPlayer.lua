@@ -1,0 +1,3 @@
+---@class FAnimNode_RandomPlayer
+---@field bShuffleMode bool
+---@field Entries ULuaArrayHelper

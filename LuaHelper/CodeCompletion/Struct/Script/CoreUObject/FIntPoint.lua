@@ -1,0 +1,3 @@
+---@class FIntPoint
+---@field X int32
+---@field Y int32

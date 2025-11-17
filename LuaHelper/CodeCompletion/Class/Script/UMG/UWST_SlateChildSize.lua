@@ -1,0 +1,2 @@
+---@class UWST_SlateChildSize:UWigetSkinType
+---@field Value FSlateChildSize

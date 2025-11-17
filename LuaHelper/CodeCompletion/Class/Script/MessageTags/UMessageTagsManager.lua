@@ -1,0 +1,3 @@
+---@class UMessageTagsManager:UObject
+---@field TagSources ULuaArrayHelper
+---@field MessageTagTables ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FSkillCDRepData
+---@field SkillUID int32
+---@field CDSyncDatas ULuaArrayHelper

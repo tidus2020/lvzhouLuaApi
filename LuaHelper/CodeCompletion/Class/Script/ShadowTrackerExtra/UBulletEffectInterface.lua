@@ -1,0 +1,6 @@
+---@class UBulletEffectInterface:UInterface
+---@field HandleHitByBullet:fun(Causer:AActor,bIsHeadshot:bool)
+---@field ShouldHideBulletHitEffect:fun(BulletOwner:UObject):bool
+---@field GetBulletHitEffectDataAsset:fun(HitComp:UPrimitiveComponent):UHitEffectDataAsset
+---@field GetBulletHitEffectDataAssetWithCaster:fun(HitComp:UPrimitiveComponent,Caster:UObject,CasterOwner:AActor):UHitEffectDataAsset
+---@field GetBulletHitEffectDataAssetTag:fun(Comp:UPrimitiveComponent):FString

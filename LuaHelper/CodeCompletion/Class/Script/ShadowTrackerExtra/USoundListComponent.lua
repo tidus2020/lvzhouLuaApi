@@ -1,0 +1,2 @@
+---@class USoundListComponent:UActorComponent
+---@field SoundEvents ULuaArrayHelper

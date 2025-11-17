@@ -1,0 +1,6 @@
+---@class UStaticAssetRefStrategic:UAssetRefStrategicBase
+---@field PreloadAssetTablePath_Resources FString
+---@field PreloadAssetTablePath_Blueprints FString
+---@field PreloadAssetTablePath_Skills FString
+---@field PreloadAssetTablePath_Scripts FString
+---@field BTModeTablePath FString

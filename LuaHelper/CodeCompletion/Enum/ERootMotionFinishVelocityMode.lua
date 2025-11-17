@@ -1,0 +1,4 @@
+---@class ERootMotionFinishVelocityMode
+---@field MaintainLastRootMotionVelocity int32
+---@field SetVelocity int32
+---@field ClampVelocity int32

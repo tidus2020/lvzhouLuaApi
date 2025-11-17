@@ -1,0 +1,139 @@
+---@class UVehicleSyncComponent:UVehicleComponent
+---@field UpdateRelativeMoveMgr:fun(DeltaTime:float)
+---@field ProcessSimulateVehicleForceSleep:fun():bool
+---@field ClearCurrentClientTimeStamp:fun()
+---@field DrawDebugAllSimulateRigidBody:fun()
+---@field SyncOtherRigidBodyVelocity:fun(DeltaLoc:FVector,DeltaQuat:FQuat)
+---@field GMTestProcessVehicleUpSpeedGreatChangeTLog:fun()
+---@field ResetReceiveClientMoveCount:fun()
+---@field SetSendingToServerTimer:fun(NewValue:float)
+---@field GetCurCorrectionId:fun():int32
+---@field SendClientGravityZAndDeltaTime:fun(GravityZ:float,DeltaTime:float)
+---@field DragUnderGround:fun()
+---@field VerifyClientTimeStamp:fun(TimeStamp:float):bool
+---@field CheckAndLoadLandscape:fun(DeltaTime:float):bool
+---@field GetLanscapeHeight:fun(ClientLocation:FVector):float
+---@field GetFloorPosition:fun(Location:FVector,OutFloorLocation:FVector,OutHit:FHitResult):bool,FVector,FHitResult
+---@field AdjustFloorPosition:fun(ClientLocation:FVector,Riders:ULuaArrayHelper,OutLocation:FVector,HitResult:FHitResult):bool,FVector,FHitResult
+---@field ClientHitActor:fun(OtherActor:AActor,NormalImpulse:FVector_NetQuantize100,Hit:FHitResult)
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field HandleOnSeatDetached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field HandleOnSeatAttached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field ApplyRigidBodyState:fun(NewState:FRigidBodyState):FRigidBodyState
+---@field GetRiders:fun():ULuaArrayHelper
+---@field SendClientHitToServerUnreliably:fun(InCorrectionId:int32,Timestamp:float,ClientFrame:uint32,ClientLocation:FVector_NetQuantize100,ClientLinearVelocity:FVector_NetQuantize100,ClientRotator:FVector_NetQuantizeNormal,ClientAngularVelocity:FVector_NetQuantize100,OtherActor:AActor,NormalImpulse:FVector_NetQuantize100,Hit:FHitResult,ClientNewImpulse:FVector_NetQuantize100)
+---@field SendClientHitCompNameToServerReliably:fun(HitActorName:FString,HitCompName:FString)
+---@field SendClientHitToServerReliably:fun(InCorrectionId:int32,Timestamp:float,ClientFrame:uint32,ClientLocation:FVector_NetQuantize100,ClientLinearVelocity:FVector_NetQuantize100,ClientRotator:FVector_NetQuantizeNormal,ClientAngularVelocity:FVector_NetQuantize100,OtherActor:AActor,NormalImpulse:FVector_NetQuantize100,Hit:FHitResult,HitCompLocation:FVector_NetQuantize100,HitCompBodyInsLoc:FVector_NetQuantize100,HitCompBoundsOrigin:FVector_NetQuantize100,HitCompBoundsExtent:FVector_NetQuantize100,HitCompBoundsRaidus:float,HitActorName:FString,HitCompName:FString,HitActorOwnerName:FString,HitActorOuterName:FString,ClientNewImpulse:FVector_NetQuantize100)
+---@field SendServerMoveToClientWithLinkMesh:fun(InCorrectionId:int32,ServerLocation:FVector_NetQuantize100,ServerLinearVelocity:FVector_NetQuantize100,ServerRotator:FVector_NetQuantizeNormal,ServerAngularVelocity:FVector_NetQuantize100,LinkMeshServerLocation:FVector_NetQuantize100,LinkMeshServerLinearVelocity:FVector_NetQuantize100,LinkMeshServerRotator:FVector_NetQuantizeNormal,LinkMeshServerAngularVelocity:FVector_NetQuantize100,bIsSnap:bool)
+---@field SendServerMoveToClient:fun(InCorrectionId:int32,ServerLocation:FVector_NetQuantize100,ServerLinearVelocity:FVector_NetQuantize100,ServerRotator:FVector_NetQuantizeNormal,ServerAngularVelocity:FVector_NetQuantize100,bIsSnap:bool,Floor:UPrimitiveComponent)
+---@field SendClientMoveToServer_DoWork:fun(InCorrectionId:int32,Timestamp:float,ClientFrame:uint32,ClientLocation:FVector_NetQuantize100,ClientLinearVelocity:FVector_NetQuantize100,ClientRotator:FVector_NetQuantizeNormal,ClientAngularVelocity:FVector_NetQuantize100,Delay:bool):int32
+---@field SendClientMoveToServer_WithDelay:fun(InCorrectionId:int32,Timestamp:float,ClientFrame:uint32,ClientLocation:FVector_NetQuantize100,ClientLinearVelocity:FVector_NetQuantize100,ClientRotator:FVector_NetQuantizeNormal,ClientAngularVelocity:FVector_NetQuantize100)
+---@field SendClientMoveToServerSimulate:fun(Timestamp:float,ClientFrame:uint32,ClientLocation:FVector_NetQuantize100,ClientLinearVelocity:FVector_NetQuantize100,ClientRotator:FVector_NetQuantizeNormal,ClientAngularVelocity:FVector_NetQuantize100,ClientSyncData:FVehicleClientSyncData):int32
+---@field SendClientMoveToServerInternal:fun(InCorrectionId:int32,Timestamp:float,ClientFrame:uint32,ClientLocation:FVector_NetQuantize100,ClientLinearVelocity:FVector_NetQuantize100,ClientRotator:FVector_NetQuantizeNormal,ClientAngularVelocity:FVector_NetQuantize100,InShouldDelay:bool):int32
+---@field SendClientMoveToServerUnreliably:fun(InCorrectionId:int32,Timestamp:float,ClientFrame:uint32,ClientLocation:FVector_NetQuantize100,ClientLinearVelocity:FVector_NetQuantize100,ClientRotator:FVector_NetQuantizeNormal,ClientAngularVelocity:FVector_NetQuantize100)
+---@field SendClientMoveToServerReliably:fun(InCorrectionId:int32,Timestamp:float,ClientFrame:uint32,ClientLocation:FVector_NetQuantize100,ClientLinearVelocity:FVector_NetQuantize100,ClientRotator:FVector_NetQuantizeNormal,ClientAngularVelocity:FVector_NetQuantize100)
+---@field SendClientMoveToServerUnreliablyInBigWorld:fun(ClientSyncData:FVehicleClientSyncData)
+---@field SendClientMoveToServerReliablyInBigWorld:fun(ClientSyncData:FVehicleClientSyncData)
+---@field ManualSendClientMoveToServer:fun(SyncData:FVehicleClientSyncData,Type:EManualVehicleSyncType)
+---@field ForceSendClientMoveToServer:fun(Reliably:bool)
+---@field Correct:fun(bIsSnap:bool,bPlayerChannel:bool,ZAdjustValue:float,IsAutoCorrect:bool)
+---@field OnDriverRide:fun()
+---@field OnHitAtServer:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field OnHitAtClient:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field OnActorHit ULuaMulticastDelegateOnActorHit
+---@field MinCorrectionInterval float
+---@field MinSendingStateChangedIntervalAtClient float
+---@field MinDeltaTimeSinceLastPhysicStateAtClient float
+---@field MaxDeltaTimeSinceLastPhysicStateAtClient float
+---@field SendingToServerIntervalAtClient float
+---@field SendingReliableHitToServerInterval float
+---@field AllowMaxDiatanceSqAtServer float
+---@field StationaryCorrectIntervalAtClient float
+---@field SimulatedCorrectTimerIntervalAtClient float
+---@field StationaryCorrectSpeedThresholdSq float
+---@field StationaryCorrectThresholdDistanceSq float
+---@field StationaryCorrectFloorOffset float
+---@field bSimulatedSetRepLocApplyFloorOffset bool
+---@field MinCorrectionDistanceSqAtClient float
+---@field MinCorrectionVelocitySqAtClient float
+---@field MinCorrectionAngleVelocitySqAtClient float
+---@field IdleForceUpdateThreshold float
+---@field bEnableApplyMultiRigidBodys bool
+---@field bEnableInMidAirVelocityZCheck bool
+---@field InMidAirVelocityZGravityTolerance float
+---@field InMidAirVelocityZInvalidCorrectNum int32
+---@field bInMidAirZInvalidResetVelocity bool
+---@field bInMidAirZInvalidCorrectClient bool
+---@field InMidAirVelocityZInvalidPunishTime float
+---@field InMidAirCacheLocationZStorageNum int32
+---@field IdleForceSyncInterval float
+---@field bUseStaticRotFix bool
+---@field StaticFixLocation float
+---@field StaticFixAngel float
+---@field StaticStopFixTorelence float
+---@field MaxCalculatedStartZVeolcity float
+---@field UseLegacySimulatedCorrectStrategy bool
+---@field MaxSimulatedCorrectTimer float
+---@field MaxSimulatedCorrectFailCount int32
+---@field SimulatedCorrectZ float
+---@field SimulatedCorrectConsiderVehicleAngle bool
+---@field bApplyReplicatedMovementSleepFlag bool
+---@field ApplyReplicatedMovementSleepFlagMinElapseTime float
+---@field ApplyReplicatedMovementSleepFlagMaxElapseTime float
+---@field bStaticFixVehicleRoll bool
+---@field StaticFixVehicleRollThreshold float
+---@field StaticFixVehicleRollVelocityThreshold float
+---@field bVehicleNeedFlyVelCheck bool
+---@field SendClientMoveToServerUseDelay bool
+---@field SendClientMoveToServerOverLapUseRoot bool
+---@field AutonomousPullUpWhilePassWall bool
+---@field CorrectDontUseRigdStateFix bool
+---@field AutonomousPassWallCorrectWhileIsInServerAuthorize bool
+---@field AutonomousPassWallCorrectWhileIsInServerAuthorizeInterval float
+---@field SendServerMoveToClientUseAllServerState bool
+---@field SendServerMoveToClientWithLinkMeshUseAllServerState bool
+---@field AutonomousPullUpWhilePassWallZThres float
+---@field VariableSendClientVelocity ULuaArrayHelper
+---@field VariableSendClientInterval ULuaArrayHelper
+---@field EnableVariableSendClientMove bool
+---@field NeedSendGravityZAndDeltaTime bool
+---@field CheckGravityAndDeltaValue bool
+---@field DefaultGravityZ float
+---@field DefaultGravityDelta float
+---@field ClientMinDeltaTime float
+---@field LastInMidAirVelocityZCheckTime float
+---@field LastInMidAirVelocityZValue float
+---@field LastInMidAirLocationZTimeValue ULuaArrayHelper
+---@field LastInMidAirInvalidNum int32
+---@field LastInMidAirInvalidPunishStopTime float
+---@field PostPhysxComponentTick FVehicleSyncPostPhysxTick
+---@field OnServerCorrectClientMove ULuaMulticastDelegateOnServerCorrectClientMove
+---@field OpenTLogUpSpeedGreatChange bool
+---@field UpSpeedGreatChangeZThreshold float
+---@field OpenTLogVelocityException bool
+---@field VelocitySizeCompareThreshold float
+---@field VelocityDirectionCompareThreshold float
+---@field OpenTLogTickSimulationProxy bool
+---@field TLogLocationDiffSqrThreshold float
+---@field TLogCountTickSimulationProxy int32
+---@field SimulatedCorrectCountThreshold int32
+---@field SkipFindFloorInCorrection bool
+---@field bDontSyncOnCloseSimulate bool
+---@field OpenTLogZVelCheck bool
+---@field ZVelUpThreshold float
+---@field ZVelDiffThreshold float
+---@field VelDiffAngleThreshold float
+---@field VelSizeScaleThreshold float
+---@field bFloatVehicleUseSelfZLocInBigWorld bool
+---@field bSimulateVehicleSleepToResetSuspension bool
+---@field VehicleSleepToResetSuspensionThreshold float
+---@field bOpenCheckClientMoveValid bool
+---@field ValidZChangePitchAngel float
+---@field InValidHitResultDistance float
+---@field InValidZVelThresholdInCMPerSecond float
+---@field InValidXYVelThresholdInCMPerSecond float
+---@field InValidZHeightThresholdInCM float
+---@field CheckAngularValidLinearVel float
+---@field InValidAngularVel float
+---@field ClientSyncDataInValidTime int32
+---@field LastVehicleClientSyncData ULuaArrayHelper

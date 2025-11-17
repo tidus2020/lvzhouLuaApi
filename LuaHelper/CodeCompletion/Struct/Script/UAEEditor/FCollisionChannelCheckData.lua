@@ -1,0 +1,4 @@
+---@class FCollisionChannelCheckData
+---@field ActorCollisionChannelCheckDatas ULuaArrayHelper
+---@field ItemTotal int32
+---@field CheckActorCount int32

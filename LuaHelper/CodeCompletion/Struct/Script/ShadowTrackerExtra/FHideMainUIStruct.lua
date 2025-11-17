@@ -1,0 +1,2 @@
+---@class FHideMainUIStruct
+---@field ExtraPlayerController ASTExtraPlayerController

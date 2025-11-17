@@ -1,0 +1,3 @@
+---@class UMovieSceneSpawnTrack:UMovieSceneTrack
+---@field Sections ULuaArrayHelper
+---@field ObjectGuid FGuid

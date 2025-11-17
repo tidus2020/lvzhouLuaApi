@@ -1,0 +1,5 @@
+---@class UPESkillTask_AutoAim:UPESkillTaskPeriod
+---@field bCanAimNPC bool
+---@field bIsShowConfig bool
+---@field Config FAutoAimingTaskConfig
+---@field AutoAimTask UGameplayTask_AutoAim

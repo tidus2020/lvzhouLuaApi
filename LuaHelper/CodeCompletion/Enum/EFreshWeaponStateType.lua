@@ -1,0 +1,20 @@
+---@class EFreshWeaponStateType
+---@field FreshWeaponStateType_None int32
+---@field FreshWeaponStateType_Inactive int32
+---@field FreshWeaponStateType_Idle int32
+---@field FreshWeaponStateType_IdleToBackpack int32
+---@field FreshWeaponStateType_Backpack int32
+---@field FreshWeaponStateType_BackpackToIdle int32
+---@field FreshWeaponStateType_BackpackToIdlePreFinish int32
+---@field FreshWeaponStateType_Fire int32
+---@field FreshWeaponStateType_Reload int32
+---@field FreshWeaponStateType_NoBullet int32
+---@field FreshWeaponStateType_PreFire int32
+---@field FreshWeaponStateType_PostFire int32
+---@field FreshWeaponStateType_PostReload int32
+---@field FreshWeaponStateType_WarmUp int32
+---@field FreshWeaponStateType_Drop int32
+---@field FreshWeaponStateType_AccumulateEnergy int32
+---@field FreshWeaponStateType_BowAccumulateEnergy int32
+---@field FreshWeaponStateType_PostFireCommon int32
+---@field FreshWeaponStateType_PostFireCustom int32

@@ -1,0 +1,30 @@
+---@class UGCM_GameStore_Main_UIBP_C:UActivityUIWidget
+---@field GetLuaModule:fun():FString
+---@field OnInitBP:fun()
+---@field Init_BP:fun(Actor:UObject,InUIIndex:int32)
+---@field BigWorld_Currency Common_Currency_UIBP_C
+---@field CanvasPanel_BG UCanvasPanel
+---@field CanvasPanel_DetailsSpace UCanvasPanel
+---@field CanvasPanel_Discard UCanvasPanel
+---@field CanvasPanel_Empty UCanvasPanel
+---@field HorizontalBox_0 UHorizontalBox
+---@field Image_Bg UImage
+---@field Image_BuyIcon UImage
+---@field Image_Icon UImage
+---@field NewButton_Buy UNewButton
+---@field NewButton_BuyDisabled UNewButton
+---@field NewButton_Cart UNewButton
+---@field NewButton_Close UNewButton
+---@field NewButton_Mask UNewButton
+---@field ReuseList2_Cart ReuseList2_C
+---@field ReuseList2_Shop ReuseList2_C
+---@field TextBlock_12 UTextBlock
+---@field TextBlock_BuyNum UTextBlock
+---@field TextBlock_CurrentDeleteItemNum UTextBlock
+---@field TextBlock_Describe UTextBlock
+---@field TextBlock_DropName UTextBlock
+---@field TextBlock_ItemName UTextBlock
+---@field TextBlock_MaxDeleteItemNum UTextBlock
+---@field TextBlock_Title UTextBlock
+---@field WidgetSwitcher_Buy UWidgetSwitcher
+---@field WidgetSwitcher_Content UWidgetSwitcher

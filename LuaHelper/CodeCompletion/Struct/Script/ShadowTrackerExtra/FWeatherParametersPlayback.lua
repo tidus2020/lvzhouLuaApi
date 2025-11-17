@@ -1,0 +1,6 @@
+---@class FWeatherParametersPlayback
+---@field Key FString
+---@field Identifier uint32
+---@field WeatherParameters FWeatherParameters
+---@field LoadTimeStamp float
+---@field Priority int32

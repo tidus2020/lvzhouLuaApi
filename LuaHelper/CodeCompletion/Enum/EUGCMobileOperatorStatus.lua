@@ -1,0 +1,5 @@
+---@class EUGCMobileOperatorStatus
+---@field None int32
+---@field Editing int32
+---@field Previewing int32
+---@field Finishing int32

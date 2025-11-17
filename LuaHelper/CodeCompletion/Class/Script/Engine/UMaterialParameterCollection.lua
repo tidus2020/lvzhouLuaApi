@@ -1,0 +1,4 @@
+---@class UMaterialParameterCollection:UObject
+---@field StateId FGuid
+---@field ScalarParameters ULuaArrayHelper
+---@field VectorParameters ULuaArrayHelper

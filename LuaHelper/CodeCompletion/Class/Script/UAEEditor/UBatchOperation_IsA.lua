@@ -1,0 +1,2 @@
+---@class UBatchOperation_IsA:UBatchOperationSearcher
+---@field TargetClass UClass

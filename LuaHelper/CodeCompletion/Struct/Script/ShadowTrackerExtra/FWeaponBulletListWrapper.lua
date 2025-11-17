@@ -1,0 +1,2 @@
+---@class FWeaponBulletListWrapper
+---@field BulletList ULuaArrayHelper

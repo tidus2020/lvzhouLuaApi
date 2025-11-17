@@ -1,0 +1,4 @@
+---@class UAvatarCopyInterface:UInterface
+---@field IsRenderAllHandle:fun():bool
+---@field GetMasterComponent:fun():USkeletalMeshComponent
+---@field InitializeMasterComp:fun():bool

@@ -1,0 +1,4 @@
+---@class FFortressDoorInfo
+---@field FortressDoorCategory EFortressDoorCategory
+---@field bOpen bool
+---@field WorldLocation FVector

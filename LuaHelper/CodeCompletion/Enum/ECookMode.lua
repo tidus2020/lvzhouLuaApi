@@ -1,0 +1,5 @@
+---@class ECookMode
+---@field CookOnTheFly int32
+---@field CookOnTheFlyFromTheEditor int32
+---@field CookByTheBookFromTheEditor int32
+---@field CookByTheBook int32

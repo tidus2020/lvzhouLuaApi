@@ -1,0 +1,2 @@
+---@class AGMPointCollector:AActor
+---@field GMPoints ULuaMapHelper

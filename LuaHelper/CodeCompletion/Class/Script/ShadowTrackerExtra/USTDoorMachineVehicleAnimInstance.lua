@@ -1,0 +1,8 @@
+---@class USTDoorMachineVehicleAnimInstance:USTMyriapodVehicleAnimInstance
+---@field DoorMachine ASTExtraDoorMachine
+---@field bStateIsCharging bool
+---@field bStateIsFollow bool
+---@field bStateIsDash bool
+---@field bStateIsShieldActive bool
+---@field ViewRotationLerped FRotator
+---@field ViewRotationLerpSpeed float

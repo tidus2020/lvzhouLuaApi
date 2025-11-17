@@ -1,0 +1,12 @@
+---@class FBuildPromotionImportWorkflowSettings
+---@field Diffuse FEditorImportWorkflowDefinition
+---@field Normal FEditorImportWorkflowDefinition
+---@field StaticMesh FEditorImportWorkflowDefinition
+---@field ReimportStaticMesh FEditorImportWorkflowDefinition
+---@field BlendShapeMesh FEditorImportWorkflowDefinition
+---@field MorphMesh FEditorImportWorkflowDefinition
+---@field SkeletalMesh FEditorImportWorkflowDefinition
+---@field Animation FEditorImportWorkflowDefinition
+---@field Sound FEditorImportWorkflowDefinition
+---@field SurroundSound FEditorImportWorkflowDefinition
+---@field OtherAssetsToImport ULuaArrayHelper

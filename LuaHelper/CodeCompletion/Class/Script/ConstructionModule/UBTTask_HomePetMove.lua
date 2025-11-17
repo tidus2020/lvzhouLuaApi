@@ -1,0 +1,3 @@
+---@class UBTTask_HomePetMove:UBTTask_FollowMove
+---@field bApplyHomelandOffset uint8
+---@field CatInteractPointTag FName

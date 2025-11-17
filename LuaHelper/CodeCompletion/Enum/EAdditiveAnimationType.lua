@@ -1,0 +1,5 @@
+---@class EAdditiveAnimationType
+---@field AAT_None int32
+---@field AAT_LocalSpaceBase int32
+---@field AAT_RotationOffsetMeshSpace int32
+---@field AAT_MAX int32

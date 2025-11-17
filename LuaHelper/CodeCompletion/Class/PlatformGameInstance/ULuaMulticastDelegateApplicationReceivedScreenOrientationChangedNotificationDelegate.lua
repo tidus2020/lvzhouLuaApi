@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateApplicationReceivedScreenOrientationChangedNotificationDelegate
+---@field Add:fun(Callback:fun(inScreenOrientation:EScreenOrientation),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(inScreenOrientation:EScreenOrientation),DelegateWrapper:UObject)

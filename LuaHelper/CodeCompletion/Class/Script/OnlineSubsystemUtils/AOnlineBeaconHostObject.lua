@@ -1,0 +1,4 @@
+---@class AOnlineBeaconHostObject:AActor
+---@field BeaconTypeName FString
+---@field ClientBeaconActorClass UClass
+---@field ClientActors ULuaArrayHelper

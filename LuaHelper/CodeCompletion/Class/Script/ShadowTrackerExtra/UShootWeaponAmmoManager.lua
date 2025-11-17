@@ -1,0 +1,38 @@
+---@class UShootWeaponAmmoManager:UWeaponLogicBaseComponent
+---@field AddClipAmmoOnServer:fun(AmmoID:int32,AddBulletNum:int32)
+---@field ReturnBulletsToBackpack:fun(Count:int32):int32
+---@field ReturnAllBulletsToBackpack:fun()
+---@field GetAmmoBreakthroughByHitData:fun(Data:FBulletHitInfoUploadData):float
+---@field OverrideDamageByHitData:fun(InDamage:float,Data:FBulletHitInfoUploadData):float
+---@field AdjustClipAmmoDataOnClient:fun()
+---@field AdjustClipAmmoDataOnServer:fun()
+---@field GenerateClipInitialAmmoDataAndOrderDataServer:fun()
+---@field GenerateClipAmmoOrderDataOnServer:fun()
+---@field GetAmmoIDByShootID:fun(ShootID:int32):int32
+---@field ReloadConsumeBulletNumOnServer:fun(BackpackComp:UBackpackComponent,ID:FItemDefineID,WantReloadNum:int32):int32
+---@field GetAvailableBulletsNumInBackpack:fun(bAdjustInfiniteBullets:bool):int32
+---@field GetBreakThroughDampRateConfigOverride:fun(DefaultAmmoID:int32,OutData:ULuaMapHelper):ULuaMapHelper
+---@field GetHitPartCoffOverride:fun(bTargetIsMonster:bool,DefaultAmmoID:int32,OutData:FWeaponHitPartCoff):FWeaponHitPartCoff
+---@field LocalChangeCurrentUsingAmmo:fun(OldAmmoID:int32,AmmoID:int32)
+---@field ChangeCurrentUsingAmmoOnServer:fun(AmmoID:int32,bReturnBullets:bool)
+---@field GetCurrentClipAmmoDataMapOnServer:fun(OutDataMap:ULuaMapHelper):ULuaMapHelper
+---@field GetCurrentClipAmmoData:fun(OutData:ULuaArrayHelper):ULuaArrayHelper
+---@field GetWeaponAmmoIDListSortWithPriority:fun(OutList:ULuaArrayHelper,bConsiderChosenAmmoIDAsFirst:bool):ULuaArrayHelper
+---@field GetCurrentUsingAmmoID:fun():int32
+---@field SetChosenAmmoID:fun(AmmoID:int32)
+---@field OnGetClientShootBulletAmmoTypeDelegate__DelegateSignature:fun(AmmoType:int32,ShootID:int32)
+---@field OnChangeAmmoDelegate__DelegateSignature:fun(AmmoDefineID:FItemDefineID)
+---@field AmmoConfigMap ULuaMapHelper
+---@field bApplyHitPartCoff bool
+---@field OnChangeAmmoDelegate ULuaMulticastDelegateOnChangeAmmoDelegate
+---@field OnGetClientShootBulletAmmoTypeDelegate ULuaMulticastDelegateOnGetClientShootBulletAmmoTypeDelegate
+---@field CurrentUsingAmmoID int32
+---@field bEnableDynamicAmmo bool
+---@field ClipAmmoData FClipAmmoData
+---@field LastClipAmmoDataCache FClipAmmoData
+---@field ClipAmmoDataCacheBake FClipAmmoData
+---@field ClipAmmoDataRepList ULuaArrayHelper
+---@field ClipAmmoDataRepListLocalCache ULuaArrayHelper
+---@field ClientLastShootAmmo int32
+---@field ClipAmmoDataRepListLastAdjustBulletNum int32
+---@field ChosenAmmoID int32

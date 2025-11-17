@@ -1,0 +1,5 @@
+---@class AUGCTeamAssembleAvatarDisplay:AActor
+---@field SceneRoot USceneComponent
+---@field AvatarItemSubTypeFilter ULuaSetHelper
+---@field TeamPlayerAvatarInfos ULuaMapHelper
+---@field BattleItemData UUAEDataTable

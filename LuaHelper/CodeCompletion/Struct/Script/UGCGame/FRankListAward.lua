@@ -1,0 +1,4 @@
+---@class FRankListAward
+---@field BeginRanking int32
+---@field EndRanking int32
+---@field AwardList ULuaArrayHelper

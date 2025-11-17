@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLiftImpactDelegate
+---@field Add:fun(Callback:fun(ImpactResult:FHitResult),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ImpactResult:FHitResult),DelegateWrapper:UObject)

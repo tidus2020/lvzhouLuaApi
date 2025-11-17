@@ -1,0 +1,8 @@
+---@class EFinderShape
+---@field Line int32
+---@field Box int32
+---@field Sphere int32
+---@field Capsule int32
+---@field Cone int32
+---@field Fan int32
+---@field Complex int32

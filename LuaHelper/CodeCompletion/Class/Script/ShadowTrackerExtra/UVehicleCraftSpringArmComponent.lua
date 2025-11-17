@@ -1,0 +1,2 @@
+---@class UVehicleCraftSpringArmComponent:USpringArmComponent
+---@field DelayRotationLagEnabled:fun(bEnabled:bool,Time:float)

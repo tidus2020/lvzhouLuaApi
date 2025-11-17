@@ -1,0 +1,6 @@
+---@class FDayNightConfig
+---@field DayStartHour float
+---@field NightStartHour float
+---@field DayDurationRealMinutes float
+---@field NightDurationRealMinutes float
+---@field InitialHour float

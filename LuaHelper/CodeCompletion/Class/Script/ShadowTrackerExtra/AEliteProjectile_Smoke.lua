@@ -1,0 +1,23 @@
+---@class AEliteProjectile_Smoke:AEliteProjectile
+---@field GetRadius:fun():float
+---@field IsSmokeStart:fun():bool
+---@field IsSmokeTearDown:fun():bool
+---@field RadialTargetsFinder UExplosionFinder
+---@field FinderFunction TScriptInterface
+---@field BuffApplier FBuffApplierFunction
+---@field BuffApplier_2 ULuaArrayHelper
+---@field PSCSmoke UParticleSystemComponent
+---@field PSCTrail UParticleSystemComponent
+---@field CollisionForBlockingAutoAim USphereComponent
+---@field MIDParamsName_FadeNear FName
+---@field MIDParamsInputRange_FadeNear FVector2D
+---@field MIDParamsOutputRange_FadeNear FVector2D
+---@field MIDParamsName_FadeFar FName
+---@field MIDParamsInputRange_FadeFar FVector2D
+---@field MIDParamsOutputRange_FadeFar FVector2D
+---@field bSmokeTearDown bool
+---@field SmokeStartTime float
+---@field SmokeDuration float
+---@field RangeScale float
+---@field EffectScale float
+---@field NormalDirection FVector

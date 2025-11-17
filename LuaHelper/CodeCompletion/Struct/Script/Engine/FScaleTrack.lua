@@ -1,0 +1,3 @@
+---@class FScaleTrack
+---@field ScaleKeys ULuaArrayHelper
+---@field Times ULuaArrayHelper

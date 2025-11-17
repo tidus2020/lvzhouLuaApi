@@ -1,0 +1,3 @@
+---@class UMovieSceneCaptureEnvironment:UObject
+---@field GetCaptureElapsedTime fun():float
+---@field GetCaptureFrameNumber fun():int32

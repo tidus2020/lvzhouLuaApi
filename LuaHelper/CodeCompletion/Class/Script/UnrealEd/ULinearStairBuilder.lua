@@ -1,0 +1,7 @@
+---@class ULinearStairBuilder:UEditorBrushBuilder
+---@field StepLength int32
+---@field StepHeight int32
+---@field StepWidth int32
+---@field NumSteps int32
+---@field AddToFirstStep int32
+---@field GroupName FName

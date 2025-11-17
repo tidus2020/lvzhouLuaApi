@@ -1,0 +1,5 @@
+---@class EHomePawnState
+---@field HOME_PAWN_CLASSIC_STATE int32
+---@field HOME_PAWN_BUILDING_STATE int32
+---@field HOME_PAWN_FLOATING_STATE int32
+---@field HOME_PAWN_STATE_MAX int32

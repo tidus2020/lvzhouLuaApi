@@ -1,0 +1,3 @@
+---@class UBlockyBlockDisplayWidget_Config:UBlockyBlockDisplayWidget
+---@field block UBlockBase
+---@field FunctionDesc UFunctionDesc

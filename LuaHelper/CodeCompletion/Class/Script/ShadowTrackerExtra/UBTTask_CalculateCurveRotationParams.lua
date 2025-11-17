@@ -1,0 +1,9 @@
+---@class UBTTask_CalculateCurveRotationParams:UBTTaskNode
+---@field InWarpingTargetBlackboardKey FBlackboardKeySelector
+---@field InRotateToTargetBlackboardKey FBlackboardKeySelector
+---@field bUseDataAssetRotationConfig bool
+---@field InCurveRotationAdaptDataAssetClass UClass
+---@field InRotationAssetConfig ULuaArrayHelper
+---@field InCurveRootMotionMinAngle float
+---@field OutRotationCurveNameBlackboardKey FBlackboardKeySelector
+---@field OutRotationAngleBlackboardKey FBlackboardKeySelector

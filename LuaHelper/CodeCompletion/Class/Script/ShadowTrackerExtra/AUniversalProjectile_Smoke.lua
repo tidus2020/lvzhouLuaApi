@@ -1,0 +1,21 @@
+---@class AUniversalProjectile_Smoke:AUniversalProjectileBase
+---@field Explosion:fun(ImpactResult:FHitResult)
+---@field IsSmokeTearDown:fun():bool
+---@field RadialTargetsFinder UExplosionFinder
+---@field FinderFunction TScriptInterface
+---@field PSCSmoke UParticleSystemComponent
+---@field PSCTrail UParticleSystemComponent
+---@field CollisionForBlockingAutoAim USphereComponent
+---@field MIDParamsName_FadeNear FName
+---@field MIDParamsInputRange_FadeNear FVector2D
+---@field MIDParamsOutputRange_FadeNear FVector2D
+---@field MIDParamsName_FadeFar FName
+---@field MIDParamsInputRange_FadeFar FVector2D
+---@field MIDParamsOutputRange_FadeFar FVector2D
+---@field bSmokeTearDown bool
+---@field SmokeStartTime float
+---@field RangeScale float
+---@field EffectScale float
+---@field SmokeRadius float
+---@field SmokeDuration float
+---@field NormalDirection FVector

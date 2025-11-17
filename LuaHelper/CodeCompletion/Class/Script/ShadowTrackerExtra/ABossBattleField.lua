@@ -1,0 +1,46 @@
+---@class ABossBattleField:AActivityBaseActor
+---@field OnGotoState_Finish:fun()
+---@field OnLeaveState_Leave:fun()
+---@field OnGotoState_Leave:fun()
+---@field OnLeaveState_ShootingCore:fun()
+---@field OnGotoState_ShootingCore:fun()
+---@field OnLeaveState_QTE:fun()
+---@field OnGotoState_QTE:fun()
+---@field OnLeaveState_ShootingBox:fun()
+---@field OnGotoState_ShootingBox:fun()
+---@field OnLeaveState_BeginSeq:fun()
+---@field OnGotoState_BeginSeq:fun()
+---@field GotoState:fun(InState:EBossBattleFieldState)
+---@field GotoNextState:fun()
+---@field OnRep_CurState:fun(OldState:EBossBattleFieldState)
+---@field DoEvacuateCountDown:fun()
+---@field StartEvacuateCountDown:fun()
+---@field OnPlayerSendBattleResult:fun(InPlayerKey:uint32,Reason:FString)
+---@field OnPlayerKilled:fun(InPlayerKey:uint32,KillerKey:uint32,bIsAI:bool)
+---@field OnPlayerPostLogin:fun(InPlayer:APlayerController)
+---@field OnPlayerExitGame:fun(InPlayer:APlayerController)
+---@field OnPlayerKickOut:fun(PlayerCharacter:ASTExtraBaseCharacter)
+---@field KickOutOnePlayer:fun(PlayerKey:int64)
+---@field OnRep_bClientOnAirPlane:fun()
+---@field OnRep_TeamScore:fun()
+---@field OnRep_CanSkipSeq:fun()
+---@field OnRep_PlayerSkipList:fun()
+---@field OnRep_ForceEvacuateCountDown:fun()
+---@field IsPlayerEvacuate:fun(PC:ASTExtraPlayerController):bool
+---@field IsAllPlayerEvacuate:fun():bool
+---@field ServerPlayerEvacuate:fun(PC:ASTExtraPlayerController)
+---@field LuaFirePlayersEvacuate:fun(PlayerState:AActor)
+---@field FirePlayersEvacuate:fun()
+---@field OnRep_RelevantPawns:fun()
+---@field StartSequence:fun()
+---@field RelevantPawns ULuaArrayHelper
+---@field CurState EBossBattleFieldState
+---@field MaxPlayTime float
+---@field PlayerSkipList ULuaArrayHelper
+---@field CanSkipSeq bool
+---@field TeamScore int32
+---@field bClientOnAirPlane bool
+---@field RelevantPlayerKeys ULuaArrayHelper
+---@field EvacuatePlayerPCList ULuaArrayHelper
+---@field ForceEvacuateCountDown int32
+---@field bDamagedCore bool

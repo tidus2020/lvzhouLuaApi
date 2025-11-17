@@ -1,0 +1,2 @@
+---@class FDIL_CheckContextWrapper
+---@field CheckContext FDropItemLimit_CheckContext

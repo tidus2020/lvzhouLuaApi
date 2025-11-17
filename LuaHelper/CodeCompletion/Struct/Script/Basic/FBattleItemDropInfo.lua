@@ -1,0 +1,2 @@
+---@class FBattleItemDropInfo
+---@field AdditionalData ULuaArrayHelper

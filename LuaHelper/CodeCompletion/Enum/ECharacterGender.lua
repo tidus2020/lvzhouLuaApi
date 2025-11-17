@@ -1,0 +1,4 @@
+---@class ECharacterGender
+---@field Male int32
+---@field Female int32
+---@field LGBT int32

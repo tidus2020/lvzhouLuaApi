@@ -1,0 +1,5 @@
+---@class FVisualLoggerFiltersData
+---@field SearchBoxFilter FString
+---@field ObjectNameFilter FString
+---@field Categories ULuaArrayHelper
+---@field SelectedClasses ULuaArrayHelper

@@ -1,0 +1,11 @@
+---@class UUAESkillPicker_ScreenPosition:UUAESkillPicker
+---@field TraceLength float
+---@field ObjectTypes ULuaArrayHelper
+---@field ActorFilters ULuaArrayHelper
+---@field IgnoredActors ULuaArrayHelper
+---@field DrawDebugLine bool
+---@field AddTraceEndPoint bool
+---@field PickAllTarget bool
+---@field UseCollisionChannel bool
+---@field EnableStartPenetrating bool
+---@field TargetCollisionChannel ECollisionChannel

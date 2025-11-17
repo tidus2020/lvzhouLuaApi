@@ -1,0 +1,3 @@
+---@class UCommonEquipmentItemInterface:UInterface
+---@field HandleUnEquip:fun(OldSlotName:FName):bool
+---@field HandleEquip:fun(TargetSlotName:FName):bool

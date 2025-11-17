@@ -1,0 +1,1 @@
+---@class UNoRefScanner:UObject

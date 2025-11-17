@@ -1,0 +1,4 @@
+---@class FAnimNode_PoseBlendNode
+---@field SourcePose FPoseLink
+---@field BlendOption EAlphaBlendOption
+---@field CustomCurve UCurveFloat

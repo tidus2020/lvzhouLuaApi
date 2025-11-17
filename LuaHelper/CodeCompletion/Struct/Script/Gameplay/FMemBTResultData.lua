@@ -1,0 +1,13 @@
+---@class FMemBTResultData
+---@field Name FString
+---@field Kill uint32
+---@field State FString
+---@field travelDistance float
+---@field DamageAmount float
+---@field surviveTime float
+---@field AssistNum uint32
+---@field HeadShotNum uint32
+---@field rescueTimes uint32
+---@field HealAmount float
+---@field UID FString
+---@field ShouldShowAddFriendBtn int8

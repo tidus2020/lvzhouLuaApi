@@ -1,0 +1,2 @@
+---@class FSkillAction_SpawnProjectileRingData
+---@field Radius float

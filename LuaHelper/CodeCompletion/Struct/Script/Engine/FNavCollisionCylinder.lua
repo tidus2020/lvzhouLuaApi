@@ -1,0 +1,4 @@
+---@class FNavCollisionCylinder
+---@field Offset FVector
+---@field Radius float
+---@field Height float

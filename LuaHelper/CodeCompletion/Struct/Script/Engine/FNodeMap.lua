@@ -1,0 +1,3 @@
+---@class FNodeMap
+---@field TargetNodeName FName
+---@field SourceToTargetTransform FTransform

@@ -1,0 +1,2 @@
+---@class UAFMUpdateConditionBase:UObject
+---@field Operator EConditionOperator

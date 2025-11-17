@@ -1,0 +1,3 @@
+---@class FDynamicWeaponAvatarVisibleData
+---@field SlotType int32
+---@field HiddenMaskValue uint8

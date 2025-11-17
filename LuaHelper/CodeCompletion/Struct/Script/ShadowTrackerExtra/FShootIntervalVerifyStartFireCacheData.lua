@@ -1,0 +1,8 @@
+---@class FShootIntervalVerifyStartFireCacheData
+---@field ShootID uint32
+---@field ClientShootTime int32
+---@field DSCacheTime double
+---@field VerifyRet EShootIntervalVerifyFailedType
+---@field ShootType ESTEWeaponShootType
+---@field CurShootInterval float
+---@field LastShootInterval float

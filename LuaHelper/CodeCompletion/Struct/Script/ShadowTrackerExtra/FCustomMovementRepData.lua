@@ -1,0 +1,7 @@
+---@class FCustomMovementRepData
+---@field Energy float
+---@field BurstElapsedTime float
+---@field JetElapsedTime float
+---@field FlyBoardEnergy float
+---@field InstanceID uint8
+---@field CustomMovementModeCDInfos ULuaArrayHelper

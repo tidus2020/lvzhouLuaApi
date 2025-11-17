@@ -1,0 +1,4 @@
+---@class EParticleSourceSelectionMethod
+---@field EPSSM_Random int32
+---@field EPSSM_Sequential int32
+---@field EPSSM_MAX int32

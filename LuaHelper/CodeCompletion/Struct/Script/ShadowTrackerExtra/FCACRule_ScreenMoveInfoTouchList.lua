@@ -1,0 +1,4 @@
+---@class FCACRule_ScreenMoveInfoTouchList
+---@field ScreenMoveDataList ULuaArrayHelper
+---@field AimingEnermyInfoList ULuaArrayHelper
+---@field ScreenMoveBeginPoint FCACRule_ScreenMoveTouchInfo

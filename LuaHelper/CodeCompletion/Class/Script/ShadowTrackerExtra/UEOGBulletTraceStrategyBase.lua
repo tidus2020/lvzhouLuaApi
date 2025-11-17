@@ -1,0 +1,2 @@
+---@class UEOGBulletTraceStrategyBase:UEOGStrategyBase
+---@field SpcVertify:fun(InVerifyInfo:FEOGBulletTraceVerifyInfo,FoundMoveInfo:FPlayerClientMoveInfoItem,HitData:FBulletHitInfoUploadData,LocalHitData:FLocalShootHitData,CriticalVerifyConfig:FCriticalVerifyConfig):int32

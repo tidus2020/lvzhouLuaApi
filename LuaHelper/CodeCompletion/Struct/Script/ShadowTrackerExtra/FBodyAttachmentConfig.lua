@@ -1,0 +1,4 @@
+---@class FBodyAttachmentConfig
+---@field AttachmentID FText
+---@field BodyAttachmentAttrModifiers ULuaArrayHelper
+---@field BodyDurabilityIndexName FString

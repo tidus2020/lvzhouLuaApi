@@ -1,0 +1,2 @@
+---@class UFormation:UObject
+---@field GroupEntity AGroupEntity

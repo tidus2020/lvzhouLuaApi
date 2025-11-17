@@ -1,0 +1,1 @@
+---@class USTBaseBuffStatusType_ImmuneDebuff:USTBaseBuffStatusType

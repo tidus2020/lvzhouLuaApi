@@ -1,0 +1,6 @@
+---@class AExplosionSimulatorActor:AActor
+---@field Billboard UMaterialBillboardComponent
+---@field RadialDamageParams FApplyRadialDamageParams
+---@field SimulateActorClassName FString
+---@field SimulateActorClass UClass
+---@field CachedExplosionCauser AActor

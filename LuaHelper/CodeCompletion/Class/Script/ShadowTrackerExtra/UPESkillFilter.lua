@@ -1,0 +1,3 @@
+---@class UPESkillFilter:UObject
+---@field HandleFilterArray:fun(Skill:UPersistEffectSkill,InActors:ULuaArrayHelper):ULuaArrayHelper
+---@field bNot bool

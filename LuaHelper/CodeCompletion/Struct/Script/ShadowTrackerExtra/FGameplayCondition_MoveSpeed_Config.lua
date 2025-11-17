@@ -1,0 +1,4 @@
+---@class FGameplayCondition_MoveSpeed_Config
+---@field OperatorType EGameplayCondition_OperatorType
+---@field SpeedValue float
+---@field SpeedType EGameplayCondition_SpeedType

@@ -1,0 +1,3 @@
+---@class AItemEditor_PreviewPawn:AActor
+---@field GetMeshComponent:fun():UMeshComponent
+---@field SkeletalMesh USkeletalMeshComponent

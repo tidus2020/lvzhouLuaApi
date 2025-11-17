@@ -1,0 +1,35 @@
+---@class UGalleryBuildSystemComponent:UActorComponent
+---@field CheckLocRange:fun(InLoc:FVector,InRot:FRotator):bool
+---@field GetRealMoveDir:fun(InMoveDirType:EMoveDirType):EMoveDirType
+---@field UpdateConstructionActorLocInPreciseMode:fun(InMoveDirType:EMoveDirType)
+---@field CheckLocIsValidClient:fun():bool
+---@field GetOverlapFailedReason:fun(InActor:AActor):EInvalidLocType
+---@field OnClearTargetActor:fun()
+---@field OnTickLua:fun()
+---@field GetNewPlatformValidLoc:fun():FVector
+---@field GetAllChildActors:fun(InActor:AActor):ULuaArrayHelper
+---@field CheckSweepIsValidInner:fun(IgnoreActors:ULuaArrayHelper,Trans:FTransform,Extent:FVector,Dir:FVector,IsNormalPlatform:bool,IsIgnoreDisDiffCheck:bool):bool
+---@field CheckSweepIsValidClient:fun(InDir:FVector,IsNormalPlatform:bool):bool
+---@field CheckOverlapIsValidClient:fun():bool
+---@field CheckSweepIsValid:fun(InActor:AActor,Loc:FVector,Rot:FRotator):bool
+---@field CheckOverlapIsValid:fun(InActor:AActor,Loc:FVector,Rot:FRotator):bool
+---@field CheckLocIsValid:fun(InActor:AActor,Loc:FVector,Rot:FRotator):bool
+---@field FindTargetActor:fun():AActor
+---@field UpdateConstructionActorRot:fun()
+---@field UpdateConstructionActorLoc:fun()
+---@field GetConstructionActorNewLoc:fun():FVector
+---@field MaxDistance float
+---@field MaxDisFromGround float
+---@field MaxSpDisFromGround float
+---@field MaxDisDiff float
+---@field MaxWallPlatformPitch float
+---@field TargetActor AActor
+---@field TargetActorDS AActor
+---@field ConstructionActor AActor
+---@field bValidLocClient bool
+---@field InvalidLocReason EInvalidLocType
+---@field bEnterPreciseMode bool
+---@field MoveLength float
+---@field CheckWallLength float
+---@field CheckFloorLength float
+---@field bDebugDraw bool

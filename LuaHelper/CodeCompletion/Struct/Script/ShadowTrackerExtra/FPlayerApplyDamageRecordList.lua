@@ -1,0 +1,2 @@
+---@class FPlayerApplyDamageRecordList
+---@field DamageList ULuaArrayHelper

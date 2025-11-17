@@ -1,0 +1,7 @@
+---@class FAnimNode_ApplyAdditive
+---@field Base FPoseLink
+---@field Additive FPoseLink
+---@field Alpha float
+---@field AlphaScaleBias FInputScaleBias
+---@field LODThreshold int32
+---@field ActualAlpha float

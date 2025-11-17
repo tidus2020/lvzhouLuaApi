@@ -1,0 +1,8 @@
+---@class FDestructibleDamageParameters
+---@field DamageThreshold float
+---@field DamageSpread float
+---@field bEnableImpactDamage bool
+---@field ImpactDamage float
+---@field DefaultImpactDamageDepth int32
+---@field bCustomImpactResistance bool
+---@field ImpactResistance float

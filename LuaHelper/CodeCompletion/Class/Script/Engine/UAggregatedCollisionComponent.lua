@@ -1,0 +1,3 @@
+---@class UAggregatedCollisionComponent:UPrimitiveComponent
+---@field AggregatedCollisions ULuaArrayHelper
+---@field SavedBodySetups ULuaArrayHelper

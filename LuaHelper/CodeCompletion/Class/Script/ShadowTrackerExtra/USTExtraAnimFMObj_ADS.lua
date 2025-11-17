@@ -1,0 +1,13 @@
+---@class USTExtraAnimFMObj_ADS:UAnimFunctionModule_ObjInstance
+---@field FirstAimSpine_StandAndCrouch FVector
+---@field FirstAimSpine_Prone FVector
+---@field v_ScopeAimRollRangeIN FVector2D
+---@field v_ScopeAimRollRangeOut FVector2D
+---@field f_ScopeAimInterSpeed_Spector float
+---@field FirstAimSpine FVector
+---@field r_C_FPPOffsetRotation_half FRotator
+---@field C_FPPOffsetLocation FVector
+---@field b_C_MoveVelocityLengthSquard_Bigger_0 bool
+---@field r_ScopeAimRotation FRotator
+---@field r_ScopeAimTransform FVector
+---@field pCharacterMovementComponent USTCharacterMovementComponent

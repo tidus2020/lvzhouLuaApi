@@ -1,0 +1,27 @@
+---@class AUGCMobSpawnerManager:AActor
+---@field CleanAllMobConfigOverride:fun() @生效范围 服务器; 清除管理器所有的怪物配置覆盖
+---@field SetMobConfigOverride:fun(InMobConfig:FUGCMobSpawnerMobConfig) @生效范围 服务器; 修改所有波次的怪物配置覆盖; @param InMobConfig 新的怪物配置
+---@field SetMobConfigOverrideForWave:fun(InMobConfig:FUGCMobSpawnerMobConfig,WaveIndex:int32) @生效范围 服务器; 修改特定波次中所有刷新点的怪物配置覆盖; @param InMobConfig 新的怪物配置; @param WaveIndex 波次编号
+---@field SetMobConfigOverrideForSpawner:fun(InMobConfig:FUGCMobSpawnerMobConfig,WaveIndex:int32,SpawnerIndex:int32) @生效范围 服务器; 修改特定波次中特定刷新点的怪物配置覆盖; @param InMobConfig 新的怪物配置; @param WaveIndex 波次编号; @param SpawnerIndex 刷新点编号
+---@field GetWaveNum:fun():int32 @生效范围 服务器; 获取波次的数量; @return 波次数量
+---@field GetWaveSpawnerNum:fun(WaveIndex:int32):int32 @生效范围 服务器; 获取对应波次的刷新点数量; @param WaveIndex; @return 刷新点数量
+---@field GetCurrentWaveIndex:fun():int32 @生效范围 服务器; 获取当前波的波次编号; @return 当前波次编号
+---@field GetSpawner:fun(WaveIndex:int32,SpawnerIndex:int32):AUGCMobSpawner @生效范围 服务器; 获取波次中特定编号的刷怪点; @param WaveIndex 波次编号; @param SpawnerIndex 刷新点编号; @return 怪物刷新点
+---@field ResumeSpawnerManager:fun() @生效范围 服务器; 恢复刷怪管理器
+---@field PauseSpawnerManager:fun() @生效范围 服务器; 暂停刷怪管理器
+---@field CleanAllMobs:fun(bDelete:bool) @生效范围 服务器; 清理对刷出怪物的引用; @param bDelete 是否清除怪物
+---@field ResetSpawnerManager:fun(bDeleteAllMobs:bool) @生效范围 服务器; 重置刷怪管理器; @param bDeleteAllMobs 是否清除所有刷出的怪物
+---@field StartSpawnerManager:fun() @生效范围 服务器; 启动刷怪管理器
+---@field OnAllMobDie:fun() @生效范围 服务器; 所以波次怪物都已刷新并死亡事件
+---@field OnAllWaveEnd:fun() @生效范围 服务器; 所有波次结束事件
+---@field OnWaveEnd:fun(WaveIndex:int32) @生效范围 服务器; 刷怪波次结束事件; @param WaveIndex 波次编号
+---@field OnWaveStart:fun(WaveIndex:int32) @生效范围 服务器; 刷怪波次开始事件; @param WaveIndex 波次编号
+---@field OnMobSpawn:fun(Mob:AActor) @生效范围 服务器; 怪物刷出事件; @param Mob 刷出的怪物
+---@field UnRegisterEvent:fun()
+---@field RegisterEvent:fun()
+---@field StartCondition EUGCMobSpawnerManagerStartCondition @配置刷怪管理器的启动方式
+---@field EventName FString @启动方式使用事件触发时，监听的GMP名
+---@field MaxSpawnPerFrame int32 @配置刷怪管理器每帧刷怪的上限
+---@field AliveMobsCheckDeltaTime float @配置刷怪管理器检查当前怪物存活情况的间隔
+---@field SpawnWaves ULuaArrayHelper @配置刷怪的波次
+---@field AliveMobs ULuaSetHelper

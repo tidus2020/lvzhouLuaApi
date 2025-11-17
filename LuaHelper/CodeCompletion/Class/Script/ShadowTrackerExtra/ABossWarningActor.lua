@@ -1,0 +1,8 @@
+---@class ABossWarningActor:AActor
+---@field UndoAction:fun()
+---@field DoAction:fun()
+---@field DecalMaterialInstance UMaterialInstanceDynamic
+---@field WarningDecalMaterial UMaterialInstance
+---@field LocationOffset FVector
+---@field RotationOffset FRotator
+---@field Scale FVector

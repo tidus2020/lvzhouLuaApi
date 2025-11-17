@@ -1,0 +1,6 @@
+---@class FPlayerTakeDamageShortRecordData
+---@field EventInstigator AController
+---@field CurHealth float
+---@field Damage float
+---@field TimeSecond float
+---@field bShootingDamage bool

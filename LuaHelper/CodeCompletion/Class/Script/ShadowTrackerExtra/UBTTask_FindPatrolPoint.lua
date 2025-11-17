@@ -1,0 +1,6 @@
+---@class UBTTask_FindPatrolPoint:UBTTaskNode
+---@field OutPatrolPoint FBlackboardKeySelector
+---@field FindFloorQueryMobilityType EOverrideQueryMobilityType
+---@field FindFloorChannel ECollisionChannel
+---@field bFindFloorUseObjectType bool
+---@field FindFloorTraceObjectTypes ULuaArrayHelper

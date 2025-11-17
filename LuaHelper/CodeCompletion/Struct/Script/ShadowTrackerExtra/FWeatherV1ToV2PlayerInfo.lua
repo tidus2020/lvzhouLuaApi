@@ -1,0 +1,4 @@
+---@class FWeatherV1ToV2PlayerInfo
+---@field PlayerController ASTExtraPlayerController
+---@field CommonWeatherSequence UWeatherSequence
+---@field PrivateWeatherSequence UWeatherSequence

@@ -1,0 +1,1 @@
+---@class BP_CG013Concert_FireworkGun_BattleItemHandle_Lobby_C:UBackpackWeaponHandle

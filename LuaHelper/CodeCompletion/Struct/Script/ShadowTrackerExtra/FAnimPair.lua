@@ -1,0 +1,5 @@
+---@class FAnimPair
+---@field skeletalMesh USkeletalMesh
+---@field animAsset UAnimationAsset
+---@field AKAudioEvent UAkAudioEvent
+---@field AKAudioEvent_Loop UAkAudioEvent

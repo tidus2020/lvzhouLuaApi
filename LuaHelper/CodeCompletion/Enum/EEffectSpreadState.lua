@@ -1,0 +1,6 @@
+---@class EEffectSpreadState
+---@field ESS_InitialTrace int32
+---@field ESS_InitialProcess int32
+---@field ESS_Spreading int32
+---@field ESS_SpreadDone int32
+---@field ESS_Ending int32

@@ -1,0 +1,3 @@
+---@class UAvatarBehaviorFeature_MatVehicleState:UAvatarBehaviorFeature_UtilFuncLayer
+---@field MatVehicleStateBehavior FMatVehicleStateBehaviorParam
+---@field TickCounter int32

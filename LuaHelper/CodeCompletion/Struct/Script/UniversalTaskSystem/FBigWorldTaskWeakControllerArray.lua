@@ -1,0 +1,2 @@
+---@class FBigWorldTaskWeakControllerArray
+---@field ControllerArray ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UWST_Name:UWigetSkinType
+---@field Value FName

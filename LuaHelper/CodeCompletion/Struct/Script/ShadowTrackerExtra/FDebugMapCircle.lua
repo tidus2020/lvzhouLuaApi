@@ -1,0 +1,3 @@
+---@class FDebugMapCircle
+---@field Center FVector
+---@field Radius float

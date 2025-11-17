@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCustomTriggerEvent
+---@field Add:fun(Callback:fun(Instigator:APlayerController,Params:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Instigator:APlayerController,Params:ULuaArrayHelper),DelegateWrapper:UObject)

@@ -1,0 +1,2 @@
+---@class UTaskAction_GetGameStateCache:UTaskAction_Base
+---@field BBKeySelector FTaskBlackboardKeySelector

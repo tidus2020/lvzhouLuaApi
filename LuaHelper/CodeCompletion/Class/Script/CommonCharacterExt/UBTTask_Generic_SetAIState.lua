@@ -1,0 +1,3 @@
+---@class UBTTask_Generic_SetAIState:UBTTaskNode
+---@field Operation EAIStateOperation
+---@field StateGameplayTag FGameplayTag

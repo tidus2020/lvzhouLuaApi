@@ -1,0 +1,87 @@
+---@class USGLuaUnitTestClass:USGLuaTestClass
+---@field LuaFuncIgnoreCase:fun():FString
+---@field GetClassName:fun():FString
+---@field TestNativeObject:fun(P:UObject,RP:UObject,CP:UObject,CRP:UObject):UObject,UObject
+---@field TestImplementObject:fun(P:UObject,RP:UObject,CP:UObject,CRP:UObject):UObject,UObject
+---@field TestParamObject:fun(P:UObject,RP:UObject,CP:UObject,CRP:UObject):UObject,UObject
+---@field TestNativeStruct:fun(P:FSGLuaTestStruct,RP:FSGLuaTestStruct,CP:FSGLuaTestStruct,CRP:FSGLuaTestStruct):FSGLuaTestStruct,FSGLuaTestStruct
+---@field TestImplementStruct:fun(P:FSGLuaTestStruct,RP:FSGLuaTestStruct,CP:FSGLuaTestStruct,CRP:FSGLuaTestStruct):FSGLuaTestStruct,FSGLuaTestStruct
+---@field TestParamStruct:fun(P:FSGLuaTestStruct,RP:FSGLuaTestStruct,CP:FSGLuaTestStruct,CRP:FSGLuaTestStruct):FSGLuaTestStruct,FSGLuaTestStruct
+---@field TestNativeMap:fun(P:ULuaMapHelper,RP:ULuaMapHelper,CP:ULuaMapHelper,CRP:ULuaMapHelper):ULuaMapHelper,ULuaMapHelper
+---@field TestImplementMap:fun(P:ULuaMapHelper,RP:ULuaMapHelper,CP:ULuaMapHelper,CRP:ULuaMapHelper):ULuaMapHelper,ULuaMapHelper
+---@field TestParamMap:fun(P:ULuaMapHelper,RP:ULuaMapHelper,CP:ULuaMapHelper,CRP:ULuaMapHelper):ULuaMapHelper,ULuaMapHelper
+---@field TestNativeSet:fun(P:ULuaSetHelper,RP:ULuaSetHelper,CP:ULuaSetHelper,CRP:ULuaSetHelper):ULuaSetHelper,ULuaSetHelper
+---@field TestImplementSet:fun(P:ULuaSetHelper,RP:ULuaSetHelper,CP:ULuaSetHelper,CRP:ULuaSetHelper):ULuaSetHelper,ULuaSetHelper
+---@field TestParamSet:fun(P:ULuaSetHelper,RP:ULuaSetHelper,CP:ULuaSetHelper,CRP:ULuaSetHelper):ULuaSetHelper,ULuaSetHelper
+---@field TestNativeArray:fun(P:ULuaArrayHelper,RP:ULuaArrayHelper,CP:ULuaArrayHelper,CRP:ULuaArrayHelper):ULuaArrayHelper,ULuaArrayHelper
+---@field TestImplementArray:fun(P:ULuaArrayHelper,RP:ULuaArrayHelper,CP:ULuaArrayHelper,CRP:ULuaArrayHelper):ULuaArrayHelper,ULuaArrayHelper
+---@field TestParamArray:fun(P:ULuaArrayHelper,RP:ULuaArrayHelper,CP:ULuaArrayHelper,CRP:ULuaArrayHelper):ULuaArrayHelper,ULuaArrayHelper
+---@field TestNativeFString:fun(P:FString,RP:FString,CP:FString,CRP:FString):FString,FString
+---@field TestImplementFString:fun(P:FString,RP:FString,CP:FString,CRP:FString):FString,FString
+---@field TestParamFString:fun(P:FString,RP:FString,CP:FString,CRP:FString):FString,FString
+---@field TestNativeFloat:fun(P:float,RP:float,CP:float,CRP:float):float,float
+---@field TestImplementFloat:fun(P:float,RP:float,CP:float,CRP:float):float,float
+---@field TestParamFloat:fun(P:float,RP:float,CP:float,CRP:float):float,float
+---@field TestNativeInt32:fun(P:int32,RP:int32,CP:int32,CRP:int32):int32,int32
+---@field TestImplementInt32:fun(P:int32,RP:int32,CP:int32,CRP:int32):int32,int32
+---@field TestParamInt32:fun(P:int32,RP:int32,CP:int32,CRP:int32):int32,int32
+---@field TestNativeEnum:fun(P:ESGLuaUnitTestEnum,RP:ESGLuaUnitTestEnum,CP:ESGLuaUnitTestEnum,CRP:ESGLuaUnitTestEnum):ESGLuaUnitTestEnum,ESGLuaUnitTestEnum
+---@field TestImplementEnum:fun(P:ESGLuaUnitTestEnum,RP:ESGLuaUnitTestEnum,CP:ESGLuaUnitTestEnum,CRP:ESGLuaUnitTestEnum):ESGLuaUnitTestEnum,ESGLuaUnitTestEnum
+---@field TestParamEnum:fun(P:ESGLuaUnitTestEnum,RP:ESGLuaUnitTestEnum,CP:ESGLuaUnitTestEnum,CRP:ESGLuaUnitTestEnum):ESGLuaUnitTestEnum,ESGLuaUnitTestEnum
+---@field TestNativeBool:fun(P:bool,RP:bool,CP:bool,CRP:bool):bool,bool
+---@field TestImplementBool:fun(P:bool,RP:bool,CP:bool,CRP:bool):bool,bool
+---@field TestParamBool:fun(P:bool,RP:bool,CP:bool,CRP:bool):bool,bool
+---@field TestNativeFunc:fun()
+---@field TestImplementFunc:fun()
+---@field CheckFuncReturn_Map:fun(FuncType:ESGLuaUnitTestFuncType,RP:ULuaMapHelper,Ret:ULuaMapHelper)
+---@field CheckFuncParam_Map:fun(P:ULuaMapHelper,CP:ULuaMapHelper,CRP:ULuaMapHelper)
+---@field CheckFuncReturn_Set:fun(FuncType:ESGLuaUnitTestFuncType,RP:ULuaSetHelper,Ret:ULuaSetHelper)
+---@field CheckFuncParam_Set:fun(P:ULuaSetHelper,CP:ULuaSetHelper,CRP:ULuaSetHelper)
+---@field CheckFuncReturn_Array:fun(FuncType:ESGLuaUnitTestFuncType,RP:ULuaArrayHelper,Ret:ULuaArrayHelper)
+---@field CheckFuncParam_Array:fun(P:ULuaArrayHelper,CP:ULuaArrayHelper,CRP:ULuaArrayHelper)
+---@field CheckFuncReturn:fun(FuncType:ESGLuaUnitTestFuncType,RP:int32,Return:int32)
+---@field CheckFuncParam:fun(P:int32,CP:int32,CRP:int32)
+---@field TestFuncParamsInCpp:fun(ImplCtx:FString)
+---@field GetFuncImplTypeName:fun():FString
+---@field SetFuncImplType:fun(InType:FString)
+---@field SetFuncCallType:fun(InType:ESGLuaUnitTestFuncCallType)
+---@field GetFuncRefOut:fun(FuncType:ESGLuaUnitTestFuncType,InCallType:ESGLuaUnitTestFuncCallType,InImplType:ESGLuaUnitTestFuncImplType):FSGLuaUnitTestFuncParamValues
+---@field GetFuncReturn:fun(FuncType:ESGLuaUnitTestFuncType,InCallType:ESGLuaUnitTestFuncCallType,InImplType:ESGLuaUnitTestFuncImplType):FSGLuaUnitTestFuncParamValues
+---@field InitFuncParams:fun()
+---@field TestFuncParamDefaultValue:fun(b:bool,i:int32,o:UObject,s:FString,n:FName,v:FVector,c:FColor,r:FRotator)
+---@field TestUEGetOuter:fun()
+---@field TestUEFindObject:fun(Name:FString)
+---@field CreateAUnitTestObj:fun()
+---@field ExecuteDelegate:fun()
+---@field BindFunctionToDelegate:fun()
+---@field GetArraySlack:fun():int32
+---@field CPPUnitTestSetStrB:fun(InString:FString)
+---@field CPPUnitTestSetStrA:fun(InString:FString)
+---@field DelegateTestFunc:fun(InString:FString):FString
+---@field PrintUnitError fun(Msg:FString)
+---@field TestStrValueA FString
+---@field TestStrValueB FString
+---@field DelegateWithOneParam ULuaDelegateDelegateWithOneParam
+---@field DelegateWithRetValOneParam ULuaDelegateDelegateWithRetValOneParam
+---@field MultiDelegateWithOneParam ULuaMulticastDelegateMultiDelegateWithOneParam
+---@field WeakObjectUnitTestObj USGLuaTestClass
+---@field UnitTestObj USGLuaTestClass
+---@field OuterObj UObject
+---@field ReferenceStruct FSGLuaUnitTestReference
+---@field ReferenceStructArray ULuaArrayHelper
+---@field ReferenceStructSet ULuaSetHelper
+---@field ReferenceStructMapK ULuaMapHelper
+---@field ReferenceStructMapV ULuaMapHelper
+---@field ReferenceStructMapKV ULuaMapHelper
+---@field FuncParamsDefault FSGLuaUnitTestFuncParamValues
+---@field FuncParamsInput FSGLuaUnitTestFuncParamValues
+---@field FuncReturnsInCpp FSGLuaUnitTestFuncReturns
+---@field FuncReturnsInBP FSGLuaUnitTestFuncReturns
+---@field FuncReturnsInLuaClass FSGLuaUnitTestFuncReturns
+---@field FuncReturnsInLuaInst FSGLuaUnitTestFuncReturns
+---@field FuncReturnsInLuaClassChild FSGLuaUnitTestFuncReturns
+---@field FuncReturnsInLuaClassNone FSGLuaUnitTestFuncReturns
+---@field FuncReturnsInLuaInstChild FSGLuaUnitTestFuncReturns
+---@field FuncReturnsInLuaInstNone FSGLuaUnitTestFuncReturns
+---@field FuncImplType ESGLuaUnitTestFuncImplType
+---@field FuncCallType ESGLuaUnitTestFuncCallType

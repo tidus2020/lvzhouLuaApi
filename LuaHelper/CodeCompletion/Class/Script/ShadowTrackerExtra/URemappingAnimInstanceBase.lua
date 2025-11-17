@@ -1,0 +1,4 @@
+---@class URemappingAnimInstanceBase:UAnimInstanceBase
+---@field CachedAnimInstance UAnimInstanceBase
+---@field bIKvalid bool
+---@field CurveName FName

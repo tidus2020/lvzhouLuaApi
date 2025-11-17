@@ -1,0 +1,5 @@
+---@class FUGCBattleItemInstanceData
+---@field AttachData FUGCBattleItemAttachData
+---@field CustomizeData FUGCBattleItemCustomizeData
+---@field ItemEnterCellTime int64
+---@field CommonReasonValue int32

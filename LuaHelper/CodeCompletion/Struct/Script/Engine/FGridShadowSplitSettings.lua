@@ -1,0 +1,3 @@
+---@class FGridShadowSplitSettings
+---@field CellSize float
+---@field MaxRadius float

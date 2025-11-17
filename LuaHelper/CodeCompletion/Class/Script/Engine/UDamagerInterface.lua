@@ -1,0 +1,3 @@
+---@class UDamagerInterface:UInterface
+---@field PostDamageOther:fun(otherActor:AActor,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float
+---@field PreDamageOther:fun(otherActor:AActor,Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor):float

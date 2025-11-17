@@ -1,0 +1,3 @@
+---@class FForceSetReverseData
+---@field IndexRangeStart int32
+---@field IndexRangeEnd int32

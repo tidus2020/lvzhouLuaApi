@@ -1,0 +1,24 @@
+---@class UStereoLayerComponent:USceneComponent
+---@field MarkTextureForUpdate:fun()
+---@field GetPriority:fun():int32
+---@field SetPriority:fun(InPriority:int32)
+---@field GetUVRect:fun():FBox2D
+---@field SetUVRect:fun(InUVRect:FBox2D)
+---@field GetQuadSize:fun():FVector2D
+---@field SetQuadSize:fun(InQuadSize:FVector2D)
+---@field GetTexture:fun():UTexture
+---@field SetTexture:fun(InTexture:UTexture)
+---@field bLiveTexture uint8
+---@field bSupportsDepth uint8
+---@field bNoAlphaChannel uint8
+---@field Texture UTexture
+---@field LeftTexture UTexture
+---@field bQuadPreserveTextureRatio uint8
+---@field QuadSize FVector2D
+---@field UVRect FBox2D
+---@field CylinderRadius float
+---@field CylinderOverlayArc float
+---@field CylinderHeight int32
+---@field StereoLayerType EStereoLayerType
+---@field StereoLayerShape EStereoLayerShape
+---@field Priority int32

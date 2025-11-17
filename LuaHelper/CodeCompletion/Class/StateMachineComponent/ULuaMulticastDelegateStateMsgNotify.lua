@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateStateMsgNotify
+---@field Add:fun(Callback:fun(State:UState,MsgType:EMsgType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(State:UState,MsgType:EMsgType),DelegateWrapper:UObject)

@@ -1,0 +1,1 @@
+---@class BattleItemHandle_MANT_BP_Hair_1173_C:BattleItemHandle_AvatarBP_C

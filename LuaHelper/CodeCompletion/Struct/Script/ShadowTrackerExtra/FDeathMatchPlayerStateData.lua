@@ -1,0 +1,18 @@
+---@class FDeathMatchPlayerStateData
+---@field PlayerKey uint32
+---@field DeathMatchPlayerInfo FDeathMatchPlayerInfo
+---@field TeamID int32
+---@field Score int32
+---@field Rank int32
+---@field OccupyScore int32
+---@field Kills int32
+---@field Assists int32
+---@field Deaths int32
+---@field ContinuouKills int32
+---@field IsAIPlayer bool
+---@field InfectType int32
+---@field CurLiveState int32
+---@field InGameLevel int32
+---@field IsRealTimeLevelUp bool
+---@field ReasonID int32
+---@field HeadShotID int32

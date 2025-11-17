@@ -1,0 +1,5 @@
+---@class FTargetDeviceServiceRunFinished
+---@field Variant FName
+---@field ExecutablePath FString
+---@field ProcessId int32
+---@field Succeeded bool

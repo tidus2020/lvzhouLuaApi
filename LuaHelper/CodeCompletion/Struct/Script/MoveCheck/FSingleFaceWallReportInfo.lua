@@ -1,0 +1,15 @@
+---@class FSingleFaceWallReportInfo
+---@field Location FVector
+---@field EndLocation FVector
+---@field HitActorLocation FVector
+---@field HitActorRotation FRotator
+---@field HitActorScale FVector
+---@field GameMode int32
+---@field MapID int32
+---@field GameID FString
+---@field CheckStartTime FString
+---@field HitComponentName FString
+---@field HitActorName FString
+---@field HitActorClass FSoftClassPath
+---@field HitMeshPath FSoftObjectPath
+---@field RawString FString

@@ -1,0 +1,3 @@
+---@class FActorCombineResult
+---@field Components ULuaArrayHelper
+---@field SourceActors ULuaArrayHelper

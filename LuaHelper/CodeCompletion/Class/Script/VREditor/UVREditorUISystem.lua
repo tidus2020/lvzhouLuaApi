@@ -1,0 +1,11 @@
+---@class UVREditorUISystem:UObject
+---@field VRMode UVREditorMode
+---@field FloatingUIs ULuaMapHelper
+---@field InfoDisplayPanel AVREditorFloatingUI
+---@field QuickRadialMenu AVREditorRadialFloatingUI
+---@field DraggingUI AVREditorDockableWindow
+---@field ColorPickerUI AVREditorDockableWindow
+---@field LaserInteractor UVREditorMotionControllerInteractor
+---@field UIInteractor UVREditorMotionControllerInteractor
+---@field VRButtons ULuaArrayHelper
+---@field RadialMenuHandler UVRRadialMenuHandler

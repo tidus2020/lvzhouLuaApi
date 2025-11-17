@@ -1,0 +1,3 @@
+---@class FLocalSpacePose
+---@field Transforms ULuaArrayHelper
+---@field Names ULuaArrayHelper

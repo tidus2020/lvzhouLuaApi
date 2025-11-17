@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnUnEquipMeleeWeapon
+---@field Add:fun(Callback:fun(WeaponActor:AActor,WeaponOwner:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaponActor:AActor,WeaponOwner:ASTExtraBaseCharacter),DelegateWrapper:UObject)

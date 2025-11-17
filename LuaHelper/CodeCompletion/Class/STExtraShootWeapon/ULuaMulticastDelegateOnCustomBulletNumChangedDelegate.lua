@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCustomBulletNumChangedDelegate
+---@field Add:fun(Callback:fun(BulletDefineID:FItemDefineID),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BulletDefineID:FItemDefineID),DelegateWrapper:UObject)

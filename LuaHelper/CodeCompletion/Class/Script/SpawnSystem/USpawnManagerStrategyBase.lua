@@ -1,0 +1,8 @@
+---@class USpawnManagerStrategyBase:UObject
+---@field BP_CheckData:fun(index:int32,Info:FSpawnManagerData)
+---@field BP_InitData:fun(InInfo:FSpawnManagerData):FSpawnManagerData
+---@field SetTickEnable:fun(Enable:bool)
+---@field GetTickEnable:fun():bool
+---@field TableName FString
+---@field SpawnManagerDataArr ULuaArrayHelper
+---@field bTickEnable bool

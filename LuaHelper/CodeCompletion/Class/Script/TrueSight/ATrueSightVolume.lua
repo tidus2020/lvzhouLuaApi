@@ -1,0 +1,2 @@
+---@class ATrueSightVolume:AActor
+---@field VolmueComponent UTrueSightVolumeComponent

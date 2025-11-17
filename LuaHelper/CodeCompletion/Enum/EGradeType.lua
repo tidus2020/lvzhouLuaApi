@@ -1,0 +1,9 @@
+---@class EGradeType
+---@field GAT_Grade01 int32
+---@field GAT_Grade02 int32
+---@field GAT_Grade03 int32
+---@field GAT_Grade04 int32
+---@field GAT_Grade05 int32
+---@field GAT_Grade06 int32
+---@field GAT_Grade07 int32
+---@field GAT_MAX int32

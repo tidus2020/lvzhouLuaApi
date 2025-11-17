@@ -1,0 +1,4 @@
+---@class FCurveRotationAdaptConfig
+---@field AngleRangeMin float
+---@field AngleRangeMax float
+---@field CurveName FString

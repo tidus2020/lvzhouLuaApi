@@ -1,0 +1,4 @@
+---@class EHardPointManagerState
+---@field None int32
+---@field WaitActivate int32
+---@field HardPointActivating int32

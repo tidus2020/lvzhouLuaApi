@@ -1,0 +1,11 @@
+---@class UAnimSet:UObject
+---@field bAnimRotationOnly uint8
+---@field TrackBoneNames ULuaArrayHelper
+---@field Sequences ULuaArrayHelper
+---@field LinkupCache ULuaArrayHelper
+---@field BoneUseAnimTranslation ULuaArrayHelper
+---@field ForceUseMeshTranslation ULuaArrayHelper
+---@field UseTranslationBoneNames ULuaArrayHelper
+---@field ForceMeshTranslationBoneNames ULuaArrayHelper
+---@field PreviewSkelMeshName FName
+---@field BestRatioSkelMeshName FName

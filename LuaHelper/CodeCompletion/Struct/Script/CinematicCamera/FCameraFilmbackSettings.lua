@@ -1,0 +1,4 @@
+---@class FCameraFilmbackSettings
+---@field SensorWidth float
+---@field SensorHeight float
+---@field SensorAspectRatio float

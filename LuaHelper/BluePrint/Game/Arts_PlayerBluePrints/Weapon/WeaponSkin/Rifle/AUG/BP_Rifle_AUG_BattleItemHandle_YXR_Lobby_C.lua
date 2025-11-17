@@ -1,0 +1,1 @@
+---@class BP_Rifle_AUG_BattleItemHandle_YXR_Lobby_C:UBackpackWeaponHandle

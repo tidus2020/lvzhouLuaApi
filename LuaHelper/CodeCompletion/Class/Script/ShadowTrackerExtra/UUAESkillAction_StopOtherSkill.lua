@@ -1,0 +1,2 @@
+---@class UUAESkillAction_StopOtherSkill:UUAESkillAction
+---@field StopReason UTSkillStopReason

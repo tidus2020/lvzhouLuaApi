@@ -1,0 +1,4 @@
+---@class UEditorHeartBeatSettings:UObject
+---@field bEnableEditorHeartBeat bool
+---@field EditorHeartBeatServers ULuaArrayHelper
+---@field EditorHeartBeatInterval float

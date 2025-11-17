@@ -1,0 +1,4 @@
+---@class FMovieSceneObjectBindingID
+---@field SequenceID int32
+---@field Space EMovieSceneObjectBindingSpace
+---@field Guid FGuid

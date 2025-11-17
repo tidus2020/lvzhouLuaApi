@@ -1,0 +1,3 @@
+---@class ULuaDelegateshowAndChangeHP
+---@field Add:fun(Callback:fun(rate:float,showTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(rate:float,showTime:float),DelegateWrapper:UObject)

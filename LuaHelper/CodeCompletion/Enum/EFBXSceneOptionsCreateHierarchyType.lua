@@ -1,0 +1,5 @@
+---@class EFBXSceneOptionsCreateHierarchyType
+---@field FBXSOCHT_CreateLevelActors int32
+---@field FBXSOCHT_CreateActorComponents int32
+---@field FBXSOCHT_CreateBlueprint int32
+---@field FBXSOCHT_MAX int32

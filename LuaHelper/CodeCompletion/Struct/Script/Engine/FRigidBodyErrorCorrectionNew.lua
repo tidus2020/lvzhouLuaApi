@@ -1,0 +1,14 @@
+---@class FRigidBodyErrorCorrectionNew
+---@field PingExtrapolation float
+---@field PingLimit float
+---@field ErrorPerLinearDifference float
+---@field ErrorPerAngularDifference float
+---@field MaxRestoredStateError float
+---@field MaxLinearHardSnapDistance float
+---@field PositionLerp float
+---@field AngleLerp float
+---@field LinearVelocityCoefficient float
+---@field AngularVelocityCoefficient float
+---@field ErrorAccumulationSeconds float
+---@field ErrorAccumulationDistanceSq float
+---@field ErrorAccumulationSimilarity float

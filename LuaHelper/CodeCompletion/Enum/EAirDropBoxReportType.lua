@@ -1,0 +1,4 @@
+---@class EAirDropBoxReportType
+---@field AirDropBoxReportType_Normal int32
+---@field AirDropBoxReportType_FlareGun int32
+---@field AirDropBoxReportType_Other int32

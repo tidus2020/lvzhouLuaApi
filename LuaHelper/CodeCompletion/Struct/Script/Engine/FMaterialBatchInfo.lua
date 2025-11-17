@@ -1,0 +1,2 @@
+---@class FMaterialBatchInfo
+---@field AtlasTextures ULuaMapHelper

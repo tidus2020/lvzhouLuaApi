@@ -1,0 +1,4 @@
+---@class FUGCMobBTBlackBoardInfo
+---@field Key FName
+---@field Value FString
+---@field ValueType FName

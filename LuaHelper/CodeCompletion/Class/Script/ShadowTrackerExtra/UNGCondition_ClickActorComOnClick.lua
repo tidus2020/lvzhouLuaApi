@@ -1,0 +1,3 @@
+---@class UNGCondition_ClickActorComOnClick:USTNewbieGuideConditionBase
+---@field OnMeetTheCondition:fun(Actor:AActor,ID:int32)
+---@field ButtonID int32

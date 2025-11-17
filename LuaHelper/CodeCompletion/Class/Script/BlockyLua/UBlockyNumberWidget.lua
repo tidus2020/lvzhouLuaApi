@@ -1,0 +1,9 @@
+---@class UBlockyNumberWidget:UUAEUserWidget
+---@field SetResult:fun(value:FString)
+---@field SetText:fun(value:FString)
+---@field SetUpKeyBoard:fun(IsFloat:bool,EnableNegative:bool,InDefaultValue:FString)
+---@field BindCommitCallbackFunc:fun(HostWidget:UUserWidget,InCommitCallBackName:FString)
+---@field LinkedSlotHost UBlockBase
+---@field GraphData UBlockyGraphData
+---@field bFloat bool
+---@field bEnableNegative bool

@@ -1,0 +1,6 @@
+---@class EFastDestructibleState
+---@field None int32
+---@field Normal int32
+---@field Destructed int32
+---@field Silence int32
+---@field Dead int32

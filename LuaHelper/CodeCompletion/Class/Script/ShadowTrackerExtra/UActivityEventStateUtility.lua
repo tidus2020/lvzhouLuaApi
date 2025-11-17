@@ -1,0 +1,7 @@
+---@class UActivityEventStateUtility:UBlueprintFunctionLibrary
+---@field GetFormatViewEndTime fun(WorldContextObject:UObject,ViewResult:FActivityEventStateViewResult):FString
+---@field GetStructViewEndTime fun(WorldContextObject:UObject,ViewResult:FActivityEventStateViewResult,ViewTime:FActivityEventStateViewTime):bool,FActivityEventStateViewTime
+---@field GetViewEndTime fun(WorldContextObject:UObject,ViewConfig:FActivityEventStateViewConfig,OutViewResult:FActivityEventStateViewResult):FActivityEventStateViewResult
+---@field ChangeActivityEventState fun(WorldContextObject:UObject,StateMachineName:FName,TargetState:FName)
+---@field GetCurrentActivityEventState fun(WorldContextObject:UObject,OutState:FActivityEventStateData,StateMachineName:FName):bool,FActivityEventStateData
+---@field GetActivityStateNetAlienationData fun(WorldContext:UObject):UActivityEventState_NAD

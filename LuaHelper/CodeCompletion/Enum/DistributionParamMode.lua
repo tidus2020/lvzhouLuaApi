@@ -1,0 +1,5 @@
+---@class DistributionParamMode
+---@field DPM_Normal int32
+---@field DPM_Abs int32
+---@field DPM_Direct int32
+---@field DPM_MAX int32

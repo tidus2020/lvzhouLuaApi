@@ -1,0 +1,6 @@
+---@class UCyberSpiderHackableInterface:UInterface
+---@field GetHackingController:fun():AController
+---@field CanBeHacked:fun(Controller:AController):bool
+---@field InterruptHacking:fun(Controller:AController)
+---@field FinishHacking:fun(Controller:AController)
+---@field StartHacking:fun(Controller:AController)

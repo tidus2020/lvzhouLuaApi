@@ -1,0 +1,5 @@
+---@class FKeyActionData
+---@field KeyName FName
+---@field bIsRelease bool
+---@field FunctionName FString
+---@field ModuleName FString

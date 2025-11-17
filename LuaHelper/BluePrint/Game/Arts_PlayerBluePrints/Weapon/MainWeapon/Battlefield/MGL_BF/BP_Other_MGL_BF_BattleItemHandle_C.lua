@@ -1,0 +1,1 @@
+---@class BP_Other_MGL_BF_BattleItemHandle_C:BattleItemHandle_MainWeapon_C

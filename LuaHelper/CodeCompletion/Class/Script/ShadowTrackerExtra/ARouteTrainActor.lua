@@ -1,0 +1,11 @@
+---@class ARouteTrainActor:ASimulateRouteActor
+---@field CalcRailCarPosition:fun(CurveValue:float,DeltaTime:float)
+---@field bLoop bool
+---@field RailCarTag FName
+---@field RailCarFrontContactTag FName
+---@field RailCarBackContactTag FName
+---@field HeadingDir ETrainHeadingDir
+---@field RailCars ULuaArrayHelper
+---@field bForwardMove bool
+---@field bArriveEndToStop bool
+---@field bNeedForceUpdateChild bool

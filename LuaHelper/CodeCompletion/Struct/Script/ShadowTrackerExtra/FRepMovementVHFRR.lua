@@ -1,0 +1,13 @@
+---@class FRepMovementVHFRR
+---@field LinearVelocity FVector
+---@field AngularVelocity FVector
+---@field Location FVector
+---@field Rotation FRotator
+---@field bRepPhysics bool
+---@field bSimulatedPhysicSleep bool
+---@field SerializeMask uint16
+---@field bHasSerializedWrite bool
+---@field ReplicatedServerLastTransformUpdateTimeStamp float
+---@field LocationQuantizationLevel EVectorQuantization
+---@field VelocityQuantizationLevel EVectorQuantization
+---@field RotationQuantizationLevel ERotatorQuantization

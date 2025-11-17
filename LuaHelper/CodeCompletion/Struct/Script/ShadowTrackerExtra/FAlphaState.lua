@@ -1,0 +1,4 @@
+---@class FAlphaState
+---@field TargetAlpha float
+---@field InterpolationSpeed float
+---@field ErrorTolerance float

@@ -1,0 +1,6 @@
+---@class EMapWidgetType
+---@field EMWT_None int32
+---@field EMWT_Fighting_MiniMap int32
+---@field EMWT_Fighting_EntireMap int32
+---@field EMWT_Observe_MiniMap int32
+---@field EMWT_Observe_EntireMap int32

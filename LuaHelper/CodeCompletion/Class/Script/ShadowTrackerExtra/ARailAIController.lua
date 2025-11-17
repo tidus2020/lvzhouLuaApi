@@ -1,0 +1,3 @@
+---@class ARailAIController:AAIController
+---@field GridPathFollowing UMovableGridPathFollowingComponent
+---@field DefaultPathFollowingComponent UPathFollowingComponent

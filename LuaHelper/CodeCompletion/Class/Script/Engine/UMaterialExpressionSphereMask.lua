@@ -1,0 +1,7 @@
+---@class UMaterialExpressionSphereMask:UMaterialExpression
+---@field A FExpressionInput
+---@field B FExpressionInput
+---@field Radius FExpressionInput
+---@field Hardness FExpressionInput
+---@field AttenuationRadius float
+---@field HardnessPercent float

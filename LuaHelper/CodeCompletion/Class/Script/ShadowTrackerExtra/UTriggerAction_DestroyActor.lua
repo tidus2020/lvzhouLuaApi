@@ -1,0 +1,9 @@
+---@class UTriggerAction_DestroyActor:UTriggerAction
+---@field TagForRemoveActorList ULuaArrayHelper
+---@field DestroyNumPerFrame int32
+---@field bDestoryByHealth bool
+---@field bCanDelNormalActor bool
+---@field ActorHealthSegmentList ULuaArrayHelper
+---@field DestoryByHealthActorsCD float
+---@field AllPendingActors ULuaArrayHelper
+---@field DestoryByHealthActors ULuaArrayHelper

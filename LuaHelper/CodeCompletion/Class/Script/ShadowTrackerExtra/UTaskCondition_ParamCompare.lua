@@ -1,0 +1,4 @@
+---@class UTaskCondition_ParamCompare:UTaskCondition_Base
+---@field Param1 UTaskParamBase
+---@field Param2 UTaskParamBase
+---@field ParamComparer UTaskParamComparer

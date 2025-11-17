@@ -1,0 +1,4 @@
+---@class FReplaySDKKillsInfo
+---@field time_in_seconds uint64
+---@field player_name FString
+---@field kill_type int32

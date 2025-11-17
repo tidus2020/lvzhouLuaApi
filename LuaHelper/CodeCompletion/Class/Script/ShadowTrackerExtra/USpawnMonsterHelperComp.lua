@@ -1,0 +1,3 @@
+---@class USpawnMonsterHelperComp:UUAESpawnActorComponent
+---@field UAESpawnActor:fun(param:FUAESpawnActorParam):AActor
+---@field DataTableName FString

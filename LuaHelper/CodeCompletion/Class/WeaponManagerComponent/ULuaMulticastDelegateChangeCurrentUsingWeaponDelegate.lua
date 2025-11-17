@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateChangeCurrentUsingWeaponDelegate
+---@field Add:fun(Callback:fun(TargetChangeSlot:ESurviveWeaponPropSlot),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TargetChangeSlot:ESurviveWeaponPropSlot),DelegateWrapper:UObject)

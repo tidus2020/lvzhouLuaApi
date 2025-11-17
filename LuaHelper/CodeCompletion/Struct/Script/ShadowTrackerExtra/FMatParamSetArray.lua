@@ -1,0 +1,2 @@
+---@class FMatParamSetArray
+---@field ParamInputItem ULuaArrayHelper

@@ -1,0 +1,96 @@
+---@class AMonsterTreasureBox:AUAEHouseActor
+---@field BPOnHideLightColumn:fun()
+---@field BPOnStopMonsterTreasureBox:fun()
+---@field BPOnBreakMonsterTreasureBox:fun()
+---@field BPOnAnimationAkAudioStop:fun()
+---@field BPOnAnimationAkAudioStart:fun()
+---@field BPOnAnimationStop:fun()
+---@field BPOnCountdownEnd:fun()
+---@field BPOnStartMonsterTreasureBox:fun()
+---@field CanBeDamaged:fun():bool
+---@field OnSomeonePickItem:fun(InPC:uint32)
+---@field OnBoxEmpty:fun()
+---@field GetMonsterBoxId:fun():int32
+---@field IsShowIcon:fun():bool
+---@field OnRep_HasItems:fun()
+---@field OnRep_BoxTransform:fun()
+---@field OnRep_HideLightColumn:fun()
+---@field OnRep_CurState:fun()
+---@field OnRep_CurHP:fun()
+---@field IsGoingToBeBroken:fun():bool
+---@field GetCurState:fun():EMonsterTreasureBoxState
+---@field SpawnBrokenParticle:fun()
+---@field GetDamageableGameObjectType:fun():ULuaArrayHelper
+---@field GetClientClientAutoActiveBoxCD:fun():int32
+---@field SetClientClientAutoActiveBoxCD:fun(CD:int32)
+---@field ShowMonsterTreasureBoxSkelemesh:fun(IsShow:bool)
+---@field DeActiveMonsterTreasureBox:fun()
+---@field ShowMonsterTreasureBox:fun()
+---@field OnTreasureBoxPicked__DelegateSignature:fun()
+---@field DamageableGameObjectTypeList ULuaArrayHelper
+---@field TotalHP float
+---@field BrokenHPPropotion float
+---@field TotalTime float
+---@field BoxId int32
+---@field GroupLoc FVector
+---@field DestroyTime float
+---@field OperationalDistance float
+---@field VisibleHUDlDistance float
+---@field StandbyEffect UParticleSystem
+---@field StandbyEffectTrans FTransform
+---@field OpenningEffect UParticleSystem
+---@field OpenningEffectTrans FTransform
+---@field OpennedEffect UParticleSystem
+---@field OpennedEffectTrans FTransform
+---@field BrokenEffect1 UParticleSystem
+---@field BrokenEffect1Trans FTransform
+---@field BrokenEffect2 UParticleSystem
+---@field BrokenEffect2Trans FTransform
+---@field BlackMat UMaterialInterface
+---@field ProduceComponent UProduceDropItemComponent
+---@field DefaultRoot USceneComponent
+---@field InstigatorList ULuaArrayHelper
+---@field DamageCauserList ULuaArrayHelper
+---@field PickUpBoxType EPickUpBoxType
+---@field bIconInstanceID bool
+---@field IconID int32
+---@field IconCustomStr FString
+---@field bHideLightColumn bool
+---@field bAutoActiveBox bool
+---@field ClientAutoActiveBoxCD int32
+---@field AutoActiveBoxCD int32
+---@field HideLightColumn int32
+---@field GoUpAnimationWait float
+---@field GoUpAnimationSpeed float
+---@field GoUpAnimationHight float
+---@field GoUpAnimationYawSpeed float
+---@field GoUpAnimationYawTotal float
+---@field BoxCoverLoc FVector
+---@field BoxCoverRot FRotator
+---@field ItemBoxZ float
+---@field NeedGoDownBeforeDestroied bool
+---@field NeedGoDownBeforeDestroiedDelay float
+---@field GoDownStartTime float
+---@field GoUpAnimationAkAudioStart bool
+---@field NeedAnimationBoxMesh USkeletalMeshComponent
+---@field NeedAnimationBoxCover UBoxComponent
+---@field BoxTransform FTransform
+---@field CurHP float
+---@field StartedTime float
+---@field CurState EMonsterTreasureBoxState
+---@field StartedTeamId int32
+---@field CountdownTime float
+---@field StartDestroytime float
+---@field MonsterBoxId int32
+---@field MonsterBoxTempleteId int32
+---@field DataStrs ULuaMapHelper
+---@field bIsEmpty bool
+---@field StandbyEffectComp UParticleSystemComponent
+---@field OpenningEffectComp UParticleSystemComponent
+---@field OpenedEffectComp UParticleSystemComponent
+---@field BrokenEffect1Comp UParticleSystemComponent
+---@field BrokenEffect2Comp UParticleSystemComponent
+---@field DynamicMat UMaterialInstanceDynamic
+---@field BornGropComponent UMonsterTreasureBoxGroupComponent
+---@field TriggerActionHost UObject
+---@field TickFrequenceTime float

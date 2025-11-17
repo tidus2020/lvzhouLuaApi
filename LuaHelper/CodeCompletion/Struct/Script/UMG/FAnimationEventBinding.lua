@@ -1,0 +1,5 @@
+---@class FAnimationEventBinding
+---@field Animation UWidgetAnimation
+---@field Delegate ULuaDelegateDelegate
+---@field AnimationEvent EWidgetAnimationEvent
+---@field UserTag FName

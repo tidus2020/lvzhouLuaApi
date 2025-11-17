@@ -1,0 +1,5 @@
+---@class EAICheckShootingPoseType
+---@field ShootingPose_Normal int32
+---@field ShootingPose_Stand int32
+---@field ShootingPose_Peek int32
+---@field ShootingPose_WaitVisibilityCheck int32

@@ -1,0 +1,2 @@
+---@class ULuaGenerator:UGenerator
+---@field LuaModuleName FString

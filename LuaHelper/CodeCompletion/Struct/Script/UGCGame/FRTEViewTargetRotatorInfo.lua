@@ -1,0 +1,11 @@
+---@class FRTEViewTargetRotatorInfo
+---@field bIsTransition bool
+---@field TargetMoveType ERTEMViewTargetMoveType
+---@field CurAlpha float
+---@field TotalTime float
+---@field CurTime float
+---@field DestinRotator FRotator
+---@field SourceRotator FRotator
+---@field TimeRange FVector2D
+---@field AngleRange FVector2D
+---@field LerpCurve UCurveFloat

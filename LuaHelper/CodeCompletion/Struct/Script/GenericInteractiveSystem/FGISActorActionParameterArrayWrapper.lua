@@ -1,0 +1,2 @@
+---@class FGISActorActionParameterArrayWrapper
+---@field Params ULuaArrayHelper

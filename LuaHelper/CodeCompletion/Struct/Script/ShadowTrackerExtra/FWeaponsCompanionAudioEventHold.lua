@@ -1,0 +1,3 @@
+---@class FWeaponsCompanionAudioEventHold
+---@field Event UAkAudioEvent
+---@field HoldEndTime float

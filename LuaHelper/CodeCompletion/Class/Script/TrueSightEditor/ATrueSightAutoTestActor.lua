@@ -1,0 +1,10 @@
+---@class ATrueSightAutoTestActor:AActor
+---@field OnGridVisibilityCalculationCompleted:fun(GridID:uint32,GridVisibility:ULuaArrayHelper)
+---@field CaptureComponent UGridVisibilityCaptureComponent
+---@field CameraAwayFromBlockDist float
+---@field TIVCVCntToStopTest int32
+---@field bLogEveryInfo bool
+---@field bLogTIVCVInfo bool
+---@field TVCIVCntToStopTest int32
+---@field bLogTVCIVInfo bool
+---@field MinVisibilityPixel int32

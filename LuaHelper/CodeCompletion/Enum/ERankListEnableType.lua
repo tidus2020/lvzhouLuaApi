@@ -1,0 +1,3 @@
+---@class ERankListEnableType
+---@field Enable int32 @ 排行榜是否启用枚举
+---@field UnEnable int32 @ 排行榜是否启用枚举

@@ -1,0 +1,3 @@
+---@class FRuntimeCurveLinearColor
+---@field ColorCurves FRichCurve
+---@field ExternalCurve UCurveLinearColor

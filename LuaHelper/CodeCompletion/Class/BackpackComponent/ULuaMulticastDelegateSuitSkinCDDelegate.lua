@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateSuitSkinCDDelegate
+---@field Add:fun(Callback:fun(CDTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CDTime:float),DelegateWrapper:UObject)

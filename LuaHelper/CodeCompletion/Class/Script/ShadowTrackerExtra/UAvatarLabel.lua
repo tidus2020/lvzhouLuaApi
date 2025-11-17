@@ -1,0 +1,8 @@
+---@class UAvatarLabel:UChunkLabel
+---@field AvatarName FName
+---@field AvatarHandles ULuaArrayHelper
+---@field OwnerAvatar FString
+---@field RelatedAvatars ULuaArrayHelper
+---@field SubDownloadAvatars ULuaArrayHelper
+---@field AvatarLevel int32
+---@field AvatarDownloadPriority uint8

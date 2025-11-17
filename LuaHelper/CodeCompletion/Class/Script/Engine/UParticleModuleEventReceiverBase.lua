@@ -1,0 +1,3 @@
+---@class UParticleModuleEventReceiverBase:UParticleModuleEventBase
+---@field EventGeneratorType EParticleEventType
+---@field EventName FName

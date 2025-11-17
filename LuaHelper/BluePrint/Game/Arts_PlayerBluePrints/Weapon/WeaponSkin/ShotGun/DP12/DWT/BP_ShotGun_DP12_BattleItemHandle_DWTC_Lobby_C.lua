@@ -1,0 +1,1 @@
+---@class BP_ShotGun_DP12_BattleItemHandle_DWTC_Lobby_C:UBackpackWeaponHandle

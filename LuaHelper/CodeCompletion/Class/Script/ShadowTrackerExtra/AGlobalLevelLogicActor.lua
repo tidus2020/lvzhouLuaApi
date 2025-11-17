@@ -1,0 +1,7 @@
+---@class AGlobalLevelLogicActor:AActor
+---@field bEnableGroundWaterFogSwitch bool
+---@field GroundFogTag FName
+---@field WaterFogTag FName
+---@field SeaLvel float
+---@field GroundFog UExponentialHeightFogComponent
+---@field WaterFog UExponentialHeightFogComponent

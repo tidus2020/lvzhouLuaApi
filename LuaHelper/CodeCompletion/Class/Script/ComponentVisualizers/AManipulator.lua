@@ -1,0 +1,3 @@
+---@class AManipulator:AActor
+---@field AssociatedComponent USceneComponent
+---@field StaticMeshComponent UStaticMeshComponent

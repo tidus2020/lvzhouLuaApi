@@ -1,0 +1,5 @@
+---@class FWeaponAttachmentEquipNotifyData
+---@field Weapon ASTExtraWeapon
+---@field WeaponSlot ESurviveWeaponPropSlot
+---@field ItemID FItemDefineID
+---@field bIsEquip bool

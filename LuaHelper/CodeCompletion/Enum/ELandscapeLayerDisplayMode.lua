@@ -1,0 +1,4 @@
+---@class ELandscapeLayerDisplayMode
+---@field Default int32
+---@field Alphabetical int32
+---@field UserSpecific int32

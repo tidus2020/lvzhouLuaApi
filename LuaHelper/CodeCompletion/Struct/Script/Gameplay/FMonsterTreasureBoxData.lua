@@ -1,0 +1,4 @@
+---@class FMonsterTreasureBoxData
+---@field BoxStartTime float
+---@field BoxLocation FVector
+---@field BoxStartPlayer uint64

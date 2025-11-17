@@ -1,0 +1,2 @@
+---@class UAvfMediaSettings:UObject
+---@field NativeAudioOut bool

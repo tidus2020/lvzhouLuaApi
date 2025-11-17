@@ -1,0 +1,28 @@
+---@class AGameModeStateBorderland:ASTExtraGameStateBase
+---@field HandleReviveTip:fun()
+---@field OnGameEnterFight:fun()
+---@field SetLastRespawnTimeUpdateTimeSecond:fun()
+---@field GetReviveTimeLimit:fun():float
+---@field GetMatchTime:fun():int32
+---@field IsReviveAvalible:fun():bool
+---@field GetWinScore:fun():int32
+---@field GetMatchLeftTime:fun():float
+---@field GetReviveColdDown:fun():ULuaArrayHelper
+---@field GetRespawnLeftTime:fun():float
+---@field PersistentOriginRadius float
+---@field ReviveColdDown ULuaArrayHelper
+---@field ReviveTimeLimit float
+---@field ReviveTipTimeLimit float
+---@field RevivePreTipEnable bool
+---@field ReviveTipEnable bool
+---@field ReviveEnable bool
+---@field ReviveTipID int32
+---@field PreReviveTipID int32
+---@field OnReviveDisabledDelegate ULuaMulticastDelegateOnReviveDisabledDelegate
+---@field MatchLeftTimeRepPeriod float
+---@field GameModeWinScore int32
+---@field MatchLeftTime int32
+---@field MatchTime int32
+---@field RespawnLeftTime float
+---@field ResetRespawnLeftTime bool
+---@field LastRespawnTimeUpdateTimeSecond float

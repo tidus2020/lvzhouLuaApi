@@ -1,0 +1,8 @@
+---@class USTExtraDoorMachineDriverAnimInstance:USTExtraVehicleAnimInstance
+---@field DoorMachine ASTExtraDoorMachine
+---@field MoveComp USTExtraMyriapodVehMovementCom
+---@field DoorMachineSpeed float
+---@field DoorMachineAngularSpeed float
+---@field DoorMachineIsIdle bool
+---@field DoorMachineIsTurning bool
+---@field DoorMachineDriverHasGun bool

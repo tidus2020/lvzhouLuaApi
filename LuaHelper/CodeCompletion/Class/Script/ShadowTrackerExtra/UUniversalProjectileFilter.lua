@@ -1,0 +1,4 @@
+---@class UUniversalProjectileFilter:UObject
+---@field Filter:fun(InActor:AActor,Causer:AActor,Instigator:AController):bool @ 过滤器的过滤方法;生效范围：SC;@param InActor 当前判断过滤的对象;@param Causer 发起过滤的对象（可能为抛体，法术场等）;@param Instigator 发起过滤的对象的Controller（一般在服务端使用）;@return bool 过滤结果
+---@field bInvertFilter bool
+---@field Origin FVector

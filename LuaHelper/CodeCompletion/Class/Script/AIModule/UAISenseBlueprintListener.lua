@@ -1,0 +1,1 @@
+---@class UAISenseBlueprintListener:UUserDefinedStruct

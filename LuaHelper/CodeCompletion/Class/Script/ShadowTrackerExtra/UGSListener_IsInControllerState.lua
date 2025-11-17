@@ -1,0 +1,2 @@
+---@class UGSListener_IsInControllerState:USTNewbieGuideSuccessListenerBase
+---@field CheckControllerState EStateType

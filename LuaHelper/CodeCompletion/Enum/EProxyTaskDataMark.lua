@@ -1,0 +1,9 @@
+---@class EProxyTaskDataMark
+---@field Task_None int32
+---@field Task_Reimported int32
+---@field Task_NeedFetch int32
+---@field Task_NeedReimport int32
+---@field Task_WaitForFinish int32
+---@field Task_TaskNotSucc int32
+---@field Task_UploadNotSucc int32
+---@field Count int32

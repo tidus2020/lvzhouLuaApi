@@ -1,0 +1,3 @@
+---@class ESecMarkType
+---@field NoneType int32
+---@field EDMAType int32

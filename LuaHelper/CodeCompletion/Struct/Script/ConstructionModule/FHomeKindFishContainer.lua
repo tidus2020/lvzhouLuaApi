@@ -1,0 +1,5 @@
+---@class FHomeKindFishContainer
+---@field KindId int32
+---@field FlockCountList ULuaArrayHelper
+---@field TopFishList ULuaArrayHelper
+---@field BottomFishList ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class FWeaponShootBulletHitItemData
+---@field WeaponID FItemDefineID
+---@field ShootID uint32
+---@field PelletID int32
+---@field HitPos int32
+---@field HitTarget AActor
+---@field HitTime float

@@ -1,0 +1,3 @@
+---@class ESphericalLimitType
+---@field Inner int32
+---@field Outer int32

@@ -1,0 +1,3 @@
+---@class FHomeFishSpecialconfigInfo
+---@field TankId int32
+---@field ConfigRef UClass

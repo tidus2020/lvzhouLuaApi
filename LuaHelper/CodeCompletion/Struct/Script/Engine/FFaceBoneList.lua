@@ -1,0 +1,3 @@
+---@class FFaceBoneList
+---@field SymmetryBoneList ULuaArrayHelper
+---@field UnsymmetryBoneList ULuaArrayHelper

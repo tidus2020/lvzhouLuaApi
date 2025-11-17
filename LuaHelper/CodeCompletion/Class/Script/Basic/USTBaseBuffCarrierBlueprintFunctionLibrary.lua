@@ -1,0 +1,6 @@
+---@class USTBaseBuffCarrierBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field SetBuffExpiry fun(TargetObject:UObject,BuffName:FName,ExpirySecondsFromNow:float)
+---@field ShouldAddBuff fun(TargetObject:UObject,BuffName:FName):bool
+---@field HasBuff fun(TargetObject:UObject,BuffName:FName):bool
+---@field RemoveBuff fun(TargetObject:UObject,BuffName:FName,RemoveLayerOnly:bool,BuffApplierActor:AActor):bool
+---@field AddBuff fun(TargetObject:UObject,BuffName:FName,SkillActor:AController,LayerCount:int32,BuffApplierActor:AActor,CauserActor:AActor):int32

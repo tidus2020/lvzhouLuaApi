@@ -1,0 +1,4 @@
+---@class FWarDogVehicleData
+---@field VehicleState EWarDogVehicleState
+---@field VehicleSeatIndex int32
+---@field VehicleType ESTExtraVehicleType

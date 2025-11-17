@@ -1,0 +1,8 @@
+---@class UWeaponGunEntity:UWeaponAvatarEntity
+---@field CollectAbilityHandleResource:fun(OutVariantResList:ULuaArrayHelper):ULuaArrayHelper
+---@field MarkGunMeshOperationInfo:fun(InMarkTag:FString)
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field Apply3DUI_Implementation:fun()
+---@field RenderEntity:fun(AssetRef:FSoftObjectPath):FSoftObjectPath
+---@field ClearEntity:fun(ForceClear:bool)
+---@field PutOnEquipmentLogic:fun(ItemHandle:UBattleItemHandleBase):bool

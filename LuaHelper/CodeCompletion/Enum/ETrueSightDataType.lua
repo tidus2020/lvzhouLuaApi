@@ -1,0 +1,12 @@
+---@class ETrueSightDataType
+---@field None int32
+---@field ANTICHEAT int32
+---@field ANTICHEAT_TEST int32
+---@field ANTICHEAT_PREDICT int32
+---@field SHELTER_KILL int32
+---@field SHELTER_KILL_TEST int32
+---@field SHELTER_KILL_HLOD int32
+---@field MAX int32
+---@field PRIMARY int32
+---@field TEST int32
+---@field HLOD_PRIMARY int32

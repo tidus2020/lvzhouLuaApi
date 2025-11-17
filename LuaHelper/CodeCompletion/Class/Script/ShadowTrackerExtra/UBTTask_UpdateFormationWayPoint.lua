@@ -1,0 +1,4 @@
+---@class UBTTask_UpdateFormationWayPoint:UBTTaskNode
+---@field InSearchMemberRadius float
+---@field InSearchMemberTag FName
+---@field InMemberWayPointBBKey FBlackboardKeySelector

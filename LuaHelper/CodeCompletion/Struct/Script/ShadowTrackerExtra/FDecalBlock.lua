@@ -1,0 +1,3 @@
+---@class FDecalBlock
+---@field DecalMaterial UMaterialInterface
+---@field DecalTexure UTexture

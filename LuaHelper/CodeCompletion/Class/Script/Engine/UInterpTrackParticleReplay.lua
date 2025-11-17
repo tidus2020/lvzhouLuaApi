@@ -1,0 +1,4 @@
+---@class UInterpTrackParticleReplay:UInterpTrack
+---@field TrackKeys ULuaArrayHelper
+---@field bIsCapturingReplay uint8
+---@field FixedTimeStep float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPESlotInfoChanged
+---@field Add:fun(Callback:fun(Slot:FGameplayTag,NewSkill:UPersistEffectBase,OldSkill:UPersistEffectBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Slot:FGameplayTag,NewSkill:UPersistEffectBase,OldSkill:UPersistEffectBase),DelegateWrapper:UObject)

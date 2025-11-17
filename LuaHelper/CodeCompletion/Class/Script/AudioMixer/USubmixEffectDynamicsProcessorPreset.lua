@@ -1,0 +1,3 @@
+---@class USubmixEffectDynamicsProcessorPreset:USoundEffectSubmixPreset
+---@field SetSettings:fun(InSettings:FSubmixEffectDynamicsProcessorSettings)
+---@field Settings FSubmixEffectDynamicsProcessorSettings

@@ -1,0 +1,7 @@
+---@class FParticleRandomSeedInfo
+---@field ParameterName FName
+---@field bGetSeedFromInstance uint8
+---@field bInstanceSeedIsIndex uint8
+---@field bResetSeedOnEmitterLooping uint8
+---@field bRandomlySelectSeedArray uint8
+---@field RandomSeeds ULuaArrayHelper

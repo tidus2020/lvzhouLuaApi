@@ -1,0 +1,4 @@
+---@class FVector2MaterialInput
+---@field UseConstant uint8
+---@field ConstantX float
+---@field ConstantY float

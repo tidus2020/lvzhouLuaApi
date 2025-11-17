@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPoseChangeEvent
+---@field Add:fun(Callback:fun(ThisPtr:AAvatarShowcaseLevelActor_Single),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ThisPtr:AAvatarShowcaseLevelActor_Single),DelegateWrapper:UObject)

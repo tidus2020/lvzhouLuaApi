@@ -1,0 +1,5 @@
+---@class FEmoteSlotAnimConfig
+---@field targetSlot EAvatarSlotType
+---@field AnimAsset FLobbyGenderAnimData
+---@field AvatarID int32
+---@field AdditionAvatarIdArray ULuaArrayHelper

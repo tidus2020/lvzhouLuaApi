@@ -1,0 +1,2 @@
+---@class UAISenseConfig_Damage:UAISenseConfig
+---@field Implementation UClass

@@ -1,0 +1,5 @@
+---@class FAchievementPrize
+---@field AnimationList ULuaArrayHelper
+---@field MedalList ULuaArrayHelper
+---@field NotifyTitleList ULuaArrayHelper
+---@field BulleEffectList ULuaArrayHelper

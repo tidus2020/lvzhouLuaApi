@@ -1,0 +1,5 @@
+---@class URecordDataInstance_Animation:URecordDataInstance
+---@field WhiteList ULuaArrayHelper
+---@field OverrideThreshold float
+---@field AnimData URecordData_Animation
+---@field OldAnimData URecordData_Animation

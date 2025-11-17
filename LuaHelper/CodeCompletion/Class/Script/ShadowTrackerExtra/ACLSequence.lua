@@ -1,0 +1,14 @@
+---@class ACLSequence:AActor
+---@field IsCLSequencePlaying:fun():bool
+---@field IsCLSequenceLoaded:fun():bool
+---@field StopPlayingCLSequence:fun()
+---@field JumpCLSequenceToFrame:fun(TargetFrame:int32)
+---@field JumpCLSequenceTo:fun(ElapsedTime:float)
+---@field PlayCLSequence:fun(bPlayFromStart:bool)
+---@field UnloadCLSequence:fun()
+---@field LoadCLSequence:fun(CLSName:FName):bool
+---@field CLightPrefix FString
+---@field MaxCLightNum int32
+---@field DefaultStartFrameIndex int32
+---@field CLSAmbientLightIndex int32
+---@field CLSAmbientLight AConcertLight

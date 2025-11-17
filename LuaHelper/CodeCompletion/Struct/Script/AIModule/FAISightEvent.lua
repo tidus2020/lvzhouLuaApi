@@ -1,0 +1,3 @@
+---@class FAISightEvent
+---@field SeenActor AActor
+---@field Observer AActor

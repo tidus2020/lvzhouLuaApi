@@ -1,0 +1,89 @@
+---@class BP_Other_Mortar_C:BP_ShootWeaponProjectileBase_C
+---@field GetLuaModule:fun():FString
+---@field AttachMag:fun()
+---@field HandleSwitchPPDelayFinished:fun()
+---@field HandleSwitchPP:fun(bIsFPP:bool)
+---@field HandleMagVisibility:fun(bIsFPP:bool)
+---@field DoUpdatePoseViewPitchLimit:fun()
+---@field HandleViewChange:fun(PC:APlayerController)
+---@field UpdateMiniMapVis:fun()
+---@field ExitFreeCamera:fun()
+---@field UpdateMiniMapBulletNotify:fun()
+---@field HandleActorHitNew:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field CheckCanChangeAmmoType:fun(AmmoID:int32):bool
+---@field HandleDisconnectOnServer:fun(Weapon:ASTExtraWeapon)
+---@field ToggleMiniMapVis:fun(bShow:bool)
+---@field HandleDamageToPlayer:fun(VictimPlayer:UObject,Damage:float,DamageCauser:UObject,bIsFatalHealthCost:bool)
+---@field GetCurAccPitchSafe:fun():float
+---@field HandleChangeStateCommon:fun(Old:EFreshWeaponStateType,New:EFreshWeaponStateType)
+---@field HideCrosshair:fun()
+---@field ShowCrosshair:fun()
+---@field LoopCheckAndSyncAccPitch:fun()
+---@field LoopTryStartBuildSkill:fun()
+---@field HideLeaveAimUI:fun()
+---@field HandleGameplayStateStageChange:fun(State:FGameplayTag,Stage:EWeaponGameplayStateStage)
+---@field UpdateInputRotation:fun(Rot:FRotator)
+---@field HandleExplode:fun(Bullet:AActor)
+---@field UpdateMagMesh:fun()
+---@field OverrideBulletLaunchPosAndRot:fun(InLaunchLoc:FVector,InLanchRot:FRotator):FVector,FRotator
+---@field HandleLeaveIdleMontage:fun()
+---@field SetPredictLineUnVisible:fun()
+---@field SetPredictLineVisible:fun()
+---@field GetBulletFireSpeedFromEntity:fun(ShootID:int32):float
+---@field HideAimMiniMap:fun()
+---@field ShowAimMiniMap:fun()
+---@field CustomShootAim:fun(bScopeIn:bool):bool
+---@field GetBulletTemplateFromEntity:fun():UClass
+---@field HandleStopInstallAndFireSeq:fun()
+---@field RefreshIdleUserStyle:fun()
+---@field InitWeaponLua:fun()
+---@field HidePredictLine:fun()
+---@field ShowPredictLine:fun()
+---@field UpdatePredictLine:fun()
+---@field StartFireFilter:fun():bool
+---@field TryInstantReloadOnServer:fun()
+---@field HnadleLaunchBulletOnServer:fun(Bullet:ASTExtraShootWeaponBulletBase)
+---@field HandleServerTryStartFire:fun()
+---@field CheckClientShootCondition:fun():bool
+---@field HandleServerTryStartInstall:fun()
+---@field CheckClientInstallCondition:fun():bool
+---@field InteruptBuildSkill:fun()
+---@field OnArrowShooted:fun()
+---@field UserConstructionScript:fun()
+---@field OnWeaponMagOut:fun()
+---@field ReceiveDestroyed:fun()
+---@field StartFire:fun()
+---@field OnWeaponMagIn:fun()
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field GameplayStateStageChangeDelBP__DelegateSignature:fun(GameplayState:FGameplayTag,StateStage:EWeaponGameplayStateStage)
+---@field ST_PlayerMag_FPP UStaticMeshComponent
+---@field WeaponAnimList_Other_Mortar WeaponAnimList_Other_Mortar_C
+---@field BP_MortalMapComp BP_MortalMapComp_C
+---@field BP_ShootWeaponAmmoManager BP_ShootWeaponAmmoManager_C
+---@field PredictLine UPredictLineComponent
+---@field ST_PlayerMag UStaticMeshComponent
+---@field bUseIdleAnim_0 bool
+---@field SkillClass UClass
+---@field bShowPredictLine bool
+---@field BulletGravityScaleForPredictLine float
+---@field CacheLaunchPos FVector
+---@field BulletTemplateMap ULuaMapHelper
+---@field CurAccPitch float
+---@field bCrouchPreInstall bool
+---@field CacheLaunchRot FRotator
+---@field CacheSimEndPos FVector
+---@field LuanchPitchToSpeedCurve UCurveFloat
+---@field LuanchPitchToSpeedCurveAim UCurveFloat
+---@field RepCurAccPitch float
+---@field InstallFailedMsgID int32
+---@field BtnImagePath_Launch FString
+---@field BtnImagePath_Install FString
+---@field PitchRange FVector2D
+---@field InstallFinishPitch float
+---@field RepCacheSimEndPos FVector
+---@field BulletMaterialMap ULuaMapHelper
+---@field bHasShowMiniMap bool
+---@field EnterPreFireTime float
+---@field GameplayStateStageChangeDelBP ULuaMulticastDelegate
+---@field bIsShowingMag bool
+---@field HandleSwitchPPTimer FTimerHandle

@@ -1,0 +1,3 @@
+---@class UUAESkillAction_CastMsgToChildActor:UUAESkillAction
+---@field SubActorPropertyNameInChara FString
+---@field msg FString

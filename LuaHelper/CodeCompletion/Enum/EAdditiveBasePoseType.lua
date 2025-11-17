@@ -1,0 +1,6 @@
+---@class EAdditiveBasePoseType
+---@field ABPT_None int32
+---@field ABPT_RefPose int32
+---@field ABPT_AnimScaled int32
+---@field ABPT_AnimFrame int32
+---@field ABPT_MAX int32

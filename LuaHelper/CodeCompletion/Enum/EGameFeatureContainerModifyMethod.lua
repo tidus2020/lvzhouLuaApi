@@ -1,0 +1,4 @@
+---@class EGameFeatureContainerModifyMethod
+---@field None int32
+---@field Change int32
+---@field Replace int32

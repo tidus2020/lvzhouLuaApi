@@ -1,0 +1,8 @@
+---@class FGameplayTask_GroundSprint_Data
+---@field TurnSpeed float
+---@field bGravityEnabled bool
+---@field GravityScale float
+---@field CollisionCamp FGameplayTask_CollisionCamp
+---@field DisableFallingTime float
+---@field MaxSprintSpeedLimit float
+---@field CustomMode ECustomMovmentMode

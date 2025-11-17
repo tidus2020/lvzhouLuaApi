@@ -1,0 +1,3 @@
+---@class FTaskAreaData
+---@field TaskAreaType int32
+---@field TaskAreaAnchorsStr FString

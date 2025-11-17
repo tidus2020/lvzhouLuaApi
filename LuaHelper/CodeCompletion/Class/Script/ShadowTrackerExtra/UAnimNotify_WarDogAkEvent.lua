@@ -1,0 +1,4 @@
+---@class UAnimNotify_WarDogAkEvent:UAnimNotify
+---@field TeammateEventName FString
+---@field EnemyEventName FString
+---@field EventName FString

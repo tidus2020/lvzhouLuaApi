@@ -1,0 +1,6 @@
+---@class FGMPUnitTestStruct2
+---@field S2 ULuaSetHelper
+---@field S3 ULuaArrayHelper
+---@field S4 AActor
+---@field S5 ULuaArrayHelper
+---@field S6 ULuaMapHelper

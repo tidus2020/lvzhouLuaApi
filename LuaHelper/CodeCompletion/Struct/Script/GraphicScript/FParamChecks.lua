@@ -1,0 +1,3 @@
+---@class FParamChecks
+---@field DisplayName FString
+---@field Checks ULuaArrayHelper

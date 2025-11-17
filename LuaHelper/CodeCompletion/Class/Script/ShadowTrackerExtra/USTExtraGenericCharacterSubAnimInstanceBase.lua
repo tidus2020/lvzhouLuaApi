@@ -1,0 +1,5 @@
+---@class USTExtraGenericCharacterSubAnimInstanceBase:USTExtraGenericCharacterAnimInstanceBase
+---@field SubAnimDisplayInfo FString
+---@field RelatedAnimAssetConfig ULuaArrayHelper
+---@field RelatedParamConfig ULuaArrayHelper
+---@field AnimLengthSerializationList ULuaArrayHelper

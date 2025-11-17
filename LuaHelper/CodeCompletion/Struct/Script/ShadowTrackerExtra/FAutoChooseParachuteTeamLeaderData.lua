@@ -1,0 +1,9 @@
+---@class FAutoChooseParachuteTeamLeaderData
+---@field UID uint64
+---@field PlayerName FString
+---@field MaxRankingScore float
+---@field LeaderCount int32
+---@field LastGameLeaderUID uint64
+---@field LastGameTeammatesUID ULuaArrayHelper
+---@field LastGameBattleID uint64
+---@field bDoInitialFollow bool

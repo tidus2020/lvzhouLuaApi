@@ -1,0 +1,17 @@
+---@class FHiderSelectedActorInfo
+---@field bTransToActor bool
+---@field bLockTrans bool
+---@field CapsuleHalfHeight float
+---@field CapsuleRadius float
+---@field CameraSpringLength float
+---@field CameraProbeSize float
+---@field HitCapsuleRadius float
+---@field NewMoveSpeed float
+---@field MeshComRotation FRotator
+---@field MeshComScale FVector
+---@field ActorStaticMesh UStaticMesh
+---@field ActorStaticMeshPath FString
+---@field ActorSkeletalMesh USkeletalMesh
+---@field ActorSkeletalAnimInstance UAnimInstance
+---@field TargetActorID int32
+---@field vLockTransPostion FVector

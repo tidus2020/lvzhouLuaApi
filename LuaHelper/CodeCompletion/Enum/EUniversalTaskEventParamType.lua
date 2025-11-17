@@ -1,0 +1,9 @@
+---@class EUniversalTaskEventParamType
+---@field EPT_Invalid int32
+---@field EPT_Int32 int32
+---@field EPT_UInt32 int32
+---@field EPT_Float int32
+---@field EPT_String int32
+---@field EPT_Boolean int32
+---@field EPT_Vector int32
+---@field EPT_Object int32

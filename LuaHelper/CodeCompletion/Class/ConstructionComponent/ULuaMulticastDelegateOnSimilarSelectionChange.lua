@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSimilarSelectionChange
+---@field Add:fun(Callback:fun(IsSimilarSelection:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsSimilarSelection:bool),DelegateWrapper:UObject)

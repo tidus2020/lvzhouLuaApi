@@ -1,0 +1,3 @@
+---@class UK2Node_TemporaryVariable:UK2Node
+---@field VariableType FEdGraphPinType
+---@field bIsPersistent bool

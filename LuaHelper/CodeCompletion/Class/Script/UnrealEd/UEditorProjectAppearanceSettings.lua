@@ -1,0 +1,12 @@
+---@class UEditorProjectAppearanceSettings:UDeveloperSettings
+---@field bDisplayUnits bool
+---@field bDisplayUnitsOnComponentTransforms bool
+---@field DistanceUnits ULuaArrayHelper
+---@field MassUnits ULuaArrayHelper
+---@field TimeUnits ULuaArrayHelper
+---@field AngleUnits EUnit
+---@field SpeedUnits EUnit
+---@field TemperatureUnits EUnit
+---@field ForceUnits EUnit
+---@field UnitDisplay_DEPRECATED EUnitDisplay
+---@field DefaultInputUnits_DEPRECATED EDefaultLocationUnit

@@ -1,0 +1,9 @@
+---@class UStaticMeshSocket:UObject
+---@field SocketName FName
+---@field RelativeLocation FVector
+---@field RelativeRotation FRotator
+---@field RelativeScale FVector
+---@field Tag FString
+---@field bDynamicCreate bool
+---@field PreviewStaticMesh UStaticMesh
+---@field bSocketCreatedAtImport bool

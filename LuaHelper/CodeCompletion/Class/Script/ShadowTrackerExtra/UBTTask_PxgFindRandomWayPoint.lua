@@ -1,0 +1,12 @@
+---@class UBTTask_PxgFindRandomWayPoint:UBTTaskNode
+---@field SearchRange FVector2D
+---@field SearchFowardAngle float
+---@field FowardReachableCheckTimes uint8
+---@field AllReachableCheckTimes uint8
+---@field TestReachableFilterClass UClass
+---@field bUsePointRandom bool
+---@field MaxRandIterTimes uint8
+---@field PointRandomRadius float
+---@field OutputWayPointLoc FBlackboardKeySelector
+---@field bDebugDraw bool
+---@field DebugDrawPointTime float

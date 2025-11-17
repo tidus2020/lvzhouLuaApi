@@ -1,0 +1,2 @@
+---@class UGroundPositioningRule:UConstructionModuleRuleBase
+---@field ApplyRule:fun(ConstructData:FConstructData):FConstructData

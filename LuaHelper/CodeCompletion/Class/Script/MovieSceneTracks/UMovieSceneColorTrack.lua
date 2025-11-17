@@ -1,0 +1,2 @@
+---@class UMovieSceneColorTrack:UMovieScenePropertyTrack
+---@field bIsSlateColor_DEPRECATED bool

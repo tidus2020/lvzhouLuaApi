@@ -1,0 +1,26 @@
+---@class UGameModeStage:UObject
+---@field LuaGotoNextStage:fun()
+---@field LuaExit:fun()
+---@field LuaExecute:fun()
+---@field LuaEnter:fun()
+---@field GetStageType:fun():FString
+---@field InitEnterStageTime:fun()
+---@field GetStageTime:fun():float
+---@field SetStageTime:fun(NewStageTime:float)
+---@field GetPassedTime:fun():int64
+---@field GetLeftTime:fun():int64
+---@field SetLeftTime:fun(InLeftTime:int32)
+---@field GetOwnerGameModeState:fun():UGameModeState
+---@field GetOwnerGameState:fun():ASTExtraGameStateBase
+---@field GetOwnerGameMode:fun():ASTExtraGameFramework
+---@field IsTimeout:fun():bool
+---@field ShouldCountDown:fun():bool
+---@field AllowStages ULuaArrayHelper
+---@field EnterStageTimeD int64
+---@field EnterStageTimeF float
+---@field StageTime float
+---@field GameMode ASTExtraGameFramework
+---@field GameState ASTExtraGameStateBase
+---@field GameModeState UGameModeState
+---@field bSupportLuaExtension bool
+---@field LuaTickFreq float

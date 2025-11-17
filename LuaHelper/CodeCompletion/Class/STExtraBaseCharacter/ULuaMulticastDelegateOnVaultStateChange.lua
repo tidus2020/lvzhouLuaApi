@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVaultStateChange
+---@field Add:fun(Callback:fun(bIsVault:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bIsVault:bool),DelegateWrapper:UObject)

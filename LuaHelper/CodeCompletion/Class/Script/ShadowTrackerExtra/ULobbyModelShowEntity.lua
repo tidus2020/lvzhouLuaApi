@@ -1,0 +1,76 @@
+---@class ULobbyModelShowEntity:UObject
+---@field PlayFaceParticleAndAudio:fun(battleHandle:UBattleItemHandleBase,ParticleId:int32,IsAudioPlay:bool):int32
+---@field IsEntityStillBehave:fun(behaveType:EItemBehaviorType):bool
+---@field DoStopAllBehave:fun()
+---@field DoStopBehave:fun(behaveType:EItemBehaviorType)
+---@field DoPlayBehave:fun(behaveType:EItemBehaviorType,battleHandle:UBattleItemHandleBase,additionParams:ULuaMapHelper):bool
+---@field ReleaseLevelSequenceResources:fun()
+---@field AttachParticleByName:fun(InBattleItemHandle:UBattleItemHandleBase,InParticleName:FString,bIsLoop:bool)
+---@field SetDecalComponentMaterialWithString:fun(InDecalComponent:UDecalComponent,InBattleItemHandle:UBattleItemHandleBase,InParameterName:FString,InDecalContent:FString)
+---@field SetDecalComponentParams:fun(InDecalComponent:UDecalComponent,InBattleItemHandle:UBattleItemHandleBase,InDecalName:FString,InExtraData:ULuaMapHelper)
+---@field StopLevelSequence:fun():bool
+---@field PlayLevelSequence:fun(InBattleItemHandle:UBattleItemHandleBase,InLevelSequenceType:uint8,InLobbyCharacter:AActor,InPlayLevelSequenceMode:uint8):bool
+---@field SetVehicleAnimEnd:fun()
+---@field SetStreamerID:fun(id:int32)
+---@field GetAnimInstance:fun():UAnimInstance
+---@field SetModelLocalTransform:fun(trans:FTransform)
+---@field GetSlotID:fun(battleItemHandleBase:UBattleItemHandleBase):int32
+---@field StopVehicleIntro:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field ShowVehicleIntroByResId:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field SetItemMaterialBySlotName:fun(InMaterialInst:UMaterialInstance,InSlotName:FName)
+---@field SetItemMaterialByIndex:fun(InMaterialInst:UMaterialInstance,InIndex:int32)
+---@field SetItemMaterialTextureParameter:fun(InTexture:UTexture,ParameterName:FString,SlotName:FName)
+---@field SetItemMaterialScalarParameter:fun(Value:float,ParameterName:FString,idx:int32)
+---@field ReceivApplyItemNameMaterial:fun(name:FString,ParameterName:FString,idx:int32,plateNumber:FString,styleId:int32,VehicleParameterName:FString)
+---@field ApplyItemNameMaterial:fun(name:FString,ParameterName:FString,idx:int32,plateNumber:FString,styleId:int32,VehicleParameterName:FString)
+---@field ReceivInteractModel:fun()
+---@field InteractModel:fun()
+---@field ReceivApplyAnimInstance:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field ApplyAnimInstance:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field SetParticleShowTime:fun(showTime:float)
+---@field ClearParticle:fun()
+---@field AttachParticle:fun(particlehandle:ULobbyParticleHandle,bIsLoop:bool)
+---@field ClearNotifySpawnActor:fun(montage:UAnimMontage)
+---@field ResumeItemMontage:fun()
+---@field PauseItemMontage:fun()
+---@field StopAnimParticle:fun()
+---@field SetItemAnimPos:fun(ratio:float)
+---@field ReceivStopPlayItemAnim:fun()
+---@field StopPlayItemAnim:fun()
+---@field StopPlayItemMontage:fun()
+---@field ReceivePlayItemMontage:fun(animPath:FString,animType:int32)
+---@field PlayItemMontage:fun(animPath:FString,animType:int32)
+---@field StopItemSound:fun()
+---@field PlayItemAnim:fun(animPath:FString,animType:int32):float
+---@field PutOffComponentBySlotId:fun(slotId:int32)
+---@field ReceivePutOffComponent:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field PutOffComponent:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field ReceivePutOnComponent:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field PutOnComponent:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field CanPutOnComponent:fun(resID:int32):bool
+---@field ReceiveApplyMeshComp:fun(battleItemHandleBase:UBattleItemHandleBase,fatherComp:USceneComponent,fatherEntity:ULobbyModelShowEntity,SocketName:FName)
+---@field ApplyMeshComp:fun(battleItemHandleBase:UBattleItemHandleBase,fatherComp:USceneComponent,fatherEntity:ULobbyModelShowEntity,SocketName:FName)
+---@field GetSlotSocketName:fun(slot:int32):FName
+---@field ReceiveClearEntity:fun()
+---@field ClearEntity:fun()
+---@field ResetEntityBeforePushToPool:fun()
+---@field ApplyMaterialByIdx:fun(meshComp:UMeshComponent,material:UMaterialInstance,idx:int32,AdvancedMat:UMaterialInterface)
+---@field ReceiveApplyMaterial:fun(meshComp:UMeshComponent,material:UMaterialInstance,AdvancedMat:UMaterialInterface)
+---@field ApplyMaterial:fun(meshComp:UMeshComponent,material:UMaterialInstance,AdvancedMat:UMaterialInterface)
+---@field ReceiveSetMeshCompTrans:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field SetMeshCompTrans:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field ReceiveSetMeshAndMaterial:fun(battleItemHandleBase:UBattleItemHandleBase,meshComp:UMeshComponent,matList:ULuaArrayHelper)
+---@field SetMeshAndMaterial:fun(battleItemHandleBase:UBattleItemHandleBase,meshComp:UMeshComponent,matList:ULuaArrayHelper)
+---@field ReceiveShowModel:fun()
+---@field ShowModel:fun(battleItemHandleBase:UBattleItemHandleBase)
+---@field ReceiveInit:fun()
+---@field Init:fun(showActor:ALobbyItemShowActor)
+---@field curSlotId int32
+---@field LoadedHandle UBattleItemHandleBase
+---@field MeshComponent UMeshComponent
+---@field LobbyItemShowActor ALobbyItemShowActor
+---@field ChildEntityMap ULuaMapHelper
+---@field ParticleComponentList ULuaArrayHelper
+---@field slotToSocket ULuaMapHelper
+---@field ParticleTimerHandle FTimerHandle
+---@field ParticleLoopTimerHandle FTimerHandle

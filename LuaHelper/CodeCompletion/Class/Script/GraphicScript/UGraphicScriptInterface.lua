@@ -1,0 +1,1 @@
+---@class UGraphicScriptInterface:UInterface

@@ -1,0 +1,12 @@
+---@class EUGCCommonItemReason
+---@field Default int32 @ V2物品 通用 Reason 枚举
+---@field Initialize int32 @ V2物品 通用 Reason 枚举
+---@field Transfer int32 @ V2物品 通用 Reason 枚举
+---@field Pickup int32 @ V2物品 通用 Reason 枚举
+---@field ExceedCellCapacity int32 @ V2物品 通用 Reason 枚举
+---@field SortOut int32 @ V2物品 通用 Reason 枚举
+---@field OnlySkipCheckCanAddItem int32 @ V2物品 通用 Reason 枚举
+---@field OnlySkipCheckCanRemoveItem int32 @ V2物品 通用 Reason 枚举
+---@field NoTips int32 @ V2物品 通用 Reason 枚举
+---@field SkipCheckCanAddItem_NoTips int32 @ V2物品 通用 Reason 枚举
+---@field SkipExceedCellCapacity int32 @ V2物品 通用 Reason 枚举

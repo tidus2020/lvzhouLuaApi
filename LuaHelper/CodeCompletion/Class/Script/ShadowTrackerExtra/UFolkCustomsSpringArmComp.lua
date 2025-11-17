@@ -1,0 +1,3 @@
+---@class UFolkCustomsSpringArmComp:USmartFreeViewSpringArmComponent
+---@field OwnerFolk AFolkCustomsBaseActor
+---@field DelayedWhenStopKeepTime float

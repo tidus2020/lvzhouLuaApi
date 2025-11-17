@@ -1,0 +1,3 @@
+---@class FTaskParameterCache
+---@field IntParamList ULuaArrayHelper
+---@field StringParamList ULuaArrayHelper

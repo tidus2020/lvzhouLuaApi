@@ -1,0 +1,7 @@
+---@class FPerItemRstForMe
+---@field MyRollNumber int32
+---@field Winner ASTExtraPlayerState
+---@field WinnerNumber int32
+---@field ItemId FItemDefineID
+---@field bGiveup bool
+---@field bIsFinalRst bool

@@ -1,0 +1,17 @@
+---@class UBTTaskNode_NewParachuteJumpBase:UBTTaskNode
+---@field bDefaultUseNewAI bool
+---@field RandomStartJumpTime float
+---@field RandomEndJumpTime float
+---@field JumpRadius float
+---@field JumpHeight float
+---@field OpenParachuteHeight float
+---@field OpenParachuteHeightVehicleCraft float
+---@field CheckOpenParachuteFreq float
+---@field DelayClearParachuteTime float
+---@field CloseParachuteHeight float
+---@field CheckCloseParachuteFreq float
+---@field VehicleJumpProbabilityInVehicleCraft int32
+---@field LockFocusTime float
+---@field bUseGameModeAIParachuteData bool
+---@field bMoveForwardWhenOpenParachute bool
+---@field LogAIPlayerPosInterval float

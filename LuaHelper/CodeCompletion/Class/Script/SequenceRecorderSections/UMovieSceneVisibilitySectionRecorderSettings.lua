@@ -1,0 +1,2 @@
+---@class UMovieSceneVisibilitySectionRecorderSettings:UObject
+---@field bRecordVisibility bool

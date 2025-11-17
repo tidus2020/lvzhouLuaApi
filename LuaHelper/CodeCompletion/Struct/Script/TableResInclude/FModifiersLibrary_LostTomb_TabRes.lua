@@ -1,0 +1,5 @@
+---@class FModifiersLibrary_LostTomb_TabRes
+---@field ID int32
+---@field LibraryID int32
+---@field ModifiersID int32
+---@field Rate_f float

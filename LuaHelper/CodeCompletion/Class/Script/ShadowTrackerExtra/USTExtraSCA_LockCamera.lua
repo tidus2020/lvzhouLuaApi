@@ -1,0 +1,11 @@
+---@class USTExtraSCA_LockCamera:USightActionNode
+---@field HandleCompleteParallelAnimationEvaluationEnd:fun()
+---@field OnAngleChange:fun(WeapinInstanceID:int64)
+---@field bLockCameraUseOffset bool
+---@field bDisableLockToProne bool
+---@field bAwayUseCachedBoneLocation bool
+---@field LockCurveValue float
+---@field LockBoneName FName
+---@field LockCurveName FName
+---@field ScopeSocketName FName
+---@field CacheMesh USkeletalMeshComponent

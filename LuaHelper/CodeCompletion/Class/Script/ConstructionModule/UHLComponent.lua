@@ -1,0 +1,60 @@
+---@class UHLComponent:UObject
+---@field GetHash:fun():int32
+---@field RemoveChildDecoration:fun(ChildID:int32)
+---@field AddChildDecoration:fun(ChildID:int32)
+---@field LogSelf:fun()
+---@field ToString:fun():FString
+---@field Reset:fun()
+---@field SetInstanceID:fun(InInstanceID:int32)
+---@field GetChildList:fun():ULuaArrayHelper
+---@field HasSameWallPaperAssetID:fun():bool
+---@field IsSameWallPaper:fun(InWallPapers:ULuaArrayHelper):bool
+---@field SetSetupData:fun(InSockets:ULuaArrayHelper,InMirrorAxis:int32):ULuaArrayHelper
+---@field SetConnections:fun(NewConnections:ULuaArrayHelper):ULuaArrayHelper
+---@field GetConnections:fun():ULuaArrayHelper
+---@field GetPosition:fun(InAnchor:FVector,InHomeRotate:float):FVector
+---@field GetInstanceID:fun():int32
+---@field GetSocket:fun(Index:int32):FHLSocket
+---@field GetSockets:fun():ULuaArrayHelper
+---@field GetFace:fun():uint8
+---@field GetAssetID:fun():int32
+---@field SetAssetID:fun(InAssetID:int32)
+---@field GetQuadIndex:fun():FIntVector
+---@field GetHasEave:fun():bool
+---@field GetIsMirror:fun():bool
+---@field GetWallpapers:fun():ULuaArrayHelper
+---@field SetWallpapers:fun(InWallpapers:ULuaArrayHelper):ULuaArrayHelper
+---@field GetCollectionKey:fun():int32
+---@field SetQuadIndex:fun(NewQuadIndx:FIntVector)
+---@field IsConnectedToGroundForNow:fun():bool
+---@field MarkGroundConnectedForNow:fun(bConnected:bool)
+---@field ClearInnerFlags:fun(FlagsToClear:uint8)
+---@field SetInnerFlags:fun(FlagsToSet:uint8)
+---@field HasInnerFlags:fun(Flag:uint8):bool
+---@field IsAllConnectedComponentsConnectedToGround:fun():bool
+---@field GroundedCollection:fun()
+---@field IsConnectedToGround:fun():bool
+---@field RemoveConnection:fun(Com:UHLComponent)
+---@field AddConnection:fun(Com:UHLComponent)
+---@field SetMirror:fun(InMirror:bool)
+---@field SetHasEave:fun(bHasEaveValue:bool)
+---@field SetFace:fun(FaceIdx:uint8)
+---@field UpdateMirrorAxis:fun(N:uint8)
+---@field RotateN90:fun(N:uint8,bUpdateFace:bool)
+---@field SetSimulater:fun(Proxy:UHLSimulator)
+---@field SetContainer:fun(InContainer:UHLBuildingDataBase)
+---@field InstanceIDOnCreate int32
+---@field QuadIndex FIntVector
+---@field AssetID int32
+---@field InstanceID int32
+---@field Sockets ULuaArrayHelper
+---@field MirrorAxis int32
+---@field Face uint8
+---@field Flags uint8
+---@field bMirror bool
+---@field bHasEave bool
+---@field ConnectedComponents ULuaArrayHelper
+---@field LastQueryConter int32
+---@field ChildList ULuaArrayHelper
+---@field Wallpapers ULuaArrayHelper
+---@field Container UHLBuildingDataBase

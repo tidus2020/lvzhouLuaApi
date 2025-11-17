@@ -1,0 +1,2 @@
+---@class USyncControlComponent:UActorComponent
+---@field SmoothClassType UClass

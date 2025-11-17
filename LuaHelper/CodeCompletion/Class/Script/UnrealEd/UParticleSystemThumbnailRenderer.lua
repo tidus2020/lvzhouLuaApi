@@ -1,0 +1,3 @@
+---@class UParticleSystemThumbnailRenderer:UTextureThumbnailRenderer
+---@field NoImage UTexture2D
+---@field OutOfDate UTexture2D

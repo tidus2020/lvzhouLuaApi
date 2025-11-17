@@ -1,0 +1,5 @@
+---@class FVaultCheckRule
+---@field CheckHeight float
+---@field StandCheckDist float
+---@field MoveCheckDist float
+---@field SprintCheckDist float

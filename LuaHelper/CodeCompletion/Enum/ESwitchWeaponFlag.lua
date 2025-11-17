@@ -1,0 +1,8 @@
+---@class ESwitchWeaponFlag
+---@field ESwitchWeaponFlag_None int32
+---@field ESwitchWeaponFlag_DriverEnabled int32
+---@field ESwitchWeaponFlag_CheckAndAutoSwitchAdditionalWeapon int32
+---@field ESwitchWeaponFlag_ForceDisuseTargetSlot int32
+---@field ESwitchWeaponFlag_EnbableDyingSwitch int32
+---@field ESwitchWeaponFlag_EnbableReconnectingSwitch int32
+---@field ESwitchWeaponFlag_PlayerActivelySwitch int32

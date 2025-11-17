@@ -1,0 +1,9 @@
+---@class ALandscapeGizmoActor:AActor
+---@field Width float
+---@field Height float
+---@field LengthZ float
+---@field MarginZ float
+---@field MinRelativeZ float
+---@field RelativeScaleZ float
+---@field TargetLandscapeInfo ULandscapeInfo
+---@field SpriteComponent UBillboardComponent

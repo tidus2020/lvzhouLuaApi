@@ -1,0 +1,9 @@
+---@class ULuaMulticastDelegate:UObject
+---@field BroadcastAll:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Broadcast:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Clear:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field RemoveAll:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Remove:fun(LuaState:FLuaState,ParamIndex:int32):int32
+---@field AddInstance:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field Add:fun(InLuaState:FLuaState,ParamIndex:int32):int32
+---@field PlaceHolderFunction:fun()

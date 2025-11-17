@@ -1,0 +1,14 @@
+---@class UUAESkillAction_SetSkillMoveForSimpleCharacter:UUAESkillAction
+---@field Velocity float
+---@field Acceleration float
+---@field TargetVelocity float
+---@field bIsStopMovement bool
+---@field DamagePicker UUAESkillPicker
+---@field bCheckPawnCollision bool
+---@field PredictFactor float
+---@field bForwardOnlyMode bool
+---@field bSelfMoveOnly bool
+---@field bStopSimulateWhenReset bool
+---@field SelfMoveDirection FVector
+---@field DebugObjectClass UClass
+---@field DebugObjectClass2 UClass

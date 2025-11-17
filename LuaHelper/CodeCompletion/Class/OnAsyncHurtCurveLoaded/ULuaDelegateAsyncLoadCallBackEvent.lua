@@ -1,0 +1,3 @@
+---@class ULuaDelegateAsyncLoadCallBackEvent
+---@field Add:fun(Callback:fun(LoadedSoftObjectPath:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LoadedSoftObjectPath:ULuaArrayHelper),DelegateWrapper:UObject)

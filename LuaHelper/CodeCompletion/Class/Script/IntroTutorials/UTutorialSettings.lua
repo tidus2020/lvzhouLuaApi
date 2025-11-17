@@ -1,0 +1,3 @@
+---@class UTutorialSettings:UObject
+---@field Categories ULuaArrayHelper
+---@field StartupTutorial FSoftClassPath

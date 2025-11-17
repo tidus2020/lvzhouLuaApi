@@ -1,0 +1,3 @@
+---@class FOneTableSwitch
+---@field ATableName FString
+---@field BTableName FString

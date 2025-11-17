@@ -1,0 +1,8 @@
+---@class ECsgOper
+---@field CSG_Active int32
+---@field CSG_Add int32
+---@field CSG_Subtract int32
+---@field CSG_Intersect int32
+---@field CSG_Deintersect int32
+---@field CSG_None int32
+---@field CSG_MAX int32

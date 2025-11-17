@@ -1,0 +1,4 @@
+---@class USTExtraAnimFMObj_GenericCharacterState:USTExtraAnimFMObj_GenericCharacterBase
+---@field HasState:fun(StateTag:FGameplayTag):bool
+---@field bIsInBattle bool
+---@field bIsInIdle bool

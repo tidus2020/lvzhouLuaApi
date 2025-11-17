@@ -1,0 +1,2 @@
+---@class UBTTaskNode_CheckOcclusionSafe:UBTTask_BlackboardBase
+---@field CheckRadius float

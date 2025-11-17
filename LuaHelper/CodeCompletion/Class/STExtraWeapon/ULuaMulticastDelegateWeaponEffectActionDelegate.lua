@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateWeaponEffectActionDelegate
+---@field Add:fun(Callback:fun(Action:EWeaponAction),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Action:EWeaponAction),DelegateWrapper:UObject)

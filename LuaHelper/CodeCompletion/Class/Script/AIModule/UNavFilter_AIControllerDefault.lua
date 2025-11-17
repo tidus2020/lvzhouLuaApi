@@ -1,0 +1,1 @@
+---@class UNavFilter_AIControllerDefault:UNavigationQueryFilter

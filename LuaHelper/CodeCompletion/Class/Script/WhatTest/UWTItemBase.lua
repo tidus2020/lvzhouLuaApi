@@ -1,0 +1,2 @@
+---@class UWTItemBase:UObject
+---@field GetRegistStr:fun():FString

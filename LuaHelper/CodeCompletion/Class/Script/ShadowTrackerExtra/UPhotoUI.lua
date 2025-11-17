@@ -1,0 +1,2 @@
+---@class UPhotoUI:UUAEUserWidget
+---@field MainBaseUI UUAEUserWidget

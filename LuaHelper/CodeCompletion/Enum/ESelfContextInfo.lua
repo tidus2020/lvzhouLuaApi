@@ -1,0 +1,3 @@
+---@class ESelfContextInfo
+---@field Unspecified int32
+---@field NotSelfContext int32

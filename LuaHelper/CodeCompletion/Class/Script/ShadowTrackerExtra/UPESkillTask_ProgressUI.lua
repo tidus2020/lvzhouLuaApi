@@ -1,0 +1,8 @@
+---@class UPESkillTask_ProgressUI:UPESkillTaskBase
+---@field PESkillTaskProgressUIType UPESkillTaskProgressUIType
+---@field Duration float
+---@field DescriptionText FText
+---@field PESkillTaskProgressConfig ULuaArrayHelper
+---@field BarUserWidgetPath FSoftClassPath
+---@field CountDownUserWidgetPath FSoftClassPath
+---@field UIWidget UUserWidget

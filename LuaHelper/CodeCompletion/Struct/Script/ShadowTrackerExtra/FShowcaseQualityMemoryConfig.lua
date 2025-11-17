@@ -1,0 +1,3 @@
+---@class FShowcaseQualityMemoryConfig
+---@field MemorySize_GB int32
+---@field RenterTextureSize FVector2D

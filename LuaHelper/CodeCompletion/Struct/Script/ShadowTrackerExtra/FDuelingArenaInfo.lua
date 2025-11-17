@@ -1,0 +1,4 @@
+---@class FDuelingArenaInfo
+---@field PlayerKeys ULuaArrayHelper
+---@field DuelingArenaType EDuelingArenaType
+---@field bIsAllowedDeath bool

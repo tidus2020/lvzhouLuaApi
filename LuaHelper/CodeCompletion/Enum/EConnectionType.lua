@@ -1,0 +1,6 @@
+---@class EConnectionType
+---@field NONE int32
+---@field INPUT_VALUE int32
+---@field OUTPUT_VALUE int32
+---@field NEXT_STATEMENT int32
+---@field PREVIOUS_STATEMENT int32

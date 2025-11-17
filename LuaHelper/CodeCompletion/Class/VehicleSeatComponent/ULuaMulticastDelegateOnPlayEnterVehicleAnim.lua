@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayEnterVehicleAnim
+---@field Add:fun(Callback:fun(Character:ASTExtraPlayerCharacter,SeatIdx:int32,EnterSocket:FName),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Character:ASTExtraPlayerCharacter,SeatIdx:int32,EnterSocket:FName),DelegateWrapper:UObject)

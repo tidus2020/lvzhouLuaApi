@@ -1,0 +1,8 @@
+---@class UFindSessionsCallbackProxy:UOnlineBlueprintCallProxyBase
+---@field GetMaxPlayers fun(Result:FBlueprintSessionResult):int32
+---@field GetCurrentPlayers fun(Result:FBlueprintSessionResult):int32
+---@field GetServerName fun(Result:FBlueprintSessionResult):FString
+---@field GetPingInMs fun(Result:FBlueprintSessionResult):int32
+---@field FindSessions fun(WorldContextObject:UObject,PlayerController:APlayerController,MaxResults:int32,bUseLAN:bool):UFindSessionsCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

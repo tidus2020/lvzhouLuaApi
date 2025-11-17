@@ -1,0 +1,9 @@
+---@class FAIStatNearbyObstacleState
+---@field ObstacleType EAIStatObstacleType
+---@field Position FVector
+---@field Rotation FRotator
+---@field HP float
+---@field MaxHP float
+---@field Category int32
+---@field bIsOpen bool
+---@field SupplyBoxType EEscapeSupplyBoxType

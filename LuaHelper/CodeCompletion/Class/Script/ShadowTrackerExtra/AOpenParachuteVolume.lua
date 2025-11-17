@@ -1,0 +1,2 @@
+---@class AOpenParachuteVolume:AUAETriggerArea
+---@field BoxCollision UBoxComponent

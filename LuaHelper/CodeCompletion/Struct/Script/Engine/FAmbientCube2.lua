@@ -1,0 +1,15 @@
+---@class FAmbientCube2
+---@field bUseCustomCapture bool
+---@field Saturation float
+---@field Face_PosX_Tint FLinearColor
+---@field Face_NegX_Tint FLinearColor
+---@field Face_PosY_Tint FLinearColor
+---@field Face_NegY_Tint FLinearColor
+---@field Face_PosZ_Tint FLinearColor
+---@field Face_NegZ_Tint FLinearColor
+---@field Face_PosX FLinearColor
+---@field Face_NegX FLinearColor
+---@field Face_PosY FLinearColor
+---@field Face_NegY FLinearColor
+---@field Face_PosZ FLinearColor
+---@field Face_NegZ FLinearColor

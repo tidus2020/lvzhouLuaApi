@@ -1,0 +1,9 @@
+---@class UPropertyAbilityInterface:UInterface
+---@field AddHealthSafety:fun(AddHealth:float):float
+---@field GetHealthSafety:fun():float
+---@field SetHealthSafety:fun(InHealth:float):float
+---@field IsAlive:fun():bool
+---@field GetSpeedScale:fun():float
+---@field SetSpeedScale:fun(InSpeedScale:float):float
+---@field InitExtraAttr:fun(AttrId:int32)
+---@field InitAttr:fun(AttrId:int32)

@@ -1,0 +1,3 @@
+---@class UMaterialStatsOptions:UObject
+---@field bPlatformUsed int32
+---@field bMaterialQualityUsed int32

@@ -1,0 +1,7 @@
+---@class ESequenceBindingType
+---@field None int32
+---@field GenerateActorSequence int32
+---@field BindingActorSequence int32
+---@field BindingLevelSequence int32
+---@field BindingSoftLevelSequence int32
+---@field GenerateSkillSequence int32

@@ -1,0 +1,6 @@
+---@class EWarDogMoveToTargetState
+---@field None int32
+---@field MoveToTarget int32
+---@field MoveToTargetEnd int32
+---@field MoveToTargetFailed int32
+---@field MoveToTargetSuccess int32

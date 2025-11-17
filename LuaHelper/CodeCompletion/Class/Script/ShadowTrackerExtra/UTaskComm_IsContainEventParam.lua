@@ -1,0 +1,7 @@
+---@class UTaskComm_IsContainEventParam:UUniversalTaskConditionNode
+---@field ParamKeySelector FTriggerEventParamKeySelector
+---@field ParamType EUniversalTaskEventParamType
+---@field FormatString FString
+---@field SplitString FString
+---@field TaskTableParamType EUniversalTaskTableParamType
+---@field FormatStringArray ULuaArrayHelper

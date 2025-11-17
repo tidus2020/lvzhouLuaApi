@@ -1,0 +1,5 @@
+---@class FCheatCommandInfo
+---@field CommandType ECheatCommandType
+---@field CommandContent_int32Type ULuaArrayHelper
+---@field CommandContent_floatType ULuaArrayHelper
+---@field CommandContent_ExtraType FString

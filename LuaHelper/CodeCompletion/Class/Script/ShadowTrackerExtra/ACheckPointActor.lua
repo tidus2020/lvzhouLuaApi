@@ -1,0 +1,12 @@
+---@class ACheckPointActor:AActor
+---@field GetCheckPointName:fun():FText
+---@field GetCheckPointID:fun():int32
+---@field OnPlayerLeave:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OnPlayerEnter:fun(BaseCharacter:ASTExtraBaseCharacter)
+---@field OverlapComponent UBoxComponent
+---@field CheckPointID uint8
+---@field CheckPointType ECheckPointType
+---@field CheckPointName FText
+---@field bCheckScore bool
+---@field TargetScore int32
+---@field UpdateInterval float

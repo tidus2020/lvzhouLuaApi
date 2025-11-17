@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_VelocityChange:UUAESkillCondition
+---@field CheckType EVelocityChangeType
+---@field SpeedChangeValue float

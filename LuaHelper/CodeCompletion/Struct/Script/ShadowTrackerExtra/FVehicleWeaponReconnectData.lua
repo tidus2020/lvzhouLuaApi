@@ -1,0 +1,3 @@
+---@class FVehicleWeaponReconnectData
+---@field RecconectIndex uint32
+---@field SyncData FWeaponSyncData

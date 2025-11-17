@@ -1,0 +1,12 @@
+---@class FMovieSceneEvaluationTrack
+---@field ObjectBindingID FGuid
+---@field EvaluationPriority uint16
+---@field EvaluationMethod EEvaluationMethod
+---@field EvaluationRunSide int32
+---@field RunTagArray ULuaArrayHelper
+---@field Segments ULuaArrayHelper
+---@field ChildTemplates ULuaArrayHelper
+---@field TrackTemplate FMovieSceneTrackImplementationPtr
+---@field EvaluationGroup FName
+---@field bEvaluateInPreroll uint8
+---@field bEvaluateInPostroll uint8

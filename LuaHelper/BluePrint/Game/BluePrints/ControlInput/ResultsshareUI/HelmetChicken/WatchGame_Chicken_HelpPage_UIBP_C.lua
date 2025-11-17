@@ -1,0 +1,4 @@
+---@class WatchGame_Chicken_HelpPage_UIBP_C:UUAEUserWidget
+---@field CanvasPanel_Page UCanvasPanel
+---@field Image_7 UImage
+---@field Image_page UImage

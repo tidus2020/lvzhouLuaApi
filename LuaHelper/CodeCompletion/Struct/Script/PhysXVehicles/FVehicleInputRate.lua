@@ -1,0 +1,3 @@
+---@class FVehicleInputRate
+---@field RiseRate float
+---@field FallRate float

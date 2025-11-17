@@ -1,0 +1,2 @@
+---@class FSTExtraAnimFM_WeaponPeek_Pistol
+---@field b_AdditiveAimBlend bool

@@ -1,0 +1,3 @@
+---@class FAIStatPlayerGVoiceMsg
+---@field bIsMicOpen bool
+---@field bIsSpeakerOpen bool

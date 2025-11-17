@@ -1,0 +1,4 @@
+---@class FQRCodeGenQRImgInfo
+---@field Tag int32
+---@field Result int32
+---@field ImagePath FString

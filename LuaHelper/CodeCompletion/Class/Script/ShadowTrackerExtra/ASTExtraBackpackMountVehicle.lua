@@ -1,0 +1,28 @@
+---@class ASTExtraBackpackMountVehicle:ASTExtraMountVehicle
+---@field PrintVehicleInfo:fun()
+---@field CharacterStartFire:fun(Weapon:ASTExtraWeapon)
+---@field VehicleJump:fun()
+---@field IsRabbitShouldEnterSlowSpeed:fun():bool
+---@field TryDestroyVehicle:fun()
+---@field ClientExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ClientEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field ClientOnVehicle:fun()
+---@field SendToServerClientInitOK:fun()
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerExitVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field RabbitJumpEntered ULuaMulticastDelegateRabbitJumpEntered
+---@field ServerCheckExitVehicle bool
+---@field DistanceToPrepareLand float
+---@field SlowSpeedPawnStates ULuaArrayHelper
+---@field FastMoveSpeed float
+---@field SlowMoveSpeed float
+---@field LeanBackDelay float
+---@field CustomCameraOffset FCameraOffsetData
+---@field MeshRelativeLocOffset FVector
+---@field Sfx_RabbitJump UAkAudioEvent
+---@field Sfx_RabbitRun UAkAudioEvent
+---@field Sfx_RabbitFall UAkAudioEvent
+---@field Sfx_RabbitEnter UAkAudioEvent
+---@field Sfx_RabbitExit UAkAudioEvent
+---@field Sfx_RabbitRunLoop FSTExtraVehicleSfxLoop
+---@field CheckSpawnedRabbitOwner float

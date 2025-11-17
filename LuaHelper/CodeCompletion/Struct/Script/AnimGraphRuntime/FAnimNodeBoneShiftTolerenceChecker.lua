@@ -1,0 +1,7 @@
+---@class FAnimNodeBoneShiftTolerenceChecker
+---@field bShrinkIfOutofTolerence bool
+---@field bIncludeRootKinamiticBone bool
+---@field RootBone FBoneReference
+---@field TolerencePolicy EBoneShiftTolerencePolicy
+---@field MaxTolerenceBoneShiftDistance float
+---@field MaxTolerenceBoneShiftScale float

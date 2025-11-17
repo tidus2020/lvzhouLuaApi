@@ -1,0 +1,4 @@
+---@class EUGCDeadDropType
+---@field DeadBox int32
+---@field Scatter int32
+---@field NoAll int32

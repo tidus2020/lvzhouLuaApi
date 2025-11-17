@@ -1,0 +1,1 @@
+---@class UWTMovableBaseTagCheckInMap:UWTItemBase

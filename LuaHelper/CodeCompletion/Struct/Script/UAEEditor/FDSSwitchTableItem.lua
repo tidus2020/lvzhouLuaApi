@@ -1,0 +1,12 @@
+---@class FDSSwitchTableItem
+---@field ID int32
+---@field Name FString
+---@field Value float
+---@field Percent int32
+---@field GrayModeGroups FString
+---@field GrayModeGroupsPercent int32
+---@field GraySubModes FString
+---@field GraySubModesPercent int32
+---@field BlackModeGroups FString
+---@field BlackSubModes FString
+---@field Runside int32

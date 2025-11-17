@@ -1,0 +1,3 @@
+---@class EUGCMobilePreviewReason
+---@field UserRequest int32
+---@field UserChallenge int32

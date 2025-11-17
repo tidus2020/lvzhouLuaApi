@@ -1,0 +1,2 @@
+---@class UWidgetSkinStyleManager:UObject
+---@field CurrUseSkinInfoMap ULuaMapHelper

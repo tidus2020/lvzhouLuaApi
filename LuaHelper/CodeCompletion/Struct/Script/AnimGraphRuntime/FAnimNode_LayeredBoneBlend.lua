@@ -1,0 +1,13 @@
+---@class FAnimNode_LayeredBoneBlend
+---@field BasePose FPoseLink
+---@field BlendPoses ULuaArrayHelper
+---@field LayerSetup ULuaArrayHelper
+---@field BlendWeights ULuaArrayHelper
+---@field bMeshSpaceRotationBlend bool
+---@field CurveBlendOption ECurveBlendOption
+---@field bBlendRootMotionBasedOnRootBone bool
+---@field bHasRelevantPoses bool
+---@field PerBoneBlendWeights ULuaArrayHelper
+---@field SkeletonGuid FGuid
+---@field VirtualBoneGuid FGuid
+---@field DesiredBoneBlendWeightsInitMesh USkeletalMesh

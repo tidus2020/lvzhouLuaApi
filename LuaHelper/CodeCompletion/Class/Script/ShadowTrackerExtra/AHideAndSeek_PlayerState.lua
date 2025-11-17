@@ -1,0 +1,32 @@
+---@class AHideAndSeek_PlayerState:ABRPlayerStateTeam_DeathMatch
+---@field OnCompleteAchievementTaskAction:fun(PlayerState:ASTExtraPlayerState,Achievement:int32)
+---@field BPShowFoundedEffect:fun()
+---@field BPGetRoundData:fun(ValueName:FString,Value:int32):int32
+---@field LuaGetRoundData:fun(ValueName:FString,Value:int32):int32
+---@field BPSetRoundData:fun(ValueName:FString,Value:int32)
+---@field LuaSetRoundData:fun(ValueName:FString,Value:int32)
+---@field BPAddRoundData:fun(ValueName:FString,Value:int32)
+---@field LuaAddRoundData:fun(ValueName:FString,Value:int32)
+---@field OnLuaSyncDeathMatchBattleData:fun(DeathMatchBattleData:FDeathMatchBattleData)
+---@field LuaUpdateSurviveTime:fun()
+---@field LuaTeamMatePlayerStateList:fun()
+---@field LuaTakeDamageFromCharacter:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,DamagePostion:int32)
+---@field IsCampTeammate:fun(InPlayerKey:uint32):bool
+---@field GetCampTeamMatePlayerStateByName:fun(TeammateName:FString):AHideAndSeek_PlayerState
+---@field GetCampTeamMatePlayerStateByKey:fun(InPlayerKey:uint32):AHideAndSeek_PlayerState
+---@field GetCampTeamMatePlayerStateList:fun(OutList:ULuaArrayHelper,ExcludeMyself:bool):ULuaArrayHelper
+---@field UpdateCampTeamMatePlayerStateList:fun()
+---@field OnRep_CampType:fun()
+---@field IsTeamMate:fun(PlayerState:AUAEPlayerState):bool
+---@field StopUpdateSurviveTime:fun()
+---@field CampType EHideAndSeekCampType
+---@field CampTeamMatePlayerStateList ULuaArrayHelper
+---@field IsAIPlayerState bool
+---@field PureSpectator bool
+---@field AbilityID int32
+---@field HitProbability int32
+---@field RespawnReason EHideAndSeekRespawnReason
+---@field RespawnTrans FTransform
+---@field RespawnPoseState ESTEPoseState
+---@field UpdateSurviveTimeInterval float
+---@field CurrentUpgradeLevel int32

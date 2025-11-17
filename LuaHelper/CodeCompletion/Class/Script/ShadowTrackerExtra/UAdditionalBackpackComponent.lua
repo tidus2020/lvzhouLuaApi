@@ -1,0 +1,21 @@
+---@class UAdditionalBackpackComponent:UActorComponent
+---@field CollectPlayerTombBoxDropWrapperList:fun(InDamageCauser:ASTExtraBaseCharacter,InDeadPlayer:ASTExtraBaseCharacter,InDamageEvent:FDamageEvent,InDefaultItemList:ULuaArrayHelper):ULuaArrayHelper
+---@field GenerateInstanceID:fun():int32
+---@field HaveWarDog:fun():bool
+---@field OnRep_WarDog:fun()
+---@field SetWarDog:fun(NewWarDog:ACharacter)
+---@field ToWorld:fun(PC:ASTExtraPlayerController,ItemID:FItemDefineID,Count:int32,AdditionalDataList:ULuaArrayHelper):bool
+---@field FromWorld:fun(BackpackComponent:UBackpackComponent,ItemID:FItemDefineID,PickupInfo:FBattleItemPickupInfo):int32
+---@field ToMainBackpack:fun(BackpackComponent:UBackpackComponent,ItemID:FItemDefineID,Count:int32,AdditionalDataList:ULuaArrayHelper,bAutoEquip:bool,AutoEquipTarget:FBattleItemUseTarget):bool
+---@field FromMainBackpack:fun(BackpackComponent:UBackpackComponent,ItemID:FItemDefineID,Count:int32,AdditionalDataList:ULuaArrayHelper):bool
+---@field HandleClass UClass
+---@field Handles ULuaArrayHelper
+---@field Items ULuaArrayHelper
+---@field InstanceID int32
+---@field Capacity float
+---@field BRModeCapacity float
+---@field EscapeModeCapacity float
+---@field Weight float
+---@field TombBoxName FName
+---@field CannotAddTipsID int32
+---@field WarDog ACharacter

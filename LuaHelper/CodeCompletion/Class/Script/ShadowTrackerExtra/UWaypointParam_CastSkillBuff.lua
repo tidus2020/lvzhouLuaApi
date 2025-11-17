@@ -1,0 +1,2 @@
+---@class UWaypointParam_CastSkillBuff:UWaypointParamBase
+---@field SkillIndex int32

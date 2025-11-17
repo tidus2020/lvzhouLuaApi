@@ -1,0 +1,4 @@
+---@class FUGCCommodityCommand
+---@field UGCCommodityCommandType EUGCCommodityCommandType
+---@field Command FString
+---@field UGCCommodityData FUGCCommodityData

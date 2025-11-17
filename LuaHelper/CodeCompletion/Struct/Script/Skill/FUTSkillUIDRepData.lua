@@ -1,0 +1,3 @@
+---@class FUTSkillUIDRepData
+---@field SkillPath FString
+---@field SkillUID int32

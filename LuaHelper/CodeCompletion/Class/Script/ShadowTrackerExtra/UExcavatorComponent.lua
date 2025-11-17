@@ -1,0 +1,414 @@
+---@class UExcavatorComponent:UVehicleComponent
+---@field DestroyDestrctibleActorByDeformLandScape:fun(OriginLoc:FVector)
+---@field DeformLandScape:fun(OriginLoc:FVector,Radius:float,Depth:float):bool
+---@field OnPoseFinishWhenRunningMacro:fun(Successed:bool)
+---@field OnResetPoseFinishWhenRunningMacro:fun(Successed:bool)
+---@field ReqRunMacro:fun(MacroIndex:int32)
+---@field TickOwnerVehicleAudio:fun(DeltaTime:float)
+---@field InitOwnerVehicleAudio:fun()
+---@field ClientReadyToThrow:fun()
+---@field ClientThrow:fun()
+---@field ClientCancelThrow:fun()
+---@field TickUpdatePredictLine:fun(DeltaTime:float)
+---@field ThrowAirDrop:fun(Velocity:FVector)
+---@field GetThrowVelocity:fun():FVector
+---@field DoThrow:fun()
+---@field OnThrowEndAndReadyToPourEnd:fun(Successed:bool)
+---@field OnThrowEndingAutoMoveEnd:fun(Successed:bool)
+---@field QueryPose:fun(AutoMovePoseDetailWrapper:FAutoMovePoseDetailWrapper):ULuaArrayHelper
+---@field OnThrowAutoMoveEnd:fun(Successed:bool)
+---@field OnThrowReadyStateAutoMoveEnd:fun(Successed:bool)
+---@field ReqCancelThrow:fun()
+---@field ReqToThrowState:fun()
+---@field ReqToThrowReadyState:fun()
+---@field CanThrow:fun():bool
+---@field RecoverCollisionAfterThrow:fun()
+---@field SetCollisionWhenThrow:fun(Hide:bool,CollisionType:ECollisionEnabled,RecoverTime:float)
+---@field UploadThrowPitch:fun(InThrowPitch:float)
+---@field GetCopilotSeatVehicleUserComp:fun():UVehicleUserComponent
+---@field ServerGetCurControlArmPC:fun():ASTExtraPlayerController
+---@field ReqChangeOperationMode:fun()
+---@field OnRep_TwoPersonOperationMode:fun()
+---@field PlayClawStateChangeAkEvent:fun()
+---@field MulticastClawStateChangeAkEvent:fun()
+---@field BPOnRep_RightClawDownState:fun()
+---@field OnRep_RightClawDownState:fun()
+---@field ReqChangeRightClawState:fun(Down:bool)
+---@field BPOnRep_LeftClawDownState:fun()
+---@field OnRep_LeftClawDownState:fun()
+---@field ReqChangeLeftClawState:fun(Down:bool)
+---@field TickHandleMacro:fun(DeltaTime:float)
+---@field TickHandleProfessionalInput:fun(DeltaTime:float)
+---@field TickHandleEasyInput:fun(DeltaTime:float)
+---@field OnResetPoseFinishWhenDigEnd:fun(Successed:bool)
+---@field ResetPoseAfterEasyInputDig:fun()
+---@field ReqChangeInputMode:fun(EasyInput:bool)
+---@field UploadEasyInputToServer:fun(EasyArmForward:float)
+---@field ClearArmMoving:fun()
+---@field IsNormalMode:fun():bool
+---@field IsThrowMode:fun():bool
+---@field IsPourMode:fun():bool
+---@field IsDigMode:fun():bool
+---@field SetExcavatorState:fun(InState:EExcavatorState)
+---@field BPOnRep_ExcavatorState:fun(LastExcavatorEasyInputModeState:EExcavatorState)
+---@field OnRep_ExcavatorState:fun(LastExcavatorEasyInputModeState:EExcavatorState)
+---@field OnRep_EasyInputMode:fun()
+---@field GetValidPourLocation:fun(InTargetLoc:FVector,OutTargetLoc:FVector):bool,FVector
+---@field ClientTryChangeRightClawState:fun()
+---@field ClientTryChangeLeftClawState:fun()
+---@field ClientTryCatch:fun()
+---@field ClientTryDig:fun()
+---@field ClientTryPour:fun()
+---@field CheckActorCanCatch:fun(Actor:AActor,AirCatch:bool,TargetPos:FVector,CheckEnoughSpace:bool,ShowTips:bool):bool
+---@field GetPawnOrAirDropCanCatch:fun(AirCatch:bool,CheckEnoughSpace:bool,ShowTips:bool):AActor
+---@field ServerDetachCharacter:fun(Char:ASTExtraBaseCharacter)
+---@field PawnReqRelease:fun()
+---@field ChangeBucketShape:fun(IsDigging:bool)
+---@field MulticastThrowAirdrop:fun(Velocity:FVector)
+---@field ReqRelease:fun()
+---@field ReqCatch:fun(TargetActor:AActor)
+---@field ReqFindPourPosition:fun()
+---@field ReqPour:fun()
+---@field ReqFindDigPosition:fun()
+---@field ReqDig:fun()
+---@field DoRelease:fun():bool
+---@field ReleaseAirDrop:fun()
+---@field CatchAirDrop:fun(InAirDrop:AAirDropBoxActor):bool
+---@field DoCatch:fun(TargetActor:AActor):bool
+---@field DoPour:fun():bool
+---@field DoDig:fun():bool
+---@field OnCatchActionFinish:fun(Successed:bool)
+---@field OnReleaseActionFinish:fun(Successed:bool)
+---@field OnPourActionFinish:fun(Successed:bool)
+---@field OnDigFailResetPoseFinish:fun(Successed:bool)
+---@field OnDigActionFinish:fun(Successed:bool)
+---@field OnDigReadyToStart:fun(Successed:bool)
+---@field ClientCheckCanPour:fun():bool
+---@field ClientCheckCanDig:fun():bool
+---@field IsBucketEmpty:fun():bool
+---@field IsBucketHasMound:fun():bool
+---@field IsBucketCatchedAirDrop:fun():bool
+---@field IsBucketCatchedPawn:fun():bool
+---@field OnRep_GrabedAirDrop:fun(LastAirDrop:AAirDropBoxActor)
+---@field SetGrabedAirDrop:fun(InAirDrop:AAirDropBoxActor)
+---@field OnRep_GrabedChar:fun(LastChar:ASTExtraBaseCharacter)
+---@field SetGrabedChar:fun(InChar:ASTExtraBaseCharacter)
+---@field ClientTryResetPose:fun()
+---@field EndAutoMove:fun(Successed:bool,NeedExecuteDelegate:bool)
+---@field SetIsAutoMoving:fun(InIsAutoMoving:bool)
+---@field SetAutoMoveTarget:fun(AutoMoveTarget:FAutoMoveTarget,Delegate:ULuaDelegateDelegate):bool
+---@field SetAutoMoveTargetWithParams:fun(MechanicalArm:EMechanicalArmType,ForceMove:bool,MoveRot:bool,TargetRot:FRotator,MoveExtend:bool,TargetVec:FVector,RotSpeed:float,ExtSpeed:float,Delegate:ULuaDelegateDelegate):bool
+---@field TickCalcPoseByTarget:fun(DeltaTime:float)
+---@field IsAutoMoving:fun():bool
+---@field OnRep_AutoMoveTarget:fun()
+---@field AutoMoveToByPoseDetailList:fun(AutoMovePoseDetailWrapper:FAutoMovePoseDetailWrapper,ForceMove:bool,InDelegate:ULuaDelegateInDelegate):bool,FAutoMovePoseDetailWrapper
+---@field AutoMoveToByPoseList:fun(AutoMovePoseWrapper:FAutoMovePoseWrapper,ForceMove:bool,InDelegate:ULuaDelegateInDelegate):bool,FAutoMovePoseWrapper
+---@field ReqResetPose:fun()
+---@field CheckCurrentCanAcceptShapeInput:fun():ULuaMapHelper
+---@field OnRep_BucketRotation:fun()
+---@field OnRep_RightHindClawRotation:fun()
+---@field OnRep_LeftHindClawRotation:fun()
+---@field OnRep_RightFrontLegRotation:fun()
+---@field OnRep_LeftFrontLegRotation:fun()
+---@field OnRep_RightHindLegRotation:fun()
+---@field OnRep_LeftHindLegRotation:fun()
+---@field OnRep_FrontForeArmExtend:fun()
+---@field OnRep_FrontForeArmRotation:fun()
+---@field OnRep_FrontUpperArmRotation:fun()
+---@field SyncServerPoseToLocal:fun(ForceSync:bool)
+---@field HandleTargetFloat:fun(Cur:float,Tar:float):float
+---@field SyncPoseWhenOnRep:fun(AutonomousRot:FRotator,RepRot:FRotator):FRotator
+---@field ShouldForceSyncPoseByVec:fun(LocalVec:FVector,RepVec:FVector):bool
+---@field ShouldForceSyncPoseByRot:fun(LocalRot:FRotator,RepRot:FRotator):bool
+---@field CalcExtendPoseByInput:fun(InputRate:float,MechanicalArmType:EMechanicalArmType,AxisType:EMachanicalAxisType,DeltaTime:float,BlockStates:ULuaMapHelper,ShouldCheckBlock:bool):bool,ULuaMapHelper
+---@field CalcRotPoseByInput:fun(InputRate:float,MechanicalArmType:EMechanicalArmType,RotType:EMachanicalRotType,DeltaTime:float,BlockStates:ULuaMapHelper,ShouldCheckBlock:bool):bool,ULuaMapHelper
+---@field MakeAngleSimple:fun(InAngle:float):float
+---@field SetExtendByMechanicalArmType:fun(MechanicalArmType:EMechanicalArmType,InVector:FVector,PoseType:EExcavatorPoseType)
+---@field GetExtendByMechanicalArmType:fun(MechanicalArmType:EMechanicalArmType,PoseType:EExcavatorPoseType):FVector
+---@field SetRotationByMechanicalArmType:fun(MechanicalArmType:EMechanicalArmType,InRotator:FRotator,PoseType:EExcavatorPoseType)
+---@field GetRotationByMechanicalArmType:fun(MechanicalArmType:EMechanicalArmType,PoseType:EExcavatorPoseType):FRotator
+---@field SetExtendByInput:fun(InputRate:float,MechanicalArmType:EMechanicalArmType,RotType:EMachanicalAxisType,DeltaTime:float,OriginVector:FVector):bool,FVector
+---@field SetAngleByInput:fun(InputRate:float,MechanicalArmType:EMechanicalArmType,RotType:EMachanicalRotType,DeltaTime:float,OriginRotator:FRotator):bool,FRotator
+---@field CalcAngleByInput:fun(InputRate:float,MechanicalArmType:EMechanicalArmType,RotType:EMachanicalRotType,DeltaTime:float,OriginRotator:FRotator):FRotator,FRotator
+---@field GetExtendSpeed:fun(ArmType:EMechanicalArmType,AxisType:EMachanicalAxisType):float
+---@field GetRotationSpeed:fun(ArmType:EMechanicalArmType,RotType:EMachanicalRotType):float
+---@field OnRep_MechanicalArmServerAuthorizeMode:fun()
+---@field SetMechanicalArmServerAuthorizeMode:fun(NewServerAuth:bool)
+---@field GetBlockedMechanicalArmFromBlockState:fun(CurBlockStates:ULuaMapHelper,BlockDistanceThreshold:float):ULuaArrayHelper,ULuaMapHelper
+---@field GatherMechanicalArmSlowDownState:fun(CurBlockStates:ULuaMapHelper):ULuaMapHelper
+---@field TickCalcPoseWhenProfessionalThrowingReadyStateByInput:fun(DeltaTime:float,UseLocalInput:bool)
+---@field TickCalcPoseByInput:fun(DeltaTime:float,UseLocalInput:bool)
+---@field OnRep_CompressedArmRotationInput:fun()
+---@field IsLockingBucket:fun():bool
+---@field UploadHindLegInputToServer:fun(LeftHindLeg_PitchRate:float,LeftHindLeg_YawRate:float,RightHindLeg_PitchRate:float,RightHindLeg_YawRate:float,LeftHindClaw_PitchRate:float,RightHindClaw_PitchRate:float)
+---@field UploadFrontLegInputToServer:fun(LeftFrontLeg_PitchRate:float,LeftFrontLeg_YawRate:float,RightFrontLeg_PitchRate:float,RightFrontLeg_YawRate:float)
+---@field UploadArmExtendInputToServer:fun(ForeArm_ExtendRate:float)
+---@field UploadArmRotationInputToServer:fun(CompressedArmInput:int32)
+---@field HasAnyInput:fun(IgnoreAutoMove:bool):bool
+---@field TickUploadInput:fun(DeltaTime:float)
+---@field QueryPoseNew:fun(AutoMovePoseDetailWrapper:FAutoMovePoseDetailWrapper):ULuaArrayHelper
+---@field GetBoneInputLocation:fun(BoneIndex:int32,QueryOnly:bool):FVector
+---@field GetBoneInputRotation:fun(BoneIndex:int32,QueryOnly:bool):FRotator
+---@field UpdateExcavatorBoneTreeWithArmType:fun(ArmType:EMechanicalArmType,BlockStates:ULuaMapHelper,QueryOnly:bool,ForceUpdate:bool):bool
+---@field UpdateExcavatorBoneTree:fun(BonIndex:int32,BlockStates:ULuaMapHelper,QueryOnly:bool,ForceUpdate:bool):bool
+---@field UpdateShapeByBoneTree:fun()
+---@field UpdateBone:fun(BoneIndex:int32,BlockStates:ULuaMapHelper,QueryOnly:bool,ForceUpdate:bool):bool
+---@field MarkExcavatorBoneDirty:fun(BoneData:FExcavatorBone):FExcavatorBone
+---@field BackToNormalState:fun(Successed:bool)
+---@field ModyfyWeaponCollision:fun()
+---@field SetShapeTransform_AssumesLock:fun(ShapeIndex:int32,Transform:FTransform)
+---@field SetShapeTransform:fun(ShapeIndex:int32,Transform:FTransform)
+---@field GetArmOffset:fun(ArmType:EMechanicalArmType,InLocOffsetIndex:int32,QueryOnly:bool):FVector
+---@field GetArmRotation:fun(ArmType:EMechanicalArmType,InRotationIndex:int32,QueryOnly:bool):FRotator
+---@field DrawDebugAnimationShape:fun(DeltaTime:float)
+---@field RefrshCurrentAnimatedCollision:fun()
+---@field InitialQueryPose:fun(LocalPose:bool)
+---@field AnimatedCollision:fun(BlockStates:ULuaMapHelper,OutTransformWhenQueryOnly:ULuaArrayHelper,QueryOnly:bool):bool,ULuaArrayHelper
+---@field ShouldTickUpdateMechanicalArmControl:fun():bool
+---@field InitializeMechanicalArmShapeLocalTransformsArray:fun()
+---@field ClearRepInput:fun(InputType:int32)
+---@field ClearLocalInput:fun(InputType:int32)
+---@field GetSeatIndexControlType:fun(SeatIndex:int32):int32
+---@field GetLocalControlType:fun():int32
+---@field InitializeMechanicalArmMovingArray:fun()
+---@field SetMechanicalArmLocalMoving:fun(ArmType:EMechanicalArmType,NewMoving:bool,Autonomous:bool)
+---@field GetMechanicalArmLocalMoving:fun(ArmType:EMechanicalArmType,Autonomous:bool):bool
+---@field InitExcavatorComp:fun(InThrowPredictLineComp:UPredictLineComponent)
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field RefreshBoneTree:fun()
+---@field ExcavatorEditorMesh USkeletalMesh
+---@field ExcavatorPhysAsset UPhysicsAsset
+---@field ExcavatorWheelSetups ULuaArrayHelper
+---@field ThrowPredictLineComp UPredictLineComponent
+---@field MechanicalArmControlConfig ULuaArrayHelper
+---@field MechanicalArmShapeLocalTransforms ULuaArrayHelper
+---@field RepMechanicalArmLocalMoving ULuaArrayHelper
+---@field LocalMechanicalArmLocalMoving ULuaArrayHelper
+---@field CalcShouldCalcLocalFrameNumber uint32
+---@field CachedShouldCalcLocal int32
+---@field EmptyBlockStates ULuaMapHelper
+---@field ShapeIndex2MechanicalArmType ULuaMapHelper
+---@field HasInitMechanicalArmShapeLocalTransforms bool
+---@field DrawAnimationShape bool
+---@field UseNewMechanicalArmConfig bool
+---@field ExcavatorRootBone int32
+---@field ExcavatorBoneTree ULuaArrayHelper
+---@field ExcavatorArmType2NeedUpdateBoneIndex ULuaMapHelper
+---@field ShapeIndex2BoneIndex ULuaMapHelper
+---@field CachedExcavatorBoneTree ULuaArrayHelper
+---@field QueryExcavatorBoneTree ULuaArrayHelper
+---@field ExcavatorBoneTreeDirty bool
+---@field Local_UpperArm_PitchRate float
+---@field Local_Last_UpperArm_PitchRate float
+---@field Local_UpperArm_YawRate float
+---@field Local_Last_UpperArm_YawRate float
+---@field Local_ForeArm_PitchRate float
+---@field Local_Last_ForeArm_PitchRate float
+---@field Local_ForeArm_ExtendRate float
+---@field Local_Last_ForeArm_ExtendRate float
+---@field Local_Bucket_PitchRate float
+---@field Local_Last_Bucket_PitchRate float
+---@field Local_Bucket_RollRate float
+---@field Local_Last_Bucket_RollRate float
+---@field Local_LeftFrontLeg_PitchRate float
+---@field Local_Last_LeftFrontLeg_PitchRate float
+---@field Local_LeftFrontLeg_YawRate float
+---@field Local_Last_LeftFrontLeg_YawRate float
+---@field Local_RightFrontLeg_PitchRate float
+---@field Local_Last_RightFrontLeg_PitchRate float
+---@field Local_RightFrontLeg_YawRate float
+---@field Local_Last_RightFrontLeg_YawRate float
+---@field Local_LeftHindLeg_PitchRate float
+---@field Local_Last_LeftHindLeg_PitchRate float
+---@field Local_LeftHindLeg_YawRate float
+---@field Local_Last_LeftHindLeg_YawRate float
+---@field Local_RightHindLeg_PitchRate float
+---@field Local_Last_RightHindLeg_PitchRate float
+---@field Local_RightHindLeg_YawRate float
+---@field Local_Last_RightHindLeg_YawRate float
+---@field Local_LeftHindClaw_PitchRate float
+---@field Local_Last_LeftHindClaw_PitchRate float
+---@field Local_RightHindClaw_PitchRate float
+---@field Local_Last_RightHindClaw_PitchRate float
+---@field CompressedArmRotationInput int32
+---@field Rep_UpperArm_PitchRate float
+---@field Rep_UpperArm_YawRate float
+---@field Rep_ForeArm_PitchRate float
+---@field Rep_ForeArm_ExtendRate float
+---@field Rep_Bucket_PitchRate float
+---@field Rep_Bucket_RollRate float
+---@field Rep_LeftFrontLeg_PitchRate float
+---@field Rep_LeftFrontLeg_YawRate float
+---@field Rep_RightFrontLeg_PitchRate float
+---@field Rep_RightFrontLeg_YawRate float
+---@field Rep_LeftHindLeg_PitchRate float
+---@field Rep_LeftHindLeg_YawRate float
+---@field Rep_RightHindLeg_PitchRate float
+---@field Rep_RightHindLeg_YawRate float
+---@field Rep_LeftHindClaw_PitchRate float
+---@field Rep_RightHindClaw_PitchRate float
+---@field EnableControlUpBody bool
+---@field EnableControlDownBody bool
+---@field EnableControlClaw bool
+---@field PitchAngularSpeedNoBlock float
+---@field YawAngularSpeedNoBlock float
+---@field ExtendSpeedNoBlock float
+---@field PitchAngularSpeedWhenBlock float
+---@field YawAngularSpeedWhenBlock float
+---@field ExtendSpeedWhenBlock float
+---@field SlowDownAngularSpeedBlockDistanceThreshold float
+---@field MechanicalArmTypeShouldSlowDown ULuaArrayHelper
+---@field MechanicalArmServerAuthorizeMode bool
+---@field LastMechanicalArmTypeShouldSlowDown ULuaArrayHelper
+---@field YawLimit ULuaMapHelper
+---@field PitchLimit ULuaMapHelper
+---@field XExtendLimit ULuaMapHelper
+---@field ForceSyncAngleThreshold float
+---@field ForceSyncExtendThreshold float
+---@field ForceSyncPoseInterval float
+---@field ShouldForceSyncPose bool
+---@field Rep_FrontUpperArmRotation FRotator
+---@field Rep_FrontForeArmRotation FRotator
+---@field Rep_FrontForeArmExtend FVector
+---@field Rep_LeftHindLegRotation FRotator
+---@field Rep_RightHindLegRotation FRotator
+---@field Rep_LeftFrontLegRotation FRotator
+---@field Rep_RightFrontLegRotation FRotator
+---@field Rep_LeftHindClawRotation FRotator
+---@field Rep_RightHindClawRotation FRotator
+---@field Rep_BucketRotation FRotator
+---@field Autonomous_FrontUpperArmRotation FRotator
+---@field Autonomous_FrontForeArmRotation FRotator
+---@field Autonomous_FrontForeArmExtend FVector
+---@field Autonomous_LeftHindLegRotation FRotator
+---@field Autonomous_RightHindLegRotation FRotator
+---@field Autonomous_LeftFrontLegRotation FRotator
+---@field Autonomous_RightFrontLegRotation FRotator
+---@field Autonomous_LeftHindClawRotation FRotator
+---@field Autonomous_RightHindClawRotation FRotator
+---@field Autonomous_BucketRotation FRotator
+---@field Query_FrontUpperArmRotation FRotator
+---@field Query_FrontForeArmRotation FRotator
+---@field Query_FrontForeArmExtend FVector
+---@field Query_LeftHindLegRotation FRotator
+---@field Query_RightHindLegRotation FRotator
+---@field Query_LeftFrontLegRotation FRotator
+---@field Query_RightFrontLegRotation FRotator
+---@field Query_LeftHindClawRotation FRotator
+---@field Query_RightHindClawRotation FRotator
+---@field Query_BucketRotation FRotator
+---@field EnableBlockCheck bool
+---@field CheckShapeBlockConfigs ULuaArrayHelper
+---@field MaxBlockDistance float
+---@field OverlapAABBIgnoreDistance float
+---@field OverlapShapeIgnoreDistance float
+---@field bUseCompLocToCalcPenetration bool
+---@field FrameBeginBlockStates ULuaMapHelper
+---@field FrameEndBlockStates ULuaMapHelper
+---@field AutoMoveState FAutoMoveState
+---@field ResetPoseAutoMovePoseWrapper FAutoMovePoseDetailWrapper
+---@field CanCatchChar bool
+---@field CanCatchAirDrop bool
+---@field CatchAirDropSocket FName
+---@field CatchCharSocket FName
+---@field CatchRadius float
+---@field EanableAirCatch bool
+---@field AirCatchRadius float
+---@field AirCatchInterval float
+---@field BucketReadyToDigAutoMovePoseWrapper FAutoMovePoseWrapper
+---@field DigAutoMovePoseWrapper FAutoMovePoseWrapper
+---@field DigEndAutoMovePoseWrapper FAutoMovePoseWrapper
+---@field PourAutoMovePoseWrapper FAutoMovePoseWrapper
+---@field PourEndAutoMovePoseWrapper FAutoMovePoseWrapper
+---@field CatchAutoMovePoseWrapper FAutoMovePoseWrapper
+---@field ReleaseAutoMovePoseWrapper FAutoMovePoseWrapper
+---@field CatchEndAutoMovePoseWrapper FAutoMovePoseWrapper
+---@field DigStartPitch float
+---@field BucketShapeIndex int32
+---@field BucketShapeIndexWhenDigging int32
+---@field ShapeIndexToActiveWhenGrabedAirDrop int32
+---@field ShapeIndexToActiveWhenGrabedChar int32
+---@field GrabedChar ASTExtraBaseCharacter
+---@field GrabedAirDrop AAirDropBoxActor
+---@field PawnHasReleased bool
+---@field AirCatchTimer float
+---@field PourMoundXYDistanceThreshold float
+---@field PourMoundFindNewPourPointUpDis float
+---@field ExcavatorEasyInput_ForearmForwardOrBackwardCurve UCurveFloat
+---@field UpperArmBoneName FName
+---@field ForeArmBoneName FName
+---@field BucketBoneName FName
+---@field ExcavatorEasyInput_BucketShapeDigOverlapExtendOffset float
+---@field ExcavatorEasyInput_ShouldForeArmMoveToTargetAngle bool
+---@field ExcavatorEasyInput_ForeArmTargetAngle float
+---@field ShouldAutoReturnPoseWhenChangeToEasyInput bool
+---@field ChangeToEasyInputModeAutoMovePoseWrapper FAutoMovePoseDetailWrapper
+---@field BucketInputWhenFindingDigPosition float
+---@field UpperArmInputWhenFindingDigPosition float
+---@field UpperArmInputWhenFindingPourPosition float
+---@field EasyInputMode bool
+---@field ExcavatorState EExcavatorState
+---@field Rep_Arm_EasyForwardRate float
+---@field Local_Arm_EasyForwardRate float
+---@field Local_Last_Arm_EasyForwardRate float
+---@field BucketLocationWhenBeginDig FVector
+---@field ForeArmBoneRotationWhenBeginDig FRotator
+---@field UpperArmBoneRotationWhenBeginDig FRotator
+---@field LeftClawDownPoseWrapper FAutoMovePoseWrapper
+---@field LeftClawNormalPoseWrapper FAutoMovePoseWrapper
+---@field RightClawDownPoseWrapper FAutoMovePoseWrapper
+---@field RightClawNormalPoseWrapper FAutoMovePoseWrapper
+---@field LeftClawDownState bool
+---@field RightClawDownState bool
+---@field CopilotSeatIndex int32
+---@field TwoPersonOperationMode bool
+---@field EnableThrow bool
+---@field CanThrowChar bool
+---@field CanThrowAirdrop bool
+---@field CanThrowMound bool
+---@field ThrowPawnSpeed float
+---@field ThrowAirdropSpeed float
+---@field ThrowAirdropMaxSpeed float
+---@field ThrowMoundSpeed float
+---@field ThrowPitchLimit FMachanicalLimit
+---@field ThrowPitchAngularSpeed float
+---@field UpBodyBoneName FName
+---@field ThrowSpaceCheckBox UBoxComponent
+---@field HideCollisionShapeIndicesWhenThrow ULuaArrayHelper
+---@field ThrowPitch float
+---@field LastThrowPitch float
+---@field ThrowReadyAutoMovePoseWrapper FAutoMovePoseDetailWrapper
+---@field ThrowAutoMovePoseWrapper FAutoMovePoseDetailWrapper
+---@field ThrowEndAutoMovePoseWrapper FAutoMovePoseDetailWrapper
+---@field bInitExcavatorAudio bool
+---@field UpperArmMovingSfxLoop FSTExtraVehicleSfxLoop
+---@field ForeArmMovingSfxLoop FSTExtraVehicleSfxLoop
+---@field LegMovingSfxLoop FSTExtraVehicleSfxLoop
+---@field TireMovingSfxLoop FSTExtraVehicleSfxLoop
+---@field ClawMovingSfxLoop FSTExtraVehicleSfxLoop
+---@field DiggingSfxLoop FSTExtraVehicleSfxLoop
+---@field PouringSfxLoop FSTExtraVehicleSfxLoop
+---@field ExcavatorExtraAkComponent UAkComponent
+---@field NeedCreateExtraAkComponent bool
+---@field ExcavatorExtraAkComponentSocketName FName
+---@field Sfx_PlayUpperArmMoving UAkAudioEvent
+---@field Sfx_PlayForeArmMoving UAkAudioEvent
+---@field Sfx_PlayLegMoving UAkAudioEvent
+---@field Sfx_PlayTireMoving UAkAudioEvent
+---@field Sfx_PlayClawMoving UAkAudioEvent
+---@field Sfx_PlayDigging UAkAudioEvent
+---@field Sfx_PlayPouring UAkAudioEvent
+---@field Sfx_PlayDustFall UAkAudioEvent
+---@field Sfx_PlayDustDig UAkAudioEvent
+---@field Sfx_PlayThrow UAkAudioEvent
+---@field Sfx_PlayGrabChar UAkAudioEvent
+---@field Sfx_PlayGrabAirDrop UAkAudioEvent
+---@field ForceServerAuthWhenRunningMacros bool
+---@field Macros ULuaArrayHelper
+---@field CurRunningMacro FExcavatorMacro
+---@field CurRunningMacroPoseIndex int32
+---@field EnableDeformLandscape bool
+---@field DeformLandscapeRadius float
+---@field DeformLandscapeDepth float
+---@field DeformLandscapeDetectLength float
+---@field DestroyDestrctibleActorImpulse float

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLobbyAnimSwitchAvatarDelegate
+---@field Add:fun(Callback:fun(TempUID:FString,TempAvatarSuitID:int32,TempAvatarIDList:ULuaArrayHelper,TempPlayMontageAvatarList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TempUID:FString,TempAvatarSuitID:int32,TempAvatarIDList:ULuaArrayHelper,TempPlayMontageAvatarList:ULuaArrayHelper),DelegateWrapper:UObject)

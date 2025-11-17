@@ -1,0 +1,7 @@
+---@class FClientSettingBaseOnGameMode
+---@field BulletImpactFXTargetCullingByQualityLeveConfigList ULuaArrayHelper
+---@field DisableBulletTrackDeviceQualityLevelConfigList ULuaArrayHelper
+---@field DisableSimulateClientBulletImpactFXDeviceQualityLevelConfigList ULuaArrayHelper
+---@field bDisableSimulateClientBulletImpactFXOnlyForMonster bool
+---@field DisableSimulateClientMuzzleFXDeviceQualityLevelConfigList ULuaArrayHelper
+---@field HideBackpackWeaponDeviceQualityLevelConfigList ULuaArrayHelper

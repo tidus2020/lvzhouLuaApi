@@ -1,0 +1,2 @@
+---@class UNavMeshRegionReplaceBuildLevelBlockRandom:UNavMeshRegionReplaceBuildPreProcess
+---@field RandomLevelBlockID int32

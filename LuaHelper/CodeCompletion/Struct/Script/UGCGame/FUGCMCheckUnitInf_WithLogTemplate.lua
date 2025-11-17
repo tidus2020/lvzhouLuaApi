@@ -1,0 +1,1 @@
+---@class FUGCMCheckUnitInf_WithLogTemplate

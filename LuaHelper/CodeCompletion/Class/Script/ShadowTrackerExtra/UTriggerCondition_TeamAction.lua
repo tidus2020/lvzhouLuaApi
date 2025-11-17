@@ -1,0 +1,6 @@
+---@class UTriggerCondition_TeamAction:UTriggerCondition_Task
+---@field SetTeamActionConditionType:fun(ActionConditionType:ETaskTeamActionConditionType,TimeIntervalForSameEmote:float)
+---@field TeamActionConditionType ETaskTeamActionConditionType
+---@field TimeIntervalForSameEmotion float
+---@field EmoteIDUniqueSet ULuaSetHelper
+---@field AreaIDUniqueSet ULuaSetHelper

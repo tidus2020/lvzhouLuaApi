@@ -1,0 +1,4 @@
+---@class USensitiveArchiveEditor:UBlueprintFunctionLibrary
+---@field Save fun(Data:UArchiveData,FileName:FString):bool
+---@field Load fun(FileName:FString):UArchiveData
+---@field CreateArchiveData fun():UArchiveData

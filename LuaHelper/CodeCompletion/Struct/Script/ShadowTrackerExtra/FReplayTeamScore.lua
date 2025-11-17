@@ -1,0 +1,3 @@
+---@class FReplayTeamScore
+---@field RedTeamScore int32
+---@field BlueTeamScore int32

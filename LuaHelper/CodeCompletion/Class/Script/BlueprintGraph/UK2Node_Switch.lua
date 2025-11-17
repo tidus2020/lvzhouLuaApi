@@ -1,0 +1,4 @@
+---@class UK2Node_Switch:UK2Node
+---@field bHasDefaultPin uint8
+---@field FunctionName FName
+---@field FunctionClass UClass

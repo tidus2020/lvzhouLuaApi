@@ -1,0 +1,11 @@
+---@class USTExtraGlobalData:UBlueprintFunctionLibrary
+---@field GetLobbyWeaponID:fun(UID:FString):int32
+---@field SetLobbyWeaponID:fun(UID:FString,WeaponID:int32)
+---@field GetEmoteSetting:fun(UID:FString):bool
+---@field SetEmoteSetting:fun(UID:FString,bNotAutoPlay:int32)
+---@field CurVersionNumber:fun():FString
+---@field STExtraGlobalDataInstance fun():USTExtraGlobalData
+---@field GMData FGM
+---@field GameMap EGameMap
+---@field bIsUpdateRCityWeather bool
+---@field FilterEmptyCurve bool

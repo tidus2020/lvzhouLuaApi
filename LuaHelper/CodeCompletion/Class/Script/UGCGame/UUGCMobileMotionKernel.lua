@@ -1,0 +1,53 @@
+---@class UUGCMobileMotionKernel:UObject
+---@field GetScaleLowerThreshold:fun():FVector
+---@field GetScaleUpperThreshold:fun():FVector
+---@field GetMotionCenter:fun(ReturnValue:FTransform)
+---@field ReposMotion:fun(MotionIndex:int32)
+---@field GetLuaModule:fun():FString
+---@field GetInstantaneousDeltaTransform:fun(Schedule:float,OutInstantaneous:FTransform,OutNextInterval:FTransform):FTransform:FTransform
+---@field SetKernalFlowData:fun(WorldTime:double,FlowData:FUGCMobileMotionKernelFlowData)
+---@field GetKernalFlowData:fun():FUGCMobileMotionKernelFlowData
+---@field BeginInterpolation:fun()
+---@field ApplyToDisplay:fun(Schedule:float,DeltaTime:float)
+---@field GetTransformOnSchedule:fun(Schedule:float,OutTransform:FTransform):FTransform
+---@field GetLocationAndRotationOnSchedule:fun(Schedule:float,Location:FVector,Rotation:FQuat):FVector:FQuat
+---@field TickToNext:fun(WorldTime:double)
+---@field IsMoving:fun():bool
+---@field SetVariableMotionState:fun(MotionIndex:int32,MotionConfig:FUGCMobileMotionConfigData,StartStopData:FUGCMobileMotionStartStopFlowData,State:EUGCMobileMotionState)
+---@field SetPendulumState:fun(MotionIndex:int32,MotionConfig:FUGCMobileMotionConfigData,StartStopData:FUGCMobileMotionStartStopFlowData,State:EUGCMobileMotionState)
+---@field SetMotionState:fun(MotionConfig:FUGCMobileMotionConfigData,Forward:bool,Start:bool,NeedCalculateTickValue:bool)
+---@field ResetMotion:fun(MotionIndex:int32)
+---@field ResetMotionState:fun(ConfigList:ULuaArrayHelper,MotionStateList:ULuaArrayHelper,StartStopDataList:ULuaArrayHelper)
+---@field GetTarget:fun():USceneComponent
+---@field InitMotionKernel:fun(ControlTarget:USceneComponent,ConfigDataList:ULuaArrayHelper,EnableInterpolation:bool,TickInterval:float,InitWorldTime:double,InTransformer:UUGCMobileTransformer,InAuxiliaryData:FUGCMobileMotionAuxiliaryData)
+---@field Target USceneComponent
+---@field bEnableInterpolation bool
+---@field MotionTickInterval float
+---@field MotionTickInterval_Half float
+---@field MotionWorldTime double
+---@field RelativeTransform FTransform
+---@field NextRelativeTransform FTransform
+---@field LocalMoveVelocity FVector
+---@field ParentCoordinateMoveVelocity FVector
+---@field LocalRotateVelocity FVector
+---@field ParentCoordinateRotateVelocity FVector
+---@field EnableLocalMoveCount int32
+---@field EnableParentCoordinateMoveCount int32
+---@field EnableLocalRotateCount int32
+---@field EnableParentCoordinateRotateCount int32
+---@field LocalMoveTickValue FVector
+---@field ParentCoordinateMoveTickValue FVector
+---@field LocalRotateTickValue FVector
+---@field ParentCoordinateRotateTickValue FVector
+---@field PendulumArray ULuaArrayHelper
+---@field EnablePendulumCount int32
+---@field VariableMotionArray ULuaArrayHelper
+---@field EnableVariableCount int32
+---@field Transformer UUGCTransformer
+---@field MotionCenter FTransform
+---@field ScaleUpperThreshold FVector
+---@field ScaleLowerThreshold FVector
+---@field bInterpolating bool
+---@field InterpolationSchedule float
+---@field InterpolationDeltaTrans FTransform
+---@field InitTransform FTransform

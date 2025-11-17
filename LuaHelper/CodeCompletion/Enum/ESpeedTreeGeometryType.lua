@@ -1,0 +1,6 @@
+---@class ESpeedTreeGeometryType
+---@field STG_Branch int32
+---@field STG_Frond int32
+---@field STG_Leaf int32
+---@field STG_FacingLeaf int32
+---@field STG_Billboard int32

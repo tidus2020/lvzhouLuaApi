@@ -1,0 +1,10 @@
+---@class FSTExtraAnimFM_Horse_ADS
+---@field b_IsLocalScoping_ADS bool
+---@field e_WeaponState_ADS EFreshWeaponStateType
+---@field f_AccmulateFMRate_ADS float
+---@field b_AccmulateFMRate_ADS bool
+---@field b_AccmulateFMRateReal_ADS bool
+---@field b_AccmulateFMRateMax_ADS bool
+---@field AimAnimBSParam_ADS FRotator
+---@field f_ScopeAimRotation FRotator
+---@field f_IsAccmulateRateThrshold float

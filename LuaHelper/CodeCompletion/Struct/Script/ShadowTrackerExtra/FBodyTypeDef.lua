@@ -1,0 +1,3 @@
+---@class FBodyTypeDef
+---@field UpThreshold int32
+---@field DownThreshold int32

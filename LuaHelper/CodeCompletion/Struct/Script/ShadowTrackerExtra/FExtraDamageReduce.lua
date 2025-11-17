@@ -1,0 +1,3 @@
+---@class FExtraDamageReduce
+---@field AvatarPosition EAvatarDamagePosition
+---@field DamageReduceScale float

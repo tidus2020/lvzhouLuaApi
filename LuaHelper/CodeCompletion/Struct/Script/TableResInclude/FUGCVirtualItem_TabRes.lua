@@ -1,0 +1,15 @@
+---@class FUGCVirtualItem_TabRes
+---@field ItemID int32
+---@field ItemName FString
+---@field ItemType int32
+---@field ItemSubType int32
+---@field MaxCount int32
+---@field WeightforOrder int32
+---@field BigWorldBackpackTab FString
+---@field ItemBigIcon_n FName
+---@field ItemSmallIcon_n FName
+---@field ItemDesc FString
+---@field ItemQuality int32
+---@field TimeLimitType int32
+---@field ExTime FString
+---@field ValidHours int32

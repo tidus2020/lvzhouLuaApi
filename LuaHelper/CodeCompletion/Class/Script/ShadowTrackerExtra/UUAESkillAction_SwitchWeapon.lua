@@ -1,0 +1,8 @@
+---@class UUAESkillAction_SwitchWeapon:USTExtraBuffAction
+---@field WeaponSlot ESurviveWeaponPropSlot
+---@field SwitchBackWhenFinish bool
+---@field bUseAnimation bool
+---@field bForceFinishPreviousSwitch bool
+---@field bIgnoreState bool
+---@field bDSForceSwitch bool
+---@field DelayFrames int32

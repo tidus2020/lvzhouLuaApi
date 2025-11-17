@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActivityUIShow
+---@field Add:fun(Callback:fun(UIIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(UIIndex:int32),DelegateWrapper:UObject)

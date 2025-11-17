@@ -1,0 +1,15 @@
+---@class UMediaPlaylist:UObject
+---@field Replace:fun(Index:int32,Replacement:UMediaSource):bool
+---@field RemoveAt:fun(Index:int32):bool
+---@field Remove:fun(MediaSource:UMediaSource):bool
+---@field Num:fun():int32
+---@field Insert:fun(MediaSource:UMediaSource,Index:int32)
+---@field GetRandom:fun(OutIndex:int32):UMediaSource,int32
+---@field GetPrevious:fun(InOutIndex:int32):UMediaSource,int32
+---@field GetNext:fun(InOutIndex:int32):UMediaSource,int32
+---@field Get:fun(Index:int32):UMediaSource
+---@field AddUrl:fun(Url:FString):bool
+---@field AddFile:fun(FilePath:FString):bool
+---@field Add:fun(MediaSource:UMediaSource):bool
+---@field Loop uint8
+---@field Items ULuaArrayHelper

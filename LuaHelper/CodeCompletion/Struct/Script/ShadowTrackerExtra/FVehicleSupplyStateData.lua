@@ -1,0 +1,5 @@
+---@class FVehicleSupplyStateData
+---@field VehicleSupplyState ESTVehicleSupply
+---@field fSupplyStartStamp float
+---@field fCurSupplyEffectTime float
+---@field fCurSupplyCDTime float

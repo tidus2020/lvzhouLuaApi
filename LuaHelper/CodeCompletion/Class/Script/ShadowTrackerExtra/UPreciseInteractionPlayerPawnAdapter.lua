@@ -1,0 +1,4 @@
+---@class UPreciseInteractionPlayerPawnAdapter:UPreciseInteractionAdapter
+---@field CollectionBehavior:fun(CollectionWrapper:FInteractBehaviorWrapper,TargetCharacter:ASTExtraBaseCharacter,TraceCharacter:ASTExtraBaseCharacter,Interactor:UObject):FInteractBehaviorWrapper
+---@field GetOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field bUseVisibilityDetection bool

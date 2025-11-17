@@ -1,0 +1,17 @@
+---@class EMsgType
+---@field EMsg_GMEnterActive int32
+---@field EMsg_GMExitActive int32
+---@field EMsg_GMEnterReady int32
+---@field EMsg_GMExitReady int32
+---@field EMsg_GMEnterFight int32
+---@field EMsg_GMExitFight int32
+---@field EMsg_GMEnterFinish int32
+---@field EMsg_GMExit int32
+---@field EMsg_PCGotoFight int32
+---@field EMsg_PCGotoPlane int32
+---@field EMsg_PCGotoParachuteJump int32
+---@field EMsg_PCGotoParachuteOpen int32
+---@field EMsg_PCDie int32
+---@field EMsg_PCRespawn int32
+---@field EMsg_PCGotoExPlane int32
+---@field EMsg_ClearParachuteImmediately int32

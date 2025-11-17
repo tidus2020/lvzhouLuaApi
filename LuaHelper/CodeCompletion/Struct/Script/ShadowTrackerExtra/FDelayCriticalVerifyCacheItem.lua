@@ -1,0 +1,11 @@
+---@class FDelayCriticalVerifyCacheItem
+---@field CacheWorldTime float
+---@field Shooter ASTExtraCharacter
+---@field ShootWeapon ASTExtraShootWeapon
+---@field HitUploadData FBulletHitInfoUploadData
+---@field LocalShootHitData FLocalShootHitData
+---@field ShooterCurrentStates uint64
+---@field ShooterClientLoc FVector
+---@field CacheShooterDSLoc FVector
+---@field CacheVictimDSLoc FVector
+---@field bCacheIsWeakNetwork bool

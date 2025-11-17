@@ -1,0 +1,22 @@
+---@class FWeaponAttachmentConfig
+---@field AttachmentName FText
+---@field AttachmentSocketType EWeaponAttachmentSocketType
+---@field SubSlot EWeaponSubSlotType
+---@field IsExtendMaxBulletNumInOneClip bool
+---@field ExtendMaxBulletNumInOneClipID int32
+---@field IsSilencer bool
+---@field IsFireSuppressor bool
+---@field IsCompensator bool
+---@field IsSightDefaultColor bool
+---@field WeaponAttachmentAttrModifys ULuaArrayHelper
+---@field SpecialWeaponAttachmentAttrModifysMap ULuaMapHelper
+---@field WeaponAttachmentDescs ULuaArrayHelper
+---@field socketTypeToName ULuaMapHelper
+---@field MeshPackage FWeaponMeshCfg
+---@field replacementWeapon ULuaArrayHelper
+---@field AttachmentAnimList ULuaArrayHelper
+---@field AttachmentAnimListClass ULuaArrayHelper
+---@field ParentID FItemDefineID
+---@field UseSightCrossHairDistance bool
+---@field SightMaterialCrossHairDistance float
+---@field SightCircleRadius float

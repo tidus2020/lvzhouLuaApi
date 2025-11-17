@@ -1,0 +1,4 @@
+---@class UUniversalTaskActionNodeBlueprint:UUniversalTaskActionNode
+---@field GetPinNumberBlueprint:fun():int32
+---@field GetPinDescByPinIndexBlueprint:fun(Index:int32):FString
+---@field ExecuteActionBlueprint:fun():bool

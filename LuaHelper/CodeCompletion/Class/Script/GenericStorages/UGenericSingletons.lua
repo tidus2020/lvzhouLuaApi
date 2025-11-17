@@ -1,0 +1,3 @@
+---@class UGenericSingletons:UBlueprintFunctionLibrary
+---@field GetSingletonImpl fun(Class:UClass,WorldContextObject:UObject,bCreate:bool,RegClass:UClass):UObject
+---@field Singletons ULuaMapHelper

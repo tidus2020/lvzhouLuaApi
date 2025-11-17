@@ -1,0 +1,8 @@
+---@class ECustomSimpleFlyingDirType
+---@field CustomSimpleFlyingDir_CharacterForward int32
+---@field CustomSimpleFlyingDir_CharacterForwardWithAcc int32
+---@field CustomSimpleFlyingDir_AccelerationDir int32
+---@field CustomSimpleFlyingDir_SpecifyDirection int32
+---@field CustomSimpleFlyingDir_SpecifyLocation int32
+---@field CustomSimpleFlyingDir_AccelerationAdditive int32
+---@field CustomSimpleFlyingDir_Reserve int32

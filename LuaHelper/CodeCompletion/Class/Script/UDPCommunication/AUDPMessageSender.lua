@@ -1,0 +1,11 @@
+---@class AUDPMessageSender:AActor
+---@field AddMessage:fun(InMessage:FString):FString
+---@field UDPSendMessages:fun(data:FUDPMessageData):bool,FUDPMessageData
+---@field InitializeSender:fun(SocketID:int32,UGCMessageRPort:int32,UGCMessageVPort:int32):FString
+---@field DefaultIP FString
+---@field DefaultPort int32
+---@field DefaultServerPort int32
+---@field DefaultSocketName FString
+---@field DefaultBufferSize int32
+---@field MaxMessagesNumPerSend int32
+---@field MaxMessagesCacheSize int32

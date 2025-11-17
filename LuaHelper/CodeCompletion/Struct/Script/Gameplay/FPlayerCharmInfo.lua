@@ -1,0 +1,6 @@
+---@class FPlayerCharmInfo
+---@field CharmValue int32
+---@field CharmLevel int32
+---@field SeasonId int32
+---@field AllowViewCharmValue bool
+---@field AllowOtherViewCharmValue bool

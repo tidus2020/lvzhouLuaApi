@@ -1,0 +1,7 @@
+---@class FPickUpGlobalDataTableRow
+---@field SurvivePickUpGlobalCategory ESurvivePickUpGlobalCategory
+---@field SmallProfileImage FSlateBrush
+---@field LargerProfileImage FSlateBrush
+---@field Name FString
+---@field Description FString
+---@field DisplayPriority int32

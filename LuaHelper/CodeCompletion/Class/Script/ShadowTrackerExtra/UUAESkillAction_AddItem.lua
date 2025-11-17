@@ -1,0 +1,4 @@
+---@class UUAESkillAction_AddItem:UUAESkillAction
+---@field ItemID int32
+---@field Count int32
+---@field bUndoRemove bool

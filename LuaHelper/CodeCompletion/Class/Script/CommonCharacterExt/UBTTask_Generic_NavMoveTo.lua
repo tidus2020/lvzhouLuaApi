@@ -1,0 +1,4 @@
+---@class UBTTask_Generic_NavMoveTo:UBTTask_BlackboardBase
+---@field StopRadius FCustomBlackboardProperty_Float
+---@field StopRadiusIncludesAgentRadius FCustomBlackboardProperty_Bool
+---@field StopRadiusIncludesGoalRadius FCustomBlackboardProperty_Bool

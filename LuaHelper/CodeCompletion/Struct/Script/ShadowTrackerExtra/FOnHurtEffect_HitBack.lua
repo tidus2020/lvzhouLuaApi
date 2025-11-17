@@ -1,0 +1,6 @@
+---@class FOnHurtEffect_HitBack
+---@field HorizontalSpeed float
+---@field VerticalSpeed float
+---@field HorizontalFriction float
+---@field Duration float
+---@field Priority int32

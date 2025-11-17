@@ -1,0 +1,7 @@
+---@class FLinearDriveConstraint
+---@field PositionTarget FVector
+---@field VelocityTarget FVector
+---@field XDrive FConstraintDrive
+---@field YDrive FConstraintDrive
+---@field ZDrive FConstraintDrive
+---@field bEnablePositionDrive uint8

@@ -1,0 +1,4 @@
+---@class FGMPFramePairItemsInfo
+---@field FramePairItemsName FString
+---@field CallNum int32
+---@field Probability float

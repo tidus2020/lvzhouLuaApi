@@ -1,0 +1,3 @@
+---@class FPlayerPersistentAttribute
+---@field GameAttribute FGameAttributeContainer
+---@field AttributeValue float

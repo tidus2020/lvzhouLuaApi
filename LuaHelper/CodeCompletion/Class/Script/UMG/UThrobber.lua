@@ -1,0 +1,11 @@
+---@class UThrobber:UWidget
+---@field SetAnimateOpacity:fun(bInAnimateOpacity:bool)
+---@field SetAnimateVertically:fun(bInAnimateVertically:bool)
+---@field SetAnimateHorizontally:fun(bInAnimateHorizontally:bool)
+---@field SetNumberOfPieces:fun(InNumberOfPieces:int32)
+---@field NumberOfPieces int32
+---@field bAnimateHorizontally bool
+---@field bAnimateVertically bool
+---@field bAnimateOpacity bool
+---@field PieceImage_DEPRECATED USlateBrushAsset
+---@field Image FSlateBrush

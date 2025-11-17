@@ -1,0 +1,2 @@
+---@class UObjectPropertyCompareComponent:UObjectPropertyCompareBase
+---@field CompareActionList ULuaArrayHelper

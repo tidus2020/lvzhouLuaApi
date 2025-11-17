@@ -1,0 +1,3 @@
+---@class FRespawnMachinePair
+---@field ID int32
+---@field Transform FTransform

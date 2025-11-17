@@ -1,0 +1,3 @@
+---@class ESOperateVehicle
+---@field EEnterVehicle int32
+---@field EExitVehicle int32

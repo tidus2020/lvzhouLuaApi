@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnTargetBeginFaced
+---@field Add:fun(Callback:fun(Sender:UFacingTargetComponent,FacingTarget:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UFacingTargetComponent,FacingTarget:AActor),DelegateWrapper:UObject)

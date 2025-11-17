@@ -1,0 +1,13 @@
+---@class FCampPlayerData
+---@field UID FName
+---@field PlayerKey uint32
+---@field PlayerName FName
+---@field PlatformGender uint8
+---@field CampID uint8
+---@field Index int32
+---@field TeamID uint8
+---@field IdxInTeam uint8
+---@field Dead uint8
+---@field Spectator uint8
+---@field Kill int32
+---@field Logout uint8

@@ -1,0 +1,3 @@
+---@class UActorFilter_PawnHasState:UActorFilter
+---@field PawnState ULuaArrayHelper
+---@field MaskPrivate uint64

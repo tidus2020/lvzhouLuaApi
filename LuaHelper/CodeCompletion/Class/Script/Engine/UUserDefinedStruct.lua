@@ -1,0 +1,6 @@
+---@class UUserDefinedStruct:UScriptStruct
+---@field Status EUserDefinedStructureStatus
+---@field PrimaryStruct UUserDefinedStruct
+---@field ErrorMessage FString
+---@field EditorData UObject
+---@field Guid FGuid

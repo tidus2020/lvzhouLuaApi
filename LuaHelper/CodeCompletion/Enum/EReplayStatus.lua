@@ -1,0 +1,5 @@
+---@class EReplayStatus
+---@field NeedInstall int32
+---@field Installed int32
+---@field Downloading int32
+---@field DownloadingPause int32

@@ -1,0 +1,17 @@
+---@class FAsianPlayerRecord
+---@field Earnpoints ULuaMapHelper
+---@field TotalEarnpoints int32
+---@field LosePoints ULuaMapHelper
+---@field TargetCircle ULuaMapHelper
+---@field DestroyedTargetNum ULuaMapHelper
+---@field MaxVelocity float
+---@field FinishScoreTime ULuaMapHelper
+---@field FinishStageTime ULuaMapHelper
+---@field FinishGameTime float
+---@field EarnpointsByTargetType ULuaMapHelper
+---@field DestroyedTargetNumByTargetType ULuaMapHelper
+---@field TargetNumByWeapon ULuaMapHelper
+---@field TargetCenterNumByWeapon ULuaMapHelper
+---@field TargetDistanceByTargetType ULuaMapHelper
+---@field VehicleAverageVelocityPerStage ULuaMapHelper
+---@field HitRatePerStage ULuaMapHelper

@@ -1,0 +1,18 @@
+---@class EInspectedOperation
+---@field EIO_None int32
+---@field EIO_PoseSwitch int32
+---@field EIO_Climb int32
+---@field EIO_SwitchWeapon int32
+---@field EIO_OpenDoor int32
+---@field EIO_Rescue int32
+---@field EIO_Picth int32
+---@field EIO_PickItem int32
+---@field EIO_ThrowItem int32
+---@field EIO_UseItem int32
+---@field EIO_GrenadeSwitch int32
+---@field EIO_GrenadeThrow int32
+---@field EIO_MeleeAttack int32
+---@field EIO_EnterVehicle int32
+---@field EIO_ExitVehicle int32
+---@field EIO_VehiclePicth int32
+---@field EIO_VehicleChangeSeat int32

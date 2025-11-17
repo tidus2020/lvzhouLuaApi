@@ -1,0 +1,31 @@
+---@class UOverlapCheckAreaComponent:UActorComponent
+---@field IsValidCheckSide:fun():bool
+---@field RemoveIgnoreActor:fun(Ignore:AActor):int32 @生效范围：S; 移除忽略的Actor列表; @param Ignores 要移除的Actor列表
+---@field AddIgnoreActors:fun(Ignores:ULuaArrayHelper) @生效范围：S; 添加要忽略的Actor列表; @param Ignores 要添加的Actor列表
+---@field SetCheckType:fun(NewCheckType:EAreaOverlapCheckType,InIgnoreActorList:ULuaArrayHelper)
+---@field GetCachedActor:fun(OutActor:ULuaArrayHelper):ULuaArrayHelper
+---@field StopCheck:fun() @生效范围：S; 停止检测
+---@field StartCheck:fun(InIgnoreActorList:ULuaArrayHelper,bStopIfStarted:bool) @生效范围：S; 开始检测
+---@field CheckOverlapActor:fun(DeltaTime:float) @生效范围：S; 触发一次区域重叠检测
+---@field bAutoStartCheck bool
+---@field CheckType EAreaOverlapCheckType
+---@field CheckSide EOverlapCheckSide
+---@field ObjectTypes ULuaArrayHelper
+---@field ChannelTypes ULuaArrayHelper
+---@field OverlapComponentSelector FActorComponentSelector
+---@field OverlapComponentCache UPrimitiveComponent
+---@field OnOverlapCheckChange ULuaMulticastDelegateOnOverlapCheckChange
+---@field bNotifyOverlapActorPerCheck bool
+---@field OnOverlapCheck ULuaMulticastDelegateOnOverlapCheck
+---@field OnChangeCheckState ULuaMulticastDelegateOnChangeCheckState
+---@field CurrentCheckState EAreaOverlapCheckState
+---@field bStopCheckWhenHibernation bool
+---@field bComponentHibernation bool
+---@field bCallingStatOrStopInHibernation bool
+---@field bLogicStartCheck bool
+---@field StartCheckMethodInEventMode ECheckAreaCompStartCheckMethodInEventMode
+---@field CheckTime float
+---@field bStatic bool
+---@field CacheActorList ULuaArrayHelper
+---@field IgnoreActorList ULuaArrayHelper
+---@field EventOverlapActors FOverlapActorArray

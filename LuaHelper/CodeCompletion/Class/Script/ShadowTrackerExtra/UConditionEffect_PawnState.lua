@@ -1,0 +1,6 @@
+---@class UConditionEffect_PawnState:UConditionEffect
+---@field PawnStateAllNeedList ULuaArrayHelper
+---@field PawnStateNeedList ULuaArrayHelper
+---@field PawnStateFatalList ULuaArrayHelper
+---@field PawnStateAvailableList ULuaArrayHelper
+---@field PawnStateExactNeedList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPawnStateLeaveWithRefHandler
+---@field Add:fun(Callback:fun(SelfRef:ASTExtraCharacter,SelfPlayerKey:int64,state:EPawnState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelfRef:ASTExtraCharacter,SelfPlayerKey:int64,state:EPawnState),DelegateWrapper:UObject)

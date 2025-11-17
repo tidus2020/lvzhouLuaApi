@@ -1,0 +1,8 @@
+---@class UEnvQueryGenerator_BlueprintBase:UEnvQueryGenerator
+---@field GetQuerier:fun():UObject
+---@field AddGeneratedActor:fun(GeneratedActor:AActor)
+---@field AddGeneratedVector:fun(GeneratedVector:FVector)
+---@field DoItemGeneration:fun(ContextLocations:ULuaArrayHelper)
+---@field GeneratorsActionDescription FText
+---@field Context UClass
+---@field GeneratedItemType UClass

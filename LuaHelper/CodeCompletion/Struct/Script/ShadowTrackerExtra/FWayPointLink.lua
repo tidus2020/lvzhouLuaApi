@@ -1,0 +1,3 @@
+---@class FWayPointLink
+---@field NextPointID int32
+---@field Weight int32

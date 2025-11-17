@@ -1,0 +1,6 @@
+---@class EChainState
+---@field ChainState_None int32
+---@field ChainState_FlyOut int32
+---@field ChainState_Wait int32
+---@field ChainState_FlyBack int32
+---@field ChainState_FlyBackAlone int32

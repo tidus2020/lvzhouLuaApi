@@ -1,0 +1,3 @@
+---@class FBackpackItemCommonRecvProdConfig
+---@field ReceiverConfig FBackpackItemCommonRecvProdConfig_Recv
+---@field ProviderConfig FBackpackItemCommonRecvProdConfig_Prod

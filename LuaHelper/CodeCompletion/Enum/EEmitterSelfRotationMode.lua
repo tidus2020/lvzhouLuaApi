@@ -1,0 +1,4 @@
+---@class EEmitterSelfRotationMode
+---@field SelfRotateAroundX int32
+---@field SelfRotateAroundY int32
+---@field SelfRotateAroundZ int32

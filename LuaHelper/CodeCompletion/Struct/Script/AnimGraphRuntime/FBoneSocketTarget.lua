@@ -1,0 +1,4 @@
+---@class FBoneSocketTarget
+---@field bUseSocket bool
+---@field BoneReference FBoneReference
+---@field SocketReference FSocketReference

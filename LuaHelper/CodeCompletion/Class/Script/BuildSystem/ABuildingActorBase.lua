@@ -1,0 +1,39 @@
+---@class ABuildingActorBase:AActor
+---@field SpawnDestroyParticle fun(bSpawnParticle:bool,loc:FTransform,DestroyBuildingEffectPath:FSoftObjectPath,world:UWorld,LifeSpan:float)
+---@field GetBuildID:fun():int32
+---@field OnBuildingActorDamaged:fun(health:float)
+---@field HandleBuildingTakeAnyDamage:fun(DamagedActor:AActor,Damage:float,DamageType:UDamageType,InstigatedBy:AController,DamageCauser:AActor)
+---@field VisibilitySkipTypes ULuaArrayHelper
+---@field WorldSnapSetup FBuildingActorWorldSnapSetup
+---@field DebugHealthDistance float
+---@field DebugHealthOffset FVector
+---@field ProhibitedActorTemplateList ULuaArrayHelper
+---@field ProhibitedActorTags ULuaArrayHelper
+---@field ProhibitedComponentTags ULuaArrayHelper
+---@field PickLocationIgnoreActorTags ULuaArrayHelper
+---@field PickLocationIgnoreComponentTags ULuaArrayHelper
+---@field bIsOverlapIgnoreOwner bool
+---@field OverlapIgnoreActorTags ULuaArrayHelper
+---@field OverlapIgnoreComponentTags ULuaArrayHelper
+---@field AttachSocket FName
+---@field EnableAttachTypes ULuaArrayHelper
+---@field PreBuildingEffectPath FSoftObjectPath
+---@field PreBuildingEffectOffset FTransform
+---@field CanBuildUnderWater bool
+---@field bEnableUnderWaterDetection bool
+---@field bShouldSnapToWorldGrid bool
+---@field UnderWaterMaxBuildDepth float
+---@field DestroyedParticleTransformOffset FTransform
+---@field DestroyBuildingEffectPath FSoftObjectPath
+---@field DestroyEffectLifeSpan float
+---@field ActorCollisionBoxExtern FVector
+---@field ActorCollisionBoxCenter FVector
+---@field Health float
+---@field TraceStartOffset FVector
+---@field MaxDeviation float
+---@field MaxTraceDepth float
+---@field bDoQuadTrace bool
+---@field ConstructingMode EBuildingActorConstructingMode
+---@field bCollisionChannelCheck bool
+---@field CheckCollisionChannel ECollisionChannel
+---@field CheckCollisionRespon ULuaMapHelper

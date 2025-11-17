@@ -1,0 +1,5 @@
+---@class TargetEffectType
+---@field None int32
+---@field SpeedUp int32
+---@field AddOil int32
+---@field AddWeaponBullet int32

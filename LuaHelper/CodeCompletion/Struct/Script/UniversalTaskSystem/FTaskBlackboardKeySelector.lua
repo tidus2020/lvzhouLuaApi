@@ -1,0 +1,2 @@
+---@class FTaskBlackboardKeySelector
+---@field SelectedKeyName FName

@@ -1,0 +1,13 @@
+---@class UBTTask_WheeledVehicleMoveTo:UBTTaskNode
+---@field bUseNavigationSystemWhenOffRoad bool
+---@field MinRequiredThrottleChange float
+---@field MinRequiredSteeringChange float
+---@field bUseHandbrakeWhenTurning bool
+---@field HandbrakeSteeringThreshold float
+---@field bBrakeWhenTurning bool
+---@field BrakeWhenTurningSpeedThreshold float
+---@field TargetAcceptableRadius float
+---@field NavPointAcceptableRadius float
+---@field TargetKey FBlackboardKeySelector
+---@field NavPathKey FBlackboardKeySelector
+---@field CurrentNavPathIndexKey FBlackboardKeySelector

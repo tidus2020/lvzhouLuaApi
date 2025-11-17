@@ -1,0 +1,4 @@
+---@class FAkAudioEventTrackKey
+---@field Time float
+---@field AkAudioEvent UAkAudioEvent
+---@field EventName FString

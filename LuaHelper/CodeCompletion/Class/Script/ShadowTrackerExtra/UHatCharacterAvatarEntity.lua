@@ -1,0 +1,3 @@
+---@class UHatCharacterAvatarEntity:UCharacterAvatarEntity
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field ApplyAnimation:fun()

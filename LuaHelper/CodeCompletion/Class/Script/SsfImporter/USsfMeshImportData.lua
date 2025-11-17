@@ -1,0 +1,4 @@
+---@class USsfMeshImportData:USsfAssetImportData
+---@field bImportMeshLODs uint8
+---@field NormalImportMethod ESsfNormalImportMethod
+---@field NormalGenerationMethod ESsfNormalGenerationMethod

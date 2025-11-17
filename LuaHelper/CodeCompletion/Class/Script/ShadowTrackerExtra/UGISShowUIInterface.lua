@@ -1,0 +1,3 @@
+---@class UGISShowUIInterface:UInterface
+---@field OnSetActor:fun(InActor:AActor)
+---@field OnCustomMessage:fun(InMessage:FString)

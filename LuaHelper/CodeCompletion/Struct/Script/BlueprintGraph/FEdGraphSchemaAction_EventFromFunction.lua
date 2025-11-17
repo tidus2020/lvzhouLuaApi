@@ -1,0 +1,2 @@
+---@class FEdGraphSchemaAction_EventFromFunction
+---@field SignatureFunction UFunction

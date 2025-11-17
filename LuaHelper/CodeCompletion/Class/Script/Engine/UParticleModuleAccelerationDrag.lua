@@ -1,0 +1,3 @@
+---@class UParticleModuleAccelerationDrag:UParticleModuleAccelerationBase
+---@field DragCoefficient_DEPRECATED UDistributionFloat
+---@field DragCoefficientRaw FRawDistributionFloat

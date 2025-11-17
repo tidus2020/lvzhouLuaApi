@@ -1,0 +1,17 @@
+---@class UAiDevWidget:UUserWidget
+---@field OnGmButtonClick:fun()
+---@field OnPreLoadMap:fun(MapName:FString)
+---@field OnGameStateEnd:fun()
+---@field DoGmListRefreshed:fun()
+---@field OnGmListRefreshed:fun()
+---@field AddFeedBackMsg fun(Msg:FString)
+---@field UpdateDeliveryInfo fun(InInfo:FString)
+---@field HideAiDebugUI fun()
+---@field ShowAiDebugUI fun(InContex:APlayerController)
+---@field InfoPanel UCanvasPanel
+---@field TimeStr UTextBlock
+---@field GmPanel UAiDevGm
+---@field GmButton UButton
+---@field PawnInfoClass UClass
+---@field InfoWidgets ULuaMapHelper
+---@field FetchAgent UGmListFetch

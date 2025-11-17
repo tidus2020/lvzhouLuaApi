@@ -1,0 +1,3 @@
+---@class UInGameReconnectingInterface:UInterface
+---@field RecoverStatusAfterReconnecting:fun()
+---@field RetriveDataAfterReconnecting:fun()

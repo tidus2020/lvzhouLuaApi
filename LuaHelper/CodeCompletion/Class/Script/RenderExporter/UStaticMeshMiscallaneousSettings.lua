@@ -1,0 +1,2 @@
+---@class UStaticMeshMiscallaneousSettings:UConfigSectionBase
+---@field ScreenSizePerLOD ULuaMapHelper

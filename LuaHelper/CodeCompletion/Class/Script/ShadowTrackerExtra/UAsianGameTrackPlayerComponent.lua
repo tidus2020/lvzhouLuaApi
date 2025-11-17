@@ -1,0 +1,12 @@
+---@class UAsianGameTrackPlayerComponent:UActorComponent
+---@field OnActorExitedAsianGameTrackDynamicDelegate__DelegateSignature:fun(Sender:UAsianGameTrackPlayerComponent,Track:UAsianGameTrackComponent,Actor:AActor)
+---@field OnActorEnteredAsianGameTrackDynamicDelegate__DelegateSignature:fun(Sender:UAsianGameTrackPlayerComponent,Track:UAsianGameTrackComponent,Actor:AActor)
+---@field CharacterLocationTolerance float
+---@field SetOfAsianGameTracks ULuaSetHelper
+---@field STExtraPlayerControllerToLocations ULuaMapHelper
+---@field STExtraPlayerControllerToEnteredAsianGameTracks ULuaMapHelper
+---@field STExtraPlayerControllerToLastEnteredAsianGameTracks ULuaMapHelper
+---@field STExtraPlayerControllerToExitedAsianGameTracks ULuaMapHelper
+---@field bConsumingOrProducing uint8
+---@field OnActorEnteredAsianGameTrackDynamicDelegate ULuaMulticastDelegateOnActorEnteredAsianGameTrackDynamicDelegate
+---@field OnActorExitedAsianGameTrackDynamicDelegate ULuaMulticastDelegateOnActorExitedAsianGameTrackDynamicDelegate

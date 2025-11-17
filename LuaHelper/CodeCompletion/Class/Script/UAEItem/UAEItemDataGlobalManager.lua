@@ -1,0 +1,8 @@
+---@class UAEItemDataGlobalManager:UDataAsset
+---@field FetchUGCItemData:fun(ItemPath:FString,OutUGCItemData:FUGCItemData):bool,FUGCItemData
+---@field FetchUGCItemDataByItemID:fun(ItemID:FName,OutUGCItemData:FUGCItemData):bool,FUGCItemData
+---@field UGCItemMap ULuaMapHelper
+---@field ItemNameToDatas ULuaMapHelper
+---@field ItemIDToItemName ULuaMapHelper
+---@field ItemHandleClassToItemID ULuaMapHelper
+---@field ItemWrapperClassToItemID ULuaMapHelper

@@ -1,0 +1,5 @@
+---@class FObjectAssetData
+---@field ObjectRef UObject
+---@field CookRule ETableAssetCookRule
+---@field Version FString
+---@field Description FString

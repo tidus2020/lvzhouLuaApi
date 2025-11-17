@@ -1,0 +1,8 @@
+---@class UModelStator_SaStat:UModelStatorBase
+---@field ReportConfig ULuaMapHelper
+---@field DefaultReportConfig FSaStateReportConfig
+---@field SoundSearchTimeThres float
+---@field SoundSearchSucTimeSpan float
+---@field HitDataLookBackTime float
+---@field HitDistanceTimeThres float
+---@field BadPickUpTime float

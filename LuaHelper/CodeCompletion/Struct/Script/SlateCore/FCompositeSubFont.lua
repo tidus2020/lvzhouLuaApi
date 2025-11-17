@@ -1,0 +1,4 @@
+---@class FCompositeSubFont
+---@field CharacterRanges ULuaArrayHelper
+---@field Cultures FString
+---@field EditorName FName

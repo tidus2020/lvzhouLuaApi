@@ -1,0 +1,4 @@
+---@class EPEBuffOcclusionHighlightType
+---@field EPEBuffOcclusionHighlightType_Causer int32 @ 透视类型
+---@field EPEBuffOcclusionHighlightType_CauserCamp int32 @ 透视类型
+---@field EPEBuffOcclusionHighlightType_All int32 @ 透视类型

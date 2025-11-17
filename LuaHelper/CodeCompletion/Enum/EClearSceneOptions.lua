@@ -1,0 +1,4 @@
+---@class EClearSceneOptions
+---@field NoClear int32
+---@field HardwareClear int32
+---@field QuadAtMaxZ int32

@@ -1,0 +1,7 @@
+---@class EFormatArgumentType
+---@field Int int32
+---@field UInt int32
+---@field Float int32
+---@field Double int32
+---@field Text int32
+---@field Gender int32

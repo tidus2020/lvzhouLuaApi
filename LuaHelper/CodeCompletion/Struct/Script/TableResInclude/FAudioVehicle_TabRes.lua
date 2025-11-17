@@ -1,0 +1,7 @@
+---@class FAudioVehicle_TabRes
+---@field Id FString
+---@field minValue int32
+---@field maxValue int32
+---@field Value int32
+---@field Isopen int32
+---@field Distance int32

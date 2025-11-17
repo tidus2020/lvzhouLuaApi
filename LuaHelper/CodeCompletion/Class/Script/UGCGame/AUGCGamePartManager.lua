@@ -1,0 +1,16 @@
+---@class AUGCGamePartManager:AActor
+---@field GetLoadedGameParts:fun():ULuaSetHelper
+---@field IsGamePartPending:fun(GamePartName:FName):bool
+---@field IsGamePartLoaded:fun(GamePartName:FName):bool
+---@field IsGamePartQueued:fun(GamePartName:FName):bool
+---@field IsDALoaded:fun():bool
+---@field LoadGamePartFromNames:fun(GamePartNames:ULuaArrayHelper)
+---@field LoadGamePartsFromDA:fun(Path:FSoftObjectPath,DA:UUGCGameModeGeneralDataAsset)
+---@field ActiveGameParts ULuaArrayHelper
+---@field DA UUGCGameModeGeneralDataAsset
+---@field QueuedGameParts ULuaMapHelper
+---@field LoadedGameParts ULuaMapHelper
+---@field GamePartGlobalActors ULuaMapHelper
+---@field ProcessedPCs ULuaSetHelper
+---@field GameMode AUAEGameMode
+---@field GamePartDirectories ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FAnchors
+---@field Minimum FVector2D
+---@field Maximum FVector2D

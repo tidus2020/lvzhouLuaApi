@@ -1,0 +1,3 @@
+---@class ULuaDelegateGetEnterVelocityDelegate
+---@field Add:fun(Callback:fun(CharacterOwner:ACharacter,MovementInstance:UCustomMovementBase,MoveTime:float,DeltaTime:float,ReturnValue:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CharacterOwner:ACharacter,MovementInstance:UCustomMovementBase,MoveTime:float,DeltaTime:float,ReturnValue:FVector),DelegateWrapper:UObject)

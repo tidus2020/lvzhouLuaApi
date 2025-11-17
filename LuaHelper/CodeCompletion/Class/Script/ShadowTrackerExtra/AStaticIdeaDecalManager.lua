@@ -1,0 +1,4 @@
+---@class AStaticIdeaDecalManager:AIdeaDecalManagerBase
+---@field Root USceneComponent
+---@field StaticIdeaDecalActors ULuaArrayHelper
+---@field StaticDecalMats ULuaMapHelper

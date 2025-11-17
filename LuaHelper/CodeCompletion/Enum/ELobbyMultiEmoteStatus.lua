@@ -1,0 +1,5 @@
+---@class ELobbyMultiEmoteStatus
+---@field Preparing int32
+---@field Playing int32
+---@field Paused int32
+---@field Stopped int32

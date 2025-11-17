@@ -1,0 +1,47 @@
+---@class MobileEditor_EventManage_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field On_ComboBox_Sorting_GenerateSelectWidget_0:fun(Item:FString):UWidget
+---@field On_ComboBox_Sorting_GenerateWidget_0:fun(Item:FString):UWidget
+---@field CanvasPanel_2 UCanvasPanel
+---@field CanvasPanel_CheckList UCanvasPanel
+---@field CanvasPanel_Empty UCanvasPanel
+---@field CanvasPanel_EventDirection UCanvasPanel
+---@field CanvasPanel_Filter UCanvasPanel
+---@field CanvasPanel_IPX UCanvasPanel
+---@field CanvasPanel_Sort UCanvasPanel
+---@field CanvasPanel_TabSearch UCanvasPanel
+---@field ComboBox_Group_BP ComboBox_Group_BP_C
+---@field ComboBox_Sorting UComboBoxString
+---@field DX_Chicken_C_0 DX_Chicken_C
+---@field DX_Chicken_C_1 DX_Chicken_C
+---@field EditableText_Search UEditableText
+---@field EnumTextBlock UTextBlock
+---@field HorizontalBox_Tab UHorizontalBox
+---@field MobileEditor_ExecuteShape MobileEditor_ExecuteObject_Tab_UIBP_C
+---@field MobileEditor_ItemEvent MobileEditor_RoundEvent_Tab_UIBP_C
+---@field NewButton_Close UNewButton
+---@field NewButton_Filter UNewButton
+---@field NewButton_FilterClose UButton
+---@field NewButton_Global UNewButton
+---@field NewButton_Goods UNewButton
+---@field NewButton_Help UNewButton
+---@field NewButton_TabSearch UNewButton
+---@field NewButton_TabSearchDelete UNewButton
+---@field NewButton_Teaching UNewButton
+---@field ReuseListSp_SearchGoods ReuseListSp_C
+---@field ReuseListSp_Shape ReuseListSp_C
+---@field ScaleBox_IPX UScaleBox
+---@field ScrollBoxList_Global UScrollBox
+---@field ScrollBoxList_GlobalSearch UScrollBox
+---@field Switcher_EventDirection UWidgetSwitcher
+---@field Switcher_Global UWidgetSwitcher
+---@field TextBlock_Filter UTextBlock
+---@field TextBlock_FilterNum UTextBlock
+---@field TextBlock_SearchEmptyTips UTextBlock
+---@field UGCM_ComboBox_CheckList UGCM_ComboBox_CheckList_UIBP_C
+---@field WidgetSwitcher_Filter UWidgetSwitcher
+---@field WidgetSwitcher_Global UWidgetSwitcher
+---@field WidgetSwitcher_Goods UWidgetSwitcher
+---@field WidgetSwitcher_List UWidgetSwitcher
+---@field WidgetSwitcher_Shape UWidgetSwitcher
+---@field ComboBoxItemClass UClass

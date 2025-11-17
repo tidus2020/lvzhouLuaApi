@@ -1,0 +1,4 @@
+---@class ESTVehicleSupply
+---@field EVehicleNone int32
+---@field EVehicleSupplying int32
+---@field EVehicleSupplyCD int32

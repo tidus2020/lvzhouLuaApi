@@ -1,0 +1,1 @@
+---@class WeaponAnimList_PistolWithShieldADS_P92_C:UUAECharacterAnimListComponent

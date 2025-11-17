@@ -1,0 +1,3 @@
+---@class EPhotonDestructibleVolumeType
+---@field PhotonDestructibleVolume_SurfaceMerge int32
+---@field PhotonDestructibleVolume_SurfaceMoveOutOfBP int32

@@ -1,0 +1,3 @@
+---@class FPreSetViewTargetToPlayerInfo
+---@field DextinPlayerKey uint32
+---@field TriggerTime float

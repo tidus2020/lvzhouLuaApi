@@ -1,0 +1,2 @@
+---@class FSkillAction_ShowUIData
+---@field bBroadToOtherPlayer bool

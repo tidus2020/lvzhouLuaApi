@@ -1,0 +1,7 @@
+---@class UCampModeComp:UCampModeCompBase
+---@field SetPCInfoOnLogin:fun(PC:ASTExtraPlayerController)
+---@field LeaveSpectator:fun(PlayerKey:uint32)
+---@field EnterSpectator:fun(PlayerKey:uint32)
+---@field UpdatePlayerKilled:fun(KillerPlayerKey:int64,KilledPlayerKey:int64)
+---@field PlayerLogout:fun(PC:APlayerController)
+---@field PlayerLogin:fun(PC:APlayerController)

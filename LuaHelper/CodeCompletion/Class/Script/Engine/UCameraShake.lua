@@ -1,0 +1,31 @@
+---@class UCameraShake:UObject
+---@field ReceiveStopShake:fun(bImmediately:bool)
+---@field ReceiveIsFinished:fun():bool
+---@field ReceivePlayShake:fun(Scale:float)
+---@field BlueprintUpdateCameraShake:fun(DeltaTime:float,Alpha:float,POV:FMinimalViewInfo,ModifiedPOV:FMinimalViewInfo):FMinimalViewInfo
+---@field bSingleInstance uint8
+---@field OscillationDuration float
+---@field OscillationBlendInTime float
+---@field OscillationBlendOutTime float
+---@field RotOscillation FROscillator
+---@field LocOscillation FVOscillator
+---@field FOVOscillation FFOscillator
+---@field AnimPlayRate float
+---@field AnimScale float
+---@field AnimBlendInTime float
+---@field AnimBlendOutTime float
+---@field RandomAnimSegmentDuration float
+---@field Anim UCameraAnim
+---@field Anims ULuaArrayHelper
+---@field bRandomAnimSegment uint8
+---@field RandomFinalIntenseScaleRange FVector2D
+---@field RandomFinalIntenseScaleRange_X FVector2D
+---@field RandomFinalIntenseScaleRange_Y FVector2D
+---@field RandomFinalIntenseScaleRange_Z FVector2D
+---@field RandomFinalIntenseScaleRange_Yaw FVector2D
+---@field RandomFinalIntenseScaleRange_Pitch FVector2D
+---@field RandomFinalIntenseScaleRange_Roll FVector2D
+---@field CameraOwner APlayerCameraManager
+---@field ShakeScale float
+---@field OscillatorTimeRemaining float
+---@field AttenuationFloatCurve UCurveFloat

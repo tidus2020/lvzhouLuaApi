@@ -1,0 +1,5 @@
+---@class FLoobyMarketSuperHighConfig
+---@field MarketHighMesh USkeletalMesh
+---@field MarketHighMaterialList ULuaArrayHelper
+---@field MarketHighMeshDstTag FString
+---@field SpecialMachineCondition int8

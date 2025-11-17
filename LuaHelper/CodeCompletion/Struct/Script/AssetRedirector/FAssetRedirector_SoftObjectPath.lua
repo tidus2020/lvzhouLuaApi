@@ -1,0 +1,3 @@
+---@class FAssetRedirector_SoftObjectPath
+---@field OriginalObject FSoftObjectPath
+---@field RedirectedObject FSoftObjectPath

@@ -1,0 +1,4 @@
+---@class UClassReferenceExpression:UExpressionBase
+---@field SetClass fun(ptr:FBlockyLuaHandle,klass:FBlockyLuaHandle)
+---@field GetClass fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateClassReferenceExpression fun(klass:FBlockyLuaHandle):FBlockyLuaHandle

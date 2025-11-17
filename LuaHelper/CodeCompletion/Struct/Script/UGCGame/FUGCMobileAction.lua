@@ -1,0 +1,12 @@
+---@class FUGCMobileAction
+---@field UUID uint32
+---@field PublishersToFollow ULuaArrayHelper
+---@field bIsGlobalAction uint8
+---@field bIsEnable uint8
+---@field bForbidBindMulti uint8
+---@field ActionCategory FName
+---@field WrapperClassPath FString
+---@field Wrapper UUGCMobileActionWrapper
+---@field OuterObject UObject
+---@field bHiddenInGame uint8
+---@field bOwnTheWrapper uint8

@@ -1,0 +1,3 @@
+---@class FStringCurve
+---@field DefaultValue FString
+---@field Keys ULuaArrayHelper

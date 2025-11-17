@@ -1,0 +1,4 @@
+---@class UProxyWidget:UCanvasPanel
+---@field Space USpacer
+---@field CustomWidget UUserWidget
+---@field ContainerWidget TScriptInterface

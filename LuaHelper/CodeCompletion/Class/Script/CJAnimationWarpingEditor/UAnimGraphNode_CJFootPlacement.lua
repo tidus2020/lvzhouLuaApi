@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_CJFootPlacement:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_CJFootPlacement

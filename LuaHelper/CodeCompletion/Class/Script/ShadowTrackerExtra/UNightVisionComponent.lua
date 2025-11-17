@@ -1,0 +1,7 @@
+---@class UNightVisionComponent:UStaticMeshComponent
+---@field SetActivate:fun(_IsActivate:bool)
+---@field TPPRelativeTransform FTransform
+---@field FPPRelativeTransform FTransform
+---@field ScopeRelativeTransform FTransform
+---@field AutoSizeRelativeTransform FTransform
+---@field AutoSizeScaleRate FVector

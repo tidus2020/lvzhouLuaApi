@@ -1,0 +1,2 @@
+---@class USelfReferenceExpression:UExpressionBase
+---@field CreateSelfReferenceExpression fun():FBlockyLuaHandle

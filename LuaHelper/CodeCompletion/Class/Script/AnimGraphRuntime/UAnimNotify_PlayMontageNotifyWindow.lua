@@ -1,0 +1,2 @@
+---@class UAnimNotify_PlayMontageNotifyWindow:UAnimNotifyState
+---@field NotifyName FName

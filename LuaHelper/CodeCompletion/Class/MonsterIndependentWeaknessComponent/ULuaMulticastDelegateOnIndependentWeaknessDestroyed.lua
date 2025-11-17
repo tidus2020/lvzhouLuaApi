@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnIndependentWeaknessDestroyed
+---@field Add:fun(Callback:fun(WeaknessBone:FName,WeaknessPosition:EAvatarDamagePosition,WeaknessEffectTime:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeaknessBone:FName,WeaknessPosition:EAvatarDamagePosition,WeaknessEffectTime:float),DelegateWrapper:UObject)

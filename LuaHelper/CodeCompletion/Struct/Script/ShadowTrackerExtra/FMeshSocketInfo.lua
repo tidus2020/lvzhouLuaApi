@@ -1,0 +1,4 @@
+---@class FMeshSocketInfo
+---@field SpecialMachineCondition FNetRoleAndQualitySelector
+---@field bUsePCMeshConfigCollection bool
+---@field MeshSocketInfoArray ULuaArrayHelper

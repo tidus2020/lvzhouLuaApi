@@ -1,0 +1,3 @@
+---@class FUGCMobileActorPropertyChangedProxy
+---@field bHasInit bool
+---@field PropertyChangedHandleFuncMap ULuaMapHelper

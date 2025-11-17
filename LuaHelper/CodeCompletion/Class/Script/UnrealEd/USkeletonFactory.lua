@@ -1,0 +1,2 @@
+---@class USkeletonFactory:UFactory
+---@field TargetSkeletalMesh USkeletalMesh

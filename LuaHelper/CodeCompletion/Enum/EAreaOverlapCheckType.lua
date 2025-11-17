@@ -1,0 +1,3 @@
+---@class EAreaOverlapCheckType
+---@field AreaOverlapCheckType_Tick int32
+---@field AreaOverlapCheckType_Event int32

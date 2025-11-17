@@ -1,0 +1,4 @@
+---@class UBigWorldFollowPointInterface:UInterface
+---@field FindNearByPoint:fun(BaseCharacter:ASTExtraBaseCharacter,FinalTargetPointActor:AActor,ScenePoints:ULuaArrayHelper,FollowPointMode:FFollowPointMode,OutLocation:FVector,Radius:float,TryFindLocNum:uint8):bool,ULuaArrayHelper,FFollowPointMode,FVector
+---@field GetFollowPointMode:fun(FollowPointMode:FFollowPointMode):FFollowPointMode
+---@field GetScenePoint:fun(ScenePoints:ULuaArrayHelper):ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class EFeaturePackDetailLevel
+---@field Standard int32
+---@field High int32

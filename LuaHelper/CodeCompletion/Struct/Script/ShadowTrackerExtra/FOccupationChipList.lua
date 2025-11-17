@@ -1,0 +1,2 @@
+---@class FOccupationChipList
+---@field ChipIDList ULuaArrayHelper

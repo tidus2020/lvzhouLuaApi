@@ -1,0 +1,26 @@
+---@class UCACRule_CheckMoveLine:UCheckAimCheatRule
+---@field InputTouchRepeat:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchEnd:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field InputTouchBegin:fun(FingerIndex:ETouchIndex,Location:FVector,force:float)
+---@field UpdateProcessTouchList:fun()
+---@field UpdateControllerInputEvent:fun()
+---@field TickScreenTouchMoveCheating:fun(DeltaTime:float)
+---@field EndScreenTouchMoveCheating:fun()
+---@field InitScreenTouchMoveCheating:fun()
+---@field TickCACRule_CheckMoveLine:fun(DeltaTime:float)
+---@field EndCACRule_CheckMoveLine:fun()
+---@field InitCACRule_CheckMoveLine:fun()
+---@field IsOpenCACRule_CheckMoveLine:fun():bool
+---@field bIsBindInputEvent bool
+---@field MoveTouchMax int32
+---@field FrameProcessTouchCount int32
+---@field HitCheatingCount int32
+---@field HitCheatingFrameCount int32
+---@field HitCheatingTimeInterval float
+---@field TouchMoveSizeSquared float
+---@field TouchMoveFuzzyTolerance float
+---@field TouchMoveFuzzyValue float
+---@field TouchMoveFuzzyValueDestin float
+---@field TouchMap ULuaMapHelper
+---@field ProcessTouchList ULuaArrayHelper
+---@field HitCheatingTouchList ULuaArrayHelper

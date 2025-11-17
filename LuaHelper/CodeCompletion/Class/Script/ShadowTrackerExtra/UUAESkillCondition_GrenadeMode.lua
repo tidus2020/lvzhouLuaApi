@@ -1,0 +1,2 @@
+---@class UUAESkillCondition_GrenadeMode:UUAESkillCondition
+---@field GrenadeMode EThrowGrenadeMode

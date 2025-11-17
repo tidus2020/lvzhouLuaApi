@@ -1,0 +1,4 @@
+---@class USceneThumbnailInfo:UThumbnailInfo
+---@field OrbitPitch float
+---@field OrbitYaw float
+---@field OrbitZoom float

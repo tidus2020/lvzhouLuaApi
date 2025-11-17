@@ -1,0 +1,178 @@
+---@class UNewFPPControllerComponent:UActorComponent
+---@field GetGameEnableNewFPPMode:fun():bool
+---@field GetEnableNewFPPMode:fun():bool
+---@field HandleFreeCameraRotation:fun(HandleNewFPPCamera:UNewFPPCameraComponent,FreeCameraDeltaRotation:FRotator):FRotator
+---@field HandleProcessViewRotation:fun(CameraManager:ASTPlayerCameraManager,ViewRotation:FRotator):FRotator
+---@field ResetTPPMeshVisible:fun(InputCharacter:ASTExtraBaseCharacter)
+---@field RefreshTPPMeshVisible:fun(InputCharacter:ASTExtraBaseCharacter)
+---@field RefreshFPPMeshVisible:fun(InputCharacter:ASTExtraBaseCharacter)
+---@field RecordAllMeshVisible:fun(InputCharacter:ASTExtraBaseCharacter)
+---@field OnCharacterPoseChange:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState)
+---@field OnCharacterDoubleVaultEnd:fun(MSGCharacter:ASTExtraBaseCharacter)
+---@field OnCharacterDoubleVaultInterrupt:fun()
+---@field OnCharacterDoubleVaultStateChange:fun(MSGCharacter:ASTExtraBaseCharacter)
+---@field HandlePostUpdateAvatarMeshCastShadow:fun()
+---@field SetTPPMeshRenderInMainPass:fun(InputCharacter:ASTExtraBaseCharacter,bRender:bool)
+---@field SetTPPMeshFlex:fun(InputCharacter:ASTExtraBaseCharacter,bFlex:bool)
+---@field OnWeaponAvatarLoadFinish:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field OnCharacterAvatarLoadFinish:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field HandleAvatarEquiped:fun(SlotType:int32,IsEquipped:bool)
+---@field HandleAvatarMeshChange:fun(ChangeEventFrom:UAvatarComponent)
+---@field HandleFPPAvatarMeshChange:fun(InTargetSlot:EAvatarSlotType,InAvatarFuncBranch_NewFPP:UAvatarFuncBranch_NewFPP)
+---@field GetTPPAvatarMappingMesh:fun():USkeletalMeshComponent
+---@field SetFPPShadowEnabled:fun(bEnabled:bool)
+---@field HideWeaponMeshAndShowWhenPoseReady:fun(Weapon:ASTExtraWeapon)
+---@field GetFPPLayerFovCurrent:fun():float
+---@field GetFPPLayerFov:fun():float
+---@field ResetFPPLayerFov:fun()
+---@field SetFPPLayerFov:fun(InFOV:float)
+---@field UpdateFPPMeshAdditive:fun()
+---@field OnHandleWeaponAttachmentIDChange:fun(IDListAdd:ULuaArrayHelper,IDListRemove:ULuaArrayHelper)
+---@field OnHandleWeaponHandleChange:fun(InWeapon:ASTExtraWeapon,SocketType:EWeaponAttachmentSocketType,IsEquipped:bool)
+---@field OnHandleAngleChange:fun(InType:uint8,IsOnlyTurn:bool,InstanceID:int64)
+---@field OnPlayerRecycled:fun(InRecycledActor:AActor,bPersistentPool:bool)
+---@field OnPostViewTargetChange:fun(NewTarget:AActor,PrevTarget:AActor)
+---@field OnEnterLandEvent:fun()
+---@field OnPostLocalEquipWeaponEvent:fun(IsEquip:bool,SelfRef:AActor,Weapon:ASTExtraWeapon)
+---@field OnPawnStateLeaveEvent:fun(state:EPawnState)
+---@field OnPawnStateEnterEvent:fun(state:EPawnState)
+---@field OnHandleReplayFinishLoading:fun()
+---@field OnHandleReplayChangeViewTarget:fun()
+---@field OnAfterSetViewTarget:fun(InNewCharacter:ASTExtraBaseCharacter)
+---@field OnHandleRepIsSpectating:fun(InIsSpectating:bool)
+---@field OnHandleSpectatorChange:fun()
+---@field OnRepNewPawn:fun(newPawn:APawn)
+---@field CleanCameraBlendData:fun(InForce:bool)
+---@field BindControlledWeapon:fun(InNewWeapon:ASTExtraWeapon)
+---@field BindPlayerCharacter:fun(InNewCharacter:ASTExtraBaseCharacter)
+---@field BindWatchingCharacter:fun(InNewCharacter:ASTExtraBaseCharacter)
+---@field UpdateMeshOffsetInViewPortCurve:fun()
+---@field HandleControlPanelSwitchNewFPPMode:fun(bIsNewFpp:bool)
+---@field ForceUpdateAnimListData:fun(Character:ASTExtraBaseCharacter)
+---@field IsLockTPPMode:fun():bool
+---@field IsDisableNewFPPFlag:fun(InIgnoreFlag:FName):bool
+---@field CleanDisableNewFPPFlag:fun()
+---@field SetDisableNewFPPFlag:fun(InDisableFlag:FName,InDisable:bool)
+---@field UpdateDisableNewFPPState:fun(ViewCharacter:ASTExtraBaseCharacter)
+---@field HandleDisableNewFPPStateChange:fun(bDisable:bool)
+---@field HandleVaultStateChange:fun(bIsVault:bool)
+---@field CheckCanNewFPPMeshTickInNoRender:fun(InputCharacter:ASTExtraBaseCharacter,UpperMesh:USkeletalMeshComponent):bool
+---@field RefreshNewFPPMeshTickRate:fun(InputCharacter:ASTExtraBaseCharacter,NeedTick:bool,ForceUpdateTime:float)
+---@field SetNewFPPMeshTickEnabled:fun(Character:ASTExtraBaseCharacter,bTickEnabled:bool,LockAnimUpdateRate:float)
+---@field InitializeNewFPPMesh:fun(Character:ASTExtraBaseCharacter)
+---@field SwitchOldFPPCoverAnimMode:fun(ViewCharacter:ASTExtraBaseCharacter,bEnterOldFPPCoverMode:bool)
+---@field SetOldFPPAnimMeshOffset:fun(OldAnimMeshTransform:FTransform)
+---@field SwitchNewFPPModeFromOldFPP:fun(bIsOpen:bool)
+---@field SwitchOldFPPAnim_TickFlush:fun(bEnterOldFPPAnim:bool,bOldFPPAnimMode_AttachHead:bool,OldAnimMeshTransform:FTransform)
+---@field SwitchOldFPPAnim:fun(ViewCharacter:ASTExtraBaseCharacter,bEnterOldFPPAnim:bool,bOldFPPAnimMode_AttachHead:bool)
+---@field SwitchNewFPPMode:fun(bIsOpen:bool,bForce:bool)
+---@field SwitchNewFPPLayerRender:fun(ViewCharacter:ASTExtraBaseCharacter,bEnableLayer:bool)
+---@field SwitchNewFPPWeaponSkMesh:fun(ViewCharacter:ASTExtraBaseCharacter,bEnterNewFPP:bool)
+---@field SwitchNewFPPWeapon:fun(ViewCharacter:ASTExtraBaseCharacter,bEnterNewFPP:bool)
+---@field SwitchNewFPPMesh:fun(ViewCharacter:ASTExtraBaseCharacter,bEnterNewFPP:bool)
+---@field GetPawnAttachMesh:fun(ViewCharacter:ASTExtraBaseCharacter,Weapon:ASTExtraWeapon):UMeshComponent
+---@field LeaveNewFPPCameraMode:fun(ViewCharacter:ASTExtraBaseCharacter)
+---@field EnterNewFPPCameraMode_Internal:fun(ViewCharacter:ASTExtraBaseCharacter,SpringArmToActive:USpringArmComponent,CameraPossessName:FName,CameraToActive:UCameraComponent,CameraPossessAttachComp:USceneComponent):FName
+---@field CanEnterNewFPPCameraMode:fun(ViewCharacter:ASTExtraBaseCharacter):bool
+---@field RefreshFPPModeConfig:fun()
+---@field OnRepPlayerState_Character:fun(InPlayerState:ASTExtraPlayerState)
+---@field OnRepPlayerState:fun()
+---@field OnUserQualitySettingChanged:fun(renderlevel:int32)
+---@field GetFPPArmSkinWeightMap:fun():ULuaArrayHelper
+---@field CustomRemoveTickPrerequisiteComponent:fun(InSourceComp:UActorComponent,InRequestComp:UActorComponent)
+---@field CustomAddTickPrerequisiteComponent:fun(InSourceComp:UActorComponent,InRequestComp:UActorComponent)
+---@field OnPreSwitchNewFPP__DelegateSignature:fun()
+---@field SpringArmTag FName
+---@field FPPLayerFov float
+---@field FPPLayerFovCurrent float
+---@field AdditiveSightMap ULuaMapHelper
+---@field MeshOffsetInViewPortCurve UCurveVector
+---@field EnableScopeLeaveOffset bool
+---@field AngledSightID int32
+---@field DefaultFppMesh USkeletalMesh
+---@field HideMeshMaterialIns UMaterialInstance
+---@field CurrentWeaponAttachIDList ULuaArrayHelper
+---@field OnPreSwitchNewFPP_Delegate ULuaMulticastDelegateOnPreSwitchNewFPP_Delegate
+---@field OwnerPlayerController ASTExtraPlayerController
+---@field NewFPPCamera UNewFPPCameraComponent
+---@field NewFPPSpringArm UNewFPPSpringArmComponent
+---@field bIsInNewFPPMode bool
+---@field bIsInTPPMeshMode bool
+---@field bIsInOldFPPAnimMode bool
+---@field bIsInOldFPPAnimMode_AttachHead bool
+---@field bIsInForceNewFPPMode bool
+---@field OldFPPAnimMode_MeshOffset FTransform
+---@field bIsInTPPMeshRenderFlexMode bool
+---@field bIsEnterOldFPPCoverMode bool
+---@field bIsInFlexMode bool
+---@field WatchingBaseCharacter ASTExtraBaseCharacter
+---@field ControlledBaseCharacter ASTExtraBaseCharacter
+---@field ControlledWeapon ASTExtraWeapon
+---@field TPPHideBones ULuaArrayHelper
+---@field FPPHideBones ULuaArrayHelper
+---@field TPPModifyBoneExtras ULuaMapHelper
+---@field FPPArmSkinWeightMap ULuaArrayHelper
+---@field FPPAnimInstance UClass
+---@field DisableNewFPPStateList ULuaArrayHelper
+---@field DisableNewFPPFlagList ULuaArrayHelper
+---@field NewFPPHiddenMask EActorHiddenMask
+---@field bLockSwitchOldFPPAnim bool
+---@field bIsEnteringNewFPPMode bool
+---@field FPPMeshNotRenderTickFrame int32
+---@field FPPMeshNotRenderTickDelayTime int32
+---@field FPPMeshNotRenderTickTimerHandleMap ULuaMapHelper
+---@field bFPPMeshTickInNoRenderCheckNotifyNums bool
+---@field FPPMeshTickInNoRenderMontageGroups ULuaArrayHelper
+---@field FPPMeshTickInNoRenderMontageSlots ULuaArrayHelper
+---@field CheckPoseReadyMaxTime float
+---@field CheckPoseReadyStartTimestamp float
+---@field ShadowChangeRecords ULuaArrayHelper
+---@field TPPAvatarMappingMesh USkeletalMeshComponent
+---@field AvatarSlotNotRenderInNewFPPMainPass ULuaArrayHelper
+---@field TPPMeshShadowTickFrame_LowMidDevice int32
+---@field TPPMeshShadowTickFrame_HighUltraDevice int32
+---@field DoubleVaultUserWidgetStyle UUserWidgetStyle
+---@field bIsDounbleVaultStartNewFPP bool
+---@field DisableDounbleVaultSwitchPerspective float
+---@field DounbleVaultTimerHandle FTimerHandle
+---@field bInitCurrentYawLimit bool
+---@field bInitCurrentPitchLimit bool
+---@field TransitionLastTime float
+---@field CurrentPitchMinLimit float
+---@field CurrentPitchMaxLimit float
+---@field CurrentYawMinLimit float
+---@field CurrentYawMaxLimit float
+---@field ViewYawLimitInterpSpeed float
+---@field ViewPitchLimitInterpSpeed float
+---@field VaultYawMinLimit float
+---@field VaultYawMaxLimit float
+---@field VaultPitchMinLimit float
+---@field VaultPitchMaxLimit float
+---@field VaultYawMinLimit_NotRotPose float
+---@field VaultYawMaxLimit_NotRotPose float
+---@field VaultPitchMinLimit_NotRotPose float
+---@field VaultPitchMaxLimit_NotRotPose float
+---@field FreeCameraYawMinLimit float
+---@field FreeCameraYawMaxLimit float
+---@field FreeCameraPitchMinLimit float
+---@field FreeCameraPitchMaxLimit float
+---@field FreeCameraYawMinLimit_Vault float
+---@field FreeCameraYawMaxLimit_Vault float
+---@field FreeCameraPitchMinLimit_Vault float
+---@field FreeCameraPitchMaxLimit_Vault float
+---@field FreeCameraWidgetStyle UUserWidgetStyle
+---@field NotRotPoseVaultKey ULuaArrayHelper
+---@field IsInNotRotPoseVaultState bool
+---@field VaultBeginRotation FRotator
+---@field IsDoingCleanCameraData bool
+---@field IsSpineAttachHead ULuaArrayHelper
+---@field IsPlayingTPPMontage ULuaArrayHelper
+---@field PlayingTPPMontageMap ULuaMapHelper
+---@field bEnablePreloadNewFPPAvatar bool
+---@field CarringUserWidgetStyle UUserWidgetStyle
+---@field bIsCarringStartNewFPP bool
+---@field bPendingIsEnterOldFPPAnimMode bool
+---@field bPendingIsSpineAttachHead bool
+---@field PendingOldFPPAnimMode_MeshOffset FTransform
+---@field OnNewFPPControllerStateChange ULuaMulticastDelegateOnNewFPPControllerStateChange
+---@field OnNewFPPMeshTickStateChange ULuaMulticastDelegateOnNewFPPMeshTickStateChange

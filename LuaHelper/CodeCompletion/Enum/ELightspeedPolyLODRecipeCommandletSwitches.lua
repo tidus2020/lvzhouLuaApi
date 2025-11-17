@@ -1,0 +1,8 @@
+---@class ELightspeedPolyLODRecipeCommandletSwitches
+---@field Help int32
+---@field Save int32
+---@field SourceControl int32
+---@field LODRecipes int32
+---@field OnlyStaticMeshes int32
+---@field OnlySkeletalMeshes int32
+---@field NUM int32

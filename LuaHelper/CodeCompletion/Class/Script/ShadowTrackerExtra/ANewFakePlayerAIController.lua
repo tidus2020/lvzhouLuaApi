@@ -1,0 +1,46 @@
+---@class ANewFakePlayerAIController:AFakePlayerAIController
+---@field GetCurrentClosestVehicle:fun():ASTExtraVehicleBase
+---@field CallShowMedicBulletHitTips:fun(HitPlayer:AActor,bNeedJudgeCamp:bool)
+---@field SetCurAttackMeEnemy:fun(NewPawn:APawn)
+---@field LastRandomWayPoint AActor
+---@field CurRandomWayPoint AActor
+---@field CanEquipGrenadeNum int32
+---@field nowEquipGrenadeNum int32
+---@field CanEquipEscapeProjectileNum int32
+---@field nowEquipEscapeProjectileNum int32
+---@field CanhaveMedicalCapacity float
+---@field nowMedicalCapacity float
+---@field CanhaveMeatCapacity float
+---@field nowMeatCapacity float
+---@field MaxWeaponAIFullVaule int32
+---@field NowWeaponFullVaue int32
+---@field MaxEquipWeaponFullVaue int32
+---@field nowWeaponList ULuaArrayHelper
+---@field CanHaveWeaponPartsVaules int32
+---@field NowWeaponPartsVaules int32
+---@field CanHaveMaterialsVaules int32
+---@field NowMaterialsVaules int32
+---@field isHasMeleeWeapon bool
+---@field MaxEquipAIFullVaule int32
+---@field BackPackFullVaule int32
+---@field HeadFullVaule int32
+---@field BodyFullVaule int32
+---@field Bullet9Num int32
+---@field Bullet7PointNum int32
+---@field Bullet5PointNum int32
+---@field BulletPoint12Num int32
+---@field BulletPoint45Num int32
+---@field BulletPoint300Num int32
+---@field ArrowNum int32
+---@field CanHaveBountyNum int32
+---@field NowHaveBountyNum int32
+---@field CanHaveGunMasterPartNum int32
+---@field NowHaveGunMasterPartNum int32
+---@field CanHaveGoldBarNum int32
+---@field NowHaveGoldBarNum int32
+---@field CanHaveDisguiseCandyNum int32
+---@field NowHaveDisguiseCandyNum int32
+---@field AutoOpenDoorRange float
+---@field CurHardPointAreaID int32
+---@field CurHardPointAreaActor AActor
+---@field AIDebugInfo ULuaArrayHelper

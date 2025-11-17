@@ -1,0 +1,3 @@
+---@class FUnitInitConfig
+---@field BlackboardKey FName
+---@field Value FString

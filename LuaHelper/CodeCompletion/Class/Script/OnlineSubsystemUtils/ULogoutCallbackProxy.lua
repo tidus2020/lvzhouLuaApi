@@ -1,0 +1,4 @@
+---@class ULogoutCallbackProxy:UBlueprintAsyncActionBase
+---@field Logout fun(WorldContextObject:UObject,PlayerController:APlayerController):ULogoutCallbackProxy
+---@field OnSuccess ULuaMulticastDelegateOnSuccess
+---@field OnFailure ULuaMulticastDelegateOnFailure

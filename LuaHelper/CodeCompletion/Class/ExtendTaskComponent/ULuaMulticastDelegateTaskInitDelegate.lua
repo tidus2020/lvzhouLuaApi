@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateTaskInitDelegate
+---@field Add:fun(Callback:fun(TaskID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TaskID:int32),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class UBTTask_GeneralAIWayPointPathSelector:UBTTaskNode
+---@field NameOfWayPointSelector FName
+---@field CurrentEventWayPointActor FBlackboardKeySelector

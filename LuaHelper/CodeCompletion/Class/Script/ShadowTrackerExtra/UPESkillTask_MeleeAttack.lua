@@ -1,0 +1,15 @@
+---@class UPESkillTask_MeleeAttack:UPESkillTaskBase
+---@field OnClientHit:fun(DamageStrategy:UMeleeAttackDamageStrategyBase,HitResults:ULuaArrayHelper)
+---@field OnMeleeHit:fun(DamageStrategy:UMeleeAttackDamageStrategyBase,DamageInfo:FMeleeAttackDamageSubmitInfo)
+---@field CampFilter int32
+---@field MeleeAttackBoxType EMeleeAttackBoxType
+---@field BoxConfigsWithSocket ULuaArrayHelper
+---@field SocketAnimCurveConfig FMontageSocketAnimCurveProxy_PESkillMeleeAttack
+---@field DamageTypeConfig FRestrictedDamageTypeData
+---@field DamageValueWrapper FGameMagnitudeWrapper
+---@field AttrFromCauserOrTarget EPEMagnitudeWrapperAttrSourceType
+---@field DamageValidateData FDamageStrategy_ClientCalcPeriodicCommon_ValidateData
+---@field bEnableHurtEffect bool
+---@field OnHurtEffectAsset UOnHurtEffectsDataAsset
+---@field HitStop FPEAttackEffect_HitStop
+---@field StrategyInstance UMeleeAttackDamageStrategy_CalcPeriodicCommon

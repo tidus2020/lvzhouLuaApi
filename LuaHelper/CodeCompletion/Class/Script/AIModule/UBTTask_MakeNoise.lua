@@ -1,0 +1,2 @@
+---@class UBTTask_MakeNoise:UBTTaskNode
+---@field Loudnes float

@@ -1,0 +1,4 @@
+---@class UUAESkillCondition_LocationPickSuc:UUAESkillCondition
+---@field LocationPicker UUTSkillLocationPicker
+---@field ShowPrompt bool
+---@field PromptID int32

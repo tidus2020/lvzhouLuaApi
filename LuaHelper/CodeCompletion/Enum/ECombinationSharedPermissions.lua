@@ -1,0 +1,5 @@
+---@class ECombinationSharedPermissions
+---@field SelfOnly int32
+---@field Editable int32
+---@field NotEditable int32
+---@field Unlimited int32

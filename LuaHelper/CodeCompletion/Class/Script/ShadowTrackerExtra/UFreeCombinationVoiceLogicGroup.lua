@@ -1,0 +1,11 @@
+---@class UFreeCombinationVoiceLogicGroup:UObject
+---@field CheckPlayNextVoice:fun()
+---@field EndPlayVoice:fun()
+---@field PlayVoice:fun(VoiceID:int32,Priority:int32)
+---@field Tick:fun()
+---@field Init:fun(InVoicePlay:UFreeCombinationVoicePlayBase)
+---@field PlayConflictRule ULuaArrayHelper
+---@field WaitConflictRule ULuaArrayHelper
+---@field VoicePlay UFreeCombinationVoicePlayBase
+---@field PlayingTask FFreeCombinationVoiceTask
+---@field WaittingTasks ULuaArrayHelper

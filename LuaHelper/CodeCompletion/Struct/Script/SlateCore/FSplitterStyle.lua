@@ -1,0 +1,3 @@
+---@class FSplitterStyle
+---@field HandleNormalBrush FSlateBrush
+---@field HandleHighlightBrush FSlateBrush

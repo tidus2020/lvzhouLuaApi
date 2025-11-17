@@ -1,0 +1,3 @@
+---@class FAddonNode_ActionFunctionCall
+---@field ExecuteFunction FAddonNodeActionFunctionCallFunctionSelector
+---@field RevertFunction FAddonNodeActionFunctionCallFunctionSelector

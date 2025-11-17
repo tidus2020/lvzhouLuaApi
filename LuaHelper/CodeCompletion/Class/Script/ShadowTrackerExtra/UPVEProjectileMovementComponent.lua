@@ -1,0 +1,9 @@
+---@class UPVEProjectileMovementComponent:UProjectileMovementComponent
+---@field CanTargetReallyBlockProjectile:fun(HitResult:FHitResult):bool
+---@field ResumeMoveAfterImpactWithNoLost:fun(bNeedUpdateImmide:bool)
+---@field PVEProjectilePassThroughActor__DelegateSignature:fun(Hit:FHitResult,MoveDelta:FVector)
+---@field bOverlapSimulate bool
+---@field PassThroughActorClasses ULuaArrayHelper
+---@field PassThroughComponentClasses ULuaArrayHelper
+---@field OnPVEProjectilePassedThroughSomething ULuaMulticastDelegateOnPVEProjectilePassedThroughSomething
+---@field LastUpdateComponentBeforeStop USceneComponent

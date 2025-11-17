@@ -1,0 +1,5 @@
+---@class FTOD_SunAndMoon
+---@field CloudMaskMul float
+---@field RimContrast float
+---@field UseSunOrMoon float
+---@field SunMoonTransparent float

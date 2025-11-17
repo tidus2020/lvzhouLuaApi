@@ -1,0 +1,5 @@
+---@class UCompressionLibrary:UBlueprintFunctionLibrary
+---@field UncompressMemory fun(Flags:ECompressionLibraryFlags,UncompressedBuffer:ULuaArrayHelper,CompressedBuffer:ULuaArrayHelper,BitWindow:int32,UncompressedSize:int32,bIsSourcePadded:bool):bool
+---@field CompressMemory fun(Flags:ECompressionLibraryFlags,CompressedBuffer:ULuaArrayHelper,UncompressedBuffer:ULuaArrayHelper,BitWindow:int32):bool
+---@field CompressMemoryBound fun(Flags:ECompressionLibraryFlags,UncompressedSize:int32,BitWindow:int32):int32
+---@field GetDefaultZlibBitWindow fun():int32

@@ -1,0 +1,3 @@
+---@class FSpecialWeaponAttachment
+---@field Attachments ULuaArrayHelper
+---@field RelativeTransform FTransform

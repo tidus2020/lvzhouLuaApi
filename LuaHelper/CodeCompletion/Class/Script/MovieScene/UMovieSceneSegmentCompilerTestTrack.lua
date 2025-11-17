@@ -1,0 +1,3 @@
+---@class UMovieSceneSegmentCompilerTestTrack:UMovieSceneTrack
+---@field bHighPassFilter bool
+---@field SectionArray ULuaArrayHelper

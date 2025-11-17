@@ -1,0 +1,12 @@
+---@class UBlendSpaceBase:UAnimationAsset
+---@field bRotationBlendInMeshSpace bool
+---@field PreviewBasePose UAnimSequence
+---@field AnimLength float
+---@field InterpolationParam FInterpolationParameter
+---@field TargetWeightInterpolationSpeedPerSec float
+---@field NotifyTriggerMode ENotifyTriggerMode
+---@field PerBoneBlend ULuaArrayHelper
+---@field SampleIndexWithMarkers int32
+---@field SampleData ULuaArrayHelper
+---@field GridSamples ULuaArrayHelper
+---@field BlendParameters FBlendParameter

@@ -1,0 +1,2 @@
+---@class UActivityCondition_TimeLeave:UActivityConditionBase
+---@field DuringTime float

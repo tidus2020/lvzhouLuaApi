@@ -1,0 +1,3 @@
+---@class FDynamicReplicateStruct
+---@field OwnerObject UObject
+---@field Count uint8

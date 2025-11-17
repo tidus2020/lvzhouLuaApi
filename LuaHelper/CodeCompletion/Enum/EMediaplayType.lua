@@ -1,0 +1,6 @@
+---@class EMediaplayType
+---@field None int32
+---@field MediaActorPlay int32
+---@field MediaUIPlay int32
+---@field PVActorPlay int32
+---@field PVUIPlay int32

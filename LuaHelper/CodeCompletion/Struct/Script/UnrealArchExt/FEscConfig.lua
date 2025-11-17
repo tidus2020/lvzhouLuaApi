@@ -1,0 +1,4 @@
+---@class FEscConfig
+---@field bRespondToEsc bool
+---@field Priority int32
+---@field FunctionName FName

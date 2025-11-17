@@ -1,0 +1,3 @@
+---@class EProjectileSplitDirectionType
+---@field ForwardDirection int32
+---@field ReflectedDirection int32

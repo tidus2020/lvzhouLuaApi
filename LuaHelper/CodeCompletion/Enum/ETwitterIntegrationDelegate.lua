@@ -1,0 +1,5 @@
+---@class ETwitterIntegrationDelegate
+---@field TID_AuthorizeComplete int32
+---@field TID_TweetUIComplete int32
+---@field TID_RequestComplete int32
+---@field TID_MAX int32

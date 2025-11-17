@@ -1,0 +1,20 @@
+---@class FAIStatVehicleState
+---@field VehicleID uint32
+---@field Position FVector
+---@field Rotation FRotator
+---@field HP float
+---@field MaxHP float
+---@field Gas float
+---@field Speed FVector
+---@field DamagedNum int32
+---@field Category int32
+---@field IsReversed bool
+---@field HasPlayer bool
+---@field IsFull bool
+---@field Camera FAIStatCameraState
+---@field LocationState EAIStatVehicleLocationState
+---@field DriverSet int32
+---@field InUseSeatNum int32
+---@field SeatNum int32
+---@field ConfigID int32
+---@field Name FString

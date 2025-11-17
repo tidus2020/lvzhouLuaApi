@@ -1,0 +1,1 @@
+---@class BP_Other_AT4-A_BF_BattleItemHandle_C:BattleItemHandle_MainWeapon_C

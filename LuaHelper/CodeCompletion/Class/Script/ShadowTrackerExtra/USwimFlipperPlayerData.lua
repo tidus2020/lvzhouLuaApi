@@ -1,0 +1,2 @@
+---@class USwimFlipperPlayerData:UPlayerNetAlienationData
+---@field bPlayerAgreeEquipSwimFlipper bool

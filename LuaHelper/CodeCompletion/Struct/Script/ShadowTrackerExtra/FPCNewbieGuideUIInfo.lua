@@ -1,0 +1,10 @@
+---@class FPCNewbieGuideUIInfo
+---@field PCWidgetClassPath FString
+---@field PCMountName FString
+---@field PCMountOuterName FString
+---@field bPCisMountUIDynamic bool
+---@field PCLayoutData FAnchorData
+---@field bPCAutoSize bool
+---@field PCZOrder int32
+---@field PCUIWidget UWidget
+---@field PCUIWidgetClass UClass

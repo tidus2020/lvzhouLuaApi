@@ -1,0 +1,2 @@
+---@class FDynamicKawaiiAlphaConfigKey
+---@field DynamicKawaiiPropertyName FName

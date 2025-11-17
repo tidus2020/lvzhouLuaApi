@@ -1,0 +1,2 @@
+---@class FCarRacingLeaderBoard
+---@field Items ULuaArrayHelper

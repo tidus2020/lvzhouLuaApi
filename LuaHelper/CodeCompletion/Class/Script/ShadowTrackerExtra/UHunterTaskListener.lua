@@ -1,0 +1,5 @@
+---@class UHunterTaskListener:UUniversalTaskController
+---@field OnHandleUseTaskItem:fun(TaskID:int32,Picker:UObject):bool
+---@field GetTaskCompletedTimes:fun(TaskID:int32):int32
+---@field TaskCompletedTimes ULuaMapHelper
+---@field DataOwner AHunterTaskTeamMgr

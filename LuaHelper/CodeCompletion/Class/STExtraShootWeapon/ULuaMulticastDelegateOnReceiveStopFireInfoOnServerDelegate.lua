@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReceiveStopFireInfoOnServerDelegate
+---@field Add:fun(Callback:fun(Info:FStopFireInfo),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Info:FStopFireInfo),DelegateWrapper:UObject)

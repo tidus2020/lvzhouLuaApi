@@ -1,0 +1,13 @@
+---@class FWeatherObject
+---@field MainLight_Density float
+---@field MainLight_Color FLinearColor
+---@field MainLight_Temperature float
+---@field MainLight_Rotation FRotator
+---@field SkyLight_Density float
+---@field SkyLight_Color FLinearColor
+---@field CustomFogLow_DensityCoefficient float
+---@field CustomFogLow_Color FLinearColor
+---@field CustomFogHigh_DensityCoefficient float
+---@field CustomFogHigh_Color FLinearColor
+---@field HeightFallOff float
+---@field StartDistance float

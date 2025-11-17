@@ -1,0 +1,4 @@
+---@class AAtmosphericSkyBoxActor:AActor
+---@field OnRep_bEnabled:fun()
+---@field Component UAtmosphericSkyBoxComponent
+---@field bEnabled uint8

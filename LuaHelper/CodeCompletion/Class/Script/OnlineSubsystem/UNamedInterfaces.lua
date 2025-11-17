@@ -1,0 +1,3 @@
+---@class UNamedInterfaces:UObject
+---@field NamedInterfaces ULuaArrayHelper
+---@field NamedInterfaceDefs ULuaArrayHelper

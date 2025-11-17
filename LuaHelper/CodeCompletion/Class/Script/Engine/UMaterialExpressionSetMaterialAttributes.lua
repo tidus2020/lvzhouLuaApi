@@ -1,0 +1,3 @@
+---@class UMaterialExpressionSetMaterialAttributes:UMaterialExpression
+---@field Inputs ULuaArrayHelper
+---@field AttributeSetTypes ULuaArrayHelper

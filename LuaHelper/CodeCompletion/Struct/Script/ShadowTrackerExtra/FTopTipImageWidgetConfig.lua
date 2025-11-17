@@ -1,0 +1,4 @@
+---@class FTopTipImageWidgetConfig
+---@field Brush FSlateBrush
+---@field TextureSoftObjectPath FSoftObjectPath
+---@field Offset FVector2D

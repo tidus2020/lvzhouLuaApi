@@ -1,0 +1,5 @@
+---@class UUAEDataModelViewModelInterface:UInterface
+---@field RefreshData_BP:fun()
+---@field InitPreInitData_BP:fun()
+---@field InitBindEvent_BP:fun()
+---@field Init_BP:fun()

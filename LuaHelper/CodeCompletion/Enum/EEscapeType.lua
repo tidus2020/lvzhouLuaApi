@@ -1,0 +1,5 @@
+---@class EEscapeType
+---@field EET_None int32
+---@field EET_Helicopter int32
+---@field EET_Bunker int32
+---@field EET_Taxi int32

@@ -1,0 +1,1 @@
+---@class BP_UGCMobileMotionBase_C:UUGCMobileMotionBase

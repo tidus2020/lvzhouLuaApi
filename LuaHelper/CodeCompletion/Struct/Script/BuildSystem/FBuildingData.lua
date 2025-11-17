@@ -1,0 +1,13 @@
+---@class FBuildingData
+---@field BuildingID int32
+---@field BuildingType EBuildingType
+---@field BuildingActorClassPath FSoftObjectPath
+---@field BlockingChannels ULuaArrayHelper
+---@field MaxBuildDist float
+---@field MinBuildDist float
+---@field CDInterval float
+---@field MaxBuildCount int32
+---@field LocationYOffset float
+---@field bConstructable bool
+---@field bAutoRefreshCD bool
+---@field ConstructionMode EConstructionMode

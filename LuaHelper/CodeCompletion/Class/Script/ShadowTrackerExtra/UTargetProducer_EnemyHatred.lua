@@ -1,0 +1,6 @@
+---@class UTargetProducer_EnemyHatred:UTargetProducer
+---@field AddHatredValueOfDamage:fun(Target:AActor,DamageValue:float)
+---@field UpdateHatredEnemiesInterval float
+---@field LineTraceSelfOffset FVector
+---@field LineTraceTargetOffset FVector
+---@field bContainInVisibleTarget bool

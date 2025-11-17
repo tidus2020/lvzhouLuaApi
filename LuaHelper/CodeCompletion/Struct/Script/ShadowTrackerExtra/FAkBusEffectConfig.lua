@@ -1,0 +1,2 @@
+---@class FAkBusEffectConfig
+---@field EffectTypeArray ULuaArrayHelper

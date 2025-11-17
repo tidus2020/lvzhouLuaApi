@@ -1,0 +1,14 @@
+---@class UGroupSpotSceneComponent:UItemSceneComponent
+---@field DoPickUp:fun()
+---@field FindWorldCompositionID:fun():int32
+---@field IsValidGroup:fun():bool
+---@field SetGroupValid:fun(Valid:bool)
+---@field GroupType ESpotGroupType
+---@field bNearItem bool
+---@field WorldCompositionID int32
+---@field LastGenerateItemTime float
+---@field GenerateItemTimeCD float
+---@field bPickup bool
+---@field bRepeatGenerateItem bool
+---@field bHasRegisterToGenenrator bool
+---@field bIsValidGroup bool

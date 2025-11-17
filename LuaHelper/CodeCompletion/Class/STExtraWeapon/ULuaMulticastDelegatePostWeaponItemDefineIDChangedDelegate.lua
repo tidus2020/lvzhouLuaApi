@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePostWeaponItemDefineIDChangedDelegate
+---@field Add:fun(Callback:fun(ItemDefineID:FItemDefineID),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ItemDefineID:FItemDefineID),DelegateWrapper:UObject)

@@ -1,0 +1,1 @@
+---@class UAssetRedirectorCondition_PlatformAll:UAssetRedirectorCondition_Platform

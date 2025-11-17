@@ -1,0 +1,32 @@
+---@class AAsianGamesPlayerState:ASTExtraPlayerState
+---@field CompleteTlogDataWhenGameOver:fun()
+---@field HandleWeaponTlogData:fun()
+---@field K2_GetCurSegmentTlogKey:fun():int32
+---@field CalculatePlayerHitRate:fun():float
+---@field ReceiveOnTeamChangeStage:fun(TeamChangeStageInfo:FTeamChangeStageInfo)
+---@field OnRep_PlayerName:fun()
+---@field RecordFinishGameTime:fun(Time:float):float
+---@field Receive_ClientRPC_InvalidEnter:fun()
+---@field BP_TotalLostPointChange:fun()
+---@field ClientRPC_InvalidEnter:fun()
+---@field OnRep_bMatchOver:fun()
+---@field OnTeamChangeStage:fun(TeamChangeStageInfo:FTeamChangeStageInfo)
+---@field Receive_ClientRPC_TeamChangeStage:fun(TeamChangeStageInfo:FTeamChangeStageInfo)
+---@field ClientRPC_TeamChangeStage:fun(TeamChangeStageInfo:FTeamChangeStageInfo)
+---@field Receive_ClientRPC_PlayerStartDecreasePoints:fun()
+---@field ClientRPC_PlayerStartDecreasePoints:fun()
+---@field TlogTargetDistanceByTargetType:fun(TargetType:int32,Distance:float)
+---@field TlogTargetNumByWeapon:fun(WeaponID:int32,Num:int32,bCenter:bool)
+---@field TlogEarnpointsByTargetType:fun(TargetType:int32,Points:int32)
+---@field StatisticsDestroyedTargetNum:fun(Num:uint8,TargetTypeID:int32)
+---@field StatisticsShootingCircle:fun(Circle:uint8)
+---@field BisPlayerCanIncreasePoints:fun(TeamMatchStage:int32):bool
+---@field PlayerIncreasePoints:fun(Points:int32,TeamMatchStage:int32):bool
+---@field bMatchOver bool
+---@field AthleteRecord FAsianPlayerRecord
+---@field AthleteTlog ULuaMapHelper
+---@field TotalLostPoint int32
+---@field CountryID int32
+---@field Country FString
+---@field CountryFullName FString
+---@field CountryIconURL FString

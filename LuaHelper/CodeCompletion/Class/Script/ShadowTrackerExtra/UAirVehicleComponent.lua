@@ -1,0 +1,18 @@
+---@class UAirVehicleComponent:UVehicleComponent
+---@field GetNowDisToLand:fun():float
+---@field DoHeightTrace:fun(StartLocation:FVector,TargetPrim:UPrimitiveComponent)
+---@field IsEnableParachute:fun():bool
+---@field SetEnableParachute:fun(IsEnable:bool)
+---@field EnableParachute bool
+---@field OpenParachuteHeight float
+---@field CanOpenParachuteHeightInVehicle float
+---@field ForceOpenParachuteHeightInVehicle float
+---@field CloseParachuteHeightInVehicle float
+---@field SkipOpenParachuteHeight float
+---@field DoTraceWhenExit bool
+---@field DoOnMoreTraceWithWorldDynamic bool
+---@field LandTraceMaxHeight float
+---@field ServerParachute bool
+---@field NoFuelJumpHeight float
+---@field CrashHeight float
+---@field CrashMinSin float

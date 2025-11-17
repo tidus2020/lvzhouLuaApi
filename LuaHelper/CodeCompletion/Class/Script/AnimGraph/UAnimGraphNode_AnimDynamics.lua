@@ -1,0 +1,9 @@
+---@class UAnimGraphNode_AnimDynamics:UAnimGraphNode_SkeletalControlBase
+---@field Node FAnimNode_AnimDynamics
+---@field bPreviewLive bool
+---@field bShowLinearLimits bool
+---@field bShowAngularLimits bool
+---@field bShowPlanarLimit bool
+---@field bShowSphericalLimit bool
+---@field bShowCollisionSpheres bool
+---@field LastPreviewComponent USkeletalMeshComponent

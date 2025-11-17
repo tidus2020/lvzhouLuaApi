@@ -1,0 +1,6 @@
+---@class UMossManagerComponent:UActorComponent
+---@field OnHandleEnemyMark:fun(bMark:bool,Enemy:AActor)
+---@field bEnableShareDistanceLimit bool
+---@field ShareMossResultDistance float
+---@field bObservingMoss bool
+---@field TeammateDistanceFlagMap ULuaMapHelper

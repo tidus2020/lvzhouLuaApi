@@ -1,0 +1,43 @@
+---@class AGameModeBase:AInfo
+---@field K2_OnRestartPlayer:fun(NewPlayer:AController)
+---@field InitStartSpot:fun(StartSpot:AActor,NewPlayer:AController)
+---@field SpawnDefaultPawnAtTransform:fun(NewPlayer:AController,SpawnTransform:FTransform):APawn
+---@field SpawnDefaultPawnFor:fun(NewPlayer:AController,StartSpot:AActor):APawn
+---@field RestartPlayerAtTransform:fun(NewPlayer:AController,SpawnTransform:FTransform)
+---@field RestartPlayerAtPlayerStart:fun(NewPlayer:AController,StartSpot:AActor)
+---@field RestartPlayer:fun(NewPlayer:AController)
+---@field PlayerCanRestart:fun(Player:APlayerController):bool
+---@field K2_FindPlayerStart:fun(Player:AController,IncomingName:FString):AActor
+---@field FindPlayerStart:fun(Player:AController,IncomingName:FString):AActor
+---@field ChoosePlayerStart:fun(Player:AController):AActor
+---@field K2_OnChangeName:fun(Other:AController,NewName:FString,bNameChange:bool)
+---@field ChangeName:fun(Controller:AController,NewName:FString,bNameChange:bool)
+---@field CanSpectate:fun(Viewer:APlayerController,ViewTarget:APlayerState):bool
+---@field MustSpectate:fun(NewPlayerController:APlayerController):bool
+---@field HandleStartingNewPlayer:fun(NewPlayer:APlayerController)
+---@field K2_OnLogout:fun(ExitingController:AController)
+---@field K2_PostLogin:fun(NewPlayer:APlayerController)
+---@field ReturnToMainMenuHost:fun()
+---@field ResetLevel:fun()
+---@field ShouldReset:fun(ActorToReset:AActor):bool
+---@field HasMatchStarted:fun():bool
+---@field StartPlay:fun()
+---@field GetNumSpectators:fun():int32
+---@field GetNumPlayers:fun():int32
+---@field GetDefaultPawnClassForController:fun(InController:AController):UClass
+---@field OptionsString FString
+---@field GameSessionClass UClass
+---@field GameStateClass UClass
+---@field PlayerControllerClass UClass
+---@field PlayerStateClass UClass
+---@field HUDClass UClass
+---@field DefaultPawnClass UClass
+---@field SpectatorClass UClass
+---@field ReplaySpectatorPlayerControllerClass UClass
+---@field GameSession AGameSession
+---@field GameState AGameStateBase
+---@field DefaultPlayerName FText
+---@field bUseSeamlessTravel uint8
+---@field bUnlimitedRegionZ uint8
+---@field bStartPlayersAsSpectators uint8
+---@field bPauseable uint8

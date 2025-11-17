@@ -1,0 +1,2 @@
+---@class UAssetRedirector:UDeveloperSettings
+---@field AssetMappings ULuaArrayHelper

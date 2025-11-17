@@ -1,0 +1,4 @@
+---@class EHomelandCommonAuthType
+---@field Auth_None int32
+---@field ActivitySwitchAuth_Stranger int32
+---@field ActivitySwitchAuth_Friend int32

@@ -1,0 +1,4 @@
+---@class USTLittleYearBeastAnimInstance:USTAnimalAnimInstance
+---@field OnEnterState:fun(state:int32)
+---@field DeathAnimation ULuaArrayHelper
+---@field MoveSpeed float

@@ -1,0 +1,4 @@
+---@class EMobStateType
+---@field HealthState0 int32
+---@field HealthState1 int32
+---@field HealthState2 int32

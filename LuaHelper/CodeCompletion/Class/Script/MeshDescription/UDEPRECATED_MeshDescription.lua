@@ -1,0 +1,1 @@
+---@class UDEPRECATED_MeshDescription:UObject

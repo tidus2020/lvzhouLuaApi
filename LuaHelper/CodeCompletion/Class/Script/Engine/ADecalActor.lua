@@ -1,0 +1,8 @@
+---@class ADecalActor:AActor
+---@field CreateDynamicMaterialInstance:fun():UMaterialInstanceDynamic
+---@field GetDecalMaterial:fun():UMaterialInterface
+---@field SetDecalMaterial:fun(NewDecalMaterial:UMaterialInterface)
+---@field Decal UDecalComponent
+---@field ArrowComponent UArrowComponent
+---@field SpriteComponent UBillboardComponent
+---@field BoxComponent_DEPRECATED UBoxComponent

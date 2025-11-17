@@ -1,0 +1,4 @@
+---@class FMovieSceneEvaluationGroupLUTIndex
+---@field LUTOffset int32
+---@field NumInitPtrs int32
+---@field NumEvalPtrs int32

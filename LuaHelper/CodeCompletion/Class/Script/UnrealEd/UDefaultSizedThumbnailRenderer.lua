@@ -1,0 +1,3 @@
+---@class UDefaultSizedThumbnailRenderer:UThumbnailRenderer
+---@field DefaultSizeX int32
+---@field DefaultSizeY int32

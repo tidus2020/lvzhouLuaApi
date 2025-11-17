@@ -1,0 +1,4 @@
+---@class EPersonalOperateType
+---@field EPersonalOperate_None int32
+---@field EPersonalOperate_BtnDown int32
+---@field EPersonalOperate_BtnUp int32

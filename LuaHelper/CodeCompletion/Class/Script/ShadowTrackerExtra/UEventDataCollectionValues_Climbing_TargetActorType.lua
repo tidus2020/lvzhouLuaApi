@@ -1,0 +1,4 @@
+---@class UEventDataCollectionValues_Climbing_TargetActorType:UEventDataCollectionValues
+---@field GetType fun(InActor:AActor,ReturnValue:FString)
+---@field GetDoor fun(ReturnValue:FString)
+---@field GetUnknown fun(ReturnValue:FString)

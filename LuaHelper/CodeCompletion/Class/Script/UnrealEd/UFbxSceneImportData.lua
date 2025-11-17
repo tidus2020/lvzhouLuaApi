@@ -1,0 +1,2 @@
+---@class UFbxSceneImportData:UObject
+---@field SourceFbxFile FString

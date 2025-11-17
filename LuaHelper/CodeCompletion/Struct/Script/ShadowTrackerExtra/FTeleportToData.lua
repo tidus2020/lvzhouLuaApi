@@ -1,0 +1,7 @@
+---@class FTeleportToData
+---@field Location FVector
+---@field Rotation FRotator
+---@field bSetLoc uint8
+---@field bSetRot uint8
+---@field bResetVelocity uint8
+---@field bTeleportToAckSucceed uint8

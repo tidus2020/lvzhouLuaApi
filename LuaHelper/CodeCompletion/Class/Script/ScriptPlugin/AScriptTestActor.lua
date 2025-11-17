@@ -1,0 +1,5 @@
+---@class AScriptTestActor:AActor
+---@field TestFunction:fun(InValue:float,InFactor:float,bMultiply:bool):float
+---@field TestString FString
+---@field TestValue float
+---@field TestBool bool

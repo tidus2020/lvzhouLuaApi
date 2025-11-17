@@ -1,0 +1,5 @@
+---@class VehicleExtraUIInterface_C:UInterface
+---@field IsKeepUIWhenRemove:fun():bool
+---@field IsAsyncUIValid:fun():bool
+---@field SetVehicleControlParent:fun(VehicleControl:UUAEUserWidget):bool
+---@field ShowExtraUI:fun(bDriver:bool):bool

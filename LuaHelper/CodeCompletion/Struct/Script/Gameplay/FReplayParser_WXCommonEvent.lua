@@ -1,0 +1,7 @@
+---@class FReplayParser_WXCommonEvent
+---@field EventTime float
+---@field EventID int32
+---@field SubID int32
+---@field ReporterUID uint64
+---@field PlayerUIDs ULuaArrayHelper
+---@field EventState int32

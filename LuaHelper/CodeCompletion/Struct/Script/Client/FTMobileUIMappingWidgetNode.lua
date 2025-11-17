@@ -1,0 +1,2 @@
+---@class FTMobileUIMappingWidgetNode
+---@field MobileWidget FName

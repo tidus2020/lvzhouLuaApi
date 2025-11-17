@@ -1,0 +1,4 @@
+---@class UMeshVertexPainterKismetLibrary:UBlueprintFunctionLibrary
+---@field RemovePaintedVertices fun(StaticMeshComponent:UStaticMeshComponent)
+---@field PaintVerticesLerpAlongAxis fun(StaticMeshComponent:UStaticMeshComponent,StartColor:FLinearColor,EndColor:FLinearColor,Axis:EVertexPaintAxis,bConvertToSRGB:bool)
+---@field PaintVerticesSingleColor fun(StaticMeshComponent:UStaticMeshComponent,FillColor:FLinearColor,bConvertToSRGB:bool)

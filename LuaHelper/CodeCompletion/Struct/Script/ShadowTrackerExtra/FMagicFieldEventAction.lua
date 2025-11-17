@@ -1,0 +1,3 @@
+---@class FMagicFieldEventAction
+---@field EventType EMagicFieldEventType
+---@field Actions ULuaArrayHelper

@@ -1,0 +1,14 @@
+---@class ULevelLoadAndUnloadComponent:UActorComponent
+---@field TickOBReplay:fun()
+---@field SetCurrentLevelIndex:fun(Index:int32)
+---@field OnUnLoadStreamLevelCompleted:fun(Linkage:int32)
+---@field OnLoadStreamLevelCompleted:fun(Linkage:int32)
+---@field UnloadStreamLevel:fun(LevelName:FName)
+---@field LoadStreamLevel:fun(LevelName:FName)
+---@field OnRep_CurrentLevelIndex:fun()
+---@field ConfigLevelList ULuaArrayHelper
+---@field CurrentLevelIndex int8
+---@field LastLevelIndex int8
+---@field LevelID ULuaArrayHelper
+---@field LevelPackageNameMap ULuaMapHelper
+---@field PC ASTExtraPlayerController

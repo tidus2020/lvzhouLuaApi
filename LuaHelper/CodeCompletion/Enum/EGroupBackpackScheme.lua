@@ -1,0 +1,3 @@
+---@class EGroupBackpackScheme
+---@field NoneScheme int32
+---@field VehicleScheme int32

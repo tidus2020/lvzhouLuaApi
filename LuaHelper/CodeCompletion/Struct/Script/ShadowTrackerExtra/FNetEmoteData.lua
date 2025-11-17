@@ -1,0 +1,10 @@
+---@class FNetEmoteData
+---@field RepStamp uint8
+---@field EmoteType ENetEmoteType
+---@field EmoteID int32
+---@field FollowPlayer uint32
+---@field PairEmoteID int32
+---@field PairPlayer uint32
+---@field AnimationRate float
+---@field bCostSpecMotion bool
+---@field SyncRandomSeed int32

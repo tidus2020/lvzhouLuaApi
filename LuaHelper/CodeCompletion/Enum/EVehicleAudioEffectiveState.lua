@@ -1,0 +1,5 @@
+---@class EVehicleAudioEffectiveState
+---@field VehicleAudioInactive int32
+---@field OutsideEffectiveRange int32
+---@field WithinEffectiveRange int32
+---@field TopInEffectiveRange int32

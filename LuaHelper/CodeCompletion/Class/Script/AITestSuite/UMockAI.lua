@@ -1,0 +1,5 @@
+---@class UMockAI:UObject
+---@field BBComp UBlackboardComponent
+---@field BrainComp UBrainComponent
+---@field PerceptionComp UAIPerceptionComponent
+---@field PawnActionComp UPawnActionsComponent

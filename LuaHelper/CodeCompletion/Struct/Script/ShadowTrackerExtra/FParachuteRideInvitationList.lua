@@ -1,0 +1,3 @@
+---@class FParachuteRideInvitationList
+---@field InviteMeRidePlayerNames ULuaArrayHelper
+---@field ApplyToRidePlayerNames ULuaArrayHelper

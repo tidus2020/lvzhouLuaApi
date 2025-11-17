@@ -1,0 +1,5 @@
+---@class FTrueSightTesterOverrideInfo
+---@field Name FString
+---@field DataType ETrueSightDataType
+---@field Tester UTrueSightTesterBase
+---@field bEnable bool

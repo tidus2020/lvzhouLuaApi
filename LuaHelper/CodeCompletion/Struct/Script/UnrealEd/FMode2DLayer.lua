@@ -1,0 +1,3 @@
+---@class FMode2DLayer
+---@field Name FString
+---@field Depth float

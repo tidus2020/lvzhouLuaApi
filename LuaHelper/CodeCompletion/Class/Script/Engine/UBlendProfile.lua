@@ -1,0 +1,3 @@
+---@class UBlendProfile:UObject
+---@field OwningSkeleton USkeleton
+---@field ProfileEntries ULuaArrayHelper

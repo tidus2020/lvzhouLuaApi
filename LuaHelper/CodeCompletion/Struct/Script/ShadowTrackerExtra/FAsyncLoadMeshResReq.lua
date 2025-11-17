@@ -1,0 +1,8 @@
+---@class FAsyncLoadMeshResReq
+---@field MeshResList ULuaArrayHelper
+---@field AvatarHandleList ULuaArrayHelper
+---@field IsAutonomousAvatar int32
+---@field NeedReAsyncMeshList bool
+---@field HandleExtraMeshResLookupTable ULuaMapHelper
+---@field HandleFPPExtraMeshResLookupTable ULuaMapHelper
+---@field NeedCachedForFpp bool

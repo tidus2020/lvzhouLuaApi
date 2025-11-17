@@ -1,0 +1,4 @@
+---@class ELogicImageIDType
+---@field ItemSmallImage int32
+---@field ItemBigImage int32
+---@field ItemWhiteImage int32

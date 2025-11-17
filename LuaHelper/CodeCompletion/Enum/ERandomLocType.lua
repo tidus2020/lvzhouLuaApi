@@ -1,0 +1,4 @@
+---@class ERandomLocType
+---@field None int32
+---@field RelativeLoc int32
+---@field AbsoluteLoc int32

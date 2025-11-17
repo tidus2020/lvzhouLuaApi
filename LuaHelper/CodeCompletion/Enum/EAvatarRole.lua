@@ -1,0 +1,4 @@
+---@class EAvatarRole
+---@field None int32
+---@field Autonomous int32
+---@field Simulate int32

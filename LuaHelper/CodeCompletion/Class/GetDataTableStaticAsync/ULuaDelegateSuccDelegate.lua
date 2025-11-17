@@ -1,0 +1,3 @@
+---@class ULuaDelegateSuccDelegate
+---@field Add:fun(Callback:fun(DataTable:UUAEDataTable),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DataTable:UUAEDataTable),DelegateWrapper:UObject)

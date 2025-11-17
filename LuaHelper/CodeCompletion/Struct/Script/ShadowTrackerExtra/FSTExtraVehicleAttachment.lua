@@ -1,0 +1,3 @@
+---@class FSTExtraVehicleAttachment
+---@field AttachSocket FName
+---@field VehicleAttachementClass UClass

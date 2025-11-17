@@ -1,0 +1,5 @@
+---@class FCirclePainDamageMagnifier
+---@field bEnableDamageMagnifier bool
+---@field DamageMagnifierRange float
+---@field DamageMagnifier float
+---@field DamageMagnifierCurve UCurveFloat

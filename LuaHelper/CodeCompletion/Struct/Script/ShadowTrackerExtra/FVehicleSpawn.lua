@@ -1,0 +1,11 @@
+---@class FVehicleSpawn
+---@field Id FGuid
+---@field SpawnType ESpawnType
+---@field BehaviorTreeAsset UBehaviorTree
+---@field BlackboardDataAsset UBlackboardData
+---@field InitialSpawnDelay float
+---@field SubsequentSpawnDelay float
+---@field MaxTriggers int32
+---@field MinToSpawn uint8
+---@field MaxToSpawn uint8
+---@field SpawnFilter FSpawnFilter

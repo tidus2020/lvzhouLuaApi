@@ -1,0 +1,3 @@
+---@class ETemplateCreateMethod
+---@field Duplicate int32
+---@field Derive int32

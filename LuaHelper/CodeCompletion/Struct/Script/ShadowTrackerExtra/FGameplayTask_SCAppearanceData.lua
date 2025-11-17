@@ -1,0 +1,7 @@
+---@class FGameplayTask_SCAppearanceData
+---@field AppearanceName FName
+---@field AppearanceMaterial UMaterialInterface
+---@field AppearanceParticle UParticleSystem
+---@field AppearanceProviderClass UClass
+---@field LifeSpan float
+---@field bNotNeedCheckViewSelf bool

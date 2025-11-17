@@ -1,0 +1,6 @@
+---@class FInteractionOverlapResult
+---@field Actor AActor
+---@field Component UPrimitiveComponent
+---@field bBlockingHit uint8
+---@field InteractionAdapter UPreciseInteractionAdapter
+---@field InteractionDataType EInteractionDataType

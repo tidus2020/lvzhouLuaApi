@@ -1,0 +1,3 @@
+---@class FGetSequenceBindingGuidMapping
+---@field PinName FString
+---@field Guid FGuid

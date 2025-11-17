@@ -1,0 +1,3 @@
+---@class UMaterialParameterCollectionInstance:UObject
+---@field Collection UMaterialParameterCollection
+---@field World UWorld

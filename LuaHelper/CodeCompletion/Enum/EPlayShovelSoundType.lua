@@ -1,0 +1,4 @@
+---@class EPlayShovelSoundType
+---@field Shovel_Enter int32
+---@field Shovel_Exit int32
+---@field Shovel_Interrupt int32

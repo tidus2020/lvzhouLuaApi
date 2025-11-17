@@ -1,0 +1,3 @@
+---@class EThreePlayerSplitScreenType
+---@field FavorTop int32
+---@field FavorBottom int32

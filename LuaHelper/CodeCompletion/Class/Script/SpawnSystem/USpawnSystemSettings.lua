@@ -1,0 +1,13 @@
+---@class USpawnSystemSettings:UDeveloperSettings
+---@field Get fun():USpawnSystemSettings
+---@field TickFrequency float
+---@field SpawnUnitInterval float
+---@field TickingSpawnerThreshold int32
+---@field bShouldSpawnSystemLogout bool
+---@field MaxWaitSpawnQueSize int32
+---@field VisualDebugRange float
+---@field VisualDebugSpotCapsule FVector2D
+---@field SpotDrawThickness float
+---@field SpotDrawFlag float
+---@field IDIPEventID ULuaMapHelper
+---@field IDIPDelayTime float

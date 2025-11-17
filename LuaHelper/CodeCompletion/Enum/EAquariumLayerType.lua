@@ -1,0 +1,8 @@
+---@class EAquariumLayerType
+---@field Aquarium_Top_Layer int32
+---@field Aquarium_Bottom_Layer int32
+---@field Aquarium_Mid_Layer int32
+---@field Aquarium_TopMid_Layer int32
+---@field Aquarium_BotMid_Layer int32
+---@field Aquarium_All_Layer int32
+---@field Aquarium_MAX_Layer int32

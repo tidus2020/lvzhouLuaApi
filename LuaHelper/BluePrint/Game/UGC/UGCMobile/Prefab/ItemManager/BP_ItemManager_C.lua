@@ -1,0 +1,32 @@
+---@class BP_ItemManager_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field OnPropertyMiss:fun(TempContainer:UObject,TempProp:UProperty,PropName:FName,PropId:FName,OwnerItemVersion:FString):FString,bool
+---@field UserConstructionScript:fun()
+---@field UGCPrefabBillBoard UUGCPrefabBillBoardComponent
+---@field ChooseEnum EUGCSwitchTargetTrigger
+---@field TeamIDs S_TeamChoice
+---@field ChooseType ItemManagerType
+---@field UpgradeTargetType UpgradeTargetType
+---@field bResetScoreOrKillCount bool
+---@field MainWeapon1 WeaponItem
+---@field MainWeapon2 WeaponItem
+---@field SecondWeapon WeaponItem
+---@field MeleeWeapon ULuaArrayHelper
+---@field Bullet ULuaArrayHelper
+---@field ThrowItem ULuaArrayHelper
+---@field DrugItem ULuaArrayHelper
+---@field OtherItems ULuaArrayHelper
+---@field Action_EquipItem FUGCMobileObjectAction
+---@field ChooseConfig CanChooseItems
+---@field ScoreToDistributeConfig LevelUpItems
+---@field Action_DropItem FUGCMobileObjectAction
+---@field bRespawnEquipItem bool
+---@field bUseDefault bool
+---@field DefaultItems DistributeItems
+---@field EmptyOption DistributeItems
+---@field bRespawnChooseItem bool
+---@field RespawnChooseItemTime int32
+---@field PickItemProcess int32
+---@field OtherItems1 ULuaArrayHelper
+---@field DistributeItems DistributeItems
+---@field DisposeExistingItemsType DisposeExistingItemsType

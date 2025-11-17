@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_IsSkillRunning:UUAESkillCondition
+---@field SkillNames ULuaArrayHelper
+---@field bRunningOrNot bool

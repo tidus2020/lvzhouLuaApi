@@ -1,0 +1,6 @@
+---@class FAnimNode_CompnentPoseBase
+---@field Alpha float
+---@field AlphaScaleBias FInputScaleBias
+---@field LODThreshold int32
+---@field bActiveNode bool
+---@field ActualAlpha float

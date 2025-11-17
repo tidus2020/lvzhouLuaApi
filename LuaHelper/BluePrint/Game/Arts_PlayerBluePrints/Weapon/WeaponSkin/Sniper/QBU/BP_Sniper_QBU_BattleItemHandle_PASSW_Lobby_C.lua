@@ -1,0 +1,1 @@
+---@class BP_Sniper_QBU_BattleItemHandle_PASSW_Lobby_C:UBackpackWeaponHandle

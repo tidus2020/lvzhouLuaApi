@@ -1,0 +1,4 @@
+---@class FTeslaModelStatusType
+---@field DropItemUnDo int32
+---@field DropItemDoing int32
+---@field DropItemDone int32

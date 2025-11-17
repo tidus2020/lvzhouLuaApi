@@ -1,0 +1,4 @@
+---@class FSectionEvaluationData
+---@field ImplIndex int32
+---@field ForcedTime float
+---@field Flags ESectionEvaluationFlags

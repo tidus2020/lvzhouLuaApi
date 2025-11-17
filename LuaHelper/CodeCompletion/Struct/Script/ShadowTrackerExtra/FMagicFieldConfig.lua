@@ -1,0 +1,6 @@
+---@class FMagicFieldConfig
+---@field Interval float
+---@field Duration float
+---@field FilterContainer FProjectileFilterContainer
+---@field EventActions ULuaArrayHelper
+---@field bActivateWithoutTargets bool

@@ -1,0 +1,1 @@
+---@class UAssetRedirectorCondition_GameModeBlastingMode:UAssetRedirectorCondition_GameMode

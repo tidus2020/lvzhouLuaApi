@@ -1,0 +1,4 @@
+---@class EEnvQueryTestClamping
+---@field None int32
+---@field SpecifiedValue int32
+---@field FilterThreshold int32

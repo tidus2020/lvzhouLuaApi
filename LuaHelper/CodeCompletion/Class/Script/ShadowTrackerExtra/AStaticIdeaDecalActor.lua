@@ -1,0 +1,14 @@
+---@class AStaticIdeaDecalActor:AActor
+---@field Root USceneComponent
+---@field AtlasWidth int32
+---@field AtlasHeight int32
+---@field RowIndex int32
+---@field ColumnIndex int32
+---@field DecalMat UMaterialInterface
+---@field DecalTemplateMesh UStaticMesh
+---@field OffsetZ float
+---@field DetailMode EDetailMode
+---@field Priority uint32
+---@field ArrowComponent UArrowComponent
+---@field SpriteComponent UBillboardComponent
+---@field BoxComponent UBoxComponent

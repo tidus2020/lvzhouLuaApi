@@ -1,0 +1,6 @@
+---@class TextureFilter
+---@field TF_Nearest int32
+---@field TF_Bilinear int32
+---@field TF_Trilinear int32
+---@field TF_Default int32
+---@field TF_MAX int32

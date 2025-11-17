@@ -1,0 +1,1 @@
+---@class UDynamicAtlas2D:UDynamicAtlasTexture2D

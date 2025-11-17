@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerPoseChange
+---@field Add:fun(Callback:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LastPose:ESTEPoseState,NewPose:ESTEPoseState),DelegateWrapper:UObject)

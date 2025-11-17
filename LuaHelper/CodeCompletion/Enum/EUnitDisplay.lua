@@ -1,0 +1,5 @@
+---@class EUnitDisplay
+---@field None int32
+---@field Metric int32
+---@field Imperial int32
+---@field Invalid int32

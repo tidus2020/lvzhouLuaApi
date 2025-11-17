@@ -1,0 +1,8 @@
+---@class FBlockyLuaStub
+---@field OverrideContext UObject
+---@field Host UObject
+---@field Name FString
+---@field ArgumentsData ULuaArrayHelper
+---@field ReturnData ULuaArrayHelper
+---@field ArgTypes ULuaArrayHelper
+---@field ReturnType FStubType

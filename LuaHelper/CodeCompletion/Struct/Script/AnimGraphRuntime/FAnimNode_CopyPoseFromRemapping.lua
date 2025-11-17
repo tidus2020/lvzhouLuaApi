@@ -1,0 +1,7 @@
+---@class FAnimNode_CopyPoseFromRemapping
+---@field SourceMeshComponent USkeletalMeshComponent
+---@field bUseAttachedParent bool
+---@field bIkGunValid bool
+---@field bParentPoseOffset bool
+---@field NewFPPPoseOffset FNewFPPPoseOffset
+---@field BoneNeedRelevant ULuaMapHelper

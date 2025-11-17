@@ -1,0 +1,29 @@
+---@class UCompletePlayback:UFilebasedPlayback
+---@field OnEmotePlayFinished:fun(EmoteID:int32,Reason:EEmoteEndReason)
+---@field ConsiderSaveCheckpoint:fun(bForce:bool)
+---@field OnCharacterShot:fun(Weapon:ASTExtraWeapon)
+---@field NotifyCharacterShoot:fun(Weapon:ASTExtraWeapon)
+---@field GetReplayPathFromBrowser:fun(OutReplayFullName:FString):FString
+---@field PlayReplayWithPreloadedMap:fun(MapID:FString,DemoName:FString,DelayFrame:int32):bool
+---@field PreloadReplayMap:fun(SubModeID:FString,DelayFrame:int32):bool
+---@field PlayLiveDemoWithGameId:fun(DemoName:FString):bool
+---@field GetInstance fun(WorldContextObj:UObject):UCompletePlayback
+---@field ReplayUI UUAEUserWidget
+---@field isUsingMapPlayerItem bool
+---@field ExcludedGameModes ULuaArrayHelper
+---@field bUseNewDuplicateComponent bool
+---@field bFastForwardSkipRepNotifies bool
+---@field SpawnReplicatedActorMaxFrameDelay int32
+---@field SpawnReplicatedActorThreshold float
+---@field bEnableUIDisplaySystem bool
+---@field pUIDisplayManager UReplayUIDisplayManager
+---@field ChacterHaloMap ULuaMapHelper
+---@field ChacterArrowMap ULuaMapHelper
+---@field RenderTarget UTextureRenderTarget2D
+---@field HaloMaterials ULuaMapHelper
+---@field ArrowEffectMaterials ULuaMapHelper
+---@field HaloMaterial UMaterialInstance
+---@field ArrowMaterial UMaterialInstance
+---@field isForceUIMsg bool
+---@field TeammateKeyArray ULuaArrayHelper
+---@field ConfigTable UUAEDataTable

@@ -1,0 +1,40 @@
+---@class UObserverCameraComponent:UCustomCameraComponent
+---@field AddAdditiveOffsetBP:fun(Transform:FTransform,FOV:float)
+---@field ClearAdditiveOffsetBP:fun()
+---@field GetbFinalizeFastForwardBP:fun(dnd:UDemoNetDriver):bool
+---@field IsFastForwardingBP:fun(dnd:UDemoNetDriver):bool
+---@field NeedUpdateTransformViewTranslatedBP:fun(SceneComp:USceneComponent):bool
+---@field SwitchPerspectiveMode:fun(NewMode:EPerspectiveMode)
+---@field UpdateHelicopterBlueprintCamera:fun():bool
+---@field UpdateHelicopterFppCamera:fun()
+---@field GetWorldFinalRot:fun():FRotator
+---@field SetFreeCameraDeltaRot:fun(rot:FRotator,IsShouldAdditiveDeltaRot:bool):FRotator
+---@field SetFieldOfViewBlueprint:fun(InFieldOfView:float):bool
+---@field SetFieldOfView:fun(InFieldOfView:float)
+---@field RefreshCameraWorldRotBlueprint:fun():bool
+---@field RefreshCameraWorldRot:fun()
+---@field GetCameraViewBlueprint:fun(DeltaTime:float,DesiredView:FMinimalViewInfo):bool,FMinimalViewInfo
+---@field GetCameraView:fun(DeltaTime:float,DesiredView:FMinimalViewInfo):FMinimalViewInfo
+---@field GetNonObstacleRelativeLoc:fun(StartRelativeLoc:FVector,EndRelativeLoc:FVector,Owner:ASTExtraBaseCharacter):FVector
+---@field SpringArmLengthModifier1 float
+---@field bIsFreeCamera bool
+---@field FreeCameraRot FRotator
+---@field FreeCameraDeltaRot FRotator
+---@field bLockCameraRollWhenUseControllerRotation bool
+---@field bForceUseCameraComponentRotation bool
+---@field FreeCameraOffsetRadius float
+---@field FreeCameraOffsetRadiusMap ULuaMapHelper
+---@field DrawDebugGraphics bool
+---@field DrawDebugGraphicsOffset FVector
+---@field ProbeRadius float
+---@field SpecialStatePitchLimitMin float
+---@field SpecialStatePitchLimitMax float
+---@field DefaultFieldOfView float
+---@field WeaponOffsetDistance float
+---@field helicopterFppStartYaw float
+---@field helicopterFppawDelta float
+---@field IsinHelicopterFppState bool
+---@field PerspectiveMode EPerspectiveMode
+---@field FPPFOVMin float
+---@field FPPFOVMax float
+---@field LastFrameControlRotCache FRotator

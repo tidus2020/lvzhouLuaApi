@@ -1,0 +1,3 @@
+---@class FUGCMobileActorContainer
+---@field UUIDToIndexMap ULuaMapHelper
+---@field Actors ULuaArrayHelper

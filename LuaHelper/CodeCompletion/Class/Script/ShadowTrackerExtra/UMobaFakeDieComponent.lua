@@ -1,0 +1,20 @@
+---@class UMobaFakeDieComponent:UActorComponent
+---@field QuitSpectating:fun()
+---@field GoSpectating:fun(InPlayerKey:uint32)
+---@field CharacterRecoverHP:fun(InCharacter:ASTExtraBaseCharacter)
+---@field SetCharacterRespawnHP:fun(InRespawnHP:float)
+---@field SetCharacterToStartSpot:fun(Character:ASTExtraBaseCharacter)
+---@field SetCharacterRespawnTransform:fun(InRespawnTransform:FTransform)
+---@field ResetCharacterMovementComponent:fun(Character:ASTExtraBaseCharacter)
+---@field CharacterFakeEndPlay:fun()
+---@field CharacterFakeBeginPlay:fun()
+---@field OnPlayerHealthStatusChanged:fun(PrevStatus:ECharacterHealthStatus,NewStatus:ECharacterHealthStatus)
+---@field UnbindDelegates:fun()
+---@field BindDelegates:fun()
+---@field GetOwnerCharacter:fun():ASTExtraBaseCharacter
+---@field RespawnCharacter:fun()
+---@field RespawnTransform FTransform
+---@field RespawnHP float
+---@field ChangeViewTargetLocOffset FVector
+---@field ChangeViewTargetRotation FRotator
+---@field CurrentSpectatorPawn ASpectatorPawn

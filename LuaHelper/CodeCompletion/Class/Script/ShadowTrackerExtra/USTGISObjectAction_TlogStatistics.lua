@@ -1,0 +1,3 @@
+---@class USTGISObjectAction_TlogStatistics:USTExtreGISActionBase
+---@field OnActionStarted:fun()
+---@field TlogStatisticsID int32

@@ -1,0 +1,2 @@
+---@class UUAESkillAction_PlayMontageWithPrepare:UUAESkillAction_PlayMontage
+---@field DelayTime float

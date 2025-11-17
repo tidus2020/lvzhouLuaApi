@@ -1,0 +1,2 @@
+---@class FGameAttributeProperty
+---@field InnerDataProp float

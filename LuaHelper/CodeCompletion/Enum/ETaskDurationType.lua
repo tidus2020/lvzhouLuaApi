@@ -1,0 +1,4 @@
+---@class ETaskDurationType
+---@field Immediate int32
+---@field Time int32
+---@field OnMoveModeExit int32

@@ -1,0 +1,4 @@
+---@class FSoundData
+---@field SoundType FSoundType
+---@field SoundDir FVector
+---@field SoundVolume float

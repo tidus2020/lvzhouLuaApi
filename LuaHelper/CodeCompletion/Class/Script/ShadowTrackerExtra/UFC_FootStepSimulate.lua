@@ -1,0 +1,10 @@
+---@class UFC_FootStepSimulate:UFeatureCustomModule
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field OwnerCharacterMovement UCharacterMovementComponent
+---@field LastMovement EMovementMode
+---@field MinEnableUpdateFlag EMeshComponentUpdateFlag
+---@field FootStepLastUpdateTime float
+---@field FootStepDeltaWalkSpeed float
+---@field FootStepDeltaWalkTime float
+---@field FootStepDeltaRunSpeed float
+---@field FootStepDeltaRunTime float

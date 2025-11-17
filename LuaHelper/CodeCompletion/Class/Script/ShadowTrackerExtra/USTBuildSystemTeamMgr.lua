@@ -1,0 +1,8 @@
+---@class USTBuildSystemTeamMgr:UGameModeBaseComponent
+---@field OnCheckOverConstucting:fun(PC:ASTExtraPlayerController,BuildActor:AActor,InBuildingID:int32)
+---@field OnPlayerRealExit:fun(Exiting:APlayerController)
+---@field OnPlayerPostLogin:fun(InPlayer:APlayerController)
+---@field InitializeTeamConstructData:fun()
+---@field TeamConstructConfigOverride ULuaArrayHelper
+---@field TeamConstructLimitSet ULuaMapHelper
+---@field TeamConstructedDataMap ULuaMapHelper

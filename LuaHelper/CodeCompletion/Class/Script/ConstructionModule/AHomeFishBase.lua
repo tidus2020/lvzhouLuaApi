@@ -1,0 +1,15 @@
+---@class AHomeFishBase:AActor
+---@field Unload:fun()
+---@field Initialize:fun()
+---@field FishId int32
+---@field KindId int32
+---@field GenusID int32
+---@field FishTankID int32
+---@field FlockingRadius float
+---@field FlockingCountList ULuaArrayHelper
+---@field MoveType EHomeFishMoveType
+---@field IsFishHidden bool
+---@field LiveInTwoTankLayer EAquariumLayerType
+---@field LiveInThreeTankLayer EAquariumLayerType
+---@field CurrentStayLayer EAquariumLayerType
+---@field FishHiddenResonMap ULuaMapHelper

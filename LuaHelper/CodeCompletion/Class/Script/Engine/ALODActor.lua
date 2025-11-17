@@ -1,0 +1,16 @@
+---@class ALODActor:AActor
+---@field StaticMeshComponent UStaticMeshComponent
+---@field Proxy UHLODProxy
+---@field Key FName
+---@field LODDrawDistance float
+---@field SubActors ULuaArrayHelper
+---@field LODLevel int32
+---@field CachedNumHLODLevels uint8
+---@field NumTrianglesInSubActors uint32
+---@field NumTrianglesInMergedMesh uint32
+---@field bOverrideMaterialMergeSettings bool
+---@field MaterialSettings FMaterialProxySettings
+---@field bOverrideTransitionScreenSize bool
+---@field TransitionScreenSize float
+---@field bOverrideScreenSize bool
+---@field ScreenSize int32

@@ -1,0 +1,13 @@
+---@class FMonsterSpawnData_TabRes
+---@field KeyID int32
+---@field MonsterID int32
+---@field ItemPath FString
+---@field Weight int32
+---@field Count int32
+---@field ValueFilter FString
+---@field CategoryFilter FString
+---@field ItemtogetherPath FString
+---@field StackCount int32
+---@field CountMax int32
+---@field CountMin int32
+---@field MetaData FString

@@ -1,0 +1,17 @@
+---@class ARecordDataManager:AActor
+---@field StopRecordData:fun()
+---@field StartCompareData:fun(RecordPath:FString,AddStartItem:ULuaArrayHelper,RecordClass:FString)
+---@field StartRecordData:fun(RecordPath:FString,AddStartItem:ULuaArrayHelper,RecordClass:FString)
+---@field FixedFPS float
+---@field bShouldSetFPS bool
+---@field UseInGameTime bool
+---@field InputRecoderCmpClass UClass
+---@field InputRecoderCmp UInputRecordComponent
+---@field bIsStart bool
+---@field bIsStop bool
+---@field CurTime float
+---@field RecordDataInstanceList ULuaArrayHelper
+---@field CaseName FString
+---@field bIsCompareing bool
+---@field OnDataSaved ULuaMulticastDelegateOnDataSaved
+---@field CurrentFrame int32

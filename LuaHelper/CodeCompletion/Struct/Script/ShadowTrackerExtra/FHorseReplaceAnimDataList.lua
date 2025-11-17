@@ -1,0 +1,4 @@
+---@class FHorseReplaceAnimDataList
+---@field OwnerComp UUAEChaVehHorseAnimListComponent
+---@field HorseReplaceDataList ULuaArrayHelper
+---@field HorseReplaceWeaponDataList ULuaArrayHelper

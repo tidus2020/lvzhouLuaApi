@@ -1,0 +1,2 @@
+---@class UMaterialExpressionLogarithm2:UMaterialExpression
+---@field X FExpressionInput

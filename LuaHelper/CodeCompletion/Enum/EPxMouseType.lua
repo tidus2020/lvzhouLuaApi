@@ -1,0 +1,6 @@
+---@class EPxMouseType
+---@field MouseLeft int32
+---@field MouseRight int32
+---@field MouseMiddle int32
+---@field MouseThumb int32
+---@field MouseThumb2 int32

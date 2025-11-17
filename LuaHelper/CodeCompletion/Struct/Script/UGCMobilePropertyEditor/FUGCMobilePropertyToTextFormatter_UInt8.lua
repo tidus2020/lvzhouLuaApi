@@ -1,0 +1,1 @@
+---@class FUGCMobilePropertyToTextFormatter_UInt8

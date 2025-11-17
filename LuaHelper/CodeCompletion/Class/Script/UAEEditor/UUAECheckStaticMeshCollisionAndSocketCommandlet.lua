@@ -1,0 +1,2 @@
+---@class UUAECheckStaticMeshCollisionAndSocketCommandlet:UCommandlet
+---@field CheckPath ULuaArrayHelper

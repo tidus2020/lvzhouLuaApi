@@ -1,0 +1,1 @@
+---@class AbilityHandle_WaveAppearance_PGLD_C:BP_BackpackTriggerWeaponEventAbilityHandle_C

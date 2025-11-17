@@ -1,0 +1,7 @@
+---@class FDamageReductionRule
+---@field DamageTypeEnums ULuaArrayHelper
+---@field DamageTypeClasses ULuaArrayHelper
+---@field DamageCauserClasses ULuaArrayHelper
+---@field DamageReductionValue float
+---@field bIsMultiplication bool
+---@field bBasedOnBasicValues bool

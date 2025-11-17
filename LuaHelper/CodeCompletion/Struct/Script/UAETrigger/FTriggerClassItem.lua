@@ -1,0 +1,4 @@
+---@class FTriggerClassItem
+---@field TagName FString
+---@field ClassFullPath FString
+---@field RandomRadius float

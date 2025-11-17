@@ -1,0 +1,3 @@
+---@class ESLPCrossHair_WithValidation_Result
+---@field ESLPCrossHair_WithValidation_BadRange int32
+---@field ESLPCrossHair_WithValidation_Nothing int32

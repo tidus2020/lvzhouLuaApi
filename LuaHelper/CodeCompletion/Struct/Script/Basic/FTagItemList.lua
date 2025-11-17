@@ -1,0 +1,2 @@
+---@class FTagItemList
+---@field tagList ULuaMapHelper

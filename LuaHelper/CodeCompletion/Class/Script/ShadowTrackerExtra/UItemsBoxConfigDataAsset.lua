@@ -1,0 +1,24 @@
+---@class UItemsBoxConfigDataAsset:UDataAsset
+---@field ReplaceJSON:fun(JSON:FString)
+---@field GetStarGameDropBoxGenerateDataList:fun(GroupName:FString):ULuaArrayHelper
+---@field GetChannelBuoyBoxGenerateDataList:fun(GroupName:FString):ULuaArrayHelper
+---@field GetTreasureBoxGenerateDataList:fun(GroupName:FString):ULuaArrayHelper
+---@field GetXmasAirDropBoxGenerateDataList:fun(GroupName:FString):ULuaArrayHelper
+---@field GetSuperAirDropBoxGenerateDataList:fun(GroupIdx:int32):ULuaArrayHelper
+---@field GetAirDropBoxGenerateDataListByGroupIndex:fun(IndexInCfg:int32):ULuaArrayHelper
+---@field GetAirDropBoxGenerateDataList:fun(AirDropIndex:int32):ULuaArrayHelper
+---@field ConvertStringToBytes:fun(Data:FString):ULuaArrayHelper
+---@field OverrideGroupConfigItems:fun(GroupConfigs:ULuaArrayHelper,GroupName:FString,GroupConfigName:FString,Key:FString,Value:FString):ULuaArrayHelper:FString:FString:FString:FString
+---@field OnDelayInitTimer:fun()
+---@field DataBase UDataTable
+---@field TablePath FString
+---@field AirDropBoxGroupConfigs ULuaArrayHelper
+---@field AirDropBoxIndexToGroupIndexMap ULuaMapHelper
+---@field SuperAirDropBoxGroupConfigs ULuaArrayHelper
+---@field XmasAirDropBoxGroupConfigs ULuaArrayHelper
+---@field TreasureBoxGroupConfigs ULuaArrayHelper
+---@field ChannelBuoyBoxGroupConfigs ULuaArrayHelper
+---@field StarGameDropBoxGroupConfigs ULuaArrayHelper
+---@field IDIPJSON FString
+---@field ItemsBoxDataOverrideMap ULuaMapHelper
+---@field TimerHandle_Init FTimerHandle

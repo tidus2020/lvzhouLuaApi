@@ -1,0 +1,5 @@
+---@class EHorizontalAlignment
+---@field HAlign_Fill int32
+---@field HAlign_Left int32
+---@field HAlign_Center int32
+---@field HAlign_Right int32

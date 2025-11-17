@@ -1,0 +1,2 @@
+---@class USTExtraAnimFMObj_WeaponDrop:UAnimFunctionModule_ObjInstance
+---@field AimBlendSpaceAlpha float

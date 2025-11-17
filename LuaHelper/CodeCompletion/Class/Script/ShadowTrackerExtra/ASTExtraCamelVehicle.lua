@@ -1,0 +1,2 @@
+---@class ASTExtraCamelVehicle:ASTExtraMyriapodVehicle
+---@field CamelMovement USTExtraCamelVehMovementCom

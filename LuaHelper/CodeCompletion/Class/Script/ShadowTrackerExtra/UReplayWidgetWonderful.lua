@@ -1,0 +1,6 @@
+---@class UReplayWidgetWonderful:UReplayWidgetBase
+---@field StartRecordVideoReplay:fun(TotalTime:float)
+---@field StopRecordVideoReplay:fun(isFinished:bool,RecordVideoTimeList:ULuaArrayHelper)
+---@field PlayLoadingAnimation:fun()
+---@field SetBackgroundColorPerLoading:fun()
+---@field RefreshCurPlayerUI:fun(picurl:FString,uid:FString,curAvatarBoxid:int32,VsTeamLevel:int32,BadgeID:ULuaArrayHelper,sex:int32,Name:FString,playerLevel:int32)

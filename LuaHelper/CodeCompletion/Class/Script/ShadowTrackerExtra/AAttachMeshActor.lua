@@ -1,0 +1,3 @@
+---@class AAttachMeshActor:AUAERegionActor
+---@field AttachSocketName FName
+---@field SkeletalMeshComponent USkeletalMeshComponent

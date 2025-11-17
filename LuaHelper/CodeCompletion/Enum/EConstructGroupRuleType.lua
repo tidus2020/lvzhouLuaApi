@@ -1,0 +1,6 @@
+---@class EConstructGroupRuleType
+---@field ECGRT_POSITIONING int32
+---@field ECGRT_VALIDATING int32
+---@field ECGRT_DATA int32
+---@field ECGRT_BATCH_POSITIONING int32
+---@field ECGRT_MAX int32

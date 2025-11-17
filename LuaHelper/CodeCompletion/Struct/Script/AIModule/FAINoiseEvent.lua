@@ -1,0 +1,6 @@
+---@class FAINoiseEvent
+---@field NoiseLocation FVector
+---@field Loudness float
+---@field MaxRange float
+---@field Instigator AActor
+---@field Tag FName

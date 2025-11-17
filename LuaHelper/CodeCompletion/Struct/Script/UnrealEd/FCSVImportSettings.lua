@@ -1,0 +1,4 @@
+---@class FCSVImportSettings
+---@field ImportRowStruct UScriptStruct
+---@field ImportType ECSVImportType
+---@field ImportCurveInterpMode ERichCurveInterpMode

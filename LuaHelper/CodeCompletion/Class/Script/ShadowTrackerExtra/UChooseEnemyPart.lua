@@ -1,0 +1,2 @@
+---@class UChooseEnemyPart:UBasicLogicPart
+---@field TargetProducers ULuaArrayHelper

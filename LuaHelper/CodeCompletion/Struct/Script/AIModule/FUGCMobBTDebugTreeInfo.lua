@@ -1,0 +1,7 @@
+---@class FUGCMobBTDebugTreeInfo
+---@field Name FName
+---@field NodeStartIndex int32
+---@field DecoratorStartIndex int32
+---@field ServiceStartIndex int32
+---@field ParallelTaskStartIndex int32
+---@field EndIndex int32

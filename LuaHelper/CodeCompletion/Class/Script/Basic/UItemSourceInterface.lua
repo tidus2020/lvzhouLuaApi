@@ -1,0 +1,2 @@
+---@class UItemSourceInterface:UInterface
+---@field GetItemSource:fun(Type:int32,SubType:int32,ReturnValue:ULuaArrayHelper)

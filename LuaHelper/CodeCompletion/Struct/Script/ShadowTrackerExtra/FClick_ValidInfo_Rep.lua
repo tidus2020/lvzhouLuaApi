@@ -1,0 +1,4 @@
+---@class FClick_ValidInfo_Rep
+---@field OwingActor AActor
+---@field Component UClickActorComponentBase
+---@field PassInfo ULuaArrayHelper

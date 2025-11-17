@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePreSendTeamBattleResultBatch
+---@field Add:fun(Callback:fun(TeamIDs:ULuaArrayHelper,Reason:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TeamIDs:ULuaArrayHelper,Reason:FString),DelegateWrapper:UObject)

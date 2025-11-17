@@ -1,0 +1,7 @@
+---@class FDynaConfigInfo
+---@field ConfigName FString
+---@field CVarHash int32
+---@field Type EDynaConfigEnum
+---@field Value float
+---@field Policy EDynaConfigNetExecutionPolicy
+---@field Owner EDynaConfigOwner

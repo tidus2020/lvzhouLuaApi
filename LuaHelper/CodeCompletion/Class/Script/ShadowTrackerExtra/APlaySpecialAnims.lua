@@ -1,0 +1,10 @@
+---@class APlaySpecialAnims:AActor
+---@field PlayAnimationByIndex:fun(index:int32)
+---@field DestroyAfterTime float
+---@field NeedSyncPlay bool
+---@field BoundsScale float
+---@field PlayAnimTime ULuaArrayHelper
+---@field bShowEditorArrow bool
+---@field AnimationGroups ULuaArrayHelper
+---@field SKMeshComs ULuaArrayHelper
+---@field bDrawDebugSphere uint8

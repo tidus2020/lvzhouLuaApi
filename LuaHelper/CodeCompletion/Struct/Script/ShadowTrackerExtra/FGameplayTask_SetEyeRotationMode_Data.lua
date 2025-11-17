@@ -1,0 +1,5 @@
+---@class FGameplayTask_SetEyeRotationMode_Data
+---@field bFreeCamera bool
+---@field bLockSwitch bool
+---@field bAutoRevertOnUndo bool
+---@field bSpringInhertRotation bool

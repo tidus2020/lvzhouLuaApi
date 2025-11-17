@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLeaveRevivalStateBroadcast
+---@field Add:fun(Callback:fun(SaviorKey:uint32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SaviorKey:uint32),DelegateWrapper:UObject)

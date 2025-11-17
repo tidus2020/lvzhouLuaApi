@@ -1,0 +1,6 @@
+---@class ESLanternRacingPerf
+---@field ESNormal int32
+---@field ESAcc int32
+---@field ESPickUp int32
+---@field ESReadyLight int32
+---@field ESLight int32

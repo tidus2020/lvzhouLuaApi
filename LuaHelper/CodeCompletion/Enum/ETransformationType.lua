@@ -1,0 +1,6 @@
+---@class ETransformationType
+---@field TT_NoTransform int32
+---@field TT_Translation int32
+---@field TT_Rotation int32
+---@field TT_Scale int32
+---@field TT_MotionCenterTranslation int32

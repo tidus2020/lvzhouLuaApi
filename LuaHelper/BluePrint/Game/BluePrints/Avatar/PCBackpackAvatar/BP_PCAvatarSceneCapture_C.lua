@@ -1,0 +1,85 @@
+---@class BP_PCAvatarSceneCapture_C:AActor
+---@field GetLuaModule:fun():FString
+---@field OnRepWeaponAsyncLoadingFinished:fun(InAsyncLoadID:int32,InAvatarComponent:UAvatarComponent)
+---@field OnRepBeforeWeaponAsyncLoadMesh:fun(InAvatarcomponent:UAvatarComponent)
+---@field TryCheckDouble:fun(InLobbyWeapon:ASTExtraWeapon)
+---@field TryForceLobbyWeaponSequenceIdle:fun(InLobbyWeapon:ASTExtraWeapon,InNewState:EFreshWeaponStateType)
+---@field RelativeSpin:fun(InRelativeSpin:float)
+---@field OnlyRefreshWeaponAvatar:fun(InWeaponSlot:int32,InSuitIndex:int32)
+---@field CheckDataInitState:fun()
+---@field TryGetData:fun()
+---@field ResetAllWeaponChannel:fun()
+---@field CheckWeaponNeedRep:fun(InComponent:UWeaponAvatarComponent):bool
+---@field CheckCharacterNeedRep:fun(InComponent:UCharacterAvatarComponent):bool
+---@field ResetCharacterHead:fun(InComponent:UCharacterAvatarComponent)
+---@field OnRepSuitSkinUpdate:fun()
+---@field OnRepAvatarSourceDownloadFinished:fun(InAvatarComponent:UAvatarComponent,InAvatarDownloadParamForCallback:FAvatarDownloadParamForCallback)
+---@field OnCharacterAvatarEquipped:fun(InSlot:int32,IsEquipped:bool)
+---@field CheckSameCharacterAvatarData:fun(Source:UCharacterAvatarComponent,Target:UCharacterAvatarComponent):bool
+---@field RefreashAllWeapon:fun(InSuitIndex:int32,bPutOffAllWeapon:bool,bOnlyRefreash:bool)
+---@field GetCurrentLobbyWeaponSlot:fun():ESurviveWeaponPropSlot
+---@field ResetCharacterAvatarDataWithModeSetting:fun(InCharacterAvatarComponent:UCharacterAvatarComponent)
+---@field CheckSameWeaponAvatarData:fun(Source:ASTExtraWeapon,Target:UWeaponAvatarComponent):bool
+---@field OnChangeInventoryDataDelegate:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field InitModeShowRules:fun(InCharactercomponent:UCharacterAvatarComponent)
+---@field OnWeaponMeshEquiped:fun(NewParam:int32,NewParam1:bool)
+---@field TryChangeLobbyWeaponSequenceState:fun(SourceWeapon:ASTExtraWeapon,LobbyWeapon:ASTExtraWeapon,NewType:EFreshWeaponStateType)
+---@field CheckLobbyWeaponValid:fun(InWeapon:ASTExtraWeapon):bool
+---@field BuildAdditionalData:fun(AbilityID:int32,KillNumber:int32,NewParam:UWeaponAvatarComponent)
+---@field OnlyGetWeaponSuitData:fun(InSuitIndex:int32,WeaponSlot:int32):ULuaArrayHelper,ULuaArrayHelper,UWeaponAvatarComponent,int32,FItemDefineID
+---@field OnChangeSuitIndexCharacterandWeapons:fun(InSuitIndex:int32,InAsyncID:int32,CharacterAvatarArray:ULuaArrayHelper,WeaponMain1AvatarArray:ULuaArrayHelper,WeaponMain2AvatarArray:ULuaArrayHelper,WeaponPistolAvatarArray:ULuaArrayHelper,WeaponKnifeAvatarArray:ULuaArrayHelper,WeaponsItemDefineID:ULuaArrayHelper,WeaponAbilityAvatars:FWeaponAbilityAvatars)
+---@field ConvertAttachmentsToMap:fun(Attachments:ULuaArrayHelper):ULuaMapHelper
+---@field OnRepOnlyRefreshCharacterAvatarsInSuitView:fun()
+---@field ClearAll:fun(InAvatarComponent:UAvatarComponent)
+---@field OnLoadWeaponRequireAttachmentSkinData:fun(SuitIndex:int32,SlotID:int32,WeaponDefineID:FItemDefineID,WeaponTargetData:ULuaArrayHelper,WeaponSKinID:int32,InAsyncReqID:int32,WeaponAbilityDefineid:ULuaArrayHelper)
+---@field OnItemBeforeRemovedDelegate:fun(ItemDefineID:FItemDefineID,Type:EBattleItemOperationType,Reason:uint8)
+---@field OnChangeCurrentUsingWeaponDelegate:fun(ChangeTargetSlot:ESurviveWeaponPropSlot)
+---@field TryGetWeaponAttachmentOriginID:fun(WeaponAttachmentID:UBattleItemHandleBase):int32,bool
+---@field OnRepOnlyRefreshWeaponAvatarsSuit:fun(InItemHandleList:ULuaArrayHelper,WeaponSlot:int32)
+---@field OnRepOnlyRefreshWeaponAvatars:fun(InWeapon:ASTExtraWeapon,InItemHandleList:ULuaArrayHelper)
+---@field OnRepOnlyRefreshCharacterAvatars:fun()
+---@field UnBindRepChangeDelegate:fun()
+---@field OnRepCharacterItemHandleListLoadFinished:fun()
+---@field BindRepChangeDelegate:fun()
+---@field ShowLastWeaponState:fun():bool
+---@field ExcludeSlotAvatars:fun(Slot:int32):bool
+---@field RefreshCurrentAvatarAsync:fun()
+---@field TryGetLobbyWeapon:fun(WeaponItemID:int32,WeaponSlot:int32,SourceWeapon:ASTExtraWeapon,SuitIndex:int32,AsyncLoadID:int32)
+---@field OnLobbyWeaponCreate:fun(InLobbyWeapon:ASTExtraWeapon,WeaponID:int32,WeaponSlot:int32,SuitIndex:int32,AsyncLoadReqID:int32)
+---@field InitSuitWeaponAvatarsAsync:fun(WeaponSlot:int32,SuitIndex:int32)
+---@field GetWeaponFromID:fun(ID:int32):ASTExtraWeapon
+---@field InitbySuitIndexAsync:fun(SuitIndex:int32)
+---@field ChangeActivityState:fun(bActivity:bool)
+---@field RefreshGalaxyFace:fun(ParamAvatarDisplayPoseComponent:UAvatarDisplayPoseComponent)
+---@field SpawnAvatarActor:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveDestroyed:fun()
+---@field BoxReflectionCaptureSA UBoxReflectionCaptureSAComponent
+---@field SceneCaptureComponent2D USceneCaptureComponent2D
+---@field SpotLight3 USpotLightComponent
+---@field SpotLight2 USpotLightComponent
+---@field SpotLight1 USpotLightComponent
+---@field SpotLight USpotLightComponent
+---@field StaticMesh UStaticMeshComponent
+---@field AvatarPoseComponent_BP AvatarPoseComponent_BP_C
+---@field Scene USceneComponent
+---@field WeaponLobbyManager UWeaponLobbyManagerComponent
+---@field AvatarFilterList ULuaArrayHelper
+---@field bAlreadyInit bool
+---@field Empty ULuaArrayHelper
+---@field InitAvatarBegin ULuaArrayHelper
+---@field WeaponMain1 ASTExtraWeapon
+---@field WeaponMain2 ASTExtraWeapon
+---@field WeaponPistol ASTExtraWeapon
+---@field WeaponKnife ASTExtraWeapon
+---@field WeaponsCache ULuaMapHelper
+---@field TempViewSuitIndex int32
+---@field InGender int32
+---@field UIClickCounter int32
+---@field ClassicModeShowRules ULuaMapHelper
+---@field GameMode EGameModeType
+---@field TempBagLevel int32
+---@field UITotalClickCounter int32
+---@field bInitedData bool
+---@field SpinScale float
+---@field bInitSpecial bool

@@ -1,0 +1,12 @@
+---@class FDeviceInfo
+---@field GPUFamily FString
+---@field GLVersion FString
+---@field OSVersion FString
+---@field DeviceMake FString
+---@field DeviceModel FString
+---@field VulkanVersion FString
+---@field MemorySizeInGB FString
+---@field OpenID FString
+---@field HardWareLevel int32
+---@field bMemoryLowLevel bool
+---@field bDeviceLowLevel bool

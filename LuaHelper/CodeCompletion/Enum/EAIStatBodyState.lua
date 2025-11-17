@@ -1,0 +1,6 @@
+---@class EAIStatBodyState
+---@field NORMAL int32
+---@field JUMP int32
+---@field CROUCH int32
+---@field CRAWL int32
+---@field JUMP_WALL int32

@@ -1,0 +1,11 @@
+---@class FCheckItemConfig
+---@field CheckType ESensibilityCheckType
+---@field UseConfigValue bool
+---@field BooleanValue bool
+---@field IntValue int32
+---@field FloatValue float
+---@field ReportTime float
+---@field StateName FName
+---@field DestinPropertyName FName
+---@field PropertyFlagName FName
+---@field SourcePropertyNameLink ULuaArrayHelper

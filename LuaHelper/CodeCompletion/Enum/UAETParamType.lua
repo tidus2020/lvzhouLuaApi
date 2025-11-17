@@ -1,0 +1,17 @@
+---@class UAETParamType
+---@field Invalid int32
+---@field Int32 int32
+---@field UInt32 int32
+---@field Int64 int32
+---@field Float int32
+---@field String int32
+---@field Boolean int32
+---@field Vector int32
+---@field Rotator int32
+---@field Actor int32
+---@field Func int32
+---@field Event int32
+---@field Compare int32
+---@field Array int32
+---@field Object int32
+---@field KeyMap int32

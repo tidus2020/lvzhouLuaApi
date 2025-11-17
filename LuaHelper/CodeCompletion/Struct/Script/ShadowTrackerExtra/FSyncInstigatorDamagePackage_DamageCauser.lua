@@ -1,0 +1,3 @@
+---@class FSyncInstigatorDamagePackage_DamageCauser
+---@field DamageCauser AActor
+---@field DamageItemList ULuaArrayHelper

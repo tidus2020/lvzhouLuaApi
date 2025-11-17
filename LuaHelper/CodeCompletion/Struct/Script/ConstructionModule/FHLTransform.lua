@@ -1,0 +1,4 @@
+---@class FHLTransform
+---@field Translation FVector
+---@field Rotation FRotator
+---@field Scale3D FVector

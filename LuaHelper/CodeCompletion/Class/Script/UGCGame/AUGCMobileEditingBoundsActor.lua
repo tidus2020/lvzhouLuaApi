@@ -1,0 +1,2 @@
+---@class AUGCMobileEditingBoundsActor:AActor
+---@field BoxComponent UBoxComponent

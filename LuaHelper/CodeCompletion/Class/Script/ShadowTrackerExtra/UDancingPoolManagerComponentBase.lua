@@ -1,0 +1,12 @@
+---@class UDancingPoolManagerComponentBase:UActorComponent
+---@field OnRep_PrevHasAnyoneDancing:fun()
+---@field OnStageChanged:fun(bAnyoneDancing:bool)
+---@field PreviousInBoundActors ULuaArrayHelper
+---@field OverlapComponentName FString
+---@field DancingState EPawnState
+---@field OverlapComponentCache UPrimitiveComponent
+---@field bPrevHasAnyoneDancing bool
+---@field DancingPlayers ULuaArrayHelper
+---@field Pairs ULuaArrayHelper
+---@field RangeMap ULuaMapHelper
+---@field bDebugDraw bool

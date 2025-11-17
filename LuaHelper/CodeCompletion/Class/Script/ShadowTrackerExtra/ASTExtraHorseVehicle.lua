@@ -1,0 +1,73 @@
+---@class ASTExtraHorseVehicle:ASTExtraMyriapodVehicle
+---@field OnUnhookedByTrailer:fun(Trailer:ASTExtraVehicleBase)
+---@field OnHookedByTrailer:fun(Trailer:ASTExtraVehicleBase)
+---@field ExitSprint:fun()
+---@field EnterSprint:fun()
+---@field Follow:fun()
+---@field SwitchDriverShoot:fun()
+---@field RunWhenTakeDamage:fun()
+---@field KickPawnWhenTakeDamage:fun(pCharacter:ACharacter,ApplyVelocity:FVector)
+---@field HandleOnFallDown:fun()
+---@field ClientFrightened:fun()
+---@field ClientTakeDamageByShoot:fun()
+---@field SetWalkType:fun(walkType:EWalkType)
+---@field Jump:fun()
+---@field SetBoosting:fun(bEnalbed:bool)
+---@field SetHandBrake:fun(rate:float)
+---@field MoveUp:fun(rate:float)
+---@field MoveRight:fun(rate:float)
+---@field MoveForwardNativeEvent:fun(rate:float)
+---@field MoveForward:fun(rate:float)
+---@field CanUseSeat:fun(SeatType:ESTExtraVehicleSeatType,InSeatIndex:int32):bool
+---@field bEnableJumpOnVehicle bool
+---@field fTickCheckVehicleFloorInterval float
+---@field CheckGrassEnable bool
+---@field DisableBodyInstanceList ULuaArrayHelper
+---@field KickPawnDamage float
+---@field bIsRide bool
+---@field HorseVehMovement USTExtraHorseMovementCom
+---@field ServerCheckGroundGrass float
+---@field StateMap ULuaMapHelper
+---@field HorseVehicleSpringArm UVehicleSpringArmComponent
+---@field DefaultState USTMyriapodStateComponent
+---@field CarriageCameraLengthExtension float
+---@field WalkCameraLength float
+---@field RunCameraLength float
+---@field CameraSwitchTime float
+---@field bLowEnergy bool
+---@field fFallDownImpluse float
+---@field fSmallHitApplyVelocity float
+---@field fBigHitApplyVelocity float
+---@field fDestroyAfterDie float
+---@field fKickCharacterDelayTime float
+---@field Kickcharacter ASTExtraBaseCharacter
+---@field TakeDamageByShoot ULuaMulticastDelegateTakeDamageByShoot
+---@field HorseFrightened ULuaMulticastDelegateHorseFrightened
+---@field bIsCanShoot bool
+---@field DriverAttachSeatBoxZ float
+---@field bModifyBoxComponentSizeByRide bool
+---@field CheckGrassBoneNames FName
+---@field CkeckBackPawnBoneName FName
+---@field takeDamagePer ETakeDamagePerform
+---@field takeDamageRunState ETakeDamageRunState
+---@field fTakeDamageRunMinTime float
+---@field fTakeDamageRunMaxTime float
+---@field fTakeDamageRunDiscipline float
+---@field fTakeDamageRunSpeed float
+---@field fTakeDamageRunAcc float
+---@field fTakeDamageKickAnimTime float
+---@field fTakeDamageKickDiscipline float
+---@field fTakeDamageKickPawnApplyVelocity float
+---@field fTakeDamageRunMaxAngularSpeed float
+---@field fTakeDamageRunMinAngularSpeed float
+---@field fTakeDamageRunWithAngularSpeedJudgeTimer float
+---@field fTakeDamageRunWithAngularSpeedDiscipline float
+---@field bHideFollowBtn bool
+---@field bHideDriveShootBtn bool
+---@field VritualControlBrakingDeceleration float
+---@field bDriverAttachVehicleSetWalkType bool
+---@field ConnectSocket1 FName
+---@field ConnectSocket2 FName
+---@field ConnectEffect FName
+---@field bShouldConnectWhenBorn bool
+---@field CarriageSmartCameraRotation FRotator

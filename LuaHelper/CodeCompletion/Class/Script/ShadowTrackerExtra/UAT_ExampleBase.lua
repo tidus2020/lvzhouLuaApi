@@ -1,0 +1,3 @@
+---@class UAT_ExampleBase:UPersistEffectBase
+---@field OnSetAutoTestComp:fun()
+---@field AutoTestComp UActorComponent

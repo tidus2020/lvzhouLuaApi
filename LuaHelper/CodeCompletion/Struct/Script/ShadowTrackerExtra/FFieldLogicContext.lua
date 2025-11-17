@@ -1,0 +1,2 @@
+---@class FFieldLogicContext
+---@field SampleActors ULuaArrayHelper

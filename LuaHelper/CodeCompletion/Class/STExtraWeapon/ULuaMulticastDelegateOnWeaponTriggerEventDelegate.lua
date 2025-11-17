@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWeaponTriggerEventDelegate
+---@field Add:fun(Callback:fun(Event:EWeaponTriggerEvent,EventData:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Event:EWeaponTriggerEvent,EventData:FString),DelegateWrapper:UObject)

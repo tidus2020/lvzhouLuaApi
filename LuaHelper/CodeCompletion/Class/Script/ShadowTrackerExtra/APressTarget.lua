@@ -1,0 +1,18 @@
+---@class APressTarget:AUAERegionActor
+---@field TimerUpdateHitRate:fun()
+---@field BeginHitRateTimer:fun()
+---@field ProcessHitRate:fun(_HitNum:int32,_FireNum:int32)
+---@field UpdateHitRate:fun(HitRate:float)
+---@field ClearHitNum:fun()
+---@field GetBeHitComp:fun():UPrimitiveComponent
+---@field BPTakeDamage:fun(HitPoint:FVector)
+---@field BisTakeDamage bool
+---@field CurShootID uint32
+---@field HitNum int32
+---@field TakeDamageTime float
+---@field LastHitTimeSec float
+---@field ServerHitIntervalTime float
+---@field BeginFireTime int32
+---@field EndFireTime int32
+---@field HitRateTimer FTimerHandle
+---@field UpdateHitRateFreq float

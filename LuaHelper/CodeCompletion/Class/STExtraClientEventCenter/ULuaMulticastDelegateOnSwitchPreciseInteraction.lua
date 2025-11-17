@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSwitchPreciseInteraction
+---@field Add:fun(Callback:fun(NewInteractionMode:EPCInteractionMode),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewInteractionMode:EPCInteractionMode),DelegateWrapper:UObject)

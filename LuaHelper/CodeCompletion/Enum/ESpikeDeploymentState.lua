@@ -1,0 +1,6 @@
+---@class ESpikeDeploymentState
+---@field PreDeploy int32
+---@field Deploying int32
+---@field PostDeploy int32
+---@field Popped int32
+---@field Idle int32

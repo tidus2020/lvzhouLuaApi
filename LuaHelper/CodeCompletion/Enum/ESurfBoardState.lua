@@ -1,0 +1,8 @@
+---@class ESurfBoardState
+---@field ESBS_InWater int32
+---@field ESBS_FLYING0 int32
+---@field ESBS_FLYING1 int32
+---@field ESBS_FLYING2 int32
+---@field ESBS_FALLING int32
+---@field ESBS_FALLING2 int32
+---@field ESBS_PRONE int32

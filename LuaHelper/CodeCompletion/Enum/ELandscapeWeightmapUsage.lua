@@ -1,0 +1,5 @@
+---@class ELandscapeWeightmapUsage
+---@field UseForOrigin int32
+---@field UseForPCNew int32
+---@field BothUse int32
+---@field BothNone int32

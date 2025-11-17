@@ -1,0 +1,4 @@
+---@class FClusterLeaf
+---@field SocketName FName
+---@field TransformOffset FTransform
+---@field bOcuppied bool

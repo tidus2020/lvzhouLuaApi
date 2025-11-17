@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShowAutoSprintButton
+---@field Add:fun(Callback:fun(visible:bool,showPos:FVector2D,IsInside:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(visible:bool,showPos:FVector2D,IsInside:bool),DelegateWrapper:UObject)

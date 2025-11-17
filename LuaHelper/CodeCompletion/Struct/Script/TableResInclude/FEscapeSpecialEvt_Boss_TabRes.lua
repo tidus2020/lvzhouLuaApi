@@ -1,0 +1,5 @@
+---@class FEscapeSpecialEvt_Boss_TabRes
+---@field ItemID int32
+---@field Name FString
+---@field BossID int32
+---@field Reward int32

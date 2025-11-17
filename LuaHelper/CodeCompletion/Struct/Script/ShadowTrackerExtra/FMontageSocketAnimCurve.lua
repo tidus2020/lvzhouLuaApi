@@ -1,0 +1,7 @@
+---@class FMontageSocketAnimCurve
+---@field SocketName FName
+---@field MontageAssetRate float
+---@field StartTime float
+---@field EndTime float
+---@field SocketCurveTranslation UCurveVector
+---@field SocketCurveRotator UCurveVector

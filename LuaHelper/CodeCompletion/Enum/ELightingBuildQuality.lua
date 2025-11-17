@@ -1,0 +1,6 @@
+---@class ELightingBuildQuality
+---@field Quality_Preview int32
+---@field Quality_Medium int32
+---@field Quality_High int32
+---@field Quality_Production int32
+---@field Quality_MAX int32

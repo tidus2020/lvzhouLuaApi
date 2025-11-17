@@ -1,0 +1,12 @@
+---@class USTExtraBuffAction_SkillModify:UUAESkillActionBP
+---@field RemoveModifiers:fun()
+---@field AuthorityOnly bool
+---@field SkillName FString
+---@field SkillTarget FSkillModifyTarget
+---@field IsSkillGroup bool
+---@field ModifierOp EAttrOperator
+---@field ModifierValue float
+---@field CharPicker UUAESkillPicker
+---@field AutoRemove bool
+---@field bUseDebugRole bool
+---@field DebugRole ENetRole

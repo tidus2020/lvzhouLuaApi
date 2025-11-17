@@ -1,0 +1,4 @@
+---@class UActionEffect_IdleAutoProcess:UActionEffect
+---@field AutoProcessDelayTime float
+---@field AmmoCheckFrequency int32
+---@field CurAmmoCheckFrequency int32

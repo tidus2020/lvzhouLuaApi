@@ -1,0 +1,11 @@
+---@class UBTService_PxgBreakWindow:UBTService
+---@field OverlapChannel ECollisionChannel
+---@field bCheckWhenMove bool
+---@field bOnlyCheckAbstractPath bool
+---@field MinCheckDistance float
+---@field bCheckWhenCastSkill bool
+---@field AttackAngleOffset float
+---@field AttackDistance float
+---@field bDrawDebugLine bool
+---@field DrawDebugLifeTime float
+---@field bDrawAllWindows bool

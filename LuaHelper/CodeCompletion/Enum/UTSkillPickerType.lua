@@ -1,0 +1,14 @@
+---@class UTSkillPickerType
+---@field SPT_SELF int32
+---@field SPT_TARGET int32
+---@field SPT_VIEWPOINT int32
+---@field SPT_VIEWPOINT_STATIC int32
+---@field SPT_RECT int32
+---@field SPT_CIRCLE int32
+---@field SPT_FAN int32
+---@field SPT_CROSSHAIR int32
+---@field SPT_CUSTOM int32
+---@field SPT_DESTINATION int32
+---@field SPT_VIEWPOINT_NORMAL int32
+---@field SPT_BLACKBOARD int32
+---@field SPT_DEFAULT int32

@@ -1,0 +1,3 @@
+---@class APushingBoardActor:AFlutteringBoardActor
+---@field bOpenHitPlayer bool
+---@field HitVelocity FVector

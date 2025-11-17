@@ -1,0 +1,4 @@
+---@class UUGCMAIGCSerializer:UObject
+---@field GenerateAIGCJson:fun(CombinationActor:AActor,AIGCOutput:FString):bool,FString
+---@field GenerateAIGCActors:fun(InWorld:UWorld,Location:FVector,AIGCInput:FString,OutActor:AActor,CombinationActorClass:UClass):bool,AActor
+---@field GenerateAIGCActorsForPreview:fun(InWorld:UWorld,Location:FVector,AIGCInput:FString,OutActor:AActor,CombinationActorClass:UClass):bool,AActor

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateNotifyGameFightingStatePassedTimeDelegate
+---@field Add:fun(Callback:fun(InPassedTime:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InPassedTime:int32),DelegateWrapper:UObject)

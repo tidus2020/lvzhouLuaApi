@@ -1,0 +1,5 @@
+---@class FAreaTagManagerContext
+---@field OwnerActor AAreaTagManagerActor
+---@field FindSceneComp ULuaArrayHelper
+---@field TagNames ULuaArrayHelper
+---@field FindTagName ULuaArrayHelper

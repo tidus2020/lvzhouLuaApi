@@ -1,0 +1,6 @@
+---@class ESTExtraVehicleEnjoyVoiceType
+---@field ESTVEVT_None int32
+---@field ESTVEVT_WelcomeToOwner int32
+---@field ESTVEVT_WelcomeToPassenger int32
+---@field ESTVEVT_ScanSignalCircle int32
+---@field ESTVEVT_CheckVehicleStatus int32

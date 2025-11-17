@@ -1,0 +1,12 @@
+---@class EBackpackItemCommonAttachTypeGlobal
+---@field EBackpackItemCommonAttachTypeGlobal_0 int32
+---@field EBackpackItemCommonAttachTypeGlobal_1 int32
+---@field EBackpackItemCommonAttachTypeGlobal_2 int32
+---@field EBackpackItemCommonAttachTypeGlobal_3 int32
+---@field EBackpackItemCommonAttachTypeGlobal_4 int32
+---@field EBackpackItemCommonAttachTypeGlobal_5 int32
+---@field EBackpackItemCommonAttachTypeGlobal_6 int32
+---@field EBackpackItemCommonAttachTypeGlobal_7 int32
+---@field EBackpackItemCommonAttachTypeGlobal_8 int32
+---@field EBackpackItemCommonAttachTypeGlobal_9 int32
+---@field EBackpackItemCommonAttachTypeGlobal_MAX int32

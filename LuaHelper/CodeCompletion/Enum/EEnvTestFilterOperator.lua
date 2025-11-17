@@ -1,0 +1,3 @@
+---@class EEnvTestFilterOperator
+---@field AllPass int32
+---@field AnyPass int32

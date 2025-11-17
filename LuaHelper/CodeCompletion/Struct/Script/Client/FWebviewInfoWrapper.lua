@@ -1,0 +1,6 @@
+---@class FWebviewInfoWrapper
+---@field ErrorCode int32
+---@field Reason FString
+---@field Extend int32
+---@field Extend2 int32
+---@field MsgData FString

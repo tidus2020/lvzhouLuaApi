@@ -1,0 +1,11 @@
+---@class BP_GISButton_EmergencyDetach_C:UGISButton
+---@field SetParam:fun(SkillComp:UUTSkillManagerComponent,InSkill:AUTSkill,GISActorInstanceID:int32,InSlotIndex:int32)
+---@field TriggerSkill:fun(Target:ASTExtraPlayerController,GISActorInstanceID:int32)
+---@field Construct:fun()
+---@field OnInitCompleted:fun()
+---@field OnPullTrigger:fun(PlayerController:APlayerController,GISActorInstanceID:int32,GISActorTypeID:int32)
+---@field GIS_ButtonStyle_Emergency GIS_ButtonStyle_Emergency_C
+---@field GISInstanceKey FName
+---@field GISTypeIDKey FName
+---@field ParentGISButtonCount int32
+---@field CachedParent UPanelWidget

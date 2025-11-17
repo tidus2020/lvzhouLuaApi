@@ -1,0 +1,4 @@
+---@class FAdsorptionData
+---@field AdsorptionType int32
+---@field AdsorptionList ULuaArrayHelper
+---@field IsDraw bool

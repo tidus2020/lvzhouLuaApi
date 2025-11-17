@@ -1,0 +1,5 @@
+---@class EMultiFunctionalShootModeType
+---@field EMultiFunctionalShootModeType_Normal int32
+---@field EMultiFunctionalShootModeType_GrenadeProject int32
+---@field EMultiFunctionalShootModeType_FireLauncher int32
+---@field EMultiFunctionalShootModeType_MAX int32

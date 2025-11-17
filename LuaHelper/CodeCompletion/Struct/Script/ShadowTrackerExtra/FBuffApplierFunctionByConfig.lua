@@ -1,0 +1,3 @@
+---@class FBuffApplierFunctionByConfig
+---@field BuffApplyFunction FBuffApplierFunction
+---@field MaxDsitance float

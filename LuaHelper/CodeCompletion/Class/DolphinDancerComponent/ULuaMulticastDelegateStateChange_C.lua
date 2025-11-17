@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateStateChange_C
+---@field Add:fun(Callback:fun(State:EDolphinDancerState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(State:EDolphinDancerState),DelegateWrapper:UObject)

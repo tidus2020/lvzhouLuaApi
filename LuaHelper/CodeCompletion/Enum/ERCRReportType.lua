@@ -1,0 +1,4 @@
+---@class ERCRReportType
+---@field None int32
+---@field Xpcall int32
+---@field Pakcet int32

@@ -1,0 +1,4 @@
+---@class UAiGmParamMenuItem:UUserWidget
+---@field OnButtonClicked:fun()
+---@field Button UButton
+---@field ButtonText UTextBlock

@@ -1,0 +1,68 @@
+---@class UBlock:UObject
+---@field GetLuaModule:fun():FString
+---@field IsChildBlock:fun(OtherBlock:UBlock):bool
+---@field AddBlockParam:fun(InBlockValue:FBlockValue)
+---@field CheckBlockValid:fun():bool
+---@field CheckBlockGroupValid:fun():bool
+---@field BPGenerateEntryCode:fun(Generator:UGenerator,BlockCode:FString):FBlockCode
+---@field GenerateEntryCode:fun(Generator:UGenerator,BlockCode:FString):FBlockCode
+---@field BPGenerateCode:fun(Generator:UGenerator):FBlockCode
+---@field GenerateCode:fun(Generator:UGenerator):FBlockCode
+---@field SetInputInline:fun(NewBoolean:bool)
+---@field SetNextStatement:fun(NewStatement:bool,Opt_check:ULuaArrayHelper)
+---@field SetPreviousStatement:fun(NewStatement:bool,Opt_check:ULuaArrayHelper)
+---@field AppendDummyInput:fun(Name:FString):UBlockInput
+---@field AppendStatementInput:fun(Name:FString):UBlockInput
+---@field AppendValueInput:fun(Name:FString):UBlockInput
+---@field RemoveInput:fun(Name:FString)
+---@field AppendInput:fun(Input:UBlockInput):UBlockInput
+---@field GetInput:fun(InputName:FString):UBlockInput
+---@field ClearInput:fun()
+---@field SetOutput:fun(NewBoolean:bool,Opt_check:ULuaArrayHelper)
+---@field SetParent:fun(NewParent:UBlock)
+---@field GetIsShadow:fun():bool
+---@field GetOutputConnection:fun():UBlockConnection
+---@field GetNextConnection:fun():UBlockConnection
+---@field GetPrevConnection:fun():UBlockConnection
+---@field GetFieldInput:fun(Field:UBlockField):UBlockInput
+---@field GetFieldValue:fun(Name:FString):FString
+---@field GetField:fun(Name:FString):UBlockField
+---@field GetBlockTreeAllBlocks:fun():ULuaArrayHelper
+---@field GetChildren:fun():ULuaArrayHelper
+---@field GetTopStackBlock:fun():UBlock
+---@field GetRootBlock:fun():UBlock
+---@field GetPrevBlock:fun():UBlock
+---@field GetNextBlock:fun():UBlock
+---@field GetInputTargetBlock:fun(Name:FString):UBlock
+---@field GetInputWithBlock:fun(Block:UBlock):UBlockInput
+---@field GetParent:fun():UBlock
+---@field Compose:fun()
+---@field BPCompose:fun()
+---@field LastConnectionInStack:fun(IgnoreShadows:bool):UBlockConnection
+---@field GetConnections:fun(All:bool):ULuaArrayHelper
+---@field MakeConnection:fun(ConnectionType:EConnectionType):UBlockConnection
+---@field Dispose:fun(HealStack:bool)
+---@field BP_Init:fun()
+---@field Init:fun(InWorkSpace:UWorkSpace,Opt_ID:FString)
+---@field ID FString
+---@field SuppressPrefixSuffix uint8
+---@field WorkSpace UWorkSpace
+---@field Location FVector2D
+---@field InputList ULuaArrayHelper
+---@field OutputConnection UBlockConnection
+---@field NextConnection UBlockConnection
+---@field PrevConnection UBlockConnection
+---@field Type FString
+---@field BlockName FString
+---@field InputInline bool
+---@field IsEntryBlock bool
+---@field BlockParamNames ULuaArrayHelper
+---@field Hat FString
+---@field StatementInputCount int32
+---@field bEnabled uint8
+---@field ParentBlock UBlock
+---@field ChildBlocks ULuaArrayHelper
+---@field Deletable bool
+---@field Movable bool
+---@field Editable bool
+---@field IsShadow bool

@@ -1,0 +1,2 @@
+---@class UGameTableCheck_PropertyObjCheck:UGameTableCheck_PropertyCheckBase
+---@field PropertyCheckList ULuaArrayHelper

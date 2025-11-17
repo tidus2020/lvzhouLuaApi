@@ -1,0 +1,9 @@
+---@class UBlockField_DropDown:UBlockField
+---@field SetSelectIndex:fun(SelectIndex:int32)
+---@field GetSelectName:fun():FString
+---@field DoValueUpdate:fun(NewValueIndex:int32)
+---@field ValueUpdate:fun()
+---@field DisplayNames ULuaArrayHelper
+---@field CurSelectIndex int32
+---@field MenuOptions ULuaArrayHelper
+---@field OnDropDownChanged ULuaDelegateOnDropDownChanged

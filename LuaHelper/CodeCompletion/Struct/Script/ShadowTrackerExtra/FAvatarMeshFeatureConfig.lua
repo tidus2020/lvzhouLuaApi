@@ -1,0 +1,3 @@
+---@class FAvatarMeshFeatureConfig
+---@field SkeletalMeshTranslucentMap ULuaMapHelper
+---@field StaticMeshTranslucentMap ULuaMapHelper

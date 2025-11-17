@@ -1,0 +1,6 @@
+---@class EEnvTestScoreEquation
+---@field Linear int32
+---@field Square int32
+---@field InverseLinear int32
+---@field SquareRoot int32
+---@field Constant int32

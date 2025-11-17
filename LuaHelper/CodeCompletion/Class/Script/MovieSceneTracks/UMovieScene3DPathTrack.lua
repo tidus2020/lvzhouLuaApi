@@ -1,0 +1,1 @@
+---@class UMovieScene3DPathTrack:UMovieScene3DConstraintTrack

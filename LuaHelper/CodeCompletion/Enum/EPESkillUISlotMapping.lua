@@ -1,0 +1,2 @@
+---@class EPESkillUISlotMapping
+---@field EPESkillUISlotMapping_Jump int32

@@ -1,0 +1,2 @@
+---@class FScreenAppearanceProviders
+---@field ScreenAppearances ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class FScatterSurface
+---@field Surface AActor
+---@field DistributionMaterial UMaterial
+---@field LandscapeUV_Size float
+---@field DistributionTexture ULuaArrayHelper
+---@field DistributionTextureSize int32

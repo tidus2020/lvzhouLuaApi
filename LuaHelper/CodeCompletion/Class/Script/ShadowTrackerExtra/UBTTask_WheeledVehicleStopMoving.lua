@@ -1,0 +1,9 @@
+---@class UBTTask_WheeledVehicleStopMoving:UBTTaskNode
+---@field TotalDuration float
+---@field StopDuration float
+---@field ReverseThrottleStopSpeed float
+---@field IsStoppedKey FBlackboardKeySelector
+---@field IsDebugForceStoppedKey FBlackboardKeySelector
+---@field TotalElapsedTime float
+---@field StoppedElapsedTime float
+---@field Vehicle ASTExtraWheeledVehicle

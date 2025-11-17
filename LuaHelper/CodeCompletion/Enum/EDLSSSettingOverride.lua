@@ -1,0 +1,4 @@
+---@class EDLSSSettingOverride
+---@field Enabled int32
+---@field Disabled int32
+---@field UseProjectSettings int32

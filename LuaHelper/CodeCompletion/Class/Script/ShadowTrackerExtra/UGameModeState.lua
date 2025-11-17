@@ -1,0 +1,19 @@
+---@class UGameModeState:UObject
+---@field LuaExit:fun()
+---@field LuaExecute:fun()
+---@field LuaEnter:fun()
+---@field InitEnterStateTime:fun()
+---@field GetStateTime:fun():float
+---@field SetStateTime:fun(NewStateTime:float)
+---@field GetLeftTime:fun():int64
+---@field SetLeftTime:fun(InLeftTime:int32)
+---@field GetAllPlayerController:fun(OutAllPC:ULuaArrayHelper):ULuaArrayHelper
+---@field GetOwnerGameMode:fun():ASTExtraGameFramework
+---@field IsTimeout:fun():bool
+---@field ShouldCountDown:fun():bool
+---@field EnterStateTime int64
+---@field StateTime float
+---@field OwningGameMode ASTExtraGameFramework
+---@field bSupportLuaExtension bool
+---@field LuaTickFreq float
+---@field bEnableTimePause bool

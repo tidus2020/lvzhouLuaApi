@@ -1,0 +1,6 @@
+---@class USTExtraBuffAction:UUAESkillActionBP
+---@field FireEvent:fun(Context:FSTBaseBuffEventContext)
+---@field GetUAEBlackboard:fun():UUAEBlackboard
+---@field GetOwnerBuffSystem:fun():USTBaseBuffSystemComponent
+---@field GetOwnerBuff:fun():USTBaseBuff
+---@field GetOwnerBuffInstance:fun(OutOwnerBuffInstance:FBuffInstancedItem):bool,FBuffInstancedItem

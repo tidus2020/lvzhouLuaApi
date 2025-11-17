@@ -1,0 +1,3 @@
+---@class UIDIPHandle:UObject
+---@field InitWithParam:fun(InputInfo:FString)
+---@field RawInfo FString

@@ -1,0 +1,3 @@
+---@class ACircleCenterActor:AActor
+---@field GetCircleFloatMaxLength:fun():float
+---@field CircleFloatMaxLength float

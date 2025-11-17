@@ -1,0 +1,13 @@
+---@class EUniversalTaskBlackboardType
+---@field EUBT_Object int32
+---@field EUBT_WeakObjectPtr int32
+---@field EUBT_Class int32
+---@field EUBT_Enum int32
+---@field EUBT_Int int32
+---@field EUBT_UInt int32
+---@field EUBT_Float int32
+---@field EUBT_Bool int32
+---@field EUBT_String int32
+---@field EUBT_Name int32
+---@field EUBT_Vector int32
+---@field EUBT_Rotator int32

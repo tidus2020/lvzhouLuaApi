@@ -1,0 +1,4 @@
+---@class ETypeAdvanceAnim
+---@field ETAA_Default int32
+---@field ETAA_Finished int32
+---@field ETAA_Looped int32

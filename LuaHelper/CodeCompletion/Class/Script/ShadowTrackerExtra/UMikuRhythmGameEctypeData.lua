@@ -1,0 +1,59 @@
+---@class UMikuRhythmGameEctypeData:UActivityEctypeData
+---@field SetOwnerPKRoom:fun(InPKRoom:UPKRoomObj)
+---@field MulticastTeamBonusTimeEnd_BP:fun(AcquireScore:int32)
+---@field MulticastTeamBonusTimeEnd:fun(AcquireScore:int32)
+---@field MulticastBothPlayersClickedTeamBonusButton_BP:fun(Bonus:int32,AdditionalDataList:ULuaArrayHelper)
+---@field MulticastBothPlayersClickedTeamBonusButton:fun(Bonus:int32,AdditionalDataList:ULuaArrayHelper)
+---@field GetRhythmGameSkillByPlayerController:fun(PC:ASTExtraPlayerController):UMikuRhythmGameSkill
+---@field GetPartnerPlayerController:fun(PC:ASTExtraPlayerController):ASTExtraPlayerController
+---@field GetPlayerIndex:fun(PlayerController:ASTExtraPlayerController):int32
+---@field NotifyPlayerSettlement:fun(PlayerController:ASTExtraPlayerController)
+---@field OnReceivePlayerFinalPersonalStatistics:fun(PlayerController:ASTExtraPlayerController,PlayerStatistics:FMikuRhythmGameLocalPlayerStatistics)
+---@field OnReceivePartialTeamScore:fun(PlayerController:ASTExtraPlayerController,PartialTeamScore:int32)
+---@field UpdateTeamBonusRepData:fun()
+---@field GetTeamBonusEndTime:fun():float
+---@field GetCurrentTeamBonus:fun(OverrideTimestamp:float):int32
+---@field IsCooperateBonusValid:fun(BonusInfo:FMikuRhythmGameTeamBonusInfo,OverrideTimestamp:float):bool
+---@field OnReceiveTeamBonusRequest:fun(PlayerController:ASTExtraPlayerController,Bonus:int32)
+---@field OnReceivePlayerCompressedAction:fun(PlayerController:ASTExtraPlayerController,ActionDataList:ULuaArrayHelper,ExtraMsg:ULuaArrayHelper)
+---@field OnReceivePlayerCooperateAction:fun(PlayerController:ASTExtraPlayerController,ActionDataList:ULuaArrayHelper,ExtraMsg:ULuaArrayHelper)
+---@field OnRep_TeamBonusClickInfo:fun()
+---@field OnRep_TeamScore:fun()
+---@field OnRep_TeamBonusRepData:fun()
+---@field OnRep_MusicID:fun()
+---@field OnRep_GameStartTime:fun()
+---@field OnRep_RhythmGameActor:fun()
+---@field LocalSetupSubAnimInstance:fun(bSetup:bool,PlayerCharacter:ASTExtraBaseCharacter,SubAnimClass:UClass)
+---@field OnReceiveSyncPossessData:fun(bPositionA:bool,PossessData:FMikuRhythmGameRepFakePossessData)
+---@field OnRep_SyncPossessDataB:fun()
+---@field OnRep_SyncPossessDataA:fun()
+---@field SyncPossessDataA FMikuRhythmGameRepFakePossessData
+---@field SyncPossessDataB FMikuRhythmGameRepFakePossessData
+---@field SyncRhythmGameActor AMikuRhythmGameActor
+---@field GameStartTime float
+---@field MusicID int32
+---@field TeamBonusRepData FMikuRhythmGameTeamBonusRepData
+---@field TeamScore int32
+---@field TeamBonusClickInfo FMikuRhythmGameTeamBonusClickInfo
+---@field OwnerRoom UPKRoomObj
+---@field PKRoomID int32
+---@field PlayerA ASTExtraPlayerController
+---@field PlayerB ASTExtraPlayerController
+---@field CooperateBonusMap ULuaMapHelper
+---@field CooperateSuccessCount int32
+---@field TeamBonusExpireTime float
+---@field TeamBonusList ULuaArrayHelper
+---@field TeamBonusReqJudgeInterval float
+---@field CooperateHistoryMap ULuaMapHelper
+---@field LastPartialTeamScoreA int32
+---@field LastPartialTeamScoreB int32
+---@field PlayerSettlementDataMap ULuaMapHelper
+---@field SettlementSkillClass UClass
+---@field SettlementSkillLifeTime float
+---@field bDelaySetupSubAnimInstance bool
+---@field SubAnimTypes ULuaArrayHelper
+---@field PendingSetupSubAnimInstanceMap ULuaMapHelper
+---@field CooperateResultSequenceNumber uint16
+---@field CachedRhythmGameSkillA UMikuRhythmGameSkill
+---@field CachedRhythmGameSkillB UMikuRhythmGameSkill
+---@field ScoreBeforeTeamBonus int32

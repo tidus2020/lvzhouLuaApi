@@ -1,0 +1,1 @@
+---@class BP_Rifle_Groza_BattleItemHandle_FGXC_C_C:BP_Rifle_Groza_BattleItemHandle_C

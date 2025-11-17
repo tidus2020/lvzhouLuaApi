@@ -1,0 +1,5 @@
+---@class FCampGroupPlayerData
+---@field TeamID uint8
+---@field bHasSurvival bool
+---@field bHasSpectator bool
+---@field PlayerDataList ULuaArrayHelper

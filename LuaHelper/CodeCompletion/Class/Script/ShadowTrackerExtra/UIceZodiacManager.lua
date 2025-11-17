@@ -1,0 +1,9 @@
+---@class UIceZodiacManager:UObject
+---@field ClearAllArray:fun()
+---@field RemoveCharaCaughtZodiac:fun(Chara:ASTExtraBaseCharacter):bool
+---@field AddCharaCaughtZodiac:fun(Chara:ASTExtraBaseCharacter):int32
+---@field IsCaughtZodiac:fun(Chara:ASTExtraBaseCharacter):bool
+---@field IsNowHasZodiac:fun(Chara:ASTExtraBaseCharacter):bool
+---@field GetIceZodiacManagerInstance fun():UIceZodiacManager
+---@field CurHasCharArray ULuaArrayHelper
+---@field CaughtCharArray ULuaArrayHelper

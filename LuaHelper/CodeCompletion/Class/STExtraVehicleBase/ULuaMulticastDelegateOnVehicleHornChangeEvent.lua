@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleHornChangeEvent
+---@field Add:fun(Callback:fun(bPlay:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bPlay:bool),DelegateWrapper:UObject)

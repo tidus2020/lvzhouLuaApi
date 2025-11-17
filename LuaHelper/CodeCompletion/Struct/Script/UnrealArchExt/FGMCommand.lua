@@ -1,0 +1,6 @@
+---@class FGMCommand
+---@field Name FString
+---@field CMD FString
+---@field DefaultParam FString
+---@field Server FString
+---@field Tips FString

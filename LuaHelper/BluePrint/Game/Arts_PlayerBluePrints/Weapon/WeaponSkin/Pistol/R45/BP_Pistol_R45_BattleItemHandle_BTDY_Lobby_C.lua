@@ -1,0 +1,1 @@
+---@class BP_Pistol_R45_BattleItemHandle_BTDY_Lobby_C:UBackpackWeaponHandle

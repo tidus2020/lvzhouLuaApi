@@ -1,0 +1,4 @@
+---@class UUAESkillAction_PickLocation:UUAESkillAction
+---@field LocationPicker UUTSkillLocationPicker
+---@field LocationKey FUAEBlackboardKeySelector
+---@field ResultKey FUAEBlackboardKeySelector

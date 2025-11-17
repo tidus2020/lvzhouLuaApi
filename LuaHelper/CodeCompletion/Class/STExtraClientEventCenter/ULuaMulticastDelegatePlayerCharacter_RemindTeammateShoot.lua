@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePlayerCharacter_RemindTeammateShoot
+---@field Add:fun(Callback:fun(IntParam1:int64,IntParam2:float,BoolParam:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IntParam1:int64,IntParam2:float,BoolParam:bool),DelegateWrapper:UObject)

@@ -1,0 +1,30 @@
+---@class ASTSpawnSpot:AActor
+---@field SetSpotValid:fun(NewValue:bool)
+---@field GetMultiPositions:fun(ReqCount:int32,MaxCount:int32,TryTimes:int32):ULuaArrayHelper
+---@field IsSpotValid:fun():bool
+---@field GetCacheAliveCount:fun():int32
+---@field GetCacheSpawnedCount:fun():int32
+---@field GetNumberThresholdCfg:fun():int32
+---@field GetAliveThresholdCfg:fun():int32
+---@field GetSpotMonsterAttrID:fun():int32
+---@field GetSpotMonsterID:fun():int32
+---@field GetSpotUnitIndex:fun():int32
+---@field GetSpotSquadIndex:fun():int32
+---@field HasModifySpecies:fun():bool
+---@field GetSpotType:fun():ESpawnSpotType
+---@field GetSpotWeigh:fun():int32
+---@field GetSpotID:fun():FString
+---@field GetCustomSpotID:fun():int32
+---@field SpotInitConfig ULuaArrayHelper
+---@field SpotConfig FUnitConfig
+---@field NumberThresholdCfg int32
+---@field AliveThresholdCfg int32
+---@field SpotID FString
+---@field SpotWeigh int32
+---@field SpotType ESpawnSpotType
+---@field CustomSpotID int32
+---@field SquadIndex int32
+---@field UnitIndex int32
+---@field CapsuleSize FVector2D
+---@field MultiPosRangeMin float
+---@field OwnerSpawner ASTSpawnerBase

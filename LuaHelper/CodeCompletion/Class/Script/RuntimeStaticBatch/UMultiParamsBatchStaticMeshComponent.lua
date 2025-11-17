@@ -1,0 +1,2 @@
+---@class UMultiParamsBatchStaticMeshComponent:URSHStaticMeshComponent
+---@field RSHDynamicInstancingParameters ULuaArrayHelper

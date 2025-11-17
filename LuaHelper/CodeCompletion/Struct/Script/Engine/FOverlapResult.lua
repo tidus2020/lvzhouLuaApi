@@ -1,0 +1,4 @@
+---@class FOverlapResult
+---@field Actor AActor
+---@field Component UPrimitiveComponent
+---@field bBlockingHit uint8

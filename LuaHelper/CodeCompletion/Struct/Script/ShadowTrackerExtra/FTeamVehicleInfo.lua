@@ -1,0 +1,5 @@
+---@class FTeamVehicleInfo
+---@field TeamID int32
+---@field CurrentHP float
+---@field MaxHP float
+---@field VehicleParachuteState EVehicleParachuteState

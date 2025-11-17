@@ -1,0 +1,3 @@
+---@class UBTDecorator_CheckPawnIsSwimming:UBTDecorator
+---@field TargetActorBlackBoardKey FBlackboardKeySelector
+---@field bCheckNormalPawn bool

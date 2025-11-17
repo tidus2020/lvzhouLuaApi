@@ -1,0 +1,1 @@
+---@class USkillFactory:UBlueprintFactory

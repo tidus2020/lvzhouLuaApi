@@ -1,0 +1,5 @@
+---@class BP_BRGameMode_SniperTDM2_C:BP_BRGameMode_TeamDeathMatch_Theme_C
+---@field UserConstructionScript:fun()
+---@field ReceiveEndPlay:fun(EndPlayReason:EEndPlayReason)
+---@field DefaultWeaponConfigClass UClass
+---@field bWithDefaultGenerateItems bool

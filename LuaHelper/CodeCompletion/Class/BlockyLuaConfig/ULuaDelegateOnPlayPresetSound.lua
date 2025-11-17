@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnPlayPresetSound
+---@field Add:fun(Callback:fun(SoundPath:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SoundPath:FString),DelegateWrapper:UObject)

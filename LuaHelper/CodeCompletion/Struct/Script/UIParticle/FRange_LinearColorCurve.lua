@@ -1,0 +1,9 @@
+---@class FRange_LinearColorCurve
+---@field Min FUIParticleLinearColorCurve
+---@field Max FUIParticleLinearColorCurve
+---@field RandomKey_R_G bool
+---@field RandomKey_R_B bool
+---@field RandomKey_R_A bool
+---@field RandomKey_G_B bool
+---@field RandomKey_G_A bool
+---@field RandomKey_B_A bool

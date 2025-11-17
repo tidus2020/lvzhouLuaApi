@@ -1,0 +1,3 @@
+---@class FCheckProblemObject
+---@field Object UObject
+---@field ErrorInfo FString

@@ -1,0 +1,3 @@
+---@class UGISCondition_IsInView:UGISObjectCondition
+---@field AllowedAngle float
+---@field Offset FVector

@@ -1,0 +1,2 @@
+---@class FTargetSpawnerShuffle
+---@field ShuffleArray ULuaArrayHelper

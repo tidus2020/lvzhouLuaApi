@@ -1,0 +1,8 @@
+---@class EMaxConcurrentResolutionRule
+---@field PreventNew int32
+---@field StopOldest int32
+---@field StopFarthestThenPreventNew int32
+---@field StopFarthestThenOldest int32
+---@field StopLowestPriority int32
+---@field StopQuietest int32
+---@field StopLowestPriorityThenPreventNew int32

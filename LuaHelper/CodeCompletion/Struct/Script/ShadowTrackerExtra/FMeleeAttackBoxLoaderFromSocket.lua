@@ -1,0 +1,2 @@
+---@class FMeleeAttackBoxLoaderFromSocket
+---@field CachedAttachComp USceneComponent

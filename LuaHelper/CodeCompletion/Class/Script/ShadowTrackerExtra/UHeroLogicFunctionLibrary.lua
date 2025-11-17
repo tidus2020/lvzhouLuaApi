@@ -1,0 +1,3 @@
+---@class UHeroLogicFunctionLibrary:UBlueprintFunctionLibrary
+---@field GetHeroLogicModuleFromCharacter fun(InCharacter:ACharacter):UHeroLogicModuleBase
+---@field GetHeroLogicManagerFromCharacter fun(InCharacter:ACharacter):UFC_HeroLogicManager

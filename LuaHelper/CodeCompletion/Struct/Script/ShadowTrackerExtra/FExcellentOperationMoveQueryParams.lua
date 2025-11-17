@@ -1,0 +1,6 @@
+---@class FExcellentOperationMoveQueryParams
+---@field ObstacleOffsetZ float
+---@field DownTraceZRate float
+---@field MovableIterDis float
+---@field UpperTraceZ float
+---@field bCheckWater bool

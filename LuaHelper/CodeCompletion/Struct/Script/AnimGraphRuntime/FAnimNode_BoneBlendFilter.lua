@@ -1,0 +1,2 @@
+---@class FAnimNode_BoneBlendFilter
+---@field FilterWithBlackList bool

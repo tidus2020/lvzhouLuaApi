@@ -1,0 +1,3 @@
+---@class UPESkillTask_DynamicStateChange:UPESkillTaskBase
+---@field TagGroups FGameplayTagGroups
+---@field RegisterDynamicStateTask UGameplayTask_RegisterDynamicState

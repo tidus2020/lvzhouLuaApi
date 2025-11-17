@@ -1,0 +1,4 @@
+---@class UGameplayTask_WaitDelay:UGameplayTask
+---@field TaskWaitDelay fun(TaskOwner:TScriptInterface,Time:float,Priority:uint8):UGameplayTask_WaitDelay
+---@field TaskDelayDelegate__DelegateSignature:fun()
+---@field OnFinish ULuaMulticastDelegateOnFinish

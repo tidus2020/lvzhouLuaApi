@@ -1,0 +1,4 @@
+---@class FObjectTypeAvoidanceWeights
+---@field DefaultAvoidanceResponseWeight int32
+---@field ActorFilterResponseMap ULuaMapHelper
+---@field IgnoreActorFilterList ULuaArrayHelper

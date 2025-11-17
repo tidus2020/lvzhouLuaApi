@@ -1,0 +1,8 @@
+---@class UGameplayTask_AutoAim:UUAEGameplayTask
+---@field GameplayTask_AutoAim fun(TaskOwner:UObject,InBaseCharacter:ACharacter,InConfig:FAutoAimingTaskConfig,InCanAimNPC:bool):UGameplayTask_AutoAim,FAutoAimingTaskConfig
+---@field OnWeaponChange:fun(bIsEquip:bool,WeaponOwner:AActor,Weapon:ASTExtraWeapon)
+---@field AutoAimingConfig FAutoAimingConfig
+---@field Config FAutoAimingTaskConfig
+---@field bCanAimNPC bool
+---@field BaseCharacter ACharacter
+---@field bCanAimNPC_Backup bool

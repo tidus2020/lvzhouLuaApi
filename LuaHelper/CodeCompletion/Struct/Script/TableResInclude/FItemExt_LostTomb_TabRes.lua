@@ -1,0 +1,10 @@
+---@class FItemExt_LostTomb_TabRes
+---@field ItemID int32
+---@field ArmorType int32
+---@field WeaponType int32
+---@field Modifiers int32
+---@field ArmorGropID int32
+---@field AttrStrID FString
+---@field AttrID_a ULuaArrayHelper
+---@field AttrValue_fa ULuaArrayHelper
+---@field FightCapacity int32

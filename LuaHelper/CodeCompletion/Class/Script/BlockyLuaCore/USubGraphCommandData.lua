@@ -1,0 +1,8 @@
+---@class USubGraphCommandData:UBlockyCommandData
+---@field Name FString
+---@field Type FString
+---@field SrcName FString
+---@field InCallStackPos ULuaArrayHelper
+---@field IdxInSubBLocky int32
+---@field OpGraph UBlockyGraph
+---@field SavedName FString

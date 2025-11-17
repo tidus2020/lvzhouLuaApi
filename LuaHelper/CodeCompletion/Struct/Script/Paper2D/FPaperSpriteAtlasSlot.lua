@@ -1,0 +1,7 @@
+---@class FPaperSpriteAtlasSlot
+---@field SpriteRef UPaperSprite
+---@field AtlasIndex int32
+---@field X int32
+---@field Y int32
+---@field Width int32
+---@field Height int32

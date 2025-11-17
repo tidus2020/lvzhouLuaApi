@@ -1,0 +1,2 @@
+---@class FMaterialOperationCacheRow
+---@field MaterialReferencePerLOD ULuaMapHelper

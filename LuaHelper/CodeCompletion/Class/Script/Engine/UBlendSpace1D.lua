@@ -1,0 +1,3 @@
+---@class UBlendSpace1D:UBlendSpaceBase
+---@field bDisplayEditorVertically_DEPRECATED bool
+---@field bScaleAnimation bool

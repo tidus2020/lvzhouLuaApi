@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSequencePlayOrStopEvent
+---@field Add:fun(Callback:fun(IsPlay:bool,InPlayIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsPlay:bool,InPlayIndex:int32),DelegateWrapper:UObject)

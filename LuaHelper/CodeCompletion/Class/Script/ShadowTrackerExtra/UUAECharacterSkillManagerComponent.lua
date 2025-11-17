@@ -1,0 +1,5 @@
+---@class UUAECharacterSkillManagerComponent:UUAESkillManagerComponent
+---@field SetSkillAnimListAttach:fun(bAttach:bool)
+---@field TriggerCurSkillEvent:fun(UAEEvent:EUAESkillEvent,SkillIndex:int32,bLocal:bool)
+---@field TriggerEvent:fun(SkillID:int32,EventType:UTSkillEventType):bool
+---@field SetSkillOwner:fun(Pawn:AActor)

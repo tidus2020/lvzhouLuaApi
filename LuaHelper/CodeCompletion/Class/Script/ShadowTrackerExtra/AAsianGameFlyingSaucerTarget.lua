@@ -1,0 +1,2 @@
+---@class AAsianGameFlyingSaucerTarget:AAsianGameParabolaTarget
+---@field bHitByPlayer bool

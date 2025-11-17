@@ -1,0 +1,2 @@
+---@class FWayPointEvents
+---@field EventsList ULuaArrayHelper

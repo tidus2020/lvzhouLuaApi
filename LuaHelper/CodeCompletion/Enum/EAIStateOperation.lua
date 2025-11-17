@@ -1,0 +1,3 @@
+---@class EAIStateOperation
+---@field Enter int32
+---@field Exit int32

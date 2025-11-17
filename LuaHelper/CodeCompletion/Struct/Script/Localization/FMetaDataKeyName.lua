@@ -1,0 +1,2 @@
+---@class FMetaDataKeyName
+---@field Name FString

@@ -1,0 +1,5 @@
+---@class UUAESkillPickerFilter_ActorHasTags:UUTSkillPickerFilter
+---@field bHasAllTags uint8
+---@field bHasAnyTags uint8
+---@field bHasNoTags uint8
+---@field Tags ULuaArrayHelper

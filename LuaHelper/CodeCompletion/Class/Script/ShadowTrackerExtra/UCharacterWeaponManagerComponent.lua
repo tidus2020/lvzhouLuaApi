@@ -1,0 +1,31 @@
+---@class UCharacterWeaponManagerComponent:UWeaponManagerComponent
+---@field LocalUpdateDataWhenBagChanged:fun()
+---@field ClearAllInventoryData:fun()
+---@field HandleBackpackComponentInit:fun()
+---@field GetBagLevel:fun():int32
+---@field OnReconnectToClientOnServerDelegate__DelegateSignature:fun()
+---@field OnDisconnectToClientOnServerDelegate__DelegateSignature:fun()
+---@field AttachCheckInterval float
+---@field AttachCheckDistance float
+---@field RefreshUIIntervalAfterReconnect float
+---@field RefreshUITimesAfterReconnect int32
+---@field WeaponReconnectStuckAutoRecoverInterval float
+---@field CurClientWeaponRecoverStuckOpTime float
+---@field OwnerCharacter ASTExtraPlayerCharacter
+---@field ReconnectHandle FTimerHandle
+---@field CurUIRefreshTimes int32
+---@field CurUIRefreshInterval float
+---@field bHasReconnect bool
+---@field PreWeaponReconnectReplicateDataWrapperList ULuaArrayHelper
+---@field WeaponReconnectReplicateDataWrapperList ULuaArrayHelper
+---@field DelayCheckWeapon ASTExtraWeapon
+---@field DelayCheckWeaponTimerHandle FTimerHandle
+---@field UpdateBagLevelItemIDList ULuaArrayHelper
+---@field CheckHasAnyGrenadeTimer float
+---@field CurAttachCheckInterval float
+---@field CurReconnectProcessTime float
+---@field CurForceStopWeaponReconnectTime float
+---@field ForceStopWeaponReconnectInterval float
+---@field bHasHandledBackpackComponentInit bool
+---@field OnDisconnectToClientOnServerDelegate ULuaMulticastDelegateOnDisconnectToClientOnServerDelegate
+---@field OnReconnectToClientOnServerDelegate ULuaMulticastDelegateOnReconnectToClientOnServerDelegate

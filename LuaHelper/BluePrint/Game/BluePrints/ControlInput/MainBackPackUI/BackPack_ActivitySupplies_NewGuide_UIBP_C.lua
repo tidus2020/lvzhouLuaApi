@@ -1,0 +1,2 @@
+---@class BackPack_ActivitySupplies_NewGuide_UIBP_C:UUAEUserWidget
+---@field CanvasPanel_Tips UCanvasPanel

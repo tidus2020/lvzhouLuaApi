@@ -1,0 +1,16 @@
+---@class UWeaponsCompanionFightingRule:UWeaponsCompanionVoiceRuleBase
+---@field FightingHoldChange:fun(holdEnable:bool)
+---@field ExtendFightingTime:fun(fightTime:float)
+---@field ReportErrorMessage:fun(errorMessage:FString)
+---@field RemoveEventListener:fun(eventType:EWeaponsCompanionVoiceEvent)
+---@field AddEventListener:fun(eventType:EWeaponsCompanionVoiceEvent)
+---@field RuleFighting:fun():bool
+---@field OnInit:fun()
+---@field Init:fun(comp:UWeaponsCompanionVoiceComponent,controller:ASTExtraPlayerController)
+---@field Component UWeaponsCompanionVoiceComponent
+---@field PlayerController ASTExtraPlayerController
+---@field RuleID int32
+---@field RuleParams ULuaArrayHelper
+---@field FightingKeepTime float
+---@field FightingHold bool
+---@field FightingKeepEndTime float

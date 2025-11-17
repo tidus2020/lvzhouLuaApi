@@ -1,0 +1,6 @@
+---@class UDummyAvatarContainer:UObject
+---@field InitialWeaponAvatarList ULuaArrayHelper
+---@field InitialWearInfo FGameModePlayer_WearInfo
+---@field PlayerWearInfo FCharacterAvatar_WearInfo
+---@field WeaponAvatarItemList ULuaMapHelper
+---@field OwnerObj UObject

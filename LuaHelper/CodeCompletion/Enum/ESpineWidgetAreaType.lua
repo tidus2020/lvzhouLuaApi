@@ -1,0 +1,3 @@
+---@class ESpineWidgetAreaType
+---@field Bounds int32
+---@field Scale int32

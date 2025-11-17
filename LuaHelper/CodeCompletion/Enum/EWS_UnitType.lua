@@ -1,0 +1,3 @@
+---@class EWS_UnitType
+---@field KeyFrame int32
+---@field Link int32

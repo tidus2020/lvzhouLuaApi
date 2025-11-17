@@ -1,0 +1,4 @@
+---@class AElectricArcBuildingActor:ASTBuildingActorBase
+---@field TraceMiniLength float
+---@field TraceMaxLength float
+---@field bEnableDebugDraw bool

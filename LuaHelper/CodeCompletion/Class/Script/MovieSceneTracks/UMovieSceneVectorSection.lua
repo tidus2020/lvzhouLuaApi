@@ -1,0 +1,3 @@
+---@class UMovieSceneVectorSection:UMovieSceneSection
+---@field Curves FRichCurve
+---@field ChannelsUsed int32

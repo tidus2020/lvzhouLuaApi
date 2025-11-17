@@ -1,0 +1,4 @@
+---@class URpcFunctionsCheckCommandlet:UCommandlet
+---@field m_strOutputFilePathName FString
+---@field m_strCompareFilePathName FString
+---@field m_strCompareOutputFilePathName FString

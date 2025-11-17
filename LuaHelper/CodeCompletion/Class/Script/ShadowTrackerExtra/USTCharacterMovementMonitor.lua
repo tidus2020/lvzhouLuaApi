@@ -1,0 +1,6 @@
+---@class USTCharacterMovementMonitor:UObject
+---@field ShouldTakeFallingDamage:fun(Damage:float,EventInstigator:AController,DamageCauser:AActor):bool,AController,AActor
+---@field MovementOwner USTCharacterMovementComponent
+---@field Monitors ULuaArrayHelper
+---@field VehileHitMonitor USTCharacterMovementMonitorTeammateVehicleHit
+---@field SingleFaceWallMonitor USTCharacterMovementMonitorSingleFaceWall

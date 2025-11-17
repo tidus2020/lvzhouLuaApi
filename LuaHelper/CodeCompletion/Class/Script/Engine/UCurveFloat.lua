@@ -1,0 +1,4 @@
+---@class UCurveFloat:UCurveBase
+---@field GetFloatValue:fun(InTime:float):float
+---@field FloatCurve FRichCurve
+---@field bIsEventCurve bool

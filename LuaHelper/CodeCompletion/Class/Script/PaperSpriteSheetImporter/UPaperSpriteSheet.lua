@@ -1,0 +1,8 @@
+---@class UPaperSpriteSheet:UObject
+---@field SpriteNames ULuaArrayHelper
+---@field Sprites ULuaArrayHelper
+---@field TextureName FString
+---@field Texture UTexture2D
+---@field NormalMapTextureName FString
+---@field NormalMapTexture UTexture2D
+---@field AssetImportData UAssetImportData

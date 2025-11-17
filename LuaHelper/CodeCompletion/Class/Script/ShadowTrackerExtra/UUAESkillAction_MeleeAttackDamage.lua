@@ -1,0 +1,18 @@
+---@class UUAESkillAction_MeleeAttackDamage:UUAESkillAction
+---@field DamagePicker UUAESkillPicker
+---@field VictimBuffName FName
+---@field HitEnemySkillEvent FString
+---@field DamageAmount float
+---@field DamageAmountHeadshot float
+---@field HitRate float
+---@field MeleeType EMeleeAttackType
+---@field bIsCheckBackAttack bool
+---@field BackAttackBuffName FName
+---@field BackAttackAngle float
+---@field bAutoCalcItemIDAndSubDamageType bool
+---@field SubMeleeDamageType EMeleeDamageSubType
+---@field SpecificItemID int32
+---@field PreSetDamageTypeTags ULuaArrayHelper
+---@field bSkipIsInFight bool
+---@field bGetOwnerController bool
+---@field DamageTypeClass UClass

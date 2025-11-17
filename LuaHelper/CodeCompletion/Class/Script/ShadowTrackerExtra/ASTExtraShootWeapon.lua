@@ -1,0 +1,707 @@
+---@class ASTExtraShootWeapon:ASTExtraWeapon
+---@field OverrideWeaponSpecialAttrModifier:fun(Character:ASTExtraBaseCharacter,InModifierName:FString,bEnable:bool,bForAI:bool):FString
+---@field SetWeaponSpecialAttrModifierEnable:fun(Character:ASTExtraBaseCharacter,ModifierName:FString,bEnable:bool,bForAI:bool)
+---@field OnWeaponStopFireSkillTrigger:fun()
+---@field OnWeaponStartFireSkillTrigger:fun()
+---@field GetWeaponCustomAnimationAsset:fun(AnimType:ECharacterAnimType):UAnimationAsset
+---@field ShouldForceTPP:fun(CurUsingWeapon:ASTExtraWeapon):bool
+---@field GetAvailableBulletNumByCustomManager:fun():int32
+---@field CustomReloadConsumeBulletNum:fun(WantReloadBulletNum:int32):int32
+---@field GetCustomBulletManager:fun():UWeaponFunctionModule_CustomBulletManager
+---@field HasCustomBulletManager:fun():bool
+---@field DelayToEngineEndStartFire:fun()
+---@field GetStartShootTime:fun(StartShootTime:float):float
+---@field RecordStartShootTime:fun(CurLevelTime:float)
+---@field GetLastShootTime:fun(LastShootTime:float):float
+---@field RecordLastShootTime:fun(CurLevelTime:float)
+---@field LocalAddBulletAndSyncDS:fun(AddNum:int32)
+---@field AddLocalForceHitHeadCount:fun(Count:int32)
+---@field LocalModifyBulletHitBodyType:fun(BulletHitInfo:FHitResult,InHitBodyType:EAvatarDamagePosition):EAvatarDamagePosition
+---@field GetAnimationKickFromEntity:fun():float
+---@field GetCacheShootInputDelayFireTimeFromEntity:fun():float
+---@field CacheShootInput:fun()
+---@field GetCacheShootInputIntervalFromEntity:fun():float
+---@field CanCacheShootInput:fun():bool
+---@field IsWeaponEnableImproveBulletHitRepData:fun():bool
+---@field ShouldCheckBulletOnShoot:fun():bool
+---@field CheckBulletOnShoot:fun():bool
+---@field GetCanSwitchWeaponSight:fun():bool
+---@field GetUseWeaponAngledSightRotator:fun():bool
+---@field GetWeapomAngledSightRotator:fun():FRotator
+---@field CheckStateSyncAvailable_Implementation:fun():bool
+---@field GetAngleSwitchCurve:fun():UCurveFloat
+---@field AddDamageTypeTag:fun(NewTag:FGameplayTag)
+---@field RPC_ClientUnequipAttachment:fun(AttachmentID:int32)
+---@field RPC_ServerUnequipAttachment:fun(AttachmentID:int32)
+---@field RPC_ClientEquipAttachment:fun(AttachmentID:int32)
+---@field RPC_ServerEquipAttachment:fun(AttachmentID:int32)
+---@field CheckAndSwitchToAvailableAmmo:fun()
+---@field ResetShootLock:fun()
+---@field SetDeviationSacle:fun(DeviationSacle:float)
+---@field SetHorizontalRecoilSacle:fun(HorizontalRecoilSacle:float)
+---@field SetVerticalRecoilSacle:fun(VerticalRecoilSacle:float)
+---@field GetTacticalReloadTime:fun():float
+---@field SetTacticalReloadTime:fun(TacticalReloadTime:float)
+---@field GetReloadTime:fun():float
+---@field SetReloadTime:fun(ReloadTime:float)
+---@field GetBulletImpulse:fun():float
+---@field SetBulletImpulse:fun(BulletImpulse:float)
+---@field GetBulletMinimumDamage:fun():float
+---@field SetBulletMinimumDamage:fun(BulletMinimumDamage:float)
+---@field GetBulletBaseDamage:fun():float
+---@field SetBulletBaseDamage:fun(BulletBaseDamage:float)
+---@field SetBulletRange:fun(BulletRange:float)
+---@field SetShootIntervalTime:fun(ShootIntervalTime:float)
+---@field GetShootIntervalTime:fun():float
+---@field SetBulletFireSpeed:fun(BulletFireSpeed:float)
+---@field RefreshtMaxBulletNumInOneClipOnServer:fun(bConsiderExtendMag:bool)
+---@field SetMaxBulletNumInOneClip:fun(MaxBulletNumInOneClip:int32)
+---@field EnableInfiniteBackpackBullets:fun(IsEnable:bool)
+---@field EnableInfiniteClipBullets:fun(IsEnable:bool)
+---@field StopFireInUGC:fun()
+---@field StartFireInUGC:fun()
+---@field DEVEnableInfiniteBackpackBullets:fun(IsEnable:bool)
+---@field DEVEnableInfiniteClipBullets:fun(IsEnable:bool)
+---@field IsAllowScopeIn:fun():bool
+---@field GetDisableAimBtn:fun():bool
+---@field VerifyAndCorrectWeaponClipBulletNumOnServer:fun()
+---@field IsShotGun:fun():bool
+---@field GetCurCalcBulletShootPelletID:fun():int32
+---@field StopPlayingPullBoltSound:fun()
+---@field TriggerInstantReloadOnServer:fun(ReloadNum:int32)
+---@field UpdateLocaShootProjectileCacheData:fun(DeltaTime:float)
+---@field HandleLocaReceiveServerShootProjectile:fun(ShootID:int32,SeqFlag:int32,FromRep:int32,bFinalLaunch:int32)
+---@field BPPreHandleLocalNotifyServerShootProjectile:fun(ShootID:int32,LaunchPos:FVector,LaunchRot:FRotator)
+---@field PreHandleLocalNotifyServerShootProjectile:fun(ShootID:int32,LaunchPos:FVector)
+---@field PreCacheCriticalVerifyBulletHitUploadParam:fun(InParam:FCacheCriticalVerifyBulletHitUploadParam,OutParam:FCacheCriticalVerifyBulletHitUploadParam):FCacheCriticalVerifyBulletHitUploadParam
+---@field AddCriticalVerifyBulletHitUploadParam:fun(InParam:FCacheCriticalVerifyBulletHitUploadParam)
+---@field PreCacheCriticalVerifyShootParam:fun(InParam:FCacheCriticalVerifyShootParam,OutParam:FCacheCriticalVerifyShootParam):FCacheCriticalVerifyShootParam
+---@field AddCriticalVerifyShootParam:fun(PelletID:int32):FCacheCriticalVerifyShootParam
+---@field CheckCanPlayShellDropGroundSound:fun():bool
+---@field CustomShootAim:fun(bScopeIn:bool):bool
+---@field GetAmmoBreakthroughByHitData:fun(Data:FBulletHitInfoUploadData):float
+---@field OverrideDamageByHitData:fun(InDamage:float,Data:FBulletHitInfoUploadData):float
+---@field OverrideDamageByDamageScaleOnServer:fun(InDamage:float):float
+---@field OverrideFireShotCostBulletNum:fun(InCostNum:int32):int32
+---@field PostCalShootTargetLocation:fun(OutHit:FHitResult,OutRet:FVector)
+---@field PreCalShootTargetLocation:fun(ShootRot:FRotator)
+---@field ForceModifyCurrentBulletNumInClipOnClient:fun(NewBulletNum:int32,NewClipID:int32)
+---@field ForceModifyCurrentBulletNumInClipOnServer:fun(TargetNum:int32)
+---@field AutoFireCheck:fun():bool
+---@field ReloadStateCheck:fun(bManual:bool):bool
+---@field CheckCanReload:fun():bool
+---@field GetAmmoIDByShootID:fun(ShootID:int32):int32
+---@field HandleResetInitBulletNumOnServer:fun()
+---@field HandleStopFireOnServer:fun(ControllerShootNum:int32,ClientShootID:int32)
+---@field PostReloadOnServer:fun(ReloadNum:int32)
+---@field BlueprintShouldFoldHand:fun(bWantsFolded:bool):bool,bool
+---@field SetReloadTypeOnServer:fun(ReloadType:EWeaponReloadType)
+---@field GetWeaponAngularVelocityDeviationFactor:fun():float
+---@field GetWeaponAngularVelocity:fun():float
+---@field GetDamageTypeClassByShootID:fun(ShootID:int32):UClass
+---@field ReturnBulletsToBackpack:fun(Count:int32):int32
+---@field ReturnAllBulletsToBackpack:fun()
+---@field OnPostChangeAmmoType:fun()
+---@field CheckWeaponInitShootIDAndClipID:fun()
+---@field OnRep_CustomShootMode:fun()
+---@field OnRep_ShootMode:fun()
+---@field SetCurCustomShootMode:fun(InShootMode:EShootWeaponShootMode)
+---@field SetCurShootMode:fun(InShootMode:EShootWeaponShootMode)
+---@field GetCurCustomShootMode:fun():EShootWeaponShootMode
+---@field GetCurShootMode:fun():EShootWeaponShootMode
+---@field GetCurSightCameraSocketWorldLocByMuzzleTransOnDs:fun(MuzzleWorldLoc:FVector,MuzzleWorldDir:FVector,bIsAngledSight:bool):FVector
+---@field CheckServerNeedStopFire:fun():bool
+---@field ShouldVerifyShootProjectileBullet:fun():bool
+---@field ShouldVerifyProjectileShootInf:fun():bool
+---@field ShouldVerifyWeaponFireInfoTime:fun():bool
+---@field OverrideBulletLaunchPosAndRot:fun(InLaunchLoc:FVector,InLanchRot:FRotator,OutLaunchLoc:FVector,OutLanchRot:FRotator):FVector:FRotator
+---@field GetFinalBulletLaunchPos:fun(InitMuzle:FVector,InitMuzleDir:FVector,bNeedPullBackMuzzle:bool):FVector
+---@field CheckCanSimulateOBBulletTrack:fun():bool
+---@field IsEnableReloadADS:fun():bool
+---@field GetVolleyShootDirection:fun(TargetLoc:FVector,OldStartLoc:FVector,NewStartLoc:FVector,BulletDir:FVector):FVector
+---@field IsVehicleWeapon:fun():bool
+---@field IsDriverVehicleWeapon:fun():bool
+---@field GetIsInfiniteBulletNum:fun():bool
+---@field SetIsInfiniteBulletNum:fun(bEnable:bool)
+---@field CheckShootVoiceDisValidOnReplay:fun():bool
+---@field GetCurShootIntervalMode:fun():EWeaponShootIntervalMode
+---@field CheckAsyncLoadBulletTrackSkin:fun(Config:FWeaponVisualBulletClientModeConfigNew)
+---@field NotifyLeftLastBulletWhenReloadOneByOneOnServer:fun(RemainBulletNumToReload:int32)
+---@field GetWeaponAimFOV:fun():float
+---@field UpdateComponentTick:fun()
+---@field GetSpecificVisualBulletItemConfig:fun(ClientModeConfig:FWeaponVisualBulletClientModeConfig):FWeaponVisualBulletItemConfig
+---@field GetRealVisualBulletItemConfig:fun():FWeaponVisualBulletItemConfig
+---@field GetVisualBulletTrackTrailFX:fun():UParticleSystem
+---@field GetVisualBulletTrackFX:fun():UParticleSystem
+---@field GetVisualBulletTrackEnabled:fun():bool
+---@field ForceSyncSimulatedClientsBulletsNumAfterReload:fun(InCurBulletNum:int32)
+---@field OnAvatarLoadFinish:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field UnRegisterAllScopeAnim:fun()
+---@field UnRegisterScopeAnim:fun(AnimType:EScopeMeshAnimType)
+---@field RegisterScopeAnim:fun(AnimType:EScopeMeshAnimType)
+---@field HandleWeaponScopeUnEquiped:fun(type:EWeaponAttachmentSocketType)
+---@field HandleWeaponScopeEquiped:fun(type:EWeaponAttachmentSocketType)
+---@field SetCurShootID:fun(InShootID:int32)
+---@field GetCurShootID:fun():int32
+---@field ToNextClip:fun()
+---@field RefreshCurClip:fun()
+---@field GetCurClipIDPure:fun():int32
+---@field ServerConsumeClipBullets:fun(ConsumeNum:int32,bMulticastToClient:bool)
+---@field OnRepHitDataArrayInner:fun()
+---@field UpdateOwnerHitDataArray:fun()
+---@field UpdateHitDataArray:fun(NewDataArray:ULuaArrayHelper)
+---@field OnRep_HitDataArray:fun()
+---@field OnRep_AttachedAttachmentID:fun(LastAttachmentID:ULuaArrayHelper)
+---@field ForceSyncAllClientsBulletsNumOnServer:fun()
+---@field RefreshDirtyBullet:fun()
+---@field FixBulletNumWithValideData:fun()
+---@field ModifyBulletTrackSkinConfigOnServer:fun(NewConfig:FWeaponVisualBulletClientModeConfigNew)
+---@field SetSkipBulletNumVerifyMask:fun(MaskType:ESkipBulletNumVerifyMaskType,bVal:bool)
+---@field ToggleLowDurabilityAttrMoodifyListOnServer:fun(bEnable:bool)
+---@field ModifyCurMaxDurabilityOnServer:fun(InCurMaxDurability:float)
+---@field HandleWeaponLowDurabilityModeChange:fun()
+---@field OnPostDurabilityChange:fun()
+---@field ModifyCurDurabilityOnServer:fun(InCurDurability:float)
+---@field LocalUpdateDurability:fun()
+---@field LocalModifyDurabilityByShotNum:fun(ShotNum:int32)
+---@field LocalSetBulletNumInClip:fun(Count:int32)
+---@field GetWeaponStateDuration_Implementation:fun(TargetState:EFreshWeaponStateType):float
+---@field OnPostEndFireState:fun()
+---@field CheckWeaponHasFireShotInRecentTime:fun(Time:float):bool
+---@field SetReloadEffectTableIndexOnServer:fun(Index:int32)
+---@field SetMuzzleEffectTableIndexOnServer:fun(Index:int32)
+---@field GetOverrideWeaponAnimComponent:fun():UUAECharAnimListCompBase
+---@field OnRep_DynamicReloadType:fun(OldVal:int32)
+---@field GetAutoTestHandle:fun():UShootWeaponAutoTestHandle
+---@field GetWeaponSightFovOffset:fun():float
+---@field SwitchWeaponSight:fun()
+---@field HaveWeaponSight:fun():bool
+---@field GetWeaponEntityInitBulletInClip:fun():int32
+---@field EnablePlayBoltAnimation:fun():bool
+---@field GetAmmoDataInAttachments:fun(OutDataMap:ULuaMapHelper):ULuaMapHelper
+---@field ReloadConsumeBulletNum:fun(BackpackComp:UBackpackComponent,ID:FItemDefineID,WantReloadNum:int32):int32
+---@field GetAllWeaponAmmoTotalCountInBackpack:fun():int32
+---@field GetSpesificAmmoAvailableNumInBackpack:fun(AmmoID:int32,bAdjustInfiniteBullets:bool):int32
+---@field GetAllAmmoAvailableCountInBackpack:fun(bAdjustInfiniteBullets:bool):int32
+---@field GetAllAmmoAvailableNumInBackpack:fun(OutDataMap:ULuaMapHelper,bAdjustInfiniteBullets:bool):ULuaMapHelper
+---@field GetAvailableBulletsNumInBackpack:fun(bAdjustInfiniteBullets:bool):int32
+---@field SyncOnwerClientsCurBullets:fun()
+---@field SyncSimulatedClientsCurBullets:fun()
+---@field ShowDefaultAttachmentComponentByType:fun(Type:EWeaponAttachmentSocketType,bVisible:bool)
+---@field GetDefaultAttachmentComponentByType:fun(Type:EWeaponAttachmentSocketType):UMeshComponent
+---@field GetInstanceIDint64:fun():int64
+---@field GetWeaponID:fun():int32
+---@field GetScopeID:fun(bIsAngledOpticalSight:bool):int32
+---@field RPC_ClientSetCurShootType:fun(shootType:ESTEWeaponShootType)
+---@field RPC_ClientSetCurReloadMethod:fun(method:EWeaponReloadMethod)
+---@field NotifyClientNoneShootAction:fun()
+---@field NotifyServerNoneShootAction:fun()
+---@field EnableInfiniteBullets:fun(bEnable:bool)
+---@field SetCurrentBulletNumInClipOnClient:fun(Count:int32)
+---@field SetCurrentBulletNumInClipOnServerNew:fun(Count:int32,bMulticastToClient:bool)
+---@field SetCurrentBulletNumInClipOnServer:fun(Count:int32,bMulticastToClient:bool)
+---@field GetShootWeaponEffectComponent:fun():UShootWeaponEffectComponent
+---@field SetCrossHairComponent:fun(NewComp:UCrossHairComponent)
+---@field GetCrossHairComponent:fun():UCrossHairComponent
+---@field SetShootWeaponComponent:fun(NewComp:USTExtraShootWeaponComponent)
+---@field GetShootWeaponComponent:fun():USTExtraShootWeaponComponent
+---@field SetShootWeaponEntityComponent:fun(NewComp:UShootWeaponEntity)
+---@field GetShootWeaponEntityComponent:fun():UShootWeaponEntity
+---@field ResetInitialBulletNumInClip:fun(bSetZero:bool)
+---@field GetChildMeshComp:fun(compTag:FName):UMeshComponent
+---@field GetScopeAimTransformCommon:fun():FTransform
+---@field GetScopeAimCameraSecondScopeByType:fun(socketName:FName,type:EWeaponAttachmentSocketType,SocketIndex:int32):UMeshComponent
+---@field GetScopeAimCameraTransform:fun(socketName:FName,SocketIndex:int32,bForceAngledSight:bool):UMeshComponent
+---@field GetAvailableWeaponAttachmentSocketTypeList:fun():ULuaArrayHelper
+---@field SetAvailableWeaponAttachmentSocketTypeList:fun(List:ULuaArrayHelper):ULuaArrayHelper
+---@field ShowDefaultScope:fun(bShow:bool)
+---@field GetShotGunPelletMaxOffsetDegree:fun():float
+---@field RPC_Client_SetBulletNumInClip:fun(Count:int32)
+---@field FlushCacheHitInfioList:fun()
+---@field UploadHitData:fun(Data:FBulletHitInfoUploadData,ShootData:FLocalShootHitData)
+---@field PreConditionalSpawnImpactEffect:fun(InImpactResult:FBulletHitInfoUploadData,OutImpactResult:FBulletHitInfoUploadData):FBulletHitInfoUploadData
+---@field ConditionalSpawnImpactEffectByHitResult:fun(HitRet:FHitResult)
+---@field ConditionalSpawnImpactEffect:fun(ImpactResult:FBulletHitInfoUploadData)
+---@field GetMaxWeaponParamCacheNum:fun():int32
+---@field GetAmmoManagerComponent:fun():UShootWeaponAmmoManager
+---@field RefreshCrossHairRotate:fun()
+---@field RotateCrossHair:fun(rot:FRotator)
+---@field ClearBulletTemplate:fun()
+---@field GetMaxProjectileBulletsNumSingleShotFromEntity:fun():int32
+---@field GetBulletNumSingleShotFromEntity:fun():int32
+---@field GetMaxBulletFireSpeed:fun():float
+---@field GetMaxBulletFireSpeedFromEntity:fun(ShootID:int32):float
+---@field GetBulletFireSpeedFromEntity:fun(ShootID:int32):float
+---@field GetBulletTemplateFromEntity:fun():UClass
+---@field GetCurReloadTimeMagOut:fun():float
+---@field GetCurReloadTimeMagIn:fun():float
+---@field CheckCanReloadMagInOut:fun():bool
+---@field CheckEnableFreeCameraShoot:fun():bool
+---@field GetReferenceDistance:fun():float
+---@field GetExtraRangeModifier:fun():float
+---@field GetRangeModifier:fun():float
+---@field GetCurSightType:fun():ESightType
+---@field GetADSManualStop:fun():bool
+---@field GetFireSensitiveYawRate:fun():float
+---@field GetFireSensitivePitchRate:fun():float
+---@field GetCrossHairBurstIncreaseSpeed:fun():float
+---@field GetCrossHairBurstSpeed:fun():float
+---@field GetCrossHairInitSize:fun():float
+---@field GetDetectStartLocWeaponOffset:fun():FVector
+---@field GetWeaponBodyLength:fun():float
+---@field GetFinalDeviationFactor:fun():float
+---@field GetGameDeviationFactor:fun():float
+---@field GetDeviationFactorModifire:fun():float
+---@field GetAccessoriesFinalDeviationFactor:fun():float
+---@field GetAccessoriesDeviationFactor:fun():float
+---@field GetAccessoriesRecoveryFactor:fun():float
+---@field GetHorizontalRecoilFactorModifier:fun():float
+---@field GetAccessoriesAllRecoilFactorModifier:fun():float
+---@field GetAccessoriesHRecoilFactorModifier:fun():float
+---@field GetAccessoriesHRecoilFactor:fun():float
+---@field GetVerticalRecoilFactorModifier:fun():float
+---@field GetAccessoriesVRecoilFactorModifier:fun():float
+---@field GetAccessoriesVRecoilFactor:fun():float
+---@field GetRangeAttenuateFromEntity:fun():ULuaArrayHelper
+---@field GetBreakThroughDampRateConfig:fun(OutBreakThroughDampRateConfig:ULuaMapHelper):ULuaMapHelper
+---@field GetHitPartCoff:fun(bTargetIsMonster:bool):FWeaponHitPartCoff
+---@field GetCurrentBulletNumInClip:fun():int32
+---@field GetOverrideCachedLastFireType:fun():EDualWeaponFireType
+---@field GetOverrideFireType:fun():EDualWeaponFireType
+---@field GetHasBurstFireMode:fun():bool
+---@field GetHasAutoFireMode:fun():bool
+---@field GetHasSingleFireMode:fun():bool
+---@field GetHitPartCoff_Foot:fun(bTargetIsMonster:bool):float
+---@field GetHitPartCoff_Hand:fun(bTargetIsMonster:bool):float
+---@field GetHitPartCoff_Limbs:fun(bTargetIsMonster:bool):float
+---@field GetHitPartCoff_Body:fun(bTargetIsMonster:bool):float
+---@field GetHitPartCoff_Head:fun(bTargetIsMonster:bool):float
+---@field GetBulletRangeEntity:fun():float
+---@field GetBaseExplosionDamageOverride:fun(InBulletExplosionDamage:float):float
+---@field GetMinimumImpactDamageFromEntity:fun():float
+---@field GetBaseImpactDamageEntity:fun():float
+---@field GetMaxImpactEffectSkipTimeFromEntity:fun():float
+---@field GetImpactEffectSkipDistanceFromEntity:fun():float
+---@field GetVerifyScopeSocketNameFromEntity:fun():FName
+---@field GetShellDropSocketNameFromEntity:fun():FName
+---@field GetFiringSuppressorSocketNameFromEntity:fun():FName
+---@field GetSilencerSocketNameFromEntity:fun():FName
+---@field GetMuzzleSocketNameFromEntity:fun():FName
+---@field GetReloadAnimRateScaleModifier:fun():float
+---@field GetReloadTimeMagOutFromEntity:fun():float
+---@field GetMaxValidHitTimeFromEntity:fun():float
+---@field GetTraceDistanceFromEntity:fun():float
+---@field GetReloadTacticalTimeFromEntity:fun():float
+---@field GetReloadTimeFromEntity:fun():float
+---@field GetWeaponMaxReloadTime:fun():float
+---@field GetWeaponReloadTimeNew:fun(bForceTactical:bool):float
+---@field GetCurReloadTime:fun():float
+---@field GetReloadDurationLoopFromEntity:fun():float
+---@field GetCurReloadTimeModifire:fun():float
+---@field GetReloadDurationStartFromEntity:fun():float
+---@field GetPostReloadTimeFromEntity:fun():float
+---@field GetPostFireTimeFromEntity:fun():float
+---@field GetPreFireTimeFromEntity:fun():float
+---@field GetBurstShootCDFromEntity:fun():float
+---@field GetExtraShootIntervalShowNumberFromEntity:fun():int32
+---@field GetShootIntervalShowNumberFromEntity:fun():int32
+---@field GetBurstShootIntervalFromEntity:fun():float
+---@field GetExtraShootIntervalFromEntity:fun():float
+---@field GetShootIntervalFromEntity:fun():float
+---@field GetCurMultiFunctionalShootModeType:fun():EMultiFunctionalShootModeType
+---@field GetCurShootType:fun():ESTEWeaponShootType
+---@field SetSpecialFixShootTypeOnServer:fun(InSpecialFixShootType:ESTEWeaponShootType)
+---@field SetCurShootType:fun(shootType:ESTEWeaponShootType):bool
+---@field IsCurShootTypeSingleShot:fun():bool
+---@field GetWeaponAnimFireMode:fun():ESTEWeaponShootType
+---@field GetShootTypeFromEntity:fun():ESTEWeaponShootType
+---@field GetAutoReloadFromEntity:fun():bool
+---@field GetWeaponHasInfiniteBulletsFromEntity:fun():bool
+---@field GetClipHasInfiniteBulletsFromEntity:fun():bool
+---@field GetInitBulletNumInClipFromEntity:fun():int32
+---@field GetMaxBulletNumInBarrelFromEntity:fun():int32
+---@field SetCDOMaxBulletNumInOneClip:fun(BulletNum:int32)
+---@field GetCDOMaxBulletNumInOneClipFromEntity:fun():int32
+---@field GetMaxBulletNumInOneClipFromEntity:fun(bConsiderExtraBulletNum:bool):int32
+---@field GetCurrentClipAmmoDataMapOnServer:fun(OutDataMap:ULuaMapHelper):ULuaMapHelper
+---@field GetCurrentClipAmmoData:fun(OutData:ULuaArrayHelper):ULuaArrayHelper
+---@field GetBurstShootBulletsNumFromEntity:fun():int32
+---@field CheckWeaponSupportTargetAmmoID:fun(AmmoID:int32):bool
+---@field GetWeaponAmmoIDListSortWithPriority:fun(OutList:ULuaArrayHelper,bConsiderChosenAmmoIDAsFirst:bool):ULuaArrayHelper
+---@field GetCurrentUsingAmmoDefineID:fun():FItemDefineID
+---@field GetCurrentUsingAmmoID:fun():int32
+---@field GetBulletTypeFromEntity:fun():FItemDefineID
+---@field FireShot:fun():bool
+---@field CheckCanChangeAmmoType:fun(AmmoID:int32):bool
+---@field CheckShootProjectileEnvironment:fun():bool
+---@field CheckShootEnviroment:fun():bool
+---@field IsInPreFire:fun():bool
+---@field GetOverrideDSVerifyShootType:fun():ESTEWeaponShootType
+---@field OnRep_CurExtraMaxBulletNumChange:fun()
+---@field OnRep_CurMaxBulletNumChange:fun()
+---@field GetBulletGravityExtraOffset:fun():float
+---@field GetLocalBulletLaunchtMaxNoGravityRange:fun():float
+---@field GetMaxNoGravityRangeOverride:fun(ShootID:int32,OutRange:float):bool,float
+---@field GetLocalBulletLaunchGravityScale:fun():float
+---@field GetLaunchGravityScaleOverride:fun(ShootID:int32,OutGravityScale:float):bool,float
+---@field GetBulletGravityModifier:fun():float
+---@field GetCurReloadMethod:fun():EWeaponReloadMethod
+---@field SetCurReloadMethod:fun(method:EWeaponReloadMethod)
+---@field GetWeaponReloadType:fun():EWeaponReloadType
+---@field GetVolleyMuzzleTransform:fun(bFound:bool):FTransform,bool
+---@field GetRelativeMuzzleTransform:fun():FTransform
+---@field GetMuzzleTransform:fun():FTransform
+---@field GetShootingBehaviorPatternByShootType:fun(ShootType:ESTEWeaponShootType):UShootingBehaviorPatternBase
+---@field GetCurrentShootingBehaviorPattern:fun():UShootingBehaviorPatternBase
+---@field StartDropWeapon:fun():int32
+---@field OnRep_BulletTrackSkinConfig:fun()
+---@field GetReloadTIDPostfixByReloadType:fun(ReloadType:EWeaponReloadType,bTactical:bool):FString
+---@field GetReloadTIDNameNew:fun(method:EWeaponReloadMethod):FName
+---@field GetReloadTIDName:fun(method:EWeaponReloadMethod):FName
+---@field StartReload:fun():int32
+---@field StartDoPreBarrel:fun(HandledTime:float)
+---@field StartDoBarrel:fun()
+---@field CanSwitchToGrenade:fun():bool
+---@field OnBulletFlyThroughPlayer:fun(ApplierPawn:APawn,FlyThroughPos:FVector)
+---@field StopFire:fun(ToState:EFreshWeaponStateType)
+---@field ScopeOut:fun():bool
+---@field ScopeIn:fun():bool
+---@field StopFireFilter:fun():bool
+---@field CheckGunCollision:fun(StartCheckLoc:FVector,OutHit:FHitResult,FixPos:FVector):bool,FVector
+---@field StartFire:fun()
+---@field StartFireFilter:fun():bool
+---@field BPPostInitializeComponents:fun()
+---@field HandleShootWeaponScopeOutGMPInUGC:fun()
+---@field HandleShootWeaponScopeInGMPInUGC:fun()
+---@field ScopeInContinue:fun()
+---@field OnBulletImpactEnd__DelegateSignature:fun(HitInfo:FHitResult,Bullet:ASTExtraShootWeaponBulletBase)
+---@field OnProjectileBulletImpactOnServer__DelegateSignature:fun(HitInfo:FHitResult,Bullet:AProjectileBulletBase)
+---@field OnLocalHandleHitData__DelegateSignature:fun(Data:FBulletHitInfoUploadData)
+---@field OnServerShootProjectileBulletDelegate__DelegateSignature:fun()
+---@field OnShootTypeChangeDelegate__DelegateSignature:fun(OldShootType:ESTEWeaponShootType,NewShootType:ESTEWeaponShootType)
+---@field OnSyncOwnerClientsBulletsNum__DelegateSignature:fun(BulletNum:int32,ClipID:int32)
+---@field OnReceiveStopFireInfoOnServer__DelegateSignature:fun(Info:FStopFireInfo)
+---@field OnReloadRefreshBullet__DelegateSignature:fun(BulletNum:int32)
+---@field OnReloadFinishOnServer__DelegateSignature:fun(BulletNum:int32)
+---@field OnExplosionProjectileBulletExplodeDelegate__DelegateSignature:fun(Bullet:AActor)
+---@field OnPostChangeMultiFunctionalShootModeTypeDelegate__DelegateSignature:fun(ShootModeType:EMultiFunctionalShootModeType)
+---@field OnPostCallChangeAmmoTypeOnServerDelegate__DelegateSignature:fun(AmmoID:int32)
+---@field OnClipAmmoDataChangeDelegate__DelegateSignature:fun()
+---@field OnWeaponDurabilityChangeDelegate__DelegateSignature:fun(CurDurability:float)
+---@field OnEntitySightTypeChange__DelegateSignature:fun()
+---@field OnAttachedAttachmentIDChange__DelegateSignature:fun(IDListLast:ULuaArrayHelper,IDListNew:ULuaArrayHelper)
+---@field OnResetInitBulletNum__DelegateSignature:fun()
+---@field OnChangeAmmoDelegate__DelegateSignature:fun(AmmoDefineID:FItemDefineID)
+---@field OnBulletBeforeShootDelegate__DelegateSignature:fun(Bullet:ASTExtraShootWeaponBulletBase)
+---@field OnBulletHitDetailDelegate__DelegateSignature:fun(Bullet:ASTExtraShootWeaponBulletBase,HitData:FBulletHitInfoUploadData,ShootHitData:FLocalShootHitData)
+---@field OnBulletHitDelegate__DelegateSignature:fun(InHitActor:AActor,ImpactPosDistanceToWeapon:float,Player:APawn)
+---@field OnShootWeaponAutoDrop__DelegateSignature:fun()
+---@field OnShootWeaponDrop__DelegateSignature:fun()
+---@field OnUnequipAttachmentDelegate__DelegateSignature:fun(AttachmentID:int32)
+---@field OnEquipAttachmentDelegate__DelegateSignature:fun(AttachmentID:int32)
+---@field OnShootIntervalModeChangeDelegate__DelegateSignature:fun()
+---@field OnScopeOut__DelegateSignature:fun()
+---@field OnScopeInContinue__DelegateSignature:fun()
+---@field OnScopeIn__DelegateSignature:fun()
+---@field OnLeftLastBulletWhenReloadOneByOne__DelegateSignature:fun(RemainNum:int32)
+---@field OnDSBulletNumChangeDelegate__DelegateSignature:fun(ShootWeaponPtr:ASTExtraShootWeapon)
+---@field OnSimulateBulletNumChangeDelegate__DelegateSignature:fun()
+---@field OnBulletNumChangeDelegate__DelegateSignature:fun()
+---@field OnWeaponSecurityLogShootActorDelegate__DelegateSignature:fun(InHitActor:AActor,TargetInfo:FSecurityLogHitTargetInfo)
+---@field OnWeaponUnEquipDelegate__DelegateSignature:fun()
+---@field OnWeaponEquipDelegate__DelegateSignature:fun()
+---@field OnWeaponShootHitDelegate__DelegateSignature:fun(DamageDetail:FShootWeaponDamageEvent,HitData:FBulletHitInfoUploadData,LocalHitData:FLocalShootHitData)
+---@field OnWeaponShootCommonDelegate__DelegateSignature:fun()
+---@field OnWeaponShootDelegate__DelegateSignature:fun()
+---@field OnLocalShootDelegate__DelegateSignature:fun(ShootNum:int32)
+---@field OnLocalPreShootDelegate__DelegateSignature:fun(ShootNum:int32)
+---@field OnWeaponCustomBulletNumChangedDelegate__DelegateSignature:fun(BulletDefineID:FItemDefineID)
+---@field OnWeaponReloadEndDelegage__DelegateSignature:fun()
+---@field OnWeaponReloadStartDelegate__DelegateSignature:fun()
+---@field OnStopFireDelegate__DelegateSignature:fun()
+---@field OnStartFireDelegate__DelegateSignature:fun()
+---@field OnMaxBulletChange__DelegateSignature:fun()
+---@field OnCurBarrelBulletChangeWithWeaponDelegate__DelegateSignature:fun(Weapon:ASTExtraWeapon)
+---@field OnCurBarrelBulletChangeDelegate__DelegateSignature:fun()
+---@field OnCurBulletChange__DelegateSignature:fun()
+---@field OnShootWeaponAutoReloadDelegate__DelegateSignature:fun()
+---@field voiceCheckCD float
+---@field voiceCheckShowCD float
+---@field isDefaultSlienceWeapon bool
+---@field bFlushBulletHitDataOnImpact bool
+---@field bAllScopeUseDefaultMaterial bool
+---@field bAllIsInstanceSound bool
+---@field bEnableShootProjectileFailedCheckReport bool
+---@field ShootProjectileFailedCheckReportThreshold float
+---@field voiceCheckLeaveTime float
+---@field voiceCheckVector FVector
+---@field voiceDelayTime float
+---@field isInVoiceDelayTime bool
+---@field IsVoiceCheckSlience bool
+---@field CanReloadStateList ULuaArrayHelper
+---@field CanAutoTryingToFireStateList ULuaArrayHelper
+---@field bForceNetSerializeHitDataShootDir bool
+---@field bForceNetSerializeHitDataShootSpeed bool
+---@field bForceNetSerializeHitDataBulletFlyTime bool
+---@field bHasFinishedLoadingBulletTrackSkin bool
+---@field ShootVerifyConfig FWeaponVerifyConfig
+---@field bEnableDSStartFireVerify bool
+---@field bEnableNewShotGunShootMode bool
+---@field bEnableMuzzleBasedNewShotGunShootMode bool
+---@field PelletConfigDataList ULuaArrayHelper
+---@field PelletSpreadGlobalModifyParam float
+---@field PelletOffsetDegreeGlobalModifyParam float
+---@field PelletOffsetDegreeADSModifyParam float
+---@field PelletOffsetDegreePitchLerpParam float
+---@field PelletOffsetDegreeYawLerpParam float
+---@field BulletScaleCurve UCurveFloat
+---@field BulletSpeedCurve UCurveFloat
+---@field NeedPressBtnStayShootTypeList ULuaArrayHelper
+---@field ReloadEffectAttachSocket FName
+---@field bEnableBulletConsistentPathFlyMode bool
+---@field DefaultShootWeaponAmmoManagerTemplate UClass
+---@field DefaultShootWeaponDataModeManagerTemplate UClass
+---@field LowDurabilityAttrMoodifyList ULuaArrayHelper
+---@field bIsPistol bool
+---@field bIsAIOwner bool
+---@field bUseFixShootIDGen bool
+---@field DynamicReloadType int32
+---@field SpecialMuzzleEffectTableIndex int32
+---@field SpecialReloadEffectTableIndex int32
+---@field bIsAsyncLoadingWeaponEffectTable bool
+---@field LastStatFireTime float
+---@field PendingChangeWeaponEffectTypeList ULuaArrayHelper
+---@field CacheMuzzleEffectPath FSoftObjectPath
+---@field CacheScopeMuzzleEffectPath FSoftObjectPath
+---@field CacheMuzzleEffectScale FVector2D
+---@field CacheReloadEffectPath FSoftObjectPath
+---@field bPendingRequestChangeWeaponEffect bool
+---@field CurDurability float
+---@field CurMaxDurability float
+---@field CurOneShotReduceDurability float
+---@field bIsInLowDurabilityMode bool
+---@field bEnableDurabilityGameplay bool
+---@field EnableLastBulletForceHitHead int32
+---@field EnableFirstBulletPostReloadForceHitHead int32
+---@field LocalForceHitHeadCount int32
+---@field InstigatorForceHitHeadProbAttr FGameAttributeContainer
+---@field HitHeadAddBulletCount int32
+---@field SupportAllAmmoType int32
+---@field ShootHitDamageModifier float
+---@field AllShootIntervalModifier float
+---@field FireShotNotCostBulletRate float
+---@field bCurFireShotNotCostBullet bool
+---@field bIgnoreDamageAttenuation bool
+---@field ShotNumSingleFire int32
+---@field bDisableAimAssist bool
+---@field bDisableBulletHitEffect bool
+---@field bEnableCacheLastShootTimeByShootType bool
+---@field LastShootTimeCacheMap ULuaMapHelper
+---@field bEnableCacheStartShootTimeByShootType bool
+---@field StartShootTimeCacheMap ULuaMapHelper
+---@field CustomBulletBreakthroughConfigMap ULuaMapHelper
+---@field bHasEquipedScope bool
+---@field bHasEquipedScopeMain bool
+---@field bHasEquipedScopeAngled bool
+---@field bEnableSwitchShootIntervalMode bool
+---@field OnShootWeaponAutoReloadDel ULuaMulticastDelegateOnShootWeaponAutoReloadDel @生效范围C; 自动换弹事件
+---@field OnCurBulletChange ULuaMulticastDelegateOnCurBulletChange @生效范围SC; 弹药数量变化事件。注：手动修改会触发开火消耗子弹不触发
+---@field OnCurBarrelBulletChangeDelegate ULuaMulticastDelegateOnCurBarrelBulletChangeDelegate @生效范围C; 膛内弹药数量变化代理
+---@field OnCurBarrelBulletChangeWithWeaponDelegate ULuaMulticastDelegateOnCurBarrelBulletChangeWithWeaponDelegate
+---@field OnCustomBulletNumChangedDelegate ULuaMulticastDelegateOnCustomBulletNumChangedDelegate
+---@field OnStartFireDelegate ULuaMulticastDelegateOnStartFireDelegate @生效范围SC; 开火事件
+---@field OnStopFireDelegate ULuaMulticastDelegateOnStopFireDelegate @生效范围SC; 停火事件
+---@field OnLocalPreShootDelegate ULuaMulticastDelegateOnLocalPreShootDelegate
+---@field OnLocalShootDelegate ULuaMulticastDelegateOnLocalShootDelegate
+---@field OnWeaponShootDelegate ULuaMulticastDelegateOnWeaponShootDelegate @生效范围C; 射击事件
+---@field OnWeaponShootCommonDelegate ULuaMulticastDelegateOnWeaponShootCommonDelegate
+---@field OnWeaponShootHitDelegate ULuaMulticastDelegateOnWeaponShootHitDelegate
+---@field OnWeaponReloadStartDelegate ULuaMulticastDelegateOnWeaponReloadStartDelegate @生效范围SC; 开始换弹事件
+---@field OnWeaponReloadEndDelegage ULuaMulticastDelegateOnWeaponReloadEndDelegage @生效范围SC; 结束换弹事件
+---@field OnWeaponEquipDelegate ULuaMulticastDelegateOnWeaponEquipDelegate @生效范围SC; 武器装备事件
+---@field OnWeaponUnEquipDelegate ULuaMulticastDelegateOnWeaponUnEquipDelegate @生效范围SC; 武器卸载事件
+---@field OnEquipAttachmentDelegate ULuaMulticastDelegateOnEquipAttachmentDelegate
+---@field OnUnequipAttachmentDelegate ULuaMulticastDelegateOnUnequipAttachmentDelegate
+---@field OnLeftLastBulletWhenReloadOneByOneDelegate ULuaMulticastDelegateOnLeftLastBulletWhenReloadOneByOneDelegate @生效范围SC; 最后一发换弹通知事件
+---@field OnBulletNumChangeDelegate ULuaMulticastDelegateOnBulletNumChangeDelegate
+---@field OnDSBulletNumChangeDelegate ULuaMulticastDelegateOnDSBulletNumChangeDelegate
+---@field OnSimulateBulletNumChangeDelegate ULuaMulticastDelegateOnSimulateBulletNumChangeDelegate
+---@field OnBulletHitDelegate ULuaMulticastDelegateOnBulletHitDelegate @生效范围S; 射击武器命中事件
+---@field OnBulletHitDetailDelegate ULuaMulticastDelegateOnBulletHitDetailDelegate
+---@field OnShootIntervalModeChangeDelegate ULuaMulticastDelegateOnShootIntervalModeChangeDelegate @生效范围SC; 改变射速模式事件（指的是改变了武器拥有的射速模式）
+---@field OnShootWeaponAutoDrop ULuaMulticastDelegateOnShootWeaponAutoDrop
+---@field OnWeaponDropStart ULuaMulticastDelegateOnWeaponDropStart
+---@field OnWeaponDropFinished ULuaMulticastDelegateOnWeaponDropFinished
+---@field OnChangeAmmoDelegate ULuaMulticastDelegateOnChangeAmmoDelegate @生效范围SC; 切换武器弹药种类事件
+---@field OnWeaponDurabilityChangeDelegate ULuaMulticastDelegateOnWeaponDurabilityChangeDelegate
+---@field OnClipAmmoDataChangeDelegate ULuaMulticastDelegateOnClipAmmoDataChangeDelegate @ 生效范围SC;武器弹夹内弹药数据发生变化事件
+---@field OnPostCallChangeAmmoTypeOnServerDelegate ULuaMulticastDelegateOnPostCallChangeAmmoTypeOnServerDelegate
+---@field OnPostChangeMultiFunctionalShootModeTypeDelegate ULuaMulticastDelegateOnPostChangeMultiFunctionalShootModeTypeDelegate
+---@field OnExplosionProjectileBulletExplodeDelegate ULuaMulticastDelegateOnExplosionProjectileBulletExplodeDelegate @ 生效范围SC;炮弹爆炸事件
+---@field OnReloadFinishOnServerDelegate ULuaMulticastDelegateOnReloadFinishOnServerDelegate
+---@field OnReloadRefreshBulletDelegate ULuaMulticastDelegateOnReloadRefreshBulletDelegate
+---@field OnReceiveStopFireInfoOnServerDelegate ULuaMulticastDelegateOnReceiveStopFireInfoOnServerDelegate
+---@field OnResetInitBulletNumDelegate ULuaMulticastDelegateOnResetInitBulletNumDelegate
+---@field OnSyncOwnerClientsBulletsNumDelegate ULuaMulticastDelegateOnSyncOwnerClientsBulletsNumDelegate
+---@field OnProjectileBulletImpactOnServerDelegate ULuaMulticastDelegateOnProjectileBulletImpactOnServerDelegate
+---@field OnBulletImpactEndDelegate ULuaMulticastDelegateOnBulletImpactEndDelegate
+---@field OnScopeIn ULuaMulticastDelegateOnScopeIn @生效范围C; 开镜事件
+---@field OnScopeOut ULuaMulticastDelegateOnScopeOut @生效范围C; 关镜事件
+---@field OnScopeInContinue ULuaMulticastDelegateOnScopeInContinue
+---@field OnMaxBulletChange ULuaMulticastDelegateOnMaxBulletChange @生效范围SC; 最大弹药数量变化事件
+---@field OnWeaponSecurityLogShootActorDelegate ULuaMulticastDelegateOnWeaponSecurityLogShootActorDelegate
+---@field OnBulletPreShootDelegate ULuaMulticastDelegateOnBulletPreShootDelegate @生效范围C; 子弹射出预处理事件，带有子弹参数
+---@field OnBulletBeforeShootDelegate ULuaMulticastDelegateOnBulletBeforeShootDelegate @生效范围C; 子弹射出事件，带有子弹参数
+---@field OnBulletPostShootDelegate ULuaMulticastDelegateOnBulletPostShootDelegate @生效范围C; 子弹射出后理事件，带有子弹参数
+---@field OnShootTypeChangeDelegate ULuaMulticastDelegateOnShootTypeChangeDelegate
+---@field ShootWeaponComponent USTExtraShootWeaponComponent
+---@field CachedBulletTrackComponent UBulletTrackComponent
+---@field CachedBulletHitInfoUploadComponent UBulletHitInfoUploadComponent
+---@field ShootWeaponEntityComp UShootWeaponEntity
+---@field ShootWeaponEffectComp UShootWeaponEffectComponent
+---@field CurBulletNumInClip int32
+---@field CurMaxBulletNumInOneClip int32
+---@field CurExtraMaxBulletNumInClip int32
+---@field CurBulletNumInBarrel int32
+---@field ShootMode EShootWeaponShootMode
+---@field CustomShootMode EShootWeaponShootMode
+---@field CurShootType ESTEWeaponShootType
+---@field CurShootTotalType int32
+---@field VoiceCheckDis float
+---@field SilenceVoiceCheckDis float
+---@field nowVoiceCheckDis float
+---@field ShootTargetLoc FVector
+---@field DeviationScale float
+---@field bUpdateAnimToAll bool
+---@field AngledSightID int32
+---@field TraceChannel ECollisionChannel
+---@field LastImpactEffectLocation FVector
+---@field LastImpactEffectTime float
+---@field BurstShootBulletsNum int32
+---@field CurBurstShootIndex int32
+---@field BoltActionTransform FTransform
+---@field bHasFinishConfirmedFromServer bool
+---@field ClientShootTimes int32
+---@field BulletFlySound UAkAudioEvent
+---@field LoadBulletSound UAkAudioEvent
+---@field ChangeMagazineSound UAkAudioEvent
+---@field MagazineINSound UAkAudioEvent
+---@field MagazineOUTSound UAkAudioEvent
+---@field PullBoltSound UAkAudioEvent
+---@field LoadBulletSound_NewFPP UAkAudioEvent
+---@field ChangeMagazineSound_NewFPP UAkAudioEvent
+---@field MagazineINSound_NewFPP UAkAudioEvent
+---@field MagazineOUTSound_NewFPP UAkAudioEvent
+---@field PullBoltSound_NewFPP UAkAudioEvent
+---@field BFSShootSoundCullDis int32
+---@field PullBoltSoundPlayingEventID int32
+---@field BulletDecalScale FVector
+---@field CurBulletNumInClipOnSimulatedClients int32
+---@field bWantsToFire bool
+---@field bWantsToFireCommon bool
+---@field CurAutoReloadCD float
+---@field CurAutoReloadLock bool
+---@field NormalProjectileComponent UNormalProjectileComponent
+---@field BulletTrackSkinConfig FWeaponVisualBulletClientModeConfigNew
+---@field BulletFireSpeedModifier float
+---@field ShootingBehaviorPatternTemplateMap ULuaMapHelper
+---@field ShootingBehaviorPatternMap ULuaMapHelper
+---@field SpecialFixShootType ESTEWeaponShootType
+---@field LastShootType ESTEWeaponShootType
+---@field FireShotNumSeqAcc int32
+---@field SyncFireShotNumSeqAcc int32
+---@field ShootMuzzlePos FVector
+---@field ServerBulletTrackVerifyCount int32
+---@field bIgnoreCriticalVerifyStrategy2Post bool
+---@field SwitchShootWeaponDataModeRepData FSwitchShootWeaponDataModeRepData
+---@field CurLoopVolleyMuzzleSocketListIndex int32
+---@field CacheCrosshairRotateAngle float
+---@field AutoReloadHandler FTimerHandle
+---@field PreFireHandler FTimerHandle
+---@field bEnableSwitchToGrenade bool
+---@field CurShootWeaponState EShootWeaponState
+---@field AutoTestHandle UShootWeaponAutoTestHandle
+---@field md_MaxBulletArraySize int32
+---@field ShootWeaponAmmoManager UShootWeaponAmmoManager
+---@field ShootWeaponDataModeManager UShootWeaponDataModeManager
+---@field IsEquipSilencer bool
+---@field IsEquipFiringSuppressor bool
+---@field IsEquipCompensator bool
+---@field OffsetFPPLocation FVector
+---@field OffsetFPPRotation FRotator
+---@field OffsetFPPCrouchLocation FVector
+---@field OffsetFPPCrouchRotation FRotator
+---@field OffsetFPPProneLocation FVector
+---@field OffsetFPPProneRotation FRotator
+---@field OffsetFPPScopeRotation FRotator
+---@field DefaultScopeVisiable bool
+---@field OffsetTrueFPPLocation FVector
+---@field OffsetTrueFPPRotation FRotator
+---@field OffsetTrueFPPCrouchLocation FVector
+---@field OffsetTrueFPPCrouchRotation FRotator
+---@field OffsetTrueFPPProneLocation FVector
+---@field OffsetTrueFPPProneRotation FRotator
+---@field OffsetTrueFPPScopeRotation FRotator
+---@field bUseTrueFPPOffset bool
+---@field bShootUseCameraRotatorADS bool
+---@field bBoltUseCachedBoneTransformADS bool
+---@field bBeHitTargetForbidADS bool
+---@field WeaponSightNodeContainerIndex int32
+---@field bCanSwitchWeaponSight bool
+---@field DefaultSightMaterialCrossHairDistance float
+---@field bEnableUniversalProjectile bool
+---@field UniversalProjectile UClass
+---@field bOverrideSpeedConfig bool
+---@field UniversalProjectileGravityScale float
+---@field bOverrideDamageConfig bool
+---@field AvailableWeaponAttachmentSocketTypeList ULuaArrayHelper
+---@field AttachedAttachmentID ULuaArrayHelper
+---@field AttachedAttachmentIDChange ULuaMulticastDelegateAttachedAttachmentIDChange
+---@field EntitySightTypeChange ULuaMulticastDelegateEntitySightTypeChange
+---@field DefaultAttachedAttachmentID ULuaArrayHelper
+---@field AttachmentSocketAttachedCached ULuaMapHelper
+---@field AntiCheatComp UWeaponAntiCheatComp
+---@field BulletHitDataRepArray ULuaArrayHelper
+---@field HitDataTimeOut float
+---@field bNeedForceSyncSimulatedClientsBulletsNumAfterReload bool
+---@field bIsInfiniteBulletNum bool
+---@field CurShootIntervalMode EWeaponShootIntervalMode
+---@field VolleyIndex int32
+---@field bEnableReloadADS bool
+---@field bCanAutoReload bool
+---@field ScopeAnimMap ULuaMapHelper
+---@field CacheCriticalVerifyShootParamList ULuaArrayHelper
+---@field CurCacheCriticalVerifyShootParamIdx int32
+---@field CacheCriticalVerifyBulletHitUploadParamList ULuaArrayHelper
+---@field CurCacheCriticalVerifyBulletHitUploadParamIdx int32
+---@field ShootProjectileFailedCheckReportCacheDataMap ULuaMapHelper
+---@field bIgnoreVictimLocalPawnImpactEffect bool
+---@field DSCacheHitData FBulletHitInfoUploadData
+---@field ShootPrintWeaponPropertyNameList ULuaArrayHelper
+---@field CacheInitAutoShootInterval float
+---@field ShootIntervalVerifyStartFireCacheDataList ULuaArrayHelper
+---@field ShootIntervalVerifyHitInfoCacheDataList ULuaArrayHelper
+---@field ProjectileShootIntervalVerifyInfoCacheData FProjectileShootIntervalVerifyInfoCacheData
+---@field ProjectileShootIntervalVerifyInfoCacheTemp FProjectileShootIntervalVerifyInfoCacheData
+---@field DamageTypeConfig FRestrictedDamageTypeData
+---@field LastFrameEquipAttachtments ULuaArrayHelper
+---@field LastFrameUnequipAttachtments ULuaArrayHelper
+---@field CurSightTypeID int32
+---@field CurScopeID int32
+---@field CurBackPackBullets int32
+---@field ShootBulletCounterForCheck int32
+---@field bEnableWeaponClientBulletLinetraceCheck bool
+---@field Key_ShootLockIndex FUAEBlackboardKeySelector
+---@field Key_LastBurstFireLevelTime FUAEBlackboardKeySelector
+---@field Key_LastFireLevelTime FUAEBlackboardKeySelector
+---@field EffectBulletOverrideData FEffectBulletOverrideData
+---@field bWeaponEnableImproveBulletHitRepData bool
+---@field bHasCachedShootInput bool
+---@field bFolder bool
+---@field LastHitAddBulletShootID int32
+---@field bSkipSimulateHitParticleRenderOptimization bool
+---@field LastLaunchBullet ASTExtraShootWeaponBulletBase
+---@field OnServerShootProjectileBulletDelegate ULuaMulticastDelegateOnServerShootProjectileBulletDelegate
+---@field OnLocalHandleHitDataDelegate ULuaMulticastDelegateOnLocalHandleHitDataDelegate
+---@field WeaponAttrCheck UWeaponAttrCheckTool
+---@field WeaponAttrCheckPath FSoftClassPath

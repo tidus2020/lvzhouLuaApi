@@ -1,0 +1,5 @@
+---@class FPlaneBannerInfo
+---@field bEnablePlaneBanner bool
+---@field bPlaneBannerOnlyVisibleToObserver bool
+---@field HttpPath FString
+---@field LoadedTexture UTexture2D

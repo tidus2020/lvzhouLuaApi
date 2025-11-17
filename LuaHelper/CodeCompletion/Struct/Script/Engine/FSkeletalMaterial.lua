@@ -1,0 +1,8 @@
+---@class FSkeletalMaterial
+---@field MaterialInterface UMaterialInterface
+---@field bEnableShadowCasting_DEPRECATED bool
+---@field bRecomputeTangent_DEPRECATED bool
+---@field MaterialSlotName FName
+---@field ImportedMaterialSlotName FName
+---@field UVChannelData FMeshUVChannelInfo
+---@field MaterialSoftRef FSoftObjectPath

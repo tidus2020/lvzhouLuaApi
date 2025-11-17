@@ -1,0 +1,3 @@
+---@class FSettingsForActorClass
+---@field Class UClass
+---@field bRecordToPossessable bool

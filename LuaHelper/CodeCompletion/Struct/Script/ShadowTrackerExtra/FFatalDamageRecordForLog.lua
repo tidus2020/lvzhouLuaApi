@@ -1,0 +1,4 @@
+---@class FFatalDamageRecordForLog
+---@field DateTime FString
+---@field BattleTime float
+---@field CircleIndex int32

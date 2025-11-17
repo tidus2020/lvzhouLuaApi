@@ -1,0 +1,2 @@
+---@class FUGCGenerateDropItemData
+---@field ItemDataList ULuaArrayHelper

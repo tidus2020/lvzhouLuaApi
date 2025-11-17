@@ -1,0 +1,13 @@
+---@class USTExtraSCA_VehicleShootWeapon:USightActionNode
+---@field DefaultPawnControlRotation bool
+---@field IsSetVehWeaponViewCameraData bool
+---@field VehWeaponViewCameraDataCache FCameraOffsetData
+---@field TPPArmRelativeLocation FVector
+---@field bCacheSpringArmUsePawnControlRotation bool
+---@field bCacheCameraUsePawnControlRotation bool
+---@field bCacheEnableCameraRotationLag bool
+---@field CacheWeapon AVehicleShootWeapon
+---@field IsSetLimitPitch bool
+---@field IsSetLimitYaw bool
+---@field VehicleUseControllerRotationYaw bool
+---@field bIsFirstViewScope bool

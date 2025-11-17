@@ -1,0 +1,8 @@
+---@class UUAESkillAction_PawnStateModifySpeed:USTExtraBuffAction
+---@field PlayerState EPawnState
+---@field InterruptTime float
+---@field PawnStateModifySpeedList ULuaArrayHelper
+---@field SpeedModifyItemName FString
+---@field SpeedAttrName FString
+---@field GMPMessageTag FName
+---@field SpeedModifyItem FAttrModifyItem

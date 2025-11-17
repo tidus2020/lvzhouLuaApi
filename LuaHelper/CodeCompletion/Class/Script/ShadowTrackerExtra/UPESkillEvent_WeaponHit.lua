@@ -1,0 +1,5 @@
+---@class UPESkillEvent_WeaponHit:UPESkillEventBase
+---@field CounterConfigs ULuaArrayHelper
+---@field TargetCamp ESkillEventTargetCampType
+---@field HitActor FActorSetter
+---@field HitPart FFloatSetter

@@ -1,0 +1,2 @@
+---@class FSTExtraVehicleSfxLoop
+---@field AkEvent UAkAudioEvent

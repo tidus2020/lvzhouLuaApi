@@ -1,0 +1,8 @@
+---@class FSpawnItemStat
+---@field ItemCategory FString
+---@field ItemValue FString
+---@field Together int32
+---@field Count int32
+---@field TriggerName FString
+---@field SpotGroupType int32
+---@field SpotType int32

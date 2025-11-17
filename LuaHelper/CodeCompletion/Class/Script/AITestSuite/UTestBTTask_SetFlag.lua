@@ -1,0 +1,4 @@
+---@class UTestBTTask_SetFlag:UBTTaskNode
+---@field KeyName FName
+---@field bValue bool
+---@field TaskResult EBTNodeResult

@@ -1,0 +1,8 @@
+---@class FMapMarkSwitchConfig
+---@field ModeUIStrArray ULuaArrayHelper
+---@field ItemDescription FText
+---@field ItemDtlDesc FText
+---@field MarkImageForItem FSoftObjectPath
+---@field bCreatedAccordingToMark bool
+---@field MarkSourceID int32
+---@field CategoryID int32

@@ -1,0 +1,5 @@
+---@class FZombieCfg
+---@field BeginTime float
+---@field SpawnInterval float
+---@field UseRandomSpawn bool
+---@field SpotTypeProperties ULuaArrayHelper

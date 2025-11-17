@@ -1,0 +1,7 @@
+---@class UPyUserWidget:UUserWidget
+---@field CallPythonUserWidgetMethod:fun(method_name:FString,args:FString)
+---@field PythonModule FString
+---@field PythonClass FString
+---@field PythonTickForceDisabled bool
+---@field PythonPaintForceDisabled bool
+---@field PyNativeWidgetHost UPyNativeWidgetHost

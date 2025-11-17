@@ -1,0 +1,7 @@
+---@class UEditorConfigBlenderAttributeSet:UObject
+---@field EditorConfigBlenderAttributeSetClassMap ULuaMapHelper
+---@field EditorConfigBlenderAttributeSetTableMap ULuaMapHelper
+---@field CategoryData ULuaArrayHelper
+---@field EditorConfigBlenderAttributeSetLinkData ULuaArrayHelper
+---@field MirrorPropertys ULuaArrayHelper
+---@field bOpenBlueprint bool

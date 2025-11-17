@@ -1,0 +1,13 @@
+---@class FWeaponCrossHairIconData
+---@field Icon FCanvasIcon2D
+---@field Offset float
+---@field IconOffset FVector2D
+---@field bIconOffsetNotUseUIScale bool
+---@field Alpha float
+---@field Scale float
+---@field IconRotate float
+---@field LogicRotate float
+---@field IsSpreadEnable bool
+---@field SpreadScale float
+---@field PCScale float
+---@field BlendInOutRatePerSec float

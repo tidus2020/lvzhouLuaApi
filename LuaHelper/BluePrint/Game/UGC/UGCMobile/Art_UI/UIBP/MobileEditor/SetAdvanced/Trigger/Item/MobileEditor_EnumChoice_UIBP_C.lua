@@ -1,0 +1,6 @@
+---@class MobileEditor_EnumChoice_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field SetText:fun(InString:FText)
+---@field Construct:fun()
+---@field NewCheckBox_Trigger UNewCheckBox
+---@field DisplayItem FText

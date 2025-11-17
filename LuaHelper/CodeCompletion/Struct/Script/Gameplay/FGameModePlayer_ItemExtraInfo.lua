@@ -1,0 +1,3 @@
+---@class FGameModePlayer_ItemExtraInfo
+---@field ItemID int32
+---@field ItemPendantList ULuaArrayHelper

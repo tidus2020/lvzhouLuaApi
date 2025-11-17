@@ -1,0 +1,4 @@
+---@class EProxyLODCollisionType
+---@field NoCollisionGeneration int32
+---@field SimplifiedGeneration int32
+---@field ConvexHullGeneration int32

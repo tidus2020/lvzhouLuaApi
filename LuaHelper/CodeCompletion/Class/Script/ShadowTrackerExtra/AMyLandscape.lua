@@ -1,0 +1,16 @@
+---@class AMyLandscape:AActor
+---@field GetHighQualityMesh:fun():UStaticMeshComponent
+---@field GetMesh:fun():URuntimeMeshComponent
+---@field SetRuntimeMaterial:fun(index:int32,Material:UMaterialInterface)
+---@field SetUpdateHighQualityMesh:fun(InValue:bool)
+---@field ModifyAllTilesStreamingDistance:fun(bUseLandedDistance:bool,TempModifier:float)
+---@field GetWorldMyLandscape fun():AMyLandscape
+---@field TryCreateHighQualityMesh:fun()
+---@field Mesh URuntimeMeshComponent
+---@field LandscapeGeometry UMyLandscapeGeometry
+---@field LandscapeGeometry_ImproveLOD ULandscapeGeometryAsset
+---@field LandscapeMat UMaterial
+---@field MaterialInstance UMaterialInstance
+---@field HighQualityMesh UStaticMeshComponent
+---@field LandscapeGeometry_ExtendData ULandscapeGeometry_ExtendData
+---@field bUpdateHighQualityMesh bool

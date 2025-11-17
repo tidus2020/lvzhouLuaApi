@@ -1,0 +1,5 @@
+---@class UAnimSharingTransitionInstance:UAnimInstance
+---@field FromComponent USkeletalMeshComponent
+---@field ToComponent USkeletalMeshComponent
+---@field BlendTime float
+---@field bBlendBool bool

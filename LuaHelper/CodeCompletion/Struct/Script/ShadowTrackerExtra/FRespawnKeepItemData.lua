@@ -1,0 +1,6 @@
+---@class FRespawnKeepItemData
+---@field ItemTypeID int32
+---@field Count int32
+---@field InsatnceId uint64
+---@field bEquipped bool
+---@field bUseCachedEquipStatus bool

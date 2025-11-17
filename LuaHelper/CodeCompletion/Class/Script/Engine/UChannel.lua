@@ -1,0 +1,2 @@
+---@class UChannel:UObject
+---@field Connection UNetConnection

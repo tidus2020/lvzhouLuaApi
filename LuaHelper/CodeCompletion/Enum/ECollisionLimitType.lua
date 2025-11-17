@@ -1,0 +1,5 @@
+---@class ECollisionLimitType
+---@field None int32
+---@field Spherical int32
+---@field Capsule int32
+---@field Planar int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnHitBackEnd
+---@field Add:fun(Callback:fun(Reason:EOnHitBackEndReason),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Reason:EOnHitBackEndReason),DelegateWrapper:UObject)

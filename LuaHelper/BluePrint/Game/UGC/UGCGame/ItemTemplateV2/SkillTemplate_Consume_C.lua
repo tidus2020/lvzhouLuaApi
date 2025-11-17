@@ -1,0 +1,49 @@
+---@class SkillTemplate_Consume_C:PESkillTemplate_Active_C
+---@field DoRecoveryOne:fun(RecoveryItem:Struct_RecoveryItem,Value:float,RecoveryReason:ERecoveryReasonType)
+---@field CheckCanActivateBP:fun():bool
+---@field TickCheck:fun()
+---@field ProveMoveCheck:fun()
+---@field DynamicStateInterruptedEvent:fun(State:FGameplayTag)
+---@field UnregistPawnState:fun()
+---@field RegistPawnState:fun()
+---@field GetShowDataKeyByName:fun(AttrName:FString):FString
+---@field ConsumeItem:fun():bool
+---@field AttrTypeCheck:fun(AttrContainer:FGameAttributeContainer):int32
+---@field RemoveRecoveryPrompt:fun()
+---@field CastFailTips:fun()
+---@field CheckDataValid:fun():bool
+---@field OnRecoveryFinishBP:fun(OwnerCharacter:ASTExtraBaseCharacter,ChangedValue:float)
+---@field DoRecovery:fun(InRecoveryItem:Struct_RecoveryItem)
+---@field SlowSpeedAttrModify:fun(Recovery:bool)
+---@field Recovery:fun()
+---@field SetRecoveryPrompt:fun()
+---@field ClearWeaponState:fun(Recover:bool)
+---@field PrintDeubgMessage:fun(Message:FString)
+---@field VehicleCheck:fun()
+---@field HasVehicleInput:fun():bool
+---@field VelocityChangeCheck:fun():bool
+---@field InitSkillData:fun(ItemID:int32,InConsume:UGCItemHandle_ConsumeBase_C)
+---@field ConsumeGPTag FGameplayTagContainer
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field ConsumeData Struct_ConsumeData
+---@field SlowDownModifyId FString
+---@field bRecordSpeed bool
+---@field LastSpeed float
+---@field DebugPredix FString
+---@field LastSlot ESurviveWeaponPropSlot
+---@field PlayMontageHandler UGameplayTask_PlayMontage_Pose
+---@field AttachActor AActor
+---@field RecoveryReason ERecoveryReasonType
+---@field StatisticTag_Self FName
+---@field ShowDataKey FString
+---@field ShowUsingBarHandler UGameplayTask_ShowUsingBarUI
+---@field ActivateAgainHandler UGameplayTask_WaitDelayTime
+---@field ToCompletedHandler UGameplayTask_WaitDelayTime
+---@field UseOrder int32
+---@field ShowDataKeyList ULuaArrayHelper
+---@field KeyPredix FString
+---@field SpecialDisabledType int32
+---@field TickCheckHandler FTimerHandle
+---@field HandleRef UGCItemHandle_ConsumeBase_C
+---@field ChargeTagTask UGameplayTask_RegisterDynamicState
+---@field ItemID int32

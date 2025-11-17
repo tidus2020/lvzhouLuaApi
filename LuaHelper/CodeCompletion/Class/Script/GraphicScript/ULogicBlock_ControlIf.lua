@@ -1,0 +1,3 @@
+---@class ULogicBlock_ControlIf:UBlock
+---@field IfElseCount int32
+---@field HaveElse bool

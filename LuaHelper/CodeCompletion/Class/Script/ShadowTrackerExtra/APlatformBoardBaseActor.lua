@@ -1,0 +1,10 @@
+---@class APlatformBoardBaseActor:AUAERegionActor
+---@field OnRep_InitBoardType:fun()
+---@field MulticastClientShowBoard:fun()
+---@field BoardType EPlatformBoardActorType
+---@field SequenceCom UActorSequenceComponent
+---@field CurBoardType int32
+---@field SoundEvent_Moving UAkAudioEvent
+---@field SoundEvent_MovingCache UAkAudioEvent
+---@field SoundEvent_Moving_Stop UAkAudioEvent
+---@field SoundEvent_Moving_StopCache UAkAudioEvent

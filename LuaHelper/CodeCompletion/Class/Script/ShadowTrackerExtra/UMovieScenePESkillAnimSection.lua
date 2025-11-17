@@ -1,0 +1,2 @@
+---@class UMovieScenePESkillAnimSection:UMovieSceneSection
+---@field Params FMovieScenePESkillAnimationParams

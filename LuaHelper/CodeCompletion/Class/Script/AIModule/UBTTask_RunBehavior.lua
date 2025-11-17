@@ -1,0 +1,2 @@
+---@class UBTTask_RunBehavior:UBTTaskNode
+---@field BehaviorAsset UBehaviorTree

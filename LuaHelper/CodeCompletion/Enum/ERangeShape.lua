@@ -1,0 +1,3 @@
+---@class ERangeShape
+---@field Sphere int32
+---@field Cone int32

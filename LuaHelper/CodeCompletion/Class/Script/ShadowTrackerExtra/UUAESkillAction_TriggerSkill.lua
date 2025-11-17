@@ -1,0 +1,2 @@
+---@class UUAESkillAction_TriggerSkill:UUAESkillAction
+---@field TriggerOnServer bool

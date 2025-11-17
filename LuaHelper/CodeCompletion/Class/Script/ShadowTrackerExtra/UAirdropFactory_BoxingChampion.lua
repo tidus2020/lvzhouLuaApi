@@ -1,0 +1,5 @@
+---@class UAirdropFactory_BoxingChampion:UAirdropFactory
+---@field AirdropHight float
+---@field AirdropBoxConfig FBoxingChampionAirdropBoxConfig
+---@field AirdropBoxSatelliteCitiesConfig FBoxingChampionAirdropBoxConfig
+---@field ControllerList ULuaArrayHelper

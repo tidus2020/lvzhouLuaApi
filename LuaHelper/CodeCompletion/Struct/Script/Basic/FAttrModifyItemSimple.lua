@@ -1,0 +1,5 @@
+---@class FAttrModifyItemSimple
+---@field GameAttribute FGameAttributeContainer
+---@field ModifierOp EAttrOperator
+---@field ModifierValue float
+---@field bRepAttrModify bool

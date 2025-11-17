@@ -1,0 +1,203 @@
+---@class APlayerController:AController
+---@field GetTouchRecordStartAndEndRotation:fun(StartRotation:FRotator,EndRotation:FRotator):FRotator:FRotator
+---@field ReplayTouchEventRecord:fun(RecordFileName:FString):bool
+---@field StopTouchEventRecord:fun():bool
+---@field StartTouchEventRecord:fun(RecordFileName:FString):bool
+---@field GetFocalLocation:fun():FVector
+---@field GetSpectatorPawn:fun():ASpectatorPawn
+---@field OnServerStartedVisualLogger:fun(bIsLogging:bool)
+---@field SetCinematicMode:fun(bInCinematicMode:bool,bHidePlayer:bool,bAffectsHUD:bool,bAffectsMovement:bool,bAffectsTurning:bool)
+---@field ConsumeResidualNonAxisInput:fun()
+---@field ClearAudioListenerOverride:fun()
+---@field SetAudioListenerOverride:fun(AttachToComponent:USceneComponent,Location:FVector,Rotation:FRotator)
+---@field SetViewTargetWithBlend:fun(NewViewTarget:AActor,BlendTime:float,BlendFunc:EViewTargetBlendFunction,BlendExp:float,bLockOutgoing:bool)
+---@field Camera:fun(NewMode:FName)
+---@field GetViewportCacheGeometryScale:fun():float
+---@field InitVirtualJoystickBySetting:fun()
+---@field FadeOutVirtualJoystick:fun(FadeDuration:float)
+---@field FadeInVirtualJoystick:fun(FadeDuration:float)
+---@field SetVirtualJoystickVisibility:fun(bVisible:bool)
+---@field ActivateTouchInterface:fun(NewTouchInterface:UTouchInterface)
+---@field GetInputAnalogStickState:fun(WhichStick:EControllerAnalogStick,StickX:float,StickY:float):float:float
+---@field GetInputMouseDelta:fun(DeltaX:float,DeltaY:float):float:float
+---@field GetInputKeyTimeDown:fun(Key:FKey):float
+---@field GetMousePosition:fun(LocationX:float,LocationY:float):bool,float,float
+---@field GetInputMotionState:fun(Tilt:FVector,RotationRate:FVector,Gravity:FVector,Acceleration:FVector):FVector:FVector:FVector:FVector
+---@field GetInputTouchState:fun(FingerIndex:ETouchIndex,LocationX:float,LocationY:float,bIsCurrentlyPressed:bool):float:float:bool
+---@field GetInputVectorKeyState:fun(Key:FKey):FVector
+---@field GetInputAnalogKeyState:fun(Key:FKey):float
+---@field WasInputKeyJustReleased:fun(Key:FKey):bool
+---@field WasInputKeyJustPressed:fun(Key:FKey):bool
+---@field IsInputKeyDown:fun(Key:FKey):bool
+---@field AddRollInput:fun(Val:float)
+---@field AddYawInput:fun(Val:float)
+---@field AddPitchInput:fun(Val:float)
+---@field ServerToggleAILogging:fun()
+---@field ClientTeamMessage:fun(SenderPlayerState:APlayerState,S:FString,Type:FName,MsgLifeTime:float)
+---@field ServerViewSelf:fun(TransitionParams:FViewTargetTransitionParams)
+---@field ServerViewPrevPlayer:fun()
+---@field ServerViewNextPlayer:fun()
+---@field ServerVerifyViewTarget:fun()
+---@field ServerUpdateLevelIndexListPackageVisibility:fun(PackageInfo:ULuaArrayHelper)
+---@field ServerUpdateLevelListPackageVisibility:fun(PackageInfo:ULuaArrayHelper)
+---@field ServerUpdateLevelListVisibility:fun(PackageNames:ULuaArrayHelper,bIsVisible:bool)
+---@field ServerUpdateLevelVisibility:fun(PackageName:FName,bIsVisible:bool)
+---@field ServerUpdateCameraLocation:fun(CamLoc:FVector_NetQuantize)
+---@field ServerUpdateCamera:fun(CamLoc:FVector_NetQuantize,CamPitchAndYaw:int32)
+---@field ServerShortTimeout:fun()
+---@field ServerCheckClientPossessionReliable:fun()
+---@field ServerCheckClientPossession:fun()
+---@field ServerSetSpectatorLocation:fun(NewLoc:FVector,NewRot:FRotator)
+---@field ServerRestartPlayer:fun()
+---@field ServerPause:fun()
+---@field ServerNotifyStreamLevelDisFactor:fun(InFactor:float)
+---@field ServerNotifyLoadedWorld:fun(WorldPackageName:FName)
+---@field ServerChangeName:fun(S:FString)
+---@field ServerCamera:fun(NewMode:FName)
+---@field ServerAcknowledgePossession:fun(P:APawn)
+---@field ClientReceiveLocalizedMessage:fun(Message:UClass,Switch:int32,RelatedPlayerState_1:APlayerState,RelatedPlayerState_2:APlayerState,OptionalObject:UObject)
+---@field ClientRetryClientRestart:fun(NewPawn:APawn)
+---@field ClientEndOnlineSession:fun()
+---@field ClientStartOnlineSession:fun()
+---@field ClientWasKicked:fun(KickReason:FText)
+---@field ClientUpdateLevelStreamingStatus:fun(PackageName:FName,bNewShouldBeLoaded:bool,bNewShouldBeVisible:bool,bNewShouldBlockOnLoad:bool,LODIndex:int32)
+---@field ClientTravelInternal:fun(URL:FString,TravelType:ETravelType,bSeamless:bool,MapPackageGuid:FGuid)
+---@field ClientTravel:fun(URL:FString,TravelType:ETravelType,bSeamless:bool,MapPackageGuid:FGuid)
+---@field SetControllerLightColor:fun(Color:FColor)
+---@field SetHapticsByValue:fun(Frequency:float,Amplitude:float,Hand:EControllerHand)
+---@field StopHapticEffect:fun(Hand:EControllerHand)
+---@field PlayHapticEffect:fun(HapticEffect:UHapticFeedbackEffect_Base,Hand:EControllerHand,Scale:float,bLoop:bool)
+---@field PlayDynamicForceFeedback:fun(Intensity:float,Duration:float,bAffectsLeftLarge:bool,bAffectsLeftSmall:bool,bAffectsRightLarge:bool,bAffectsRightSmall:bool,Action:EDynamicForceFeedbackAction,LatentInfo:FLatentActionInfo)
+---@field ClientStopForceFeedback:fun(ForceFeedbackEffect:UForceFeedbackEffect,Tag:FName)
+---@field ClientPlayForceFeedback:fun(ForceFeedbackEffect:UForceFeedbackEffect,bLooping:bool,bIgnoreTimeDilation:bool,Tag:FName)
+---@field ClientStopCameraShake:fun(Shake:UClass,bImmediately:bool)
+---@field ClientStopCameraAnim:fun(AnimToStop:UCameraAnim)
+---@field ClientClearCameraLensEffects:fun()
+---@field ClientSpawnCameraLensEffect:fun(LensEffectEmitterClass:UClass)
+---@field ClientSetViewTarget:fun(A:AActor,TransitionParams:FViewTargetTransitionParams)
+---@field SetMouseCursorWidget:fun(Cursor:EMouseCursor,CursorWidget:UUserWidget)
+---@field GetHUD:fun():AHUD
+---@field GetViewportSize:fun(SizeX:int32,SizeY:int32):int32:int32
+---@field ClientSetHUD:fun(NewHUDClass:UClass)
+---@field ClientSetForceMipLevelsToBeResident:fun(Material:UMaterialInterface,ForceDuration:float,CinematicTextureGroups:int32)
+---@field ClientSetCinematicMode:fun(bInCinematicMode:bool,bAffectsMovement:bool,bAffectsTurning:bool,bAffectsHUD:bool)
+---@field ClientSetCameraMode:fun(NewCamMode:FName)
+---@field ClientSetCameraFade:fun(bEnableFading:bool,FadeColor:FColor,FadeAlpha:FVector2D,FadeTime:float,bFadeAudio:bool)
+---@field ClientSetBlockOnAsyncLoading:fun()
+---@field ClientRestart:fun(NewPawn:APawn)
+---@field ClientReset:fun()
+---@field ClientPrestreamTextures:fun(ForcedActor:AActor,ForceDuration:float,bEnableStreaming:bool,CinematicTextureGroups:int32)
+---@field ClientPrepareMapChange:fun(LevelName:FName,bFirst:bool,bLast:bool)
+---@field ClientPlaySoundAtLocation:fun(Sound:USoundBase,Location:FVector,VolumeMultiplier:float,PitchMultiplier:float)
+---@field ClientPlaySound:fun(Sound:USoundBase,VolumeMultiplier:float,PitchMultiplier:float)
+---@field ClientPlayCameraShakeWithWorldLocation:fun(Shake:UClass,WorldLocation:FVector,Scale:float,PlaySpace:ECameraAnimPlaySpace,UserPlaySpaceRot:FRotator)
+---@field ClientPlayCameraShake:fun(Shake:UClass,Scale:float,PlaySpace:ECameraAnimPlaySpace,UserPlaySpaceRot:FRotator)
+---@field ClientPlayCameraAnim:fun(AnimToPlay:UCameraAnim,Scale:float,Rate:float,BlendInTime:float,BlendOutTime:float,bLoop:bool,bRandomStartTime:bool,Space:ECameraAnimPlaySpace,CustomPlaySpace:FRotator)
+---@field ClientMessage:fun(S:FString,Type:FName,MsgLifeTime:float)
+---@field ClientIgnoreMoveInput:fun(bIgnore:bool)
+---@field ClientIgnoreLookInput:fun(bIgnore:bool)
+---@field ClientGotoState:fun(NewState:FName)
+---@field ClientGameEnded:fun(EndGameFocus:AActor,bIsWinner:bool)
+---@field ClientForceGarbageCollection:fun()
+---@field ClientFlushLevelStreaming:fun()
+---@field ClientCommitMapChange:fun()
+---@field ClientCapBandwidth:fun(Cap:int32)
+---@field ClientCancelPendingMapChange:fun()
+---@field ClientAddTextureStreamingLoc:fun(InLoc:FVector,Duration:float,bOverrideLocation:bool)
+---@field SendToConsole:fun(Command:FString)
+---@field ConsoleKey:fun(Key:FKey)
+---@field ClientUnmutePlayer:fun(PlayerId:FUniqueNetIdRepl)
+---@field ClientMutePlayer:fun(PlayerId:FUniqueNetIdRepl)
+---@field ServerUnmutePlayer:fun(PlayerId:FUniqueNetIdRepl)
+---@field ServerMutePlayer:fun(PlayerId:FUniqueNetIdRepl)
+---@field ClientVoiceHandshakeComplete:fun()
+---@field ToggleSpeaking:fun(bInSpeaking:bool)
+---@field ClientEnableNetworkVoice:fun(bEnable:bool)
+---@field StartFire:fun(FireModeNum:uint8)
+---@field SetMouseLocation:fun(X:int32,Y:int32)
+---@field ProjectWorldLocationToScreen:fun(WorldLocation:FVector,ScreenLocation:FVector2D,bPlayerViewportRelative:bool):bool,FVector2D
+---@field DeprojectScreenPositionToWorld:fun(ScreenX:float,ScreenY:float,WorldLocation:FVector,WorldDirection:FVector):bool,FVector,FVector
+---@field DeprojectMousePositionToWorld:fun(WorldLocation:FVector,WorldDirection:FVector):bool,FVector,FVector
+---@field GetHitResultUnderFingerForObjects:fun(FingerIndex:ETouchIndex,ObjectTypes:ULuaArrayHelper,bTraceComplex:bool,HitResult:FHitResult):bool,FHitResult
+---@field GetHitResultUnderFingerByChannel:fun(FingerIndex:ETouchIndex,TraceChannel:ETraceTypeQuery,bTraceComplex:bool,HitResult:FHitResult):bool,FHitResult
+---@field GetHitResultUnderFinger:fun(FingerIndex:ETouchIndex,TraceChannel:ECollisionChannel,bTraceComplex:bool,HitResult:FHitResult):bool,FHitResult
+---@field GetHitResultUnderCursorForObjects:fun(ObjectTypes:ULuaArrayHelper,bTraceComplex:bool,HitResult:FHitResult):bool,FHitResult
+---@field GetHitResultUnderCursorByChannel:fun(TraceChannel:ETraceTypeQuery,bTraceComplex:bool,HitResult:FHitResult):bool,FHitResult
+---@field GetHitResultUnderCursor:fun(TraceChannel:ECollisionChannel,bTraceComplex:bool,HitResult:FHitResult):bool,FHitResult
+---@field SwitchLevel:fun(URL:FString)
+---@field SetName:fun(S:FString)
+---@field SetPauseByBlueprint:fun(bPaused:bool)
+---@field Pause:fun()
+---@field ClientRepObjRef:fun(Object:UObject)
+---@field ClientReturnToMainMenu:fun(ReturnReason:FString)
+---@field LocalTravel:fun(URL:FString)
+---@field RestartLevel:fun()
+---@field FOV:fun(NewFOV:float)
+---@field EnableCheats:fun()
+---@field GetActionExecuteState:fun():int32
+---@field SetActionExecuteState:fun(bSuccess:bool)
+---@field ClientSetSpectatorWaiting:fun(bWaiting:bool)
+---@field ServerSetSpectatorWaiting:fun(bWaiting:bool)
+---@field Player UPlayer
+---@field AcknowledgedPawn APawn
+---@field ControllingDirTrackInst UInterpTrackInstDirector
+---@field MyHUD AHUD
+---@field PlayerCameraManager APlayerCameraManager
+---@field PlayerCameraManagerClass UClass
+---@field bAutoManageActiveCameraTarget bool
+---@field SmoothTargetViewRotationSpeed float
+---@field HiddenActors ULuaArrayHelper
+---@field HiddenPrimitiveComponents ULuaArrayHelper
+---@field LastSpectatorStateSynchTime float
+---@field LastSpectatorSyncLocation FVector
+---@field LastSpectatorSyncRotation FRotator
+---@field ClientCap int32
+---@field CheatManager UCheatManager
+---@field CheatManagerExtras ULuaArrayHelper
+---@field CheatClassExtras ULuaArrayHelper
+---@field PlayerInput UPlayerInput
+---@field ActiveForceFeedbackEffects ULuaArrayHelper
+---@field bPlayerIsWaiting uint8
+---@field NetPlayerIndex uint8
+---@field PendingSwapConnection UNetConnection
+---@field NetConnection UNetConnection
+---@field RotationInput FRotator
+---@field InputYawScale float
+---@field InputPitchScale float
+---@field InputRollScale float
+---@field bShowMouseCursor uint8
+---@field bEnableClickEvents uint8
+---@field bEnableTouchEvents uint8
+---@field bEnableMouseOverEvents uint8
+---@field bEnableTouchOverEvents uint8
+---@field bForceFeedbackEnabled uint8
+---@field ForceFeedbackScale float
+---@field ClickEventKeys ULuaArrayHelper
+---@field DefaultMouseCursor EMouseCursor
+---@field CurrentMouseCursor EMouseCursor
+---@field DefaultClickTraceChannel ECollisionChannel
+---@field CurrentClickTraceChannel ECollisionChannel
+---@field HitResultTraceDistance float
+---@field bPauseUpdateStreamingState uint8
+---@field bActiveReplayViewer uint8
+---@field bEnableReplayRecord uint8
+---@field IsBlockingInput bool
+---@field InputWhiteListWhenBlocked ULuaSetHelper
+---@field InputBlackList ULuaSetHelper
+---@field PriorityActionSet ULuaSetHelper
+---@field PriorityActionClusters ULuaArrayHelper
+---@field ActionExecuteState int32
+---@field InactiveStateInputComponent UInputComponent
+---@field bShouldPerformFullTickWhenPaused uint8
+---@field CurrentTouchInterface UTouchInterface
+---@field SpectatorPawn ASpectatorPawn
+---@field SpawnLocation FVector
+---@field bIsActorChannelOpen bool
+---@field bIsDemoViewController bool
+---@field bIsLocalPlayerController bool
+---@field SeamlessTravelCount uint16
+---@field LastCompletedSeamlessTravelCount uint16
+---@field bNeedResetCameraOnPossess bool
+---@field bNeedResetControlRotator bool
+---@field LevelVisibilityInfoList ULuaArrayHelper
+---@field bClientRetryClientRestartFailedProcess bool

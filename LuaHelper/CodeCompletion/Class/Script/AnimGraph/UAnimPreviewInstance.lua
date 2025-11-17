@@ -1,0 +1,3 @@
+---@class UAnimPreviewInstance:UAnimSingleNodeInstance
+---@field MontagePreviewType EMontagePreviewType
+---@field MontagePreviewStartSectionIdx int32

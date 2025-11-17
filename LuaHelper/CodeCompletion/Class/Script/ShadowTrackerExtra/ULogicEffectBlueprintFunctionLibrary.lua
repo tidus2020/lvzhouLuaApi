@@ -1,0 +1,4 @@
+---@class ULogicEffectBlueprintFunctionLibrary:UBlueprintFunctionLibrary
+---@field ProcessLogicEffectWithOp fun(Effect:ULogicEffectBase,OptionalOp:ELogicEffectOp)
+---@field ProcessLogicEffectSequenceWrapper fun(SeqWrapper:FLogicEffectSequenceWrapper,OptionalOp:ELogicEffectOp):bool,FLogicEffectSequenceWrapper
+---@field InitLogicEffectSequenceWrapper fun(SeqWrapper:FLogicEffectSequenceWrapper,EffectOwner:AActor):FLogicEffectSequenceWrapper

@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_ModiySightMat:USTExtraBuffAction
+---@field ScopeModify ULuaArrayHelper

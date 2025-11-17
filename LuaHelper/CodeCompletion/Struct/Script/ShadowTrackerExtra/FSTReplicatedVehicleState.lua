@@ -1,0 +1,6 @@
+---@class FSTReplicatedVehicleState
+---@field SteeringInput int8
+---@field ThrottleInput int8
+---@field BrakeInput int8
+---@field HandbrakeInput int8
+---@field CurrentGear int8

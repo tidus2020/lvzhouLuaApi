@@ -1,0 +1,4 @@
+---@class FCombinationInfo
+---@field Version int32
+---@field CombinationAssetId int32
+---@field Items ULuaArrayHelper

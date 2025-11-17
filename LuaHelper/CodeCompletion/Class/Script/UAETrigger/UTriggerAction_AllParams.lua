@@ -1,0 +1,2 @@
+---@class UTriggerAction_AllParams:UTriggerAction
+---@field testparam ULuaArrayHelper

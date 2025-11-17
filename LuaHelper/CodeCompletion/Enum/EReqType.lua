@@ -1,0 +1,3 @@
+---@class EReqType
+---@field ItemHandle int32
+---@field LoadMesh int32

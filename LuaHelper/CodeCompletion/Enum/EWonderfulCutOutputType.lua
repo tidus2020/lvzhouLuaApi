@@ -1,0 +1,12 @@
+---@class EWonderfulCutOutputType
+---@field WonderfulCutOutputType_None int32
+---@field WonderfulCutOutputType_ChickenDinner int32
+---@field WonderfulCutOutputType_ShootKill int32
+---@field WonderfulCutOutputType_ShootLastBreath int32
+---@field WonderfulCutOutputType_ShootDamage int32
+---@field WonderfulCutOutputType_MeleeKill int32
+---@field WonderfulCutOutputType_MeleeLastBreath int32
+---@field WonderfulCutOutputType_GrenadeKill int32
+---@field WonderfulCutOutputType_GrenadeLastBreath int32
+---@field WonderfulCutOutputType_VehicleKill int32
+---@field WonderfulCutOutputType_VehicleLastBreath int32

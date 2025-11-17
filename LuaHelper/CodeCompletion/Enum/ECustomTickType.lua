@@ -1,0 +1,3 @@
+---@class ECustomTickType
+---@field ComponentTick int32
+---@field OwnerTick int32

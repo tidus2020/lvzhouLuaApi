@@ -1,0 +1,25 @@
+---@class UUAESkillPicker_CrossHairFan:UUAESkillPicker
+---@field TraceDistance float
+---@field CenterTraceChannel ECollisionChannel
+---@field SweepTraceChannel ECollisionChannel
+---@field angle float
+---@field section float
+---@field startRadius float
+---@field bCheckTraceBlock bool
+---@field BlockTraceChannel ECollisionChannel
+---@field bSortResult bool
+---@field PickedActorKey FUAEBlackboardKeySelector
+---@field PickedActorLocKey FUAEBlackboardKeySelector
+---@field StandHalfHeight float
+---@field CrouchHalfHeight float
+---@field ProneHalfHeight float
+---@field CrouchCameraData FCameraOffsetData
+---@field ProneCameraData FCameraOffsetData
+---@field PeekLeftCameraData FCameraOffsetData
+---@field PeekRightCameraData FCameraOffsetData
+---@field IndoorLowerCameraStand FCameraOffsetData
+---@field IndoorLowerCameraCrouch FCameraOffsetData
+---@field IndoorLowerCameraProne FCameraOffsetData
+---@field SocketOffset FVector
+---@field TargetOffset FVector
+---@field bHandleIndoor bool

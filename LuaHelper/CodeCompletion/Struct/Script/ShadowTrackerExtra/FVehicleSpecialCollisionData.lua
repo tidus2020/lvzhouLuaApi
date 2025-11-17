@@ -1,0 +1,5 @@
+---@class FVehicleSpecialCollisionData
+---@field BoneName FName
+---@field CollisionChannelList ULuaArrayHelper
+---@field ShapeIndexList ULuaArrayHelper
+---@field PhysMaterialOverride UPhysicalMaterial

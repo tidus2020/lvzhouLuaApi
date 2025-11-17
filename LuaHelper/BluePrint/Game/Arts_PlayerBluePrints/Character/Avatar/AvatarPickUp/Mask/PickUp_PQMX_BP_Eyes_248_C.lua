@@ -1,0 +1,3 @@
+---@class PickUp_PQMX_BP_Eyes_248_C:APickUpWrapperActor
+---@field UserConstructionScript:fun()
+---@field Bag_03_icon UStaticMeshComponent

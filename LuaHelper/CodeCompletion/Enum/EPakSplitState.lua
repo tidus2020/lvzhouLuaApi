@@ -1,0 +1,4 @@
+---@class EPakSplitState
+---@field Unknow int32
+---@field DoNotSplit int32
+---@field Split int32

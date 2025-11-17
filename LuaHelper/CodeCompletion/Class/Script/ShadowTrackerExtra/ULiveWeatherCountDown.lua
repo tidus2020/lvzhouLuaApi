@@ -1,0 +1,15 @@
+---@class ULiveWeatherCountDown:UUAEUserWidget
+---@field ShowLiveTime:fun()
+---@field DoUpdate:fun()
+---@field weatherMgr ADynamicWeatherMgr
+---@field ProgBar UProgressBar
+---@field ProgBar2 UProgressBar
+---@field PanelRoot UCanvasPanel
+---@field DayNightText UTextBlock
+---@field DayString FString
+---@field NightString FString
+---@field DayBrush FSlateBrush
+---@field NightBrush FSlateBrush
+---@field DayNightImage UImage
+---@field DayC FLinearColor
+---@field NightC FLinearColor

@@ -1,0 +1,13 @@
+---@class FGPUSpriteLocalVectorFieldInfo
+---@field Field UVectorField
+---@field Transform FTransform
+---@field MinInitialRotation FRotator
+---@field MaxInitialRotation FRotator
+---@field RotationRate FRotator
+---@field Intensity float
+---@field Tightness float
+---@field bIgnoreComponentTransform uint8
+---@field bTileX uint8
+---@field bTileY uint8
+---@field bTileZ uint8
+---@field bUseFixDT uint8

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerEscapeDelegate
+---@field Add:fun(Callback:fun(PlayerState:ASTExtraPlayerState,bIsPlayerAlive:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerState:ASTExtraPlayerState,bIsPlayerAlive:bool),DelegateWrapper:UObject)

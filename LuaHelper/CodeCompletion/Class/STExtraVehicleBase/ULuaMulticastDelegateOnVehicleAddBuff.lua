@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleAddBuff
+---@field Add:fun(Callback:fun(ID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ID:int32),DelegateWrapper:UObject)

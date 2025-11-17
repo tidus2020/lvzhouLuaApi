@@ -1,0 +1,7 @@
+---@class FActorGroup
+---@field Actors ULuaArrayHelper
+---@field RootActors ULuaArrayHelper
+---@field RootActor AActor
+---@field bSelfCreateRootActor bool
+---@field bAttachedToRoot bool
+---@field GroupRootDisSquaredTolerance float

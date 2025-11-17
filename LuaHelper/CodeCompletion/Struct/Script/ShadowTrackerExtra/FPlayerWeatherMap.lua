@@ -1,0 +1,3 @@
+---@class FPlayerWeatherMap
+---@field PlayerKey uint32
+---@field WeatherIndex int32

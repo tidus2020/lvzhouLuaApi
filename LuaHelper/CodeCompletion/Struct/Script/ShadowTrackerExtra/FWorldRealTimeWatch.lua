@@ -1,0 +1,5 @@
+---@class FWorldRealTimeWatch
+---@field SuccessMinPing float
+---@field LowFrequencyCheckPing float
+---@field CheckDelta float
+---@field LowFrequencyCheckDelta float

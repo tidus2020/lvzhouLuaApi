@@ -1,0 +1,2 @@
+---@class UUNGCondition_BWSkillExist:USTNewbieGuideConditionBase
+---@field SkillClass UClass

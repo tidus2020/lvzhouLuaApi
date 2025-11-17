@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAvatarMeshChangedBroadcastMasterVehicleOperationType
+---@field Add:fun(Callback:fun(SyncOperation:ESyncOperation,SlotID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SyncOperation:ESyncOperation,SlotID:int32),DelegateWrapper:UObject)

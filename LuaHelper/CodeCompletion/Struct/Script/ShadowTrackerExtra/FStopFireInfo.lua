@@ -1,0 +1,7 @@
+---@class FStopFireInfo
+---@field CurClipID int32
+---@field CurrentBullet int32
+---@field ControllerShootNum int32
+---@field ClientShootID int32
+---@field ExtraIntData int32
+---@field bNeedSerializeExtraIntData bool

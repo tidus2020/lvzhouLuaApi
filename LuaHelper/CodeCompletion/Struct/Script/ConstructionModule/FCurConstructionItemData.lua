@@ -1,0 +1,3 @@
+---@class FCurConstructionItemData
+---@field ItemID int32
+---@field Count int32

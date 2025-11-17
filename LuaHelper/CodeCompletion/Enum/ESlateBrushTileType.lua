@@ -1,0 +1,5 @@
+---@class ESlateBrushTileType
+---@field NoTile int32
+---@field Horizontal int32
+---@field Vertical int32
+---@field Both int32

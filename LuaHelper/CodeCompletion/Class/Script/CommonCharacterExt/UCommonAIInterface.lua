@@ -1,0 +1,7 @@
+---@class UCommonAIInterface:UInterface
+---@field SetStaticEnemyTarget:fun(Target:AActor,BaseHatredValue:float)
+---@field SetForceEnemyTarget:fun(Target:AActor)
+---@field GetCurrentEnemyTarget:fun():AActor
+---@field SetAIDestination:fun(Dest:FVector)
+---@field GetBehaviorTreeComp:fun():UBehaviorTreeComponent
+---@field GetBlackboardComponent:fun():UBlackboardComponent

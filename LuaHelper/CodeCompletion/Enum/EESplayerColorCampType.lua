@@ -1,0 +1,4 @@
+---@class EESplayerColorCampType
+---@field None int32
+---@field Blue int32
+---@field Red int32

@@ -1,0 +1,5 @@
+---@class EGameFeatureFileCellValueRelation
+---@field None int32
+---@field Equal int32
+---@field NotEqual int32
+---@field Contain int32

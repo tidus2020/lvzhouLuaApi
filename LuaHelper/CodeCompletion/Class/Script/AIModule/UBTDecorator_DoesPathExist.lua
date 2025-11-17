@@ -1,0 +1,6 @@
+---@class UBTDecorator_DoesPathExist:UBTDecorator
+---@field BlackboardKeyA FBlackboardKeySelector
+---@field BlackboardKeyB FBlackboardKeySelector
+---@field bUseSelf uint8
+---@field PathQueryType EPathExistanceQueryType
+---@field FilterClass UClass

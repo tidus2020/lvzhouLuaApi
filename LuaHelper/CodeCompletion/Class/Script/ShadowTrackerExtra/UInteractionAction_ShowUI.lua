@@ -1,0 +1,8 @@
+---@class UInteractionAction_ShowUI:UInteractionAction
+---@field ShowButtonID int32
+---@field DestinUIInfo FShowUIDataUIInfo
+---@field ShowUIDataConfigList ULuaArrayHelper
+---@field ActiveParticle UParticleSystem
+---@field ParticleTransform FTransform
+---@field CloseUINeedDestroyParticle bool
+---@field TempParticle UParticleSystemComponent

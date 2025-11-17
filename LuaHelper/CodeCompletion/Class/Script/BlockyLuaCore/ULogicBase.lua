@@ -1,0 +1,2 @@
+---@class ULogicBase:UBlockBase
+---@field BrushBGSelected UBrushData

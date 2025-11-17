@@ -1,0 +1,28 @@
+---@class UTextRenderComponent:UPrimitiveComponent
+---@field GetTextWorldSize:fun():FVector
+---@field GetTextLocalSize:fun():FVector
+---@field SetWorldSize:fun(Value:float)
+---@field SetVertSpacingAdjust:fun(Value:float)
+---@field SetHorizSpacingAdjust:fun(Value:float)
+---@field SetYScale:fun(Value:float)
+---@field SetXScale:fun(Value:float)
+---@field SetTextRenderColor:fun(Value:FColor)
+---@field SetVerticalAlignment:fun(Value:EVerticalTextAligment)
+---@field SetHorizontalAlignment:fun(Value:EHorizTextAligment)
+---@field SetFont:fun(Value:UFont)
+---@field SetTextMaterial:fun(Material:UMaterialInterface)
+---@field K2_SetText:fun(Value:FText)
+---@field SetText:fun(Value:FString)
+---@field Text FText
+---@field TextMaterial UMaterialInterface
+---@field Font UFont
+---@field HorizontalAlignment EHorizTextAligment
+---@field VerticalAlignment EVerticalTextAligment
+---@field TextRenderColor FColor
+---@field XScale float
+---@field YScale float
+---@field WorldSize float
+---@field InvDefaultSize float
+---@field HorizSpacingAdjust float
+---@field VertSpacingAdjust float
+---@field bAlwaysRenderAsText uint8

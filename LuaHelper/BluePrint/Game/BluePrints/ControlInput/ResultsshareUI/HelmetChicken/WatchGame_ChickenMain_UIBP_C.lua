@@ -1,0 +1,37 @@
+---@class WatchGame_ChickenMain_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field HideChickenEnegyUIInLua:fun()
+---@field ShowChickenEnegyUIInLua:fun()
+---@field HideGiftEntryInLua:fun()
+---@field ShowGiftEntryInLua:fun()
+---@field UIMsg_ShowBattleRankUIClient:fun()
+---@field UIMsg_ShowGameOverResult:fun()
+---@field UIMsg_ChickenRuleHide:fun()
+---@field UIMsg_ChickenRuleShow:fun()
+---@field HideCountDownUI:fun()
+---@field ShowCountDownUI:fun()
+---@field HideOBTransformUI:fun()
+---@field InitOBTransformUI:fun()
+---@field NewAnimation_Tips UWidgetAnimation
+---@field CanvasPanel_Action UCanvasPanel
+---@field CanvasPanel_BtnGroup UCanvasPanel
+---@field CanvasPanel_CountDown UCanvasPanel
+---@field CanvasPanel_Main UCanvasPanel
+---@field CanvasPanel_Tips UCanvasPanel
+---@field Image_Black UImage
+---@field Image_Voluntarily UImage
+---@field JumpBtn UNewButton
+---@field MultiLayer_JumpCanvas UCanvasPanel
+---@field RecoverBtn UNewButton
+---@field ReuseList2 ReuseList2_C
+---@field ReuseList2_BG ReuseList2_C
+---@field ShowOffBtn UNewButton
+---@field TextBlock_Time UTextBlock
+---@field TextBlock_TipsExplain UTextBlock
+---@field WidgetSwitcher_Voluntarily UWidgetSwitcher
+---@field CurTime int32
+---@field CountDownTimer FTimerHandle
+---@field ReloadNum int32
+---@field CachedHandle InGamePetHandle_C
+---@field ReloadKey ULuaMapHelper
+---@field ReloadTrueNum ULuaMapHelper

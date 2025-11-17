@@ -1,0 +1,3 @@
+---@class ALobbyMovieActorBase:AActor
+---@field CheckLowDevice:fun():bool
+---@field GameplayTasksComponent UGameplayTasksComponent

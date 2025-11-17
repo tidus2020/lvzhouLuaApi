@@ -1,0 +1,2 @@
+---@class UGameTableCheck_WorldCheckLevel:UGameTableCheck_WorldCheckBase
+---@field ContainLevelName ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FTOD_Time
+---@field CurrTime float
+---@field DirectionLightAngel360 float
+---@field NightSkyColorBlend float

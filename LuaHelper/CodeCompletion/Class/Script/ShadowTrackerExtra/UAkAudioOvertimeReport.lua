@@ -1,0 +1,8 @@
+---@class UAkAudioOvertimeReport:UAkAudioErrorReportBase
+---@field ReportWhiteList ULuaMapHelper
+---@field OvertimeReportMap ULuaMapHelper
+---@field TickIntervaler float
+---@field DefaultOvertime float
+---@field FrameReportTime int32
+---@field CurrentTime float
+---@field WhiteListDir FString

@@ -1,0 +1,23 @@
+---@class UPeriodicallySpawnActorComponent:UGameModeBaseComponent
+---@field ComponentParamInit:fun(InSpawnActorClass:UClass,InPositionMax:FVector,InPositionMin:FVector,InActorLength:float,InActorWidth:float,InActorHeight:float)
+---@field DestroyAllActor:fun()
+---@field SpawnActorWithTransform:fun(ActorClass:UClass,Transform:FTransform):AActor
+---@field RandomSpawnActorInCicle:fun(ActorClass:UClass,OriginPoint:FVector,Radius:float,Num:int32,bZAtOrigin:bool)
+---@field RandomPositionSpawnActorWithSpecificHeight:fun(ActorClass:UClass,Num:int32)
+---@field RandomPositionSpawnActor:fun(ActorClass:UClass,Num:int32)
+---@field SpawnActorClass UClass
+---@field PositionMax FVector
+---@field PositionMin FVector
+---@field ActorLength float
+---@field ActorWidth float
+---@field ActorHeight float
+---@field ActorNum int32
+---@field HalfForbiddenAreaLength FVector
+---@field ZPositionList ULuaArrayHelper
+---@field ActorList ULuaArrayHelper
+---@field ActorsToIgnore ULuaArrayHelper
+---@field ActorsToFind ULuaArrayHelper
+---@field bIsAttachedToGround bool
+---@field GroundHeight float
+---@field bIsActorWithoutOverlap bool
+---@field Stream FRandomStream

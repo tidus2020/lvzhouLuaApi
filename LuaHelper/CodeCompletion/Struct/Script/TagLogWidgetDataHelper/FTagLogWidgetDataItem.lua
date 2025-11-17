@@ -1,0 +1,5 @@
+---@class FTagLogWidgetDataItem
+---@field Category FName
+---@field Verbosity uint8
+---@field Content FString
+---@field LogTime FDateTime

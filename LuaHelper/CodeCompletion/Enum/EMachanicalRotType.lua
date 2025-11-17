@@ -1,0 +1,4 @@
+---@class EMachanicalRotType
+---@field MRT_Roll int32
+---@field MRT_Pitch int32
+---@field MRT_Yaw int32

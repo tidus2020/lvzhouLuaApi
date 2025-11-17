@@ -1,0 +1,4 @@
+---@class FPlayerOBUIDMap
+---@field SrcOBPlayerUID uint64
+---@field DestOBPlayerUID uint64
+---@field bIsWatchingEnemy bool

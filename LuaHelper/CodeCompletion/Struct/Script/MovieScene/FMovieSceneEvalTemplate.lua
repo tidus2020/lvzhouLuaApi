@@ -1,0 +1,3 @@
+---@class FMovieSceneEvalTemplate
+---@field CompletionMode EMovieSceneCompletionMode
+---@field SourceSection UMovieSceneSection

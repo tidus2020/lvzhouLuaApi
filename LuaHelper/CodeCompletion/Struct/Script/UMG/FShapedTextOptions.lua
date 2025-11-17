@@ -1,0 +1,5 @@
+---@class FShapedTextOptions
+---@field bOverride_TextShapingMethod uint8
+---@field bOverride_TextFlowDirection uint8
+---@field TextShapingMethod ETextShapingMethod
+---@field TextFlowDirection ETextFlowDirection

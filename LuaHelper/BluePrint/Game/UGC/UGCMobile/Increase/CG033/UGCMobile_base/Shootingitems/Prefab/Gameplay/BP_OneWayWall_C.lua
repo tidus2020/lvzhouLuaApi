@@ -1,0 +1,19 @@
+---@class BP_OneWayWall_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field VehicleExtrusion BP_UGCVehicleExtrusionComponent_C
+---@field ScaleClamp BP_UGCActorScaleClampComponent_C
+---@field EditorCollision UBoxComponent
+---@field OneWayCollision UStaticMeshComponent
+---@field Block UStaticMeshComponent
+---@field Pass UStaticMeshComponent
+---@field OneWayWall UStaticMeshComponent
+---@field DestroyTime int32
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableAction FUGCMobileObjectAction
+---@field IsEnable bool
+---@field OnEnableEvent FUGCMobileObjectEvent
+---@field OnDisableEvent FUGCMobileObjectEvent
+---@field EnableOnRoundFight bool
+---@field Length float
+---@field Height float

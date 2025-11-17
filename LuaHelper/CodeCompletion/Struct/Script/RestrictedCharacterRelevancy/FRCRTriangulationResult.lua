@@ -1,0 +1,8 @@
+---@class FRCRTriangulationResult
+---@field BoxCount int32
+---@field VBStart ULuaArrayHelper
+---@field VBCount ULuaArrayHelper
+---@field IBStart ULuaArrayHelper
+---@field IBCount ULuaArrayHelper
+---@field VertexBuffer ULuaArrayHelper
+---@field IndexBuffer ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class UAT_ExampleNode_PersistEffect:UAT_ExampleNodeBase
+---@field TestPersistEffect fun(TaskOwner:TScriptInterface,JumpStateConfig:FPE_JumpStateConfig,InJumpStateGap:float):UAT_ExampleNode_PersistEffect
+---@field AT_TestPersistEffectEvent__DelegateSignature:fun(PersistEffectEvent:EGT_TestPersistEffectEvent)
+---@field TestPersistEffectEvent ULuaMulticastDelegateTestPersistEffectEvent
+---@field JumpStateInfos ULuaArrayHelper
+---@field CachePersistEffect UPersistEffectWithState
+---@field PersistEffectWithStateClass UClass

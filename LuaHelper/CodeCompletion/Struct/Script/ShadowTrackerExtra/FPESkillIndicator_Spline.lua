@@ -1,0 +1,5 @@
+---@class FPESkillIndicator_Spline
+---@field PredictLineComponent UPredictLineComponent
+---@field BaseCharacter ASTExtraBaseCharacter
+---@field PickerParam FSplinePickerParams
+---@field Color FLinearColor

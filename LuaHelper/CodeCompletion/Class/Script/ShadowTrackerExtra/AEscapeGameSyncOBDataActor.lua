@@ -1,0 +1,14 @@
+---@class AEscapeGameSyncOBDataActor:ASyncOBDataActor
+---@field FindOBTeamData:fun(InTeamID:int32):FEscapeGameOBTeamData
+---@field FindOBPlayerData:fun(InPlayerState:ASTExtraPlayerState):FEscapeGameOBPlayerData
+---@field OnEscapeGameInteractingEscapeInfoListChangedDelegate__DelegateSignature:fun()
+---@field OnEscapeGameTeamDataListChangedDelegate__DelegateSignature:fun()
+---@field OnRep_InteractingEscapeInfoList:fun()
+---@field OnPlayerKillNumUpdate:fun(InPlayerController:ASTExtraPlayerController,KillNum:int32)
+---@field OnPlayerItemValueChanged:fun(InPlayerController:ASTExtraPlayerController,ItemValue:int64)
+---@field OnRep_EscapeGameTeamDataList:fun()
+---@field OnPlayerPostLogin:fun(NewPlayer:APlayerController)
+---@field EscapeGameTeamDataList ULuaArrayHelper
+---@field InteractingEscapeInfoList ULuaArrayHelper
+---@field OnEscapeGameTeamDataListChangedDelegate ULuaMulticastDelegateOnEscapeGameTeamDataListChangedDelegate
+---@field OnEscapeGameInteractingEscapeInfoListChangedDelegate ULuaMulticastDelegateOnEscapeGameInteractingEscapeInfoListChangedDelegate

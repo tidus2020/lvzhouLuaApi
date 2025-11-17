@@ -1,0 +1,4 @@
+---@class FNodeHierarchyData
+---@field Nodes ULuaArrayHelper
+---@field Transforms ULuaArrayHelper
+---@field NodeNameToIndexMapping ULuaMapHelper

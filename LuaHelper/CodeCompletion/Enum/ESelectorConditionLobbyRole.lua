@@ -1,0 +1,4 @@
+---@class ESelectorConditionLobbyRole
+---@field NotInLobby int32
+---@field LobbyMainRole int32
+---@field Lod00 int32

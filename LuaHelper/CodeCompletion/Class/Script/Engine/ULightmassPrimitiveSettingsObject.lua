@@ -1,0 +1,2 @@
+---@class ULightmassPrimitiveSettingsObject:UObject
+---@field LightmassSettings FLightmassPrimitiveSettings

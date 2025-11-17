@@ -1,0 +1,2 @@
+---@class FMeleeAttackVectorArrayWrapper
+---@field VectorArray ULuaArrayHelper

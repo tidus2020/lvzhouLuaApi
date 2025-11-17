@@ -1,0 +1,28 @@
+---@class AUGCGameModeBase:ASTExtraGameFramework
+---@field OnPickUpTarget:fun(PlayerController:ASTExtraPlayerController,Target:AActor,AdditionalParam:int32,PickCount:int32)
+---@field EnableCheckMatchGoalAchieved:fun()
+---@field CheckMatchGoalAchieved:fun()
+---@field HasAliveTeamMate:fun(PlayerKey:uint32,TeamID:int32,ShouldCheckGodSon:bool):bool
+---@field IsAllTeamDead:fun(PlayerKey:uint32,TeamID:int32,ShouldCheckGodSon:bool):bool
+---@field IsPlayerAlive:fun(PlayerState:ASTExtraPlayerState):bool
+---@field SendTlog2:fun(Key:FString,Value:FString) @use it if you want to save something to tlog database now; ; @param Key - Tlog key; @param Value - Tlog value, some preserved characters like space, '|', ',' are forbidden
+---@field ServerSendTlog:fun(key:FString,value:FString,PlayerKey:int64)
+---@field SendTlog:fun(key:FString,value:FString,PlayerKey:int64)
+---@field CheckAliveCharacters:fun(DeltaTime:float)
+---@field GetCircleMgrComponent:fun():UCircleMgrComponent
+---@field GameOver:fun()
+---@field GetSpawnPointActor:fun(NewPlayer:AController):AActor
+---@field NotifyNewAIPlayerEnter:fun(PlayerKey:uint32)
+---@field CheckPeriod float
+---@field FirstCheckedNoPlayer bool
+---@field Enable_UGC_BTLog bool
+---@field TLogID int32
+---@field UGCExecutableServerCommands ULuaSetHelper
+---@field MatchGoal int32
+---@field bCheckMatchGoalAchievedEnabled bool
+---@field PawnSpawnMap ULuaArrayHelper
+---@field ActiveGameParts ULuaArrayHelper
+---@field GamePartManager AUGCGamePartManager
+---@field LuaString FString
+---@field BlockBridge ABlockBridge
+---@field BlockWorkSpace UWorkSpace

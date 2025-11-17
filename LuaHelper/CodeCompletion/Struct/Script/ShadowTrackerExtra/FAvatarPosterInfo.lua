@@ -1,0 +1,7 @@
+---@class FAvatarPosterInfo
+---@field bIsEnable bool
+---@field PosterIndex int32
+---@field AvatarGender int32
+---@field AvatarList ULuaArrayHelper
+---@field PlayerName FString
+---@field PlayerKey uint32

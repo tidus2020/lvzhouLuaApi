@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSightTypeChange
+---@field Add:fun(Callback:fun(TypeLast:ESightType,TypeNew:ESightType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TypeLast:ESightType,TypeNew:ESightType),DelegateWrapper:UObject)

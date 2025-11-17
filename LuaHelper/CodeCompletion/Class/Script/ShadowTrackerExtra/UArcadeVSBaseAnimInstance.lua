@@ -1,0 +1,7 @@
+---@class UArcadeVSBaseAnimInstance:UAnimInstance
+---@field wheelRotation float
+---@field wheelDirection float
+---@field wheelsOffsets ULuaArrayHelper
+---@field driftDirection int32
+---@field tiltAngle float
+---@field rollAngle float

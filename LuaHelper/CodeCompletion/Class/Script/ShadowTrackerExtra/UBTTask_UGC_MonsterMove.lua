@@ -1,0 +1,13 @@
+---@class UBTTask_UGC_MonsterMove:UBTTaskNode
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field StopMoveRadius float
+---@field FilterClass UClass
+---@field MaxBlockTime float
+---@field UpdateDestIntervel float
+---@field UpdateTempLocIntervel float
+---@field TempMoveLocationRadius float
+---@field PredictMovementTime float
+---@field ForceFacingTargetDist float
+---@field MaxMineSpeedUsePredict float
+---@field MaxTargetSpeedUsePredict float
+---@field MaxMoveToTempLocDistance float

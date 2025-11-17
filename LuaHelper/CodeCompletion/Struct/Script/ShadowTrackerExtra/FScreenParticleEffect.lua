@@ -1,0 +1,5 @@
+---@class FScreenParticleEffect
+---@field EffectType EEnvironmentType
+---@field ParticleEffect UParticleSystem
+---@field ParticleParamName FName
+---@field KeepWorldRotation bool

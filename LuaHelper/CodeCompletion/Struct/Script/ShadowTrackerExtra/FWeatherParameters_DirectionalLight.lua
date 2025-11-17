@@ -1,0 +1,6 @@
+---@class FWeatherParameters_DirectionalLight
+---@field DirectionalLightColor FLinearColor
+---@field DirectionalLightIntensity float
+---@field DirectionalLightTemperature float
+---@field DirectionalLightBloomScale float
+---@field DynamicShadowDistanceMovableLight float

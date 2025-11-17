@@ -1,0 +1,3 @@
+---@class UBTTaskNode_HumanAction:UBTTaskNode
+---@field SetAction EAIPoseState
+---@field ActionTimeOut float

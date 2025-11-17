@@ -1,0 +1,5 @@
+---@class EBigWorldTaskInitState
+---@field NoRunOrRestore int32
+---@field CanChangeProp int32
+---@field CanStoreInfo int32
+---@field CanSendPackage int32

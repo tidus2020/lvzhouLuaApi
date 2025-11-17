@@ -1,0 +1,5 @@
+---@class ALiftActor:AUAERegionActor
+---@field StopMove:fun()
+---@field StartMove:fun()
+---@field SetMoveDir:fun(NewMoveDir:FVector)
+---@field MoveDir FVector

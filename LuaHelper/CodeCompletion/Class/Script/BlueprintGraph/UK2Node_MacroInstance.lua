@@ -1,0 +1,4 @@
+---@class UK2Node_MacroInstance:UK2Node_Tunnel
+---@field MacroGraph_DEPRECATED UEdGraph
+---@field MacroGraphReference FGraphReference
+---@field ResolvedWildcardType FEdGraphPinType

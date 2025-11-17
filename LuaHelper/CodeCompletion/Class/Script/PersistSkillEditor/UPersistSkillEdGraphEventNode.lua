@@ -1,0 +1,2 @@
+---@class UPersistSkillEdGraphEventNode:UPersistSkillEdGraphNode
+---@field EventData FPESkillEventData

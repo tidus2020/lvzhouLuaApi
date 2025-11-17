@@ -1,0 +1,4 @@
+---@class EGizmoPlacement
+---@field GP_None int32
+---@field GP_OnFirstSelection int32
+---@field GP_OnLastSelection int32

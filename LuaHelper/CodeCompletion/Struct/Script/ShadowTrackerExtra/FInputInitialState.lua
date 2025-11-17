@@ -1,0 +1,7 @@
+---@class FInputInitialState
+---@field InitItem ULuaArrayHelper
+---@field PoseState ESTEPoseState
+---@field ControlRotation FRotator
+---@field KeyFrame FInputKeyFrame
+---@field CharacterPos FVector
+---@field bIsFpp bool

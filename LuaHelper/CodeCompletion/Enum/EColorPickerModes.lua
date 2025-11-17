@@ -1,0 +1,3 @@
+---@class EColorPickerModes
+---@field Spectrum int32
+---@field Wheel int32

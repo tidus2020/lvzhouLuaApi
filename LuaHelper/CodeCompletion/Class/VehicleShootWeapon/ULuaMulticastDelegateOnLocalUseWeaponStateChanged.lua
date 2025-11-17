@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLocalUseWeaponStateChanged
+---@field Add:fun(Callback:fun(bLocalUseWeapon:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bLocalUseWeapon:bool),DelegateWrapper:UObject)

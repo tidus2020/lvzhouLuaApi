@@ -1,0 +1,4 @@
+---@class ESleepFamily
+---@field Normal int32
+---@field Sensitive int32
+---@field Custom int32

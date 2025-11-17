@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWaitBeginDelegate
+---@field Add:fun(Callback:fun(ImpactResult:FHitResult,Time:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ImpactResult:FHitResult,Time:float),DelegateWrapper:UObject)

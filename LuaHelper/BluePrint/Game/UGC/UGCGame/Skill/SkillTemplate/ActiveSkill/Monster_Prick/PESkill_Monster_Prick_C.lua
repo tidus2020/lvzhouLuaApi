@@ -1,0 +1,1 @@
+---@class PESkill_Monster_Prick_C:PESkillTemplate_Base_C

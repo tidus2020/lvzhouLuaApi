@@ -1,0 +1,2 @@
+---@class UBlueprintAsyncActionBase:UObject
+---@field Activate:fun()

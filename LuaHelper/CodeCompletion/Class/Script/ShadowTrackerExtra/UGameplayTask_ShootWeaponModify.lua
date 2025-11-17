@@ -1,0 +1,12 @@
+---@class UGameplayTask_ShootWeaponModify:UUAEGameplayTask
+---@field DoShootWeaponModify fun(TaskOwner:UObject,InShootWeapon:ASTExtraShootWeapon,InModifyData:FGameplayTask_ShootWeaponModify_Data):UGameplayTask_ShootWeaponModify
+---@field ShootWeaponModifyTaskDelegate__DelegateSignature:fun(Bullet:AActor,HitData:FBulletHitInfoUploadData,ShootWeapon:ASTExtraShootWeapon)
+---@field ShootBulletDelegate ULuaMulticastDelegateShootBulletDelegate
+---@field BulletHitDelegate ULuaMulticastDelegateBulletHitDelegate
+---@field ServerHandleBulletHit ULuaMulticastDelegateServerHandleBulletHit
+---@field ServerHandleBulletHitPostDamage ULuaMulticastDelegateServerHandleBulletHitPostDamage
+---@field ModifyData FGameplayTask_ShootWeaponModify_Data
+---@field ShootWeapon ASTExtraShootWeapon
+---@field CacheOldBulletEffectConfig FWeaponVisualBulletClientModeConfig
+---@field bCacheOldBulletIgnoreTeammate bool
+---@field bCacheOldEnableSimulateBulletTrail bool

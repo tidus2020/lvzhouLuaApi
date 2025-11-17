@@ -1,0 +1,4 @@
+---@class UFC_PCScaleCharInLongDis:UFeatureCustomModule
+---@field CharBoneScaleActivateFactor float
+---@field CharBoneToScaleValue ULuaMapHelper
+---@field C_OwnerCharacter ASTExtraBaseCharacter

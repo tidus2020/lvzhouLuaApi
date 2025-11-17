@@ -1,0 +1,3 @@
+---@class FMaterialParameterCollectionInfo
+---@field StateId FGuid
+---@field ParameterCollection UMaterialParameterCollection

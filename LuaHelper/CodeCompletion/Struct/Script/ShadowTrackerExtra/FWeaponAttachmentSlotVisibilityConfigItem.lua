@@ -1,0 +1,2 @@
+---@class FWeaponAttachmentSlotVisibilityConfigItem
+---@field ConfigSlot EWeaponAttachmentSocketType

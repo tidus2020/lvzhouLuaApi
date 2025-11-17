@@ -1,0 +1,2 @@
+---@class UBTDecorator_PxgDoesOccupationLevelSatisfy:UBTDecorator
+---@field InOccupationLevel int32

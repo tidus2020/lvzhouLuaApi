@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateonGameJoyEvent
+---@field Add:fun(Callback:fun(eventID:int32,errorCode:int32,info:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(eventID:int32,errorCode:int32,info:FString),DelegateWrapper:UObject)

@@ -1,0 +1,1 @@
+---@class BattleItemHandle_NZSG_BP_Jacket_1588_C:BattleItemHandle_AvatarBP_C

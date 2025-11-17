@@ -1,0 +1,4 @@
+---@class UUAESpawnActorComponent:UActorComponent
+---@field InitializeActor:fun(InActor:AActor,TemplateID:int32)
+---@field PrepareSpawnData:fun(TemplateID:int32):UClass
+---@field UAESpawnActor:fun(param:FUAESpawnActorParam):AActor

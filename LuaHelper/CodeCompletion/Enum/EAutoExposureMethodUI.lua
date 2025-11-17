@@ -1,0 +1,4 @@
+---@class EAutoExposureMethodUI
+---@field AEM_Histogram int32
+---@field AEM_Basic int32
+---@field AEM_MAX int32

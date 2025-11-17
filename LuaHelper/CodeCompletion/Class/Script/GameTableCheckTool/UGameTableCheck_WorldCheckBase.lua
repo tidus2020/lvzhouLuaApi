@@ -1,0 +1,2 @@
+---@class UGameTableCheck_WorldCheckBase:UObject
+---@field AddMsg:fun(Msg:FString,Verbosity:uint8)

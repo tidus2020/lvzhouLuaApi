@@ -1,0 +1,4 @@
+---@class ELevelEditor2DAxis
+---@field X int32
+---@field Y int32
+---@field Z int32

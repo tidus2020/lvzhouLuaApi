@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCurrRevivalTimesChanged
+---@field Add:fun(Callback:fun(CurrRevivalTimes:int32,PlayerKey:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurrRevivalTimes:int32,PlayerKey:FString),DelegateWrapper:UObject)

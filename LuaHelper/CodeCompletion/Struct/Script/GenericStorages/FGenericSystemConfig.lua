@@ -1,0 +1,2 @@
+---@class FGenericSystemConfig
+---@field SystemClass UClass

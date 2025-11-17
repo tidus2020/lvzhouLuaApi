@@ -1,0 +1,4 @@
+---@class EParachuteMultiAnimSeatType
+---@field EParachuteMultiAnimSeat_Driver int32
+---@field EParachuteMultiAnimSeat_Passenger int32
+---@field EParachuteMultiAnim_Max int32

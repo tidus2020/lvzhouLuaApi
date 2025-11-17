@@ -1,0 +1,6 @@
+---@class UAnimNotifyState_KeepCameraShake:UAnimNotifyState
+---@field CameraShakeTemplate UClass
+---@field ShakeScale float
+---@field EnableRole ENetRole
+---@field ShakeOriginSocket FName
+---@field Interval float

@@ -1,0 +1,3 @@
+---@class ELogicAreaType
+---@field BreakableWall int32
+---@field BreakableHouse int32

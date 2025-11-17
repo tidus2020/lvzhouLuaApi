@@ -1,0 +1,15 @@
+---@class ALobbyMarketShowActor:AActor
+---@field LobbyMarketShowReleaseAsyncLoading:fun()
+---@field LobbyMarketShowIsPlayingOrPause:fun():bool
+---@field LobbyMarketShowIsLoading:fun():bool
+---@field LobbyMarketShowJumpToEndAndPause:fun()
+---@field LobbyMarketShowSeqPauseToEnd:fun()
+---@field LobbyMarketShowSeqLoadComplete:fun()
+---@field MarketShowSeqComplete:fun()
+---@field LobbyMarketShowCallback:fun()
+---@field CreateLevelSequencePlayer:fun(seq:ULevelSequence)
+---@field LobbyMarketShowSeqLoad:fun()
+---@field LobbyMarketShowStop:fun()
+---@field LobbyMarketShowPlay:fun(seqPath:FString,needPauseToEnd:bool)
+---@field currentLevelSequenceActor ALevelSequenceActor
+---@field currentLevelSequencePlayer ULevelSequencePlayer

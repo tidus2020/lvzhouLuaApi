@@ -1,0 +1,3 @@
+---@class UNavigationInvokerComponent:UActorComponent
+---@field TileGenerationRadius float
+---@field TileRemovalRadius float

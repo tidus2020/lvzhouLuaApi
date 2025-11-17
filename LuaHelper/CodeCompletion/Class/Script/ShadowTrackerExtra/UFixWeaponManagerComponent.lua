@@ -1,0 +1,28 @@
+---@class UFixWeaponManagerComponent:UActorComponent
+---@field BPHandlePlayerStopUseFixWeapon:fun(Player:ASTExtraBaseCharacter,FixWeaponActor:AActor):bool
+---@field HandlePlayerStopUseFixWeapon:fun(Player:ASTExtraBaseCharacter,FixWeaponActor:AActor)
+---@field BPHandlePlayerStartUseFixWeapon:fun(Player:ASTExtraBaseCharacter,FixWeaponActor:AActor):bool
+---@field HandlePlayerStartUseFixWeapon:fun(Player:ASTExtraBaseCharacter,FixWeaponActor:AActor)
+---@field OnWeaponReloadEndDelegate__DelegateSignature:fun()
+---@field OnWeaponStartReloadDelegate__DelegateSignature:fun()
+---@field OnPlayerDisuseDelegate__DelegateSignature:fun()
+---@field OnPlayerStartUseDelegate__DelegateSignature:fun(Player:ASTExtraBaseCharacter)
+---@field OnPlayerGetWeaponDelegate__DelegateSignature:fun(Weapon:ASTExtraShootWeapon)
+---@field OnWeaponLoadFinishedDelegate__DelegateSignature:fun(Weapon:ASTExtraShootWeapon)
+---@field WeaponID FItemDefineID
+---@field ResetControlRotationSpeed float
+---@field ResetControlRotationOffset FRotator
+---@field UpdateBulletMsg FString
+---@field SavedBulletNumInClip int32
+---@field CurUsePlayer ASTExtraBaseCharacter
+---@field CurUseFixWeapon ASTExtraShootWeapon
+---@field bWeaponLoadFinished bool
+---@field OnWeaponLoadFinishedDelegate ULuaMulticastDelegateOnWeaponLoadFinishedDelegate
+---@field OnPlayerGetWeaponDelegate ULuaMulticastDelegateOnPlayerGetWeaponDelegate
+---@field OnPlayerDisuseDelegate ULuaMulticastDelegateOnPlayerDisuseDelegate
+---@field OnPlayerStartUseDelegate ULuaMulticastDelegateOnPlayerStartUseDelegate
+---@field OnWeaponStartReloadDelegate ULuaMulticastDelegateOnWeaponStartReloadDelegate
+---@field OnWeaponReloadEndDelegate ULuaMulticastDelegateOnWeaponReloadEndDelegate
+---@field bPlayerIsOriginFpp bool
+---@field SyncFixWeapon ASTExtraShootWeapon
+---@field bIsLepingControlRotation bool

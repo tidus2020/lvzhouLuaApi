@@ -1,0 +1,4 @@
+---@class EWidgetBlendMode
+---@field Opaque int32
+---@field Masked int32
+---@field Transparent int32

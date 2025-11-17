@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnClientDynamicWeatherChanged
+---@field Add:fun(Callback:fun(WeatherStatusType:EWeatherStatusType),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(WeatherStatusType:EWeatherStatusType),DelegateWrapper:UObject)

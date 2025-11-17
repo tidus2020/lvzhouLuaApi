@@ -1,0 +1,3 @@
+---@class EUGCMobileSplinePointPositionType
+---@field NORMAL int32
+---@field CENTER int32

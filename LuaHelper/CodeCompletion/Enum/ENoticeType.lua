@@ -1,0 +1,4 @@
+---@class ENoticeType
+---@field kNoticeTypeAlert int32
+---@field kNoticeTypeScroll int32
+---@field kNoticeTypeAll int32

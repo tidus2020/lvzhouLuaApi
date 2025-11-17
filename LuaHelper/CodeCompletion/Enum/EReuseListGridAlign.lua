@@ -1,0 +1,3 @@
+---@class EReuseListGridAlign
+---@field Default int32
+---@field Middle int32

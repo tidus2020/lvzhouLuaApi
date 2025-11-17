@@ -1,0 +1,4 @@
+---@class EStaticMeshLightingInfoObjectSets
+---@field StaticMeshLightingInfoObjectSets_CurrentLevel int32
+---@field StaticMeshLightingInfoObjectSets_SelectedLevels int32
+---@field StaticMeshLightingInfoObjectSets_AllLevels int32

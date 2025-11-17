@@ -1,0 +1,6 @@
+---@class UTriggerCondition_KillPlayer:UTriggerCondition_Task
+---@field UpdateTaskProcess:fun()
+---@field GetKillCountFromData:fun(InDataSource:UVariableSet,outKillCount:int32):bool,int32
+---@field SpecifiedKillCount int32
+---@field TargetKillingCount int32
+---@field InitProcess int32

@@ -1,0 +1,8 @@
+---@class USmoothActorMoveComponent:UActorComponent
+---@field StopMove:fun()
+---@field StartMove:fun()
+---@field MoveData ULuaArrayHelper
+---@field IsSetRelativeLocation bool
+---@field bAutoMoveWhenStart bool
+---@field LoopMoveMode ELoopMoveMode
+---@field bIsMoving bool

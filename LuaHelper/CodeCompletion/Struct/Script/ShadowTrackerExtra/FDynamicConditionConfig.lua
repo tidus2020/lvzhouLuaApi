@@ -1,0 +1,3 @@
+---@class FDynamicConditionConfig
+---@field ConfigName FString
+---@field ConditionList ULuaArrayHelper

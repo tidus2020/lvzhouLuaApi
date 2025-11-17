@@ -1,0 +1,3 @@
+---@class EFlipbookAniType
+---@field Normal int32
+---@field Curve int32

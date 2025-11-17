@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBigWorldNPCRegisterInfoChanged
+---@field Add:fun(Callback:fun(NPCID:int32,NPC:AActor,bRegister:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NPCID:int32,NPC:AActor,bRegister:bool),DelegateWrapper:UObject)

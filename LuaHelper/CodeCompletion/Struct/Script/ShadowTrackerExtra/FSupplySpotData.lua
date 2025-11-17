@@ -1,0 +1,3 @@
+---@class FSupplySpotData
+---@field SpotHandle int32
+---@field MyBox AActor

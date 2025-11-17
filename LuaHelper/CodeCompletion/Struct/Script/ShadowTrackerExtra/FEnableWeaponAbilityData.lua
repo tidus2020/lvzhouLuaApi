@@ -1,0 +1,3 @@
+---@class FEnableWeaponAbilityData
+---@field BindWeaponSkinID int32
+---@field WeaponAbilityID int32

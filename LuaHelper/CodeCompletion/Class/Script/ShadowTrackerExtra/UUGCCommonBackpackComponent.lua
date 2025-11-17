@@ -1,0 +1,26 @@
+---@class UUGCCommonBackpackComponent:UActorComponent
+---@field ClearBackpack:fun()
+---@field GetUGCCommonItemDataTable:fun():UUAEDataTable
+---@field GetItemsSaveData:fun():ULuaArrayHelper
+---@field GetAllItems:fun():ULuaArrayHelper
+---@field RemoveItem:fun(SpecificID:int32,InstanceID:int32):bool
+---@field UpdateItem:fun(SpecificID:int32,InstanceID:int32,Count:int32,AddTime:int32,ExpireTime:int32,IsNew:int32):bool
+---@field DropItem:fun(SpecificID:int32,InstanceID:int32,Count:int32):bool
+---@field AddItem:fun(SpecificID:int32,Count:int32,AddTime:int32,ExpireTime:int32,IsNew:int32):bool
+---@field GetSourceData:fun():ULuaArrayHelper
+---@field InitItemsData:fun(ItemsData:ULuaArrayHelper)
+---@field InitUGCCommonBackpack:fun(TableName:FString,MaxWeight:int32):bool
+---@field FindItems:fun(SpecificID:int32):ULuaArrayHelper
+---@field GetItemsByType:fun(Type:int32):ULuaArrayHelper
+---@field UGCCommonItemBackpackDeleteDelegate ULuaMulticastDelegateUGCCommonItemBackpackDeleteDelegate
+---@field UGCCommonItemBackpackDirtyDelegate ULuaMulticastDelegateUGCCommonItemBackpackDirtyDelegate
+---@field UGCCommonItemBackpackExpireDelegate ULuaMulticastDelegateUGCCommonItemBackpackExpireDelegate
+---@field UGCCommonItemBackpackInsertDelegate ULuaMulticastDelegateUGCCommonItemBackpackInsertDelegate
+---@field UGCCommonItemBackpackUpdateDelegate ULuaMulticastDelegateUGCCommonItemBackpackUpdateDelegate
+---@field CurWeight int32
+---@field RepItemArray FNetRepUGCCommonItemArray
+---@field ItemMap ULuaMapHelper
+---@field ItemTypeMap ULuaMapHelper
+---@field BroadcastInsertItemList ULuaArrayHelper
+---@field BroadcastUpdateItemList ULuaArrayHelper
+---@field BroadcastDeleteItemList ULuaArrayHelper

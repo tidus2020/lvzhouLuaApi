@@ -1,0 +1,4 @@
+---@class USTGISObjectAction_ShowButton:USTExtreGISActionBase
+---@field OnActionStarted:fun()
+---@field InParam FGISButtonCreationParam
+---@field bRemoveButton bool

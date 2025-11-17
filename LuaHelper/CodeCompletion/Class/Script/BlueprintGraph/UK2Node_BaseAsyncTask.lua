@@ -1,0 +1,5 @@
+---@class UK2Node_BaseAsyncTask:UK2Node
+---@field ProxyFactoryFunctionName FName
+---@field ProxyFactoryClass UClass
+---@field ProxyClass UClass
+---@field ProxyActivateFunctionName FName

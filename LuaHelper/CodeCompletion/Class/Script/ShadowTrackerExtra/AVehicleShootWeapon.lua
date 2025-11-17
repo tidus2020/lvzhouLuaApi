@@ -1,0 +1,183 @@
+---@class AVehicleShootWeapon:ASTExtraShootWeapon
+---@field ForceSyncStateNotLocalControl:fun()
+---@field GetIsTickEnable:fun():bool
+---@field GetVehicleWeaponType:fun():ESTExtraVehicleShootWeaponTypeAtDriverSeat
+---@field GetYawCenter:fun():FVector
+---@field SetTarget:fun(TargetLocation:FVector)
+---@field CheckIsAutonomousOrObTarget:fun():bool
+---@field AfterReloadEnd:fun()
+---@field SetVehWeaponTickEnabled:fun(bEnabled:bool,bIgnoreEnable:bool)
+---@field AfterSetRefSeatPlayer:fun()
+---@field OnRep_PureReloadInfo:fun(OldValue:FVehicleWeaponPureReloadInfo)
+---@field GetUsePureReload:fun():bool
+---@field HandleEndTouchScreenInReloading:fun(FingerIndex:ETouchIndex)
+---@field HandleBeginTouchScreenInReloading:fun(Loc:FVector2D)
+---@field HnadleScopeInAfterReload:fun(CurrentPawnState:uint64)
+---@field HandleWeaponEndReload:fun()
+---@field HandleWeaponStartReload:fun()
+---@field StartReloadAnim:fun()
+---@field RefreshWeaponCameraAndUI:fun()
+---@field HandleWeaponStateChanged:fun(LastState:EFreshWeaponStateType,NewState:EFreshWeaponStateType)
+---@field SetUsePawnControlRotation:fun(Character:ASTExtraPlayerCharacter,IsUse:bool,IsThirdPerson:bool)
+---@field GetShootTarget:fun():FVector
+---@field IsTurning:fun(Tolerance:float):bool
+---@field GetCurLogicRotator:fun():FRotator
+---@field GetFinalLogicRotator_Implementation:fun():FRotator
+---@field GetFinalLogicRotator:fun():FRotator
+---@field GetTurretPendingRotator:fun():FRotator
+---@field GetCalculatedWeaponRotator:fun():FRotator
+---@field GetWeaponRotator_Implementation:fun(DeltaSeconds:float):FRotator
+---@field GetWeaponRotator:fun(DeltaSeconds:float):FRotator
+---@field GetOwnerCameraRotator_Implementation:fun():FRotator
+---@field GetOwnerCameraRotator:fun():FRotator
+---@field GetPlayerCharacter:fun():ASTExtraPlayerCharacter
+---@field RotateCharacter:fun(DeltaSeconds:float,ForceRotateNoControl:bool)
+---@field DoUsedOrNot:fun(Character:ASTExtraPlayerCharacter,bUsed:bool)
+---@field MulUsedOrNot:fun(Character:ASTExtraPlayerCharacter,bUsed:bool,bRefreshVehicleWeaponButton:bool,SyncData:FWeaponSyncData)
+---@field ServerUsedOrNot:fun(Character:ASTExtraPlayerCharacter,bUsed:bool,bRefreshVehicleWeaponButton:bool)
+---@field UploadTurretInfo:fun(TankTurretPoseInfo:FTurretPoseInfo)
+---@field Onrep_ServerTurretPoseInfo:fun()
+---@field AfterVehicleWeaponTick:fun(DeltaTime:float)
+---@field CheckShouldDelayStopTickWhenNotUsed:fun(DeltaTime:float,FinishSync:bool)
+---@field SetVehicleSlotIndex:fun(InVehicleSlotIndex:int32)
+---@field SetVehicleSeatIndex:fun(InVehicleSeatIndex:int32)
+---@field OnOnCharacterRefreshMovementOnVehicle:fun(Character:ASTExtraBaseCharacter)
+---@field OnRep_BulletOnVehicle:fun()
+---@field OnVehicleWeaponTurningStop__DelegateSignature:fun()
+---@field OnVehicleWeaponTurning__DelegateSignature:fun()
+---@field HandleOnOwnerVehicleRepBP:fun()
+---@field HandleOnOwnerVehicleRep:fun()
+---@field GetCharacterSocketTransform:fun():FTransform
+---@field K2_ClientOnBeAttachedToVehicle:fun()
+---@field OnRep_Reconnect:fun()
+---@field OnRep_OwnerVehicle:fun()
+---@field OnRep_OwnerActor:fun()
+---@field K2_SetSpecialMeshHide:fun(IsHide:bool)
+---@field K2_OnUsedOrNot:fun(Character:ASTExtraPlayerCharacter,bUsed:bool)
+---@field K2_OnReturnBullets:fun()
+---@field K2_GetWeaponMeshComp:fun():UMeshComponent
+---@field NetMulticastReturnBullets:fun()
+---@field GetOwnerVehicle:fun():ASTExtraVehicleBase
+---@field CopySharedData:fun(OldCalculator:UVehicleShootWeaponRotateCalculator,NewCalculator:UVehicleShootWeaponRotateCalculator)
+---@field ResetCalculator:fun()
+---@field SwitchCalculator:fun(NewCalculatorType:EVehicleShootWeaponCalculatorType)
+---@field UpdateSightUI:fun(ScreenPos:FVector2D)
+---@field OnVehicleExplode:fun()
+---@field SetOwnerVehicleCacheWeapon:fun(InWeapon:AVehicleShootWeapon)
+---@field PostSetOwnerActor:fun()
+---@field bUseAttachVehicleNetRelevant bool
+---@field bEnableAutonomousUpload bool
+---@field bEnableUseAutonomousUploadData bool
+---@field bEnableWeaponUnpossessWhenReconnect bool
+---@field RepRotatorInterpSpeed float
+---@field bUseVehicleWeaponShootMode bool
+---@field VehicleWeaponShootMode EShootWeaponShootMode
+---@field TurretWeaponCrossHairData FTurretWeaponCrossHairData
+---@field SightUI UWidget
+---@field RotateSpeedOnVehicle float
+---@field bIsVehicleDriverWeapon bool
+---@field VehicleLastTransform FTransform
+---@field bEnableMultiCalculator bool
+---@field MultiRotateCalculatorTemplateMap ULuaMapHelper
+---@field MultiRotateCalculatorInstanceMap ULuaMapHelper
+---@field CurrentActiveCalculatorType EVehicleShootWeaponCalculatorType
+---@field RotateCalculatorTemplate UClass
+---@field RotateCalculator UVehicleShootWeaponRotateCalculator
+---@field VehicleWeaponControlMode ESTVehicleWeaponControlMode
+---@field bSeparateControllerAndVehicleRotationYaw bool
+---@field bSeparateControllerAndVehicleRotationPitch bool
+---@field bAddMasterGunToWeaponAvatarComponent bool
+---@field bUseVehWeaponView bool
+---@field DefaultScopePawnControlRotation bool
+---@field EnableScopePitchCameraLimit bool
+---@field ScopeCameraPitchLimit FVector2D
+---@field EnableScopeYawCameraLimit bool
+---@field ScopeCameraYawLimit FVector2D
+---@field DestinFOV float
+---@field bUseVehWeaponDisableCameraLag bool
+---@field bUseVehWeaponDisableCameraRotationLag bool
+---@field bAddTargetOffset bool
+---@field VehWeaponBindSocket FName
+---@field VehWeaponViewCameraData FCameraOffsetData
+---@field bReplaceOriginRelativeLocation bool
+---@field ReplaceRelativeLocation FVector
+---@field bNeedCalcMuzzleSocket bool
+---@field OnBlockMuzzleSocket FName
+---@field DriverReload bool
+---@field VehicleWeaponControlIcon UPaperSprite
+---@field VehicleWeaponControlIcon_Used UPaperSprite
+---@field ScopeInImmediately bool
+---@field WeaponTypeAtDriverSeat ESTExtraVehicleShootWeaponTypeAtDriverSeat
+---@field WeaponTypeAtPassengerSeat ESTExtraVehicleShootWeaponTypeAtDriverSeat
+---@field WeaponHoldType ESTExtraVehicleShootWeaponHoldType
+---@field bShouldShowBulletCountAtDriverSeat bool
+---@field bReadAndShowBackPackBulletNum bool
+---@field OnVehicleWeaponTurning ULuaMulticastDelegateOnVehicleWeaponTurning
+---@field OnVehicleWeaponTurningStop ULuaMulticastDelegateOnVehicleWeaponTurningStop
+---@field UseBulletOnVehicle bool
+---@field BulletOnVehicle int32
+---@field OnRepBulletOnVehicleDelegate ULuaMulticastDelegateOnRepBulletOnVehicleDelegate
+---@field OnSetActorOwner ULuaMulticastDelegateOnSetActorOwner
+---@field CachedWeaponMeshComponent UMeshComponent
+---@field bUseWeaponVehicleAnimInstance bool
+---@field bCanStopInSameFrame bool
+---@field VehicleWeaponIdle UAnimSequence
+---@field VehicleWeaponReload UAnimSequence
+---@field VehicleWeaponUnuseIdle UAnimSequence
+---@field VehicleWeaponReloadRate float
+---@field VehicleWeaponFireMontage UAnimMontage
+---@field bVehicleWeaponUseHandIK bool
+---@field VehicleWeaponGripSocketR FName
+---@field VehicleWeaponGripSocketL FName
+---@field bControlled bool
+---@field bEnableClearSpringArmRotationWhenScope bool
+---@field bClientScopeIn bool
+---@field bEnableControlled bool
+---@field OnClientVehicleWeaponControlled ULuaMulticastDelegateOnClientVehicleWeaponControlled
+---@field OnServerVehicleWeaponControlled ULuaMulticastDelegateOnServerVehicleWeaponControlled
+---@field bEnableAutoReload bool
+---@field bEnableFreeCameraWhenReload bool
+---@field bEnableExitWeaponViewWhenReload bool
+---@field bEnableReturnBullets bool
+---@field bEnableRotateCharacter bool
+---@field bUseVehicleViewPitch bool
+---@field VehicleViewPitch float
+---@field bEnableScopeAfterReload bool
+---@field bAnimFollowCameraOnlyInADS bool
+---@field CharacterSocket FName
+---@field bEnableShowVehicleWeaponUI bool
+---@field bEnableShowControlButton bool
+---@field bEnableShowSlotUI bool
+---@field bEnableShowInterferenceLine bool
+---@field bEnableShowCompass bool
+---@field bUsePredictLine bool
+---@field GrenadePredictLineClass UClass
+---@field GrenadePredictLineSocket FName
+---@field GrenadePredictLine AGrenadePredictLine
+---@field bCanConsumeFuel bool
+---@field FuelConsumptionRate float
+---@field VehicleSeatIndex int32
+---@field VehicleSlotIndex int32
+---@field bShouldStopTickWhenNotUsed bool
+---@field bDelayStopTickWhenNotUsed bool
+---@field UpdateTankInfoInterval float
+---@field ServerTurretPoseInfo FTurretPoseInfo
+---@field StartReloadDelayTime float
+---@field EndReloadDelayTime float
+---@field bDisableReloadBtn bool
+---@field bUsePureVehicleWeaponReload bool
+---@field bLocalInPureReloading bool
+---@field PureReloadInfo FVehicleWeaponPureReloadInfo
+---@field PureReloadStartTime float
+---@field PureReloadNeedTime float
+---@field RefSeatPlayer ASTExtraPlayerCharacter
+---@field bLocalUseWeapon bool
+---@field OnLocalUseWeaponStateChanged ULuaMulticastDelegateOnLocalUseWeaponStateChanged
+---@field OwnerActor AActor
+---@field RecData FVehicleWeaponReconnectData
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field bEnableAimAtTarget bool
+---@field BulletTypeTipMsgID int32
+---@field TargetDir FRotator
+---@field bShouldCustomIdleState bool
+---@field CheckAutoIdleStateInterval float

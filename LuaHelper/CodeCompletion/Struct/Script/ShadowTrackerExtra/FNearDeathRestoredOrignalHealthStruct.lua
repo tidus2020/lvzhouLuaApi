@@ -1,0 +1,4 @@
+---@class FNearDeathRestoredOrignalHealthStruct
+---@field GameModeClass UClass
+---@field health float
+---@field BreathDecreathRate float

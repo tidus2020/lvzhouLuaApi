@@ -1,0 +1,2 @@
+---@class FMoveBaseActorArray
+---@field MoveBaseActorArray ULuaArrayHelper

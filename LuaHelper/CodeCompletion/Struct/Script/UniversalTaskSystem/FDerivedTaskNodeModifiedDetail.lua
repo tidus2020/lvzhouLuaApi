@@ -1,0 +1,3 @@
+---@class FDerivedTaskNodeModifiedDetail
+---@field ModifiedNode UUniversalTaskNode
+---@field ModifiedPropertyNames ULuaSetHelper

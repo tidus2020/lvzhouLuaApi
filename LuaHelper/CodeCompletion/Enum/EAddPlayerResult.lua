@@ -1,0 +1,5 @@
+---@class EAddPlayerResult
+---@field Result_Success int32
+---@field Result_Full int32
+---@field Result_Error int32
+---@field Result_Exist int32

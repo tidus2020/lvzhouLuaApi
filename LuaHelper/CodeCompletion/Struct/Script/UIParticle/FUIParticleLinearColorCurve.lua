@@ -1,0 +1,4 @@
+---@class FUIParticleLinearColorCurve
+---@field ColorCurves FRichCurve
+---@field CurveType ECurveType
+---@field Loop bool

@@ -1,0 +1,6 @@
+---@class ESubAnimMapReplaceType
+---@field ESubAnimMapReplace_None int32
+---@field ESubAnimMapReplace_TPP int32
+---@field ESubAnimMapReplace_FPP int32
+---@field ESubAnimMapReplace_NewFPP int32
+---@field ESubAnimMapReplace_Weapon int32

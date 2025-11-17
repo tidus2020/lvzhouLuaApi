@@ -1,0 +1,2 @@
+---@class EGMPUnitTestEnum2
+---@field Enum9 int32

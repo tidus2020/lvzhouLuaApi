@@ -1,0 +1,8 @@
+---@class EIntegerArithmeticOperationType
+---@field EIOT_None int32
+---@field EIOT_Addition int32
+---@field EIOT_Subtraction int32
+---@field EIOT_Multiplication int32
+---@field EIOT_Division int32
+---@field EIOT_Remainder int32
+---@field EIOT_Exponentiation int32

@@ -1,0 +1,4 @@
+---@class UEventDataCollectionValues_OpenCloseDoor_RightState:UEventDataCollectionValues
+---@field GetBroken fun(ReturnValue:FString)
+---@field GetClose fun(ReturnValue:FString)
+---@field GetOpen fun(ReturnValue:FString)

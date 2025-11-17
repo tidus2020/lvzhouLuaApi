@@ -1,0 +1,15 @@
+---@class FReplayParser_ShootHitPlayerFlow
+---@field EventTime float
+---@field UID int64
+---@field TID int64
+---@field DamageRate float
+---@field ShotFrequency int32
+---@field ArmorHPStart int32
+---@field ArmorHPEnd int32
+---@field bArmorKill bool
+---@field BulletDamageBuff int32
+---@field BulletDamageDebuff int32
+---@field MagazineMax int32
+---@field MagazineLeft int32
+---@field SeqID uint32
+---@field FOV int32

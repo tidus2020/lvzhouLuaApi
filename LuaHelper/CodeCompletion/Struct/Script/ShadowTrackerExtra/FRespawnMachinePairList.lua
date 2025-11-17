@@ -1,0 +1,2 @@
+---@class FRespawnMachinePairList
+---@field RespawnMachinePairs ULuaArrayHelper

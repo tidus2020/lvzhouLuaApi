@@ -1,0 +1,4 @@
+---@class FBox2D
+---@field Min FVector2D
+---@field Max FVector2D
+---@field bIsValid uint8

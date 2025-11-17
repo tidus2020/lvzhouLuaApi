@@ -1,0 +1,4 @@
+---@class UHideAndSeek_GameModeStateFinished:UBRGameModeStateFinished_DeathMatch
+---@field LuaExecute:fun()
+---@field LuaExit:fun()
+---@field LuaEnter:fun()

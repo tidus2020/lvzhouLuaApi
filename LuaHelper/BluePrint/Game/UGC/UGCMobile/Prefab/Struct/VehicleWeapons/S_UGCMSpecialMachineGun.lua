@@ -1,0 +1,4 @@
+---@class S_UGCMSpecialMachineGun
+---@field MaxTemperature float
+---@field MaxTemperatureCoolDownCD float
+---@field BaseImpactDamage float

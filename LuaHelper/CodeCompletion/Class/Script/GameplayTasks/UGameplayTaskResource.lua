@@ -1,0 +1,4 @@
+---@class UGameplayTaskResource:UObject
+---@field ManualResourceID int32
+---@field AutoResourceID int8
+---@field bManuallySetID uint8

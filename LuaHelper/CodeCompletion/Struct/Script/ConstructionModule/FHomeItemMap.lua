@@ -1,0 +1,2 @@
+---@class FHomeItemMap
+---@field ItemIDMap ULuaMapHelper

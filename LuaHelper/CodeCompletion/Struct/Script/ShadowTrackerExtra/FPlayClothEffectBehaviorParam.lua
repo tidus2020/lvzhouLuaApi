@@ -1,0 +1,5 @@
+---@class FPlayClothEffectBehaviorParam
+---@field PlayClothEffectConfigItemMap ULuaMapHelper
+---@field MatchBuffParamList ULuaArrayHelper
+---@field bIsEnterWater bool
+---@field PersistEffectClass UClass

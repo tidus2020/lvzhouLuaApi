@@ -1,0 +1,2 @@
+---@class FCustomCullingBoxData
+---@field CullingGroups ULuaArrayHelper

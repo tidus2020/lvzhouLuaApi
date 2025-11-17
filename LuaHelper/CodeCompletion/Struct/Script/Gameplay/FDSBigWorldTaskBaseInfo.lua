@@ -1,0 +1,3 @@
+---@class FDSBigWorldTaskBaseInfo
+---@field TaskList ULuaArrayHelper
+---@field bIsSwitchDS bool

@@ -1,0 +1,3 @@
+---@class FCameraCutInfo
+---@field Location FVector
+---@field TimeStamp float

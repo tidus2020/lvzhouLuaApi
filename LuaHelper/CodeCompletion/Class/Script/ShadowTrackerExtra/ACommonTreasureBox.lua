@@ -1,0 +1,3 @@
+---@class ACommonTreasureBox:APlayerTombBox
+---@field RegisterToCurveAnimComponent:fun()
+---@field ProduceID int32

@@ -1,0 +1,5 @@
+---@class FParticleRes
+---@field ParticleRes UParticleSystem
+---@field AttachSocket FName
+---@field bEnableAttachTransform bool
+---@field AttachTransform FTransform

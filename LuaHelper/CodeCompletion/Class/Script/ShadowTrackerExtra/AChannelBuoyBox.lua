@@ -1,0 +1,2 @@
+---@class AChannelBuoyBox:APlayerTombBox
+---@field BP_OnPlayerActiveRegionsChanged:fun(bEnter:bool,WorldParallelismID_:int32)

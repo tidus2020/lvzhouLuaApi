@@ -1,0 +1,2 @@
+---@class FAIMoveRequest
+---@field GoalActor AActor

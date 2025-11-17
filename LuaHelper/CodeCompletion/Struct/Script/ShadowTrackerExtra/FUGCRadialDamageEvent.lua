@@ -1,0 +1,2 @@
+---@class FUGCRadialDamageEvent
+---@field DamageTypeID int32

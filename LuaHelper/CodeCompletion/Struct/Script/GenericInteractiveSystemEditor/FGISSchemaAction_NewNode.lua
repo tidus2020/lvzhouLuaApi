@@ -1,0 +1,2 @@
+---@class FGISSchemaAction_NewNode
+---@field NodeTemplate UGISGraphNode

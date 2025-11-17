@@ -1,0 +1,124 @@
+---@class UBaseFPPComponent:UActorComponent
+---@field EventReportFOV:fun()
+---@field ScopeSightTypeInScoping:fun()
+---@field HandleCompleteParallelAnimationEvaluationEnd:fun()
+---@field TickBoltCameraTransform:fun(InDeltaTime:float)
+---@field GetWeaponScopeMesh:fun(InShootWeapon:ASTExtraShootWeapon):UMeshComponent
+---@field ResetCompoundBowSecondFOV:fun()
+---@field TickCompoundBowSecondFOV:fun(InDeltaTime:float)
+---@field SetCompoundBowSecondFOV:fun(InDestinFOV:float,InSpeed:float,InDelayTime:float,AFOVCurve:UCurveFloat)
+---@field SwitchRearSightTimelineFinish:fun(TargetRearSightSocketIndex:int32)
+---@field SwitchRearSightTimelineUpdate:fun(alpha:float)
+---@field IsUseCameraProcess:fun():int32
+---@field CheckPawnIsAutonomousOrObTarget:fun():bool
+---@field IsWeaponSightByWeapon:fun(weapon:ASTExtraShootWeapon):bool
+---@field SetWeaponSightState:fun(weapon:ASTExtraShootWeapon,state:bool)
+---@field IsWeaponSight:fun():bool
+---@field HaveWeaponSight:fun():bool
+---@field HandleScopeMeshLoaded:fun(type:EWeaponAttachmentSocketType)
+---@field AngledSightMove:fun(param:FDollyZoomParam,SourceLoc:FVector,TargetLoc:FVector,alpha:float,WeaponMesh:UMeshComponent,bSyncToPawn:bool)
+---@field HaveAngledSightBySlot:fun(Slot:ESurviveWeaponPropSlot):bool
+---@field HaveAngledSight:fun():bool
+---@field IsCurWeaponAttachedAngledSight:fun():bool
+---@field IsUseZoomScope:fun():bool
+---@field GetScopeZoomValue:fun(WeaponID:int32,ScopeID:int32):float
+---@field GetScopeZoomKey:fun(WeaponID:int32,ScopeID:int32):FName
+---@field InitScopeZoom:fun(WeaponID:int32,ScopeID:int32)
+---@field SwitchScopeMeshAnim:fun(type:EScopeMeshAnimType)
+---@field UpdateScopeCameraOffsets:fun(param:FDollyZoomParam,IsAngledSight:bool,Alpha:float):FDollyZoomParam
+---@field ApplyDollyZoomParam:fun(param:FDollyZoomParam,bSyncToPawn:bool)
+---@field GetScopeFov:fun(shootWeapon:ASTExtraShootWeapon,bIsAngled:bool):float
+---@field ScopeZoomUpdate:fun(NewZoomValue:float)
+---@field SetNearClipPlane:fun(EnableNearClip:bool)
+---@field ShowAngledSightTPPMaterial:fun(forceADSState:bool):float
+---@field SwitchAngledSightConfigMaterial:fun(forceSwitch:bool):float
+---@field ShowReflectorSightTPPMaterial:fun(forceADSState:bool):float
+---@field SwitchSightConfigMaterial:fun():float
+---@field GetScopeCameraAttachTarget:fun(IsAngled:bool):UMeshComponent
+---@field SetWeaponAngledSightState:fun(weapon:ASTExtraShootWeapon,state:bool)
+---@field IsAngledSightBySlot:fun(Slot:ESurviveWeaponPropSlot):bool
+---@field IsAngledSight:fun():bool
+---@field SwitchVehicleShootWeapon:fun(ThirdPersonSpringArm:UCustomSpringArmComponent,OldVehWeapon:ASTExtraShootWeapon,NewVehWeapon:ASTExtraShootWeapon)
+---@field GetScopeAimCameraSocketName:fun():FName
+---@field FindCurAimProcess:fun(InShootWeapon:ASTExtraShootWeapon):UAimProcess
+---@field ScopeNotHandFold:fun()
+---@field ScopeHandFold:fun()
+---@field ScopeTimelineUpdate:fun(alpha:float):bool
+---@field ScopeInterrupt:fun(NewType:ESTEScopeType,ForceInterrupt:bool)
+---@field ErrorReport:fun(ExceptionType:FString,StackStr:FString,DetailStr:FString)
+---@field ScopeInContinue:fun()
+---@field IsRPGScopeIn:fun():bool
+---@field ScopeInAfterTimeline:fun()
+---@field Scoping:fun(NewType:ESTEScopeType)
+---@field ScopeOut:fun(NewType:ESTEScopeType)
+---@field ScopeIn:fun(NewType:ESTEScopeType):bool
+---@field OnLoadAimProcess:fun()
+---@field OnLoadCharacter:fun(InCharacter:ASTExtraBaseCharacter)
+---@field OnControllerIsLoad:fun(InController:ASTExtraPlayerController)
+---@field LoadAimProcess:fun()
+---@field PreLoadAimProcess:fun()
+---@field bIsBoltAction bool
+---@field SwitchVehicleWeaponDelegate ULuaMulticastDelegateSwitchVehicleWeaponDelegate
+---@field TempScopeType ESTEScopeType
+---@field pawn ASTExtraPlayerCharacter
+---@field FirstPersonCameraSocketName FName
+---@field ScopeAimCameraSocketName FName
+---@field FPPSocketName FName
+---@field BoltActionCurveName FName
+---@field AimProcessList ULuaArrayHelper
+---@field AimProcessClassList ULuaArrayHelper
+---@field ScopeZoomSpringArmLength float
+---@field ScopeZoomAlpha float
+---@field ScopeZoomSpeed float
+---@field ScopeMaterials ULuaMapHelper
+---@field CurrentPlayAnimIndex int32
+---@field bUseScopeZoomValue bool
+---@field ScopeZoomValueUpdateInterval float
+---@field ZoomScopeParam FDollyZoomParam
+---@field ScopeZoomFovCurveMap ULuaMapHelper
+---@field WeaponAngledSightState ULuaMapHelper
+---@field NearClipCameraAimMode int32
+---@field WeaponSightState ULuaMapHelper
+---@field _AvatarComp UCharacterAvatarComponent
+---@field InScopeInProcess bool
+---@field FreeFallSpringArmParam FSpringArmParams
+---@field OpeningSpringArmParam FSpringArmParams
+---@field TPPSpringArmParam FSpringArmParams
+---@field FPPSpringArmParam FSpringArmParams
+---@field ShoulderSpringArmParam FSpringArmParams
+---@field AIMSpringArmParam FSpringArmParams
+---@field ADSCurve UCurveFloat
+---@field SightAngledCurve UCurveFloat
+---@field SourceScopeAimCameraSocketName FName
+---@field TargetScopeAimCameraSocketName FName
+---@field ADSModify FCameraModifyData
+---@field VehWeaponADSModify FCameraModifyData
+---@field MaterialID int32
+---@field bShow bool
+---@field LODIndex int32
+---@field DeviceQualityLevel int32
+---@field X8ScopeID int32
+---@field X8ScopeIDTracker int32
+---@field CompoundBowAddtiveFOVSpeed float
+---@field CompoundBowAddtiveFOV float
+---@field CompoundBowAddtiveFOVCur float
+---@field CurTimeLineUpdateAlpha float
+---@field CurTimeAddtive float
+---@field SourceAddtiveFOV float
+---@field AddtiveDelayTime float
+---@field AddtiveFOVCurve UCurveFloat
+---@field CurRealParam FDollyZoomParam
+---@field CompoundBowAddtiveParam FDollyZoomParam
+---@field bAwayUseCachedBoneLocation bool
+---@field bDisableScopeBoltInFallState bool
+---@field bDisableScopeBoltToProne bool
+---@field bNeedResetCameraLocation bool
+---@field BoltUseCachedBoneName FName
+---@field BoltCurveValue float
+---@field bUseCameraSpringArmOffset bool
+---@field CameraSpringArmOffset FVector
+---@field PrintTimeDefault float
+---@field PrintTime float
+---@field AngledSightID int32
+---@field CacheScopeSightType ESightType
+---@field bNeedReportFOV bool

@@ -1,0 +1,4 @@
+---@class UItemTableDisplayConfig:UDataAsset
+---@field CommonDisplayColumns ULuaArrayHelper
+---@field ItemTableDisplayInfoMap ULuaMapHelper
+---@field ViewFilterConfig UClass

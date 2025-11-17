@@ -1,0 +1,7 @@
+---@class UAvatarBehaviorFeature_PlayClothEffect:UAvatarBehaviorFeature_UtilFuncLayer
+---@field HandleKillSomeOneEventByPCDelegate:fun(KillNum:int32)
+---@field HandleKillSomeOneEventByPSDelegate:fun(KillNum:int32)
+---@field HandleKillSomeOneEvent:fun(KillNum:int32)
+---@field IsInWater:fun():bool
+---@field PlayClothEffectBehaviorParam FPlayClothEffectBehaviorParam
+---@field ParticleSystemComponents ULuaMapHelper

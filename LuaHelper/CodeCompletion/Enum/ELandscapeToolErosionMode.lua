@@ -1,0 +1,5 @@
+---@class ELandscapeToolErosionMode
+---@field Invalid int32
+---@field Both int32
+---@field Raise int32
+---@field Lower int32

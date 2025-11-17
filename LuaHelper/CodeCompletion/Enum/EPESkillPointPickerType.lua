@@ -1,0 +1,4 @@
+---@class EPESkillPointPickerType
+---@field E_PESKILL_PointPicker_Circle int32
+---@field E_PESKILL_PointPicker_StaticMesh int32
+---@field E_PESKILL_PointPicker_SkeletalMesh int32

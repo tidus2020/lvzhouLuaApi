@@ -1,0 +1,5 @@
+---@class FUGCMobilePreviewMaterialReselectConfig_StaticSwitch
+---@field DefaultDitherMaterial UMaterialInterface
+---@field StaticSwitchParam FName
+---@field TargetValue bool
+---@field CondAchievedDitherMaterial UMaterialInterface

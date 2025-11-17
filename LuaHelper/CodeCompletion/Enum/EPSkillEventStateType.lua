@@ -1,0 +1,3 @@
+---@class EPSkillEventStateType
+---@field EPSkillEventStateType_Satisfied int32
+---@field EPSkillEventStateType_UnSatisfied int32

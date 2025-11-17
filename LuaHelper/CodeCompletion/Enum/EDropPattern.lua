@@ -1,0 +1,3 @@
+---@class EDropPattern
+---@field DropToGround int32
+---@field SnapToGround int32

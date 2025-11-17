@@ -1,0 +1,2 @@
+---@class FUAETransitionState
+---@field StateName FString

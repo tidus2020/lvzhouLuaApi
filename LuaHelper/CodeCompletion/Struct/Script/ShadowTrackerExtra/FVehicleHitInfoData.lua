@@ -1,0 +1,5 @@
+---@class FVehicleHitInfoData
+---@field fTime float
+---@field fHitTimes float
+---@field fHitVehicleDamage float
+---@field fHitCharacterDamage float

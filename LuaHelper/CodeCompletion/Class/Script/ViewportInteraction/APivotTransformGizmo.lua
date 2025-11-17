@@ -1,0 +1,8 @@
+---@class APivotTransformGizmo:ABaseTransformGizmo
+---@field UniformScaleGizmoHandleGroup UUniformScaleGizmoHandleGroup
+---@field TranslationGizmoHandleGroup UPivotTranslationGizmoHandleGroup
+---@field ScaleGizmoHandleGroup UPivotScaleGizmoHandleGroup
+---@field PlaneTranslationGizmoHandleGroup UPivotPlaneTranslationGizmoHandleGroup
+---@field RotationGizmoHandleGroup UPivotRotationGizmoHandleGroup
+---@field StretchGizmoHandleGroup UStretchGizmoHandleGroup
+---@field LastDraggingHandle UActorComponent

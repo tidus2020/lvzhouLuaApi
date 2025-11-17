@@ -1,0 +1,4 @@
+---@class EMoveToEndAction
+---@field ReturnStart int32
+---@field Loop int32
+---@field Revert int32

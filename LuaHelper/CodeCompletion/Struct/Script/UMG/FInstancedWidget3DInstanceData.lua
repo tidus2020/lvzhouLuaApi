@@ -1,0 +1,2 @@
+---@class FInstancedWidget3DInstanceData
+---@field Transform FMatrix

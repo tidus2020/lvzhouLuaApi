@@ -1,0 +1,1 @@
+---@class BP_Other_M79SmokeGrenadeLauncher_BattleItemHandle_ZYZT_Lobby_C:UBackpackWeaponHandle

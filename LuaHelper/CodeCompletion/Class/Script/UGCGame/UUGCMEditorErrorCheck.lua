@@ -1,0 +1,16 @@
+---@class UUGCMEditorErrorCheck:UObject
+---@field GetErrorCodeContent:fun(ErrorCode:int32):FString
+---@field HasWarnings:fun():bool
+---@field ClearLogs:fun()
+---@field AddLogWithTemplate:fun(Inf:FUGCMCheckUnitInf):FUGCMCheckUnitInf
+---@field FlushCache:fun()
+---@field AddToCache:fun(InError:FUGCMCheckUnitInf)
+---@field RemoveObjCheckRst:fun(InObj:UObject)
+---@field RemoveLog:fun(Inf:FUGCMCheckUnitInf):FUGCMCheckUnitInf
+---@field AddLog:fun(Inf:FUGCMCheckUnitInf):FUGCMCheckUnitInf
+---@field RemoveRecord:fun(InCheckName:FName)
+---@field AddRecord:fun(InLogInf:FUGCMCheckUnitInf):FUGCMCheckUnitInf
+---@field CheckObject:fun(InObj:UObject,CheckTitle:FString,FlushImmediately:bool):bool
+---@field CachedCheckRstWithObj ULuaArrayHelper
+---@field CachedCheckRstWithoutObj ULuaMapHelper
+---@field LCachedCheckRst ULuaArrayHelper

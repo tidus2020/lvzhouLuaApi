@@ -1,0 +1,4 @@
+---@class UAnimCompress_RemoveTrivialKeys:UAnimCompress
+---@field MaxPosDiff float
+---@field MaxAngleDiff float
+---@field MaxScaleDiff float

@@ -1,0 +1,4 @@
+---@class UInGameAdManager:UPlatformInterfaceBase
+---@field bShouldPauseWhileAdOpen uint8
+---@field ClickedBannerDelegates ULuaArrayHelper
+---@field ClosedAdDelegates ULuaArrayHelper

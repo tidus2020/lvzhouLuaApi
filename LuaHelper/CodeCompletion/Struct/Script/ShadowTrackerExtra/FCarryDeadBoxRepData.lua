@@ -1,0 +1,4 @@
+---@class FCarryDeadBoxRepData
+---@field CarringState ECarringState
+---@field PutDownLocOffset FVector
+---@field Dirty uint8

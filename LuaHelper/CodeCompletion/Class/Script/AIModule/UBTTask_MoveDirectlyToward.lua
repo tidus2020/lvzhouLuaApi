@@ -1,0 +1,4 @@
+---@class UBTTask_MoveDirectlyToward:UBTTask_MoveTo
+---@field bDisablePathUpdateOnGoalLocationChange uint8
+---@field bProjectVectorGoalToNavigation uint8
+---@field bUpdatedDeprecatedProperties uint8

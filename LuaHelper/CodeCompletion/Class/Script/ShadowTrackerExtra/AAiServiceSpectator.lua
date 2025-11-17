@@ -1,0 +1,13 @@
+---@class AAiServiceSpectator:ADefaultPawn
+---@field OnTargetCharaChange:fun(TarGet:ACharacter)
+---@field OnRep_ControllerPitch:fun()
+---@field OnRep_WatchTarget:fun()
+---@field OnRep_InfoList:fun()
+---@field OffsetFromTarget FVector
+---@field OffsetRotation FRotator
+---@field InterpPitchSpeed float
+---@field AiServiceWidgetClass UClass
+---@field InfoList ULuaArrayHelper
+---@field WatchTarget ACharacter
+---@field ControllerPitch float
+---@field DebugUI UAiServiceWidget

@@ -1,0 +1,8 @@
+---@class UCompareCustomCondition:UCompareBaseCondition
+---@field GetActionCount:fun():int32
+---@field Event_GetConditionInfo:fun(OutString:FString):FString
+---@field CalculateConditionResult:fun(InDeltaTime:float):ECompareConditionResult
+---@field bIsPickParam bool
+---@field bDoActionRemove bool
+---@field ConditionInstanceList ULuaArrayHelper
+---@field ActionInstanceList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class UAppleARKitAnchor:UObject
+---@field GetTransform:fun():FTransform
+---@field Identifier FGuid

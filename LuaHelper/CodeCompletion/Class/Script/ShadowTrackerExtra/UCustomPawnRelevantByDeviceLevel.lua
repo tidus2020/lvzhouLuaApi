@@ -1,0 +1,14 @@
+---@class UCustomPawnRelevantByDeviceLevel:UActorComponent
+---@field OnPlayerClientDeviceInfoReceived:fun(PC:ASTExtraPlayerController)
+---@field SetCharacterPriority:fun(Character:ACharacter,Priority:int32)
+---@field ClearCharacters:fun()
+---@field RemoveCharacter:fun(Character:ACharacter)
+---@field AddCharacter:fun(Character:ACharacter)
+---@field LowDeviceMaxRelevantNum int32
+---@field MiddleDeviceMaxRelevantNum int32
+---@field HighDeviceMaxRelevantNum int32
+---@field bReplace bool
+---@field Characters ULuaSetHelper
+---@field CharacterPriorityMap ULuaMapHelper
+---@field RelevantCharacterMap ULuaMapHelper
+---@field ListeningDeviceInfoReceivedControllers ULuaArrayHelper

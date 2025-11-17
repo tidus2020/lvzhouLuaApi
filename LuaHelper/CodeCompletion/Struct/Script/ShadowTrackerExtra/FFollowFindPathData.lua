@@ -1,0 +1,9 @@
+---@class FFollowFindPathData
+---@field ForceIdleToMoveDistance float
+---@field AcceptanceRadius float
+---@field bIncludesAgentRadius bool
+---@field FindPathIntervalTime float
+---@field CheckPathLength FVector2D
+---@field CheckPathTooLongMultiplier float
+---@field RePathDistance float
+---@field RePathAngle float

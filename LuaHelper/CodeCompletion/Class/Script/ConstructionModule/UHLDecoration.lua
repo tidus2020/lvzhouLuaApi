@@ -1,0 +1,71 @@
+---@class UHLDecoration:UObject
+---@field CheckAndCorrectParentID:fun(StructureInstanceIDs:ULuaArrayHelper):bool
+---@field IsBatchDecorationNumPermitted:fun(DecoNum:int32):bool
+---@field UpdateBatchedPlacementDecorationParentID:fun(InstanceID:int32,NewParentid:int32):bool
+---@field GetHash:fun():int32
+---@field InitAllChildren:fun(ParentMap:ULuaMapHelper)
+---@field GetDecorationParentInsID:fun(InInsID:int32):int32
+---@field IterateDecorationNum:fun(bAdd:bool,AssetID:int32)
+---@field IsDecoration:fun(AssetID:int32):bool
+---@field DoesContainBlueprintData:fun(BlueprintCode:FString):bool
+---@field TestGetBlueprintPreviewDataSource:fun(OutDecorations:ULuaArrayHelper):ULuaArrayHelper
+---@field UpdateBlueprintDecorationParenID:fun(RealInstanceID:int32,NewParentid:int32):bool
+---@field AcceptDecorationFromBlueprint:fun(NewDeco:FHLDecorationData):FHLDecorationData
+---@field ExtractDecorationFromBlueprintCode:fun(BlueprintCode:FString,InDecorations:ULuaArrayHelper):ULuaArrayHelper
+---@field ExtractDecorationFromGDecoration:fun(InDecorations:ULuaArrayHelper)
+---@field IsSameGDecoration:fun(OtherGDecoration:ULuaMapHelper):bool
+---@field GetGDecorations:fun(ReturnValue:ULuaMapHelper)
+---@field GetDecorationsBuildingIdList:fun(InBuildingIdList:ULuaMapHelper):ULuaMapHelper
+---@field GetDecorationsNum:fun():int32
+---@field GetInteractiveStateByInstanceID:fun(InInstanceID:int32):uint8
+---@field GetBuildingIDByInstanceID:fun(InInstanceID:int32):int32
+---@field GetDecorationPlayerUID:fun(InInsID:int32):int64
+---@field GetTempDecoration:fun(InstanceID:int32,Decoration:FHLDecorationData):bool,FHLDecorationData
+---@field IsEmptyValidData:fun(InTileIndex:int32):bool
+---@field GetTempTileIndex:fun(instance_id:int32):int32
+---@field GetDecorationTile:fun(InInsID:int32):int32
+---@field FindTheParentRootInsideTheInstanceIDList:fun(InInstanceID:int32,ParentPathInstanceIDList:ULuaArrayHelper,InInstanceIDList:ULuaArrayHelper):int32,ULuaArrayHelper
+---@field GetDecorationInstanceIDsByBuildingID:fun(InBuildingID:int32):ULuaArrayHelper
+---@field GetDecoration:fun(InstanceID:int32,Decoration:FHLDecorationData):bool
+---@field ContainValidDecorationData:fun(InInsID:int32):bool
+---@field AddChildToStructureParent:fun(NewParentID:int32,ChildInstanceID:int32)
+---@field AddChildToDecorationParent:fun(NewParentID:int32,ChildInstanceID:int32)
+---@field RemoveChildFromStructureParent:fun(OldParentID:int32,OldChildInstanceID:int32)
+---@field RemoveChildFromDecorationParent:fun(OldParentID:int32,OldChildInstanceID:int32)
+---@field HasChild:fun(InstanceID:int32):bool
+---@field GetDecoChildsListRecursively:fun(InstanceID:int32,RelatedChildsList:ULuaArrayHelper):ULuaArrayHelper
+---@field GetChildsListRecursively:fun(InstanceID:int32,RelatedChildsList:ULuaArrayHelper,SearchedIDs:ULuaArrayHelper):ULuaArrayHelper:ULuaArrayHelper
+---@field GetChildsList:fun(InstanceID:int32,ChildsList:ULuaArrayHelper):ULuaArrayHelper
+---@field RejectStructureParentRemove:fun(ChildList:ULuaArrayHelper)
+---@field AcceptStructureParentRemove:fun(ChildList:ULuaArrayHelper)
+---@field HandleStructureParentRemove:fun(ChildList:ULuaArrayHelper)
+---@field HasPendingBuilding:fun():bool
+---@field LogDataByInstanceIDList:fun(InInstanceIDs:ULuaArrayHelper)
+---@field LogChildAndParentIDs:fun()
+---@field LogAllData:fun()
+---@field ContainValidData:fun(InTileIndex:int32):bool
+---@field GetAllComponentsMeta:fun():ULuaArrayHelper
+---@field CollectAllValidTileIndices:fun(OutTileIndices:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field RejectDecorationOperation:fun(InInsID:int32)
+---@field AcceptDecorationOperation:fun(InInsID:int32,InRealInsID:int32)
+---@field CheckHasDecorationAndReport:fun(InInsID:int32):bool
+---@field HandleDecorationOpr_Recycle:fun(InInsID:int32,OutAffected:ULuaArrayHelper):EHLErrorCode,ULuaArrayHelper
+---@field HandleDecorationOpr_Replace:fun(InDeco:FHLDecorationData,OutAffected:ULuaArrayHelper):EHLErrorCode,FHLDecorationData,ULuaArrayHelper
+---@field HandleDecorationOpr_Modify:fun(InDeco:FHLDecorationData,OutAffected:ULuaArrayHelper):EHLErrorCode,FHLDecorationData,ULuaArrayHelper
+---@field HandleDecorationOpr_Add:fun(NewDeco:FHLDecorationData,OutAffected:ULuaArrayHelper):EHLErrorCode,FHLDecorationData,ULuaArrayHelper
+---@field CanOperateDecoration:fun(Op:uint8,Deco:FHLDecorationData,Height:float,bSkipInInsIDCheck:bool):EHLErrorCode
+---@field GenerateBuildingLocally:fun()
+---@field PostInitGData:fun(ObserverHomeActor:AObserverHomeActor)
+---@field InitForBlueprintConstruction:fun(InWorld:UWorld,InHomelandData:UHomelandData)
+---@field Init:fun(InWorld:UWorld,InConstrainI:UHLConstrain,InHomelandData:UHomelandData,InAnchor:FVector,InHomeRotate:float)
+---@field CollectedBlueprintData ULuaMapHelper
+---@field GDecorationData ULuaMapHelper
+---@field DecorationTileLookupTable ULuaMapHelper
+---@field PendingDecorationCachedList ULuaMapHelper
+---@field IConstrain UHLConstrain
+---@field DecorationCount int32
+---@field HomelandData UHomelandData
+---@field World UWorld
+---@field WorldParallelismID int64
+---@field Anchor FVector
+---@field HomeRotate float

@@ -1,0 +1,5 @@
+---@class ELinearConstraintMotion
+---@field LCM_Free int32
+---@field LCM_Limited int32
+---@field LCM_Locked int32
+---@field LCM_MAX int32

@@ -1,0 +1,32 @@
+---@class BP_EmergencyCall_C:AEmergencyCallActor
+---@field BreakAwayFlyingMates:fun(Leader:ASTExtraBaseCharacter)
+---@field BPTlogAirPlaneRoute:fun()
+---@field CanShowBuildingTips:fun(GISParam:FGISCCF_Param):bool
+---@field UserConstructionScript:fun()
+---@field GoToFlyDIspatcher__DelegateSignature:fun()
+---@field Flying_Sequence UActorSequenceComponent
+---@field AkComponent UAkComponent
+---@field Camera UCameraComponent
+---@field STExtraVehicleSpringArm USTExtraVehicleSpringArmComponent
+---@field ChildActor3 UChildActorComponent
+---@field ChildActor2 UChildActorComponent
+---@field ChildActor1 UChildActorComponent
+---@field ChildActor0 UChildActorComponent
+---@field SubBag_BR UStaticMeshComponent
+---@field SubBag_BL UStaticMeshComponent
+---@field SubBag_FR UStaticMeshComponent
+---@field SubBag_FL UStaticMeshComponent
+---@field GISActorComponentBase UGISActorComponentBase
+---@field BoxTrigger UBoxComponent
+---@field SecondStage_Sequence UActorSequenceComponent
+---@field FirstStage_Sequence UActorSequenceComponent
+---@field Building_Sequence UActorSequenceComponent
+---@field Balloon USkeletalMeshComponent
+---@field Parabag USkeletalMeshComponent
+---@field Fultonbag UStaticMeshComponent
+---@field BoxCollision UBoxComponent
+---@field RopeGroupBones ULuaArrayHelper
+---@field SeatBones ULuaArrayHelper
+---@field ChildActorArray ULuaArrayHelper
+---@field OwnerController ASTExtraPlayerController
+---@field GoToFlyDIspatcher ULuaMulticastDelegate

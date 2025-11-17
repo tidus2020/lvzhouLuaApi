@@ -1,0 +1,4 @@
+---@class UVehicleTriggerComponent:USceneComponent
+---@field TriggerRadius float
+---@field TriggerInterval float
+---@field MaxAllowedValidationDiff float

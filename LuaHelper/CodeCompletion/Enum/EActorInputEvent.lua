@@ -1,0 +1,7 @@
+---@class EActorInputEvent
+---@field IE_Pressed int32
+---@field IE_Released int32
+---@field IE_Repeat int32
+---@field IE_DoubleClick int32
+---@field IE_Axis int32
+---@field IE_MAX int32

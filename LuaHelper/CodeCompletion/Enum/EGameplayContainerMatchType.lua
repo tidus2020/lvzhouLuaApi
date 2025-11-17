@@ -1,0 +1,3 @@
+---@class EGameplayContainerMatchType
+---@field Any int32
+---@field All int32

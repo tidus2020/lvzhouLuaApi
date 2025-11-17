@@ -1,0 +1,12 @@
+---@class FPhysAssetCreateParams
+---@field MinBoneSize float
+---@field MinWeldSize float
+---@field GeomType EPhysAssetFitGeomType
+---@field VertWeight EPhysAssetFitVertWeight
+---@field bAutoOrientToBone bool
+---@field bCreateJoints bool
+---@field bWalkPastSmall bool
+---@field bBodyForAll bool
+---@field AngularConstraintMode EAngularConstraintMotion
+---@field HullAccuracy float
+---@field MaxHullVerts int32

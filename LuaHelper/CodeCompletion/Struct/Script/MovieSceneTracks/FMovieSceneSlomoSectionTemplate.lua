@@ -1,0 +1,2 @@
+---@class FMovieSceneSlomoSectionTemplate
+---@field SlomoCurve FRichCurve

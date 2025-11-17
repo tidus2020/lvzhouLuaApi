@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnActorLimitRegisterDelegate
+---@field Add:fun(Callback:fun(TargetActor:AActor,TargetKeyName:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TargetActor:AActor,TargetKeyName:FString),DelegateWrapper:UObject)

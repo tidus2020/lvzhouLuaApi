@@ -1,0 +1,13 @@
+---@class UBTTask_Mob_FindAEscapePos:UBTTaskNode
+---@field EscapeFromBBKey FBlackboardKeySelector
+---@field OutEscapePos FBlackboardKeySelector
+---@field MinEscapeDistance float
+---@field MaxEscapeDistance float
+---@field EscapeAreaAngle float
+---@field MaxSearchTime float
+---@field TraceHeightOffset float
+---@field bDoOnlyStaticTrace bool
+---@field bDoWaterTest bool
+---@field bLimitPosInOwnerLivingRange bool
+---@field bDebugDraw bool
+---@field DebugDrawPointTime float

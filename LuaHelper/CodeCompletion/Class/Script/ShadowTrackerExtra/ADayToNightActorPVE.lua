@@ -1,0 +1,12 @@
+---@class ADayToNightActorPVE:AActor
+---@field SetPVENightVisionOpen:fun(bOpen:bool)
+---@field BP_PVEOnExitNightEvent:fun()
+---@field BP_PVEOnEnterNightEvent:fun()
+---@field BP_PVEClientOnFireEvent:fun(eventID:int32,EventParam:int32)
+---@field PVEFireEvent:fun(eventID:int32,EventParam:int32)
+---@field PVETrytoFireEvent:fun(eventID:int32)
+---@field GetWeatherPlayTime:fun():float
+---@field DelayCountDownWeatherTime float
+---@field ClientSyncTime float
+---@field EventConfigs ULuaArrayHelper
+---@field LevelSequenceActor ALevelSequenceActor

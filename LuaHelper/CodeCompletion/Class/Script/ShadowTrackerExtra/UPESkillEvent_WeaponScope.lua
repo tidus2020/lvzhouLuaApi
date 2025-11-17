@@ -1,0 +1,4 @@
+---@class UPESkillEvent_WeaponScope:UPESkillEvent_WeaponBase
+---@field OnPersistCompDynamicStateExit:fun(PersistComp:UPersistBaseComponent,State:FGameplayTag)
+---@field OnPersistCompDynamicStateEnter:fun(PersistComp:UPersistBaseComponent,State:FGameplayTag)
+---@field bListenScopeIn bool

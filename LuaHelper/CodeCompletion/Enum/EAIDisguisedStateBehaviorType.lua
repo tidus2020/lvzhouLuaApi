@@ -1,0 +1,6 @@
+---@class EAIDisguisedStateBehaviorType
+---@field None int32
+---@field Stand int32
+---@field RunCircle int32
+---@field Deliver int32
+---@field ToNormal int32

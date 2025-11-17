@@ -1,0 +1,6 @@
+---@class EComparisonTolerance
+---@field Zero int32
+---@field Low int32
+---@field Medium int32
+---@field High int32
+---@field Custom int32

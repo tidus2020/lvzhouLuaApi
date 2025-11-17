@@ -1,0 +1,6 @@
+---@class ELandscapeMaterialBakingType
+---@field BaseColor int32
+---@field BaseColor_Normal int32
+---@field BaseColor_Normal_PackedRM int32
+---@field BaseColor_Normal_Specular int32
+---@field Count int32

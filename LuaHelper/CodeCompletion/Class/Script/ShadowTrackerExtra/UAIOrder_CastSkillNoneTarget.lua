@@ -1,0 +1,2 @@
+---@class UAIOrder_CastSkillNoneTarget:UAIOrder
+---@field SkillIndex int32

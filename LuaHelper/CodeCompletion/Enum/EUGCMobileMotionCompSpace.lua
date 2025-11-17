@@ -1,0 +1,3 @@
+---@class EUGCMobileMotionCompSpace
+---@field Local int32
+---@field World int32

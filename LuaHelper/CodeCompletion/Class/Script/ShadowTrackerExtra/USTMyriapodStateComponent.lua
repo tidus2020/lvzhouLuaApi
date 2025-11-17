@@ -1,0 +1,2 @@
+---@class USTMyriapodStateComponent:UVehicleComponent
+---@field MyriapodStateType EHorseBehaviorType

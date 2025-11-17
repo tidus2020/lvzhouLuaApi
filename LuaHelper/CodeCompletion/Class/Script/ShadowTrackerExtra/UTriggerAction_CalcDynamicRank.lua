@@ -1,0 +1,2 @@
+---@class UTriggerAction_CalcDynamicRank:UTriggerAction
+---@field GameModeTeam ABattleRoyaleGameModeTeam

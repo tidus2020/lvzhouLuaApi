@@ -1,0 +1,4 @@
+---@class FBeamEmitterData
+---@field BeamEmitterIndex int32
+---@field TargetIndex int32
+---@field SourceIndex int32

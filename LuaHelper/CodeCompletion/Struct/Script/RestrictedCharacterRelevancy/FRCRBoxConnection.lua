@@ -1,0 +1,3 @@
+---@class FRCRBoxConnection
+---@field IndexList ULuaArrayHelper
+---@field GroupList ULuaArrayHelper

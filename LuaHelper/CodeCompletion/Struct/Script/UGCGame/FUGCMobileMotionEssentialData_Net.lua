@@ -1,0 +1,6 @@
+---@class FUGCMobileMotionEssentialData_Net
+---@field MotionWorldTime float
+---@field EventSequence uint8
+---@field WaitHandleEvent ULuaArrayHelper
+---@field StartStopData ULuaArrayHelper
+---@field KernelData FUGCMobileMotionKernelFlowData_Net

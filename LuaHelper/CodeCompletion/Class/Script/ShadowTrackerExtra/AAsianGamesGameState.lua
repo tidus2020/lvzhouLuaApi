@@ -1,0 +1,82 @@
+---@class AAsianGamesGameState:ASTExtraGameStateBase
+---@field BP_AsianSpecialTargetDestroy:fun(TargetType:int32,Points:int32,TeamID:int32)
+---@field RealTimeVehiclePositionTlog:fun()
+---@field RealTimePlayerPositionTlog:fun()
+---@field RealTimeParachuteTlog:fun(PlayerKey:int64)
+---@field RealTimeGuidePointTeamTlog:fun(TeamChangeStageInfo:FTeamChangeStageInfo)
+---@field GetCorrectPreAKEvent:fun(index:int32):FString
+---@field GetCorrectAKEvent:fun(index:int32):FString
+---@field OnAllPlayerLeavePlane:fun()
+---@field GMOnSpecialTargetStageDelegate:fun(Stage:int32)
+---@field BroadcastFirstOverTeam:fun(TeamID:int32)
+---@field BroadcastMatchStage:fun(Stage:int32,CheckPointID:uint8,TeamID:int32)
+---@field BroadcastTeamMatchStage:fun(Stage:int32,CheckPointID:uint8,TeamID:int32)
+---@field BroadcastTeamMatchStageScore:fun(Stage:int32,CheckPointID:uint8,TeamID:int32)
+---@field BP_CreateTrigTimerHandle:fun(Stage:int32,DelayTime:int32)
+---@field CreateTrigTimerHandle:fun(Stage:int32,DelayTime:int32)
+---@field SpecialTargetStageDelegate__DelegateSignature:fun(Stage:int32)
+---@field ReceiveMulticastRPCClientTips:fun(ID:int32,Path:FString)
+---@field MulticastRPCClientTips:fun(ID:int32,Path:FString)
+---@field OnRep_CurSubdivisionIndex:fun()
+---@field OnRep_SpecialTargetStageCountDown:fun()
+---@field GetTeamInfoByTeamID:fun(TeamID:int32,TeamInfo:FAsianTeamInfo):bool,FAsianTeamInfo
+---@field OnRep_TeamInfoHighFrequency:fun()
+---@field OnRep_TeamInfoLowFrequency:fun()
+---@field OnRep_TeamCurrentInfo:fun()
+---@field GetTeamColor:fun(TeamID:int32):EAsianGamesTeamColor
+---@field IsTeamMatchOver:fun(TeamID:int32):bool
+---@field IsPersonMatchOver:fun(PlayerKey:int64):bool
+---@field GetTeamStage:fun(TeamID:int32):uint8
+---@field GetSinglePenaltyScore:fun(TeamID:int32):int32
+---@field GetTeamTotalPoints:fun(TeamID:int32):int32
+---@field GetTeamCurrentPoints:fun(TeamID:int32):int32
+---@field GetTeamColorByController:fun(PC:ASTExtraPlayerController):EAsianGamesTeamColor
+---@field TeamChangeStage:fun(TeamChangeStageInfo:FTeamChangeStageInfo)
+---@field TeamMatchOver:fun(TeamID:int32)
+---@field PersonMatchOver:fun(PlayerKey:int64)
+---@field TeamIncreasePoints:fun(TeamID:int32,Points:int32,TeamMatchStage:int32)
+---@field GetTeamNeedTargetScore:fun(TeamID:int32):int32
+---@field OnRep_MatchTime:fun()
+---@field AsianSpecTargetDestroyDelegate__DelegateSignature:fun(Type:int32,Points:int32,TeamID:int32)
+---@field AsianGameSpecialTargetDelegate__DelegateSignature:fun(Stage:int32)
+---@field AsianGamesTeamStateDelegate__DelegateSignature:fun(TeamID:int32)
+---@field OnWeaponBulletHitDelegate__DelegateSignature:fun(ShootWeapon:ASTExtraShootWeapon,Bullet:ASTExtraShootWeaponBulletBase,HitInfo:FHitResult,BulletHitInfoUploadData:FBulletHitInfoUploadData)
+---@field AsianGamesMatchStageDelegate__DelegateSignature:fun(Stage:int32,CheckPointID:uint8,TeamID:int32)
+---@field AsianGamesTeamMatchStageScoreChanged ULuaMulticastDelegateAsianGamesTeamMatchStageScoreChanged
+---@field AsianGamesTeamMatchStageChanged ULuaMulticastDelegateAsianGamesTeamMatchStageChanged
+---@field AsianGamesMatchStageChanged ULuaMulticastDelegateAsianGamesMatchStageChanged
+---@field AsianGamesFirstTeamFinish ULuaMulticastDelegateAsianGamesFirstTeamFinish
+---@field AsianGamesCountDownDelegate ULuaMulticastDelegateAsianGamesCountDownDelegate
+---@field AsianSpecTargetDestroyDelegate ULuaMulticastDelegateAsianSpecTargetDestroyDelegate
+---@field MatchStartTime float
+---@field MatchTime int32
+---@field TeamOrder ULuaMapHelper
+---@field PlayerMatchOver ULuaArrayHelper
+---@field TeamMatchStageScore ULuaMapHelper
+---@field MatchStage ULuaMapHelper
+---@field ContestantsLocMarkID int32
+---@field TeamCurrentInfo ULuaArrayHelper
+---@field TeamCurrentInfoLowFrequency ULuaArrayHelper
+---@field TeamCurrentInfoHighFrequency ULuaArrayHelper
+---@field CheckPointInfos ULuaArrayHelper
+---@field AsianOnRepTeamInfo ULuaMulticastDelegateAsianOnRepTeamInfo
+---@field GMShowTargetInfoDelegate ULuaMulticastDelegateGMShowTargetInfoDelegate
+---@field MappingTeamIDAndIndex ULuaMapHelper
+---@field CitySubdivisionTrigTime ULuaArrayHelper
+---@field CitySubdivisionTrigDelayTime ULuaArrayHelper
+---@field CurSubdivisionIndex int32
+---@field SpecialTargetStageCountDown ULuaArrayHelper
+---@field StageTrigHandleList ULuaArrayHelper
+---@field bUseStaticTime bool
+---@field OnSpecialTargetStageDelegate ULuaMulticastDelegateOnSpecialTargetStageDelegate
+---@field OnWeaponBulletHitDelegate ULuaMulticastDelegateOnWeaponBulletHitDelegate
+---@field CheckPointsIDList ULuaArrayHelper
+---@field AKEventPath_SubdivisionIndex ULuaArrayHelper
+---@field Pre_AKEventPath_SubdivisionIndex ULuaArrayHelper
+---@field Tips_SubdivisionIndex ULuaArrayHelper
+---@field Pre_Tips_SubdivisionIndex ULuaArrayHelper
+---@field AthleteRealTimeTlogPeriod float
+---@field VehicleRealTimeTlogPeriod float
+---@field AthleteRealTimeTlogWaitTime float
+---@field VehicleRealTimeTlogWaitTime float
+---@field bTrainingToggle bool

@@ -1,0 +1,3 @@
+---@class FAIDebugPanelInfo
+---@field Infos ULuaArrayHelper
+---@field GlobalModeInfo FString

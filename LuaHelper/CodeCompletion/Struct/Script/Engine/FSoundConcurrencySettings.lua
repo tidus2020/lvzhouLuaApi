@@ -1,0 +1,5 @@
+---@class FSoundConcurrencySettings
+---@field MaxCount int32
+---@field bLimitToOwner uint8
+---@field ResolutionRule EMaxConcurrentResolutionRule
+---@field VolumeScale float

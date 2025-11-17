@@ -1,0 +1,2 @@
+---@class FVehicleLevelSeqIntro
+---@field TagToMountPointMap ULuaMapHelper

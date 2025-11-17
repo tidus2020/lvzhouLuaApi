@@ -1,0 +1,4 @@
+---@class EExitBehaviorReason
+---@field None int32
+---@field MoveEnd int32
+---@field InterruptInMove int32

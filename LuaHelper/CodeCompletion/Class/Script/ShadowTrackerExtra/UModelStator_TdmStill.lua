@@ -1,0 +1,1 @@
+---@class UModelStator_TdmStill:UModelStator_StillBase

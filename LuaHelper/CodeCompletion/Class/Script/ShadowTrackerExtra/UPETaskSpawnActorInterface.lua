@@ -1,0 +1,2 @@
+---@class UPETaskSpawnActorInterface:UInterface
+---@field SetInstigatorSkill:fun(Skill:UPersistEffectSkill)

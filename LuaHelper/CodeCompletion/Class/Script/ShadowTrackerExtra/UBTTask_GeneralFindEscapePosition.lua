@@ -1,0 +1,11 @@
+---@class UBTTask_GeneralFindEscapePosition:UBTTaskNode
+---@field BBKeyEscapeTarget FBlackboardKeySelector
+---@field BBKeyFoundEscapePosition FBlackboardKeySelector
+---@field retryRules ULuaArrayHelper
+---@field EscapeDistanceRange FVector2D
+---@field bEnableEscapePointReachableTest bool
+---@field bEnableMaxNavMeshDistanceCheck bool
+---@field fMaxNavMeshDistance float
+---@field bNoPartialPath bool
+---@field HeightTestOffset float
+---@field bDebug bool

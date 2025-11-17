@@ -1,0 +1,4 @@
+---@class EAvatarIntegrationDataTableType
+---@field ItemTable int32
+---@field BPTable int32
+---@field CustomFillColumnData int32

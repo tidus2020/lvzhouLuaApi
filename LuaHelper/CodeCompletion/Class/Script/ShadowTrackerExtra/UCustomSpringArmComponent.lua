@@ -1,0 +1,72 @@
+---@class UCustomSpringArmComponent:USTExtraSpringArmComponent
+---@field SetTPPUseViewTranslated:fun(InUse:bool)
+---@field CheckCameraModifyPoseData:fun()
+---@field IsCameraCurveModifyEnabled:fun(Name:FName):bool
+---@field EnableCameraCurveModify:fun(NewCurveData:FCameraOffsetCurveData,IsEnable:bool)
+---@field SwitchPerspectiveMode:fun(Mode:EPerspectiveMode)
+---@field EnterLandingHeavy:fun()
+---@field GetUsePawnControlRotation:fun():bool
+---@field GetLookRotation:fun():FRotator
+---@field SetFreeCameraPitchLimit:fun(min:float,max:float)
+---@field ResetFreeCamera:fun()
+---@field SetFreeCameraAutoReturn:fun(bEnabled:bool)
+---@field SetFreeCameraInput:fun(deltaRot:FRotator,IsShouldAdditiveDeltaRot:bool):FRotator
+---@field GetFreeCameraInput:fun():FRotator
+---@field UpdateFreeCamera:fun(DeltaTime:float)
+---@field SetShoulderCameraMode:fun(bShoulder:bool)
+---@field IsCameraDataEnable:fun(CameraDataType:ECameraDataType):bool
+---@field GetModifierByPerspectiveMode:fun(mode:EPerspectiveMode):USpringArmModifier
+---@field SetCustomCameraDataValueEnable:fun(CustomCameraData:FCameraOffsetData,IsEnable:bool)
+---@field SetCustomCameraDataEnable:fun(CustomCameraData:FCameraOffsetData,IsEnable:bool)
+---@field SetCameraDataEnableByName:fun(CameraDataName:FName,IsEnable:bool)
+---@field SetFPPCameraDataEnable:fun(CameraDataType:EFPPCameraDataType,IsEnable:bool)
+---@field SetCameraDataEnable:fun(CameraDataType:ECameraDataType,IsEnable:bool)
+---@field DelayRotationLagEnabled:fun(bEnabled:bool,Time:float)
+---@field UpdateSocketOffset:fun(DeltaTime:float)
+---@field SprintArmLengthTooShortToHiddenDelegate ULuaMulticastDelegateSprintArmLengthTooShortToHiddenDelegate
+---@field SpringArmLengthModifier1 float
+---@field bDrawDebugLineAndShap bool
+---@field PerspectiveMode EPerspectiveMode
+---@field PerspectiveModeSpringArmParamMaps ULuaMapHelper
+---@field ModifierTPP USpringArmModifierTPP
+---@field ModifierTPPTemplate UClass
+---@field ModifierFPP USpringArmModifierFPP
+---@field ModifierFPPTemplate UClass
+---@field FreeCamera USpringArmFreeCamera
+---@field FreeCameraTemplate UClass
+---@field FreeCamRotationReturnRate float
+---@field bIsShoulderMode bool
+---@field ShoulderCameraData FCameraOffsetData
+---@field bViewAtActor bool
+---@field CameraRelativeActorRot FRotator
+---@field CameraRelativeActorLoc FVector
+---@field SocketOffsetPitchHipMapIn FVector2D
+---@field SocketOffsetPitchHipMapOut FVector2D
+---@field SocketOffsetZRatioLengthMapIn FVector2D
+---@field SocketOffsetZRatioLengthMapOut FVector2D
+---@field DefaultSocketOffset FVector
+---@field SpringArmRestoreInterpSpeed float
+---@field NeedTraceHeadCollision bool
+---@field RefreshLagInUpdate bool
+---@field LandingHeavyCameraOffset UCurveVector
+---@field LandingHeavyCameraOffsetDurationTime float
+---@field LandingHeavyCameraOffsetPlaySpeed float
+---@field ResultActor AActor
+---@field bNeedAddTargetOffset bool
+---@field bIsPlayingCurveAnim bool
+---@field OffsetCountTime float
+---@field OffSetDurTime float
+---@field RevertMoveSpeed float
+---@field TargetOffsetAnimCurve UCurveVector
+---@field PrevRelativeTrans FTransform
+---@field PrevRelativeSocketLocation FVector
+---@field PrevRelativeSocketRotation FQuat
+---@field PrevCameraUseControlRotation bool
+---@field bBlocked bool
+---@field HiddenSelfSpringArmLenthThreshold float
+---@field bIsLastTickHidden bool
+---@field PreviewPerspectiveMode EPerspectiveMode
+---@field PreviewDataType ECameraDataType
+---@field PreviewNames ULuaArrayHelper
+---@field ActiveCurveModifier FCameraOffsetCurveDataModifier
+---@field bTPPUseViewTranslated bool

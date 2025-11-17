@@ -1,0 +1,4 @@
+---@class FHardPointStopJoinConfig
+---@field bIsEnabled bool
+---@field HardPointIndex int32
+---@field ActivatedTime float

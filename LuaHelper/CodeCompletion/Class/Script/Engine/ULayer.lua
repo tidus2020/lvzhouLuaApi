@@ -1,0 +1,4 @@
+---@class ULayer:UObject
+---@field LayerName FName
+---@field bIsVisible uint8
+---@field ActorStats ULuaArrayHelper

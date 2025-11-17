@@ -1,0 +1,8 @@
+---@class FCircleInfo
+---@field CurCircleIndex int32
+---@field CircleStatus ECircleStatus
+---@field OriginBlueCircle FVector
+---@field BlueCircle FVector
+---@field WhiteCircle FVector
+---@field CircleStatusStartServerTime float
+---@field CircleStatusTimespan float

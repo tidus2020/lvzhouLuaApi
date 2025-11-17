@@ -1,0 +1,11 @@
+---@class UUAESkillAction_CameraAnim:UUAESkillAction
+---@field ShouldPlayWhenSpectating:fun():bool
+---@field ResetLookInput:fun()
+---@field bLocalOnly bool
+---@field CameraAnimTemplate UCameraAnim
+---@field bResetCamera bool
+---@field bForceTPP bool
+---@field bLockCameraRotation bool
+---@field fResetCameraRotation float
+---@field bStopWhenPhaseFinished bool
+---@field bPlayWhenSpectating bool

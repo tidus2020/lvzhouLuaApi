@@ -1,0 +1,3 @@
+---@class UGameplayTagsList:UObject
+---@field ConfigFileName FString
+---@field GameplayTagList ULuaArrayHelper

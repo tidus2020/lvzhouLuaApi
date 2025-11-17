@@ -1,0 +1,7 @@
+---@class UChannelBuoyComponent:UActorComponent
+---@field TransformCurveVector UCurveVector
+---@field LoadedTransformCurveVector UCurveVector
+---@field ChannelBuoyBox AChannelBuoyBox
+---@field SpawnChannelBuoyBoxTraceStartLocation FVector
+---@field SpawnChannelBuoyBoxTraceLength float
+---@field BoxName FName

@@ -1,0 +1,2 @@
+---@class UActorFactoryEmptyActor:UActorFactory
+---@field bVisualizeActor bool

@@ -1,0 +1,5 @@
+---@class FOBViewRecordData
+---@field Timestamp FString
+---@field PlayerName FString
+---@field UID FString
+---@field OBViewType FString

@@ -1,0 +1,2 @@
+---@class FAvatarReplaceUnit
+---@field ItemIDList ULuaArrayHelper

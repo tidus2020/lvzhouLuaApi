@@ -1,0 +1,5 @@
+---@class ETaskTeamActionConditionType
+---@field ETTACT_SameArea int32
+---@field ETTACT_SameEmote int32
+---@field ETTACT_SameEmoteInSameTime int32
+---@field ETTACT_SameEmoteInSameTimeAndArea int32

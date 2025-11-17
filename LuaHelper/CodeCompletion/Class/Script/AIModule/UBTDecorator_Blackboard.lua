@@ -1,0 +1,10 @@
+---@class UBTDecorator_Blackboard:UBTDecorator_BlackboardBase
+---@field IntValue int32
+---@field FloatValue float
+---@field StringValue FString
+---@field CachedDescription FString
+---@field OperationType uint8
+---@field NotifyObserver EBTBlackboardRestart
+---@field BasicOperation EBasicKeyOperation
+---@field ArithmeticOperation EArithmeticKeyOperation
+---@field TextOperation ETextKeyOperation

@@ -1,0 +1,3 @@
+---@class FSimulatedIndoorData
+---@field ValidCacheDeltaDistSquared float
+---@field ValidCacheTimeThreshold float

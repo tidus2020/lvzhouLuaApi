@@ -1,0 +1,12 @@
+---@class UGMReplicationHelper:UObject
+---@field IsFileUpdate fun():bool
+---@field FileExists fun(FilePath:FString):bool
+---@field SelectLocalPakFiles fun():ULuaArrayHelper
+---@field ReadPakDetails fun(XmlPath:FString):ULuaArrayHelper
+---@field DownloadFileList fun(RemotePath:FString,LocalPath:FString,Delegate:ULuaDelegateDelegate)
+---@field DownloadPakFile fun(LocalPath:FString,RemotePath:FString,Delegate:ULuaDelegateDelegate)
+---@field UploadPakFile fun(LocalPath:FString,RemotePath:FString,Delegate:ULuaDelegateDelegate)
+---@field DownloadCommand fun(PlayerName:FString,Delegate:ULuaDelegateDelegate)
+---@field UploadCommand fun(PlayerName:FString,Delegate:ULuaDelegateDelegate)
+---@field LoadCommand fun(GMCommandContainers:ULuaArrayHelper):ULuaArrayHelper
+---@field SaveCommand fun(GMCommandContainers:ULuaArrayHelper):ULuaArrayHelper

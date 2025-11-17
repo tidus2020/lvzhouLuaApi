@@ -1,0 +1,6 @@
+---@class FReplayParser_GameBaseInfo
+---@field MapId int32
+---@field GameModeId int32
+---@field SubModeId int32
+---@field TeamCount int32
+---@field StartTime int64

@@ -1,0 +1,3 @@
+---@class FDropItemHistoryDataConfig
+---@field DropID int32
+---@field Count int32

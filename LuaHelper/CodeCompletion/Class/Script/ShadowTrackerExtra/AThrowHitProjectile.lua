@@ -1,0 +1,22 @@
+---@class AThrowHitProjectile:AActor
+---@field GetOwnerPawn:fun():APawn
+---@field bAimVelocity bool
+---@field SpeedCurve UCurveFloat
+---@field PitchCurve UCurveFloat
+---@field PawnMotionContributionMultiplier FVector
+---@field DisappearTime float
+---@field bShouldShowPredictLine bool
+---@field bApplyHitDamage bool
+---@field DamageTypeClass UClass
+---@field HeadDamageCurve UCurveFloat
+---@field BodyDamageCurve UCurveFloat
+---@field bHasFirstBounce bool
+---@field RootCollision UCapsuleComponent
+---@field PredictLine UPredictLineComponent
+---@field ProjectileMovement UEliteProjectileMovementComponent
+---@field ThrowHitProjectileRepMovement FThrowHitProjectileRepMovement
+---@field OwnerSkill AUTSkill
+---@field CurrentSkillGUID uint32
+---@field CachedOwnerPawn APawn
+---@field bBegunFlying bool
+---@field CachedOwnerController APlayerController

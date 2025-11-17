@@ -1,0 +1,4 @@
+---@class ECurveType
+---@field ParticleLifePercent int32
+---@field ParticleLifeTime int32
+---@field EmitLifeTime int32

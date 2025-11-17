@@ -1,0 +1,5 @@
+---@class FLanternRacingActionPerf
+---@field GamePer ESLanternRacingPerf
+---@field ExtraSkeletalMeshComTagName FName
+---@field Montage UAnimMontage
+---@field audioEvent UAkAudioEvent

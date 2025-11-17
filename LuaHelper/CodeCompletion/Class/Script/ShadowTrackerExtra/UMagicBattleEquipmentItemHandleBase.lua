@@ -1,0 +1,4 @@
+---@class UMagicBattleEquipmentItemHandleBase:UCommonBattleItemHandleBase
+---@field HandleDrop:fun(InCount:int32,Reason:EBattleItemDropReason):bool
+---@field HandlePickup:fun(ItemContainer:TScriptInterface,PickupInfo:FBattleItemPickupInfo,Reason:EBattleItemPickupReason):bool
+---@field PickupWrapperClass UClass

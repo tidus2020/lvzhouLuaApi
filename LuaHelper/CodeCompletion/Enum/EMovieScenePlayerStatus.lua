@@ -1,0 +1,9 @@
+---@class EMovieScenePlayerStatus
+---@field Stopped int32
+---@field Playing int32
+---@field Recording int32
+---@field Scrubbing int32
+---@field Jumping int32
+---@field Stepping int32
+---@field Paused int32
+---@field MAX int32

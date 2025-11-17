@@ -1,0 +1,3 @@
+---@class FSuperAIShootDistanceConfig
+---@field ShootDistance float
+---@field ShootConfigs ULuaArrayHelper

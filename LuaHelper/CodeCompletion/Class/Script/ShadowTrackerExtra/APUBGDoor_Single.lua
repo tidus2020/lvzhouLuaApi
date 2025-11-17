@@ -1,0 +1,1 @@
+---@class APUBGDoor_Single:APUBGDoor

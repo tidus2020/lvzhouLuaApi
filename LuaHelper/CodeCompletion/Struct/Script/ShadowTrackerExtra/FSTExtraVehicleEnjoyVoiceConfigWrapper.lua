@@ -1,0 +1,3 @@
+---@class FSTExtraVehicleEnjoyVoiceConfigWrapper
+---@field VoicePath FString
+---@field VoiceBattleTextID int32

@@ -1,0 +1,7 @@
+---@class FAkEventDebugInfo
+---@field EventName FString
+---@field bPlaying bool
+---@field MaxAttenuationRadius float
+---@field bLoop bool
+---@field bBankLoaded bool
+---@field AkNames ULuaArrayHelper

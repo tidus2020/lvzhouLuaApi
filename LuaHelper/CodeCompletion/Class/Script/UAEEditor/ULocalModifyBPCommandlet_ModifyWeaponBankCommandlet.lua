@@ -1,0 +1,1 @@
+---@class ULocalModifyBPCommandlet_ModifyWeaponBankCommandlet:UCommandlet

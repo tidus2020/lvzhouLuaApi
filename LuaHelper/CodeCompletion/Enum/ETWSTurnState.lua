@@ -1,0 +1,4 @@
+---@class ETWSTurnState
+---@field ETWSTS_RIGHT int32
+---@field ETWSTS_LEFT int32
+---@field ETWSTS_NONE int32

@@ -1,0 +1,6 @@
+---@class UAnimNotifyState_WeaponPlayAnimMontage:UAnimNotifyState
+---@field WeaponAnimation UAnimMontage
+---@field BlendOutTime float
+---@field ShouldFindRequiredSkeleton bool
+---@field WeaponSkeletonRequired USkeleton
+---@field WeaponPlayAnimStateInstanceStateMap ULuaMapHelper

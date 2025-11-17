@@ -1,0 +1,3 @@
+---@class ATurnTableMain:AActivityBaseActor
+---@field IsMatch:fun():bool
+---@field Childs ULuaArrayHelper

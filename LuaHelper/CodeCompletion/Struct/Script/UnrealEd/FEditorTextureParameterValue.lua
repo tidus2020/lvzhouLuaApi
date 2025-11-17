@@ -1,0 +1,2 @@
+---@class FEditorTextureParameterValue
+---@field ParameterValue UTexture

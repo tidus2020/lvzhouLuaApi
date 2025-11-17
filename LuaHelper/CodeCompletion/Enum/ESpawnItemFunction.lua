@@ -1,0 +1,4 @@
+---@class ESpawnItemFunction
+---@field ESpawnItemFunction_GenerateMonster int32
+---@field ESpawnItemFunction_GeneratePickup int32
+---@field ESpawnItemFunction_GenerateVehicle int32

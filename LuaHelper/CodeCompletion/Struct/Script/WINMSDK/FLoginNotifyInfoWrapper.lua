@@ -1,0 +1,9 @@
+---@class FLoginNotifyInfoWrapper
+---@field Flag int32
+---@field Desc FString
+---@field Platform int32
+---@field OpenID FString
+---@field UserID FString
+---@field Pf FString
+---@field PfKey FString
+---@field Tokens ULuaArrayHelper

@@ -1,0 +1,8 @@
+---@class UParticleModuleTypeDataAnimTrail:UParticleModuleTypeDataBase
+---@field bDeadTrailsOnDeactivate uint8
+---@field bEnablePreviousTangentRecalculation uint8
+---@field bTangentRecalculationEveryFrame uint8
+---@field TilingDistance float
+---@field DistanceTessellationStepSize float
+---@field TangentTessellationStepSize float
+---@field WidthTessellationStepSize float

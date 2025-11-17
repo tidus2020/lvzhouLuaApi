@@ -1,0 +1,9 @@
+---@class EMeleeAttackMontagePointType
+---@field InvalidPoint int32
+---@field ApplyDamageEnable int32
+---@field ApplyDamageDisable int32
+---@field ComboJumpEnable int32
+---@field ComboJumpDisable int32
+---@field CanBreakMontage int32
+---@field ChargeJumpEnable int32
+---@field OptionalDamageFrame int32

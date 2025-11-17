@@ -1,0 +1,2 @@
+---@class FTaskRecord
+---@field TaskDetailList ULuaArrayHelper

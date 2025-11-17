@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnAsyncLoadFinish
+---@field Add:fun(Callback:fun(Texture:UGIFTexture,bFinish:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Texture:UGIFTexture,bFinish:bool),DelegateWrapper:UObject)

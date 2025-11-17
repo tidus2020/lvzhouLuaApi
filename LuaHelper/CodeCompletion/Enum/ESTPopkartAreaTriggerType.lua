@@ -1,0 +1,7 @@
+---@class ESTPopkartAreaTriggerType
+---@field Begin int32
+---@field Door int32
+---@field End int32
+---@field RaceRoadTrigger int32
+---@field Accelerate int32
+---@field Jump int32

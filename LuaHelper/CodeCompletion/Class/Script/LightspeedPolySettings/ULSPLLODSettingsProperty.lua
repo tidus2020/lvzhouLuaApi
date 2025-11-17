@@ -1,0 +1,2 @@
+---@class ULSPLLODSettingsProperty:UAssetUserData
+---@field LODSettings ULuaArrayHelper

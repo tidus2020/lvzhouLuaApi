@@ -1,0 +1,2 @@
+---@class ASphereReflectionCapture:AReflectionCapture
+---@field DrawCaptureRadius UDrawSphereComponent

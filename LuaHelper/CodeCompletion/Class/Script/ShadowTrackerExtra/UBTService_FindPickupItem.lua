@@ -1,0 +1,6 @@
+---@class UBTService_FindPickupItem:UBTService
+---@field InFindItemIDs ULuaArrayHelper
+---@field InFindRadius float
+---@field InFindBuildingRadius float
+---@field InFindType EAIFindPickupItemType
+---@field OutFoundItem FBlackboardKeySelector

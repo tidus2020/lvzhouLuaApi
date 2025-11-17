@@ -1,0 +1,5 @@
+---@class FHeroSkillData
+---@field HeroID int32
+---@field HeroUsingCount int32
+---@field HeroRecord FHeroBaseInfo
+---@field SkillRecords ULuaMapHelper

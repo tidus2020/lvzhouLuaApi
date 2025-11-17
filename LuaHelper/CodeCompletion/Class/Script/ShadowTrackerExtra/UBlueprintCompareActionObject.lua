@@ -1,0 +1,7 @@
+---@class UBlueprintCompareActionObject:UCompareBaseNode
+---@field BP_HandleTouchInputEvent:fun(PitchInput:float,YawInput:float,ScreenLoc:FVector2D)
+---@field BP_TickCompareNode:fun(InDeltaTime:float)
+---@field GetHandleTouch:fun():bool
+---@field SetHandleTouch:fun(InHandleTouch:bool)
+---@field HandleTouchInputEvent:fun(PitchInput:float,YawInput:float,ScreenLoc:FVector2D)
+---@field bHandleTouch bool

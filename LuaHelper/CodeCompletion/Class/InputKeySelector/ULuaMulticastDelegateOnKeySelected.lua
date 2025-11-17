@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnKeySelected
+---@field Add:fun(Callback:fun(SelectedKey:FInputChord),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SelectedKey:FInputChord),DelegateWrapper:UObject)

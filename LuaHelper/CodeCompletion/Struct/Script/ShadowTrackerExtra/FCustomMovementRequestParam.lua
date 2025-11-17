@@ -1,0 +1,7 @@
+---@class FCustomMovementRequestParam
+---@field IntParam1 int32
+---@field IntParam2 int32
+---@field FloatParam1 float
+---@field FloatParam2 float
+---@field VectorParam1 FVector
+---@field VectorParam2 FVector

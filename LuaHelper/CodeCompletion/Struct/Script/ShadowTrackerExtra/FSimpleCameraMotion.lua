@@ -1,0 +1,7 @@
+---@class FSimpleCameraMotion
+---@field ViewTransParams FViewTargetTransitionParams
+---@field TargetCamera UCameraComponent
+---@field StartPosition FVector
+---@field EndPosition FVector
+---@field StartDelayTime float
+---@field MotionConinueTime float

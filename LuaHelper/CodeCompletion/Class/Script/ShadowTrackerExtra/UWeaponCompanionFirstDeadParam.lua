@@ -1,0 +1,3 @@
+---@class UWeaponCompanionFirstDeadParam:UObject
+---@field KillerKey int64
+---@field DeceasedKey int64

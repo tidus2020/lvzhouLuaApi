@@ -1,0 +1,11 @@
+---@class FPlayerMoveAnalysisReplayData
+---@field DeltaTime float
+---@field Acceleration FVector
+---@field MoveInputState FVector
+---@field PoseState uint8
+---@field MovementMode uint8
+---@field Velocity FVector
+---@field Rotation FRotator
+---@field ControlRotation FRotator
+---@field Location FVector
+---@field bDoJump bool

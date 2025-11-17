@@ -1,0 +1,8 @@
+---@class AAlculaActor:ALaunchGuideActor
+---@field SplineDataArray ULuaArrayHelper
+---@field bIsRemoveAllRopeWhenReachDistLimit bool
+---@field HitParticle UParticleSystem
+---@field AkAudioEvent UAkAudioEvent
+---@field Spline USplineComponent
+---@field SplineGenerator USplineGeneratorComponent
+---@field ActorAttachUIComponent UActorAttachUIComp

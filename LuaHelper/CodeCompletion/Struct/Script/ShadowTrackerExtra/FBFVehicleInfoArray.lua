@@ -1,0 +1,2 @@
+---@class FBFVehicleInfoArray
+---@field VehicleInfoArray ULuaArrayHelper

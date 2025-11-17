@@ -1,0 +1,3 @@
+---@class UEventDataCollectionKeys_OnOffline:UEventDataCollectionKeys
+---@field GetType fun(ReturnValue:FString)
+---@field GetOpenId fun(ReturnValue:FString)

@@ -1,0 +1,18 @@
+---@class AUGCGameStateTDM:ABRGameStateTeam_DeathMatch
+---@field UGCUpdateTeamScore:fun(TeamID:int32,ScoreType:FString,Score:int32)
+---@field ClientOnSystemNotify:fun(PlayerKey:uint32,MsgTitle:FString,MsgContent:FString)
+---@field OnRep_UGCUIModulePrefab:fun()
+---@field OnRep_SubUGCKey:fun()
+---@field OnRep_UGCMountId:fun()
+---@field OnRep_UGCProgramName:fun()
+---@field OnRep_UGCPlayerNumWithAI:fun()
+---@field OnRep_UGCPlayerNum:fun()
+---@field UGCPlayerNum int32
+---@field UGCPlayerNumWithAI int32
+---@field UGCProgramName FString
+---@field UGCMountId FString
+---@field SubUGCKey int32
+---@field UGCUIModulePrefab FString
+---@field bItemDBPreloading bool
+---@field bAlivePlayerNumEnabled bool
+---@field bEarlierWinTipsEnabled bool

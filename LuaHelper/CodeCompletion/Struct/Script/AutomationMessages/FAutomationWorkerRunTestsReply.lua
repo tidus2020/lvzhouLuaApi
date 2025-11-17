@@ -1,0 +1,8 @@
+---@class FAutomationWorkerRunTestsReply
+---@field TestName FString
+---@field Events ULuaArrayHelper
+---@field WarningTotal int32
+---@field ErrorTotal int32
+---@field Duration float
+---@field ExecutionCount uint32
+---@field Success bool

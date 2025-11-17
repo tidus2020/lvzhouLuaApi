@@ -1,0 +1,4 @@
+---@class ECustomBlockType
+---@field ECBT_Action int32
+---@field ECBT_Value int32
+---@field ECBT_Event int32

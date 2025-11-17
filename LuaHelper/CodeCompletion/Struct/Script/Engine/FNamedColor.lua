@@ -1,0 +1,3 @@
+---@class FNamedColor
+---@field Value FColor
+---@field Name FName

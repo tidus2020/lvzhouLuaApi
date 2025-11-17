@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnReportBankTrigger
+---@field Add:fun(Callback:fun(name:FString,status:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(name:FString,status:int32),DelegateWrapper:UObject)

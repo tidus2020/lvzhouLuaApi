@@ -1,0 +1,4 @@
+---@class FVisibilityTrackKey
+---@field Time float
+---@field Action EVisibilityTrackAction
+---@field ActiveCondition EVisibilityTrackCondition

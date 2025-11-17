@@ -1,0 +1,5 @@
+---@class FActivitySubAnimInfo
+---@field bSetUp bool
+---@field SubInstanceClass UClass
+---@field SlotName FName
+---@field OwningActor AActor

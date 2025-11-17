@@ -1,0 +1,5 @@
+---@class FEscapePickupAdditionalInfo
+---@field PickupType EBattleItemClientPickupType
+---@field PickupAttachmentTypeSpecificID int32
+---@field TargetDefineID FItemDefineID
+---@field ItemStoreArea EItemStoreArea

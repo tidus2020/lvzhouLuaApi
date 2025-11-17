@@ -1,0 +1,2 @@
+---@class FTargetDeviceServicePowerOn
+---@field Operator FString

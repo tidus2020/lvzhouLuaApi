@@ -1,0 +1,2 @@
+---@class FMovieSceneEvaluationFieldSegmentPtr
+---@field SegmentIndex int32

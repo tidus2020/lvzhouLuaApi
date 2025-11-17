@@ -1,0 +1,20 @@
+---@class AUGCGenericCharacter:AGenericCharacter
+---@field OnTargetChange_BP:fun(NewTarget:AActor,OldTarget:AActor) @怪物的目标发生变化事件; 生效范围：服务器&客户端; @param NewTarget 新的目标对象; @param OldTarget 旧的目标对象
+---@field AddTargetHatredValue:fun(Target:AActor,HatredValue:float) @增加目标仇恨值; 生效范围：服务器; @param Target 目标
+---@field RemoveForceHatredTarget:fun() @清除强制仇恨目标; 生效范围：服务器
+---@field SetForceHatredTarget:fun(NewTarget:AActor) @设置当前强制仇恨目标; 生效范围：服务器; @param NewTarget 仇恨目标
+---@field GetBlackBoardComponent:fun():UBlackboardComponent @获取黑板组件; 生效范围：服务器
+---@field bHealthBarShowWhenOcclusionHide bool @被遮挡后血条是否仍显示
+---@field HealthBarMaxShowDistance float @血条实时显示最大距离，单位厘米
+---@field HealthBarLocOffset FVector @血条位置偏移
+---@field bHealthBarUseSocket bool @血条是否附着到特定部位;//指定socket
+---@field HealthBarSocketName FName @血条附着的部位名
+---@field bHealthBarShowWhenTakeDamage bool @怪物受伤时显示血条
+---@field bHealthBarShowWhenLockPlayer bool @当怪物将玩家作为当前目标时显示血条
+---@field bHealthBarShowWhenBeAimAt bool @当玩家瞄准怪物时显示血条
+---@field HealthBarConditionShowDistance float @能触发瞄准显示的最大距离
+---@field HealthBarShowDuration float @血条显示条件触发后显示时间
+---@field HealthBarCampFilter int32 @阵营过滤
+---@field HealthBarDamageFilter EShowHPBarDamageType @伤害来源过滤
+---@field HealthBarMaxShowNum int32
+---@field MeshSlotAttachInfos ULuaArrayHelper

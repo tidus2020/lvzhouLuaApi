@@ -1,0 +1,7 @@
+---@class FBonfireFanPickerData
+---@field Radius float
+---@field HightDiff float
+---@field Angle float
+---@field IsShowDebugFan bool
+---@field bEnableTrace bool
+---@field LowerTraceRatio float

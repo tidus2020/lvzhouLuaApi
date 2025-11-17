@@ -1,0 +1,3 @@
+---@class FAssetMapping
+---@field SourceAsset UAnimationAsset
+---@field TargetAsset UAnimationAsset

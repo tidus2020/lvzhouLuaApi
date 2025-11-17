@@ -1,0 +1,3 @@
+---@class FGameSetting_PickUp_WeaponBullet
+---@field WeaponID int32
+---@field BulletCount int32

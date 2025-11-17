@@ -1,0 +1,4 @@
+---@class UGroupBuildGroupCheckRule:UConstructionModuleRuleBase
+---@field InitGroupBuildingCountInfo:fun(InOutConstructDatas:ULuaArrayHelper,GroupBuildingCountInfo:ULuaMapHelper):ULuaMapHelper
+---@field SetConstructDatasValid:fun(InOutConstructDatas:ULuaArrayHelper,bIsValid:bool):ULuaArrayHelper
+---@field ApplyRule:fun(InOutConstructDatas:ULuaArrayHelper):bool,ULuaArrayHelper

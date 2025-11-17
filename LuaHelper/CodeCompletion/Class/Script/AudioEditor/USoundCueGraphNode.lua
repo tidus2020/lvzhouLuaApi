@@ -1,0 +1,2 @@
+---@class USoundCueGraphNode:USoundCueGraphNode_Base
+---@field SoundNode USoundNode

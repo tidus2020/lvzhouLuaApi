@@ -1,0 +1,2 @@
+---@class UMouseCursorBinding:UPropertyBinding
+---@field GetValue:fun():EMouseCursor

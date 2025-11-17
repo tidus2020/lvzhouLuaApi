@@ -1,0 +1,3 @@
+---@class UGSListener_SwitchToMainWeapon:USTNewbieGuideSuccessListenerBase
+---@field OnCurUsingWeaponChange:fun(TargetSlot:ESurviveWeaponPropSlot)
+---@field CheckWeaponSlot ESurviveWeaponPropSlot

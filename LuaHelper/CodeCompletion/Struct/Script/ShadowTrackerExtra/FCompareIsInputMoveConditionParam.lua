@@ -1,0 +1,3 @@
+---@class FCompareIsInputMoveConditionParam
+---@field ForwardRateTolerance float
+---@field RightRateTolerance float

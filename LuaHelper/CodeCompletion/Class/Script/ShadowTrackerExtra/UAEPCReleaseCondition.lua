@@ -1,0 +1,2 @@
+---@class UAEPCReleaseCondition:UObject
+---@field IsOK:fun():bool

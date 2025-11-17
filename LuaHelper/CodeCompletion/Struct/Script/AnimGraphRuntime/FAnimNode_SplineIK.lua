@@ -1,0 +1,18 @@
+---@class FAnimNode_SplineIK
+---@field StartBone FBoneReference
+---@field EndBone FBoneReference
+---@field BoneAxis ESplineBoneAxis
+---@field bAutoCalculateSpline bool
+---@field PointCount int32
+---@field ControlPoints ULuaArrayHelper
+---@field Roll float
+---@field TwistStart float
+---@field TwistEnd float
+---@field TwistBlend FAlphaBlend
+---@field Stretch float
+---@field Offset float
+---@field BoneSpline FSplineCurves
+---@field OriginalSplineLength float
+---@field CachedBoneReferences ULuaArrayHelper
+---@field CachedBoneLengths ULuaArrayHelper
+---@field CachedOffsetRotations ULuaArrayHelper

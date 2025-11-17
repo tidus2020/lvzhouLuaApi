@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnJumped
+---@field Add:fun(Callback:fun(JumpedCount:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(JumpedCount:int32),DelegateWrapper:UObject)

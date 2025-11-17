@@ -1,0 +1,5 @@
+---@class ECrossHairSpreadType
+---@field ECHST_Offset int32
+---@field ECHST_Scale int32
+---@field ECHST_Damage int32
+---@field ECHST_Rotate int32

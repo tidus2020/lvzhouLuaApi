@@ -1,0 +1,3 @@
+---@class UPythonEditorCustomization:UObject
+---@field Controls ULuaArrayHelper
+---@field Text ULuaArrayHelper

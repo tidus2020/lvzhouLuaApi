@@ -1,0 +1,2 @@
+---@class FVariableTypeList
+---@field VariableList ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UGISGraph:UEdGraph
+---@field RootNode UGISGraphNode

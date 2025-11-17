@@ -1,0 +1,4 @@
+---@class USTStrategySpecies_IDIPConfig:USTStrategySpecies
+---@field Supply:fun(ReferencedCount:int32,SpotSpecies:ULuaArrayHelper):ULuaArrayHelper
+---@field IDIPEventName FString
+---@field SpeciesConfig FUnitConfig

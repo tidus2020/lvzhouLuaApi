@@ -1,0 +1,7 @@
+---@class FItemGenerateInstanceIDValidateFilter_TabRes
+---@field ID int32
+---@field GameModeIDList FString
+---@field FilterType int32
+---@field ItemMainTypeList FString
+---@field ItemSubTypeList FString
+---@field ItemIDList FString

@@ -1,0 +1,3 @@
+---@class UUGCMobileObjectPropertyWidgetConfig:UUGCMobilePropertyWidgetConfig
+---@field DefaultWidgetConfigs UUGCMobileMetaDataPropertyWidgetConfig
+---@field ObjectSoftClassToWidgetConfigs ULuaMapHelper

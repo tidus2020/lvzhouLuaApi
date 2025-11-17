@@ -1,0 +1,14 @@
+---@class UUniversalProjectileMovementComponent:UProjectileMovementComponent
+---@field ResumeMoveAfterImpactWithNoLost:fun()
+---@field IgnoreBounceReflectOnce:fun()
+---@field CanTargetReallyBlockProjectile:fun(HitResult:FHitResult):bool
+---@field UniversalProjectilePassThroughActor__DelegateSignature:fun(Hit:FHitResult,MoveDelta:FVector)
+---@field bOverlapSimulate bool
+---@field bNeedStopWhenImpact bool
+---@field PassThroughActorClasses ULuaArrayHelper
+---@field PassThroughComponentClasses ULuaArrayHelper
+---@field OnUniversalProjectilePassedThroughSomething ULuaMulticastDelegateOnUniversalProjectilePassedThroughSomething
+---@field bResumeMoveAfterImpactWithNoLostFlag bool
+---@field LastUpdateComponentBeforeStop USceneComponent
+---@field LastVelocityBeforeStop FVector
+---@field bIgnoreBounceReflectOnce bool

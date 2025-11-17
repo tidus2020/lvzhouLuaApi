@@ -1,0 +1,2 @@
+---@class UGSListener_FireBtnHitted:USTNewbieGuideSuccessListenerBase
+---@field bIsListenRightFire bool

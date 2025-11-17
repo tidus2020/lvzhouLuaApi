@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerTakeDamageDelegate_Type
+---@field Add:fun(Callback:fun(VictimKey:uint32,InstigatorKey:uint32,FinalDamage:float,DamageType:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(VictimKey:uint32,InstigatorKey:uint32,FinalDamage:float,DamageType:int32),DelegateWrapper:UObject)

@@ -1,0 +1,10 @@
+---@class ASTExtraFracturedSkeletalMeshActor:AFracturedSkeletalMeshActor
+---@field Server_FragmentTakeDamage:fun(SelfActor:AActor,OtherActor:AActor,NormalImpulse:FVector,Hit:FHitResult)
+---@field bCanBulletHitThrough bool
+---@field DamageTypeWhitelist ULuaArrayHelper
+---@field OnFracturedSkMeshDestroyed ULuaMulticastDelegateOnFracturedSkMeshDestroyed
+---@field LogicAreaID int32
+---@field LogicAreaInstID int32
+---@field bStatic bool
+---@field RegionSize ERegionSizeIndex
+---@field bNeedUpdateNetworkInfo bool

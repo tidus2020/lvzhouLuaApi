@@ -1,0 +1,3 @@
+---@class UTriggerAction_TakeDamage:UTriggerAction
+---@field SkipNearDeath bool
+---@field DamageConfigs ULuaArrayHelper

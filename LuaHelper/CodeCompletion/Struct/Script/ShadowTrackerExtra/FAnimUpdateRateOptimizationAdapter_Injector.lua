@@ -1,0 +1,4 @@
+---@class FAnimUpdateRateOptimizationAdapter_Injector
+---@field bEnableAdapter bool
+---@field AnimUpdateRateAdaptParam FAnimUpdateRateOptimizationAdapterParam
+---@field AnimUpdateRateAdapter UAnimUpdateRateOptimizationAdapter

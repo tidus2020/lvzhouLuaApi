@@ -1,0 +1,3 @@
+---@class FWorldTileSpotArray
+---@field WorldCompositionID int32
+---@field AllSpotComponents ULuaArrayHelper

@@ -1,0 +1,6 @@
+---@class FItemGeneratedRule
+---@field RuleId int32
+---@field GeneratedCount int32
+---@field GeneratedInterval float
+---@field ItemPoolIds ULuaArrayHelper
+---@field ItemPoolWeights ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class UExpressionBase:UBlueprintFunctionLibrary
+---@field ReleaseExpression fun(ptr:FBlockyLuaHandle)
+---@field CreateExpressionBase fun():FBlockyLuaHandle

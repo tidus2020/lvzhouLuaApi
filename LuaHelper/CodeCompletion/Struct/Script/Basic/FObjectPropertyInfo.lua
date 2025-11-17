@@ -1,0 +1,4 @@
+---@class FObjectPropertyInfo
+---@field PropertyType EObjectPropertyType
+---@field PropertyIndex int32
+---@field ArrayIndex int32

@@ -1,0 +1,8 @@
+---@class UEventDataCollectionKeys_Rescue:UEventDataCollectionKeys
+---@field GetStatus fun(ReturnValue:FString)
+---@field GetBeRescuePlayerName fun(ReturnValue:FString)
+---@field GetBeRescueUId fun(ReturnValue:FString)
+---@field GetBeRescueOpenId fun(ReturnValue:FString)
+---@field GetRescuePlayerName fun(ReturnValue:FString)
+---@field GetRescueUId fun(ReturnValue:FString)
+---@field GetRescueOpenId fun(ReturnValue:FString)

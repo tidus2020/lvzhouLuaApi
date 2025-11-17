@@ -1,0 +1,4 @@
+---@class UMaterialExpressionConstantBiasScale:UMaterialExpression
+---@field Input FExpressionInput
+---@field Bias float
+---@field Scale float

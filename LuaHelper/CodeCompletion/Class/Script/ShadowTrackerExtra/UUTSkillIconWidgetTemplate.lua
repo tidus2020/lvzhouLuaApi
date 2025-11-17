@@ -1,0 +1,69 @@
+---@class UUTSkillIconWidgetTemplate:UUTSkillWidget
+---@field ShowUnusableLock:fun(bShow:bool)
+---@field SetOverrideTipsID:fun(OverriderTipsID:int32)
+---@field TriggerStringEvent:fun(strEvent:FString)
+---@field OnSkillActiveChanged:fun(skillIndex:int32,bActive:bool)
+---@field OnSkillStop:fun(skillIndex:int32,stopReason:UTSkillStopReason)
+---@field OnSkillStart:fun(skillIndex:int32)
+---@field OnIconBtnUnHoveredEvent:fun()
+---@field OnIconBtnHoveredEvent:fun()
+---@field OnIconBtnClickEvent:fun()
+---@field OnIconBtnUPEvent:fun()
+---@field OnIconBtnDownEvent:fun()
+---@field UpdateEnergyProcess:fun()
+---@field RefreshSkillName:fun(text:UTextBlock,show:bool)
+---@field IsRefreshCDProcess:fun():bool
+---@field RefreshEnergyProcessOnce:fun(refreshParam:FRefreshCDStateParam)
+---@field StopRefreshEnergyProcess:fun()
+---@field StartRefreshEnergyProcess:fun(refreshParam:FRefreshCDStateParam)
+---@field InitFuncBP:fun()
+---@field LoadFinishFunctionBP:fun()
+---@field CancelSkill:fun()
+---@field GetCurrentCDPercentage:fun(InCurEnergy:float,InMaxEnergy:float,DeltaEnergy:float,ShouldOverride:bool):float,bool
+---@field SkillIconStateConfigs ULuaMapHelper
+---@field cdType ECDType
+---@field cdTypeStr FString
+---@field ProgressMaterialParamName FString
+---@field pointMaxRate float
+---@field PointMaterialParamName FString
+---@field slotName_OnRoot FString
+---@field ReCallSkillStartOnConstruct bool
+---@field FunctionBPParamName FName
+---@field FunctionBPIns UUTSkillIconWidgetTemplate_Func
+---@field bFunctionBPInit bool
+---@field UpdateDelta float
+---@field bRefreshNameText bool
+---@field bRefreshCDTimerText bool
+---@field bRefreshProgress bool
+---@field bRefreshCDProcessAnticlockwise bool
+---@field bFlipCDRecovery bool
+---@field bInverseCDByCastingStatsText bool
+---@field bUseCountTimeAsCDText bool
+---@field HideProgressImageWhenSkillCDFinish bool
+---@field bChangeSkillStateWhenButtonRelease bool
+---@field SkillBindedItemID FItemDefineID
+---@field SkillBindedItemCount int32
+---@field EventTypeIndex int32
+---@field DownEvent UTSkillEventType
+---@field UpEvent UTSkillEventType
+---@field ClickEvent UTSkillEventType
+---@field HoveredEvent UTSkillEventType
+---@field UnHoveredEvent UTSkillEventType
+---@field DownEventStr FString
+---@field UpEventStr FString
+---@field ClickEventStr FString
+---@field HoveredEventStr FString
+---@field UnHoveredEventStr FString
+---@field refreshParams FRefreshCDStateParam
+---@field OnSkillReadyEvent ULuaMulticastDelegateOnSkillReadyEvent
+---@field OnSkillNotReadyEvent ULuaMulticastDelegateOnSkillNotReadyEvent
+---@field OnSkillTickCDEvent ULuaMulticastDelegateOnSkillTickCDEvent
+---@field OnSkillTickCDFinishEvent ULuaMulticastDelegateOnSkillTickCDFinishEvent
+---@field OnSkillActiveEvent ULuaMulticastDelegateOnSkillActiveEvent
+---@field OnSkillStopEvent ULuaMulticastDelegateOnSkillStopEvent
+---@field OnCDCastigRecovering ULuaMulticastDelegateOnCDCastigRecovering
+---@field OnCDCastig ULuaMulticastDelegateOnCDCastig
+---@field OnSetSkillActiveEvent ULuaMulticastDelegateOnSetSkillActiveEvent
+---@field OnSetSkillDeactiveEvent ULuaMulticastDelegateOnSetSkillDeactiveEvent
+---@field TipsID int32
+---@field ShowStageNames ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class UDistributionFloatParameterBase:UDistributionFloatConstant
+---@field ParameterName FName
+---@field MinInput float
+---@field MaxInput float
+---@field MinOutput float
+---@field MaxOutput float
+---@field ParamMode DistributionParamMode

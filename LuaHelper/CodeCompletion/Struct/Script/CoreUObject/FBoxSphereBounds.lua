@@ -1,0 +1,4 @@
+---@class FBoxSphereBounds
+---@field Origin FVector
+---@field BoxExtent FVector
+---@field SphereRadius float

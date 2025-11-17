@@ -1,0 +1,22 @@
+---@class UMaterialExpression:UObject
+---@field MaterialExpressionEditorX int32
+---@field MaterialExpressionEditorY int32
+---@field GraphNode UEdGraphNode
+---@field MaterialExpressionGuid FGuid
+---@field Material UMaterial
+---@field Function UMaterialFunction
+---@field Desc FString
+---@field BorderColor FColor
+---@field bRealtimePreview uint8
+---@field bNeedToUpdatePreview uint8
+---@field bIsParameterExpression uint8
+---@field bCommentBubbleVisible uint8
+---@field bShowOutputNameOnPin uint8
+---@field bShowMaskColorsOnPin uint8
+---@field bHidePreviewWindow uint8
+---@field bCollapsed uint8
+---@field bShaderInputData uint8
+---@field bShowInputs uint8
+---@field bShowOutputs uint8
+---@field MenuCategories ULuaArrayHelper
+---@field Outputs ULuaArrayHelper

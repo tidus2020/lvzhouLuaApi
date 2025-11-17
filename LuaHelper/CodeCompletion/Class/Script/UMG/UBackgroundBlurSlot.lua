@@ -1,0 +1,7 @@
+---@class UBackgroundBlurSlot:UPanelSlot
+---@field SetVerticalAlignment:fun(InVerticalAlignment:EVerticalAlignment)
+---@field SetHorizontalAlignment:fun(InHorizontalAlignment:EHorizontalAlignment)
+---@field SetPadding:fun(InPadding:FMargin)
+---@field Padding FMargin
+---@field HorizontalAlignment EHorizontalAlignment
+---@field VerticalAlignment EVerticalAlignment

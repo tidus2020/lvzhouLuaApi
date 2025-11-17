@@ -1,0 +1,2 @@
+---@class UTriggerAction_PostGlobalAkEvent:UTriggerAction
+---@field AkEvents ULuaArrayHelper

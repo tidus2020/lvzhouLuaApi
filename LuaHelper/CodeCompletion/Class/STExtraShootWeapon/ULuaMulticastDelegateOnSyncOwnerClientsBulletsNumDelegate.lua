@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSyncOwnerClientsBulletsNumDelegate
+---@field Add:fun(Callback:fun(BulletNum:int32,ClipID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BulletNum:int32,ClipID:int32),DelegateWrapper:UObject)

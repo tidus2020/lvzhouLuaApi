@@ -1,0 +1,4 @@
+---@class FEmegencyTaskUIConfig
+---@field MapIndex int32
+---@field RangeMin float
+---@field RangeMax float

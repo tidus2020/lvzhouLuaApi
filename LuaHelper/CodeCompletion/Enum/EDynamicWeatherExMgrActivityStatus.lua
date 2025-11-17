@@ -1,0 +1,3 @@
+---@class EDynamicWeatherExMgrActivityStatus
+---@field Begin int32
+---@field End int32

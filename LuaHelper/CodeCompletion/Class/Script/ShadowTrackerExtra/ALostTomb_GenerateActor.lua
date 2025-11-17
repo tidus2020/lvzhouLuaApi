@@ -1,0 +1,7 @@
+---@class ALostTomb_GenerateActor:AActor
+---@field OnRep_Limit:fun()
+---@field UpdateTxt:fun(Txt:FString)
+---@field Limit FLostTomb_PathLimit
+---@field SceneComponent USceneComponent
+---@field PathClass UClass
+---@field CacheActor ULuaArrayHelper

@@ -1,0 +1,25 @@
+---@class AInfectionTDM_PlayerState:ABRPlayerStateTeam_DeathMatch
+---@field OnCompleteAchievementTaskAction:fun(PlayerState:ASTExtraPlayerState,Achievement:int32)
+---@field GetAvailableTypes:fun():ULuaArrayHelper
+---@field IsSuperman:fun(InfectionType:EInfectionPlayerInfectType):bool
+---@field IsAdvancedInfected:fun(InfectionType:EInfectionPlayerInfectType):bool
+---@field IsNormalInfected:fun(InfectionType:EInfectionPlayerInfectType):bool
+---@field OnRep_InfectPawnIDList:fun()
+---@field OnPlayerLevelUp:fun(InPlayerUID:uint64,InLevel:int32,bRealTime:bool)
+---@field OnLuaSyncDeathMatchBattleData:fun(DeathMatchBattleData:FDeathMatchBattleData)
+---@field LuaUpdateSurviveTime:fun()
+---@field LuaTeamMatePlayerStateList:fun()
+---@field LuaTakeDamageFromCharacter:fun(Damage:float,DamageEvent:FDamageEvent,EventInstigator:AController,DamageCauser:AActor,DamagePostion:int32)
+---@field OnRep_CurPlayerType:fun()
+---@field IsTeamMate:fun(PlayerState:AUAEPlayerState):bool
+---@field StopUpdateSurviveTime:fun()
+---@field CurPlayerType EInfectionPlayerInfectType
+---@field LastPlayerType EInfectionPlayerInfectType
+---@field CampType EInfectionCampType
+---@field IsAIPlayerState bool
+---@field RespawnReason EInfectionRespawnReason
+---@field RespawnTrans FTransform
+---@field RespawnPoseState ESTEPoseState
+---@field UpdateSurviveTimeInterval float
+---@field CurrentUpgradeLevel int32
+---@field InfectPawnIDList ULuaArrayHelper

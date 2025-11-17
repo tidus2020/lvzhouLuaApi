@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateGameProgressRepDataChangedDelegate
+---@field Add:fun(Callback:fun(OldGameProgressRepData:FCarRacingGameProgressRepData,NewGameProgressRepData:FCarRacingGameProgressRepData),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OldGameProgressRepData:FCarRacingGameProgressRepData,NewGameProgressRepData:FCarRacingGameProgressRepData),DelegateWrapper:UObject)

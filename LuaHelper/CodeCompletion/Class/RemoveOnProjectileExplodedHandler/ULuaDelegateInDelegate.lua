@@ -1,0 +1,3 @@
+---@class ULuaDelegateInDelegate
+---@field Add:fun(Callback:fun(Projectile:AEliteProjectile),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Projectile:AEliteProjectile),DelegateWrapper:UObject)

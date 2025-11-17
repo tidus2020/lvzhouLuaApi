@@ -1,0 +1,15 @@
+---@class FVehicleTrackInfo
+---@field PartName EVehiclePartName
+---@field TrackIndex int32
+---@field TrackSideType ETrackSideType
+---@field DMI_Track UMaterialInstanceDynamic
+---@field TrackMaterialIndex int32
+---@field TrackBroken bool
+---@field LastFrameTrackSpeed float
+---@field CurrentTrackSpeed float
+---@field CustomTrackUVFactor float
+---@field CustomTrackUVOffset float
+---@field CurrentTrackDMIOffset float
+---@field DMIParamName FName
+---@field BrokenTrackEffectVelocity float
+---@field TrackBrokenEffectName FName

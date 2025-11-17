@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEnterVehicle
+---@field Add:fun(Callback:fun(IsSucc:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsSucc:bool),DelegateWrapper:UObject)

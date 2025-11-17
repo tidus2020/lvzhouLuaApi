@@ -1,0 +1,4 @@
+---@class FAnimNode_Slot
+---@field Source FPoseLink
+---@field SlotName FName
+---@field bAlwaysUpdateSourcePose bool

@@ -1,0 +1,4 @@
+---@class FVehicleAvatarBehaviorFeatureParam
+---@field BehaviorFeatureClass UClass
+---@field MatVehicleStateBehaviorParam FMatVehicleStateBehaviorParam
+---@field VehicleTranslucentBehaviorParam FVehicleTranslucentBehaviorParam

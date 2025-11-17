@@ -1,0 +1,7 @@
+---@class FParachutingCWMsg
+---@field MsgType EParachutingCWMsgType
+---@field MsgFunName FString
+---@field StateParam int32
+---@field IsShow bool
+---@field TipsParam FC2BPGuideTextParam
+---@field RequestActionParam bool

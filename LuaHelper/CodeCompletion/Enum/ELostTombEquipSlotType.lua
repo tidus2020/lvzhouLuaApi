@@ -1,0 +1,11 @@
+---@class ELostTombEquipSlotType
+---@field ELostTombEquipSlotType_None int32
+---@field ELostTombEquipSlotType_Helmet int32
+---@field ELostTombEquipSlotType_ArmoredVest int32
+---@field ELostTombEquipSlotType_GloveArmor int32
+---@field ELostTombEquipSlotType_Belt int32
+---@field ELostTombEquipSlotType_LegArmor int32
+---@field ELostTombEquipSlotType_BootsArmor int32
+---@field ELostTombEquipSlotType_Necklace int32
+---@field ELostTombEquipSlotType_Ring int32
+---@field ELostTombEquipSlotType_Amulet int32

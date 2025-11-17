@@ -1,0 +1,2 @@
+---@class AProceduralFoliageBlockingVolume:AVolume
+---@field ProceduralFoliageVolume AProceduralFoliageVolume

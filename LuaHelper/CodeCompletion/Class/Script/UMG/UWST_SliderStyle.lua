@@ -1,0 +1,2 @@
+---@class UWST_SliderStyle:UWigetSkinType
+---@field Value FSliderStyle

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnMoveFinished
+---@field Add:fun(Callback:fun(Result:EPathFollowingResult,AIController:AAIController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Result:EPathFollowingResult,AIController:AAIController),DelegateWrapper:UObject)

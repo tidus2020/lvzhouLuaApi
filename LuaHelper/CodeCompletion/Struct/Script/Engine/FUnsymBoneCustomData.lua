@@ -1,0 +1,5 @@
+---@class FUnsymBoneCustomData
+---@field BoneName FName
+---@field PositionValue FVector
+---@field RotationValue FVector
+---@field ScaleValue FVector

@@ -1,0 +1,51 @@
+---@class USTCharacterCarryOtherComp:UActorComponent
+---@field ManuallyNotifyHUD:fun()
+---@field IsCarriedByAI:fun():bool
+---@field GetBeCarriedByWho:fun():ASTExtraCharacter
+---@field SetPutDownLocOnServer:fun()
+---@field SetCarryRepData:fun(_CarringState:ECarringState,_bIsCarrier:bool,_PutDownLocOffset:FVector)
+---@field GetCarryRepData:fun():FCarryRepData
+---@field GetPawnOwner:fun():ASTExtraBaseCharacter
+---@field BreakAwayWhenBeCarriedByTeammate:fun()
+---@field SuicideWhenBeCarriedByEnemy:fun()
+---@field ClientPlayerRefusedPuttingDown:fun()
+---@field ServerPlayerPutDown:fun(Vehicle:ASTExtraVehicleBase)
+---@field ClientPlayerRefused:fun(bResetRescue:bool,bResetCarry:bool)
+---@field ServerPlayerConfirm:fun(CarriedPawn:ASTExtraBaseCharacter)
+---@field SelectedPickedTargetChangeNotifyHUD:fun(_PrevCarriedPawn:APawn,_PrevSwitcherIndex:int32)
+---@field UnilateralInterruption:fun(bIsCarrier:bool)
+---@field PutDownSuccessfully:fun()
+---@field PlayerConfirmToPutDownClientSide:fun(Vehicle:ASTExtraVehicleBase):bool
+---@field PlayerConfirmToCarryClientSide:fun():bool
+---@field InitializeOwner:fun(_OwnerPawn:APawn)
+---@field CarryStateChangedDelegate__DelegateSignature:fun(Character:ASTExtraBaseCharacter,bIsCarrier:bool,LastState:ECarringState,NewState:ECarringState)
+---@field FanData FCarryOther_FanPickerData
+---@field AttachedSocketName FName
+---@field CarryDetachedTeammateInterval float
+---@field PutDownPhaseID int32
+---@field PutDownCapsule FVector2D
+---@field PutDownDistance FVector2D
+---@field PutDownForwardCheckingExtraDist float
+---@field PutDownVerticalCheckingExtraDist float
+---@field PutDownToVehicleDelayTime float
+---@field TipID_NoEnoughPlace int32
+---@field TipID_CarryDetachedTeammate int32
+---@field LogPeroidCount int32
+---@field CarryWho ASTExtraBaseCharacter
+---@field OnCarryStateChanged ULuaMulticastDelegateOnCarryStateChanged
+---@field Montage_BeCarriedPawn_PutUp_Armed UAnimMontage
+---@field Montage_BeCarriedPawn_PutUp_Unarmed UAnimMontage
+---@field Montage_BeCarriedPawn_PutDown_Armed UAnimMontage
+---@field Montage_BeCarriedPawn_PutDown_Unarmed UAnimMontage
+---@field ReplaceAnimDataList_BeCarriedPawn_Armed ULuaArrayHelper
+---@field ReplaceAnimDataList_BeCarriedPawn_Unarmed ULuaArrayHelper
+---@field PrevCarryRepData FCarryRepData
+---@field SwitcherIndex int32
+---@field PrevSwitcherIndex int32
+---@field CachedPutDownToVehicleDelayTime float
+---@field CachedVehicle ASTExtraVehicleBase
+---@field PrevCarriedPawn ASTExtraBaseCharacter
+---@field PawnOwner_Private ASTExtraBaseCharacter
+---@field CurAttachedCharacter ASTExtraCharacter
+---@field CharAnimListComp UUAECharacterAnimListComponent
+---@field TeammateBreakAwayMap ULuaMapHelper

@@ -1,0 +1,1 @@
+---@class USoundClassGraph:UEdGraph

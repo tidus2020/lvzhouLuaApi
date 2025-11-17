@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnRevivalCountDown
+---@field Add:fun(Callback:fun(CountDown:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CountDown:int32),DelegateWrapper:UObject)

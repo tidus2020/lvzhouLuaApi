@@ -1,0 +1,23 @@
+---@class AGlobalTriggerVolumeSafety:AActor
+---@field ToggleActive:fun(bInActive:bool)
+---@field CheckActorLeaveVolume:fun()
+---@field GetVolumeCountOfActor:fun(actor:AActor):int32
+---@field IsActorInVolume:fun(actor:AActor):bool
+---@field OnTriggerExitEvent:fun(TriggerActor:AActor,LeaveActor:AActor)
+---@field OnTriggerEnterEvent:fun(TriggerActor:AActor,EntorActor:AActor)
+---@field OnTriggerExit:fun(OverlappedActor:AActor,Other:AActor)
+---@field OnTriggerEnter:fun(OverlappedActor:AActor,Other:AActor)
+---@field RefreshChildTrigger:fun()
+---@field bActive bool
+---@field TriggerShapeType EGlobaleTriggerVolumeSafety
+---@field TriggerShapeCustomClass UClass
+---@field TriggerActorClass ULuaArrayHelper
+---@field TriggerChildActor AActor
+---@field RootScene USceneComponent
+---@field TriggerArea UChildActorComponent
+---@field MaxLeaveVolumeDistance float
+---@field CheckLeaveInterval float
+---@field OnTriggerEnterDelegate ULuaMulticastDelegateOnTriggerEnterDelegate
+---@field OnTriggerExitDelegate ULuaMulticastDelegateOnTriggerExitDelegate
+---@field OverlappedActorInVolume ULuaArrayHelper
+---@field PendingOverlapActorInVolume ULuaArrayHelper

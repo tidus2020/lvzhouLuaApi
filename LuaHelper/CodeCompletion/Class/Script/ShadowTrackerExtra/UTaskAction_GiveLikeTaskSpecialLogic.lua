@@ -1,0 +1,12 @@
+---@class UTaskAction_GiveLikeTaskSpecialLogic:UUniversalTaskFuncBPBase
+---@field RemoveTeamInfo:fun(TeamID:int32,IndexArray:ULuaArrayHelper,TaskType:ETeamTaskType)
+---@field AddKillByMarkInfo:fun(TeamID:int32,InKillByMarkInfo:FKillByMarkInfo)
+---@field AddKillInVehicleInfo:fun(TeamID:int32,InKillInVehicleInfo:FKillInVehicleInfo)
+---@field AddKillOneTeamInfo:fun(TeamID:int32,InKillOneTeamInfo:FKillOneTeamInfo)
+---@field GetKillByMarkInfoArray:fun(TeamID:int32):ULuaArrayHelper
+---@field GetKillInVehicleInfoArray:fun(TeamID:int32):ULuaArrayHelper
+---@field GetKillOneTeamInfoArray:fun(TeamID:int32):ULuaArrayHelper
+---@field IsTeamWorkInfoMapContainsTeam:fun(TeamID:int32):bool
+---@field IsSpecialItem:fun(ItemID:int32):bool
+---@field ItemIDArray ULuaArrayHelper
+---@field TeamWorkInfoMap ULuaMapHelper

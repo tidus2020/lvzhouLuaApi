@@ -1,0 +1,5 @@
+---@class FAggregatedCollision
+---@field BodySetup UBodySetup
+---@field BodySetupName FString
+---@field Transforms ULuaArrayHelper
+---@field BodyInstances ULuaArrayHelper

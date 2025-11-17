@@ -1,0 +1,10 @@
+---@class UUAETriggerAreaComponent:UPrimitiveComponent
+---@field CheckFrequency float
+---@field CanTriggeredTags ULuaArrayHelper
+---@field EnterAreaColdTime float
+---@field Enter_EventsList ULuaArrayHelper
+---@field LeaveAreaColdTime float
+---@field Leave_EventsList ULuaArrayHelper
+---@field DescTag FName
+---@field ShapeColor FColor
+---@field CachedEnterAreaActors ULuaArrayHelper

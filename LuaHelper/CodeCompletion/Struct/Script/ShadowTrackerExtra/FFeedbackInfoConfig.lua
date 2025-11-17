@@ -1,0 +1,6 @@
+---@class FFeedbackInfoConfig
+---@field FeedbackEffect UParticleSystem
+---@field FeedbackInterval float
+---@field bUniqueFeedbackInstance bool
+---@field FeedbackSound UAkAudioEvent
+---@field LobbyFeedbackSound UAkAudioEvent

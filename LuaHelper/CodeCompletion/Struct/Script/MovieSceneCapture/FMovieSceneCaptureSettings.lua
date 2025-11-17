@@ -1,0 +1,20 @@
+---@class FMovieSceneCaptureSettings
+---@field OutputDirectory FDirectoryPath
+---@field GameModeOverride UClass
+---@field OutputFormat FString
+---@field bOverwriteExisting bool
+---@field bUseRelativeFrameNumbers bool
+---@field HandleFrames int32
+---@field ZeroPadFrameNumbers uint8
+---@field FrameRate int32
+---@field BitRate int32
+---@field MovieLiveUrl FString
+---@field bFixedTimeStep bool
+---@field Resolution FCaptureResolution
+---@field bEnableTextureStreaming bool
+---@field bCinematicEngineScalability bool
+---@field bCinematicMode bool
+---@field bAllowMovement bool
+---@field bAllowTurning bool
+---@field bShowPlayer bool
+---@field bShowHUD bool

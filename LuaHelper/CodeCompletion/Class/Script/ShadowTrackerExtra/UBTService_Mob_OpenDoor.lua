@@ -1,0 +1,5 @@
+---@class UBTService_Mob_OpenDoor:UBTService
+---@field OpenDoorRange float
+---@field bAttackDoor bool
+---@field AttackDoorRange float
+---@field ForwardTraceRange float

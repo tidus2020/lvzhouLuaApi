@@ -1,0 +1,3 @@
+---@class FFixedDropOffLocationType
+---@field World int32
+---@field Relative int32

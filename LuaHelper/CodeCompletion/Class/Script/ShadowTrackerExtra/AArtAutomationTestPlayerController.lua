@@ -1,0 +1,11 @@
+---@class AArtAutomationTestPlayerController:ASTExtraPlayerController
+---@field NewMoveUp:fun(rate:float)
+---@field NewMoveRight:fun(rate:float)
+---@field NewMoveForward:fun(rate:float)
+---@field FinishAllCollectArtAutomationStats:fun()
+---@field CollectArtAutomationStats:fun(RegionID:FName,RegionPosition:FVector,Rotator:FRotator)
+---@field OnSnapPawnToTargetTransform:fun(RegionPosition:FVector,Rotator:FRotator)
+---@field OnCollectArtAutomationTrigger:fun(RegionID:FName,RegionPosition:FVector,Rotator:FRotator)
+---@field OnCaptureCurrentViewAsNewPoint:fun(World:UWorld)
+---@field TriggerArtAutomationTest:fun(World:UWorld,PointMap:ULuaMapHelper,RotMap:ULuaMapHelper,NameArray:ULuaArrayHelper)
+---@field RenderFrameNeedToWait int32

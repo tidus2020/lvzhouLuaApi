@@ -1,0 +1,12 @@
+---@class UConstructionTotalItemInfo:UObject
+---@field GetPaintNum:fun():int32
+---@field DelItemInfo:fun(BuildingType:EConstructBuildingType,BuildingID:int32)
+---@field GetItemInfo:fun(ItemInfos:ULuaArrayHelper,BuildingID:int32):FConstructionItemInfo,ULuaArrayHelper
+---@field GetConstructionItemInfo:fun(BuildingType:EConstructBuildingType,BuildingID:int32):FConstructionItemInfo
+---@field DelConstruction:fun(BuildingType:EConstructBuildingType,BuildingID:int32)
+---@field AddConstruction:fun(BuildingType:EConstructBuildingType,BuildingID:int32)
+---@field TotalLuxury int32
+---@field TotalLoadCapacity int32
+---@field StructureItemsInfos ULuaArrayHelper
+---@field DecoratioItemsInfos ULuaArrayHelper
+---@field PaintItemInfos ULuaArrayHelper

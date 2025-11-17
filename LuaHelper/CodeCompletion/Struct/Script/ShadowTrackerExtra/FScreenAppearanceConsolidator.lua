@@ -1,0 +1,3 @@
+---@class FScreenAppearanceConsolidator
+---@field Configs ULuaArrayHelper
+---@field ConsolidatedProviders ULuaArrayHelper

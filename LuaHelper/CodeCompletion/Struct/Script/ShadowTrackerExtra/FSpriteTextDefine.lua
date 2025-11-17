@@ -1,0 +1,3 @@
+---@class FSpriteTextDefine
+---@field Text FString
+---@field Texture UPaperSprite

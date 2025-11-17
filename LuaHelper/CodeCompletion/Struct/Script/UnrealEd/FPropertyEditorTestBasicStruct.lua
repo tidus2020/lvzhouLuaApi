@@ -1,0 +1,5 @@
+---@class FPropertyEditorTestBasicStruct
+---@field IntPropertyInsideAStruct int32
+---@field FloatPropertyInsideAStruct float
+---@field ObjectPropertyInsideAStruct UObject
+---@field InnerStruct FPropertyEditorTestSubStruct

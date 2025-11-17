@@ -1,0 +1,15 @@
+---@class UWidgetBlueprintGeneratedClass:UBlueprintGeneratedClass
+---@field WidgetTree UWidgetTree
+---@field WidgetTreePath FSoftObjectPath
+---@field bCookSlowConstructionWidgetTree uint8
+---@field bAutoReleaseWidgetTree uint8
+---@field bAllowTemplate uint8
+---@field bValidTemplate uint8
+---@field bTemplateInitialized uint8
+---@field bCookedTemplate uint8
+---@field Bindings ULuaArrayHelper
+---@field Animations ULuaArrayHelper
+---@field NamedSlots ULuaArrayHelper
+---@field TemplateAsset UUserWidget
+---@field Template UUserWidget
+---@field EditorTemplate UUserWidget

@@ -1,0 +1,14 @@
+---@class EGPSourceType
+---@field SRC_PreviousRegexMatch int32
+---@field SRC_GpuFamily int32
+---@field SRC_GlVersion int32
+---@field SRC_OSVersion int32
+---@field SRC_DeviceMake int32
+---@field SRC_DeviceModel int32
+---@field SRC_VulkanVersion int32
+---@field SRC_TotalPhysicalGB int32
+---@field SRC_ProfileName int32
+---@field SRC_OpenID int32
+---@field SRC_MapName int32
+---@field SRC_GameModeName int32
+---@field SRC_MAX int32

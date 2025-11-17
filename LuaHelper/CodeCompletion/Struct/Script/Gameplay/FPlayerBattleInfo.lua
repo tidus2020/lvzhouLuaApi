@@ -1,0 +1,3 @@
+---@class FPlayerBattleInfo
+---@field Kills int32
+---@field Assists int32

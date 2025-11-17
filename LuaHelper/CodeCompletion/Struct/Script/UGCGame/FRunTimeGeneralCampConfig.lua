@@ -1,0 +1,5 @@
+---@class FRunTimeGeneralCampConfig
+---@field TeamIDToGeneralCampID ULuaArrayHelper
+---@field CampConfigs ULuaArrayHelper
+---@field CampRelationConfigs ULuaArrayHelper
+---@field DefaultCampRelation ECampRelation

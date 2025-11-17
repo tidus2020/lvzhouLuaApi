@@ -1,0 +1,7 @@
+---@class USubsystemBlueprintLibrary:UBlueprintFunctionLibrary
+---@field GetLocalPlayerSubSystemFromPlayerController fun(PlayerController:APlayerController,Class:UClass):ULocalPlayerSubsystem
+---@field GetAudioEngineSubsystem fun(ContextObject:UObject,Class:UClass):UAudioEngineSubsystem
+---@field GetWorldSubsystem fun(ContextObject:UObject,Class:UClass):UWorldSubsystem
+---@field GetLocalPlayerSubsystem fun(ContextObject:UObject,Class:UClass):ULocalPlayerSubsystem
+---@field GetGameInstanceSubsystem fun(ContextObject:UObject,Class:UClass):UGameInstanceSubsystem
+---@field GetEngineSubsystem fun(Class:UClass):UEngineSubsystem

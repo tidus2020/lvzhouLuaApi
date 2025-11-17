@@ -1,0 +1,81 @@
+---@class BP_VechicleRefreshPoint_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field DestroyRTEActor:fun()
+---@field LuaAfterSpawnRTEActor:fun()
+---@field InitVehicleWeaponSaveInfo:fun()
+---@field LuaChangeVehicleRefrshWeapon:fun(VehicldID:int32)
+---@field LuaChangeSaveInfo:fun(SeatID:int32,Type:int32)
+---@field SpawnRTEActor:fun()
+---@field SpawnCar:fun()
+---@field CheckVehicles:fun():bool
+---@field UserConstructionScript:fun()
+---@field StaticMesh UStaticMeshComponent
+---@field Check UBoxComponent
+---@field P_UGCMobile_VehicleArea_01 UParticleSystemComponent
+---@field ShowInRTE USkeletalMeshComponent
+---@field UGCPrefabBillBoard UUGCPrefabBillBoardComponent
+---@field ActivationPhase EUGCTriggerListeningBattlePhase
+---@field VehicleInfo S_VehicleRefreshInfo
+---@field bInvincible bool
+---@field VehicleHealth int32
+---@field bUseFuel bool
+---@field BeginFuel float
+---@field RefreshRule EUGCVehicleRefreshRule
+---@field RefreshTimes float
+---@field Event_SpawnVehicle FUGCMobileObjectEvent
+---@field Event_DestroyVehicle FUGCMobileObjectEvent
+---@field Action_ReceiveEnable FUGCMobileObjectAction
+---@field Action_ReceiveDisable FUGCMobileObjectAction
+---@field Action_DragPlayer FUGCMobileObjectAction
+---@field Action_ReceiveRefershVehicle FUGCMobileObjectAction
+---@field bHiddenMesh bool
+---@field bSameTeam bool
+---@field bDestroyMesh bool
+---@field DragPlayerDistance float
+---@field ScaleSize FVector
+---@field LastSpawnVehicle ASTExtraVehicleBase
+---@field CanSpawnVehicle bool
+---@field bEnable bool
+---@field TempRotation FRotator
+---@field WaitingSpawnCar bool
+---@field RTEVehicleActor ASTExtraVehicleBase
+---@field FlameThrower0 S_UGCMFlameThrower
+---@field FlameThrower1 S_UGCMFlameThrower
+---@field FlameThrower2 S_UGCMFlameThrower
+---@field FlameThrower3 S_UGCMFlameThrower
+---@field FlameThrower4 S_UGCMFlameThrower
+---@field MachineGun10 S_UGCMGeneralWeapon
+---@field MachineGun11 S_UGCMGeneralWeapon
+---@field MachineGun12 S_UGCMGeneralWeapon
+---@field MachineGun13 S_UGCMGeneralWeapon
+---@field MachineGun14 S_UGCMGeneralWeapon
+---@field MachineGun20 S_UGCMGeneralWeapon
+---@field MachineGun21 S_UGCMGeneralWeapon
+---@field MachineGun22 S_UGCMGeneralWeapon
+---@field MachineGun23 S_UGCMGeneralWeapon
+---@field MachineGun24 S_UGCMGeneralWeapon
+---@field Grenade0 S_UGCMGeneralWeapon
+---@field Grenade1 S_UGCMGeneralWeapon
+---@field Grenade2 S_UGCMGeneralWeapon
+---@field Grenade3 S_UGCMGeneralWeapon
+---@field Grenade4 S_UGCMGeneralWeapon
+---@field TankGun0 S_UGCMGeneralWeapon
+---@field TankGun1 S_UGCMGeneralWeapon
+---@field TankGun2 S_UGCMGeneralWeapon
+---@field TankGun3 S_UGCMGeneralWeapon
+---@field TankGun4 S_UGCMGeneralWeapon
+---@field MachineGun30 S_UGCMSpecialMachineGun
+---@field MachineGun31 S_UGCMSpecialMachineGun
+---@field MachineGun32 S_UGCMSpecialMachineGun
+---@field MachineGun33 S_UGCMSpecialMachineGun
+---@field MachineGun34 S_UGCMSpecialMachineGun
+---@field VehicleSeat2WeaponType S_UGCMVehicleSeat2Type
+---@field FlameThrowList ULuaArrayHelper
+---@field MachineGun1List ULuaArrayHelper
+---@field MachineGun2List ULuaArrayHelper
+---@field MachineGun3List ULuaArrayHelper
+---@field GrenadeList ULuaArrayHelper
+---@field TankGunList ULuaArrayHelper
+---@field BoBoJumpCD int32
+---@field InitialSoilCapacity int32
+---@field RealVehicleSeat2Params ULuaMapHelper

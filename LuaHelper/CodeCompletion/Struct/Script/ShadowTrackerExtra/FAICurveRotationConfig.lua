@@ -1,0 +1,4 @@
+---@class FAICurveRotationConfig
+---@field MatchAngle float
+---@field MaxWarpingDistance float
+---@field CurveName FString

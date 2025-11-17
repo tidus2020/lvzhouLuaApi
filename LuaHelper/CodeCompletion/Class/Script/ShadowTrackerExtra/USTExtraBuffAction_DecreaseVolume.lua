@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_DecreaseVolume:USTExtraBuffAction
+---@field OutputBusVolume float

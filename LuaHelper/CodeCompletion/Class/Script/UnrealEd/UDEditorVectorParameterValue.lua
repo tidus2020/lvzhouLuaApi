@@ -1,0 +1,2 @@
+---@class UDEditorVectorParameterValue:UDEditorParameterValue
+---@field ParameterValue FLinearColor

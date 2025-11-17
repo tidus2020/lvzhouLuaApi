@@ -1,0 +1,5 @@
+---@class UFeatureClothesAvatarEntity:UCharacterAvatarEntity
+---@field ResetEntityBeforePushToPool:fun(DisableCheck:bool)
+---@field CollectDesiredResource:fun(CollectRes:ULuaMapHelper,DisableCheck:bool):ULuaMapHelper
+---@field CreateHandleCallback:fun(DefineID:FItemDefineID,BattleItemHandle:UBattleItemHandleBase)
+---@field CachedBattleItemHandle UBattleItemHandleBase

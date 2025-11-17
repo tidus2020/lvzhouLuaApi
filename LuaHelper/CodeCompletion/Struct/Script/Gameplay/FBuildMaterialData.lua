@@ -1,0 +1,3 @@
+---@class FBuildMaterialData
+---@field MatID int32
+---@field MatCount int32

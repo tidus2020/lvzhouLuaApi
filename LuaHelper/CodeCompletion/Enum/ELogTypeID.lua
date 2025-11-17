@@ -1,0 +1,5 @@
+---@class ELogTypeID
+---@field ObserverStuckLog int32
+---@field ObserverFallingLog int32
+---@field DSPullLog int32
+---@field ClientPositionErrorLog int32

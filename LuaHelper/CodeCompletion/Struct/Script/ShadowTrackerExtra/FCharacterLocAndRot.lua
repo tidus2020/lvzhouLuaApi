@@ -1,0 +1,3 @@
+---@class FCharacterLocAndRot
+---@field Loc FVector
+---@field Rot FRotator

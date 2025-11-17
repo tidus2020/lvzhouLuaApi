@@ -1,0 +1,3 @@
+---@class FRevivalWithWeaponData
+---@field WeaponSlot ESurviveWeaponPropSlot
+---@field AttachmentDatas ULuaArrayHelper

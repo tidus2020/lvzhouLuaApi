@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnNewFPPControllerStateChange
+---@field Add:fun(Callback:fun(TargetCharacter:ASTExtraBaseCharacter,IsEnableNewFPP:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(TargetCharacter:ASTExtraBaseCharacter,IsEnableNewFPP:bool),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FEditorMapPerformanceTestDefinition
+---@field PerformanceTestmap FSoftObjectPath
+---@field TestTimer int32

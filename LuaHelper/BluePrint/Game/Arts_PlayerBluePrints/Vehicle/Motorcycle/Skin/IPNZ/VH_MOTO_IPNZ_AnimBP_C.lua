@@ -1,0 +1,25 @@
+---@class VH_MOTO_IPNZ_AnimBP_C:USTVehicleAnimInstance
+---@field PostSetSpeed:fun()
+---@field DeactiveEffect:fun(Name:FName,Vehicle:ASTExtraVehicleBase)
+---@field UpdateFireEffect:fun(BigFire:int32,FrontWheelHealthy:bool,RearWheelHealthy:bool)
+---@field UpdateShouldPlayAssemble:fun()
+---@field BlueprintUpdateAnimation:fun(DeltaTimeX:float)
+---@field SetAnimForDisplay:fun(Param:bool)
+---@field BikeRef VH_Motorcycle_C
+---@field SteerRoll float
+---@field BodyRot FRotator
+---@field LastVelocity FVector
+---@field EF FVector
+---@field ADAlpha float
+---@field RightInput float
+---@field ShouldDisassemble bool
+---@field ShouldAssemble bool
+---@field ShouldAnim bool
+---@field EngineStated bool
+---@field FrontWheelFireState int32
+---@field ForwardSpeed float
+---@field RearWheelFireState int32
+---@field BigFire int32
+---@field FinishAssemble bool
+---@field ForDisplay bool
+---@field Destroyed bool

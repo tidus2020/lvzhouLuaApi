@@ -1,0 +1,11 @@
+---@class URhythmDriverComponent:UActorComponent
+---@field Seek:fun(InTime:float):bool
+---@field ResumeDriver:fun()
+---@field PauseDriver:fun()
+---@field StopDriver:fun()
+---@field StartDriver:fun()
+---@field OnRhythmEnded:fun()
+---@field OnNoteBeat:fun(Note:int32)
+---@field OnBarBeat:fun()
+---@field RhythmData FRhythmData
+---@field RhythmTestData ULuaArrayHelper

@@ -1,0 +1,8 @@
+---@class UUTSkillAppearance_SoundCue:UUTSkillAction
+---@field Item FUTSkillAppearance_SoundCue_Item
+---@field bStopSoundWhenUnDoAction bool
+---@field bFootSound bool
+---@field PhysSoundMapForLocal ULuaMapHelper
+---@field IsPlayingCollideSound bool
+---@field HeadShotSound UAkAudioEvent
+---@field PhysSoundMap ULuaMapHelper

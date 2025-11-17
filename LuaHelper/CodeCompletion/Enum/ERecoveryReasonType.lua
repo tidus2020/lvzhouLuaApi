@@ -1,0 +1,6 @@
+---@class ERecoveryReasonType
+---@field ERecoveryReason_Medicine int32
+---@field ERecoveryReason_Energy int32
+---@field ERecoveryReason_RescueByTeammate int32
+---@field ERecoveryReason_Skill int32
+---@field ERecoveryReason_Max int32

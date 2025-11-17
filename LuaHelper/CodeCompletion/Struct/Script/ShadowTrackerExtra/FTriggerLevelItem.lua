@@ -1,0 +1,16 @@
+---@class FTriggerLevelItem
+---@field LevelID int32
+---@field bOpened bool
+---@field StartTimeStr FString
+---@field EndTimeStr FString
+---@field StartTime FDateTime
+---@field EndTime FDateTime
+---@field CycleType EReplaceLevelCycleType
+---@field CustomCycleLength int64
+---@field StartTimeInCycleStr FString
+---@field EndTimeInCycleStr FString
+---@field bUseCycle bool
+---@field CycleLength FTimespan
+---@field StartTimeInCycle FTimespan
+---@field EndTimeInCycle FTimespan
+---@field LevelPath FString

@@ -1,0 +1,9 @@
+---@class UBTTask_PxgSplineMove:UBTTaskNode
+---@field AcceptableRadius float
+---@field bReachTestIncludesAgentRadius uint8
+---@field bReachTestIncludesGoalRadius uint8
+---@field bIsLoop bool
+---@field bIsMoveToEndAndStartBegining bool
+---@field bIsUseSplineMoveComponentLoop bool
+---@field InputSplineKey FBlackboardKeySelector
+---@field bObserveBlackboardInputSplineValue uint8

@@ -1,0 +1,7 @@
+---@class EInnerCircleType
+---@field EInvalidType int32
+---@field EGeneralInnerType int32
+---@field EFourTherionTypeDragon int32
+---@field EFourTherionTypeTiger int32
+---@field EFourTherionTypeBird int32
+---@field EFourTherionTypeTortoise int32

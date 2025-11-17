@@ -1,0 +1,6 @@
+---@class UUAESkillAction_HitStop:UUAESkillAction
+---@field HitStopTime float
+---@field HitPlayRate float
+---@field bAutonomousOnly bool
+---@field ExecuteCondition UUAESkillCondition
+---@field EditorDescription FString

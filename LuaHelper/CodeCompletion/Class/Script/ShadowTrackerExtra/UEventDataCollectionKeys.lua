@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys:UObject
+---@field GetBlueCircle fun(ReturnValue:FString)
+---@field GetCircleIndex fun(ReturnValue:FString)
+---@field GetSelfPosition fun(ReturnValue:FString)
+---@field GetTeammatePositions fun(ReturnValue:FString)
+---@field GetTimestamp fun(ReturnValue:FString)

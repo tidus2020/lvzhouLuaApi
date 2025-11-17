@@ -1,0 +1,4 @@
+---@class FColorGradientCellInfo
+---@field Percent float
+---@field ColorRGB FLinearColor
+---@field IsLocked bool

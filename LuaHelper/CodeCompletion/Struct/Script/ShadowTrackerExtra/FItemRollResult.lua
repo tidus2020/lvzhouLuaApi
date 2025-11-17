@@ -1,0 +1,9 @@
+---@class FItemRollResult
+---@field ItemId FItemDefineID
+---@field Rst ULuaMapHelper
+---@field LeftRollNumbers ULuaArrayHelper
+---@field Winner ASTExtraPlayerController
+---@field WinNumber int32
+---@field bFinalRst bool
+---@field PreRollArray ULuaArrayHelper
+---@field PreRollRst ULuaMapHelper

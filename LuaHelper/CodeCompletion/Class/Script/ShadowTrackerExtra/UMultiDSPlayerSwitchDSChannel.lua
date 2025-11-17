@@ -1,0 +1,1 @@
+---@class UMultiDSPlayerSwitchDSChannel:UPlayerSwitchDSChannel

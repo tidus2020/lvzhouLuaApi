@@ -1,0 +1,3 @@
+---@class FOnePlayerDamageReport
+---@field PlayerUID FString
+---@field DamageReportList ULuaArrayHelper

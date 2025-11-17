@@ -1,0 +1,1 @@
+---@class FItemEntityGenerator_CustomFunction

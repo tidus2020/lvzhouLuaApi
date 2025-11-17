@@ -1,0 +1,4 @@
+---@class FTrigger_GenerateItemsConfig
+---@field Weight int32
+---@field GenerateItemList ULuaArrayHelper
+---@field GenerateCustomItemList ULuaArrayHelper

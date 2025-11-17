@@ -1,0 +1,4 @@
+---@class FFakePossessConfigValue
+---@field DisableDynamicPawnState ULuaArrayHelper
+---@field RejectDynamicPawnState ULuaArrayHelper
+---@field CantPossessDynamicState ULuaArrayHelper

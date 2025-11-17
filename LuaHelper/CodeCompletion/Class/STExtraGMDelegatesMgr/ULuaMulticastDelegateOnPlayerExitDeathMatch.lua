@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPlayerExitDeathMatch
+---@field Add:fun(Callback:fun(PlayerKey:uint32,Reason:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerKey:uint32,Reason:FString),DelegateWrapper:UObject)

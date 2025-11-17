@@ -1,0 +1,14 @@
+---@class FDamageReport
+---@field CauseDayTime FString
+---@field DamageType uint8
+---@field CauserPlayerName FString
+---@field CauserPlayerStates ULuaArrayHelper
+---@field CauserTeamID int8
+---@field VictimPlayerName FString
+---@field VictimPlayerStates ULuaArrayHelper
+---@field VictimTeamID int8
+---@field DamageAmount float
+---@field LeftHealth float
+---@field LeftBreath float
+---@field bTriggerGoToLastBreath bool
+---@field bTriggerGoToDie bool

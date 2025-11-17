@@ -1,0 +1,5 @@
+---@class EDyingFaceRotBlendType
+---@field DyingFaceRotBlend_None int32
+---@field DyingFaceRotBlend_Unequip int32
+---@field DyingFaceRotBlend_Move int32
+---@field DyingFaceRotBlend_OutThs int32

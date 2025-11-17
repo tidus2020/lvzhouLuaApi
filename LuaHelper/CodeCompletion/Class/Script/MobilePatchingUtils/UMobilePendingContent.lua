@@ -1,0 +1,8 @@
+---@class UMobilePendingContent:UMobileInstalledContent
+---@field StartInstall:fun(OnSucceeded:ULuaDelegateOnSucceeded,OnFailed:ULuaDelegateOnFailed)
+---@field GetInstallProgress:fun():float
+---@field GetDownloadStatusText:fun():FText
+---@field GetDownloadSpeed:fun():float
+---@field GetTotalDownloadedSize:fun():float
+---@field GetRequiredDiskSpace:fun():float
+---@field GetDownloadSize:fun():float

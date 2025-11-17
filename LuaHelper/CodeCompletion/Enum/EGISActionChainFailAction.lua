@@ -1,0 +1,3 @@
+---@class EGISActionChainFailAction
+---@field EGISACFA_CONTINUE int32
+---@field EGISACFA_BREAK int32

@@ -1,0 +1,9 @@
+---@class UAIGraphNode:UEdGraphNode
+---@field ClassData FGraphNodeClassData
+---@field NodeInstance UObject
+---@field ParentNode UAIGraphNode
+---@field SubNodes ULuaArrayHelper
+---@field CopySubNodeIndex int32
+---@field bIsReadOnly uint8
+---@field bIsSubNode uint8
+---@field ErrorMessage FString

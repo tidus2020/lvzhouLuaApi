@@ -1,0 +1,8 @@
+---@class EViedoRecorderAdaptorType
+---@field None int32
+---@field DSRecorder int32
+---@field LiveRecorder int32
+---@field OBRecorder int32
+---@field EagleEye int32
+---@field CampLive int32
+---@field GLiveSDK int32

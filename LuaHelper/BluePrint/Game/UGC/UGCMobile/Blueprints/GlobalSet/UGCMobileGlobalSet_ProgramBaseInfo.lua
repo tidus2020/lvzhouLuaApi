@@ -1,0 +1,7 @@
+---@class UGCMobileGlobalSet_ProgramBaseInfo
+---@field Name FString
+---@field CoverURL FString
+---@field SaveTypes ULuaArrayHelper
+---@field SaveTags ULuaArrayHelper
+---@field Desc FString
+---@field Changelog FString

@@ -1,0 +1,1 @@
+---@class UEventDataCollectionKeys_DoorBroken:UEventDataCollectionKeys_OpenCloseDoor

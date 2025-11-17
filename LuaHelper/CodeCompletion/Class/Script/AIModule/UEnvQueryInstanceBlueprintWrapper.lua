@@ -1,0 +1,10 @@
+---@class UEnvQueryInstanceBlueprintWrapper:UObject
+---@field SetNamedParam:fun(ParamName:FName,Value:float)
+---@field GetResultsAsLocations:fun():ULuaArrayHelper
+---@field GetResultsAsActors:fun():ULuaArrayHelper
+---@field GetItemScore:fun(ItemIndex:int32):float
+---@field EQSQueryDoneSignature__DelegateSignature:fun(QueryInstance:UEnvQueryInstanceBlueprintWrapper,QueryStatus:EEnvQueryStatus)
+---@field QueryID int32
+---@field ItemType UClass
+---@field OptionIndex int32
+---@field OnQueryFinishedEvent ULuaMulticastDelegateOnQueryFinishedEvent

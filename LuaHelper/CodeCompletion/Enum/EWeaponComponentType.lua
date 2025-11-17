@@ -1,0 +1,4 @@
+---@class EWeaponComponentType
+---@field WCT_None int32
+---@field WCT_Scope int32
+---@field WCT_Max int32

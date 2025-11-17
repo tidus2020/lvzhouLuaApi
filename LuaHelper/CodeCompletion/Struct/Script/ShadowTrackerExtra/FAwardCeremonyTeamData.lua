@@ -1,0 +1,4 @@
+---@class FAwardCeremonyTeamData
+---@field TeamRank int32
+---@field TeamID int32
+---@field CeremonyMemberData ULuaArrayHelper

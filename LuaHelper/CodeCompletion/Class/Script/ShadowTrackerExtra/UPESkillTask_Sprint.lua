@@ -1,0 +1,12 @@
+---@class UPESkillTask_Sprint:UPESkillTaskBase
+---@field SpeedType EPESkillSprintSpeedType
+---@field LaunchSpeed FFloatGetter
+---@field LaunchSpeedCurve UCurveFloat
+---@field SprintDir EPESkillSprintDir
+---@field GroundSprintMode EGroundSprintMode
+---@field TurnSpeed FFloatGetter
+---@field GravityScale float
+---@field CollisionCamp FGameplayTask_CollisionCamp
+---@field MoveIgnorePawn bool
+---@field SprintTask UGameplayTask_GroundSprint
+---@field TraceTarget AActor

@@ -1,0 +1,6 @@
+---@class FGISActorRangeData
+---@field ActionFlowList ULuaArrayHelper
+---@field ActionNodeList ULuaArrayHelper
+---@field Params ULuaArrayHelper
+---@field CanTriggerConditions ULuaArrayHelper
+---@field RunSide EGISRunSIde

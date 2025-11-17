@@ -1,0 +1,10 @@
+---@class UHomeDisplayVehicleAvatarComponent:UVehicleAvatarComponent
+---@field ClientModifyFlowIndexSyncData:fun(InIndex:int32)
+---@field TryCloneEntityForMultipleInstanceHandle:fun(InMainEntity:UAvatarEntity,InMultipleEntityInstanceHandle:UBattleItemHandleBase):bool
+---@field PutOnEquipmentByItemHandle:fun(ItemHandle:UBattleItemHandleBase,SkMesh:USkeletalMesh,StMesh:UStaticMesh,InInstanceID:int32):bool
+---@field OnRep_AvatarMeshChanged:fun()
+---@field NetSyncData:fun(Slot:int32,OperationType:ESyncOperation,Handle:UBattleItemHandleBase)
+---@field ApplySkeletalMeshByID:fun(SlotID:int32,Mesh:USkeletalMesh,Handle:UBattleItemHandleBase):bool
+---@field CustomName FString
+---@field HomeVehicleAvatarDisplayProxyComponent UHomeVehicleAvatarDisplayProxyComponent
+---@field OnAvatarMeshChangedBroadcastMasterVehicleOperationType ULuaMulticastDelegateOnAvatarMeshChangedBroadcastMasterVehicleOperationType

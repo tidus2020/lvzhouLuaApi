@@ -1,0 +1,4 @@
+---@class EFootprintType
+---@field Invalid int32
+---@field Left int32
+---@field Right int32

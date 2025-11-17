@@ -1,0 +1,2 @@
+---@class UGameTableCheck_TableCheckerFieldContainKey:UGameTableCheck_TableChecker
+---@field InnerField FString

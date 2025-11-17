@@ -1,0 +1,1 @@
+---@class UAFMUpdateCondition_IsAutonomousScoping:UAFMUpdateConditionBase

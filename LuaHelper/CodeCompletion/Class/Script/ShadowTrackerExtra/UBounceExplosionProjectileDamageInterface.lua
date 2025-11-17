@@ -1,0 +1,2 @@
+---@class UBounceExplosionProjectileDamageInterface:UInterface
+---@field CheckHitAndExplodeDirectly:fun():bool

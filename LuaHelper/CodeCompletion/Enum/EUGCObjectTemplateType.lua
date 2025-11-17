@@ -1,0 +1,9 @@
+---@class EUGCObjectTemplateType
+---@field Character int32
+---@field Entity int32
+---@field Item int32
+---@field Skill int32
+---@field DataTable int32
+---@field Particle int32
+---@field UI int32
+---@field None int32

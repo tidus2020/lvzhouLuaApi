@@ -1,0 +1,2 @@
+---@class FAdditionalDamageCalculationData
+---@field DamagePositionType uint8 @伤害的位置信息

@@ -1,0 +1,4 @@
+---@class UPawnAction_Repeat:UPawnAction
+---@field ActionToRepeat UPawnAction
+---@field RecentActionCopy UPawnAction
+---@field ChildFailureHandlingMode EPawnActionFailHandling

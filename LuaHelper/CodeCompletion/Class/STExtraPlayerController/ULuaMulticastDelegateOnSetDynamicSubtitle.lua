@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSetDynamicSubtitle
+---@field Add:fun(Callback:fun(Key:FString,Value:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Key:FString,Value:FString),DelegateWrapper:UObject)

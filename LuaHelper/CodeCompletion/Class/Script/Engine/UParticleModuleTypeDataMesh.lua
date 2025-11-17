@@ -1,0 +1,19 @@
+---@class UParticleModuleTypeDataMesh:UParticleModuleTypeDataBase
+---@field Mesh UStaticMesh
+---@field CastShadows uint8
+---@field DoCollisions uint8
+---@field MeshAlignment EMeshScreenAlignment
+---@field bOverrideMaterial uint8
+---@field bOverrideDefaultMotionBlurSettings uint8
+---@field bEnableMotionBlur uint8
+---@field Pitch_DEPRECATED float
+---@field Roll_DEPRECATED float
+---@field Yaw_DEPRECATED float
+---@field RollPitchYawRange FRawDistributionVector
+---@field AxisLockOption EParticleAxisLock
+---@field bCameraFacing uint8
+---@field CameraFacingUpAxisOption_DEPRECATED EMeshCameraFacingUpAxis
+---@field CameraFacingOption EMeshCameraFacingOptions
+---@field bApplyParticleRotationAsSpin uint8
+---@field bFaceCameraDirectionRatherThanPosition uint8
+---@field bCollisionsConsiderPartilceSize uint8

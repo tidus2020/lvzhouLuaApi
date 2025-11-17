@@ -1,0 +1,3 @@
+---@class FEngineServiceExecuteCommand
+---@field Command FString
+---@field UserName FString

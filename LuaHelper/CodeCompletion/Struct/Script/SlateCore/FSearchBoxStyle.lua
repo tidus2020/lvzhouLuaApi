@@ -1,0 +1,9 @@
+---@class FSearchBoxStyle
+---@field TextBoxStyle FEditableTextBoxStyle
+---@field ActiveFontInfo FSlateFontInfo
+---@field UpArrowImage FSlateBrush
+---@field DownArrowImage FSlateBrush
+---@field GlassImage FSlateBrush
+---@field ClearImage FSlateBrush
+---@field ImagePadding FMargin
+---@field bLeftAlignButtons bool

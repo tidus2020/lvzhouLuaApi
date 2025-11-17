@@ -1,0 +1,7 @@
+---@class ENormalMode
+---@field NM_PreserveSmoothingGroups int32
+---@field NM_RecalculateNormals int32
+---@field NM_RecalculateNormalsSmooth int32
+---@field NM_RecalculateNormalsHard int32
+---@field TEMP_BROKEN int32
+---@field ENormalMode_MAX int32

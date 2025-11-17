@@ -1,0 +1,10 @@
+---@class UUAECharAdditionalWeaponAnimListComponent:UUAECharAnimListCompBase
+---@field OnAsyncLoadingFinished:fun(LoadingParam:FAsyncLoadCharAnimParams)
+---@field InitDefaultDataForRuntimeCreate:fun()
+---@field InitDefaultData:fun()
+---@field CharacterAdditionalWeaponSwitchAnimEditList ULuaArrayHelper
+---@field CharacterAdditionalWeaponSwitchAnimEditListNewFPP ULuaArrayHelper
+---@field AnimListEditMap ULuaMapHelper
+---@field CurrentIsTPP bool
+---@field CurrentHoldShield bool
+---@field bNeedRefresh bool

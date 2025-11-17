@@ -1,0 +1,5 @@
+---@class UAnimNotify_HorseAkEvent:UAnimNotify
+---@field TeammateEventName FString
+---@field EnemyEventName FString
+---@field SpeedRTPC FString
+---@field EventName FString

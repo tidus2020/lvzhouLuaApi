@@ -1,0 +1,8 @@
+---@class FSTExtraBuffAction_TestGCForInstanceMemory_Struct
+---@field ObjectArray ULuaArrayHelper
+---@field Object USTExtraBuffAction_TestGCForInstanceMemory_Object
+---@field InterfaceArray ULuaArrayHelper
+---@field Interface TScriptInterface
+---@field InterfaceMap ULuaMapHelper
+---@field ObjectSet ULuaSetHelper
+---@field ObjectMap ULuaMapHelper

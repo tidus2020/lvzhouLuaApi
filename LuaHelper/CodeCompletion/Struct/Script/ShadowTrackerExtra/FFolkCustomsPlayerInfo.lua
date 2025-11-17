@@ -1,0 +1,5 @@
+---@class FFolkCustomsPlayerInfo
+---@field PlayerController ASTExtraPlayerController
+---@field PlayerActor AActor
+---@field PlayerUID FString
+---@field bIsMasterPlayer bool

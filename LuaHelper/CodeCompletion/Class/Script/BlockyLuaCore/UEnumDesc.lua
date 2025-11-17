@@ -1,0 +1,2 @@
+---@class UEnumDesc:UObject
+---@field EnumPtr UEnum

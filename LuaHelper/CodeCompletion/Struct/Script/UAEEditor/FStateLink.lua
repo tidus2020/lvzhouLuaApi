@@ -1,0 +1,3 @@
+---@class FStateLink
+---@field ActivityLink FActivityLink_Editor
+---@field LinkNode UActivityStateNodeBase

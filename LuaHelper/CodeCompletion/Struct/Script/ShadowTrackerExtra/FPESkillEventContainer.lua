@@ -1,0 +1,5 @@
+---@class FPESkillEventContainer
+---@field MatchType EPESkillEventConditionMatchType
+---@field Event UPESkillEventBase
+---@field Conditions ULuaArrayHelper
+---@field OwnerSkill UPersistEffectSkill

@@ -1,0 +1,9 @@
+---@class UCheckRemoteTasksOptions:UObject
+---@field SetToOneDayAgo:fun()
+---@field SetToOneWeekAgo:fun()
+---@field SetToOneMonthAgo:fun()
+---@field bIgnoreCase bool
+---@field bEnableStartTime bool
+---@field StartTime FDateTime
+---@field bEnableEndTime bool
+---@field EndTime FDateTime

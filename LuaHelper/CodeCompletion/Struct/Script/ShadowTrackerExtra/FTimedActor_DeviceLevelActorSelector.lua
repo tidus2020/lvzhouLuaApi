@@ -1,0 +1,3 @@
+---@class FTimedActor_DeviceLevelActorSelector
+---@field DeviceLevelNumber int32
+---@field ActorTemplate UClass

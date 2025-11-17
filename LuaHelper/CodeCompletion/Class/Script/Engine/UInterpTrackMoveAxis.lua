@@ -1,0 +1,3 @@
+---@class UInterpTrackMoveAxis:UInterpTrackFloatBase
+---@field MoveAxis EInterpMoveAxis
+---@field LookupTrack FInterpLookupTrack

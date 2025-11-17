@@ -1,0 +1,86 @@
+---@class UCircleMgrComponent:UTimerRegistComponent
+---@field UnPauseCircle:fun()
+---@field PauseCircle:fun()
+---@field DisableBlueCircle:fun()
+---@field AddItemToCirleTimeToPain:fun(InKey:float,InValue:float)
+---@field RemoveItemFormCirleTimeToPain:fun(InKey:float)
+---@field UGCCheckCircleState:fun()
+---@field GetCircleStepCount:fun():int32
+---@field SetCircleLessenFrom:fun(InCircleLessenFrom:FVector)
+---@field SetBlueCircle:fun(InBlueCircle:FVector)
+---@field SetbLessening:fun(InbLessening:bool)
+---@field GetTimeAtCircleCreate:fun():float
+---@field GetTimeForLessen:fun():int64
+---@field GetTimeFromLessen:fun():int64
+---@field IsBlueCircleInLessening:fun():bool
+---@field IsValidWhiteCircle:fun(NewWhiteCircle:FVector):bool
+---@field UGCGetCurIndexTime:fun(Index:int32):float
+---@field UGCResetCircles:fun()
+---@field ResetCircles:fun()
+---@field SetGMCicleTime:fun(CDTime:float,LastTime:float)
+---@field CalDamagePlan:fun()
+---@field SetCircleMultiplicator:fun(Multiplicator:float)
+---@field SetContainActor:fun(InContainActor:AActor)
+---@field GMTestMakeNextCircle:fun()
+---@field GMTestMakeCircle:fun(index:int32)
+---@field GMMakeDesiredCircle:fun(CircleInfo:FVector,CircleType:int32,InnerCircleType:int32)
+---@field IsDoubleCircleEnabled:fun():bool
+---@field GetInnerCircleInfo:fun():FVector
+---@field GetResetTimestamp:fun():float
+---@field GetCircleRadius:fun(CircleIndex:int32):float
+---@field GetCircleEndTime:fun(CircleIndex:int32):float
+---@field GetCircleStartTime:fun(CircleIndex:int32):float
+---@field GetCircleConfigNum:fun():int32
+---@field GetCirleTimeToPain:fun():ULuaMapHelper
+---@field GetWhiteCircleCenter:fun(ReturnValue:FVector)
+---@field GetBlueCircleCenter:fun(ReturnValue:FVector)
+---@field SetFixedCircleCenter:fun(Fixed:bool,x:float,y:float)
+---@field CircleStartTimer:fun()
+---@field GetCanMakePainWhenInPlaneOrParachute:fun():bool
+---@field SetEnabled:fun(Enable:bool)
+---@field IsInnerCircleExsit:fun():bool
+---@field GetCirclePainVolumeCurrentPain:fun(Victim:AActor,VolumePain:float):bool,float
+---@field GetNormalCurrentPain:fun(Victim:AActor):float
+---@field GetCurrentPain:fun(Victim:AActor):float
+---@field CheckCanSafeInParachute:fun():bool
+---@field MakePain:fun(_actor:AActor)
+---@field MakeInnerCircleEffect:fun(InActor:AActor)
+---@field IsInBlueCircle:fun(_actor:AActor):bool
+---@field IsNowInLastCountCircle:fun(LastCount:int32):bool
+---@field GetCurrentCircleIndex:fun():int32
+---@field GetBlueCircleByIndex:fun(Index:int32):FVector
+---@field GetWhiteCircleByIndex:fun(Index:int32):FVector
+---@field InitCircleMgrComp:fun()
+---@field InitLastCircleIndex:fun()
+---@field bStartOnEnterFight bool
+---@field CircleConfigs ULuaArrayHelper
+---@field DestinyThreshold float
+---@field bEnablePredictCircle bool
+---@field bEnableInnerCircle bool
+---@field InnerCircleClass UClass
+---@field bRandomSpecialInnerCircleType bool
+---@field bDeduplicationRandom bool
+---@field RandomSpecialInnerCircleTypeList ULuaArrayHelper
+---@field TimeForForbidMakePain float
+---@field bCircleCenterInExtend bool
+---@field bMakePainToHealth bool
+---@field TimeForSafeInParachute float
+---@field NotifyMakeCircleFinish ULuaMulticastDelegateNotifyMakeCircleFinish
+---@field InnerCircle ARadiationCircleBase
+---@field ContainActor AActor
+---@field BindedCirleAreaVolume ACirleAreaVolume
+---@field NotifyInnerCircleAppearance ULuaMulticastDelegateNotifyInnerCircleAppearance
+---@field DataSource UGMDataSource_PoisonCircle
+---@field CirclePainVolumes ULuaArrayHelper
+---@field bUseCirclePainVolume bool
+---@field WeightFieldCircleList ULuaArrayHelper
+---@field CircleData FString
+---@field LandRatio float
+---@field bUseWFA bool
+---@field CircleLandRatios ULuaArrayHelper
+---@field CircleExtraRatios ULuaArrayHelper
+---@field CircleCenterOutofExtraConfig ULuaArrayHelper
+---@field WaterCandidatesLen int32
+---@field SearchPerDelta float
+---@field bUseCustomCircle bool
+---@field bWFAInitIgnoreCircleIndexCheck bool

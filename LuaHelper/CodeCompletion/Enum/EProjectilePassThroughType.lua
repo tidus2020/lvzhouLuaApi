@@ -1,0 +1,4 @@
+---@class EProjectilePassThroughType
+---@field Ignore int32
+---@field PassThrough int32
+---@field Block int32

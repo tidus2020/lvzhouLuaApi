@@ -1,0 +1,9 @@
+---@class ULightspeedPolyGlobalSettings:UObject
+---@field MeshReductionProxyType ELightspeedPolyProxyType
+---@field RemeshingProxyType ELightspeedPolyProxyType
+---@field TexturebakingProxyType ELightspeedPolyProxyType
+---@field UseDistribution bool
+---@field IgnoreLOD0 bool
+---@field bDebug bool
+---@field DebugPath FDirectoryPath
+---@field FileStorageUrl FString

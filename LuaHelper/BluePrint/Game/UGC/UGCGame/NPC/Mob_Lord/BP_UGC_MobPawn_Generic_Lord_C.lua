@@ -1,0 +1,4 @@
+---@class BP_UGC_MobPawn_Generic_Lord_C:BP_UGC_GenericMobPawn_Base_C
+---@field NewFunction_0:fun()
+---@field UserConstructionScript:fun()
+---@field HitBox UCapsuleComponent

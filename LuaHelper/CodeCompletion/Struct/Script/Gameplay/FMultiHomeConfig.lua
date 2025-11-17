@@ -1,0 +1,3 @@
+---@class FMultiHomeConfig
+---@field MaxHomeInstanceNum int32
+---@field MultiHomeType int32

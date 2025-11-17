@@ -1,0 +1,6 @@
+---@class FMovieSceneSplineTemplate
+---@field SplineCurve FRichCurve
+---@field BindGuid FGuid
+---@field bUseLocation bool
+---@field bUseRotation bool
+---@field bUseScale bool

@@ -1,0 +1,4 @@
+---@class EFireEventsAtPosition
+---@field AtStartOfEvaluation int32
+---@field AtEndOfEvaluation int32
+---@field AfterSpawn int32

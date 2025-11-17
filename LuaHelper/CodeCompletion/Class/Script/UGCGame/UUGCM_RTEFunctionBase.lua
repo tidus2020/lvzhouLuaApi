@@ -1,0 +1,10 @@
+---@class UUGCM_RTEFunctionBase:UObject
+---@field RegistInterface:fun()
+---@field HandleInitializeScene:fun(InCenterActor:AActor)
+---@field CachedFingerObj UUGCMobile_RTEFingerObject
+---@field CachedActorCache UUGCMobile_RTEActorCache
+---@field CachedStackingAbsorb UUGCMobile_RTEStackingAbsorbObject
+---@field CachedGridObject UUGCMobile_RTEGridObject
+---@field CacheActorImage UUGCMobile_RTEActorImage
+---@field CachedPC ASTExtraPlayerController
+---@field CachedActorPreviewer AUGCMobilePreviewer

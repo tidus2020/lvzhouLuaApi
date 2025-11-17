@@ -1,0 +1,5 @@
+---@class UDeviceProfile:UTextureLODSettings
+---@field DeviceType FString
+---@field BaseProfileName FString
+---@field Parent UObject
+---@field CVars ULuaArrayHelper

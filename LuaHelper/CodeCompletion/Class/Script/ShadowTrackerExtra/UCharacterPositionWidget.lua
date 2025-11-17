@@ -1,0 +1,4 @@
+---@class UCharacterPositionWidget:UObjectPositionWidget
+---@field TargetCharacter ACharacter
+---@field HelmetSocketName FName
+---@field HelmetSocketOffset float

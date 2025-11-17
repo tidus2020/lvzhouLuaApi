@@ -1,0 +1,15 @@
+---@class UHomeBackpackComponent:UBaseBackpackComponent
+---@field ServerDropItem:fun(DefineID:FItemDefineID,Count:int32)
+---@field ClientDropItem:fun(Item:TScriptInterface,Count:int32)
+---@field ServerRemoveItemNewFlag:fun(DefineID:FItemDefineID)
+---@field ClientRemoveItemNewFlag:fun(Item:TScriptInterface)
+---@field IsShowInBackpack:fun(TypeSpecificID:int32):bool
+---@field GetHomeItemType:fun(TypeSpecificID:int32):EHomeItemType
+---@field GetBackpackType:fun():EBackpackType
+---@field TickReplicateItems:fun()
+---@field ServerTellBackpackIsReplicated:fun()
+---@field OnRep_BackpackComponent:fun()
+---@field InitBackpackComponent:fun(BackpackComp:UBackpackComponent)
+---@field ItemOperationInfoDelegate ULuaMulticastDelegateItemOperationInfoDelegate
+---@field bHasBeenInitialized bool
+---@field BackpackComponent UBackpackComponent

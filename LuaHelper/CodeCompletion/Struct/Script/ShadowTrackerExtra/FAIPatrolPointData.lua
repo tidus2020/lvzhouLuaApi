@@ -1,0 +1,6 @@
+---@class FAIPatrolPointData
+---@field PointID int32
+---@field bStartPoint bool
+---@field Location FVector
+---@field Radius float
+---@field Links ULuaArrayHelper

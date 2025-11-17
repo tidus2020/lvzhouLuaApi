@@ -1,0 +1,2 @@
+---@class UMovieSceneComponentMaterialTrack:UMovieSceneMaterialTrack
+---@field MaterialIndex int32

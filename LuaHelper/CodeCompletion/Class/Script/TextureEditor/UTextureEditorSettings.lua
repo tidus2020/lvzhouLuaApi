@@ -1,0 +1,9 @@
+---@class UTextureEditorSettings:UObject
+---@field Background ETextureEditorBackgrounds
+---@field BackgroundColor FColor
+---@field CheckerColorOne FColor
+---@field CheckerColorTwo FColor
+---@field CheckerSize int32
+---@field FitToViewport bool
+---@field TextureBorderColor FColor
+---@field TextureBorderEnabled bool

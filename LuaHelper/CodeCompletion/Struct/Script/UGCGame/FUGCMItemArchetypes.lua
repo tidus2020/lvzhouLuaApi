@@ -1,0 +1,2 @@
+---@class FUGCMItemArchetypes
+---@field Archetype ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class FUGCDropItemEntityGeneratorSelector
+---@field ItemEntityGenerator_Wrapper FUGCItemEntityGenerator_Wrapper

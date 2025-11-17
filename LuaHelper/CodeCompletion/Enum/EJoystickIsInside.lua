@@ -1,0 +1,4 @@
+---@class EJoystickIsInside
+---@field EJII_LeftAndVisualSize int32
+---@field EJII_VisualSize int32
+---@field EJII_DynamicSize int32

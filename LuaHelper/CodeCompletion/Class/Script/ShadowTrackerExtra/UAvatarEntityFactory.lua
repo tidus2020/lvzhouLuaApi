@@ -1,0 +1,3 @@
+---@class UAvatarEntityFactory:UObject
+---@field GetEntityByClass:fun(SlotID:int32,SubSlotID:int32):UAvatarEntity
+---@field CreateEntity:fun(SlotID:int32,SubSlotID:int32):UAvatarEntity

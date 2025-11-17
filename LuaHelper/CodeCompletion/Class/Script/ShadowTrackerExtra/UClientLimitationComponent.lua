@@ -1,0 +1,39 @@
+---@class UClientLimitationComponent:UActorComponent
+---@field UnRegisterActorForCounter:fun(TargetActor:AActor)
+---@field RegisterActorForCounter:fun(TargetActor:AActor,ActorOwnerKey:FString)
+---@field GetPendingTaskQueueLength:fun():int32
+---@field PendingPriorityQueueDequeue:fun():FLimitationTask
+---@field PendingPriorityQueueEnqueue:fun(Task:FLimitationTask)
+---@field RebuildPriorityQueue:fun(LimitTaskQueue:FLimitTaskQueue):FLimitTaskQueue
+---@field GetLimitationSettings:fun():FClientLimitationSettingMap
+---@field CheckHasLimit:fun():bool
+---@field CheckIsLimit:fun(Task:FString):bool
+---@field GetActiveCount:fun(Name:FString):int32
+---@field GetLimitCount:fun(Name:FString):int32
+---@field GetCurMaxLimitCount:fun():int32
+---@field HandleInterfaceEffect:fun(EffectObject:UObject)
+---@field HandlePersistEffect:fun(EffectObject:UPersistEffectBase)
+---@field RegisterApplyEffect:fun(EffectObject:UObject,Enable:bool)
+---@field GetClientInstance fun(WorldContextObject:UObject):UClientLimitationComponent
+---@field DefaultQueueName FString
+---@field ClientInteractLimitIndex int32
+---@field DefaultClientInteractLimitCount int32
+---@field RenderCheckRate float
+---@field DistPriorityFactor float
+---@field DeviceClientInteractLimitCount ULuaArrayHelper
+---@field IgnoreClassList ULuaArrayHelper
+---@field LimitObjectPool ULuaArrayHelper
+---@field NamedActiveTaskList ULuaMapHelper
+---@field TestObjects ULuaArrayHelper
+---@field PendingTaskQueue FLimitTaskQueue
+---@field FrameEliminateTasks ULuaArrayHelper
+---@field NamedPendingTaskNum ULuaMapHelper
+---@field bEnableOpt bool
+---@field EffectLimitNum int32
+---@field ActorLimitNum int32
+---@field bEnableReactivation bool
+---@field bUseDiffTypeStat bool
+---@field CounterLimitActorList ULuaArrayHelper
+---@field TypeCounterActorSet ULuaArrayHelper
+---@field OnActorOutLimitDelegate ULuaMulticastDelegateOnActorOutLimitDelegate
+---@field OnActorLimitRegisterDelegate ULuaMulticastDelegateOnActorLimitRegisterDelegate

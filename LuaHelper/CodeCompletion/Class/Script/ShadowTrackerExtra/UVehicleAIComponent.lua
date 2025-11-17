@@ -1,0 +1,23 @@
+---@class UVehicleAIComponent:UVehicleComponent
+---@field GetVehicleAIController:fun():ASTExtraVehicleAIController
+---@field EndAutoDriving:fun()
+---@field StartAutoDriving:fun():bool
+---@field StopAutoDriving:fun()
+---@field CanAutoDrivingNoDriver:fun():bool
+---@field AllowableDistanceAutoDriving:fun():bool
+---@field CanAutoDriving:fun():bool
+---@field HasAutoDriveTarget:fun():bool
+---@field IsAutoDriving:fun():bool
+---@field GetAutoDriveTarget:fun():FVector
+---@field GetCurrentTargetWaypointIdx:fun():int32
+---@field ServerSetAutoDriverTarget:fun(TargetPosition:FVector)
+---@field OnRep_AutoDriver_AINavStateData:fun()
+---@field VehicleAINavStateChangedDelegate ULuaMulticastDelegateVehicleAINavStateChangedDelegate
+---@field VehicleAINavStateAllowableDistanceChangedDelegate ULuaMulticastDelegateVehicleAINavStateAllowableDistanceChangedDelegate
+---@field VehicleAIController ASTExtraVehicleAIController
+---@field AutoDriver_AINavStateData FAINavStateData
+---@field AutoDriver_EnableNoDriver bool
+---@field AutoDriver_MaxAllowableDistanceSquared float
+---@field CheckAllowableDistanceInter float
+---@field AutoDrive_RouteList ULuaArrayHelper
+---@field AutoDrive_BestWaypoint ULuaArrayHelper

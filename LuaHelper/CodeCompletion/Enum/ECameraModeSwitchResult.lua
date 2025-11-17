@@ -1,0 +1,7 @@
+---@class ECameraModeSwitchResult
+---@field Success int32
+---@field DefaultError int32
+---@field DeadError int32
+---@field AirAttackError int32
+---@field ForceFPP int32
+---@field TypeError int32

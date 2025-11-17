@@ -1,0 +1,22 @@
+---@class UEditorLevelLibrary:UBlueprintFunctionLibrary
+---@field MergeStaticMeshActors fun(ActorsToMerge:ULuaArrayHelper,MergeOptions:FEditorScriptingMergeStaticMeshActorsOptions,OutMergedActor:AStaticMeshActor):bool,AStaticMeshActor
+---@field JoinStaticMeshActors fun(ActorsToJoin:ULuaArrayHelper,JoinOptions:FEditorScriptingJoinStaticMeshActorsOptions):AActor
+---@field ConvertActors fun(Actors:ULuaArrayHelper,ActorClass:UClass,StaticMeshPackagePath:FString):ULuaArrayHelper
+---@field ReplaceMeshComponentsMeshesOnActors fun(Actors:ULuaArrayHelper,MeshToBeReplaced:UStaticMesh,NewMesh:UStaticMesh)
+---@field ReplaceMeshComponentsMeshes fun(MeshComponents:ULuaArrayHelper,MeshToBeReplaced:UStaticMesh,NewMesh:UStaticMesh)
+---@field ReplaceMeshComponentsMaterialsOnActors fun(Actors:ULuaArrayHelper,MaterialToBeReplaced:UMaterialInterface,NewMaterial:UMaterialInterface)
+---@field ReplaceMeshComponentsMaterials fun(MeshComponents:ULuaArrayHelper,MaterialToBeReplaced:UMaterialInterface,NewMaterial:UMaterialInterface)
+---@field SetCurrentLevelByName fun(LevelName:FName):bool
+---@field SaveAllDirtyLevels fun():bool
+---@field SaveCurrentLevel fun():bool
+---@field LoadLevel fun(AssetPath:FString):bool
+---@field NewLevelFromTemplate fun(AssetPath:FString,TemplateAssetPath:FString):bool
+---@field NewLevel fun(AssetPath:FString):bool
+---@field GetEditorWorld fun():UWorld
+---@field DestroyActor fun(ActorToDestroy:AActor):bool
+---@field SpawnActorFromClass fun(ActorClass:UClass,Location:FVector,Rotation:FRotator):AActor
+---@field SpawnActorFromObject fun(ObjectToUse:UObject,Location:FVector,Rotation:FRotator):AActor
+---@field SetSelectedLevelActors fun(ActorsToSelect:ULuaArrayHelper)
+---@field GetSelectedLevelActors fun():ULuaArrayHelper
+---@field GetAllLevelActorsComponents fun():ULuaArrayHelper
+---@field GetAllLevelActors fun():ULuaArrayHelper

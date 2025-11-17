@@ -1,0 +1,17 @@
+---@class UUTSkillAppearance_SimpleParticleSystem:UUTSkillAction
+---@field SpawnBiParticle:fun():UBiParticleComponent
+---@field Template_Effect UParticleSystem
+---@field Template_Effect_High UParticleSystem
+---@field OffsetLoc FVector
+---@field RelativeScale FVector
+---@field bOffsetRelativeOwner bool
+---@field NeedAttach bool
+---@field bAutoDestroy bool
+---@field AttachedCompTag FName
+---@field AttachedSocketName FName
+---@field bKeepOffsetRelativeOwner bool
+---@field bDestroyParticleOnUndoAction bool
+---@field AdjustRotationYaw float
+---@field bOnlySpawnOnAutonomousClient bool
+---@field bConsiderOwnerIsNotCharacter bool
+---@field AutoDispearTime float

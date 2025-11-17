@@ -1,0 +1,5 @@
+---@class ECollisionType
+---@field Collision_Default int32
+---@field Collision_None int32
+---@field Collision_Raw int32
+---@field Collision_Optimize int32

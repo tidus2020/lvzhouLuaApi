@@ -1,0 +1,3 @@
+---@class EGetChargeTimeType
+---@field FixedValue int32
+---@field Distance int32

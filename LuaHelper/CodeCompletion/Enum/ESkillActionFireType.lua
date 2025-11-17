@@ -1,0 +1,4 @@
+---@class ESkillActionFireType
+---@field AFT_STOP int32
+---@field AFT_START int32
+---@field AFT_MAX int32

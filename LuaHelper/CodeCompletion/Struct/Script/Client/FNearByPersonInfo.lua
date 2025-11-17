@@ -1,0 +1,5 @@
+---@class FNearByPersonInfo
+---@field OpenId FString
+---@field Gender FString
+---@field IsFriend bool
+---@field Distance int32

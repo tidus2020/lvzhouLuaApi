@@ -1,0 +1,6 @@
+---@class UTaskCondition_PlayerPropertyIntCompare:UTaskCondition_Base
+---@field PlayerParamKeySelector FTriggerEventParamKeySelector
+---@field CompareType ETaskPlayerPropCompType
+---@field CompareOperation EParamCompareType
+---@field CompareValue int32
+---@field TaskTableParamType EUniversalTaskTableParamType

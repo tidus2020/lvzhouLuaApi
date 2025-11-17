@@ -1,0 +1,4 @@
+---@class EModeType
+---@field TeamMatch int32
+---@field TeamMatch_Arms int32
+---@field TeamMatch_Occupy int32

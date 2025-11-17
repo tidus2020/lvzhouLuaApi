@@ -1,0 +1,22 @@
+---@class UDeathPlayback:UGameReplay
+---@field GetReplayVictimName:fun():FString
+---@field SetReplayName:fun(InName:FString)
+---@field SetReplayTargetName:fun(InName:FString)
+---@field GetReplayTargetName:fun():FString
+---@field DumpCurDataToFile:fun():bool
+---@field IsPlayWithNetAliveEnabled:fun():bool
+---@field PlayReplayWithNetworkKeepAlive:fun():bool
+---@field PlayReplayFromFile:fun():bool
+---@field OnPlayerControllerReconnected:fun()
+---@field EnableDeathPlayback:fun(bEnable:bool)
+---@field IsSwitchedOffByDevice:fun():bool
+---@field bDeathPlaybackEnable bool
+---@field EnabledGameModeWhiteList ULuaArrayHelper
+---@field EnabledGameModeBlackList ULuaArrayHelper
+---@field DemoNetDriverRef UDemoNetDriver
+---@field PlaybackTimeBeforeDeath float
+---@field PlaybackTimeBeforeDeathForAI float
+---@field MinValidRecordLenthRequired float
+---@field DeathToStopRecordTime float
+---@field bBadNetworkWhileRecording bool
+---@field PrePlayDeathReplayDelegate ULuaMulticastDelegatePrePlayDeathReplayDelegate

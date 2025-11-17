@@ -1,0 +1,14 @@
+---@class FUGCMMaterialGeometryParams
+---@field HasGradient bool
+---@field GradientDiraction int32
+---@field GradientCenter float
+---@field GradientLevel float
+---@field HasTexChange bool
+---@field TexOffsetU float
+---@field TexOffsetV float
+---@field TexRotate float
+---@field HasFlow bool
+---@field FlowSpeed float
+---@field FlowDistance float
+---@field HasRimLight bool
+---@field RimLight float

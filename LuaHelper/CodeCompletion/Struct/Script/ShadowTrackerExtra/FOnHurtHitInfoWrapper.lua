@@ -1,0 +1,4 @@
+---@class FOnHurtHitInfoWrapper
+---@field TimeSeconds int32
+---@field HurtEffectAsset UOnHurtEffectsDataAsset
+---@field Info FOnHurtHitInfo

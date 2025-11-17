@@ -1,0 +1,4 @@
+---@class FTracedPoint
+---@field Location FVector
+---@field Normal FVector
+---@field TextureColor FColor

@@ -1,0 +1,3 @@
+---@class UActionEffect_ChangeGameplayState:UActionEffect
+---@field TargetState FGameplayTag
+---@field StateOp EGameplayStateOp

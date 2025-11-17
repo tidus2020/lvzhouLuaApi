@@ -1,0 +1,80 @@
+---@class USTExtraShootWeaponComponent:UWeaponLogicBaseComponent
+---@field GetTraceShootBulletFireTrans:fun():FTransform
+---@field CheckInitShootIDAndClipID:fun()
+---@field MaxBulletPerShot:fun():int32
+---@field CheckShootState:fun():bool
+---@field OnWeaponClipMaxBulletChanged:fun()
+---@field GetCameraRotatorConsiderADS:fun():FRotator
+---@field GetShotGunCustomPelletOffsetRot:fun(CameraRot:FRotator,PelletID:int32,bIsADS:bool):FRotator
+---@field CaclShootRotADS:fun():FRotator
+---@field CalcDirectionByDeviation:fun(InCameraDir:FVector,InDeviation:float,ResetRandomSeed:bool):FVector
+---@field GetFinalBulletDamage:fun(InDamageRate:float,InImpactPoint:FVector,OutRangeReviseFactor:float,InShootID:int32):float,float
+---@field GetFinalShootHitDamage:fun(HitData:FBulletHitInfoUploadData,OutRangeReviseFactor:float):float,float
+---@field FireShot:fun(ShootNum:int32):bool
+---@field TraceShoot:fun(ShootNum:int32)
+---@field OnBulletHitConstRefDelegate__DelegateSignature:fun(Data:FBulletHitInfoUploadData,Weapon:ASTExtraShootWeapon)
+---@field OnBulletHitDelegate__DelegateSignature:fun(Data:FBulletHitInfoUploadData,Weapon:ASTExtraShootWeapon)
+---@field OnContinuousShootDelegate__DelegateSignature:fun(BulletsNum:int32)
+---@field OnContinuousShootStateChangedDelegate__DelegateSignature:fun(bIsContinuousShooting:bool)
+---@field OnAutoTestShootDelegate__DelegateSignature:fun(ShootStartPos:FVector,ShootRotation:FRotator)
+---@field PreShootDelegate__DelegateSignature:fun()
+---@field ShootDelegate__DelegateSignature:fun()
+---@field NormalBulletsTrackCompTag FName
+---@field ScopeBulletsTrackCompTag FName
+---@field bDrawShootLine bool
+---@field bDebugGunBody bool
+---@field DrawShootLineTime float
+---@field bDrawShootPointOnScreen bool
+---@field DrawShootPointOnScreenTime float
+---@field DrawShootPointOnScreenSize float
+---@field DrawShootPoint3DSize float
+---@field DeviationToDegreeCurve UCurveFloat
+---@field InitShootIDOffset int32
+---@field InitClipIDOffset int32
+---@field BulletDamageDistanceAttenuationCurve UCurveFloat
+---@field ShootWeaponBulletsTrackComponent UBulletTrackComponent
+---@field ShootWeaponScopeBulletsTrackComponent UBulletTrackComponent
+---@field ShootWeaponEntityComponent UShootWeaponEntity
+---@field bIsContinuousShooting bool
+---@field ContinuousShootingBulletsNum int32
+---@field OnPreShoot ULuaMulticastDelegateOnPreShoot
+---@field OnShoot ULuaMulticastDelegateOnShoot
+---@field OnBulletHitDelegate ULuaMulticastDelegateOnBulletHitDelegate
+---@field OnBulletHitConstRefDelegate ULuaMulticastDelegateOnBulletHitConstRefDelegate
+---@field OnBulletHitPostApplyDamageConstRefDelegate ULuaMulticastDelegateOnBulletHitPostApplyDamageConstRefDelegate
+---@field PreTakeShootDamage ULuaMulticastDelegatePreTakeShootDamage
+---@field PostTakeShootDamage ULuaMulticastDelegatePostTakeShootDamage
+---@field LastShootRot FRotator
+---@field DeviationRandomSeed int32
+---@field ShootDeviation float
+---@field CalcShootRotFlag int32
+---@field ShootTracePoint FVector
+---@field CameraShootTracePoint FVector
+---@field ShootTraceCameraLoc FVector
+---@field ShootTraceCameraRot FRotator
+---@field ShootOriginCameraRot FRotator
+---@field bShootTraceGunADS bool
+---@field bIsHandFold bool
+---@field CacheShootTraceHitInfo FHitResult
+---@field ShootTraceSeqFlag int32
+---@field CurPelletID int32
+---@field ADSScopeRotCache FRotator
+---@field BulletHitInfoForReplay ULuaArrayHelper
+---@field OwnerShootWeapon ASTExtraShootWeapon
+---@field CurShootID uint32
+---@field NextFireMinShootID uint32
+---@field CurClipID uint32
+---@field PelletsOnShot int32
+---@field PelletsFlag int32
+---@field AccumulateKickBackPitch float
+---@field AccumulateKickBackYaw float
+---@field CurHeadClipID uint32
+---@field CacheBulletHitDataSimpleList ULuaArrayHelper
+---@field CacheBulletHitDataSimpleListBackup ULuaArrayHelper
+---@field VaildHistoryClipTime float
+---@field bNeedPullBackMuzzle bool
+---@field CurCheckInitGenWeaponID int32
+---@field ShootIDRepeatCountMap ULuaMapHelper
+---@field ServerHandleHitDataArrayFrame uint64
+---@field VolleyShootLocCache ULuaArrayHelper
+---@field AutoTestShootDelegate ULuaMulticastDelegateAutoTestShootDelegate

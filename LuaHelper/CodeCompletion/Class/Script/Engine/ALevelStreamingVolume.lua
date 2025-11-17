@@ -1,0 +1,5 @@
+---@class ALevelStreamingVolume:AVolume
+---@field StreamingLevelNames ULuaArrayHelper
+---@field bEditorPreVisOnly uint8
+---@field bDisabled uint8
+---@field StreamingUsage EStreamingVolumeUsage

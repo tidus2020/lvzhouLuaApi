@@ -1,0 +1,3 @@
+---@class FCJPoseDriverTransform
+---@field TargetTranslation FVector
+---@field TargetRotation FRotator

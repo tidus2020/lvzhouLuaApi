@@ -1,0 +1,2 @@
+---@class UBoneMaskFilter:UObject
+---@field BlendPoses ULuaArrayHelper

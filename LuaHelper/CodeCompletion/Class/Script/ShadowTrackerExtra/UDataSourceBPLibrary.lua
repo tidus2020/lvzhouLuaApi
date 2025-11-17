@@ -1,0 +1,4 @@
+---@class UDataSourceBPLibrary:UBlueprintFunctionLibrary
+---@field SetDataSource fun(InDataSource:UGMDataSource)
+---@field GetDataSource fun(InDataType:EGMDataType):UGMDataSource
+---@field HasDataSource fun(InDataType:EGMDataType):bool

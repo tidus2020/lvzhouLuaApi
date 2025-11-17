@@ -1,0 +1,6 @@
+---@class ESwitchTableType
+---@field Default int32
+---@field Group int32
+---@field BigWorld int32
+---@field Permanent int32
+---@field ABT int32

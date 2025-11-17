@@ -1,0 +1,11 @@
+---@class FButtonStyle
+---@field Normal FSlateBrush
+---@field Hovered FSlateBrush
+---@field Pressed FSlateBrush
+---@field Disabled FSlateBrush
+---@field NormalPadding FMargin
+---@field PressedPadding FMargin
+---@field PressedSlateSound FSlateSound
+---@field HoveredSlateSound FSlateSound
+---@field PressedSound_DEPRECATED FName
+---@field HoveredSound_DEPRECATED FName

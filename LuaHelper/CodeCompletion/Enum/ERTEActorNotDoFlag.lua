@@ -1,0 +1,10 @@
+---@class ERTEActorNotDoFlag
+---@field None int32
+---@field NotDoSelect int32
+---@field NotDoRemove int32
+---@field NotDoCreateImage int32
+---@field NotDoCopy int32
+---@field NotDoScale int32
+---@field NotDoRotate int32
+---@field NotDoCreation int32
+---@field NotDoBaseAbsorb int32

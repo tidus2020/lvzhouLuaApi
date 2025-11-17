@@ -1,0 +1,2 @@
+---@class UTriggerAction_GenerateItems:UTriggerAction
+---@field GenerateItemsConfigList ULuaArrayHelper

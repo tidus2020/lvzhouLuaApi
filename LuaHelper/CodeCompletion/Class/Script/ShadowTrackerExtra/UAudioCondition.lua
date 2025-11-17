@@ -1,0 +1,2 @@
+---@class UAudioCondition:UObject
+---@field IsOK:fun():bool

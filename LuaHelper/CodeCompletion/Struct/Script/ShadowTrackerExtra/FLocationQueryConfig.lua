@@ -1,0 +1,16 @@
+---@class FLocationQueryConfig
+---@field QueryBackUnit float
+---@field QueryBackAttenuation float
+---@field QueryBackNum int32
+---@field QueryAngleUnit float
+---@field QueryAngleNum int32
+---@field LineTraceUpDownOffset FVector2D
+---@field CapsuleTraceRadius float
+---@field CapsuleTraceOffsetZ float
+---@field PawnHalfHeight float
+---@field CapsuleTraceRadius_OverlapDelta float
+---@field PawnHalfHeight_OverlapDelta float
+---@field bIncludeOrigin bool
+---@field bCheckVisibilityBlock bool
+---@field TraceObjectTypes ULuaArrayHelper
+---@field bAlwaysNeedHasGround bool

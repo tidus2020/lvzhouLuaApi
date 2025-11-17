@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnFacedTarget
+---@field Add:fun(Callback:fun(Sender:UFacingTargetComponent,FacingTarget:AActor,FacingComponent:USceneComponent,DeltaRotation:FRotator),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UFacingTargetComponent,FacingTarget:AActor,FacingComponent:USceneComponent,DeltaRotation:FRotator),DelegateWrapper:UObject)

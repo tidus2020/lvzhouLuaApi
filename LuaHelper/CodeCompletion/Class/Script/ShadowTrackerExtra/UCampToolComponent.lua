@@ -1,0 +1,2 @@
+---@class UCampToolComponent:UActorComponent
+---@field InitCamptToolSwitch:fun()

@@ -1,0 +1,7 @@
+---@class UVolumetricFogBoxComponent:UBoxComponent
+---@field SetVolumetricFogEmissive:fun(NewValue:FLinearColor)
+---@field SetVolumetricFogAlbedo:fun(NewValue:FColor)
+---@field SetVolumetricFogExtinctionScale:fun(NewValue:float)
+---@field VolumetricFogAlbedo FColor
+---@field VolumetricFogEmissive FLinearColor
+---@field VolumetricFogExtinctionScale float

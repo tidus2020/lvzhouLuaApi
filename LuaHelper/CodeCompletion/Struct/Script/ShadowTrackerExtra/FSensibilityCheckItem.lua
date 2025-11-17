@@ -1,0 +1,19 @@
+---@class FSensibilityCheckItem
+---@field HasDestinOwner bool
+---@field BooleanValue bool
+---@field BooleanValueCur bool
+---@field IntValue int32
+---@field IntValueCur int32
+---@field FloatValue float
+---@field FloatValueCur float
+---@field FirstHitTime float
+---@field HitCount int32
+---@field ObjectValue UObject
+---@field ObjectValueCur UObject
+---@field SourceOwner UObject
+---@field SourceProperty UProperty
+---@field DestinOwner UObject
+---@field DestinProperty UProperty
+---@field ItemConfig FCheckItemConfig
+---@field DataValue ULuaArrayHelper
+---@field DataValueCur ULuaArrayHelper

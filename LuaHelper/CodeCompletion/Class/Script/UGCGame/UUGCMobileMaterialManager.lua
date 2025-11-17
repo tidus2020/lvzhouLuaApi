@@ -1,0 +1,30 @@
+---@class UUGCMobileMaterialManager:UObject
+---@field GetDefaultMaterialShowByItemID:fun(ItemID:int32):bool
+---@field CheckHasMaterialAbility:fun(MaterialID:int32,ParamType:EMaterialHasParamType):bool
+---@field GetMaterialDefaultParams:fun(MaterialID:int32,OutParam:FUGCMaterialGeometryDefaultParam):bool,FUGCMaterialGeometryDefaultParam
+---@field CheckMaterialIDIsValid:fun(MaterialID:int32):bool
+---@field GetMaterialIDByActor:fun(InActor:AActor):int32
+---@field GetMaterialPathByMaterialID:fun(MaterialID:int32):FString
+---@field GetChangedColorNumByMaterialID:fun(MaterialID:int32):int32
+---@field GetMaterialInstanceWithStateColorByActor:fun(InActor:AActor,InColor:FLinearColor,InAlpha:float):UMaterialInstance
+---@field GetMaterialInstanceByActor:fun(InActor:AActor):UMaterialInstance
+---@field GetMaterialInstance:fun(MaterialID:int32):UMaterialInstance
+---@field IsLoadCompleted:fun():bool
+---@field RemoveLoadingItem:fun(InActor:AActor,InMaterialID:int32)
+---@field AddLoadingItem:fun(InActor:AActor,InMaterialID:int32)
+---@field EndPlayMap:fun()
+---@field PlayMap:fun()
+---@field OnPostMapInitialize:fun()
+---@field UnregisterEvent:fun()
+---@field RegisterEvent:fun(InActorMgr:UUGCMobileActorManager)
+---@field AllMaterialLoadedDelegate ULuaMulticastDelegateAllMaterialLoadedDelegate
+---@field ActorMgr UUGCMobileActorManager
+---@field IsMapLoaded bool
+---@field IsPlaying bool
+---@field bNeedNotifyMaterialLoaded bool
+---@field MaterialLoadingItems ULuaMapHelper
+---@field LoadedMaterials ULuaMapHelper
+---@field NotifyLoadedMaterialNextTick ULuaArrayHelper
+---@field MaterialID2Info ULuaMapHelper
+---@field MaterialPath2ParamInfo ULuaMapHelper
+---@field ItemID2ShowMaterial ULuaMapHelper

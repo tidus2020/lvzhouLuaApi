@@ -1,0 +1,2 @@
+---@class UParticleModuleEventReceiverKillParticles:UParticleModuleEventReceiverBase
+---@field bStopSpawning uint8

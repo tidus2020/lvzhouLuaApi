@@ -1,0 +1,3 @@
+---@class FUGCCommodityData
+---@field CommodityID uint64
+---@field Count int32

@@ -1,0 +1,3 @@
+---@class FLogicEffectWrapper
+---@field Effect ULogicEffectBase
+---@field EffectOp ELogicEffectOp

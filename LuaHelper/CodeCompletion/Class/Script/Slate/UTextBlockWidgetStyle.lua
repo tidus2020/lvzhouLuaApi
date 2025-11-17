@@ -1,0 +1,2 @@
+---@class UTextBlockWidgetStyle:USlateWidgetStyleContainerBase
+---@field TextBlockStyle FTextBlockStyle

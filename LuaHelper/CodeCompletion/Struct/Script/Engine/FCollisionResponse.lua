@@ -1,0 +1,3 @@
+---@class FCollisionResponse
+---@field ResponseToChannels FCollisionResponseContainer
+---@field ResponseArray ULuaArrayHelper

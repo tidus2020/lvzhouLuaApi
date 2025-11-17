@@ -1,0 +1,19 @@
+---@class UUGCMobile_RTEStackingAbsorbObject:UUGCMobile_RTEObject
+---@field NeedIgnoreTheActorAbsorb:fun(InActor:AActor):bool
+---@field TransformActorToAbsorbPoint:fun(InOutLocation:FVector,InActor:AActor,IgnoreList:ULuaArrayHelper):bool
+---@field TransformToAbsorbPoint:fun(InOutLocation:FVector):bool
+---@field GetIsStackingAbsorb:fun():bool
+---@field SetStackingAbsorb:fun(InAbsorb:bool,InNeedSave:bool)
+---@field bDrawBox bool
+---@field bPersistentLines bool
+---@field LifeTime float
+---@field DepthPriority int32
+---@field Thickness float
+---@field bOpenStackingAbsorb bool
+---@field TraceOffsetUp float
+---@field TraceOffsetDown float
+---@field TempCacheAllActor ULuaArrayHelper
+---@field TempSelectActorList ULuaArrayHelper
+---@field NotDoFlagMaskList ULuaArrayHelper
+---@field NotDoFlagMask int32
+---@field DontAbsorbTags ULuaArrayHelper

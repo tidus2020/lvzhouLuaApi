@@ -1,0 +1,7 @@
+---@class UUGCAnimConfig:UObject
+---@field CallbackLoadTable:fun()
+---@field ACTableSoftPtr UDataTable
+---@field dataTable UDataTable
+---@field Table_AnimConfigRow FUGC_ACConfigStruct
+---@field CurrentCharacterType FUGC_ACCharacterEnum
+---@field CurentAnimAssetConfig FUGC_AnimAssetConfig

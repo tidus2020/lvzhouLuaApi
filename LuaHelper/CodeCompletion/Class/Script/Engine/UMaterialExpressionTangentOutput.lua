@@ -1,0 +1,2 @@
+---@class UMaterialExpressionTangentOutput:UMaterialExpressionCustomOutput
+---@field Input FExpressionInput

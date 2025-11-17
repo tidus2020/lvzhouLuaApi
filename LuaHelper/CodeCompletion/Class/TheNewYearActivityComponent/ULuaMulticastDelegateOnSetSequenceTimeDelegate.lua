@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSetSequenceTimeDelegate
+---@field Add:fun(Callback:fun(CurrentTime:float,InIndex:int32,InEventList:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurrentTime:float,InIndex:int32,InEventList:ULuaArrayHelper),DelegateWrapper:UObject)

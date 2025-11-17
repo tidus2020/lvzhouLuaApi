@@ -1,0 +1,6 @@
+---@class FObjectPoolReservation
+---@field ObjectClass UClass
+---@field FeatureSetType EFeatureSetType
+---@field MinNumOverride int32
+---@field MaxNumOverride int32
+---@field AllocateObjectGapTimeOverride float

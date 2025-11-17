@@ -1,0 +1,12 @@
+---@class UAvoidanceManager:UObject
+---@field GetAvoidanceVelocityForComponent:fun(MovementComp:UMovementComponent):FVector
+---@field RegisterMovementComponent:fun(MovementComp:UMovementComponent,AvoidanceWeight:float):bool
+---@field GetNewAvoidanceUID:fun():int32
+---@field GetObjectCount:fun():int32
+---@field DefaultTimeToLive float
+---@field LockTimeAfterAvoid float
+---@field LockTimeAfterClean float
+---@field DeltaTimeToPredict float
+---@field ArtificialRadiusExpansion float
+---@field TestHeightDifference_DEPRECATED float
+---@field HeightCheckMargin float

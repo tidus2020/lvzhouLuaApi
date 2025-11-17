@@ -1,0 +1,6 @@
+---@class ERETaskType
+---@field Task_None int32
+---@field Task_LOD int32
+---@field Task_Plant int32
+---@field Task_HLOD int32
+---@field COUNT int32

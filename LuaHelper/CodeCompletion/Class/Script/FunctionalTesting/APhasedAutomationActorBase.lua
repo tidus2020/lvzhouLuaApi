@@ -1,0 +1,3 @@
+---@class APhasedAutomationActorBase:AActor
+---@field OnFunctionalTestingBegin:fun()
+---@field OnFunctionalTestingComplete:fun()

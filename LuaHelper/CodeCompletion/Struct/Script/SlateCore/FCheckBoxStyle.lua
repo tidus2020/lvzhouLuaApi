@@ -1,0 +1,20 @@
+---@class FCheckBoxStyle
+---@field CheckBoxType ESlateCheckBoxType
+---@field UncheckedImage FSlateBrush
+---@field UncheckedHoveredImage FSlateBrush
+---@field UncheckedPressedImage FSlateBrush
+---@field CheckedImage FSlateBrush
+---@field CheckedHoveredImage FSlateBrush
+---@field CheckedPressedImage FSlateBrush
+---@field UndeterminedImage FSlateBrush
+---@field UndeterminedHoveredImage FSlateBrush
+---@field UndeterminedPressedImage FSlateBrush
+---@field Padding FMargin
+---@field ForegroundColor FSlateColor
+---@field BorderBackgroundColor FSlateColor
+---@field CheckedSlateSound FSlateSound
+---@field UncheckedSlateSound FSlateSound
+---@field HoveredSlateSound FSlateSound
+---@field CheckedSound_DEPRECATED FName
+---@field UncheckedSound_DEPRECATED FName
+---@field HoveredSound_DEPRECATED FName

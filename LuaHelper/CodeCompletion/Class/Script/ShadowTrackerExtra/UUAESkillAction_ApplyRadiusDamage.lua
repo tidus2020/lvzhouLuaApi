@@ -1,0 +1,15 @@
+---@class UUAESkillAction_ApplyRadiusDamage:USTExtraBuffAction
+---@field bAirAttackDamage bool
+---@field BaseDamage float
+---@field MiniDamage float
+---@field Momentum float
+---@field InnerRadius float
+---@field OuterRadius float
+---@field FalloffParam float
+---@field AdditionalDamagForVehicle float
+---@field DamageTypeClass UClass
+---@field CollitionFreeRadius float
+---@field IsVehicleExplode bool
+---@field explodeLocationOffset FVector
+---@field IsDrawDebugLine bool
+---@field damageExtraParam UApplyDamgeExtraParam

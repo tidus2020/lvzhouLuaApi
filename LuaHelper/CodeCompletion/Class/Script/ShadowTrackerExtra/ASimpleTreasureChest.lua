@@ -1,0 +1,10 @@
+---@class ASimpleTreasureChest:AActor
+---@field ServerOpenSimpleTreasureChest:fun()
+---@field BPOpenSimpleTreasureChest:fun(IsIdle:bool)
+---@field OnRep_Status:fun()
+---@field Status ESimpleTreasureChestStatus
+---@field BoxCoverRollMax float
+---@field TimerOpenBoxCoverTick float
+---@field TickCoverRelativeLocRotRatio float
+---@field OpenEffect UParticleSystem
+---@field BoxCoverCollision UBoxComponent

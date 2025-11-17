@@ -1,0 +1,3 @@
+---@class FCorpsToPlayerKeyInfo
+---@field PlayerKey uint32
+---@field CorpsID int32

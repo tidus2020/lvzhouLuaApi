@@ -1,0 +1,4 @@
+---@class UTrackProjectileMovementComponent:UProjectileMovementComponent
+---@field RandomInitialDir:fun(InDirection:FVector):FVector
+---@field RandomOffset ULuaArrayHelper
+---@field DefaultHomingDir FVector

@@ -1,0 +1,11 @@
+---@class UDynamicSlotMoveComponent:UActorComponent
+---@field SetIsApply:fun(InIsApply:bool)
+---@field GetIsApply:fun():bool
+---@field RevertAllSlotMove:fun()
+---@field ApplyAllSlotMove:fun()
+---@field OnUAEUserWidgetDestruct:fun(DestructWidget:UUAEUserWidget)
+---@field OnUAEUserWidgetCreated:fun(CreatedWidget:UUAEUserWidget)
+---@field RevertSlotMove:fun(UserWidget:UUserWidget,MovedWidget:UWidget)
+---@field ApplySlotMove:fun(UserWidget:UUserWidget,MovedWidget:UWidget)
+---@field SlotMoveInfosMap ULuaMapHelper
+---@field bIsApply bool

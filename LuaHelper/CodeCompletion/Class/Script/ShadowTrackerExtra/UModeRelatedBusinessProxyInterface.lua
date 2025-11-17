@@ -1,0 +1,2 @@
+---@class UModeRelatedBusinessProxyInterface:UInterface
+---@field ExecuteProxyLogic:fun(PC:ASTExtraPlayerController)

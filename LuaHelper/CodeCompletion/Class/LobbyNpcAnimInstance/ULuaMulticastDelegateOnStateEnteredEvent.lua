@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnStateEnteredEvent
+---@field Add:fun(Callback:fun(State:ELobbyNPCAnimState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(State:ELobbyNPCAnimState),DelegateWrapper:UObject)

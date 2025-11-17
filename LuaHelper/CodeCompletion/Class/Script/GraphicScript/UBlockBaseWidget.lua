@@ -1,0 +1,4 @@
+---@class UBlockBaseWidget:UContentWidget
+---@field ColorAndOpacity FLinearColor
+---@field BackgroundColor FLinearColor
+---@field BlockStructure ULuaArrayHelper

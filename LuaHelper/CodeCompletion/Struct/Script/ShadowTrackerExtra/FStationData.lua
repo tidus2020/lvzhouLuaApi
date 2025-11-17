@@ -1,0 +1,3 @@
+---@class FStationData
+---@field StationInstanceID int32
+---@field StationLocation FVector

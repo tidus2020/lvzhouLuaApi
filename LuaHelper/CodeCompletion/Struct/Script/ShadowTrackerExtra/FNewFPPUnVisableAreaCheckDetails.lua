@@ -1,0 +1,3 @@
+---@class FNewFPPUnVisableAreaCheckDetails
+---@field YawDirOffsetValue float
+---@field PitchDirOffsetValue float

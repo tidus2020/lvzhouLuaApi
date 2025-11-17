@@ -1,0 +1,9 @@
+---@class FPhysicalAnimationData
+---@field BodyName FName
+---@field bIsLocalSimulation uint8
+---@field OrientationStrength float
+---@field AngularVelocityStrength float
+---@field PositionStrength float
+---@field VelocityStrength float
+---@field MaxLinearForce float
+---@field MaxAngularForce float

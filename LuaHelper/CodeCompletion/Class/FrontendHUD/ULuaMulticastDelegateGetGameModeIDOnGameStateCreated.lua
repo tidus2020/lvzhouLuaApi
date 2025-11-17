@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateGetGameModeIDOnGameStateCreated
+---@field Add:fun(Callback:fun(ModeID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ModeID:int32),DelegateWrapper:UObject)

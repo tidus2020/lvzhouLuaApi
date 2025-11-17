@@ -1,0 +1,2 @@
+---@class AEmoteHitActor:AActor
+---@field HitBoxComponent UBoxComponent

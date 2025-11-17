@@ -1,0 +1,15 @@
+---@class USTExtraAdavancedFloatingMovementComp:USTExtraFloatingVehicleMovementComponent
+---@field RotationYawAngleRate float
+---@field RotationMinRateForceAcc float
+---@field RotationMinSpeed float
+---@field DrawDebug bool
+---@field PointDensityOverrideLeft ULuaArrayHelper
+---@field PointDensityOverrideRight ULuaArrayHelper
+---@field bEnableSimulatedVehiclePitch bool
+---@field MaxPitchAngle float
+---@field PitchSpeed float
+---@field BowTestPointIndex int32
+---@field SternTestPointIndex int32
+---@field bDrawDebugPitch bool
+---@field TargetPitch float
+---@field CurrentPitch float

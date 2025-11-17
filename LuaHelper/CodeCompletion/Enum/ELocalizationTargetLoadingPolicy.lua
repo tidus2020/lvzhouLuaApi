@@ -1,0 +1,7 @@
+---@class ELocalizationTargetLoadingPolicy
+---@field Never int32
+---@field Always int32
+---@field Editor int32
+---@field Game int32
+---@field PropertyNames int32
+---@field ToolTips int32

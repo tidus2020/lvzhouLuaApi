@@ -1,0 +1,4 @@
+---@class UBTTask_Generic_TurnAround:UBTTaskNode
+---@field TurnAroundTarget FBlackboardKeySelector
+---@field bTurnInstantly FCustomBlackboardProperty_Bool
+---@field MinAngleForInterpTurnAround FCustomBlackboardProperty_Float

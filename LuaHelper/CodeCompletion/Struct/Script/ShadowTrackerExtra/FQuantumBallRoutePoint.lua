@@ -1,0 +1,11 @@
+---@class FQuantumBallRoutePoint
+---@field StartPosition FVector
+---@field EndPosition FVector
+---@field StartRotator FRotator
+---@field EndRotator FRotator
+---@field ForwardHitResult FHitResult
+---@field BackwardHitResult FHitResult
+---@field LastQueryLocation FVector
+---@field StartState EQuatumBallState
+---@field EndState EQuatumBallState
+---@field KeyServerTime float

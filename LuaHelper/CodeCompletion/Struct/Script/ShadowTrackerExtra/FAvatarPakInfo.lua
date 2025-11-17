@@ -1,0 +1,5 @@
+---@class FAvatarPakInfo
+---@field PakSize int32
+---@field RelatedAvatars ULuaArrayHelper
+---@field SubDownloadAvatars ULuaArrayHelper
+---@field AvatarDownloadPriority uint8

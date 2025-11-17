@@ -1,0 +1,3 @@
+---@class UTestBTService_Log:UBTService
+---@field LogActivation int32
+---@field LogDeactivation int32

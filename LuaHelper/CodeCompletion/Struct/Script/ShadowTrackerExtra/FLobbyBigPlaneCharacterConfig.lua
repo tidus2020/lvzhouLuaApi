@@ -1,0 +1,6 @@
+---@class FLobbyBigPlaneCharacterConfig
+---@field Character AActor
+---@field SocketName FName
+---@field BindingGuid FGuid
+---@field CacheOriginAnimClass UClass
+---@field CacheOriginTransform FTransform

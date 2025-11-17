@@ -1,0 +1,6 @@
+---@class EGISOperatorType
+---@field EGISOperator_Equal int32
+---@field EGISOperator_Greater int32
+---@field EGISOperator_Less int32
+---@field EGISOperator_GreaterEqual int32
+---@field EGISOperator_LessEqual int32

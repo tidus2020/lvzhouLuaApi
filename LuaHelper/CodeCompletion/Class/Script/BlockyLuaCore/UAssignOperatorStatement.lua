@@ -1,0 +1,6 @@
+---@class UAssignOperatorStatement:UStatementBase
+---@field SetFrom fun(ptr:FBlockyLuaHandle,from:FBlockyLuaHandle)
+---@field SetTo fun(ptr:FBlockyLuaHandle,to:FBlockyLuaHandle)
+---@field GetFrom fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field GetTo fun(ptr:FBlockyLuaHandle):FBlockyLuaHandle
+---@field CreateAssignOperatorStatement fun():FBlockyLuaHandle

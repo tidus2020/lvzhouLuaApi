@@ -1,0 +1,2 @@
+---@class UGenLobbyWeaponHandleCommandlet:UCommandlet
+---@field BlockedBehaviorFeaturesList ULuaArrayHelper

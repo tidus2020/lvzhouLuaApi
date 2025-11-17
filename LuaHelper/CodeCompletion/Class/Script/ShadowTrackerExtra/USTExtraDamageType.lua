@@ -1,0 +1,59 @@
+---@class USTExtraDamageType:UDamageType
+---@field GetIsTeammateVictim:fun(CauserName:FString,VictimeName:FString,DamageResult:FString):FString
+---@field GetIsTeammateCauser:fun(CauserName:FString,VictimeName:FString,DamageResult:FString):FString
+---@field GetIsLocalVictim:fun(CauserName:FString,DamageResult:FString):FString
+---@field GetIsLocalCauser:fun(VictimName:FString,DamageResult:FString):FString
+---@field GetModifyKillDownInfo:fun(Data:FClientFatalDamageRecordData,Message:FKillOrPutDownMessage,bIsLocalCauser:bool,bIsLocalVictim:bool,bIsVictimTeammate:bool,bIsCauserTeammate:bool,OutMessage:FKillOrPutDownMessage):bool,FKillOrPutDownMessage
+---@field GetKillOrPutDownMessageData:fun(Data:FClientFatalDamageRecordData,Message:FKillOrPutDownMessage,bIsLocalCauser:bool,bIsLocalVictim:bool,bIsVictimTeammate:bool,bIsCauserTeammate:bool):FKillOrPutDownMessage
+---@field GetVictimName:fun(Causer:AUAECharacter,Victim:AUAECharacter,CauserInstigator:AController,NormalName:FString):FString
+---@field GetCauserName:fun(Causer:AUAECharacter,Victim:AUAECharacter,CauserInstigator:AController,NormalName:FString):FString
+---@field GetMomentumAbsoluteRateMap:fun(InAttacker:AActor):ULuaMapHelper
+---@field GetAdditionaAbsoluteDamageMap:fun(InAttacker:AActor):ULuaMapHelper
+---@field GetDamageAdditionalRateMap:fun(InAttacker:AActor):ULuaMapHelper
+---@field DamageAdditionalRateMap ULuaMapHelper
+---@field AdditionaAbsoluteDamageMap ULuaMapHelper
+---@field MomentumAbsoluteRateMap ULuaMapHelper
+---@field STExtraDamageType EDamageType
+---@field DamageTag int32
+---@field STExtraDamage float
+---@field DamageTagName FName
+---@field Tags ULuaArrayHelper
+---@field bIgnoreArmorDamageReduce bool
+---@field bUseArmorDamageBreakthroughParam bool
+---@field DamageBreakthroughValue float
+---@field DamageBreakthroughParam1 float
+---@field DamageBreakthroughParam2 float
+---@field STExtraDamageAdditionalParam int32
+---@field bForceWeaponAttackFlow bool
+---@field isCanDamageSelf bool
+---@field DamageScaleOfSelf float
+---@field isCanDamageTeammate bool
+---@field DamageScaleOfTeammate float
+---@field bPlayCamersShake bool
+---@field bOverridePawnCameraShakeClass bool
+---@field CameraShakeClass UClass
+---@field isCanOverrideDamageTeammateByMode bool
+---@field bDisplayDamageNum uint8
+---@field bDisplayDamageNumFollowPawn uint8
+---@field bDisplayFeedback_Head uint8
+---@field bDisplayFeedback_Body uint8
+---@field bDisplayFeedback_UpperLimbs uint8
+---@field bDisplayFeedback_LowerLimbs uint8
+---@field EnableRagdollTemporary bool
+---@field AddUpImpulseOnDeadBody bool
+---@field bUseNewKillInfoCaculate bool
+---@field bUseOnExtractDamageParam bool
+---@field WeaponIcon UTexture2D
+---@field KillTemplate FText
+---@field KillDownTemplate FText
+---@field FriendlyKillTemplate FText
+---@field FriendlyKillDownTemplate FText
+---@field DamageName FText
+---@field LocalCauserKillInfoTemplate FText
+---@field LocalVictimKillInfoTemplate FText
+---@field CauserTeammateKillInfoTemplate FText
+---@field VictimTeammateKillInfoTemplate FText
+---@field VictimerTlogStatisticsID int32
+---@field CauserTlogStatisticsID int32
+---@field bIsVictimerCaculateDamage bool
+---@field bIsCauserCaculateDamage bool

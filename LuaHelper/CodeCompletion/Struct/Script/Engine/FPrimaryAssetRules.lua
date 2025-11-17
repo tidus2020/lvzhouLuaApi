@@ -1,0 +1,6 @@
+---@class FPrimaryAssetRules
+---@field Priority int32
+---@field bApplyRecursively bool
+---@field PriorityRule EPrimaryAssetPriorityRule
+---@field ChunkId int32
+---@field CookRule EPrimaryAssetCookRule

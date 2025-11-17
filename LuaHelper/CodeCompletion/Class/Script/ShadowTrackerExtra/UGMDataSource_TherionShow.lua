@@ -1,0 +1,2 @@
+---@class UGMDataSource_TherionShow:UGMDataSource
+---@field ShowStages ULuaArrayHelper

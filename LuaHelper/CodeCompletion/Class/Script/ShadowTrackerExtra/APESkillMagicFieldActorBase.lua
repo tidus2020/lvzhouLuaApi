@@ -1,0 +1,14 @@
+---@class APESkillMagicFieldActorBase:AUAERegionActor
+---@field GetOwnerSkill:fun():UPersistEffectSkill
+---@field GetOwnerActor:fun():AActor
+---@field GetMagicFieldConfig:fun(ReturnValue:FMagicFieldConfig)
+---@field GetRangeActors:fun():ULuaArrayHelper
+---@field RemoveTargetFromField:fun(Actor:AActor)
+---@field AddTargetToField:fun(Actor:AActor)
+---@field InitializeMagicField:fun(pOwnerSkill:UPersistEffectSkill,InOwner:AActor,IntervalOverride:float,DurationOverride:float)
+---@field MagicFieldConfig FMagicFieldConfig
+---@field OwnerActor AActor
+---@field CurrentActorsInField ULuaSetHelper
+---@field OverlapCheckAreaComponents ULuaArrayHelper
+---@field OwnerSkill UPersistEffectSkill
+---@field SkillComponent UPersistBaseComponent

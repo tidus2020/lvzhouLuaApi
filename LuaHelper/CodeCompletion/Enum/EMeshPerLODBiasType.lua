@@ -1,0 +1,5 @@
+---@class EMeshPerLODBiasType
+---@field AutonomousHighEnd int32
+---@field AutonomousLowEnd int32
+---@field SimulatedHighEnd int32
+---@field SimulatedLowEnd int32

@@ -1,0 +1,5 @@
+---@class UAnimSharingAdditiveInstance:UAnimInstance
+---@field BaseComponent USkeletalMeshComponent
+---@field AdditiveAnimation UAnimSequence
+---@field Alpha float
+---@field bStateBool bool

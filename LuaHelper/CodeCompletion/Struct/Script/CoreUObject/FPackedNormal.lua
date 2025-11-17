@@ -1,0 +1,5 @@
+---@class FPackedNormal
+---@field X uint8
+---@field Y uint8
+---@field Z uint8
+---@field W uint8

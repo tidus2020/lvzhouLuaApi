@@ -1,0 +1,8 @@
+---@class FUGCMobileItemMaterialParam_TabRes
+---@field ID int32
+---@field MaterialPath FString
+---@field TexScale bool
+---@field Roughtness bool
+---@field Metallic bool
+---@field Emissive bool
+---@field Opacity bool

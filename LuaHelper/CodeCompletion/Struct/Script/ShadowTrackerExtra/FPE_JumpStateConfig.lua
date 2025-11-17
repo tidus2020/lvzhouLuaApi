@@ -1,0 +1,3 @@
+---@class FPE_JumpStateConfig
+---@field PersistEffectWithStateClass UClass
+---@field JumpStateInfos ULuaArrayHelper

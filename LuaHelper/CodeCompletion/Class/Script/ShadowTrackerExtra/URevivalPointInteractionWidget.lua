@@ -1,0 +1,9 @@
+---@class URevivalPointInteractionWidget:UUAEUserWidget
+---@field ShowHideTowerUI:fun(isFreeCameraInOB:bool)
+---@field MyPC ASTExtraPlayerController
+---@field Image_ItemCDBar UImage
+---@field TextBlock_ItemCDTime UTextBlock
+---@field TimeToShowDigist int32
+---@field CurRevivalPoint ARevivalPointActor
+---@field bShowRevivalCountDown bool
+---@field bResetCountDownTime bool

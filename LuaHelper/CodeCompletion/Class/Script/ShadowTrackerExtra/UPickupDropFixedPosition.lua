@@ -1,0 +1,4 @@
+---@class UPickupDropFixedPosition:UInterface
+---@field GetDropFixedRelativePosition:fun(DropOwner:AActor):FVector
+---@field IsDropFixedRelativePositionSetUp:fun():bool
+---@field UseDropFixedPosition:fun():bool

@@ -1,0 +1,2 @@
+---@class FCompareNearClipPlaneConditionParam
+---@field DestinNearClipPlaneValue int32

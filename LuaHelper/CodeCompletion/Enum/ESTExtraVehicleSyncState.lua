@@ -1,0 +1,4 @@
+---@class ESTExtraVehicleSyncState
+---@field VSS_None int32
+---@field VSS_Client int32
+---@field VSS_ServerAuthorize int32

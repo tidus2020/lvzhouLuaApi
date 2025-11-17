@@ -1,0 +1,3 @@
+---@class EMeshInstancingReplacementMethod
+---@field RemoveOriginalActors int32
+---@field KeepOriginalActorsAsEditorOnly int32

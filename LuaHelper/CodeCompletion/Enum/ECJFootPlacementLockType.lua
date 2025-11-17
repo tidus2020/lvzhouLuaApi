@@ -1,0 +1,5 @@
+---@class ECJFootPlacementLockType
+---@field Unlocked int32
+---@field PivotAroundBall int32
+---@field PivotAroundAnkle int32
+---@field LockRotation int32

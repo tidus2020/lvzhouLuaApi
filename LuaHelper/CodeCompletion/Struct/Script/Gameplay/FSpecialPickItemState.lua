@@ -1,0 +1,3 @@
+---@class FSpecialPickItemState
+---@field item_id int32
+---@field bIsCollectionCompleted bool

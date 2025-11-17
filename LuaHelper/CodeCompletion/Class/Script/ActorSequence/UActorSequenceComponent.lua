@@ -1,0 +1,27 @@
+---@class UActorSequenceComponent:UActorComponent
+---@field InitPlayer:fun()
+---@field ResetBindings:fun()
+---@field ResetBinding:fun(Binding:FMovieSceneObjectBindingID)
+---@field RemoveBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field UGCRemoveBindingServer:fun(Context:UObject,TrackName:FString)
+---@field UGCAddBindingServer:fun(Context:UObject,TrackName:FString)
+---@field UGCRemoveBinding:fun(Context:UObject,TrackName:FString):FMovieSceneObjectBindingID
+---@field UGCAddBinding:fun(Context:UObject,TrackName:FString):FMovieSceneObjectBindingID
+---@field AddBinding:fun(Binding:FMovieSceneObjectBindingID,Object:UObject,bAllowBindingsFromAsset:bool)
+---@field ResetBindingsServer:fun()
+---@field ResetBindingServer:fun(Binding:FMovieSceneObjectBindingID)
+---@field RemoveBindingServer:fun(Binding:FMovieSceneObjectBindingID,Object:UObject)
+---@field AddBindingServer:fun(Binding:FMovieSceneObjectBindingID,Object:UObject,bAllowBindingsFromAsset:bool)
+---@field GetLength:fun():float
+---@field StopPlay:fun()
+---@field StartPlay:fun(StartTime:float,bOpenTick:bool)
+---@field GetSequencePlayer:fun():UActorSequencePlayer
+---@field RemapDelegate ULuaMulticastDelegateRemapDelegate
+---@field ReMapObject UObject
+---@field RepBindingData ULuaArrayHelper
+---@field PreRepBindingData ULuaArrayHelper
+---@field PlaybackSettings FMovieSceneSequencePlaybackSettings
+---@field Sequence UActorSequence
+---@field BindingOverrides UMovieSceneBindingOverrides
+---@field SequencePlayer UActorSequencePlayer
+---@field bAutoPlay bool

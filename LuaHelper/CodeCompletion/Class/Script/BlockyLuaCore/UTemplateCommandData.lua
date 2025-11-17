@@ -1,0 +1,4 @@
+---@class UTemplateCommandData:UBlockyCommandData
+---@field Template UBlockyGraph
+---@field CreatedGraphName FString
+---@field CreatedGraphType FString

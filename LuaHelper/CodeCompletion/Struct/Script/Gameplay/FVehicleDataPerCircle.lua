@@ -1,0 +1,8 @@
+---@class FVehicleDataPerCircle
+---@field PerCircleIndex int32
+---@field DriveTimePerCircle float
+---@field DriveDistancePerCircle float
+---@field DamageAmountPerCircle float
+---@field RuinedAmountPerCircle int32
+---@field FuelTimesPerCircle int32
+---@field FuelCostPerCircle float

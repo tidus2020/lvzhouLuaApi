@@ -1,0 +1,5 @@
+---@class APartyBeaconHost:AOnlineBeaconHostObject
+---@field State UPartyBeaconState
+---@field bLogoutOnSessionTimeout bool
+---@field SessionTimeoutSecs float
+---@field TravelSessionTimeoutSecs float

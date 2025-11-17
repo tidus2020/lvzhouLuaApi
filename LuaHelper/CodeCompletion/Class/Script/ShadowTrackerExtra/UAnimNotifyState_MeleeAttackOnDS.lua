@@ -1,0 +1,5 @@
+---@class UAnimNotifyState_MeleeAttackOnDS:UAnimNotifyState
+---@field CustomNotifyName FString
+---@field BoxConfigsWithSocket ULuaArrayHelper
+---@field bDrawPreview bool
+---@field DrawLifeTime float

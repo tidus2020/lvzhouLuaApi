@@ -1,0 +1,4 @@
+---@class FBigWorldTaskProgressProperty
+---@field CrossTaskID int32
+---@field Progress int32
+---@field TargetProgress int32

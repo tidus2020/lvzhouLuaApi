@@ -1,0 +1,1 @@
+---@class BP_Rifle_VAL_BattleItemHandle_MHHY_Lobby_C:UBackpackWeaponHandle

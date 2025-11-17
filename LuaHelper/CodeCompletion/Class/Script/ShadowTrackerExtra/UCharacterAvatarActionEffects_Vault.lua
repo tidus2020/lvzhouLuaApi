@@ -1,0 +1,2 @@
+---@class UCharacterAvatarActionEffects_Vault:UCharacterAvatarActionEffects
+---@field CanDoAction:fun():bool

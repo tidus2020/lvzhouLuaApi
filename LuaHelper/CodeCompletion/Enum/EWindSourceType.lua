@@ -1,0 +1,3 @@
+---@class EWindSourceType
+---@field Directional int32
+---@field Point int32

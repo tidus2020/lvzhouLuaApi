@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnWidgetToTextureRenderTarget2DManagerDrawn
+---@field Add:fun(Callback:fun(Sender:UWidgetToTextureRenderTarget2DManager,Params:FDrawTextToTextureRenderTarget2DParams),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Sender:UWidgetToTextureRenderTarget2DManager,Params:FDrawTextToTextureRenderTarget2DParams),DelegateWrapper:UObject)

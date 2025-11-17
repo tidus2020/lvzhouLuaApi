@@ -1,0 +1,11 @@
+---@class AAsianGameTargetTeamSpecial:AAsianGameBaseTarget
+---@field DOREPONCE_PerTeamData:fun()
+---@field TeamTargetReset:fun(TeamID:int32)
+---@field ClientTeamHealthZero:fun(_BisAlive:bool)
+---@field OnRep_PerTeamData:fun()
+---@field GetCurHealthByTeamID:fun(TeamID:int32):float
+---@field GetTeamDataByTeamID:fun(DataPerTeam:FTargetHealthPerTeam,TeamID:int32):FTargetHealthPerTeam
+---@field ChangeTeamData:fun(TeamID:int32,Damage:float):bool
+---@field InitPerTeamData:fun()
+---@field PerTeamData ULuaArrayHelper
+---@field TeamTimerHandle ULuaMapHelper

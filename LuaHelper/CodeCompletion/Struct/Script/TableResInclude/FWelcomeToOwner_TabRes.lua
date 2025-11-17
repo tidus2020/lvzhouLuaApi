@@ -1,0 +1,3 @@
+---@class FWelcomeToOwner_TabRes
+---@field AvatarItemID_VoicePakageID FString
+---@field WelcomeToOwner_VoiceID int32

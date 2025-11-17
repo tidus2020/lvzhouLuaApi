@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCanDoubleVaultChange
+---@field Add:fun(Callback:fun(OwnerPawn:ACharacter,IsTurnInto:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OwnerPawn:ACharacter,IsTurnInto:bool),DelegateWrapper:UObject)

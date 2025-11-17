@@ -1,0 +1,13 @@
+---@class UCrowdManager:UCrowdManagerBase
+---@field MyNavData ANavigationData
+---@field AvoidanceConfig ULuaArrayHelper
+---@field SamplingPatterns ULuaArrayHelper
+---@field MaxAgents int32
+---@field MaxAgentRadius float
+---@field MaxAvoidedAgents int32
+---@field MaxAvoidedWalls int32
+---@field NavmeshCheckInterval float
+---@field PathOptimizationInterval float
+---@field SeparationDirClamp float
+---@field PathOffsetRadiusMultiplier float
+---@field bResolveCollisions uint8

@@ -1,0 +1,3 @@
+---@class FPackageStatusController
+---@field ReportInterval float
+---@field ReportThres int32

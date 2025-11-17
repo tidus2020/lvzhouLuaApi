@@ -1,0 +1,6 @@
+---@class UBlockyCategoryItemWidget:UUAEUserWidget
+---@field InitWithItemObject:fun(item:UBlockyCategoryItemObject)
+---@field SetSelected:fun(IsSelected:bool)
+---@field Index int32
+---@field Name FText
+---@field HostWidget UBlockyCategoryWidget

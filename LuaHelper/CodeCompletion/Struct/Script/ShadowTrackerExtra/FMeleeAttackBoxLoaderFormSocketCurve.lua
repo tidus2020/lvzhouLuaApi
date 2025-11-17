@@ -1,0 +1,3 @@
+---@class FMeleeAttackBoxLoaderFormSocketCurve
+---@field SocketCurveContext FSocketAnimCurveContext
+---@field SocketCurveState FSocketAnimCurveState

@@ -1,0 +1,3 @@
+---@class FRepLinkMeshParam
+---@field RelativeLocation FVector
+---@field RelativeQuat FQuat

@@ -1,0 +1,17 @@
+---@class FSensibilityConfig
+---@field NormalMode FSensibilityMode
+---@field FireMode FSensibilityMode
+---@field MotionMode FSensibilityMode
+---@field MotionFireMode FSensibilityMode
+---@field XaxisInversionSwitch int32
+---@field VehicleEye float
+---@field ParachuteEye float
+---@field CamSenBuildTp float
+---@field CamSenBuildFp float
+---@field FPPEye float
+---@field SideMirrorModeC int32
+---@field MaterialConfigs ULuaMapHelper
+---@field CustomMaterialConfigs ULuaMapHelper
+---@field GlobalAccelerate int32
+---@field ClassicAcc_Rate float
+---@field DistanceAcc_Rate float

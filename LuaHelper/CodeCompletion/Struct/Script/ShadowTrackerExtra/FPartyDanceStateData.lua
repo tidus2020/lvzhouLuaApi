@@ -1,0 +1,3 @@
+---@class FPartyDanceStateData
+---@field DanceState EPlayerPartyDanceState
+---@field Montage FSoftObjectPath

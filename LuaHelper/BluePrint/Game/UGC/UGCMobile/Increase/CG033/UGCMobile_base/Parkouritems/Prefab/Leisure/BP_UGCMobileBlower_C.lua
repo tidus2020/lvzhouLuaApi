@@ -1,0 +1,21 @@
+---@class BP_UGCMobileBlower_C:BP_UGCMobileBaseActor_C
+---@field GetLuaModule:fun():FString
+---@field NeedLoadOnClient:fun():bool
+---@field LuaBeginPlay:fun()
+---@field UserConstructionScript:fun()
+---@field ReceiveTick:fun(DeltaSeconds:float)
+---@field FanMesh UStaticMeshComponent
+---@field ChildActorComponent UChildActorComponent
+---@field EnclosureMesh UStaticMeshComponent
+---@field bShowFanInGame bool
+---@field bShowAirflowInGame bool
+---@field WindForce float
+---@field LengthOfWindForce float
+---@field EnableEvent FUGCMobileObjectEvent
+---@field EnableAction FUGCMobileObjectAction
+---@field DisableEvent FUGCMobileObjectEvent
+---@field DisableAction FUGCMobileObjectAction
+---@field MaxRotSpeed int32
+---@field MinRotSpeed int32
+---@field bEnable bool
+---@field AudioEventObject UAkAudioEvent

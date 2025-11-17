@@ -1,0 +1,8 @@
+---@class FACESParameter
+---@field TintColor FLinearColor
+---@field Bright float
+---@field Gray float
+---@field ShoulderStrength float
+---@field ToeStrength float
+---@field LinearStrength float
+---@field LinearAngle float

@@ -1,0 +1,6 @@
+---@class UEventDataCollectionKeys_PlayerInfo:UEventDataCollectionKeys
+---@field GetVehicleAvatars fun(ReturnValue:FString)
+---@field GetWeaponAvatars fun(ReturnValue:FString)
+---@field GetAvatars fun(ReturnValue:FString)
+---@field GetSex fun(ReturnValue:FString)
+---@field GetPlayerName fun(ReturnValue:FString)

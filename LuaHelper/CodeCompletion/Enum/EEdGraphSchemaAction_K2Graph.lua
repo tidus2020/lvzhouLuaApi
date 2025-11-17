@@ -1,0 +1,7 @@
+---@class EEdGraphSchemaAction_K2Graph
+---@field Graph int32
+---@field Subgraph int32
+---@field Function int32
+---@field Interface int32
+---@field Macro int32
+---@field MAX int32

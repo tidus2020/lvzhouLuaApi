@@ -1,0 +1,4 @@
+---@class UBTTask_Mob_MoveAlongPath:UBTTaskNode
+---@field bIsCanBeAbort bool
+---@field bUseHeat bool
+---@field HeatAddOnPath int32

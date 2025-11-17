@@ -1,0 +1,11 @@
+---@class ESightType
+---@field SightX1 int32
+---@field SightX2 int32
+---@field SightX4 int32
+---@field SightX8 int32
+---@field SightDefault int32
+---@field SightX3 int32
+---@field SightX6 int32
+---@field SightX1To2 int32
+---@field SightX1NewMaterial int32
+---@field SightAngle int32

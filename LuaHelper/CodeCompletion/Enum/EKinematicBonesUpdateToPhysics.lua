@@ -1,0 +1,3 @@
+---@class EKinematicBonesUpdateToPhysics
+---@field SkipSimulatingBones int32
+---@field SkipAllBones int32

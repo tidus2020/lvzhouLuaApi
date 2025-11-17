@@ -1,0 +1,6 @@
+---@class UBlockySearchResultsTab:UUAEUserWidget
+---@field OnSetSelected:fun(bSelected:bool)
+---@field IsGraphCategory bool
+---@field TabIndex int32
+---@field TabDisplayName FText
+---@field SearchWidget UBlockySearchWidget

@@ -1,0 +1,2 @@
+---@class FBasicMoveAntiCheatConfig
+---@field bOpenBasicMoveAntiCheat bool

@@ -1,0 +1,6 @@
+---@class USkillFlowGraphNode:UEdGraphNode
+---@field ClassData FSkillFlowGraphNodeClassData
+---@field NodeInstance UObject
+---@field ParentNode USkillFlowGraphNode
+---@field CustomNodeTitle FString
+---@field CustomNodeColor FLinearColor

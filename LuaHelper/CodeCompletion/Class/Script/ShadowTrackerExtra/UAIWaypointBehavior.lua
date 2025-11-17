@@ -1,0 +1,7 @@
+---@class UAIWaypointBehavior:UObject
+---@field EventParams ULuaMapHelper
+---@field KillingMobShowTemplate UClass
+---@field IsFinishJumpKey FName
+---@field AIOrderComponent UAIOrderComponent
+---@field BehemothComp UAIBehemothComponent
+---@field KillingMobShow UAIKillingMobShow

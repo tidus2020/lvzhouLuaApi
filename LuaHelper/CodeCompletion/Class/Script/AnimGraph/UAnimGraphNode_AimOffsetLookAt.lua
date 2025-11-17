@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_AimOffsetLookAt:UAnimGraphNode_BlendSpaceBase
+---@field Node FAnimNode_AimOffsetLookAt

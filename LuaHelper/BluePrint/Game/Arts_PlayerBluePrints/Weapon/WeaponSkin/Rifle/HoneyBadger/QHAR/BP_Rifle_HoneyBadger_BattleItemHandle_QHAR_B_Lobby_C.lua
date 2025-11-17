@@ -1,0 +1,1 @@
+---@class BP_Rifle_HoneyBadger_BattleItemHandle_QHAR_B_Lobby_C:UBackpackWeaponHandle

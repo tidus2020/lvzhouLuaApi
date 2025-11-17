@@ -1,0 +1,9 @@
+---@class UUIParticle:UUIParticleBase
+---@field SetPlayParticle:fun(InPlayParticle:bool)
+---@field StopEmit:fun()
+---@field Stop:fun()
+---@field Play:fun()
+---@field Asset UUIParticleAsset
+---@field EventOnEnd ULuaMulticastDelegateEventOnEnd
+---@field bPlayParticle uint8
+---@field IsPlaying bool

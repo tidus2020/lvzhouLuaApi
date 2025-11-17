@@ -1,0 +1,3 @@
+---@class FEscapeTaskPickupItemInfo
+---@field ItemID int32
+---@field TaskTypeList ULuaArrayHelper

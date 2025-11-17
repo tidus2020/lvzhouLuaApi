@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_EventRemoved:UAddonGraphNode_Event
+---@field Event FAddonNode_EventRemoved

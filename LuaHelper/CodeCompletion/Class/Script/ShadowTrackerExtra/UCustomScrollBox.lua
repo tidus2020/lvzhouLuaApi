@@ -1,0 +1,34 @@
+---@class UCustomScrollBox:UPanelWidget
+---@field SetScrollAnimate:fun(bAnimate:bool)
+---@field GetRealScrollOffset:fun():float
+---@field ScrollWidgetIntoView:fun(WidgetToFind:UWidget,AnimateScroll:bool,ScrollDesintion:EDescendantScrollDestination)
+---@field ScrollStop:fun()
+---@field ScrollToEnd:fun()
+---@field ScrollToStart:fun()
+---@field GetMaxScrollOffset:fun():float
+---@field GetScrollOffset:fun():float
+---@field SetScrollOffset:fun(NewScrollOffset:float)
+---@field SwitchChildToIndex:fun(Content:UWidget,index:int32)
+---@field SetAllowOverscroll:fun(NewAllowOverscroll:bool)
+---@field SetAlwaysShowScrollbar:fun(NewAlwaysShowScrollbar:bool)
+---@field SetScrollbarThickness:fun(NewScrollbarThickness:FVector2D)
+---@field SetScrollBarVisibility:fun(NewScrollBarVisibility:ESlateVisibility)
+---@field SetOrientation:fun(NewOrientation:EOrientation)
+---@field WidgetStyle FScrollBoxStyle
+---@field WidgetBarStyle FScrollBarStyle
+---@field Style_DEPRECATED USlateWidgetStyleAsset
+---@field BarStyle_DEPRECATED USlateWidgetStyleAsset
+---@field Orientation EOrientation
+---@field ScrollBarVisibility ESlateVisibility
+---@field ConsumeMouseWheel EConsumeMouseWheel
+---@field ScrollbarThickness FVector2D
+---@field AlwaysShowScrollbar bool
+---@field AllowOverscroll bool
+---@field NavigationDestination EDescendantScrollDestination
+---@field NavigationScrollPadding float
+---@field bAllowRightClickDragScrolling bool
+---@field OnUserScrolled ULuaMulticastDelegateOnUserScrolled
+---@field OnMoveOut ULuaMulticastDelegateOnMoveOut
+---@field OnReleased ULuaMulticastDelegateOnReleased
+---@field OnUserScrollEnded ULuaMulticastDelegateOnUserScrollEnded
+---@field BeforeApplyScrollOffset ULuaDelegateBeforeApplyScrollOffset

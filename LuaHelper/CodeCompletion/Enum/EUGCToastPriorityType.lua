@@ -1,0 +1,4 @@
+---@class EUGCToastPriorityType
+---@field Low int32
+---@field Normal int32
+---@field High int32

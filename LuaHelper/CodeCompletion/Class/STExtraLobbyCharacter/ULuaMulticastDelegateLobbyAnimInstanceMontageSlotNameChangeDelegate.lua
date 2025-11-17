@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLobbyAnimInstanceMontageSlotNameChangeDelegate
+---@field Add:fun(Callback:fun(CurMontage:UAnimMontage),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(CurMontage:UAnimMontage),DelegateWrapper:UObject)

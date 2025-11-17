@@ -1,0 +1,3 @@
+---@class FSpeedToSfx
+---@field Sfx UAkAudioEvent
+---@field SpeedThreshold float

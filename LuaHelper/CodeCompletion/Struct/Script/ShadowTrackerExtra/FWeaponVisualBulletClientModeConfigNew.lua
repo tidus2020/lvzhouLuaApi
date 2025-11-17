@@ -1,0 +1,5 @@
+---@class FWeaponVisualBulletClientModeConfigNew
+---@field AutonomousClientSetting FWeaponVisualBulletCameraModeConfigNew
+---@field OBPawnPerspectiveClientSetting FWeaponVisualBulletCameraModeConfigNew
+---@field DefaultSetting FWeaponVisualBulletItemConfigNew
+---@field BulletTrailEffect FWeaponVisualBulletItemConfigNew

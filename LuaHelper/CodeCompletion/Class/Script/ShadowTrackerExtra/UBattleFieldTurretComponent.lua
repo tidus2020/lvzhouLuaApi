@@ -1,0 +1,19 @@
+---@class UBattleFieldTurretComponent:UActorComponent
+---@field OnAttackTargetChanged__DelegateSignature:fun(NewTarget:AActor)
+---@field StopAttack:fun()
+---@field SetAttakTarget:fun(InAttackTarget:AActor)
+---@field OnAttackTargetChanged ULuaDelegateOnAttackTargetChanged
+---@field FakeCharacter ASTExtraSimpleCharacter
+---@field TurretWeapon ASTExtraWeapon
+---@field FakeCharacterClass UClass
+---@field FakeCharacterLocationOffset FVector
+---@field FakeCharacterRotationOffset FRotator
+---@field WeaponTemplate UClass
+---@field LogicSocket FName
+---@field WeaponItemTableID int32
+---@field TurretMuzzleOffset FVector
+---@field PitchLimit FVector2D
+---@field YawLimit FVector2D
+---@field PingPongYawLimit FVector2D
+---@field PingPoingYawSpeed float
+---@field AttackTarget AActor

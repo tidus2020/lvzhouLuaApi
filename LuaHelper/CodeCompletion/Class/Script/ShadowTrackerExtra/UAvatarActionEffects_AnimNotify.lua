@@ -1,0 +1,2 @@
+---@class UAvatarActionEffects_AnimNotify:UAnimNotify
+---@field PlaySocket FName

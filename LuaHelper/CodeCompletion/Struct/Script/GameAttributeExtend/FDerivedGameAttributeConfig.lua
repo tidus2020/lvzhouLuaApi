@@ -1,0 +1,2 @@
+---@class FDerivedGameAttributeConfig
+---@field DerivedFunctionName FName

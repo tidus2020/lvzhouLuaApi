@@ -1,0 +1,13 @@
+---@class AOnGroundBoxActor:AUAERegionActor
+---@field SetDisappearEffect:fun()
+---@field ShowDisappearEffect:fun()
+---@field ProduceID int32
+---@field MaxBoxHP int32
+---@field IntervalDestoryTime float
+---@field IntervalDropAwardsTime float
+---@field BoomedAnim UAnimationAsset
+---@field bOpenDispappearEffect bool
+---@field DispapearStartTime float
+---@field DisappearEffectTime float
+---@field bAllowNoneInstigator bool
+---@field CurHP int32

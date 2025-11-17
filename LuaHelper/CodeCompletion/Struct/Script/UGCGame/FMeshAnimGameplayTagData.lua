@@ -1,0 +1,8 @@
+---@class FMeshAnimGameplayTagData
+---@field bIsConfigCorrect bool
+---@field bCanEditAnimTag bool
+---@field bShowDisplayInfo bool
+---@field AnimGameplayTag FGameplayTag
+---@field AnimAsset UAnimationAsset
+---@field DisplayInfo FString
+---@field ErrorDisplayInfo FString

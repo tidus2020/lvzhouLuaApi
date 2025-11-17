@@ -1,0 +1,2 @@
+---@class UBehaviorTreeDecoratorGraphNode_Logic:UBehaviorTreeDecoratorGraphNode
+---@field LogicMode EDecoratorLogicMode

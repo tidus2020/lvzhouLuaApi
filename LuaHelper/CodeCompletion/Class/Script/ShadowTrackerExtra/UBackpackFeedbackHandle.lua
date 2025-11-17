@@ -1,0 +1,6 @@
+---@class UBackpackFeedbackHandle:UBattleItemHandleBase
+---@field GetLobbyFeedbackSound:fun():UAkAudioEvent
+---@field GetFeedbackEffect:fun():UParticleSystem
+---@field IsNeedBeHitFeedback:fun():bool
+---@field IsVirtualAvatarHandle:fun(WorldContextObj:UObject):bool
+---@field BeHitFeedbackInfo FFeedbackInfoConfig

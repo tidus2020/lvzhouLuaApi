@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBecomeOBViewTarget
+---@field Add:fun(Callback:fun(LandedCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(LandedCharacter:ASTExtraBaseCharacter),DelegateWrapper:UObject)

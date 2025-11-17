@@ -1,0 +1,26 @@
+---@class FHomeMallItem_TabRes
+---@field ID int32
+---@field Name FString
+---@field Type int32
+---@field SubType int32
+---@field WeightforOrder int32
+---@field CanPresent bool
+---@field VipDiscountPrice int32
+---@field MoneyType int32
+---@field MoneyPrice int32
+---@field MoneyType2 int32
+---@field MoneyPrice2 int32
+---@field ItemID int32
+---@field IsExpire bool
+---@field ItemTimeLimit int32
+---@field PreSaleTime FString
+---@field SaleBeginTime FString
+---@field SaleEndTime FString
+---@field NotifyOffSaleDays int32
+---@field PersonalBuyLimitType int32
+---@field PersonalBuyLimitAccdays int32
+---@field PersonalBuyLimit int32
+---@field TimelimitDiscountBeginTime FString
+---@field TimelimitDiscountEndTime FString
+---@field TimelimitDiscountCountLimit int32
+---@field TimelimitDiscountPrice int32

@@ -1,0 +1,4 @@
+---@class FCurveRootMotionRepData
+---@field InstanceID uint8
+---@field MoveRequest FCurveRootMotionMoveRequest
+---@field DSCurveProgress float

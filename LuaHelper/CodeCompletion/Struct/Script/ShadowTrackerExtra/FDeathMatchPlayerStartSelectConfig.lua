@@ -1,0 +1,4 @@
+---@class FDeathMatchPlayerStartSelectConfig
+---@field bIsEnabled bool
+---@field NoEnemyRangeRadius float
+---@field ExistTeammateRanageRadius float

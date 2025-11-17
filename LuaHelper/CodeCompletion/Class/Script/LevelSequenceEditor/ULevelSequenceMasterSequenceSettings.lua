@@ -1,0 +1,8 @@
+---@class ULevelSequenceMasterSequenceSettings:UObject
+---@field MasterSequenceName FString
+---@field MasterSequenceSuffix FString
+---@field MasterSequenceBasePath FDirectoryPath
+---@field MasterSequenceNumShots uint32
+---@field MasterSequenceLevelSequenceToDuplicate ULevelSequence
+---@field SubSequenceNames ULuaArrayHelper
+---@field bInstanceSubSequences bool

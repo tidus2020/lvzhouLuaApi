@@ -1,0 +1,7 @@
+---@class EUGCMobilePropertyChangedType
+---@field Unspecified int32
+---@field ArrayAdd int32
+---@field ArrayRemove int32
+---@field ArrayClear int32
+---@field ValueSet int32
+---@field Interactive int32

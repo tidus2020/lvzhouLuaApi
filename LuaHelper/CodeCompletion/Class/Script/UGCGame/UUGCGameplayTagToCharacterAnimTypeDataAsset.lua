@@ -1,0 +1,2 @@
+---@class UUGCGameplayTagToCharacterAnimTypeDataAsset:UDataAsset
+---@field GameplayTagToCharacterAnimTypeSet ULuaMapHelper

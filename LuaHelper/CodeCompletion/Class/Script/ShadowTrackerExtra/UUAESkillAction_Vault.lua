@@ -1,0 +1,2 @@
+---@class UUAESkillAction_Vault:UUAESkillAction
+---@field bNeedVaultCheck bool

@@ -1,0 +1,3 @@
+---@class FCharacterAvatarChangeTwinsDataForAbility
+---@field OtherClothID int32
+---@field CharacterAvatarChangeTwinsData FCharacterAvatarChangeTwinsData

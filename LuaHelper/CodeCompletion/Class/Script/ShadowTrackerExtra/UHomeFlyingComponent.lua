@@ -1,0 +1,9 @@
+---@class UHomeFlyingComponent:UActorComponent
+---@field GetPlayerCharacter:fun():ASTExtraPlayerCharacter
+---@field PlayerAddForce:fun(bAdd:bool,nUp:int32)
+---@field ExitFlyingMode:fun()
+---@field EnterFlyingMode:fun()
+---@field FlyingStart bool
+---@field OnFlyingStartChange ULuaMulticastDelegateOnFlyingStartChange
+---@field m_pOwnerCharacter ASTExtraPlayerCharacter
+---@field m_pHomeAnimMgr UHomePawnAnimManager

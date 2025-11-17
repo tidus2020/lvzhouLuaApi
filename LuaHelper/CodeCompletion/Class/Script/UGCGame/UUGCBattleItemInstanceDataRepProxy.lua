@@ -1,0 +1,9 @@
+---@class UUGCBattleItemInstanceDataRepProxy:UItemInstanceDataReplicateComponent
+---@field RemoveCareItem:fun(InstanceID:FItemDefineID)
+---@field AddCareItem:fun(InstanceID:FItemDefineID)
+---@field DataVersion int32
+---@field DataSerializerArray FUGCBattleItemInstanceSerializerArray
+---@field DataMapVersion int32
+---@field InstanceDataMap ULuaMapHelper
+---@field LastOnRepFrame uint64
+---@field ItemAttachParentChange ULuaMulticastDelegateItemAttachParentChange

@@ -1,0 +1,4 @@
+---@class FDynamicWaterFog
+---@field UnderWaterEffectDataAsset UUnderWaterEffectDataAsset
+---@field BeginPlayRealTime float
+---@field Factor float

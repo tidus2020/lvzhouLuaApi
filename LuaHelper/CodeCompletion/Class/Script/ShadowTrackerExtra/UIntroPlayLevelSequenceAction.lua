@@ -1,0 +1,2 @@
+---@class UIntroPlayLevelSequenceAction:UIntroActionBase
+---@field LevelSeqIndex int32

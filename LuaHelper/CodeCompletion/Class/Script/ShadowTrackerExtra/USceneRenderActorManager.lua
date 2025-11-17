@@ -1,0 +1,19 @@
+---@class USceneRenderActorManager:UActorComponent
+---@field GetTotalDisplayActorNumberByTag:fun(Tag:FString):int32
+---@field GetDisplayActorByTag:fun(Tag:FString,Index:int32):ASceneDisplayDirectorBase
+---@field OnResetDisplayAvatarByTag:fun(Tag:FString)
+---@field OnRefreshDisplayActorNumberByTag:fun(Tag:FString,ActorNumber:int32)
+---@field OnRefreshTeamAssembleDisplayInfoByTag:fun(Tag:FString,ActorIndex:int32,DetailInfo:FTeamAssembleAvatarDisplayInfo)
+---@field DestroySceneDisplayActorByTag:fun(Tag:FString)
+---@field OnRefreshSceneDisplayCountDownValue:fun(Tag:FString,CountDown:int32,TotalCountDown:int32)
+---@field OnRefreshSceneDisplayAvatarByTag:fun(Tag:FString,ActorIndex:int32,DetailInfo:FPlayerDetailInfo)
+---@field UnRegisterSceneDisplayDirector:fun(SceneDisplayDirector:ASceneDisplayDirectorBase)
+---@field RegisterSceneDisplayDirector:fun(SceneDisplayDirector:ASceneDisplayDirectorBase)
+---@field GetRenderActorNumberByType:fun(ActorType:ESceneRenderActorType):int32
+---@field DestroyRenderActorByTag:fun(ActorType:ESceneRenderActorType,ActorTag:FString)
+---@field DestroyRenderActorByType:fun(ActorType:ESceneRenderActorType)
+---@field OnRefreshCountDownValue:fun(ActorType:ESceneRenderActorType,CountDown:int32,TotalCountDown:int32)
+---@field RegisterRenderActor:fun(ActorType:ESceneRenderActorType,RenderActor:ASceneRenderActorBase,Order:int32)
+---@field GetInstance fun(InWorldContextObject:UObject):USceneRenderActorManager
+---@field RenderActorMap ULuaMapHelper
+---@field SceneDisplayDirectorList ULuaArrayHelper

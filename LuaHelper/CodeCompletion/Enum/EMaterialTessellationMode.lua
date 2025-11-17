@@ -1,0 +1,5 @@
+---@class EMaterialTessellationMode
+---@field MTM_NoTessellation int32
+---@field MTM_FlatTessellation int32
+---@field MTM_PNTriangles int32
+---@field MTM_MAX int32

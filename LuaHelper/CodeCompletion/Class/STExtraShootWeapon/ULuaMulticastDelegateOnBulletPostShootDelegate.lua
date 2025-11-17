@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBulletPostShootDelegate
+---@field Add:fun(Callback:fun(Bullet:ASTExtraShootWeaponBulletBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Bullet:ASTExtraShootWeaponBulletBase),DelegateWrapper:UObject)

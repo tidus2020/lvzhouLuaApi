@@ -1,0 +1,7 @@
+---@class AAsianGamesSyncOBDataActor:ASyncOBDataActor
+---@field RefreshIdxInTeam:fun(InSortedList:ULuaArrayHelper)
+---@field CollectAthleteInfo:fun(InPlayerController:ASTExtraPlayerController,PlayerState:AAsianGamesPlayerState)
+---@field OnAsianGamesTeamDataListDelegate__DelegateSignature:fun()
+---@field OnRep_AsianGamesTeamDataList:fun()
+---@field AsianGamesTeamDataList ULuaArrayHelper
+---@field OnAsianGamesTeamDataListDelegate ULuaMulticastDelegateOnAsianGamesTeamDataListDelegate

@@ -1,0 +1,48 @@
+---@class UGCloudMidasManager:UObject
+---@field OnMidasLauchMpInfoCallBack_Other:fun(resultCode:int32,resultString:FString)
+---@field OnMidasPayCallBack_Other:fun(info:FAPPayResponseInfo)
+---@field OnMidasPayNeedLogin_Other:fun()
+---@field OnMidasInitCallback_Other:fun(resultString:FString)
+---@field MonthPay_Other:fun(info:FAPMonthPayInfo)
+---@field GoodsPay_Other:fun(info:FAPGoodsPayInfo)
+---@field Pay_Other:fun(platform:int32,offerId:FString,openId:FString,openKey:FString,pf:FString,pfKey:FString,zoneId:FString,payItem:int32,productId:FString,reserv:FString,appExtends:FString)
+---@field LauchMpInfo_Other:fun(platform:int32,offerId:FString,openId:FString,openKey:FString,pf:FString,pfKey:FString,zoneId:FString,reserv:FString,appExtends:FString)
+---@field RegisterPay_Other:fun(platform:int32,offerId:FString,openId:FString,openKey:FString,pf:FString,pfKey:FString,zoneId:FString,reserv:FString,appExtends:FString)
+---@field GetSessonInfo:fun(platform:int32,sessionId:FString,sessionType:FString):FString:FString
+---@field GetPresentInfo_Other:fun(ReturnValue:ULuaMapHelper)
+---@field OnMidasLauchMpInfoCallBack:fun(resultCode:int32,resultString:FString)
+---@field OnMidasPayCallBack:fun(info:FAPPayResponseInfo)
+---@field OnMidasPayNeedLogin:fun()
+---@field OnMidasInitCallback:fun(resultString:FString)
+---@field GetPresentInfo:fun(ReturnValue:ULuaMapHelper)
+---@field GetPresentCount:fun(payItem:int32):int32
+---@field IsFirstPresent:fun():bool
+---@field LauchMpInfo:fun(zoneId:FString)
+---@field MonthPay:fun(info:FAPMonthPayInfo)
+---@field GoodsPay:fun(info:FAPGoodsPayInfo)
+---@field Pay:fun(zoneId:FString,payItem:int32,productId:FString)
+---@field IsPayEnable:fun():bool
+---@field RefreshPay:fun(openId:FString,openKey:FString)
+---@field UpdateMidasPF:fun(pf:FString,pfKey:FString)
+---@field CheckIfNeedRegisterPay:fun(offerId:FString,openId:FString,openKey:FString):bool
+---@field UnRegisterPay:fun()
+---@field RegisterPay:fun(platform:int32,offerId:FString,openId:FString,openKey:FString,pf:FString,pfKey:FString,zoneId:FString)
+---@field GetPayEnvironment:fun():FString
+---@field SetPayEnvironment:fun(environment:FString)
+---@field Initialize:fun()
+---@field MidasInitCallbackDelegate ULuaMulticastDelegateMidasInitCallbackDelegate
+---@field PayNeedLoginDelegate ULuaMulticastDelegatePayNeedLoginDelegate
+---@field PayCallBackDelegate ULuaMulticastDelegatePayCallBackDelegate
+---@field LauchMpInfoCallbackDelegate ULuaMulticastDelegateLauchMpInfoCallbackDelegate
+---@field midasInterface TScriptInterface
+---@field midasInterface_other UUGCMidasInterface
+---@field PayEnvironment FString
+---@field CurrentPayItem int32
+---@field bIsFirstPresent bool
+---@field PresentLevel ULuaMapHelper
+---@field bLauchedMpInfo bool
+---@field PresentLevel_Other ULuaMapHelper
+---@field MidasInitCallbackDelegate_Other ULuaMulticastDelegateMidasInitCallbackDelegate_Other
+---@field PayNeedLoginDelegate_Other ULuaMulticastDelegatePayNeedLoginDelegate_Other
+---@field PayCallBackDelegate_Other ULuaMulticastDelegatePayCallBackDelegate_Other
+---@field LauchMpInfoCallbackDelegate_Other ULuaMulticastDelegateLauchMpInfoCallbackDelegate_Other

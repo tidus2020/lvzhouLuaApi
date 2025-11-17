@@ -1,0 +1,5 @@
+---@class UBTTask_FindWayPoint:UBTTaskNode
+---@field InPointRadius float
+---@field MaxRandIterTimes uint8
+---@field bDebugDraw bool
+---@field DebugDrawPointTime float

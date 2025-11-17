@@ -1,0 +1,5 @@
+---@class FPortalRpcLocateServer
+---@field ProductId FGuid
+---@field ProductVersion FString
+---@field HostMacAddress FString
+---@field HostUserId FString

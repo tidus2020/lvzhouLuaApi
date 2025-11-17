@@ -1,0 +1,2 @@
+---@class UPxFileLoad:UObject
+---@field OnFileLoad:fun(arrayFileData:ULuaArrayHelper)

@@ -1,0 +1,3 @@
+---@class FExtraPartGenderAnim
+---@field ExtraPartParamIndex int32
+---@field MeshPackGenderAnim ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class ENodeEnabledState
+---@field Enabled int32
+---@field Disabled int32
+---@field DevelopmentOnly int32

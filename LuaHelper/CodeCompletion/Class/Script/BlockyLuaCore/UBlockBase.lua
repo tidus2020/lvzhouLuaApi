@@ -1,0 +1,17 @@
+---@class UBlockBase:UObject
+---@field GetBlockIdString:fun():FString
+---@field GetLogDisplayName:fun():FString
+---@field GetContainerBlock:fun():UBlockBase
+---@field GetRootTriggerBlock:fun():UBlockBase
+---@field GetBlocyTypeByFunctionDesc:fun():EBlockyBlockTypeGroup
+---@field GetCenterPos:fun():FVector2D
+---@field IsEvent:fun():bool
+---@field SetIsDisable:fun(disable:bool)
+---@field GetAllBlocks:fun(bIncludeNext:bool):ULuaArrayHelper
+---@field ParentBlock UBlockBase
+---@field CommentBlock UBlockBase
+---@field HostWidget UBlockyGraphData
+---@field FunctionDesc UFunctionDesc
+---@field DisplayName FString
+---@field QuoteVariableName FString
+---@field bIsDisable bool

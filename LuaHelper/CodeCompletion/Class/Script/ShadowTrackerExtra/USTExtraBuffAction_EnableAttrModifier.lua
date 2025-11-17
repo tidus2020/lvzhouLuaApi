@@ -1,0 +1,2 @@
+---@class USTExtraBuffAction_EnableAttrModifier:UUAESkillAction
+---@field AttrConfigItemName FString

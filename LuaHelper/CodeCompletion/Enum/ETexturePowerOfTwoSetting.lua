@@ -1,0 +1,4 @@
+---@class ETexturePowerOfTwoSetting
+---@field None int32
+---@field PadToPowerOfTwo int32
+---@field PadToSquarePowerOfTwo int32

@@ -1,0 +1,6 @@
+---@class FObjectMemInfo
+---@field SerialMemory float
+---@field TotalMemory float
+---@field UnknownMemoryBytes float
+---@field SubMemoryBytes float
+---@field TotalMemoryIncludeDepend float

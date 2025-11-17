@@ -1,0 +1,4 @@
+---@class UBatchOperationFunctionLibrary:UObject
+---@field AddCmpCDOToBluePrintByClass fun(BPObj:UObject,ComponentClass:UClass):UActorComponent
+---@field GetAllCmpCDOFromBluePrintByClass fun(BPObj:UObject,TagClass:UClass,CheckSCNode:bool,CheckC_Deafult:bool,CheckParentBP:bool,BPClassPrivate:UClass):ULuaArrayHelper
+---@field GetCmpCDOFromBluePrintByClass fun(BPObj:UObject,TagClass:UClass,CheckSCNode:bool,CheckC_Deafult:bool,CheckParentBP:bool,BPClassPrivate:UClass):UActorComponent

@@ -1,0 +1,6 @@
+---@class UUAESkillAction_OverrideBuildingConfiguration:UUAESkillAction
+---@field BuildingID int32
+---@field AppliedRole ULuaArrayHelper
+---@field bOverrideConstructable bool
+---@field bOverrideConstructable_Start bool
+---@field bOverrideConstructable_End bool

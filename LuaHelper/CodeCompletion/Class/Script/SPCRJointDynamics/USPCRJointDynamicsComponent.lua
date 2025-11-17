@@ -1,0 +1,2 @@
+---@class USPCRJointDynamicsComponent:UActorComponent
+---@field isReset bool

@@ -1,0 +1,2 @@
+---@class UGMDataSource:UObject
+---@field DataType EGMDataType

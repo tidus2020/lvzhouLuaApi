@@ -1,0 +1,4 @@
+---@class FBlockObjOption
+---@field ObjType EBlockObjType
+---@field ObjTypeName FString
+---@field Options ULuaMapHelper

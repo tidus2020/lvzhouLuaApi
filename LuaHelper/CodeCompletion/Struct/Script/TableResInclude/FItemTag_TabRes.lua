@@ -1,0 +1,5 @@
+---@class FItemTag_TabRes
+---@field ID int32
+---@field ItemID int32
+---@field TagName FString
+---@field TagValue int32

@@ -1,0 +1,3 @@
+---@class FRSHMeshTPLODGroup
+---@field Meshes ULuaArrayHelper
+---@field MeshInfos ULuaArrayHelper

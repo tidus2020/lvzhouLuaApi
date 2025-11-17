@@ -1,0 +1,9 @@
+---@class UMenuItemWidget:UUserWidget
+---@field Init:fun(MenuName:FString,MainWidget:UMainWidget,bEnum:bool)
+---@field Button_Seleted UButton
+---@field TextBlock_MenuName UTextBlock
+---@field VerticalBox_Items UVerticalBox
+---@field Main UMainWidget
+---@field CategoryItems ULuaArrayHelper
+---@field EnumItems ULuaArrayHelper
+---@field CurrentSelectedCategory UCategoryItemWidget

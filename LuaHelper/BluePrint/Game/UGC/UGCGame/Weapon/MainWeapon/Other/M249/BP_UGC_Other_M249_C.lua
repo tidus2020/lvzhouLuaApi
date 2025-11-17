@@ -1,0 +1,4 @@
+---@class BP_UGC_Other_M249_C:BP_UGC_ShootWeaponBase_C
+---@field UserConstructionScript:fun()
+---@field WeaponAnimList_Rifle_M249 WeaponAnimList_Rifle_M249_C
+---@field bUseIdleAnim_0_0 bool

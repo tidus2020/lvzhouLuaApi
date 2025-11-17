@@ -1,0 +1,46 @@
+---@class USpringArmModifier:UObject
+---@field OverrideParam:fun(from:FCameraOffsetData,target:FCameraOffsetData):FCameraOffsetData,FCameraOffsetData
+---@field DoSpringArmSweepSingleByChannel:fun(ArmOrigin:FVector,DesiredLoc:FVector):FHitResult,FVector,FVector
+---@field AddAdditiveOffsetBP:fun(Camera:UCameraComponent,Transform:FTransform,FOV:float)
+---@field IsDoLocationLag:fun(bDoLocationLag:bool):bool
+---@field SetTargetArmLengthByName:fun(DataName:FName,TargetArmLength:float)
+---@field GetCameraData:fun(DataName:FName):FCameraOffsetData
+---@field SetCameraDataEnableByName:fun(DataName:FName,IsEnable:bool)
+---@field UpdateCustomCameraData:fun(CustomCameraData:FCameraOffsetData)
+---@field SetCustomCameraDataEnable:fun(CustomCameraData:FCameraOffsetData,IsEnable:bool)
+---@field CalculateBlueprint:fun():bool
+---@field Calculate:fun()
+---@field IsCameraDataEnableByName:fun(DataName:FName):bool
+---@field GetbDoCollisionTest:fun():bool
+---@field GetRelativeLocationOffsetInterpSpeed:fun():float
+---@field GetArmLengthInterpSpeed:fun():float
+---@field GetLerpAdditiveOffsetFov:fun():bool
+---@field GetCameraAdditiveOffsetFov:fun():float
+---@field GetCameraTargetArmLength:fun():float
+---@field GetCameraRelativeLocationOffset:fun():FVector
+---@field GetCameraSocketOffset:fun():FVector
+---@field GetCameraTargetOffset:fun():FVector
+---@field ClearCameraData:fun()
+---@field UpdateCurCameraDataBlueprint:fun(DeltaTime:float):bool
+---@field LerpCurCameraDataUseInputSpeed:fun(InCameraData:FCameraOffsetData,InCameraComp:UCameraComponent,DeltaTime:float):FCameraOffsetData
+---@field LerpCurCameraDataUseConfigSpeed:fun(InCameraData:FCameraOffsetData,InCameraComp:UCameraComponent,DeltaTime:float):FCameraOffsetData
+---@field UpdateCurCameraData:fun(DeltaTime:float)
+---@field SpringArmComp USpringArmComponent
+---@field CameraComp UCameraComponent
+---@field CurActiveDataList ULuaArrayHelper
+---@field CurCameraData FCameraOffsetData
+---@field CameraOffsetDatas ULuaArrayHelper
+---@field LerpFunc ECameraDataLerpFunction
+---@field LerpFuncInputFadeInSpeed float
+---@field LerpDeltaTime float
+---@field BackupCurCameraData FCameraOffsetData
+---@field BackupCurAdditiveOffsetFov float
+---@field FieldOfViewInterpSpeed float
+---@field SocketOffsetInterpSpeed float
+---@field TargetOffsetInterpSpeed float
+---@field ArmLengthInterpSpeed float
+---@field RelativeLocationOffsetInterpSpeed float
+---@field bNeedCheckPoseData bool
+---@field bDirtyFlag bool
+---@field ResultCameraData FCameraOffsetData
+---@field CurAdditiveOffsetFov float

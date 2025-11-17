@@ -1,0 +1,3 @@
+---@class FReportCollection
+---@field item_id int32
+---@field count int32

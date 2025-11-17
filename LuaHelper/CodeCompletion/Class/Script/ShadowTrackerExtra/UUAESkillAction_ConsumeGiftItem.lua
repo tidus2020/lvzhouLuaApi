@@ -1,0 +1,4 @@
+---@class UUAESkillAction_ConsumeGiftItem:UUAESkillAction
+---@field ItemID int32
+---@field Type int32
+---@field Count int32

@@ -1,0 +1,1 @@
+---@class BattleItemHandle_IPYLL_BP_Jacket_1139_C:BattleItemHandle_AvatarBP_C

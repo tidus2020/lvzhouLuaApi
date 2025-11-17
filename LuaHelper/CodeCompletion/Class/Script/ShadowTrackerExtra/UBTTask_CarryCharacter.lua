@@ -1,0 +1,2 @@
+---@class UBTTask_CarryCharacter:UBTTaskNode
+---@field CarryObjectKey FBlackboardKeySelector

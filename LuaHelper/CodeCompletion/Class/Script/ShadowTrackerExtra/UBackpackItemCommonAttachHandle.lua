@@ -1,0 +1,13 @@
+---@class UBackpackItemCommonAttachHandle:UBattleItemHandleBase
+---@field GetRecvProdConfig:fun(ReturnValue:FBackpackItemCommonRecvProdConfig)
+---@field AddDynamicItemCommonSocket:fun(PendingSocketType:EBackpackItemCommonSocketTypeGlobal,PendingSocketConfigItem:FBackpackItemCommonSocketConfigItem):bool
+---@field NeedTransAdditionalData:fun():bool
+---@field WrapperTemplateNew UClass
+---@field AttachReceiverProxyTemplate UClass
+---@field AttachProviderProxyTemplate UClass
+---@field RecvProdConfig FBackpackItemCommonRecvProdConfig
+---@field BackpackComp UBackpackComponent
+---@field AttachHandle UItemHandleBase
+---@field AttachReceiverProxy UBackpackItemCommonAttachReceiverProxy
+---@field AttachProviderProxy UBackpackItemCommonAttachProviderProxy
+---@field RealRecvProdConfig FBackpackItemCommonRecvProdConfig

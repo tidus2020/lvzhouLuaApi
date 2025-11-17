@@ -1,0 +1,1 @@
+---@class BP_ShootingTargetActor01_C:BP_ShootingTargetActorBase_C

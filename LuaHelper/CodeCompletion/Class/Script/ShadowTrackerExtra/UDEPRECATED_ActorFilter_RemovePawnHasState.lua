@@ -1,0 +1,2 @@
+---@class UDEPRECATED_ActorFilter_RemovePawnHasState:UActorFilter_PawnHasState
+---@field RemovePawnState ULuaArrayHelper

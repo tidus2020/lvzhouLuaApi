@@ -1,0 +1,10 @@
+---@class FUTSkillPicker_BoxCreateData
+---@field HalfBoxExtent FVector
+---@field LocationOffset FVector
+---@field RotationOffset FRotator
+---@field MinCosValue float
+---@field bDrawDebugBox bool
+---@field bPickUpMonsters bool
+---@field bIncludeHiddenTarget bool
+---@field bIgnoreSameCamp bool
+---@field bIgnoreSameTeam bool

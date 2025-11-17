@@ -1,0 +1,5 @@
+---@class FAvatarPendantConfig
+---@field ConfigName FString
+---@field SocketRelativeTransform FTransform
+---@field AngularLimitsMin FVector
+---@field AngularLimitsMax FVector

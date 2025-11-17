@@ -1,0 +1,8 @@
+---@class UEditorLevelUtils:UObject
+---@field SetLevelsVisibility fun(Levels:ULuaArrayHelper,bShouldBeVisible:ULuaArrayHelper,bForceLayersVisible:bool,ModifyMode:ELevelVisibilityDirtyMode)
+---@field SetLevelVisibility fun(Level:ULevel,bShouldBeVisible:bool,bForceLayersVisible:bool,ModifyMode:ELevelVisibilityDirtyMode)
+---@field MoveActorsToLevelAsName fun(ActorsToMove:ULuaArrayHelper,DestLevelName:FString):int32
+---@field MoveSelectedActorsToLevel fun(DestLevel:ULevelStreaming):int32
+---@field MoveActorsToLevel fun(ActorsToMove:ULuaArrayHelper,DestStreamingLevel:ULevelStreaming):int32
+---@field MakeLevelCurrent fun(InStreamingLevel:ULevelStreaming)
+---@field CreateNewStreamingLevel fun(LevelStreamingClass:UClass,NewLevelPath:FString,bMoveSelectedActorsIntoNewLevel:bool):ULevelStreaming

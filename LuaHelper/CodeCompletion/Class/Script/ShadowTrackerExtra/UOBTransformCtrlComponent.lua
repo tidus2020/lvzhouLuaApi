@@ -1,0 +1,44 @@
+---@class UOBTransformCtrlComponent:UActorComponent
+---@field BPObserverNextPlayerFailed:fun()
+---@field SetIsOutofWorld:fun(InValue:bool)
+---@field BPGetPetHandle:fun():UBackpackLobbyPetHandle
+---@field DestroyOBTransformCharacter:fun()
+---@field GetOBTransformCharacter:fun():ACharacter
+---@field ExecuteRecoverToOBServer:fun(bUseRPC:bool)
+---@field ExecuteTransformServer:fun()
+---@field RPC_Client_SetRecoverOBRepInfo:fun(InPlayerKey:uint32,InPlayerId:int32)
+---@field ReqExecuteRecover:fun()
+---@field ReqExecuteTransform:fun()
+---@field TryGetCurFocusPlayer:fun():ASTExtraBaseCharacter
+---@field GenerateTransformStartTrans:fun(OutTransform:FTransform,FocusPawn:APawn):bool,FTransform
+---@field ResetOBTransformConnectionState:fun()
+---@field SetOBTransformConnectionState:fun(TargetChars:ULuaArrayHelper,AutoResetTime:float)
+---@field BPCanExecuteTransformServer:fun(PC:ASTExtraPlayerController,TargetPlayerState:ASTExtraPlayerState):bool
+---@field BPCanObserverNextPlayer:fun(TargetPlayerState:ASTExtraPlayerState):bool
+---@field BPOnRecoverFinish:fun(bDestroy:bool,bByAccident:bool)
+---@field BPOnTransformedFinish:fun()
+---@field BPOnFarawayFromFocusPlayer:fun(FocusPlayerCharacter:ASTExtraBaseCharacter,DistanceSquared:float)
+---@field BPOnFocusPlayerChange:fun(TargetPlayerState:ASTExtraPlayerState)
+---@field BPCheckIsStartLocationOk:fun(FocusPawn:APawn,DestLocation:FVector):bool
+---@field OnPlayerReconnected:fun()
+---@field OnPlayerSendBattleResult:fun(PlayerKey:uint32,Reason:FString)
+---@field TargetPawn UClass
+---@field LocationFinderWrapper FValidTeleportLocationFinderWrapper
+---@field LocationQueryStartIndex int32
+---@field TransformPosCheckRate float
+---@field PlayerStateCheckRate float
+---@field TransformPosCheckDistance float
+---@field TransformCheckZVelocity float
+---@field bUpdateObserverSmoothState bool
+---@field bDestroyOnSendBattleResult bool
+---@field InvalidTransformTipID int32
+---@field CustomInvalidTransformTipID int32
+---@field InvalidRecoverTipID int32
+---@field RecoverToOBCheckTimeout float
+---@field CurOBTransformState EPlayerOBTransformState
+---@field bIgnorePosCheck bool
+---@field RecoverOBRepInfo FOBTransformRecoverOBRepInfo
+---@field CacheOBTransformCharacter ACharacter
+---@field OwnerPC ASTExtraPlayerController
+---@field CacheConnectionStatePCs ULuaArrayHelper
+---@field bIgnoreOutofWorld bool

@@ -1,0 +1,2 @@
+---@class FAirAttackCommandCall
+---@field AirAttackParams FAirAttackParams

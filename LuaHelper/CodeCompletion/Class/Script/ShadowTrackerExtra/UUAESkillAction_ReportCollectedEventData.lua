@@ -1,0 +1,3 @@
+---@class UUAESkillAction_ReportCollectedEventData:UUAESkillAction
+---@field CollectedEventDataEventId ECollectedEventDataEventId
+---@field CollectedEventDataGetter UUAESkillCollectedEventDataGetter

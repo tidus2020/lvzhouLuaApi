@@ -1,0 +1,8 @@
+---@class ERCROcclusionType
+---@field None int32
+---@field Force int32
+---@field Building int32
+---@field Landscape int32
+---@field PrecomputedVisibility int32
+---@field Raycast int32
+---@field ConvexMesh int32

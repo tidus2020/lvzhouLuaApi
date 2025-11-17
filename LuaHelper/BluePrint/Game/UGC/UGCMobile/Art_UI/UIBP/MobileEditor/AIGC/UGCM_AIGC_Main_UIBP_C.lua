@@ -1,0 +1,25 @@
+---@class UGCM_AIGC_Main_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Construct:fun()
+---@field CanvasPanel_IPX UCanvasPanel
+---@field DetailViewWidget_Parameter UGCMobileDetailViewWidget_C
+---@field HelpTips GameplaySet_HelpTips_UIBP_C
+---@field ImageEx_photo UImageEx
+---@field MultiLineEditableTextBox_Content UMultiLineEditableTextBox
+---@field NewButton_AddImage UNewButton
+---@field NewButton_ChangeImage UNewButton
+---@field NewButton_Close UNewButton
+---@field NewButton_GenerateImage UNewButton
+---@field NewButton_GenerateObject UNewButton
+---@field NewButton_Help UNewButton
+---@field NewButton_StopTest UNewButton
+---@field ReuseList2_Tab ReuseList2_C
+---@field ScaleBox_IPX UScaleBox
+---@field Switcher_GenerateMark UWidgetSwitcher
+---@field TextBlock_Num UTextBlock
+---@field TextBlock_Total UTextBlock
+---@field UGCM_But03_UIBP_C_1 UGCM_But03_UIBP_C
+---@field UGCM_But04Disable_UIBP UGCM_But04Disable_UIBP_C
+---@field UTRichTextBlock_Explanation UUTRichTextBlock
+---@field WidgetSwitcher_Generate UWidgetSwitcher
+---@field WidgetSwitcher_Pic UWidgetSwitcher

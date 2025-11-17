@@ -1,0 +1,3 @@
+---@class AAirAttackBombActor:AActor
+---@field GetOwnerController:fun():AController
+---@field LifeSpan float

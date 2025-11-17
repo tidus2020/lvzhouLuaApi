@@ -1,0 +1,10 @@
+---@class EPlayModeType
+---@field PlayMode_InViewPort int32
+---@field PlayMode_InEditorFloating int32
+---@field PlayMode_InMobilePreview int32
+---@field PlayMode_InTargetedMobilePreview int32
+---@field PlayMode_InVulkanPreview int32
+---@field PlayMode_InNewProcess int32
+---@field PlayMode_InVR int32
+---@field PlayMode_Simulate int32
+---@field PlayMode_Count int32

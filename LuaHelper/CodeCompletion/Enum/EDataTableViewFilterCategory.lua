@@ -1,0 +1,3 @@
+---@class EDataTableViewFilterCategory
+---@field ItemType int32
+---@field Gameplay int32

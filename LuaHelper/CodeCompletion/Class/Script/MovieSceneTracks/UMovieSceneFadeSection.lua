@@ -1,0 +1,3 @@
+---@class UMovieSceneFadeSection:UMovieSceneFloatSection
+---@field FadeColor FLinearColor
+---@field bFadeAudio uint8

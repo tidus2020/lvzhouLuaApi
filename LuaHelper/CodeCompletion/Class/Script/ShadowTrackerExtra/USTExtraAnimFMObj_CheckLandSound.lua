@@ -1,0 +1,5 @@
+---@class USTExtraAnimFMObj_CheckLandSound:UAnimFunctionModule_ObjInstance
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field MovementMode EMovementMode
+---@field CheckLandTraceLength float
+---@field CheckLandTraceChannel ECollisionChannel

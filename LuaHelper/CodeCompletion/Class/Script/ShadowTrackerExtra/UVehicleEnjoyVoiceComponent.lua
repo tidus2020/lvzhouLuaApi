@@ -1,0 +1,34 @@
+---@class UVehicleEnjoyVoiceComponent:UVehicleComponent
+---@field UpdateEnjoyVehicleUI:fun()
+---@field OnRep_SkinID_PakageID:fun()
+---@field LoadTableConfig:fun()
+---@field GetCurPakageID:fun():FString
+---@field GetCurSkinID:fun():FString
+---@field GetCurSkinIDPakageID:fun():FString
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,bSuccess:bool)
+---@field OnVehicleAvatarChange:fun(ItemHandle:UBattleItemHandleBase)
+---@field PlayEnjoyVoice:fun(VoiceType:ESTExtraVehicleEnjoyVoiceType,VoiceIndex:int32)
+---@field CalVoiceIndex:fun(VoiceType:ESTExtraVehicleEnjoyVoiceType):int32
+---@field bSupportEnjoyVoice bool
+---@field VoicePakageTypeID int32
+---@field WelcomeToOwner_VoicesConfig FSTExtraVehicleEnjoyVoiceConfigWrapper
+---@field WelcomeToOwner_VoiceRange float
+---@field WelcomeToPassenger_VoiceConfigs ULuaArrayHelper
+---@field WelcomeToPassenger_Playprobability ULuaArrayHelper
+---@field ScanSignalCircle_VoicesConfigs ULuaArrayHelper
+---@field CheckVehicleStatus_VoicesConfigs ULuaArrayHelper
+---@field CheckVehicleStatus_HealthMark float
+---@field CheckVehicleStatus_FuelMark float
+---@field CheckVehicleStatus_DamagedWheelMark int32
+---@field SkinID_PakageID FString
+---@field OwnerVehicle ASTExtraVehicleBase
+---@field EnjoyVoiceSfx FSTExtraVehicleEnjoyVoiceSfxWrapper
+---@field LoadedVoice ULuaMapHelper
+---@field OnCalcVoicIndex_WelcomeToOwner ULuaMulticastDelegateOnCalcVoicIndex_WelcomeToOwner
+---@field OnCalcVoiceIndex_WelcomeToPassenger ULuaMulticastDelegateOnCalcVoiceIndex_WelcomeToPassenger
+---@field OnCalcVoiceIndex_ScanSignalCircle ULuaMulticastDelegateOnCalcVoiceIndex_ScanSignalCircle
+---@field OnCalcVoiceIndex_VehicleStatus ULuaMulticastDelegateOnCalcVoiceIndex_VehicleStatus
+---@field Temp_VoiceIndex_WelcomeToOwner int32
+---@field Temp_VoiceIndex_WelcomeToPassenger int32
+---@field Temp_VoiceIndex_ScanSignalCircle int32
+---@field Temp_VoiceIndex_VehicleStatus int32

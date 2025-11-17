@@ -1,0 +1,3 @@
+---@class FArmorPartCoverCfg
+---@field CoverMainAvatarPosition EAvatarDamagePosition
+---@field CoverSubAvatarPositionList ULuaArrayHelper

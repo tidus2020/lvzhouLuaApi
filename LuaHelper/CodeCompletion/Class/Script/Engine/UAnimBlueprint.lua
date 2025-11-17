@@ -1,0 +1,8 @@
+---@class UAnimBlueprint:UBlueprint
+---@field TargetSkeleton USkeleton
+---@field Groups ULuaArrayHelper
+---@field bUseMultiThreadedAnimationUpdate bool
+---@field bWarnAboutBlueprintUsage bool
+---@field ParentAssetOverrides ULuaArrayHelper
+---@field PoseWatches ULuaArrayHelper
+---@field PreviewSkeletalMesh USkeletalMesh

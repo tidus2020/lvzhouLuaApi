@@ -1,0 +1,57 @@
+---@class UEntireMapWidget:UMapWidgetBase
+---@field GetMapCurSizeCPP:fun():FVector2D
+---@field SetEntireMapMaskAlpha:fun(fAlpha:float)
+---@field SetVisibleButtonOnEntireMap:fun(bIsShow:bool)
+---@field ChangeEntireMapSize:fun(MapSize:FVector2D)
+---@field ChangeAirLineState:fun(bShow:bool)
+---@field ChangeVerticalLineState:fun(bShow:bool)
+---@field IsEnableCampToolUI:fun():bool
+---@field IsTableDataEnableCampToolUI:fun():bool
+---@field OnInitializeExtendUI:fun()
+---@field SetupExUIParentSlot:fun()
+---@field IsEnableInRoomMode:fun():bool
+---@field IsEnableExUI:fun(inExtendType:EMapExUIType):bool
+---@field InitMapExtendManager:fun()
+---@field UpdateTrackPoints:fun()
+---@field DrawMovePathByTrackPoints:fun(Context:FPaintContext,Tint:FLinearColor)
+---@field TellMarkUIsEnterEntireMap:fun()
+---@field CustomPaint:fun(Context:FPaintContext)
+---@field RotateAngleC float
+---@field MapImageExtentC float
+---@field MapWindowExtentC float
+---@field PlayerInfoBPArrayC ULuaArrayHelper
+---@field LevelToMapScaleC float
+---@field CorrectLevelToMapScaleC float
+---@field LevelLandScapeCenterC FVector
+---@field MapAdjustOffsetC FVector2D
+---@field PlayerInfoRotWidgetArrayC ULuaArrayHelper
+---@field ImageBlueCircleScale float
+---@field bIsSpecialAirlineScaleC bool
+---@field Border_RingFX UBorder
+---@field Border_FullRing UBorder
+---@field MapRealTimeInfoC FMapRealTimeInfo
+---@field CacheMapRealTimeInfoC FMapRealTimeInfo
+---@field Image_AirIcon UImage
+---@field CanvasPanel_AirLineGroup UCanvasPanel
+---@field CanvasPanel_Airline UCanvasPanel
+---@field Image_PassedRoute UImage
+---@field Image_LineUV UImage
+---@field OutOfRangeTeammateIndexArray ULuaArrayHelper
+---@field bMapDynamicScaleDirty bool
+---@field bDrawOrHideAirDropPathDirty bool
+---@field SeasonTaskUISettings FSeasonTaskUISettings
+---@field pMapExtendManager UEntiremapExMgr
+---@field CanvasPanel_SeasonTaskSlot UCanvasPanel
+---@field CanvasPanel_CampTool UCanvasPanel
+---@field CanvasPanel_Action UCanvasPanel
+---@field CanvasPanel_EscapeTask UCanvasPanel
+---@field ContentWidgetSwitcher UWidgetSwitcher
+---@field TabVerticalBox UVerticalBox
+---@field bForceOpenAllExUI bool
+---@field CanvasPanel_CampSlot UCanvasPanel
+---@field bIsDrawAirDropFlightPathBackup bool
+---@field AirDropIndex int32
+---@field bPerspectiveMap bool
+---@field CameraTransform FTransform
+---@field CameraFOVAngle float
+---@field PerspectiveMapImageSize FVector2D

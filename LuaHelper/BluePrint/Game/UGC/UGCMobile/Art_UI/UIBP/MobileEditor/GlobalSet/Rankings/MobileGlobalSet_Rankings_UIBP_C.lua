@@ -1,0 +1,11 @@
+---@class MobileGlobalSet_Rankings_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field Button_Switch UNewButton
+---@field MobileEditor_AdvHelp MobileEditor_AdvHelp_UIBP_C
+---@field Rankings_Box_Cycle MobileGlobalSet_Rankings_Box_UIBP_C
+---@field Rankings_Box_Type MobileGlobalSet_Rankings_Box_UIBP_C
+---@field Rankings_Switch_Reset MobileGlobalSet_Rankings_Switch_UIBP_C
+---@field TextBlock_Title UTextBlock
+---@field VerticalBox_List UVerticalBox
+---@field VerticalBox_NoList UVerticalBox
+---@field WidgetSwitcher_But UWidgetSwitcher

@@ -1,0 +1,3 @@
+---@class EDynamicCompType
+---@field EDCT_PCComp int32
+---@field EDCT_PawnComp int32

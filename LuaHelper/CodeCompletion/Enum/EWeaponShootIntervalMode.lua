@@ -1,0 +1,3 @@
+---@class EWeaponShootIntervalMode
+---@field EWeaponShootIntervalMode_A int32
+---@field EWeaponShootIntervalMode_B int32

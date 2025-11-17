@@ -1,0 +1,19 @@
+---@class EBlockyLuaStubArgType
+---@field BlockyLuaStubArgType_Unknown int32
+---@field BlockyLuaStubArgType_IntProperty int32
+---@field BlockyLuaStubArgType_UInt32Property int32
+---@field BlockyLuaStubArgType_Int64Property int32
+---@field BlockyLuaStubArgType_UInt64Property int32
+---@field BlockyLuaStubArgType_Int16Property int32
+---@field BlockyLuaStubArgType_UInt16Property int32
+---@field BlockyLuaStubArgType_Int8Property int32
+---@field BlockyLuaStubArgType_ByteProperty int32
+---@field BlockyLuaStubArgType_FloatProperty int32
+---@field BlockyLuaStubArgType_DoubleProperty int32
+---@field BlockyLuaStubArgType_BoolProperty int32
+---@field BlockyLuaStubArgType_TextProperty int32
+---@field BlockyLuaStubArgType_StrProperty int32
+---@field BlockyLuaStubArgType_NameProperty int32
+---@field BlockyLuaStubArgType_UObjectProperty int32
+---@field BlockyLuaStubArgType_Struct int32
+---@field BlockyLuaStubArgType_Handle int32

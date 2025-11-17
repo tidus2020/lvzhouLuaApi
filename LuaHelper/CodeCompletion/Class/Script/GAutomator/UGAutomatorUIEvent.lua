@@ -1,0 +1,7 @@
+---@class UGAutomatorUIEvent:UObject
+---@field OnScrollEnded:fun()
+---@field OnCustomScrollEnded:fun()
+---@field OnMoveOutScroll:fun(bMoveOut:bool)
+---@field OnScrolled:fun(CurrentOffset:float)
+---@field OnCheckStateChanged:fun(Checked:bool)
+---@field OnButtonClicked:fun()

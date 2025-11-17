@@ -1,0 +1,11 @@
+---@class AFireworkBullet:ASpecialBulletBase
+---@field OnExplode:fun()
+---@field SphereComponent USphereComponent
+---@field ParticleComp UParticleSystemComponent
+---@field ParticleScaleParamByDistanceToCamera float
+---@field ExplosionParticleScaleParamByDistanceToCamera float
+---@field TimeBeforeExplosion float
+---@field ExplosionFXPtr UParticleSystem
+---@field ExplosionSound UAkAudioEvent
+---@field InitialExplosionParticleScaleConfig float
+---@field bHasExploded bool

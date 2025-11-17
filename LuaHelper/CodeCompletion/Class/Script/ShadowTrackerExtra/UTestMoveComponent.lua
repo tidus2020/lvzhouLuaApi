@@ -1,0 +1,15 @@
+---@class UTestMoveComponent:UActorComponent
+---@field TestRPCToClient:fun(location:FVector)
+---@field OnRep_ReplicatedMovement:fun()
+---@field SetUpdatedComponent:fun(NewUpdatedComponent:USceneComponent)
+---@field ReplicatedMovement FRepMovement
+---@field UpdatedComponent USceneComponent
+---@field UpdatedPrimitive UPrimitiveComponent
+---@field bAutoRegisterUpdatedComponent uint8
+---@field bAutoRegisterPhysicsVolumeUpdates uint8
+---@field MaxSpeed float
+---@field StartMoveDir FVector
+---@field MaxMoveDis float
+---@field bIsOpenSelfMove bool
+---@field SmoothNetUpdateTime float
+---@field TestMoveIndex int32

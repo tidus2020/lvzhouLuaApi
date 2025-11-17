@@ -1,0 +1,3 @@
+---@class FSingleSocketInfo
+---@field AttachSocket FName
+---@field OffsetTrans FTransform

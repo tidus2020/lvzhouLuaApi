@@ -1,0 +1,4 @@
+---@class FSuperHumanStoreProduce
+---@field OwnerName FString
+---@field HighValue FSuperStoreLevel
+---@field LowValue FSuperStoreLevel

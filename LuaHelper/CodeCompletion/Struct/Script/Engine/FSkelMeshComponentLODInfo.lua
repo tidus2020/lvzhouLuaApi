@@ -1,0 +1,2 @@
+---@class FSkelMeshComponentLODInfo
+---@field HiddenMaterials ULuaArrayHelper

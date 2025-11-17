@@ -1,0 +1,7 @@
+---@class FFSkeletalMeshNetData
+---@field FragmentsHP ULuaArrayHelper
+---@field ImpactFragmentIndex int32
+---@field ImpactWorldPos FVector
+---@field ImpactWorldDir FVector
+---@field ImpulseForce float
+---@field ImpactTime float

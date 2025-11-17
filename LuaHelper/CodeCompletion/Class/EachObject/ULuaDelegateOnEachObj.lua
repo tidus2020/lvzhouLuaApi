@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnEachObj
+---@field Add:fun(Callback:fun(Obj:UObject),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Obj:UObject),DelegateWrapper:UObject)

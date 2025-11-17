@@ -1,0 +1,1 @@
+---@class FMaterialGraphSchemaAction_Paste

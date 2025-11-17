@@ -1,0 +1,6 @@
+---@class FAutomationWorkerImageComparisonResults
+---@field bNew bool
+---@field bSimilar bool
+---@field MaxLocalDifference double
+---@field GlobalDifference double
+---@field ErrorMessage FString

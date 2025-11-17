@@ -1,0 +1,6 @@
+---@class UTargetProducer_EnemyDistance:UTargetProducer
+---@field CheckVisibility:fun(InTarget:AActor):bool
+---@field TargetLockTime float
+---@field bEnableVisibleCheck bool
+---@field LineTraceSelfOffset FVector
+---@field LineTraceTargetOffset FVector

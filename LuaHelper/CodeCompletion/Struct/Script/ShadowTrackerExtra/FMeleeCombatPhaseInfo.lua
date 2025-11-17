@@ -1,0 +1,4 @@
+---@class FMeleeCombatPhaseInfo
+---@field PhaseIndex int32
+---@field bIsJumpingPhase bool
+---@field bFlag bool

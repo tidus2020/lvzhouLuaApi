@@ -1,0 +1,1 @@
+---@class BP_MachineGun_Uzi_BattleItemHandle_HDNR_C:BP_MachineGun_Uzi_BattleItemHandle_C

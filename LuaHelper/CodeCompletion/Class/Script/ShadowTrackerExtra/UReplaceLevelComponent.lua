@@ -1,0 +1,14 @@
+---@class UReplaceLevelComponent:UActorComponent
+---@field LevelTable UUAEDataTable
+---@field SubWorldDefaultLevelConfigs ULuaArrayHelper
+---@field NoTransfromIDList ULuaArrayHelper
+---@field NoTransfromPathList ULuaArrayHelper
+---@field IDIPLevelItems ULuaArrayHelper
+---@field SubWorldLevelItems ULuaArrayHelper
+---@field DefaultLevelItems ULuaArrayHelper
+---@field TriggerLevelItems ULuaArrayHelper
+---@field BlackLevelItems ULuaArrayHelper
+---@field IDIPLevelRepData FIDIPLevelRep
+---@field SubWorldLevelRepData FSubWorldLevelRep
+---@field DefaultLevelRepData FDefaultLevelRep
+---@field BlackLevelRepData FBlackLevelRep

@@ -1,0 +1,90 @@
+---@class AAircraftCharacter:ACharacter
+---@field ClearAttachedActor:fun()
+---@field RemoveAttachedActor:fun(InAttachedActor:AActor)
+---@field AddAttachedActor:fun(InAttachedActor:AActor)
+---@field OnGlideGlobalVisibleFunction:fun(InGlideGlobalVisible:bool)
+---@field OnGlideConfigStateChangeFunction:fun(InGlideConfigState:int32)
+---@field ServerDisplayAircraft:fun(ItemIDs:ULuaArrayHelper)
+---@field CheckCanActiveParticle:fun():bool
+---@field IsMatHighDeviceQuality:fun(MeshPack:FMeshPackage):bool
+---@field GetAdvancedParentMat:fun(MeshPackage:FMeshPackage,InGender:int32):UMaterialInterface,FMeshPackage
+---@field SetByPassSystemQuality:fun(MatBase:UMaterialInterface,MatOrigin:UMaterialInstance,IsForceHighQuality:bool):UMaterialInterface
+---@field GetHighQualityBaseMaterial:fun(MatIns:UMaterialInstance,AdvancedMat:UMaterialInterface,MeshPack:FMeshPackage,FindBaseMat:bool):UMaterialInterface
+---@field HandleCharacterParachuteSubAnim:fun()
+---@field HandleNearClipPlane:fun()
+---@field OnPlayerEnterJumping:fun()
+---@field SetParachuteVisible:fun(InPlayer:ASTExtraPlayerCharacter,InVisible:bool)
+---@field OnAvatarAsyncLoadingFinished:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field EndPlayEvent:fun()
+---@field OnParachuteStateChangedForSimluate:fun()
+---@field OnParachuteStateChanged:fun(PreState:EParachuteState,CurState:EParachuteState)
+---@field OnRep_AttachedActors:fun()
+---@field GetAircraftHandle:fun():UBattleItemHandleBase
+---@field GetMeshRef:fun(Handle:UBattleItemHandleBase):FSoftObjectPath
+---@field BroadcastOnRenderAircraftFinished:fun()
+---@field RegisterOrUnregisterMesh:fun(bRegister:bool)
+---@field OnRep_GlideGlobalVisible:fun()
+---@field OnRep_GlideConfigState:fun()
+---@field AsyncClientDisplayAircraft:fun(ItemIDs:ULuaArrayHelper)
+---@field GetObjFromSoftRef:fun(AssetRef:FSoftObjectPath):UObject
+---@field ApplyParachuteAnimListOverride:fun(Handle:UBattleItemHandleBase)
+---@field ApplyParticle:fun(Handle:UBattleItemHandleBase)
+---@field ApplyAnim:fun(Handle:UBattleItemHandleBase)
+---@field ApplyMesh:fun(Handle:UBattleItemHandleBase)
+---@field ApplyMaterial:fun(Handle:UBattleItemHandleBase)
+---@field PostRenderAircraftCharacter:fun(InLoadReq:FAircraftCharacterLoadReq)
+---@field RenderAircraftCharacter:fun(InLoadReq:FAircraftCharacterLoadReq)
+---@field EventOnAsyncLoadAircraftDisplayRes:fun(InLoadingResList:ULuaArrayHelper,InAsyncLoadID:int32)
+---@field OnAsyncLoadAircraftDisplayRes:fun(InLoadingResList:ULuaArrayHelper,InAsyncLoadID:int32)
+---@field LoadAircraftDisplayResAsync:fun(InLoadingResList:ULuaArrayHelper)
+---@field CollectParticleResource:fun(CollectRes:ULuaArrayHelper,Handle:UBattleItemHandleBase):ULuaArrayHelper
+---@field CollectAnimResource:fun(CollectRes:ULuaArrayHelper,Handle:UBattleItemHandleBase):ULuaArrayHelper
+---@field CollectMeshResource:fun(CollectRes:ULuaArrayHelper,Handle:UBattleItemHandleBase):ULuaArrayHelper
+---@field CollectMaterialResource:fun(CollectRes:ULuaArrayHelper,Handle:UBattleItemHandleBase):ULuaArrayHelper
+---@field CollectDesiredResource:fun(CollectRes:ULuaArrayHelper,Handle:UBattleItemHandleBase):ULuaArrayHelper
+---@field GetRenderResList:fun(InHandleList:ULuaArrayHelper):ULuaArrayHelper
+---@field CollectAndAsyncLoadDisplayRes:fun(InDisplayTask:FAircraftCharacterLoadReq)
+---@field CalcAsyncLoadDelayTime:fun():int32
+---@field OnAsyncLoadItemHandleListFinish:fun(InHandleList:ULuaArrayHelper,InRequestID:int32)
+---@field TryStartAsyncLoadAircraft:fun(InAircraftNetInfoIndex:int32):bool
+---@field OnRep_AircraftCharacterInfoList:fun()
+---@field SendServerMoveToClientReliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendServerMoveToClientUnreliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendClientMoveToServerReliaby:fun(Timestamp:float,Position:FVector,Rotation:FRotator,Velocity:FVector)
+---@field SendClientMoveToServerUnreliaby:fun(Timestamp:float,Position:FVector_NetQuantize100,Rotation:FRotator,Velocity:FVector_NetQuantize100)
+---@field ServerUpdateState_New:fun(InThrottleInput:FFloat_NetQuantize8,InSteeringInput:FFloat_NetQuantize8,State:int8,ControlRotation:FRotator)
+---@field ServerUpdateState:fun(InThrottleInput:float,InSteeringInput:float,State:int8,ControlRotation:FRotator)
+---@field GetSocketsList:fun(TotalNum:int32):ULuaArrayHelper
+---@field MoveUp:fun(rate:float)
+---@field MoveRight:fun(rate:float)
+---@field MoveForward:fun(rate:float)
+---@field EndParachute:fun()
+---@field ReplicatedParchuteState FReplicatedParachuteState
+---@field ReplicatedParachuteMove FReplicatedParachuteMove
+---@field ReplicatedParachuteMove_New FReplicatedParachuteMove_New
+---@field ParachuteAnimListComp UUAEChaParachuteAnimListComponent
+---@field SingleSocket FName
+---@field DoubleSockets ULuaArrayHelper
+---@field TripleSockets ULuaArrayHelper
+---@field QuadrupleSockets ULuaArrayHelper
+---@field SpringArmComp UAircraftSpringArmComponent
+---@field CameraComp UCameraComponent
+---@field ParachuteComponent UAircraftParachuteComponent
+---@field NetAircraftCharacterInfoList ULuaArrayHelper
+---@field CurProcessingAircraftIndex int32
+---@field CurAsyncLoadReqID int32
+---@field CurAircraftCharacterTask FAircraftCharacterLoadReq
+---@field ItemAsyncLoadChannel int32
+---@field AsyncLoadDelayTime int32
+---@field OnRenderAircraftFinished ULuaMulticastDelegateOnRenderAircraftFinished
+---@field CachedParticleComponents ULuaArrayHelper
+---@field GlideConfigState int32
+---@field GlideGlobalVisible bool
+---@field CachedAircraftHandles ULuaArrayHelper
+---@field CachedAircraftHandle UBattleItemHandleBase
+---@field CachedParticles ULuaArrayHelper
+---@field AttachedActors ULuaArrayHelper
+---@field LastAttachedActors ULuaArrayHelper
+---@field IDToNearClipPlane ULuaMapHelper
+---@field CheckCachedAircraftHandleTimerHandle FTimerHandle
+---@field DefaultAircraftID ULuaArrayHelper

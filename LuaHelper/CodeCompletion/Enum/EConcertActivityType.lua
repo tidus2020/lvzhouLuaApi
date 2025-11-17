@@ -1,0 +1,2 @@
+---@class EConcertActivityType
+---@field None int32

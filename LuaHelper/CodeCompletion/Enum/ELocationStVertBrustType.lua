@@ -1,0 +1,5 @@
+---@class ELocationStVertBrustType
+---@field ST_VERTBRUSTTYPE_RANDOM int32
+---@field ST_VERTBRUSTTYPE_SEQ int32
+---@field ST_VERTBRUSTTYPE_Reverse int32
+---@field ST_VERTBRUSTTYPE_MAX int32

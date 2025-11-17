@@ -1,0 +1,39 @@
+---@class ASTExtraGrenadeBase:AExtraProjectile
+---@field PlayHitHurtAppearance:fun(HitResult:FHitResult)
+---@field TakeMeleeGrenadeHitDamage:fun(HitResult:FHitResult,HitDirection:FVector):float
+---@field ModifyExplosionEffect:fun(ExplosionEffect:ASTExtraExplosionEffect)
+---@field IsFoor:fun():bool
+---@field IsInWater:fun():bool
+---@field CheckUAVNofitySoundTips:fun(Location:FVector)
+---@field MulticastSpawnExplosionEffect:fun(Location:FVector)
+---@field GetPawnJumpEffectVelocity_CPP:fun():FVector
+---@field GetCurRotation_CPP:fun():FRotator
+---@field UpdateRelativePosForOwnerPitch_CPP:fun(DeltaTime:float)
+---@field SpawnPredictLine:fun(SpawnTransform:FTransform):AGrenadePredictLine
+---@field UpdateGrenadeAvatar:fun(InGrenadeAvatarID:int32)
+---@field OnRep_GrenadeAvatarID:fun()
+---@field TickThreshold float
+---@field bIsReadyToThrowGrenade bool
+---@field _hasBeenThrowedOut_CPP bool
+---@field IsTimeOut_CPP bool
+---@field TickDuration_CPP float
+---@field SetLocationCountDown_CPP int32
+---@field BaseOffsetForOwnerPitch_CPP float
+---@field MaxOwnerPitchDegree_CPP float
+---@field GrenadeInitThrowMode_CPP EThrowGrenadeMode
+---@field ViewOffsetRotation_H_CPP FRotator
+---@field ViewOffsetRotation_L_CPP FRotator
+---@field SpeedForHigh_CPP float
+---@field SpeedForLow_CPP float
+---@field PawnVelocityEffectVector_CPP FVector
+---@field ItemDefineID FItemDefineID
+---@field PredictLineActorClass FSoftClassPath
+---@field GrenadePredictLine AGrenadePredictLine
+---@field GrenadeAvatarID int32
+---@field ExplosionTemplateClass UClass
+---@field ExplosionTemplateInAirClass UClass
+---@field ExplosionTemplateInWaterClass UClass
+---@field MeleeDamageTypeClass UClass
+---@field MeleeDamageSubType EMeleeDamageSubType
+---@field HeadDamageCurve UCurveFloat
+---@field BodyDamageCurve UCurveFloat

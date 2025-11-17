@@ -1,0 +1,21 @@
+---@class UInterpToMovementComponent:UMovementComponent
+---@field FinaliseControlPoints:fun()
+---@field RestartMovement:fun(InitialDirection:float)
+---@field StopSimulating:fun(HitResult:FHitResult)
+---@field OnInterpToResetDelegate__DelegateSignature:fun(ImpactResult:FHitResult,Time:float)
+---@field OnInterpToWaitEndDelegate__DelegateSignature:fun(ImpactResult:FHitResult,Time:float)
+---@field OnInterpToWaitBeginDelegate__DelegateSignature:fun(ImpactResult:FHitResult,Time:float)
+---@field OnInterpToStopDelegate__DelegateSignature:fun(ImpactResult:FHitResult,Time:float)
+---@field OnInterpToReverseDelegate__DelegateSignature:fun(ImpactResult:FHitResult,Time:float)
+---@field Duration float
+---@field bPauseOnImpact uint8
+---@field BehaviourType EInterpToBehaviourType
+---@field bForceSubStepping uint8
+---@field OnInterpToReverse ULuaMulticastDelegateOnInterpToReverse
+---@field OnInterpToStop ULuaMulticastDelegateOnInterpToStop
+---@field OnWaitBeginDelegate ULuaMulticastDelegateOnWaitBeginDelegate
+---@field OnWaitEndDelegate ULuaMulticastDelegateOnWaitEndDelegate
+---@field OnResetDelegate ULuaMulticastDelegateOnResetDelegate
+---@field MaxSimulationTimeStep float
+---@field MaxSimulationIterations int32
+---@field ControlPoints ULuaArrayHelper

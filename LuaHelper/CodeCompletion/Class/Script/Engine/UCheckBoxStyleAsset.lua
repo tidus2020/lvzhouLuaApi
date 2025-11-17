@@ -1,0 +1,2 @@
+---@class UCheckBoxStyleAsset:UObject
+---@field CheckBoxStyle FCheckBoxStyle

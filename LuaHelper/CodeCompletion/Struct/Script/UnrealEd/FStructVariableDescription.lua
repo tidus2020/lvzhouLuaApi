@@ -1,0 +1,20 @@
+---@class FStructVariableDescription
+---@field VarName FName
+---@field VarGuid FGuid
+---@field FriendlyName FString
+---@field DefaultValue FString
+---@field Category FString
+---@field SubCategory FString
+---@field SubCategoryObject UObject
+---@field PinValueType FEdGraphTerminalType
+---@field ContainerType EPinContainerType
+---@field bIsArray_DEPRECATED uint8
+---@field bIsSet_DEPRECATED uint8
+---@field bIsMap_DEPRECATED uint8
+---@field bInvalidMember uint8
+---@field bDontEditoOnInstance uint8
+---@field bEnableMultiLineText uint8
+---@field bEnable3dWidget uint8
+---@field CurrentDefaultValue FString
+---@field ToolTip FString
+---@field MetaDataKeyValues ULuaMapHelper

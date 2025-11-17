@@ -1,0 +1,13 @@
+---@class GM_34SnowWorld_C:UUserWidget
+---@field ExecCommand:fun(Command:FString)
+---@field SplitAndExecCommands:fun(Commands:FString)
+---@field Construct:fun()
+---@field Btn_Close UButton
+---@field Btn_Exec UButton
+---@field ComboBoxString_0 UComboBoxString
+---@field TextBlock_2 UTextBlock
+---@field SelectedFunction FString
+---@field SelectedIndex int32
+---@field Rows ULuaArrayHelper
+---@field LoadedCommands ULuaArrayHelper
+---@field LoadedTips ULuaArrayHelper

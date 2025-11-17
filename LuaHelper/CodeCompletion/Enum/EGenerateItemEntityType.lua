@@ -1,0 +1,6 @@
+---@class EGenerateItemEntityType
+---@field GenerateItemEntity_BackPack int32
+---@field GenerateItemEntity_WrapperActor int32
+---@field GenerateItemEntity_TombBox int32
+---@field GenerateItemEntity_TresureBox int32
+---@field GenerateItemEntity_None int32

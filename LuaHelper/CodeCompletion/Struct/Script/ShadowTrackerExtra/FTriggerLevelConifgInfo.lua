@@ -1,0 +1,12 @@
+---@class FTriggerLevelConifgInfo
+---@field bUseLevelIDValidation bool
+---@field LevelID int32
+---@field TriggerLevelName FString
+---@field LevelLoadType ELevelLoadType
+---@field TriggerLevelDistance int32
+---@field bIsIgnoreZ bool
+---@field MaxIngoreZ int32
+---@field bRepInstanceParam bool
+---@field PropertyBlackList ULuaArrayHelper
+---@field PackageName FName
+---@field LevelBox FBox

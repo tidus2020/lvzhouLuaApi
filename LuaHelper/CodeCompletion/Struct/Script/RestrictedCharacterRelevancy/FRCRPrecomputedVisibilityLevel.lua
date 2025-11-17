@@ -1,0 +1,3 @@
+---@class FRCRPrecomputedVisibilityLevel
+---@field WorldBox FBox
+---@field DebugName FString

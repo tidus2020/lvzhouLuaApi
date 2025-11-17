@@ -1,0 +1,6 @@
+---@class FAnimNode_ModifyCurve
+---@field SourcePose FPoseLink
+---@field ApplyMode EModifyCurveApplyMode
+---@field CurveValues ULuaArrayHelper
+---@field CurveNames ULuaArrayHelper
+---@field Alpha float

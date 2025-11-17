@@ -1,0 +1,11 @@
+---@class AAvatarModelSocketTool:AActor
+---@field CalculatePendantPosByLineTrace:fun(RotateAngle:FQuat):FQuat
+---@field CalculatePendantPosByPhysXSim:fun(FinalTrans:FTransform):FTransform
+---@field AutoSetPendantRotate:fun()
+---@field PrintRelativeTransInfo:fun(SetTest:int32)
+---@field CalActorPos:fun()
+---@field ParentHandle UClass
+---@field PendantHandle UClass
+---@field SkMesh USkeletalMesh
+---@field AttachingTargetComponent USkeletalMeshComponent
+---@field PendantComponent USkeletalMeshComponent

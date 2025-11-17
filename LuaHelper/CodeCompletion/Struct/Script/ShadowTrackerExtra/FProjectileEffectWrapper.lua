@@ -1,0 +1,5 @@
+---@class FProjectileEffectWrapper
+---@field EventCondition EProjectileEffectApplyCondition
+---@field ApplyInterval float
+---@field IntervalTargetTime float
+---@field Effects ULuaArrayHelper

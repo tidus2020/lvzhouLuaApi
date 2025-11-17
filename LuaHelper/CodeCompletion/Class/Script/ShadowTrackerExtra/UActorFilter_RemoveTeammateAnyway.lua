@@ -1,0 +1,3 @@
+---@class UActorFilter_RemoveTeammateAnyway:UActorFilter
+---@field bRemoveSelf uint8
+---@field bUseOwner uint8

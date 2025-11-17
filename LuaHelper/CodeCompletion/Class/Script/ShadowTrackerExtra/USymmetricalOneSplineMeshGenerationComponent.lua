@@ -1,0 +1,10 @@
+---@class USymmetricalOneSplineMeshGenerationComponent:USplineMeshGenerationBaseComponent
+---@field SymmetricalOneSplineMeshGenerationDataDefault FSymmetricalOneSplineMeshGenerationData
+---@field ComponentNameToSymmetricalOneSplineMeshGenerationDatas ULuaMapHelper
+---@field CenterMesh UStaticMesh
+---@field LeftMesh UStaticMesh
+---@field RightMesh UStaticMesh
+---@field LeftRightWidth float
+---@field Axis ESplineMeshAxis
+---@field MeshCollisionEnabled ECollisionEnabled
+---@field bLoopintSpline uint8

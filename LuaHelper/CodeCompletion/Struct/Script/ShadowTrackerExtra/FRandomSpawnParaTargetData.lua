@@ -1,0 +1,6 @@
+---@class FRandomSpawnParaTargetData
+---@field RandomInitialSpeed_L float
+---@field RandomInitialSpeed_R float
+---@field MaxSpeed float
+---@field BeginVelocity_L FVector
+---@field BeginVelocity_R FVector

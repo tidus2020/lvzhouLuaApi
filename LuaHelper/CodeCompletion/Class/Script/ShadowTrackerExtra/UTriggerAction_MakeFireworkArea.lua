@@ -1,0 +1,3 @@
+---@class UTriggerAction_MakeFireworkArea:UTriggerAction
+---@field Cfg FMakeFireworkAreaCfg
+---@field SpotDataSerialize FUAESpotDataSerialize

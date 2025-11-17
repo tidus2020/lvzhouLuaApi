@@ -1,0 +1,2 @@
+---@class USTExtraAnimInstance_TDM:USTExtraAnimInstanceBase
+---@field TDMParam FSTExtraAnimFM_TDM

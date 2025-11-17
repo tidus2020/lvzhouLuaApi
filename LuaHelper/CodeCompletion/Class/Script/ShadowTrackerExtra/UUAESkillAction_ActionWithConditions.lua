@@ -1,0 +1,4 @@
+---@class UUAESkillAction_ActionWithConditions:USTExtraBuffAction
+---@field Conditions ULuaArrayHelper
+---@field Action UUTSkillAction
+---@field FalseAction UUTSkillAction

@@ -1,0 +1,9 @@
+---@class UPlayerListWidgetBase:UUAEUserWidget
+---@field UnbindPlayerDelegates:fun()
+---@field BindPlayerDelegates:fun()
+---@field OnClickedPlayerItem:fun(PlayerUID:FString,PlayerName:FString,TeamID:int32)
+---@field LuaSortPlayers:fun()
+---@field RefreshOne:fun(playerName:FString,TeamID:int32,PlayerUID:FString,isCome:bool)
+---@field RefreshUI:fun()
+---@field Players ULuaArrayHelper
+---@field MaxRecentPlayers int32

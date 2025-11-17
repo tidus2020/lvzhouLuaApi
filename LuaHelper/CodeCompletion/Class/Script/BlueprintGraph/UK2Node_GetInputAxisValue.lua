@@ -1,0 +1,4 @@
+---@class UK2Node_GetInputAxisValue:UK2Node_CallFunction
+---@field InputAxisName FName
+---@field bConsumeInput uint8
+---@field bExecuteWhenPaused uint8

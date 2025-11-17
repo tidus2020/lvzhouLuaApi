@@ -1,0 +1,12 @@
+---@class ULobbyAvatarLogic_AvatarAssembly:ULobbyAvatarLogic_Base
+---@field PutonFallbackItem:fun(InFallbackSlot:EAvatarSlotType,InOldItemHandle:UBattleItemHandleBase):bool
+---@field SetbLockToDisassemblingState:fun(bLock:bool)
+---@field RevertAssemblyAttachment:fun(ResId:int32)
+---@field AfterPutOff:fun(ResId:int32)
+---@field BeforePutOff:fun(ResId:int32)
+---@field CanbePuton:fun(ResId:int32):bool
+---@field Release:fun(bClearOwnerCharacter:bool)
+---@field Init:fun(InOwnerCharacter:ASTExtraLobbyCharacter)
+---@field CacheAssemblyResIdMap ULuaMapHelper
+---@field bLockToDisassemblingState bool
+---@field DefaultAvatarIdMap ULuaMapHelper

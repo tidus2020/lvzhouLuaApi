@@ -1,0 +1,4 @@
+---@class BP_UGCM_GenericMobPawn_C:BP_UGC_GenericMobPawn_Base_C
+---@field GetLuaModule:fun():FString
+---@field UserConstructionScript:fun()
+---@field STBaseBuffSystem USTBaseBuffSystemComponent

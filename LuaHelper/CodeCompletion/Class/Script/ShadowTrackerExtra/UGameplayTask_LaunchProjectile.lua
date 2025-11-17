@@ -1,0 +1,10 @@
+---@class UGameplayTask_LaunchProjectile:UUAEGameplayTask
+---@field GetLauchProjectileActor:fun():AUniversalProjectileCore
+---@field LaunchProjectile fun(TaskOwner:UObject,InInstigatorActor:AActor,InSpawnTransform:FTransform,InProjectileClass:UClass,InProjectileParams:FProjectileParams,OwnerSkill:UObject):UGameplayTask_LaunchProjectile
+---@field OnProjectileDestroyed__DelegateSignature:fun()
+---@field OnProjectileDestroyedDelegate ULuaMulticastDelegateOnProjectileDestroyedDelegate
+---@field InstigatorActor AActor
+---@field ProjectileClass UClass
+---@field ProjectileParams FProjectileParams
+---@field OwnerSkill UObject
+---@field ProjectileActorPtr AUniversalProjectileCore

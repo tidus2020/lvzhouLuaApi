@@ -1,0 +1,4 @@
+---@class FAssetBundleEntry
+---@field BundleScope FPrimaryAssetId
+---@field BundleName FName
+---@field BundleAssets ULuaArrayHelper

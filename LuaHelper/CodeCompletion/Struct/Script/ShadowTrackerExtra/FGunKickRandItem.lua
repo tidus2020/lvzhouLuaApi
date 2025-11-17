@@ -1,0 +1,3 @@
+---@class FGunKickRandItem
+---@field PositionRatio FVector
+---@field RotationRatio FVector

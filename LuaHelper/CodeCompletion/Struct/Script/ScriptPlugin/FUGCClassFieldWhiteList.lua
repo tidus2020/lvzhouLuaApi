@@ -1,0 +1,4 @@
+---@class FUGCClassFieldWhiteList
+---@field DataID int32
+---@field ClassName FName
+---@field FieldName FString

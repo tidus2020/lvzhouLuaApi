@@ -1,0 +1,2 @@
+---@class ULobbyCameraTransformMgr:UObject
+---@field TransformMap ULuaMapHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnPossessPawnChange
+---@field Add:fun(Callback:fun(PC:ASTExtraBaseCharacter,IsPossess:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PC:ASTExtraBaseCharacter,IsPossess:bool),DelegateWrapper:UObject)

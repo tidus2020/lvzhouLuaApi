@@ -1,0 +1,16 @@
+---@class UChildActorComponent:USceneComponent
+---@field DestroyChildActor:fun(bNeedInstanceData:bool)
+---@field CreateChildActor:fun()
+---@field OnRep_ChildActor:fun()
+---@field SetChildActorClass:fun(InClass:UClass)
+---@field ChildActorClass UClass
+---@field ChildActor AActor
+---@field bAllowTemplateModification bool
+---@field ChildActorTemplate AActor
+---@field IsDestoryChildActor bool
+---@field OnChildActorRep ULuaMulticastDelegateOnChildActorRep
+---@field bKeepChildActorComponet bool
+---@field bEnableReplication bool
+---@field bDumpChildActorLocation bool
+---@field bRedirectComps uint8
+---@field bPCOnlyComps uint8

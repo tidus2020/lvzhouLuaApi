@@ -1,0 +1,4 @@
+---@class FHouseStaticMeshInfo
+---@field ComponentName FString
+---@field StaticMeshName FString
+---@field StaticMeshTransform FTransform

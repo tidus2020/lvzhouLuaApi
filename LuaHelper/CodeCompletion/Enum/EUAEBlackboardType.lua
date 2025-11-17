@@ -1,0 +1,13 @@
+---@class EUAEBlackboardType
+---@field EBT_Object int32
+---@field EBT_WeakObjectPtr int32
+---@field EBT_Class int32
+---@field EBT_Enum int32
+---@field EBT_Int int32
+---@field EBT_UInt int32
+---@field EBT_Float int32
+---@field EBT_Bool int32
+---@field EBT_String int32
+---@field EBT_Name int32
+---@field EBT_Vector int32
+---@field EBT_Rotator int32

@@ -1,0 +1,8 @@
+---@class FPlayMontageData
+---@field AnimMontage UAnimMontage
+---@field InPlayRate float
+---@field InStartPosition float
+---@field StartSectionName FName
+---@field PlayType EMainCharMontagePlayType
+---@field IsPlay bool
+---@field PlayDirectly bool

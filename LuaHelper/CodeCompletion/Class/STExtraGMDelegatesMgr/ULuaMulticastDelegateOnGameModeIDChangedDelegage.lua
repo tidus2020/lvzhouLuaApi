@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGameModeIDChangedDelegage
+---@field Add:fun(Callback:fun(GameModeID:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(GameModeID:FString),DelegateWrapper:UObject)

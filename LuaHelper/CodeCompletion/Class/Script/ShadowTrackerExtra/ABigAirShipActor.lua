@@ -1,0 +1,7 @@
+---@class ABigAirShipActor:AActivityBaseActor
+---@field OnShipPreLeave:fun()
+---@field UnPossessAction:fun()
+---@field TriggerComponentToCheckOverlap:fun(Cpnt:UPrimitiveComponent)
+---@field DisableWhenNoHuman:fun()
+---@field RelevantZDiff float
+---@field bDestroyWhenAirshipOnGround bool

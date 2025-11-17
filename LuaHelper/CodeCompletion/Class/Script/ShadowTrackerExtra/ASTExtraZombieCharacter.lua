@@ -1,0 +1,50 @@
+---@class ASTExtraZombieCharacter:ASTExtraSimpleCharacter
+---@field OnRepOwnerEvent:fun()
+---@field OnRep_Owner:fun()
+---@field GetViewRotation:fun():FRotator
+---@field GetMoveForwardRate:fun():float
+---@field GetMiniMapLocationAndRotation:fun(OutLocation:FVector,OutRotation:FRotator):FVector:FRotator
+---@field UpdateMiniMap:fun()
+---@field HideMiniMap:fun()
+---@field ShowMiniMap:fun()
+---@field DoZombieCharacterCallBackDelegate:fun(Tag:FString)
+---@field OnRep_SetMaskFilter:fun()
+---@field PossessedBy:fun(NewController:AController)
+---@field OnInWaterStateChange:fun(inWater:bool)
+---@field OnRepInWater:fun()
+---@field OnWeatherChangeEvent:fun(WeatherMgr:ADynamicWeatherMgr,Event:FWeatherChangeEvent)
+---@field GetForwardVel:fun():float
+---@field RefreshPlayerName:fun()
+---@field OnRecycled_BP:fun()
+---@field OnRespawned_BP:fun()
+---@field ZombieKD ZombieKind
+---@field MonsterName FString
+---@field MoveSpeedScaleInNight float
+---@field bDropDeadBox bool
+---@field HeadDamageScale float
+---@field bApplyZombieHitBodyDamageScale bool
+---@field ZombieHitBodyDamageScaleMap ULuaMapHelper
+---@field bInWater bool
+---@field dropItemCom UProduceDropItemComponent
+---@field HostActor AActor
+---@field HostAction UObject
+---@field DefaultTag FString
+---@field ItemValueCategory FString
+---@field DropBulletCfgTableName FString
+---@field InvincibleTime float
+---@field CurrentHealthState EMobStateType
+---@field MaskFilter uint8
+---@field ForbidRoaring bool
+---@field MiniMapIconID int32
+---@field MiniMapTickInterval float
+---@field bUpdateMiniMapIconOnClient uint8
+---@field bUpdateMiniMapIconOnServer uint8
+---@field MiniMapIconUpdateDistanceThresold float
+---@field MinFlySimulateSyncSyncSpeed float
+---@field EndViewTargetUseCharacterRot bool
+---@field bEnableVoiceCheckCD bool
+---@field voiceCheckCD float
+---@field voiceCheckShowCD float
+---@field voiceCheckDis float
+---@field voiceCheckBrush FSlateBrush
+---@field bForceSpectatorNoRelevance bool

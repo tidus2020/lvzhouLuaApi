@@ -1,0 +1,6 @@
+---@class FInterpCurvePointTwoVectors
+---@field InVal float
+---@field OutVal FTwoVectors
+---@field ArriveTangent FTwoVectors
+---@field LeaveTangent FTwoVectors
+---@field InterpMode EInterpCurveMode

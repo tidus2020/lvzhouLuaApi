@@ -1,0 +1,2 @@
+---@class UFbxFactory:UFactory
+---@field ImportUI UFbxImportUI

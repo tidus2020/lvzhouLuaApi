@@ -1,0 +1,3 @@
+---@class ASingleFaceWallTriggerActor:ATriggerBox
+---@field OnActorOverlapEnd:fun(OverlappedActor:AActor,Other:AActor)
+---@field OnActorOverlapBegin:fun(OverlappedActor:AActor,Other:AActor)

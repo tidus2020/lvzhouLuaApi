@@ -1,0 +1,4 @@
+---@class UMaterialExpressionSpriteTextureSampler:UMaterialExpressionTextureSampleParameter2D
+---@field bSampleAdditionalTextures bool
+---@field AdditionalSlotIndex int32
+---@field SlotDisplayName FText

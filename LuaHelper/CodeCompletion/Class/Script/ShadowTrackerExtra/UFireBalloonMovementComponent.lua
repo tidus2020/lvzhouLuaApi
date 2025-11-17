@@ -1,0 +1,11 @@
+---@class UFireBalloonMovementComponent:UFloatingPawnMovement
+---@field ReceiveOnImpact:fun(Hit:FHitResult,TimeSlice:float,MoveDelta:FVector)
+---@field GetMaxFlyHeight:fun():float
+---@field SetSkipUpdate:fun(bNewValue:bool)
+---@field OnFireBalloonImpactDelegate__DelegateSignature:fun(ImpactResult:FHitResult)
+---@field MaxFlyHeightType EMaxFlyHeightType
+---@field MaxFlyHeight float
+---@field InitialMaxTarceDist float
+---@field OnFireBalloonImpactDelegate ULuaMulticastDelegateOnFireBalloonImpactDelegate
+---@field InitialLocation FVector
+---@field ActorOwner AActor

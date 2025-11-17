@@ -1,0 +1,6 @@
+---@class AStreamVolumeExManager:AActor
+---@field UpdateWithSpecificLoc:fun(Locations:ULuaArrayHelper)
+---@field UnRegisterVolume:fun(InActor:AStreamVolumeEx)
+---@field RegisterVolume:fun(InActor:AStreamVolumeEx)
+---@field VolumeActors ULuaArrayHelper
+---@field NameToLevelMap ULuaMapHelper

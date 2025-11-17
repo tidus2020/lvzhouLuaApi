@@ -1,0 +1,7 @@
+---@class UImgMediaSource:UBaseMediaSource
+---@field SetSequencePath:fun(Path:FString)
+---@field GetSequencePath:fun():FString
+---@field GetProxies:fun(OutProxies:ULuaArrayHelper):ULuaArrayHelper
+---@field FramesPerSecondOverride float
+---@field ProxyOverride FString
+---@field SequencePath FDirectoryPath

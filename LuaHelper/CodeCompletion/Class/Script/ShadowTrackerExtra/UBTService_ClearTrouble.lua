@@ -1,0 +1,7 @@
+---@class UBTService_ClearTrouble:UBTService
+---@field bOpenAIClearTrouble bool
+---@field PathFindTestRadius float
+---@field UnreachablePointsToBeInTrouble uint32
+---@field TestPathFilterClass UClass
+---@field TeleportCfg FInTroubleTeleportConfig
+---@field bShowDebugPoint bool

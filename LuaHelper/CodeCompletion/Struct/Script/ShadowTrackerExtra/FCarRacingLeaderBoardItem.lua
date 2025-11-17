@@ -1,0 +1,4 @@
+---@class FCarRacingLeaderBoardItem
+---@field Rank uint8
+---@field PlayerUID uint64
+---@field PlayerName FString

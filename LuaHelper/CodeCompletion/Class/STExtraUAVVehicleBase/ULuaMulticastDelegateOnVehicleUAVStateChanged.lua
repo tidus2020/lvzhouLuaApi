@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnVehicleUAVStateChanged
+---@field Add:fun(Callback:fun(InVehicleUAVState:ESTExtraUAVVehicleState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InVehicleUAVState:ESTExtraUAVVehicleState),DelegateWrapper:UObject)

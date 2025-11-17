@@ -1,0 +1,3 @@
+---@class ERCRCheckTipsType
+---@field Single int32
+---@field Total int32

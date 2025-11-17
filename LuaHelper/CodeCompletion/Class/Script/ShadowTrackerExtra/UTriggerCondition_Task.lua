@@ -1,0 +1,12 @@
+---@class UTriggerCondition_Task:UTriggerCondition
+---@field CompareParam:fun(InDataSource:UVariableSet):bool
+---@field DeactiveCondition:fun(InDataSource:UVariableSet):bool
+---@field ActiveCondition:fun(InDataSource:UVariableSet):bool
+---@field SetTargetParam:fun(Value:int32)
+---@field SetConditionParam:fun(Value:int32)
+---@field FillDataSource:fun(InDataSource:UVariableSet):bool
+---@field IsSameCondition:fun(InTaskConditionType:ETaskConditionType):bool
+---@field IsSatisfy:fun(Event:UTriggerEvent):bool
+---@field TaskConditionType ETaskConditionType
+---@field bActive bool
+---@field bIsConfigurable bool

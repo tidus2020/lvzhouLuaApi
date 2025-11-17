@@ -1,0 +1,3 @@
+---@class FNamedInterfaceDef
+---@field InterfaceName FName
+---@field InterfaceClassName FString

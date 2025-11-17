@@ -1,0 +1,3 @@
+---@class EUGCMobileSplineStyleMode
+---@field SPLINE int32
+---@field PARTICLE int32

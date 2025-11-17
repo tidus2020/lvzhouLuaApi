@@ -1,0 +1,4 @@
+---@class FGrassInput
+---@field Name FName
+---@field GrassType ULandscapeGrassType
+---@field Input FExpressionInput

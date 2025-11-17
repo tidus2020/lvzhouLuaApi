@@ -1,0 +1,4 @@
+---@class FPlayerShovelAnimData
+---@field shoveAnimType ECharacterShovelAnimType
+---@field ShovelAnimSoftPtr UAnimationAsset
+---@field animAsset UAnimationAsset

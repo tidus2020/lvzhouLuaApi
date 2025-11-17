@@ -1,0 +1,5 @@
+---@class FTutorialContent
+---@field Type ETutorialContent
+---@field Content FString
+---@field ExcerptName FString
+---@field Text FText

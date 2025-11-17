@@ -1,0 +1,10 @@
+---@class USearchWidget:UUserWidget
+---@field AddSelectedOption:fun(Option:FString)
+---@field EditableTextBox_TypeName UEditableTextBox
+---@field Border_SearchBG UBorder
+---@field Border_TextBG UBorder
+---@field ScrollBox_SearchType UScrollBox
+---@field ComboBoxString_Type UComboBoxString
+---@field Owner UUserWidget
+---@field AllOptions ULuaSetHelper
+---@field Items ULuaArrayHelper

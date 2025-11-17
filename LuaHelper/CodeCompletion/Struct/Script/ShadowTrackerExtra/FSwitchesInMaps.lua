@@ -1,0 +1,3 @@
+---@class FSwitchesInMaps
+---@field MapName FString
+---@field Switches ULuaArrayHelper

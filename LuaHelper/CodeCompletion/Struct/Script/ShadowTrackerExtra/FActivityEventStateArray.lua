@@ -1,0 +1,2 @@
+---@class FActivityEventStateArray
+---@field StateList ULuaArrayHelper

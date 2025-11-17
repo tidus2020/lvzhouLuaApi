@@ -1,0 +1,3 @@
+---@class FGameSetting_Vehicle
+---@field VehicleControlMode int32
+---@field DrivingViewMode int32

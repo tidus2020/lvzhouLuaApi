@@ -1,0 +1,14 @@
+---@class UUGCBackpackThrowWeaponHandle:UUGCBackpackWeaponHandle
+---@field SetupProperties:fun(pWeapon:AUGCProjectileWeapon)
+---@field GetReloadDefineID:fun(WorldContextObj:UObject):int32
+---@field ProjectileClass UClass
+---@field IconImagePathOverride FSoftObjectPath
+---@field IconPressedImagePathOverride FSoftObjectPath
+---@field bEnablePredictLine bool
+---@field ProjectilePrepareSound UAkAudioEvent
+---@field bEnableExplosionDelayTime bool
+---@field ExplosionDelayTime float
+---@field ReloadID int32
+---@field SkillsConfig ULuaArrayHelper
+---@field SpecificSkillsConfig ULuaMapHelper
+---@field AutoTriggerSkillInUseHandle bool

@@ -1,0 +1,11 @@
+---@class UVehicleCustomDamageEventComponent:UVehicleComponent
+---@field SetEnableTrigger:fun(InEnable:bool)
+---@field OnSpawnActor ULuaMulticastDelegateOnSpawnActor
+---@field EventDataTable UDataTable
+---@field ActorSpawnGlobalCooldown float
+---@field OnThrowBox ULuaMulticastDelegateOnThrowBox
+---@field bEnableTrigger bool
+---@field OwnerHealthPercentage float
+---@field ClientEvents ULuaArrayHelper
+---@field CacheUObjectMap ULuaMapHelper
+---@field bMannualSwitch bool

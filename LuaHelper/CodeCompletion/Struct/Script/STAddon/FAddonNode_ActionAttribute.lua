@@ -1,0 +1,3 @@
+---@class FAddonNode_ActionAttribute
+---@field AttrItem FAttrModifyItemSimple
+---@field AttrItemName FString

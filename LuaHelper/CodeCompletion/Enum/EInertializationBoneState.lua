@@ -1,0 +1,4 @@
+---@class EInertializationBoneState
+---@field Invalid int32
+---@field Valid int32
+---@field Excluded int32

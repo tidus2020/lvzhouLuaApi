@@ -1,0 +1,3 @@
+---@class FVehicleSlipConfig
+---@field OutOfControlLocalAngularImpulse FVector
+---@field WheelsSlipConfig ULuaArrayHelper

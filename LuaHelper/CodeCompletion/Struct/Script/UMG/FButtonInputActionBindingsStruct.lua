@@ -1,0 +1,3 @@
+---@class FButtonInputActionBindingsStruct
+---@field InputActionBindings ULuaMapHelper
+---@field InputAxisBindings ULuaMapHelper

@@ -1,0 +1,9 @@
+---@class UCustomMovementSpaceRose:UCustomMovementFlying
+---@field SetFlyingMoveFlag:fun(MoveFlag:ECustomFlyingMoveFlag,ResetFlagEnterTime:bool):bool
+---@field ShouldLand:fun():bool
+---@field GetAccelerationZ:fun(DeltaTime:float):float
+---@field GetFallingAcceleration:fun(deltaTime:float):FVector
+---@field GetMaxHorizontalSpeed:fun():float
+---@field VerticalFriction float
+---@field VerticalVelocityMaxStopTime float
+---@field ResetAngle float

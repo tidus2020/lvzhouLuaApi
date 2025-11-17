@@ -1,0 +1,2 @@
+---@class USoundConcurrency:UObject
+---@field Concurrency FSoundConcurrencySettings

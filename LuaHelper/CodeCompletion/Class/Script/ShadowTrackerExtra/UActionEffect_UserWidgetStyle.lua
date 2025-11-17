@@ -1,0 +1,3 @@
+---@class UActionEffect_UserWidgetStyle:UActionEffect
+---@field TargetUserWidgetStyle UUserWidgetStyle
+---@field bAutonomousOnly bool

@@ -1,0 +1,12 @@
+---@class FComparePlayerTraceConditionParam
+---@field bTargetClassIsIgnore bool
+---@field bRayTrace bool
+---@field TraceRadiusOffset float
+---@field TraceDisanceOffset float
+---@field TraceOffset float
+---@field TraceRadius float
+---@field TraceStartPos FVector
+---@field HitActor ULuaArrayHelper
+---@field HitComponent ULuaArrayHelper
+---@field ChannelList ULuaArrayHelper
+---@field TargetClass ULuaArrayHelper

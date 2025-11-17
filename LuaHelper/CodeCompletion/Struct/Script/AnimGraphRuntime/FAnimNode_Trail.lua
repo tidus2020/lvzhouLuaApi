@@ -1,0 +1,12 @@
+---@class FAnimNode_Trail
+---@field TrailBone FBoneReference
+---@field ChainLength int32
+---@field ChainBoneAxis EAxis
+---@field bInvertChainBoneAxis bool
+---@field TrailRelaxation_DEPRECATED float
+---@field TrailRelaxationSpeed FRuntimeFloatCurve
+---@field bLimitStretch bool
+---@field StretchLimit float
+---@field FakeVelocity FVector
+---@field bActorSpaceFakeVel bool
+---@field BaseJoint FBoneReference

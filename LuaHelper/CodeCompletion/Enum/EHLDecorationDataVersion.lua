@@ -1,0 +1,4 @@
+---@class EHLDecorationDataVersion
+---@field Initial int32
+---@field VersionPlusOne int32
+---@field LatestVersion int32

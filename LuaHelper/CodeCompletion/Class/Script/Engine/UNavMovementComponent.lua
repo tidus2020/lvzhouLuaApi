@@ -1,0 +1,14 @@
+---@class UNavMovementComponent:UMovementComponent
+---@field IsFlying:fun():bool
+---@field IsSwimming:fun():bool
+---@field IsMovingOnGround:fun():bool
+---@field IsFalling:fun():bool
+---@field IsCrouching:fun():bool
+---@field StopMovementKeepPathing:fun()
+---@field StopActiveMovement:fun()
+---@field NavAgentProps FNavAgentProperties
+---@field FixedPathBrakingDistance float
+---@field bUpdateNavAgentWithOwnersCollision uint8
+---@field bUseAccelerationForPaths uint8
+---@field bUseFixedBrakingDistanceForPaths uint8
+---@field MovementState FMovementProperties

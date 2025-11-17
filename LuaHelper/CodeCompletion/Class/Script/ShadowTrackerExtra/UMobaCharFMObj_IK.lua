@@ -1,0 +1,5 @@
+---@class UMobaCharFMObj_IK:UAnimFunctionModule_ObjInstance
+---@field IKHandWeightBlendSpeed float
+---@field b_EnableIK bool
+---@field LeftHandBlendWeight float
+---@field RightHandBlendWeight float

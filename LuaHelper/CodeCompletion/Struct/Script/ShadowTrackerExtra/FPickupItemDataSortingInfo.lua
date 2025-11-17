@@ -1,0 +1,3 @@
+---@class FPickupItemDataSortingInfo
+---@field data FPickUpItemData
+---@field bHighPriority bool

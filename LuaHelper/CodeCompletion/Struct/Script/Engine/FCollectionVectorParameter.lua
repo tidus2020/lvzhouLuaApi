@@ -1,0 +1,2 @@
+---@class FCollectionVectorParameter
+---@field DefaultValue FLinearColor

@@ -1,0 +1,3 @@
+---@class Buff_Decelerate_C:UGCMobileBaseBuff_C
+---@field GetLuaModule:fun():FString
+---@field ClientInitWithID:fun()

@@ -1,0 +1,3 @@
+---@class FOwnerClientCreateWeaponCache
+---@field IDList ULuaArrayHelper
+---@field CharacterGUID uint32

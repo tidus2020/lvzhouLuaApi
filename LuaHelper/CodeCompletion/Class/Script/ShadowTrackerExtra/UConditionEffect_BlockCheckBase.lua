@@ -1,0 +1,6 @@
+---@class UConditionEffect_BlockCheckBase:UConditionEffect
+---@field InitTraceInfo:fun(InTraceStart:FVector,InTraceEnd:FVector,InIgnoreActorList:ULuaArrayHelper)
+---@field TraceStart FVector
+---@field TraceEnd FVector
+---@field IgnoreActorList ULuaArrayHelper
+---@field BlockHit FHitResult

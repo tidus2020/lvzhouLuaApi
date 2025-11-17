@@ -1,0 +1,4 @@
+---@class UMovieSceneParameterSection:UMovieSceneSection
+---@field ScalarParameterNamesAndCurves ULuaArrayHelper
+---@field VectorParameterNamesAndCurves ULuaArrayHelper
+---@field ColorParameterNamesAndCurves ULuaArrayHelper

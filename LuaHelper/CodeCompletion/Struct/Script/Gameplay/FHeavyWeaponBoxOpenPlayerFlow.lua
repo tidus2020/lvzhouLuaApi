@@ -1,0 +1,5 @@
+---@class FHeavyWeaponBoxOpenPlayerFlow
+---@field BoxName FString
+---@field WaitTimeFromActiveToOpen int32
+---@field UID int64
+---@field TeamID uint32

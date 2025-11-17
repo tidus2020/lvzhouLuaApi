@@ -1,0 +1,6 @@
+---@class EMicroTransactionResult
+---@field MTR_Succeeded int32
+---@field MTR_Failed int32
+---@field MTR_Canceled int32
+---@field MTR_RestoredFromServer int32
+---@field MTR_MAX int32

@@ -1,0 +1,5 @@
+---@class FTeamateStateChangedCompressDataLow
+---@field Health float
+---@field HealthMax float
+---@field Temperature float
+---@field SignalHp float

@@ -1,0 +1,8 @@
+---@class EAttrOperator
+---@field Plus int32
+---@field Multiply int32
+---@field PlusMultiply int32
+---@field ExtraMultiply int32
+---@field ExtraPlus int32
+---@field Set int32
+---@field Max int32

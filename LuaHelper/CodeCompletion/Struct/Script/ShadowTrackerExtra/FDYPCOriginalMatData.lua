@@ -1,0 +1,2 @@
+---@class FDYPCOriginalMatData
+---@field OverrideMaterials ULuaArrayHelper

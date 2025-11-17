@@ -1,0 +1,2 @@
+---@class FWingPlaneRelevantDistList
+---@field WingPlaneRelevanList ULuaArrayHelper

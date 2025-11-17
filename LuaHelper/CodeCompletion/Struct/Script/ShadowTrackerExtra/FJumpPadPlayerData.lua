@@ -1,0 +1,2 @@
+---@class FJumpPadPlayerData
+---@field Player ACharacter

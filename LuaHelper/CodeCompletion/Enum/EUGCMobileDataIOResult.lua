@@ -1,0 +1,11 @@
+---@class EUGCMobileDataIOResult
+---@field OK int32
+---@field GenericException int32
+---@field NoConfig int32
+---@field NoActorManager int32
+---@field CorruptedHeader int32
+---@field CorruptedContent int32
+---@field NoStrategy int32
+---@field NoStrategyKey int32
+---@field StrategyError int32
+---@field Obsolete int32

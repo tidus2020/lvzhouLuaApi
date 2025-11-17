@@ -1,0 +1,8 @@
+---@class FGatherTextFromPackagesConfiguration
+---@field IsEnabled bool
+---@field IncludePathWildcards ULuaArrayHelper
+---@field ExcludePathWildcards ULuaArrayHelper
+---@field FileExtensions ULuaArrayHelper
+---@field Collections ULuaArrayHelper
+---@field ShouldGatherFromEditorOnlyData bool
+---@field SkipGatherCache bool

@@ -1,0 +1,3 @@
+---@class FSTExtraBuffAction_PostAKEvent_Data
+---@field bAllsInstanceSound_Origin bool
+---@field bNotInstanceSoundNeedCallBack_Origin bool

@@ -1,0 +1,7 @@
+---@class FStructSerializerTestStruct
+---@field Numerics FStructSerializerNumericTestStruct
+---@field Booleans FStructSerializerBooleanTestStruct
+---@field Objects FStructSerializerObjectTestStruct
+---@field Builtins FStructSerializerBuiltinTestStruct
+---@field Arrays FStructSerializerArrayTestStruct
+---@field Maps FStructSerializerMapTestStruct

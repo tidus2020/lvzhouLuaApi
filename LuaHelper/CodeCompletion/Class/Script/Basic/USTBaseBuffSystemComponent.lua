@@ -1,0 +1,44 @@
+---@class USTBaseBuffSystemComponent:UActorComponent
+---@field ReplicateBlackboard:fun(BuffInstanceID:int32,Name:FName,Type:EUAEBlackboardType)
+---@field RepBuffSyncListPtr:fun()
+---@field OnRep_BuffSyncList:fun()
+---@field OnSwitchedDS:fun(PC:APlayerController)
+---@field GetBuffName:fun(BuffID:int32):FName
+---@field GetBuffExpiry:fun(InstanceID:int32):float
+---@field SetBuffExpiry:fun(BuffInstanceID:int32,ExpirySeconds:float):bool
+---@field GetBuffInstanceIDWithApplier:fun(BuffName:FName,BuffApplierActor:AActor):int32
+---@field GetBuffInstanceIDByName:fun(BuffName:FName):int32
+---@field GetBuffInstanceByName:fun(BuffName:FName,BuffInstance:FBuffInstancedItem):bool,FBuffInstancedItem
+---@field K2_GetBuffInstanceByInstanceID:fun(InstanceID:int32):FBuffInstancedItem
+---@field K2_GetBuffInstanceByName:fun(BuffName:FName):FBuffInstancedItem
+---@field IsInstanceValid:fun(InstanceID:int32):bool
+---@field GetBuffMaxLayer:fun(BuffName:FName):int32
+---@field GetBuffIDByName:fun(BuffName:FName):int32
+---@field GetBuffByName:fun(BuffName:FName):USTBaseBuff
+---@field ClearAllBuff:fun()
+---@field IsBuffPendingRemove:fun(BuffName:FName):bool
+---@field HasBuff:fun(BuffName:FName):bool
+---@field RemoveBuff:fun(BuffName:FName,bRemoveLayerOnly:bool,BuffApplierActor:AActor,pCauser:AController):bool
+---@field RemoveBuffsByGameplayTag:fun(BuffTag:FGameplayTag,bRemoveLayerOnly:bool):bool
+---@field RemoveBuffByInstanceID:fun(BuffInstanceID:int32,bRemoveLayerOnly:bool):bool
+---@field IsBufferMutexed:fun(NewBuffName:FName):bool
+---@field AddBuff:fun(BuffName:FName,BuffCauser:AController,LayerCount:int32,BuffApplierActor:AActor,CauserActor:AActor):int32
+---@field GetActorOwner:fun():AActor
+---@field GetPawnOwner:fun():APawn
+---@field GetUAEBlackboard:fun(BuffInstanceID:int32):UUAEBlackboard
+---@field SimpleBuffDelegate__DelegateSignature:fun(BuffName:FName)
+---@field OnBuffAttached ULuaMulticastDelegateOnBuffAttached
+---@field OnBuffDetached ULuaMulticastDelegateOnBuffDetached
+---@field UGC_BuffAttachedDelegate ULuaMulticastDelegateUGC_BuffAttachedDelegate @Buff添加委托; 生效范围：SC; @param BuffName Buff名字
+---@field UGC_BuffDetachedDelegate ULuaMulticastDelegateUGC_BuffDetachedDelegate @Buff移除委托; 生效范围：SC; @param BuffName Buff名字
+---@field BuffSyncTimer float
+---@field BuffSynIndexMap ULuaMapHelper
+---@field BuffSyncList ULuaArrayHelper
+---@field BuffSyncDataWrapperList ULuaArrayHelper
+---@field ServerBuffString FString
+---@field BuffSyncRemainingPeriod float
+---@field SimulateTickInterval float
+---@field ActorOwner AActor
+---@field bSyncBuffRequired bool
+---@field ResetForDeathDelayTimerHandler FTimerHandle
+---@field RepBuffListDelayTimerHandler FTimerHandle

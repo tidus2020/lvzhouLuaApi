@@ -1,0 +1,5 @@
+---@class UAirdropFactory:UObject
+---@field Spawn:fun():bool
+---@field Order FAirDropOrder
+---@field AirdropConfigComplete ULuaMulticastDelegateAirdropConfigComplete
+---@field ActorComp UActorComponent

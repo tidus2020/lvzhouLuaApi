@@ -1,0 +1,2 @@
+---@class FCameraPrimitiveCollisionResponse
+---@field ResponseData ULuaMapHelper

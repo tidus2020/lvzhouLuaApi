@@ -1,0 +1,1 @@
+---@class UAssetRedirectorCondition_GameModeSuperPeopleBlasting:UAssetRedirectorCondition_GameMode

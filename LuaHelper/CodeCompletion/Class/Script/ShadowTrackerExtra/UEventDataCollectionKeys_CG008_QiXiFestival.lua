@@ -1,0 +1,2 @@
+---@class UEventDataCollectionKeys_CG008_QiXiFestival:UEventDataCollectionKeys
+---@field GetAction fun(ReturnValue:FString)

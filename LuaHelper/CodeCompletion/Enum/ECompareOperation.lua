@@ -1,0 +1,7 @@
+---@class ECompareOperation
+---@field Equal int32
+---@field NotEqual int32
+---@field GreaterThan int32
+---@field LessThan int32
+---@field GreaterThanOrEqual int32
+---@field LessThanOrEqual int32

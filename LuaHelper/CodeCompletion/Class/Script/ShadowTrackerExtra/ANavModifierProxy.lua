@@ -1,0 +1,8 @@
+---@class ANavModifierProxy:AActor
+---@field X float
+---@field Y float
+---@field Z float
+---@field LogicAreaID int32
+---@field LogicAreaType ELogicAreaType
+---@field AreaClass UClass
+---@field RenderingComp UNavModifierRenderingComponent

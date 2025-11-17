@@ -1,0 +1,6 @@
+---@class FCharacterMovementOverlapChecker
+---@field OwnerComponent USTCharacterMovementComponent
+---@field CharacterOwner ASTExtraBaseCharacter
+---@field CapsuleComp UCapsuleComponent
+---@field HistoryLocations ULuaArrayHelper
+---@field MyWorld UWorld

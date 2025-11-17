@@ -1,0 +1,3 @@
+---@class FInteractBehaviorUIInfo
+---@field PromptText FName
+---@field PromptTexture UTexture2D

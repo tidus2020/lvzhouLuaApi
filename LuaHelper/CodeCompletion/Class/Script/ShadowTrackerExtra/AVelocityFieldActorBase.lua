@@ -1,0 +1,8 @@
+---@class AVelocityFieldActorBase:AActivityBaseActor
+---@field OnRep_ActorFieldSystemEnable:fun()
+---@field SetActorFieldSystemEnabled:fun(bEnabled:bool)
+---@field GetActorFieldSystemEnabled:fun():bool
+---@field InitData:fun()
+---@field GetToString:fun():FString
+---@field ActorFieldSystem UActorFieldSystemComponent
+---@field bActorFieldSystemEnabled bool

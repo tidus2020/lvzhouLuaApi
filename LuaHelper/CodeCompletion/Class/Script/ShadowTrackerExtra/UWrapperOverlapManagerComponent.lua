@@ -1,0 +1,6 @@
+---@class UWrapperOverlapManagerComponent:UBoxComponent
+---@field ManagerLevel uint16
+---@field OverlapCheckInterval float
+---@field bDrawSubLevelManageComp bool
+---@field DrawSubLevelManageCompTime float
+---@field OverlappedSubLevelActorArray ULuaArrayHelper

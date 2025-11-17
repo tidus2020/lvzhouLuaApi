@@ -1,0 +1,16 @@
+---@class FGameModePlayer_WearInfo
+---@field EquipedSkinList ULuaArrayHelper
+---@field EquipedPendantList ULuaArrayHelper
+---@field WeaponPendantList ULuaArrayHelper
+---@field WingAvatarList ULuaArrayHelper
+---@field WeaponSkinAvatarList ULuaArrayHelper
+---@field WeaponSkinAbilityList ULuaArrayHelper
+---@field WeaponAttachmentAvatarList ULuaArrayHelper
+---@field VehicleSkinAvatarList ULuaArrayHelper
+---@field VehicleSkinAbilityList ULuaArrayHelper
+---@field VehiclePendantInfoList ULuaArrayHelper
+---@field DisplayVehiclePendantInfoList ULuaArrayHelper
+---@field DisplayVehicleSkinAbilityList ULuaArrayHelper
+---@field CharacterAvatarAbilityList ULuaArrayHelper
+---@field ItemCustomNameList ULuaArrayHelper
+---@field TombBoxAvatarList ULuaArrayHelper

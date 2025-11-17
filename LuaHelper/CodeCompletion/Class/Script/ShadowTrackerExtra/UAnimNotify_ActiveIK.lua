@@ -1,0 +1,3 @@
+---@class UAnimNotify_ActiveIK:UAnimNotify
+---@field ActiveList ULuaArrayHelper
+---@field Duration float

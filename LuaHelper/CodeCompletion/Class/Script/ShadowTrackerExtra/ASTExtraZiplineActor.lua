@@ -1,0 +1,49 @@
+---@class ASTExtraZiplineActor:AActivityBaseActor
+---@field ValleyPlaceDamaged:fun(Weapon:ASTExtraWeapon,HitValleyPlace:UPrimitiveComponent,ShootPlayer:ASTExtraBaseCharacter)
+---@field CableDamaged:fun(Damage:float,HitComponent:UPrimitiveComponent,InstigatedBy:AController)
+---@field CheckDirection:fun(bStartFromPointA:bool):bool
+---@field UpdateCooldownTime:fun(bStartFromPointA:bool)
+---@field CheckCooldownTime:fun(bStartFromPointA:bool):bool
+---@field GetZipMoveStopTransform:fun(bStartFromPointA:bool,PlayerPawn:ASTExtraBaseCharacter):FTransform
+---@field GetZipMoveStartTransform:fun(bStartFromPointA:bool,PlayerPawn:ASTExtraBaseCharacter):FTransform
+---@field InitMoveOffsetData:fun()
+---@field OnRep_InitNetData:fun()
+---@field InitNetData FSTExtraZiplineInitNetData
+---@field Direction ESTExtraZiplineDirection
+---@field UseSpeedReplaceGlideTime bool
+---@field GlideTime float
+---@field MoveSpeed float
+---@field CooldownTime float
+---@field ArrivalAheadTime float
+---@field FixedDistance float
+---@field bCanCableBeDamaged bool
+---@field bCanUseWeaponDuringGlide bool
+---@field MaxHealth float
+---@field ZiplineSkillClass UClass
+---@field MoveActorClass UClass
+---@field GlideUIStyles ULuaArrayHelper
+---@field SubAnimInstanceClass UClass
+---@field SubAnimInstanceSlotName FName
+---@field RegistPossessValue FRegistPossessValue
+---@field SpawnCableCheckObjectTypes ULuaArrayHelper
+---@field CreateCableAmmoIDs ULuaArrayHelper
+---@field CableDestroyedTlogID int32
+---@field CableCreateTlogID int32
+---@field UseZiplineDynamicStates ULuaArrayHelper
+---@field MoveStartLocationA FVector
+---@field MoveStartLocationB FVector
+---@field MoveStartRotationA FRotator
+---@field MoveStartRotationB FRotator
+---@field MoveEndLocationA FVector
+---@field MoveEndLocationB FVector
+---@field LastInteractTimeA float
+---@field LastInteractTimeB float
+---@field CurrentHealth float
+---@field InShootRangeCharactersA ULuaArrayHelper
+---@field InShootRangeCharactersB ULuaArrayHelper
+---@field CachedPointSceneA USceneComponent
+---@field CachedPointSceneB USceneComponent
+---@field CachedEndSceneA USceneComponent
+---@field CachedEndSceneB USceneComponent
+---@field CachedValleyPlaceA UPrimitiveComponent
+---@field CachedValleyPlaceB UPrimitiveComponent

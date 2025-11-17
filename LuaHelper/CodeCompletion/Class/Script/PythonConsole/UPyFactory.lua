@@ -1,0 +1,6 @@
+---@class UPyFactory:UFactory
+---@field PyResolveSupportedClass:fun():UClass
+---@field PyFactoryCreateNew:fun(Class:UClass,InParent:UObject,InName:FString):UObject
+---@field PyFactoryCreateFile:fun(Class:UClass,InParent:UObject,InName:FString,Filename:FString):UObject
+---@field PyDisplayName FString
+---@field PyToolTip FString

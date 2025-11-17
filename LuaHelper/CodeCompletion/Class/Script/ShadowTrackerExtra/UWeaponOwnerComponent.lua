@@ -1,0 +1,93 @@
+---@class UWeaponOwnerComponent:UActorComponent
+---@field CheckShouldDelayToEngineEndStartFire:fun():bool
+---@field InvalidateBulletTrackVerifyShootFrame:fun()
+---@field PushVehicleShootCriticalVerifyData:fun(ConsiderShootFrame:uint64)
+---@field UpdateShootDataLogic:fun()
+---@field MarkShootFrameOnVehicle:fun(ShootWeapon:ASTExtraShootWeapon)
+---@field GetOwnerPlayerName:fun():FString
+---@field CheckShootInputCache:fun(ShootWeapon:ASTExtraShootWeapon)
+---@field SetCurShootMode:fun(InShootMode:EShootWeaponShootMode)
+---@field GetCurShootMode:fun():EShootWeaponShootMode
+---@field SetWeaponSpecialData:fun(bRemove:bool,WeaponSpecialData:FWeaponSpecialData)
+---@field GetWeaponSpecialData:fun(WeaponID:int32,WeaponSpecialData:FWeaponSpecialData):bool,FWeaponSpecialData
+---@field GetFreeBulletFromGlobalCacheData:fun(BulletClass:UClass):ASTExtraShootWeaponBulletBase
+---@field IsGlobalBulletCacheDataFull:fun():bool
+---@field RegisterCacheGlobalBullet:fun(BulletClass:UClass)
+---@field SaveWhetherIsUsingAdditionalWeapon:fun()
+---@field IsOwnerAutonomousControlled:fun():bool
+---@field OnOwnerPlayerChangeState:fun(State:EPawnState)
+---@field DoAutoReloadVehicleWeapon:fun()
+---@field RPC_OwnerClient_SetCurrentWeaponVisible:fun(bVisible:bool)
+---@field IsNeedNoShootIcon:fun():bool
+---@field RPC_Client_ForceBroadcastChangeCurrentDataEvent:fun()
+---@field RPC_Client_SwapMainWeapon:fun()
+---@field RPC_Server_SwapMainWeapon:fun()
+---@field RPC_Client_ForceFinishSwitchingWeapon:fun()
+---@field ForceFinishSwitchingWeaponOnServer:fun()
+---@field LocalSwitchWeapon:fun(Slot:ESurviveWeaponPropSlot,bUseAnimation:bool,bForceFinishPreviousSwitch:bool,ignoreState:bool,SwitchWeaponFlag:int32):bool
+---@field RPC_Client_SwitchWeapon:fun(Slot:ESurviveWeaponPropSlot,bUseAnimation:bool,bForceFinishPreviousSwitch:bool,ignoreState:bool,SwitchWeaponFlag:int32)
+---@field RPC_Server_SwitchWeapon:fun(Slot:ESurviveWeaponPropSlot,bUseAnimation:bool,bForceFinishPreviousSwitch:bool,ignoreState:bool,bAllowSwitch:bool,SwitchWeaponFlag:int32)
+---@field SwitchWeaponBySlot:fun(Slot:ESurviveWeaponPropSlot,bUseAnimation:bool,bForceFinishPreviousSwitch:bool,ignoreState:bool,bAllowSwitch:bool,SwitchWeaponFlag:int32)
+---@field ServerDropWeapon:fun(CurrentWeapon:ASTExtraShootWeapon)
+---@field ReloadWeaponFilter:fun():bool
+---@field ServerSetReloadMethod_Iml:fun(reloadMethod:EWeaponReloadMethod)
+---@field ServerSetReloadMethod:fun(reloadMethod:EWeaponReloadMethod)
+---@field LocalUnEquipWeapon:fun(Weapon:ASTExtraWeapon,bIsAI:bool,bSimulatedProxy:bool)
+---@field LocalEquipWeapon:fun(Weapon:ASTExtraWeapon,bIsAI:bool,bLocalFPP:bool,bSimulatedProxy:bool,slot:ESurviveWeaponPropSlot)
+---@field LocalStopFire:fun(TargetWeapon:ASTExtraShootWeapon)
+---@field LocalStartFire:fun(ShootMode:EShootWeaponShootMode,SimpleShootTarget:FVector,ClientScreenSize:FVector2D,ExtraWeapon:ASTExtraShootWeapon)
+---@field StopFireCheck:fun():bool
+---@field StartFireCheck:fun(ExtraWeapon:ASTExtraShootWeapon):bool
+---@field OverrideDamageByDamageScaleOnServer:fun(InDamage:float):float
+---@field OverrideFireShotCostBulletNum:fun(InCostNum:int32):int32
+---@field OnRep_AllWeaponHasInfinitBackupBullets:fun()
+---@field OnRep_FireShotMultiCostBulletsNum:fun(OldVal:int32)
+---@field EnableAllWeaponHasInfinitBackupBulletsOnServer:fun(bEnable:bool)
+---@field EnableFireShotMultiCostBulletsOnServer:fun(CostNum:int32,DamageScale:float,bEnable:bool)
+---@field OnPostSetupEquippedWeaponAnimListDelegate__DelegateSignature:fun(EquippedWeapon:ASTExtraWeapon)
+---@field OnPostHandleHitDataArrayDelegate__DelegateSignature:fun()
+---@field OnPreHandleHitDataArrayDelegate__DelegateSignature:fun(InHitDataArr:ULuaArrayHelper,InShootHitData:ULuaArrayHelper)
+---@field OnWeaponBulletHitDelegate__DelegateSignature:fun(ShootWeapon:ASTExtraShootWeapon,Bullet:ASTExtraShootWeaponBulletBase,HitInfo:FHitResult,BulletHitInfoUploadData:FBulletHitInfoUploadData)
+---@field OnWeaponShootBulletDelegate__DelegateSignature:fun(ShootWeapon:ASTExtraShootWeapon,Bullet:ASTExtraShootWeaponBulletBase)
+---@field OnChangeAmmoDelegate__DelegateSignature:fun(AmmoDefineID:FItemDefineID)
+---@field WeaponMuduleConfigTablePath FString
+---@field WeaponAttrConfigTablePath FString
+---@field WeaponShootDisRecordDataConfig FWeaponShootDisRecordDataConfig
+---@field FireShotMultiCostBulletsNum int32
+---@field FireShotMultiCostDamageScale float
+---@field bAllWeaponHasInfinitBackupBullets bool
+---@field bIsDSSwitchWeaponProccessing bool
+---@field DistanceAndRotations UCurveFloat
+---@field DistanceWeightCurve UCurveFloat
+---@field AngleWeightCurve UCurveFloat
+---@field IntervalAlternateTime float
+---@field RecordCircleData FWeaponRecordCircleData
+---@field OnChangeAmmoDelegate ULuaMulticastDelegateOnChangeAmmoDelegate
+---@field OnWeaponShootBulletDelegate ULuaMulticastDelegateOnWeaponShootBulletDelegate
+---@field OnWeaponBulletHitDelegate ULuaMulticastDelegateOnWeaponBulletHitDelegate
+---@field OnPreHandleHitDataArrayDelegate ULuaMulticastDelegateOnPreHandleHitDataArrayDelegate
+---@field OnPostHandleHitDataArrayDelegate ULuaMulticastDelegateOnPostHandleHitDataArrayDelegate
+---@field bClientHasFinishedReloadWeapon bool
+---@field bIsSwapingMainWeapon bool
+---@field reloadEffect int32
+---@field ClientCallSwitchWeaponDur float
+---@field DelaySwitchFramesNum int32
+---@field bNoShootIcon bool
+---@field CacheDisableShootIconActor AActor
+---@field CurrentReloadWeapon ASTExtraWeapon
+---@field SwitchSlotTimeDataList ULuaArrayHelper
+---@field WeaponSpecialDataArray ULuaArrayHelper
+---@field MaxGlobalBulletCacheNum int32
+---@field bEnableGlobalBulletCachePreCreate bool
+---@field GlobalBulletCacheData ULuaMapHelper
+---@field bIsPendingCreateGlobalCacheBullet bool
+---@field AutoAimTargetCache AActor
+---@field AlternateData FWeaponShootAlternateData
+---@field AutoAimComp UWeaponAutoAimingComponent
+---@field ShootMode EShootWeaponShootMode
+---@field CacheOwner AActor
+---@field PostSetupEquippedWeaponAnimListDelegate ULuaMulticastDelegatePostSetupEquippedWeaponAnimListDelegate
+---@field ShootFrameNumber uint64
+---@field BulletTrackVerifyShootFrameNumber uint64
+---@field ShootFrameCacheRotationInputPitch FVector
+---@field WeaponShootDanceData FWeaponShootDanceData

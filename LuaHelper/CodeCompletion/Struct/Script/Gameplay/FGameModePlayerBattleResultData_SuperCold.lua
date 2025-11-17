@@ -1,0 +1,12 @@
+---@class FGameModePlayerBattleResultData_SuperCold
+---@field MakeFiresNum int32
+---@field DeerBBQNum int32
+---@field ChichenBBQNum int32
+---@field UseKFNum int32
+---@field UseUAVNum int32
+---@field KFUsingTime int32
+---@field UAVUsingTime int32
+---@field SkateboardUsingCount int32
+---@field SkateboardUsingTime int32
+---@field SkateboardUsingDistance int32
+---@field AnimalKillFlow ULuaArrayHelper

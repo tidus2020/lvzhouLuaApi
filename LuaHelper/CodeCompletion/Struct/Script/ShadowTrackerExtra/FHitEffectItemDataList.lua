@@ -1,0 +1,2 @@
+---@class FHitEffectItemDataList
+---@field ItemDataListMapNew ULuaMapHelper

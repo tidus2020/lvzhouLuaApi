@@ -1,0 +1,14 @@
+---@class TextureCompressionSettings
+---@field TC_Default int32
+---@field TC_Normalmap int32
+---@field TC_Masks int32
+---@field TC_Grayscale int32
+---@field TC_Displacementmap int32
+---@field TC_VectorDisplacementmap int32
+---@field TC_HDR int32
+---@field TC_EditorIcon int32
+---@field TC_Alpha int32
+---@field TC_DistanceFieldFont int32
+---@field TC_HDR_Compressed int32
+---@field TC_BC7 int32
+---@field TC_MAX int32

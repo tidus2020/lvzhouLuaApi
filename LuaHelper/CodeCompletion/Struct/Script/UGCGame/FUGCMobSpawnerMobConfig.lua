@@ -1,0 +1,5 @@
+---@class FUGCMobSpawnerMobConfig
+---@field ConfigMode EUGCMobSpawnerConfigMode @刷出怪物类型的配置方式
+---@field MobClass UClass @使用蓝图配置时，刷出的怪物类
+---@field MobGroupID int32 @使用怪物组表时，怪物组表的ID
+---@field CustomParam ULuaMapHelper @使用自定义模式时，自定义参数列表

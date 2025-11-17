@@ -1,0 +1,2 @@
+---@class FDynamicPropertyPath
+---@field Segments ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FAnimalStateMutual
+---@field state1 EAnimalState
+---@field state2 EAnimalState

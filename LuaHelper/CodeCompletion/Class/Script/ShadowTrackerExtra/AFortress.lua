@@ -1,0 +1,84 @@
+---@class AFortress:AActor
+---@field SetCollisionBoxMaskFilter:fun()
+---@field SetToStatic:fun()
+---@field PlayContainerDropAnimation:fun()
+---@field PlayContainerIdleAnimation:fun()
+---@field BPStopAkAudioEvent:fun()
+---@field BPPlayAkAudioEvent:fun(bgm:UAkAudioEvent)
+---@field GetFortressDoorInfos:fun():ULuaArrayHelper
+---@field InvalidateGameModeDoorState:fun()
+---@field IsDoorMoving:fun(Index:int32):bool
+---@field SetDoorOpen:fun(Index:int32,bOpen:bool)
+---@field IsDoorOpen:fun(Index:int32):bool
+---@field GetDoorCount:fun():int32
+---@field CloseGarageDoor:fun()
+---@field OpenGarageDoor:fun()
+---@field FindPlayerInFortress:fun()
+---@field IsPlayerInFortress:fun(STExtraBaseCharacter:ASTExtraBaseCharacter):bool
+---@field IsLocalPlayerInFortress:fun():bool
+---@field HideFortressMiniMapMark:fun()
+---@field ShowFortressMiniMapMark:fun(IconID:int32)
+---@field DoorEndCloseOrOpen__DelegateSignature:fun(Sender:AFortress)
+---@field DoorBeginCloseOrOpen__DelegateSignature:fun(Sender:AFortress)
+---@field DoorBeginCloseOrOpen ULuaMulticastDelegateDoorBeginCloseOrOpen
+---@field GarageDoorBeginCloseOrOpen ULuaMulticastDelegateGarageDoorBeginCloseOrOpen
+---@field DoorEndCloseOrOpen ULuaMulticastDelegateDoorEndCloseOrOpen
+---@field GarageDoorEndCloseOrOpen ULuaMulticastDelegateGarageDoorEndCloseOrOpen
+---@field FortressDoorState EFortressDoorState
+---@field FortressGarageDoorState EFortressDoorState
+---@field FortressRootComponent USceneComponent
+---@field bRegisterGameMode bool
+---@field OpenLevelCheckDelay float
+---@field CircleContainMaxFloatLength float
+---@field CacheCircleMgrComponent UCircleMgrComponent
+---@field MiniMapData FMiniMapData
+---@field PlayerControllerList ULuaArrayHelper
+---@field PlayerControllerListAddingOnly ULuaArrayHelper
+---@field TickCD float
+---@field NightBeginEndTimeList ULuaArrayHelper
+---@field FourCornnerLoc ULuaArrayHelper
+---@field FortressRoofZ float
+---@field FortressFloorZ float
+---@field LuaTickFreq float
+---@field UseBiochemicalTheme bool
+---@field CheatBoxTreasure ULuaMapHelper
+---@field UseBiochemicalThemeReset bool
+---@field BiochemicalThemeReset bool
+---@field UseSpawnDefaultZombie bool
+---@field SpawnDefaultZombieTag FString
+---@field DelaySpawnDefaultZombie float
+---@field UseZombieCountControl bool
+---@field ZombieCountControlTotal int32
+---@field ZombieRoaringSpawnZombieCount int32
+---@field BoxPath FString
+---@field GunPath FString
+---@field CarPath FString
+---@field FuelPercent float
+---@field bActiveByStartVolume bool
+---@field BossID int32
+---@field BossPath FString
+---@field UseSpawnBossDelayTimeUITips bool
+---@field SpawnBossDelayTime int32
+---@field ZombieAlarmBGMAudio UAkAudioEvent
+---@field SpawnZombieBGMAudio UAkAudioEvent
+---@field SpawnBossBGMAudio UAkAudioEvent
+---@field BossDeadBGMAudio UAkAudioEvent
+---@field BGMStatus EBGMStatus
+---@field FortressContainerState EFortressContainerState
+---@field UseModifyFog bool
+---@field DelayActiveFortressCD float
+---@field TipsID_BossDeath int32
+---@field UseMaskFilter bool
+---@field MaskFilter uint8
+---@field UseRoaringTimeRange bool
+---@field RoaringTimeRangeList ULuaArrayHelper
+---@field ForbidHideContainer int32
+---@field TipsUICountDown int32
+---@field bActived bool
+---@field bSpawnBoss bool
+---@field SpawnBossDelayTimeCur int32
+---@field HostActionList ULuaArrayHelper
+---@field ZombieList ULuaArrayHelper
+---@field SimpleTreasureChest ASimpleTreasureChest
+---@field BossZombie ASTExtraZombieCharacter
+---@field bActiveAndEndOpenKillAllZombied bool

@@ -1,0 +1,4 @@
+---@class FMapCellInitialParams
+---@field CellSize float
+---@field Width float
+---@field Height float

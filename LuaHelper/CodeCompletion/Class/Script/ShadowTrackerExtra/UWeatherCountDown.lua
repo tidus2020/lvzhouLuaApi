@@ -1,0 +1,18 @@
+---@class UWeatherCountDown:UUAEUserWidget
+---@field weatherMgr ADynamicWeatherMgr
+---@field WeatherUIConfig ULuaArrayHelper
+---@field _textTimeSuperCold UTextBlock
+---@field _textTimeLiveMode UTextBlock
+---@field _PanelRoot2 UCanvasPanel
+---@field _weatherSwitch2 UWidgetSwitcher
+---@field _typeSwitch UWidgetSwitcher
+---@field DayBrush FSlateBrush
+---@field NightBrush FSlateBrush
+---@field PVEDayBrush FSlateBrush
+---@field PVEEventingBrush FSlateBrush
+---@field PVENightBrush FSlateBrush
+---@field _ProgBar2 UProgressBar
+---@field _DayNightImage2 UImage
+---@field DayC FLinearColor
+---@field NightC FLinearColor
+---@field CurrWeatherConfigIndex int32

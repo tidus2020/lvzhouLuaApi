@@ -1,0 +1,4 @@
+---@class UBTDecorator_PxgIsEnemyNearby:UBTDecorator
+---@field InDistance float
+---@field TraceStartOffset FVector
+---@field TraceEndOffset FVector

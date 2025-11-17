@@ -1,0 +1,5 @@
+---@class FTeleportCharacterCheckBoxParam
+---@field Extent FVector
+---@field Transform FTransform
+---@field bConsiderRotate bool
+---@field bConsiderScale bool

@@ -1,0 +1,8 @@
+---@class USTCharacterBonfireLinkComp:UActorComponent
+---@field RemoveBonfireCandidate:fun(newbonfire:ABonfireActor)
+---@field AddBonfireCandidate:fun(newbonfire:ABonfireActor)
+---@field InitializeOwner:fun(_TempPawn:APawn)
+---@field FanData FBonfireFanPickerData
+---@field ReturnToFindNewTimer float
+---@field PawnOwner ASTExtraBaseCharacter
+---@field bonFireCandidates ULuaArrayHelper

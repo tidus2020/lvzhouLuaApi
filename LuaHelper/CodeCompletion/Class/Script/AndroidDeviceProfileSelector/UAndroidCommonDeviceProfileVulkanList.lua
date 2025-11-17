@@ -1,0 +1,2 @@
+---@class UAndroidCommonDeviceProfileVulkanList:UObject
+---@field VulkanList ULuaArrayHelper

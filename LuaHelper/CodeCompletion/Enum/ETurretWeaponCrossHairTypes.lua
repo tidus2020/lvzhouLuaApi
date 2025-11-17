@@ -1,0 +1,12 @@
+---@class ETurretWeaponCrossHairTypes
+---@field TurretWeaponCrossHairType_NONE int32
+---@field TurretWeaponCrossHairType_TPP int32
+---@field TurretWeaponCrossHairType_FPP int32
+---@field TurretWeaponCrossHairType_ADS int32
+---@field TurretWeaponCrossHairType_Normal int32
+---@field TurretWeaponCrossHairType_Reload int32
+---@field TurretWeaponCrossHairType_HitTarget int32
+---@field TurretWeaponCrossHairType_TargetDestroy int32
+---@field TurretWeaponCrossHairType_Move int32
+---@field TurretWeaponCrossHairType_Heat int32
+---@field TurretWeaponCrossHairType_Exit int32

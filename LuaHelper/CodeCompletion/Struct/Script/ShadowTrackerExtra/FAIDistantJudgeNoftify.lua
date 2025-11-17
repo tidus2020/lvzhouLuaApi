@@ -1,0 +1,4 @@
+---@class FAIDistantJudgeNoftify
+---@field RightValue float
+---@field SetBBValue int32
+---@field NotifyBlackBoardKey FBlackboardKeySelector

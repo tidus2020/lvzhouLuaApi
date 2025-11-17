@@ -1,0 +1,2 @@
+---@class FHoldActors
+---@field Actors ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class FConstructReplayDataRecord
+---@field ConstructData ULuaArrayHelper
+---@field ConstructDataSimplify ULuaArrayHelper
+---@field nSeqId int32
+---@field Type EHomelandConstructRPCType

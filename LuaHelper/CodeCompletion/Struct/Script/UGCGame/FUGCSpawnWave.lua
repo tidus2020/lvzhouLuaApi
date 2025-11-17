@@ -1,0 +1,4 @@
+---@class FUGCSpawnWave
+---@field Spawners ULuaArrayHelper @配置该波次包含的刷怪点
+---@field WaveStartCondition EUGCSpawnWaveStartCondition @配置该波次的开始条件
+---@field StartDelayTime float @配置该波次满足开始条件后延迟多久开始刷怪

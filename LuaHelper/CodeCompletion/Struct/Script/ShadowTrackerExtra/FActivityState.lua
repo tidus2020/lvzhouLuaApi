@@ -1,0 +1,20 @@
+---@class FActivityState
+---@field StateName FName
+---@field StateEnterFunction UFunction
+---@field StateEnterFunctionName FName
+---@field StateLeaveFunction UFunction
+---@field StateLeaveFunctionName FName
+---@field StateIndex int32
+---@field LinkArray ULuaArrayHelper
+---@field bStateMachineEntry bool
+---@field SequenceType ESequenceBindingType
+---@field TlogStatisticsID int32
+---@field StateSequenceName FName
+---@field LevelSequence ULevelSequence
+---@field SkillSequence UPersistSkillSequence
+---@field LevelSequencePath FSoftObjectPath
+---@field LoopCount int32
+---@field PlayRate float
+---@field ShouldPauseAtLastFrame bool
+---@field StateSequence UActorSequenceComponent
+---@field AutoSelfBinding ULuaArrayHelper

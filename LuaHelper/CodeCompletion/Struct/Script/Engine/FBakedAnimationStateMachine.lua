@@ -1,0 +1,5 @@
+---@class FBakedAnimationStateMachine
+---@field MachineName FName
+---@field InitialState int32
+---@field States ULuaArrayHelper
+---@field Transitions ULuaArrayHelper

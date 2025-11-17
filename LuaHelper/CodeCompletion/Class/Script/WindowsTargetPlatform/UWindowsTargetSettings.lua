@@ -1,0 +1,13 @@
+---@class UWindowsTargetSettings:UObject
+---@field Compiler ECompilerVersion
+---@field TargetedRHIs ULuaArrayHelper
+---@field MinimumOSVersion EMinimumSupportedOS
+---@field AudioDevice FString
+---@field AudioSampleRate int32
+---@field AudioCallbackBufferFrameSize int32
+---@field AudioNumBuffersToEnqueue int32
+---@field AudioMaxChannels int32
+---@field AudioNumSourceWorkers int32
+---@field SpatializationPlugin FString
+---@field ReverbPlugin FString
+---@field OcclusionPlugin FString

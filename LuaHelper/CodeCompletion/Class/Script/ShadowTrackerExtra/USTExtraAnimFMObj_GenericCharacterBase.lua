@@ -1,0 +1,4 @@
+---@class USTExtraAnimFMObj_GenericCharacterBase:UAnimFunctionModule_ObjInstance
+---@field IGenericCharacter TScriptInterface
+---@field IStateAccess TScriptInterface
+---@field IAnimAccess TScriptInterface

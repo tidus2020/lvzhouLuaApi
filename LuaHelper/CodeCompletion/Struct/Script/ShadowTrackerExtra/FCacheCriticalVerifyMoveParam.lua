@@ -1,0 +1,15 @@
+---@class FCacheCriticalVerifyMoveParam
+---@field ClientFrame int32
+---@field ControlRotation FRotator
+---@field LastFrameCacheControlRotation FRotator
+---@field PlayerLoc FVector
+---@field PlayerOldLoc FVector
+---@field bIsHandFold bool
+---@field bGunADS bool
+---@field CameraLoc FVector
+---@field CameraPitch float
+---@field CameraYaw float
+---@field CacheWorldTimeSec float
+---@field ExtraInfo FString
+---@field ShootFrameCacheRotationInputPitch FVector
+---@field ShootFrameCacheIndex int32

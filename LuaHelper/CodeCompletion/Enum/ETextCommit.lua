@@ -1,0 +1,5 @@
+---@class ETextCommit
+---@field Default int32
+---@field OnEnter int32
+---@field OnUserMovedFocus int32
+---@field OnCleared int32

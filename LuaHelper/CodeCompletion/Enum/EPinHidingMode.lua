@@ -1,0 +1,5 @@
+---@class EPinHidingMode
+---@field NeverAsPin int32
+---@field PinHiddenByDefault int32
+---@field PinShownByDefault int32
+---@field AlwaysAsPin int32

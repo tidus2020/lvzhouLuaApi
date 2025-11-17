@@ -1,0 +1,8 @@
+---@class FAsianGamePlayerRankInfo
+---@field CheckPointID uint8
+---@field bCheckScore uint8
+---@field TeamID int32
+---@field TeamCurrentPoints int32
+---@field DistanceAtTrack float
+---@field WorstLocation FVector
+---@field WorstRotation FRotator

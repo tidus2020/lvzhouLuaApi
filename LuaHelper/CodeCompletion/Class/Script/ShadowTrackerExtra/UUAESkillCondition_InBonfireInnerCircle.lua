@@ -1,0 +1,3 @@
+---@class UUAESkillCondition_InBonfireInnerCircle:UUAESkillCondition
+---@field ShowPrompt bool
+---@field PromptID int32

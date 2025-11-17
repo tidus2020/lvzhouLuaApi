@@ -1,0 +1,3 @@
+---@class UBTTask_LuaBase:UBTTaskNode
+---@field AIOwner AAIController
+---@field bShowPropertyDetails uint8

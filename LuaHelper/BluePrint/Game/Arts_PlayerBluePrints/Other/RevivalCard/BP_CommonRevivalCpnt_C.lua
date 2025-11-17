@@ -1,0 +1,14 @@
+---@class BP_CommonRevivalCpnt_C:UCommonRevivalComponent
+---@field IsCurNotFPP:fun():bool
+---@field GetAttachedComp:fun(InCharacter:ASTExtraBaseCharacter,InMesh:USkeletalMeshComponent):USkeletalMeshComponent
+---@field SpawnEmitter:fun()
+---@field ToggleEmitterVisibility:fun(Show:bool)
+---@field DestroyEmiter:fun()
+---@field CalculateCountDownParam:fun():float
+---@field IsPlayerDead:fun():bool
+---@field OnRep_RevivalCardItemLastTime:fun()
+---@field ReceiveBeginPlay:fun()
+---@field CountDownEmitter UParticleSystemComponent
+---@field LeftTime float
+---@field EmitterTemplate UParticleSystem
+---@field PermitShow bool

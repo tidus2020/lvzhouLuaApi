@@ -1,0 +1,4 @@
+---@class UK2Node_SwitchEnum:UK2Node_Switch
+---@field Enum UEnum
+---@field EnumEntries ULuaArrayHelper
+---@field EnumFriendlyNames ULuaArrayHelper

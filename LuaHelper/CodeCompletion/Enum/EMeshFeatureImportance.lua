@@ -1,0 +1,7 @@
+---@class EMeshFeatureImportance
+---@field Off int32
+---@field Lowest int32
+---@field Low int32
+---@field Normal int32
+---@field High int32
+---@field Highest int32

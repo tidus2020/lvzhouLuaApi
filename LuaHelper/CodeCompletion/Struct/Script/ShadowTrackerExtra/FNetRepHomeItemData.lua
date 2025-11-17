@@ -1,0 +1,3 @@
+---@class FNetRepHomeItemData
+---@field ItemData FHomeItemData
+---@field ItemRepType EHomeItemRepType

@@ -1,0 +1,8 @@
+---@class UDelayFlyProjMovementComponent:UProjectileMovementComponent
+---@field ResumeMoveAfterImpactWithNoLost:fun()
+---@field StartFly:fun(flyVelocity:FVector,isThrowHigh:bool)
+---@field ThrowLowGravityScale float
+---@field ThrowHighGravityScale float
+---@field bResumeMoveAfterImpactWithNoLostFlag bool
+---@field LastVelocityBeforeStop FVector
+---@field LastUpdateComponentBeforeStop USceneComponent

@@ -1,0 +1,5 @@
+---@class AudioRegionProcessorType
+---@field AudioRegion int32
+---@field AudioRegionEnemy int32
+---@field RiverAmbient int32
+---@field MagmaAmbient int32

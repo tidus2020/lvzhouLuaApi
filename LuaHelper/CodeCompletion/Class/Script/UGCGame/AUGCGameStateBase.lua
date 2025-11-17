@@ -1,0 +1,32 @@
+---@class AUGCGameStateBase:ASTExtraGameStateBase
+---@field ResetUGCGeneralCampConfig:fun()
+---@field SetDamageNumberConfig:fun(SwitchConfig:FUGCDamageNumberSwitchConfig)
+---@field InitUGCGeneralCampConfig:fun()
+---@field OnTeammateLogin:fun(GameMode:AGameModeBase,Player:APlayerController)
+---@field SetTeamCampID:fun(TeamID:int32,CampID:int32):bool
+---@field SetGeneralCampRelation:fun(InCampA_ID:int32,InCampB_ID:int32,CampRelation:ECampRelation)
+---@field SetDefaultGeneralCampRelation:fun(CampRelation:ECampRelation)
+---@field AddNewGeneralCamp:fun(InCampName:FString):int32
+---@field GetGeneralCampIDByCampName:fun(CampName:FString):int32
+---@field ClientOnSystemNotify:fun(PlayerKey:uint32,MsgTitle:FString,MsgContent:FString)
+---@field OnRep_UGCUIModulePrefab:fun()
+---@field OnRep_SubUGCKey:fun()
+---@field OnRep_UGCMountId:fun()
+---@field OnRep_UGCProgramName:fun()
+---@field OnRep_UGCPlayerNumWithAI:fun()
+---@field OnRep_UGCPlayerNum:fun()
+---@field UGCPlayerNum int32
+---@field UGCPlayerNumWithAI int32
+---@field UGCProgramName FString
+---@field UGCMountId FString
+---@field SubUGCKey int32
+---@field UGCUIModulePrefab FString
+---@field bItemDBPreloading bool
+---@field bAlivePlayerNumEnabled bool
+---@field bEarlierWinTipsEnabled bool
+---@field CustomTickTaskComponent UCustomTickTaskComponent
+---@field MotionSyncDatas ULuaArrayHelper
+---@field MotionSyncDatas_Net ULuaArrayHelper
+---@field MotionAutoStartTime float
+---@field UGCRunTimeGeneralCampConfig FUGCRunTimeGeneralCampConfig
+---@field RunTimeGeneralCampConfig FRunTimeGeneralCampConfig

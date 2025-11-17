@@ -1,0 +1,3 @@
+---@class UBTTask_DealNextBuildingPathNode:UBTTask_BlackboardBase
+---@field findSpotXYOffset float
+---@field findSpotZOffset float

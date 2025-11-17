@@ -1,0 +1,27 @@
+---@class UVehicleAnimalSkillHandle:UVehicleSkillBaseHandle
+---@field OnVisibiltyInValid:fun()
+---@field OnItemInValid:fun()
+---@field CheckItemValid:fun():bool
+---@field CheckOwlActorLocValid fun(Vehicle:ASTExtraVehicleBase,CheckActor:AActivityBaseActor,Radius:float,OverLapTestChannel:ECollisionChannel):bool
+---@field SetActivityActor:fun(NewActivityActor:AActivityBaseActor)
+---@field OnRep_ActivityActor:fun()
+---@field CreateAnimalActorModel:fun()
+---@field ToString:fun():FString
+---@field OnRep_AnimalActorModel:fun()
+---@field SetAnimalActorModel:fun(Model:AAnimActorModel)
+---@field OnRep_UsingSkill:fun()
+---@field SetUsingSkill:fun(bUse:bool)
+---@field AnimalType ESTExtraVehicleAnimalType
+---@field ApplySkillSeatIndex int32
+---@field AttachAnimalType ULuaArrayHelper
+---@field bUsingSkill bool
+---@field AnimalActorModel AAnimActorModel
+---@field AnimalActorModelClass UClass
+---@field ValidVehicleType ULuaArrayHelper
+---@field ModelScaleUAZ float
+---@field ModelScaleDacia float
+---@field SkillEffectContinueTime float
+---@field SeatImageBrush FSlateBrush
+---@field ActivityActor AActivityBaseActor
+---@field CheckItemValidInterval float
+---@field CurCheckItemValidTimer float

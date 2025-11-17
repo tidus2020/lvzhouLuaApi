@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePostProcessComponentActiveChanged
+---@field Add:fun(Callback:fun(InOld:UPostProcessComponent,InNew:UPostProcessComponent),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InOld:UPostProcessComponent,InNew:UPostProcessComponent),DelegateWrapper:UObject)

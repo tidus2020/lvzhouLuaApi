@@ -1,0 +1,11 @@
+---@class FEdGraphPinType
+---@field PinCategory FString
+---@field PinSubCategory FString
+---@field PinSubCategoryObject UObject
+---@field PinSubCategoryMemberReference FSimpleMemberReference
+---@field PinValueType FEdGraphTerminalType
+---@field ContainerType EPinContainerType
+---@field bIsArray_DEPRECATED uint8
+---@field bIsReference uint8
+---@field bIsConst uint8
+---@field bIsWeakPointer uint8

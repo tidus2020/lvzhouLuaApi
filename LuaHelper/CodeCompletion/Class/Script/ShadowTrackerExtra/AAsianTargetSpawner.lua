@@ -1,0 +1,13 @@
+---@class AAsianTargetSpawner:AUAERegionActor
+---@field BisUseSpawnerTag:fun():bool
+---@field DeActived:fun()
+---@field Actived:fun()
+---@field NormalTargetClass UClass
+---@field ParabolaTargetClass UClass
+---@field AsianMoveBase UClass
+---@field SpawnerTagMin int32
+---@field SpawnerTagMax int32
+---@field DestroyDelegate ULuaMulticastDelegateDestroyDelegate
+---@field SpawnEffectArray ULuaArrayHelper
+---@field BisTeamSpawn bool
+---@field BisUseRandom bool

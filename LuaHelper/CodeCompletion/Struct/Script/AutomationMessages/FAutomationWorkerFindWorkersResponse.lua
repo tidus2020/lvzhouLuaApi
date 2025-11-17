@@ -1,0 +1,11 @@
+---@class FAutomationWorkerFindWorkersResponse
+---@field DeviceName FString
+---@field InstanceName FString
+---@field Platform FString
+---@field OSVersionName FString
+---@field ModelName FString
+---@field GPUName FString
+---@field CPUModelName FString
+---@field RAMInGB uint32
+---@field RenderModeName FString
+---@field SessionId FGuid

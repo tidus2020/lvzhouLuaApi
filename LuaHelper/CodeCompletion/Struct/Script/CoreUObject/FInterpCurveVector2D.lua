@@ -1,0 +1,4 @@
+---@class FInterpCurveVector2D
+---@field Points ULuaArrayHelper
+---@field bIsLooped bool
+---@field LoopKeyOffset float

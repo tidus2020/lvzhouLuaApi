@@ -1,0 +1,4 @@
+---@class FTestFastRep_Custom
+---@field P1 int32
+---@field P2 float
+---@field P3 AActor

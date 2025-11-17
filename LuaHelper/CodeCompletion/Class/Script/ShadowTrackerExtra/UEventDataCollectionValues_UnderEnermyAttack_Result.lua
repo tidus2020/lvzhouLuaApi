@@ -1,0 +1,6 @@
+---@class UEventDataCollectionValues_UnderEnermyAttack_Result:UEventDataCollectionValues
+---@field GetWeedingOut fun(ReturnValue:FString)
+---@field GetKnockingOutReducingHealth fun(ReturnValue:FString)
+---@field GetKnockingOut fun(ReturnValue:FString)
+---@field GetReducingHealth fun(ReturnValue:FString)
+---@field FromPawnStates fun(OldPawnStates:int64,CurrentPawnStates:int64,ReturnValue:FString)

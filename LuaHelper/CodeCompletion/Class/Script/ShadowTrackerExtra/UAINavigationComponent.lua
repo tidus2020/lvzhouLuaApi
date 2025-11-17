@@ -1,0 +1,2 @@
+---@class UAINavigationComponent:UGameModeBaseComponent
+---@field DataSource UGMDataSource_Navigation

@@ -1,0 +1,69 @@
+---@class UAvatarActionEffectsManager:UAvatarSubSystem
+---@field GetBuffFastShapeParamMap:fun():ULuaMapHelper
+---@field CanDoActionByCheckBuff:fun(InBuffName:FName,InBuffFastShapeParamMap:ULuaMapHelper,State:int32):bool
+---@field GetbPlayParticle:fun():bool
+---@field GetbPlaySound:fun():bool
+---@field SetEffectCondition:fun(InSound:bool,InParticle:bool)
+---@field GetBlackBuffList:fun():ULuaArrayHelper
+---@field GetWhiteList:fun():ULuaMapHelper
+---@field SetExistBlackID:fun(InExistBlackID:bool,InItemID:int32)
+---@field GetCacheParticleComponents:fun():ULuaMapHelper
+---@field GetExistBlackID:fun():bool
+---@field GetBlackIDList:fun():ULuaArrayHelper
+---@field GetAvatarActionEffectsDataItemByKey:fun(InAvatarActionEffectsKey:FAvatarActionEffectsKey):FAvatarActionEffectsDataItem
+---@field UpdateCacheComponents:fun(InCacheType:ECacheType,InCacheComponent:FCacheComponent,InAvatarActionEffectsKey:FAvatarActionEffectsKey)
+---@field GetInterruptOtherStates:fun(InState:int32):ULuaArrayHelper
+---@field CanBeInterrupted:fun(InState:int32):bool
+---@field GetAvatarActionEffectsDataByState:fun(InState:int32):ULuaArrayHelper
+---@field GetIdleCacheComponent:fun(InCacheType:ECacheType,InAvatarActionEffectsKey:FAvatarActionEffectsKey):UObject
+---@field CreateCacheComponents:fun(InNum:int32,InAvatarActionEffectsKey:FAvatarActionEffectsKey)
+---@field RemoveItemFromAvatarActionEffectsDataMap:fun(InSlotID:int32)
+---@field AddItemToAvatarActionEffectsDataMap:fun(InAvatarActionEffectsKey:FAvatarActionEffectsKey,InAvatarActionEffectsDataItem:FAvatarActionEffectsDataItem)
+---@field GetAvatarActionEffectsDataMap:fun():ULuaMapHelper
+---@field ConvertEnumValueToString:fun(InState:int32):FString
+---@field GetAvatarActionEffectsClassMap:fun():ULuaMapHelper
+---@field CanDoAction:fun(InState:int32,bInUseWhiteList:bool,bInTriggeredByAnimation:bool):bool
+---@field CancelActionBySlot:fun(InSlotID:int32)
+---@field CancelActionByState:fun(InState:int32)
+---@field CancelAllAction:fun(bSound:bool,bParticle:bool)
+---@field ReDoAllAction:fun(bSound:bool,bParticle:bool)
+---@field DoAction:fun(InState:int32,bInUseWhiteList:bool,bInTriggeredByAnimation:bool,InSocket:FName)
+---@field GetAvatarActionEffectsObjectsBySlot:fun(InSlotID:int32):ULuaArrayHelper
+---@field GetAvatarActionEffectsObjectsByState:fun(InState:int32):ULuaArrayHelper
+---@field DeactiveItemFromAvatarActionEffectsObjectsMap:fun(InSlotID:int32)
+---@field ActiveItemFromAvatarActionEffectsObjectsMap:fun(InAvatarActionEffectsKey:FAvatarActionEffectsKey)
+---@field AddItemToAvatarActionEffectsObjectsMap:fun(InAvatarActionEffectsKey:FAvatarActionEffectsKey,InAvatarActionEffectsValue:FAvatarActionEffectsValue)
+---@field GetAvatarActionEffectsObjectsMap:fun():ULuaMapHelper
+---@field IsInBattle:fun():bool
+---@field UnRegisterItemHandleData:fun(InSlotID:int32)
+---@field RegisterItemHandleData:fun(InSlotID:int32,InMeshComp:UMeshComponent,InItemHandle:UBattleItemHandleBase)
+---@field OnAvatarAsyncLoadingFinished:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field OnAvatarEquipped:fun(SlotID:int32,IsEquipped:bool)
+---@field UnBindDelegate:fun()
+---@field InitBindDelegate:fun()
+---@field Init:fun(InAvatarComponent:UAvatarComponent)
+---@field SetPlayerCharacter:fun(InPlayerCharacter:ASTExtraPlayerCharacter)
+---@field GetPlayerCharacter:fun():ASTExtraPlayerCharacter
+---@field GetAvatarComponent:fun():UAvatarComponent
+---@field BP_Tick:fun(DeltaTime:float)
+---@field ShouldTick:fun():bool
+---@field TickSubSystem:fun(DeltaTime:float)
+---@field ParentAvatarComponent UAvatarComponent
+---@field PlayerCharacter ASTExtraPlayerCharacter
+---@field AvatarActionEffectsObjectsMap ULuaMapHelper
+---@field AvatarActionEffectsDataMap ULuaMapHelper
+---@field CacheParticleComponents ULuaMapHelper
+---@field CacheAkAudioComponents ULuaMapHelper
+---@field BlackIDList ULuaArrayHelper
+---@field bExistBlackID bool
+---@field BlackIDListValidMap ULuaArrayHelper
+---@field bUseWhiteList bool
+---@field bPlaySound bool
+---@field bPlayParticle bool
+---@field BlackBuffList ULuaArrayHelper
+---@field bOpenInspection bool
+---@field InspectionFrequency float
+---@field InspectionDelta float
+---@field PendingActions ULuaMapHelper
+---@field bOpenTick bool
+---@field EffectTransformInVehicleMap ULuaMapHelper

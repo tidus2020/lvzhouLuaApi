@@ -1,0 +1,3 @@
+---@class FAvatarRandomIdleConfig
+---@field GenderType EFlowLightGenderType
+---@field IdleWeightAnimConfigList ULuaArrayHelper

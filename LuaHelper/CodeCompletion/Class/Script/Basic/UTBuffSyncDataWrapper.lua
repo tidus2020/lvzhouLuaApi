@@ -1,0 +1,2 @@
+---@class UTBuffSyncDataWrapper:UObject
+---@field BuffSyncData FUTBuffSyncData

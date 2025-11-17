@@ -1,0 +1,4 @@
+---@class UNewResultAvatarData:UAvatarDisplayDataBase
+---@field SetResultAvatarData fun(avatar:UNewResultAvatarData,_UID:FString,_AdditionData:UAdditionDisplayDataBase,_IsSelf:bool)
+---@field UID FString
+---@field IsSelf bool

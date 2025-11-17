@@ -1,0 +1,5 @@
+---@class UObjectPattern:UBlueprintFunctionLibrary
+---@field EachObject fun(WorldContextObj:UObject,Class:UClass,OnEachObj:ULuaDelegateOnEachObj)
+---@field OnEachObjectAction__DelegateSignature:fun(Obj:UObject)
+---@field AllObject fun(WorldContextObj:UObject,Class:UClass):ULuaArrayHelper
+---@field Binddings ULuaMapHelper

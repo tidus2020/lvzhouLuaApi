@@ -1,0 +1,2 @@
+---@class ULobbyModelCombineShowEntity:ULobbyModelShowEntity
+---@field SetModelTranslucentState:fun(battleItemHandleBase:UBattleItemHandleBase)

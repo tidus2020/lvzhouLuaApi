@@ -1,0 +1,5 @@
+---@class FDebugPrimitive_Cylinder
+---@field TopPosition FVector
+---@field BottomPosition FVector
+---@field Radius float
+---@field Color FColor

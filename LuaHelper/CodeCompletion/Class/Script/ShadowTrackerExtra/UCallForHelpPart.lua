@@ -1,0 +1,8 @@
+---@class UCallForHelpPart:UBasicLogicPart
+---@field CheckIsVaildAlly:fun(InDamage:float,InDamageEvent:FDamageEvent,InEventInstigator:AController,InDamageCauser:AActor):bool
+---@field DrawCallForHelpRangeColor FColor
+---@field DrawCallForHelpRangeOffset FVector
+---@field CallForHelpIntervel float
+---@field CallForHelpRange float
+---@field AllyEntityTypeTags FGameplayTagContainer
+---@field bCallForHelpFromDamageCauser bool

@@ -1,0 +1,3 @@
+---@class URecordDataInstance_SwitchWeapon:URecordDataInstance
+---@field SwitchData URecordData_SwitchWeapon
+---@field OldSwitchData URecordData_SwitchWeapon

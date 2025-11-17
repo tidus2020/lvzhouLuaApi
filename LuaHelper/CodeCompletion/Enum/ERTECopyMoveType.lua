@@ -1,0 +1,5 @@
+---@class ERTECopyMoveType
+---@field CopyMoveType_None int32
+---@field CopyMoveType_FreeMove int32
+---@field CopyMoveType_Translation int32
+---@field CopyMoveType_Rotation int32

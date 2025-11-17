@@ -1,0 +1,8 @@
+---@class FDecalData
+---@field DecalSize float
+---@field LifeSpan float
+---@field DecalMaterial UMaterial
+---@field ImpactEffectStartScaleDistance float
+---@field ImpactEffectEndScaleDistance float
+---@field ImpactEffectStartScaleValue float
+---@field ImpactEffectEndScaleValue float

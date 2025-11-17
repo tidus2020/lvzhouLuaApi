@@ -1,0 +1,2 @@
+---@class UUMDNetConnection:UIpConnection
+---@field UMDNetDriver UUMDNetDriver

@@ -1,0 +1,6 @@
+---@class FGroupedSkeletalOptimizationSettings
+---@field bAutoComputeLODDistance bool
+---@field LevelOfDetailType ESkeletalMeshLODType
+---@field ReductionSettings FSkeletalMeshOptimizationSettings
+---@field ProxySettings FMeshProxySettings
+---@field bForceLODRebuild bool

@@ -1,0 +1,9 @@
+---@class ESurvivePickUpCategory
+---@field SPUC_MainShootWeapon int32
+---@field SPUC_SubShootWeapon int32
+---@field SPUC_MeleWeapon int32
+---@field SPUC_Prop int32
+---@field SPUC_PlayerEquipment int32
+---@field SPUC_WeaponComponent int32
+---@field SPUC_ConsumeItem int32
+---@field SPUC_Other int32

@@ -1,0 +1,13 @@
+---@class UAssetTools:UInterface
+---@field CreateUniqueAssetName:fun(InBasePackageName:FString,InSuffix:FString,OutPackageName:FString,OutAssetName:FString):FString:FString
+---@field ExportAssetsWithDialog:fun(AssetsToExport:ULuaArrayHelper,bPromptForIndividualFilenames:bool)
+---@field ExportAssets:fun(AssetsToExport:ULuaArrayHelper,ExportPath:FString)
+---@field ImportAssetTasks:fun(ImportData:UAutomatedAssetImportData):UObject
+---@field ImportAssetsAutomated:fun(ImportData:UAutomatedAssetImportData):ULuaArrayHelper
+---@field ImportAssetsWithDialog:fun(DestinationPath:FString):ULuaArrayHelper
+---@field FindSoftReferencesToObject:fun(TargetObject:FSoftObjectPath,ReferencingObjects:ULuaArrayHelper):ULuaArrayHelper
+---@field RenameAssets:fun(AssetsAndNames:ULuaArrayHelper)
+---@field DuplicateAsset:fun(AssetName:FString,PackagePath:FString,OriginalObject:UObject):UObject
+---@field DuplicateAssetWithDialog:fun(AssetName:FString,PackagePath:FString,OriginalObject:UObject):UObject
+---@field CreateAssetWithDialog:fun(AssetName:FString,PackagePath:FString,AssetClass:UClass,Factory:UFactory,CallingContext:FName):UObject
+---@field CreateAsset:fun(AssetName:FString,PackagePath:FString,AssetClass:UClass,Factory:UFactory,CallingContext:FName):UObject

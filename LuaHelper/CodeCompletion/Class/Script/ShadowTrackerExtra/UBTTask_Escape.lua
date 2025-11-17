@@ -1,0 +1,8 @@
+---@class UBTTask_Escape:UBTTask_ShortDistanceMove
+---@field TryLineTestZOffset float
+---@field TryLineTestDistance float
+---@field MaxTrySampleTimes int32
+---@field MinTrySampleDistance float
+---@field MinTryEscapeDistance float
+---@field EscapeStopDistance float
+---@field EnemyBlackboardKey FBlackboardKeySelector

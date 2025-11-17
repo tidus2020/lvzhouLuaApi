@@ -1,0 +1,7 @@
+---@class UWheeledFollowVehicleComponent4W:UFollowVehicleBaseComponent
+---@field GetMovementComp4W:fun():USTExtraVehicleMovementComponent4W
+---@field ModifyVelocityFollowVehicleCalculatorTemplate UClass
+---@field ModifyVelocityFollowVehicleCalculator UModifyVelocityFollowVehicleCalculator
+---@field ShouldHandBrakeSpeedThreshold float
+---@field MovementComp4W USTExtraVehicleMovementComponent4W
+---@field TargetFollowSpeed float

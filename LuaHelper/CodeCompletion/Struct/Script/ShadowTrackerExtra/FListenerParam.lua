@@ -1,0 +1,3 @@
+---@class FListenerParam
+---@field ListenerName FName
+---@field CustomFuncName FName

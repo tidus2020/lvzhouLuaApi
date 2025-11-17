@@ -1,0 +1,4 @@
+---@class FDisablePawnStateInfo
+---@field State EPawnState
+---@field bNewDisable bool
+---@field bResetOnEnable bool

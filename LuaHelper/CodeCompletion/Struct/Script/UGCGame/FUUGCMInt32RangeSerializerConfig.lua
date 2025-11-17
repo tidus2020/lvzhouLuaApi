@@ -1,0 +1,4 @@
+---@class FUUGCMInt32RangeSerializerConfig
+---@field LowerBound uint32
+---@field UpperBound uint32
+---@field BitCount uint8

@@ -1,0 +1,2 @@
+---@class FAddCircleBuffConditions
+---@field NotAllowedPawnStates ULuaArrayHelper

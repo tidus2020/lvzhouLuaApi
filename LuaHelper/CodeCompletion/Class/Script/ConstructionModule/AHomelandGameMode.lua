@@ -1,0 +1,3 @@
+---@class AHomelandGameMode:AHomeBaseGameMode
+---@field GMCreateNewDataCenterAll:fun()
+---@field GMCreateNewDataCenter:fun(HomeID:uint64)

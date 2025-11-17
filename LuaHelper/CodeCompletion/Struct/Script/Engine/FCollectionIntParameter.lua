@@ -1,0 +1,2 @@
+---@class FCollectionIntParameter
+---@field DefaultValue int32

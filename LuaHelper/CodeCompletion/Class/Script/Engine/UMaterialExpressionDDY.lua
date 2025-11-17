@@ -1,0 +1,2 @@
+---@class UMaterialExpressionDDY:UMaterialExpression
+---@field Value FExpressionInput

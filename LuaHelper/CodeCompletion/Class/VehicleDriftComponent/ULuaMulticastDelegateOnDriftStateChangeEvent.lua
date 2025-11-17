@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDriftStateChangeEvent
+---@field Add:fun(Callback:fun(NewState:EVehicleDriftState,OldState:EVehicleDriftState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewState:EVehicleDriftState,OldState:EVehicleDriftState),DelegateWrapper:UObject)

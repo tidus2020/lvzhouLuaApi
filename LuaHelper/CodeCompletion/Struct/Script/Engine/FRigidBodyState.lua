@@ -1,0 +1,6 @@
+---@class FRigidBodyState
+---@field Position FVector_NetQuantize100
+---@field Quaternion FQuat
+---@field LinVel FVector_NetQuantize100
+---@field AngVel FVector_NetQuantize100
+---@field Flags uint8

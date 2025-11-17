@@ -1,0 +1,3 @@
+---@class FActionParamTest
+---@field strValue FString
+---@field iValue int32

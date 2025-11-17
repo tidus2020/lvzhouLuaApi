@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnWarDogLeanOutInVehicleDelegate
+---@field Add:fun(Callback:fun(Handle:UVehicleWarDogsSkillHandle,WarDogSeatIndex:int32,bIsLeanOut:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Handle:UVehicleWarDogsSkillHandle,WarDogSeatIndex:int32,bIsLeanOut:bool),DelegateWrapper:UObject)

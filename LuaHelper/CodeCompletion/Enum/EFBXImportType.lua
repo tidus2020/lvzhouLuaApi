@@ -1,0 +1,5 @@
+---@class EFBXImportType
+---@field FBXIT_StaticMesh int32
+---@field FBXIT_SkeletalMesh int32
+---@field FBXIT_Animation int32
+---@field FBXIT_MAX int32

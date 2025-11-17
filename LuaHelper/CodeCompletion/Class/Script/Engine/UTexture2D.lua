@@ -1,0 +1,17 @@
+---@class UTexture2D:UTexture
+---@field Blueprint_GetSizeY:fun():int32
+---@field Blueprint_GetSizeX:fun():int32
+---@field StreamingIndex int32
+---@field LevelIndex int32
+---@field FirstResourceMemMip int32
+---@field ImportedSize FIntPoint
+---@field ForceMipLevelsToBeResidentTimestamp double
+---@field bTemporarilyDisableStreaming bool
+---@field bIsStreamable bool
+---@field bHasStreamingUpdatePending uint8
+---@field bForceMiplevelsToBeResident uint8
+---@field bIgnoreStreamingMipBias uint8
+---@field bGlobalForceMipLevelsToBeResident uint8
+---@field bHasBeenPaintedInEditor uint8
+---@field AddressX TextureAddress
+---@field AddressY TextureAddress

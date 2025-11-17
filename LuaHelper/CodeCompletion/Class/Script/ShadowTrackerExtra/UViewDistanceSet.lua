@@ -1,0 +1,4 @@
+---@class UViewDistanceSet:UObject
+---@field ViewDistanceScaleOnPC ULuaArrayHelper
+---@field SreenSizeCullingFactorOnPC ULuaArrayHelper
+---@field WideScreenFactorOnPC ULuaArrayHelper

@@ -1,0 +1,4 @@
+---@class FDriveCarNotify
+---@field DriveCar EDriveCar
+---@field Character ASTExtraBaseCharacter
+---@field Vehicle ASTExtraWheeledVehicle

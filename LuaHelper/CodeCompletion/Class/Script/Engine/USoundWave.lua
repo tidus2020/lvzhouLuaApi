@@ -1,0 +1,27 @@
+---@class USoundWave:USoundBase
+---@field CompressionQuality int32
+---@field bLooping uint8
+---@field bStreaming uint8
+---@field StreamingPriority int32
+---@field bMature uint8
+---@field bManualWordWrap uint8
+---@field bSingleLine uint8
+---@field bVirtualizeWhenSilent uint8
+---@field SoundGroup ESoundGroup
+---@field SpokenText FString
+---@field SubtitlePriority float
+---@field Volume float
+---@field Pitch float
+---@field NumChannels int32
+---@field SampleRate int32
+---@field ChannelOffsets ULuaArrayHelper
+---@field ChannelSizes ULuaArrayHelper
+---@field RawPCMDataSize int32
+---@field Subtitles ULuaArrayHelper
+---@field Comment FString
+---@field LocalizedSubtitles ULuaArrayHelper
+---@field SourceFilePath_DEPRECATED FString
+---@field SourceFileTimestamp_DEPRECATED FString
+---@field AssetImportData UAssetImportData
+---@field Curves UCurveTable
+---@field InternalCurves UCurveTable

@@ -1,0 +1,22 @@
+---@class FLightspeedPolyMeshReductionSettings
+---@field OperationPreference ELightspeedPolyOperationPreference
+---@field Quality FMeshReductionQualitySettings
+---@field ReductionTarget ELightspeedPolyMeshReductionTarget
+---@field TargetPSNR float
+---@field TargetMSE float
+---@field NumAnimationSampler int32
+---@field MaxBonesPerVertex int32
+---@field WeldingThreshold float
+---@field VisibilityCheckMode ELightspeedPolyVisibilityCheckKind
+---@field SelfIntersectionCheckWeight float
+---@field NormalWeight float
+---@field UVWeight float
+---@field IgnoreSharpEdges bool
+---@field UpperHemisphereAOV float
+---@field LowerHemisphereAOV float
+---@field ColorWeight float
+---@field SmoothWeight float
+---@field AdjWeight float
+---@field OutlineWeight float
+---@field SelfIntersectionWeight float
+---@field BackfaceCulling bool

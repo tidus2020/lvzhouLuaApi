@@ -1,0 +1,16 @@
+---@class UPlayerSimpleCharacterPositionWidget:UObjectPositionWidget
+---@field Event_OnCharacterPostNetInit:fun()
+---@field OnCharacterPostNetInit:fun()
+---@field Event_PlayerCharacterHPChange:fun(InHPCurrent:float,InHPMax:float)
+---@field OnPlayerCharacterHPChange:fun(InHPCurrent:float,InHPMax:float)
+---@field PlayerCharacter ASTExtraSimpleCharacter
+---@field BHideInPlane bool
+---@field BBindHPChange bool
+---@field BUseHelmetSocket bool
+---@field BDeadHide bool
+---@field DeadLocOffset FVector
+---@field HelmetSocketOffset float
+---@field BeHitShowDuration float
+---@field HelmetSocketName FName
+---@field OcclusionSocketName FName
+---@field MeshComponent UMeshComponent

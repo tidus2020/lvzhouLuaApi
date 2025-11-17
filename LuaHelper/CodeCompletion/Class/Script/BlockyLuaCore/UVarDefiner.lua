@@ -1,0 +1,16 @@
+---@class UVarDefiner:UObject
+---@field GetVarTypeEnum:fun():EBlockyVariableType
+---@field GetTypeEnum:fun():EBlockyListItemType
+---@field GetFirstShowName:fun():FString
+---@field GetCurrentLocateShowName:fun():FString
+---@field BPType FType
+---@field NativeType FString
+---@field NativeTypeDesc FString
+---@field ShowNameMap ULuaMapHelper
+---@field ShowIcon FString
+---@field ShowIconSelected FString
+---@field DefaultValueString FString
+---@field bHideInCustom bool
+---@field InitType EBlockyVarInitType
+---@field ExcludePresetCategories ULuaArrayHelper
+---@field ExcludePresetCodeNames ULuaArrayHelper

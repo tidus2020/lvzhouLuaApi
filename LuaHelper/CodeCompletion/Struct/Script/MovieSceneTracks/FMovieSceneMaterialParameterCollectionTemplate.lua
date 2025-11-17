@@ -1,0 +1,2 @@
+---@class FMovieSceneMaterialParameterCollectionTemplate
+---@field MPC UMaterialParameterCollection

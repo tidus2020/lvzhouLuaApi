@@ -1,0 +1,3 @@
+---@class EStoreId
+---@field InGame int32 @ 商品售卖的商城种类
+---@field Lobby int32 @ 商品售卖的商城种类

@@ -1,0 +1,3 @@
+---@class FSoftAtlasPage
+---@field AtlasTexture UTexture2D
+---@field DeviceLevelLimit int32

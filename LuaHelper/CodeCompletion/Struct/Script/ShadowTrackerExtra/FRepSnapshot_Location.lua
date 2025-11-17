@@ -1,0 +1,3 @@
+---@class FRepSnapshot_Location
+---@field Location FVector
+---@field LocationQuantizationLevel EVectorQuantization

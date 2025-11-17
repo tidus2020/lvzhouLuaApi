@@ -1,0 +1,11 @@
+---@class FWeatherParameterCurves_Atmosphere
+---@field AtmosphereTimeParam FWeatherParameterCurves_Time
+---@field AtmosphereParam FWeatherParameterCurves_AtmosphereParameters
+---@field DayParameters FWeatherParameterCurves_DayParameters
+---@field LightParameters FWeatherParameterCurves_LightParameters
+---@field AtmosphereCloudParam FWeatherParameterCurves_CloudPBRParameters
+---@field AtmosphereSunParam FWeatherParameterCurves_Sun
+---@field AtmosphereMoonParam FWeatherParameterCurves_Moon
+---@field AtmosphereSunAndMoonParam FWeatherParameterCurves_SunAndMoon
+---@field AtmosphereStarsParam FWeatherParameterCurves_Stars
+---@field AtmosphereSpecialSkyParam FWeatherParameterCurves_SpecialSky

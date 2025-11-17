@@ -1,0 +1,3 @@
+---@class FEditorElement
+---@field Indices int32
+---@field Weights float

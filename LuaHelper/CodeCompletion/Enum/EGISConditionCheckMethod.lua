@@ -1,0 +1,3 @@
+---@class EGISConditionCheckMethod
+---@field EGISCCM_START int32
+---@field EGISCCM_INPROGRESS int32

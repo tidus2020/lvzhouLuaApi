@@ -1,0 +1,15 @@
+---@class UAITutelageManagerComponent:UActorComponent
+---@field PlayAIResponseVoice:fun(ResourceID:int32)
+---@field GetPlayerState:fun():ASTExtraPlayerState
+---@field LuaEndPlay:fun()
+---@field ClientInitComponent:fun()
+---@field ServerInitComponent:fun(TmpRemainHostingTimes:int32,TmpTotalHostingTime:float,TmpStopHostingTime:float,bHostOverload:bool)
+---@field PlayerState ASTExtraPlayerState
+---@field RequestHostingResultDelegate ULuaMulticastDelegateRequestHostingResultDelegate
+---@field RequestHostingResultAllDelegate ULuaMulticastDelegateRequestHostingResultAllDelegate
+---@field AddBlockListDelegate ULuaMulticastDelegateAddBlockListDelegate
+---@field ReceiveInvitationDelegate ULuaMulticastDelegateReceiveInvitationDelegate
+---@field AcceptInvitationDelegate ULuaMulticastDelegateAcceptInvitationDelegate
+---@field RefuseInvitationDelegate ULuaMulticastDelegateRefuseInvitationDelegate
+---@field CancelHostingDelegate ULuaMulticastDelegateCancelHostingDelegate
+---@field ShowTipsDelegate ULuaMulticastDelegateShowTipsDelegate

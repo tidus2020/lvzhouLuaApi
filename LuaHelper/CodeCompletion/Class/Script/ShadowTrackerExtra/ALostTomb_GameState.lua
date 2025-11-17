@@ -1,0 +1,7 @@
+---@class ALostTomb_GameState:ASTExtraGameStateBase
+---@field SpawnRooms:fun()
+---@field OnRep_GameModeID:fun()
+---@field ItemSocketTableName FString
+---@field SocketInfTableName FString
+---@field RepRoomListWithSize FLostTomb_RepRoomListWithSize
+---@field RoomConfig ULostTomb_RoomConfig

@@ -1,0 +1,2 @@
+---@class AUAEPCPureActor:AActor
+---@field SetPCPureNative:fun(bPCPure:bool)

@@ -1,0 +1,14 @@
+---@class FLoadMaterialInfo
+---@field IsRestore bool
+---@field IsUseDefaultColor bool
+---@field IsUseCustomColor bool
+---@field AttachmentSocketType EWeaponAttachmentSocketType
+---@field DefaultColorID int32
+---@field ScopeID int32
+---@field CustomSightMaterialTag FName
+---@field DestinKey FString
+---@field MaterialSocketName FString
+---@field MaterialPath FSoftObjectPath
+---@field MaterialColor FLinearColor
+---@field DestinWeapon ASTExtraShootWeapon
+---@field DestinMesh UMeshComponent

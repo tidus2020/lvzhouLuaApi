@@ -1,0 +1,5 @@
+---@class FWS_KeyFrame
+---@field Style UWeatherStyle
+---@field StartTime float
+---@field HourOfDay float
+---@field Duration float

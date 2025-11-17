@@ -1,0 +1,3 @@
+---@class EQuitPreference
+---@field Quit int32
+---@field Background int32

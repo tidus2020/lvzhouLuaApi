@@ -1,0 +1,3 @@
+---@class UBTTask_Mob_SetAIState:UBTTaskNode
+---@field DealMethod ESTEDealMethod
+---@field MonsterAIState EMonsterState

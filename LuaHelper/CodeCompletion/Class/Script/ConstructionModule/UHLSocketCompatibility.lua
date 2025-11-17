@@ -1,0 +1,13 @@
+---@class UHLSocketCompatibility:UObject
+---@field CanReplace:fun(OldComponent:UHLComponent,NewSocket:ULuaArrayHelper):bool
+---@field OnComponentDestroyed:fun(Destroyed:UHLComponent)
+---@field OnComponentPlaced:fun(Placed:UHLComponent)
+---@field GetMatchedComponentsImp:fun(Postion:FVector,Sockets:ULuaArrayHelper,MatchedComponents:ULuaArrayHelper,bQuery:bool,Exclude:UHLComponent,LinkConfigID:int32):bool,ULuaArrayHelper
+---@field GetMatchedComponents:fun(ToMatch:UHLComponent,MatchedComponents:ULuaArrayHelper,LinkConfigID:int32):bool,ULuaArrayHelper
+---@field Match:fun(OtherPostion:FVector,OtherSockets:ULuaArrayHelper,LinkConfigID:int32):bool
+---@field Init:fun(InHomelandDataManager:UHomelandDataManager,InAnchor:FVector,InHomeRotate:float)
+---@field Position2Socket ULuaMapHelper
+---@field Tolerance float
+---@field HomelandDataManager UHomelandDataManager
+---@field Anchor FVector
+---@field HomeRotate float

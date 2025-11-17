@@ -1,0 +1,3 @@
+---@class FSocketAnimCurveContext
+---@field Character ACharacter
+---@field CurveDataAsset UMontageSocketAnimCurveDataAsset

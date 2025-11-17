@@ -1,0 +1,13 @@
+---@class BP_Dacia_BattleItemHandle_IPPCJ_test_C:UBackpackVehicleHandle
+---@field PS_explosion UParticleSystem
+---@field Sfx_EngineLoop UAkAudioEvent
+---@field Sfx_Horn UAkAudioEvent
+---@field Sfx_EngineLoop_Team UAkAudioEvent
+---@field Sfx_EngineStop UAkAudioEvent
+---@field Sfx_Throttle UAkAudioEvent
+---@field Sfx_Fireloop UAkAudioEvent
+---@field Sfx_GearUp UAkAudioEvent
+---@field Sfx_GearDown UAkAudioEvent
+---@field Sfx_explosion UAkAudioEvent
+---@field ParticleSoftWrapperMap ULuaMapHelper
+---@field Sfx_PopKartAccelerate UAkAudioEvent

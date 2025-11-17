@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnAttackTargetChanged
+---@field Add:fun(Callback:fun(NewTarget:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewTarget:AActor),DelegateWrapper:UObject)

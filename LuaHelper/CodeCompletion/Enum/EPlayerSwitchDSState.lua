@@ -1,0 +1,8 @@
+---@class EPlayerSwitchDSState
+---@field Normal int32
+---@field SwitchingIn int32
+---@field SwitchedIn int32
+---@field TryingSwitchOut int32
+---@field SwitchingOut int32
+---@field SwitchedOut int32
+---@field Exiting int32

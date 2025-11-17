@@ -1,0 +1,6 @@
+---@class UBTDecorator_BattleField_FindRopePos:UBTDecorator
+---@field OutTargetPosition FBlackboardKeySelector
+---@field InCurOccupyActor FBlackboardKeySelector
+---@field OutEnterHPLoc FBlackboardKeySelector
+---@field OutLeaveHPLoc FBlackboardKeySelector
+---@field OccupyRopeSartEndPos ULuaMapHelper

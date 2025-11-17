@@ -1,0 +1,5 @@
+---@class UGeomModifier_Lathe:UGeomModifier_Edit
+---@field TotalSegments int32
+---@field Segments int32
+---@field AlignToSide uint8
+---@field Axis EAxis

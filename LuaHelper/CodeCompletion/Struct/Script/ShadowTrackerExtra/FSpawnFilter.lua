@@ -1,0 +1,4 @@
+---@class FSpawnFilter
+---@field bLimitSpawnPoints bool
+---@field ValidSpawnPoints ULuaArrayHelper
+---@field InvalidSpawnPoints ULuaArrayHelper

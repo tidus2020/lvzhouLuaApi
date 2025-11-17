@@ -1,0 +1,2 @@
+---@class USkillFlowConditionOperation:USkillFlowConditionNode
+---@field ConditionList ULuaArrayHelper

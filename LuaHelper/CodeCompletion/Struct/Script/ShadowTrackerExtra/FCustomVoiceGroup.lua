@@ -1,0 +1,4 @@
+---@class FCustomVoiceGroup
+---@field bIsEnabled bool
+---@field VoicePosition FVector
+---@field ID int32

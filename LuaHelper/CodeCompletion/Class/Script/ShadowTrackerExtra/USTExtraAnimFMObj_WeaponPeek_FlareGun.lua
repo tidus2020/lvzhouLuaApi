@@ -1,0 +1,1 @@
+---@class USTExtraAnimFMObj_WeaponPeek_FlareGun:UAnimFunctionModule_ObjInstance

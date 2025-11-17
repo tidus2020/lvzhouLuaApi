@@ -1,0 +1,4 @@
+---@class FWidgetNavigationData
+---@field Rule EUINavigationRule
+---@field WidgetToFocus FName
+---@field Widget UWidget

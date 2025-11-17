@@ -1,0 +1,24 @@
+---@class FSTExtraAnimFM_FPP
+---@field b_OnVehicle_LeanOut_SwitchWeapon bool
+---@field t_FPPWeaponOffset FTransform
+---@field v_FPPStandMeshOffset FVector
+---@field f_FPPAimOffsetRotateRate float
+---@field f_FPPAimOffsetRotatePitchLimit float
+---@field f_FPPAimOffsetRotatePitchLimit_Config float
+---@field f_FPPAimOffsetRotatePitchLimit_Default float
+---@field b_IsFPPReloadUseAddSlot bool
+---@field v_FPPWeaponOffset_Location FVector
+---@field r_FPPWeaponOffset_Rotation FRotator
+---@field f_FPPWeaponOffset_BlendAlpha float
+---@field b_ShouldRotateSpine bool
+---@field b_PickupFPPIKFalse bool
+---@field b_GripIKTrue_PoseChangeIKTure_ForeGripAnimValid bool
+---@field b_Vel500_OR_Vel350Crouch bool
+---@field b_CrouchOrProneOrWeaponChargeGUN bool
+---@field b_WeaponType_NEQ_None_AND_Knife bool
+---@field b_WeaponType_NEQ_None_AND_Knife_AND_ChargeGun bool
+---@field f_CharacterYawRotateRate_90 float
+---@field b_MoveVelocityX_Bigger_290 bool
+---@field f_LeftHandShouldNotIKAlpha float
+---@field f_BlendStandBaseAlpha float
+---@field b_WeaponTypeNew_NEQ_Bow bool

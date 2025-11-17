@@ -1,0 +1,3 @@
+---@class FDisplayAvatarDetail
+---@field ActorIndex int32
+---@field WearList ULuaArrayHelper

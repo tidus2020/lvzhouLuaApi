@@ -1,0 +1,4 @@
+---@class URescueHelicopterComponent:UGameModeBaseComponent
+---@field CallRescueHelicopter:fun()
+---@field CheckHelicopterAnimPlay:fun()
+---@field CallRescueHelicopterDone bool

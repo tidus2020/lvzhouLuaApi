@@ -1,0 +1,3 @@
+---@class FWidgetReplacePair
+---@field TargetWidget FString
+---@field ReplaceDir FString

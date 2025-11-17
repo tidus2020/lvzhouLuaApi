@@ -1,0 +1,9 @@
+---@class FMatSelector_WeaponStateMatch
+---@field MatSlotName FName
+---@field RoleAndQualitySelector FRoleAndQualitySelector
+---@field NormalMatResourceReference UMaterialInterface
+---@field StateMatResourceReference UMaterialInterface
+---@field bMatchAllCondition bool
+---@field MatchBuffList ULuaArrayHelper
+---@field MatchStateList ULuaArrayHelper
+---@field bIsEnterWater bool

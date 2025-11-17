@@ -1,0 +1,9 @@
+---@class FMovieSceneEvent
+---@field Ptrs FMovieSceneEventPtrs
+---@field PayloadVariables ULuaMapHelper
+---@field CompiledFunctionName FName
+---@field BoundObjectPinName FName
+---@field WeakEndpoint UObject
+---@field GraphGuid_DEPRECATED FGuid
+---@field NodeGuid_DEPRECATED FGuid
+---@field FunctionEntry_DEPRECATED UObject

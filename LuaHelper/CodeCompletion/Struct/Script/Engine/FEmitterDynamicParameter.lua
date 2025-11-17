@@ -1,0 +1,7 @@
+---@class FEmitterDynamicParameter
+---@field ParamName FName
+---@field bUseEmitterTime uint8
+---@field bSpawnTimeOnly uint8
+---@field ValueMethod EEmitterDynamicParameterValue
+---@field bScaleVelocityByParamValue uint8
+---@field ParamValue FRawDistributionFloat

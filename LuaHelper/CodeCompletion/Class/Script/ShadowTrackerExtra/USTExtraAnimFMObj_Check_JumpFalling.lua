@@ -1,0 +1,5 @@
+---@class USTExtraAnimFMObj_Check_JumpFalling:USTExtraAnimFMObj_Check_StateMachine
+---@field Min_ZVelocity float
+---@field Max_ZVelocity float
+---@field bCheckZVelocity bool
+---@field CurZVelocity float

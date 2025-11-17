@@ -1,0 +1,5 @@
+---@class EFBXAnimationLengthImportType
+---@field FBXALIT_ExportedTime int32
+---@field FBXALIT_AnimatedKey int32
+---@field FBXALIT_SetRange int32
+---@field FBXALIT_MAX int32

@@ -1,0 +1,5 @@
+---@class EComputeNTBsOptions
+---@field None int32
+---@field Normals int32
+---@field Tangents int32
+---@field WeightedNTBs int32

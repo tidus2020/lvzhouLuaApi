@@ -1,0 +1,4 @@
+---@class EGISRunSIde
+---@field EGIRS_CLIENT int32
+---@field EGIRS_DS int32
+---@field EGIRS_BOTH int32

@@ -1,0 +1,4 @@
+---@class EProjectPackagingBlueprintNativizationMethod
+---@field Disabled int32
+---@field Inclusive int32
+---@field Exclusive int32

@@ -1,0 +1,2 @@
+---@class UMaterialExpressionBreakMaterialAttributes:UMaterialExpression
+---@field MaterialAttributes FMaterialAttributesInput

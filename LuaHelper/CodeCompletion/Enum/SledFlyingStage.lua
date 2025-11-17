@@ -1,0 +1,9 @@
+---@class SledFlyingStage
+---@field Parking int32
+---@field Departure int32
+---@field Climbing int32
+---@field Rotating int32
+---@field Cruising int32
+---@field Landing int32
+---@field Stop int32
+---@field Waiting int32

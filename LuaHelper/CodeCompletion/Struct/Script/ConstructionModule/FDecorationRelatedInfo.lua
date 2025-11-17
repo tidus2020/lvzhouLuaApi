@@ -1,0 +1,2 @@
+---@class FDecorationRelatedInfo
+---@field BuildingIDList ULuaArrayHelper

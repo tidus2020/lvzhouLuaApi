@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnShootingBehaviorPatternSwitchLeaveDelegate
+---@field Add:fun(Callback:fun(SBP:UShootingBehaviorPatternBase),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SBP:UShootingBehaviorPatternBase),DelegateWrapper:UObject)

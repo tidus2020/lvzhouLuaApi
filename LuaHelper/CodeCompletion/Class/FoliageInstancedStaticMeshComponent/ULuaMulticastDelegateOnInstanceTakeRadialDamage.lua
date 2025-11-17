@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInstanceTakeRadialDamage
+---@field Add:fun(Callback:fun(Instances:ULuaArrayHelper,Damages:ULuaArrayHelper,InstigatedBy:AController,Origin:FVector,MaxRadius:float,DamageType:UDamageType,DamageCauser:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Instances:ULuaArrayHelper,Damages:ULuaArrayHelper,InstigatedBy:AController,Origin:FVector,MaxRadius:float,DamageType:UDamageType,DamageCauser:AActor),DelegateWrapper:UObject)

@@ -1,0 +1,1 @@
+---@class UEconomicSolo2Component:UEconomicBaseComponent

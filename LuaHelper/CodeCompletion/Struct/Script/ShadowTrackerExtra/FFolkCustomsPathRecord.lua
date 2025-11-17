@@ -1,0 +1,3 @@
+---@class FFolkCustomsPathRecord
+---@field Position FVector
+---@field Rotator FRotator

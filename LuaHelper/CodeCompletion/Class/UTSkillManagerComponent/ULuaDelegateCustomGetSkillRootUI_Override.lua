@@ -1,0 +1,3 @@
+---@class ULuaDelegateCustomGetSkillRootUI_Override
+---@field Add:fun(Callback:fun(SkillWidget:UUserWidget,ReturnValue:UUserWidget),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SkillWidget:UUserWidget,ReturnValue:UUserWidget),DelegateWrapper:UObject)

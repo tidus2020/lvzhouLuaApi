@@ -1,0 +1,4 @@
+---@class EUGCCompareAngleType
+---@field EUGCAngleGreater int32
+---@field EUGCAngleLess int32
+---@field EUGCAngleEequal int32

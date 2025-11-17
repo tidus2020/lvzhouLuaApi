@@ -1,0 +1,6 @@
+---@class UPhotonDestructibleSurfaceMask:UObject
+---@field MaskSize FIntPoint
+---@field MaskSource UTexture2D
+---@field MaskSourceId FGuid
+---@field MaskRow int32
+---@field MaskColumn int32

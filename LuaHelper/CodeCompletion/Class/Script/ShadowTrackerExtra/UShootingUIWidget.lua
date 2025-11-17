@@ -1,0 +1,29 @@
+---@class UShootingUIWidget:UUAEUserWidget
+---@field UpdateJumpImage:fun()
+---@field BindCustomObject:fun(InObject:UObject)
+---@field ShowHideAllMultiLayerUINativeEvent:fun(AllCanvasLayer:ULuaArrayHelper,bShow:bool)
+---@field SetMeleeOverrideBrushes:fun(InNormal:FSlateBrush,InLight:FSlateBrush)
+---@field ReloadingCD float
+---@field ReloadCountDownText FText
+---@field GunBulletText FText
+---@field BulletLeftCount FText
+---@field ReloadCDMask UImage
+---@field ReloadBtnBG UImage
+---@field SprintBtn UButton
+---@field ReloadBtn UButton
+---@field FireBtn UImage
+---@field JumpImage UImage
+---@field CurPlayerBaseCharacter ASTExtraBaseCharacter
+---@field OnReloadCountDownChangeDelegate ULuaMulticastDelegateOnReloadCountDownChangeDelegate
+---@field OnGunBulletNumChangeDelegate ULuaMulticastDelegateOnGunBulletNumChangeDelegate
+---@field OnBulletLeftNumChangeDelegate ULuaMulticastDelegateOnBulletLeftNumChangeDelegate
+---@field MeleeNormalIconOverride FSlateBrush
+---@field MeleeLightIconOverride FSlateBrush
+---@field JumpHighLightIcon FSlateBrush
+---@field JumpNormalIcon FSlateBrush
+---@field ClimbHighLightIcon FSlateBrush
+---@field ClimbNormalIcon FSlateBrush
+---@field ChangeJumpIcon bool
+---@field CheckIntervalTime float
+---@field RefreshedClimbMode int32
+---@field UseFormatForReload bool

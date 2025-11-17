@@ -1,0 +1,5 @@
+---@class EWeaponAbilityEnableType
+---@field WeaponAbilityEnableType_Using int32
+---@field WeaponAbilityEnableType_Inventory int32
+---@field WeaponAbilityEnableType_SuitSkin int32
+---@field WeaponAbilityManualEnable int32

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateAirplaneSpawnComplete
+---@field Add:fun(Callback:fun(Airplane:AAirDropPlane),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Airplane:AAirDropPlane),DelegateWrapper:UObject)

@@ -1,0 +1,3 @@
+---@class FLiveZombieValueCategoryCfg
+---@field Count int32
+---@field Weight int32

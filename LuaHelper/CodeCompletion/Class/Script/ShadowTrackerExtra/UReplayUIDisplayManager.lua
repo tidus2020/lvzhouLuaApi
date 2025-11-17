@@ -1,0 +1,2 @@
+---@class UReplayUIDisplayManager:UObject
+---@field CachedButtonMap ULuaMapHelper

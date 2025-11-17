@@ -1,0 +1,8 @@
+---@class ESwitchDSPrerequisiteType
+---@field LongTimeNoInput int32
+---@field InTrafficSystem int32
+---@field LongTimeNoPlayerAroundMe int32
+---@field Moving int32
+---@field Driving int32
+---@field Interacting int32
+---@field Max int32

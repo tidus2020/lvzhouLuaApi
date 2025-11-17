@@ -1,0 +1,10 @@
+---@class FExplosionFinderParams
+---@field Origin FVector
+---@field Direction FVector
+---@field ContextObject UObject
+---@field Causer AActor
+---@field Instigator AController
+---@field RangeScale float
+---@field EffectScale float
+---@field IgnoreActors ULuaArrayHelper
+---@field IgnoreComponents ULuaArrayHelper

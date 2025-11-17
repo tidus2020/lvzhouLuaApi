@@ -1,0 +1,11 @@
+---@class ACarRacingGameState:ASTExtraGameStateBase
+---@field OnRep_PlayerFinishRepInfos:fun()
+---@field OnRep_LeaderBoard:fun()
+---@field UpdateLeaderBoard:fun(InLeaderBoard:FCarRacingLeaderBoard)
+---@field DoRepPlayerFinishRepInfos:fun()
+---@field SetGameDurationTimeSeconds:fun(NewGameDurationTimeSeconds:float)
+---@field GetDSGameModeState:fun():int32
+---@field GetClientInterpolatedGameDurationTime:fun():float
+---@field DSGameDurationTime int32
+---@field PlayerFinishRepInfos FCarRacingFinInfos
+---@field LeaderBoard FCarRacingLeaderBoard

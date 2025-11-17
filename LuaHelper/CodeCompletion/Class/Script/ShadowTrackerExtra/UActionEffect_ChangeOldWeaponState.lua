@@ -1,0 +1,5 @@
+---@class UActionEffect_ChangeOldWeaponState:UActionEffect
+---@field ApplyState EFreshWeaponStateType
+---@field UnApplyState EFreshWeaponStateType
+---@field bAutonomousOnly bool
+---@field bServerOnly bool

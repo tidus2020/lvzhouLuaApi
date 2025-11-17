@@ -1,0 +1,4 @@
+---@class UVisualFieldItem:UUAEUserWidget
+---@field SetItemData:fun(ItemMetaInfo:FVisualFieldMetaInfo,ViewerLayerID:int32)
+---@field SameLayerColor FLinearColor
+---@field DiffLayerColor FLinearColor

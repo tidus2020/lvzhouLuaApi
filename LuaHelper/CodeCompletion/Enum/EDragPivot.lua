@@ -1,0 +1,11 @@
+---@class EDragPivot
+---@field MouseDown int32
+---@field TopLeft int32
+---@field TopCenter int32
+---@field TopRight int32
+---@field CenterLeft int32
+---@field CenterCenter int32
+---@field CenterRight int32
+---@field BottomLeft int32
+---@field BottomCenter int32
+---@field BottomRight int32

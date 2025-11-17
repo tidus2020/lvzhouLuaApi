@@ -1,0 +1,3 @@
+---@class ULuaDelegate_CustomCheckShouldSkipShowBox
+---@field Add:fun(Callback:fun(InPickupPanel:UPickupListPanelC,InBox:APlayerTombBox,ReturnValue:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InPickupPanel:UPickupListPanelC,InBox:APlayerTombBox,ReturnValue:bool),DelegateWrapper:UObject)

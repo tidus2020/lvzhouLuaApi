@@ -1,0 +1,5 @@
+---@class ETimeStretchCurveMapping
+---@field T_Original int32
+---@field T_TargetMin int32
+---@field T_TargetMax int32
+---@field MAX int32

@@ -1,0 +1,14 @@
+---@class UBTTask_GeneralFindAttackablePosition:UBTTaskNode
+---@field BBKeyTargetEnemy FBlackboardKeySelector
+---@field BBKeyFoundAttackablePosition FBlackboardKeySelector
+---@field bReachableTest uint8
+---@field bUseNavSystem uint8
+---@field MaxIterations int32
+---@field retryRules ULuaArrayHelper
+---@field MaxAttackableRadius float
+---@field ScanMinOuterCircleRadius float
+---@field ScanRingWidth float
+---@field HeightTestOffset float
+---@field bUseCapsuleTrace bool
+---@field TraceCapsuleScale float
+---@field bOnlyLandscape bool

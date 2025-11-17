@@ -1,0 +1,5 @@
+---@class EFilterInterpolationType
+---@field BSIT_Average int32
+---@field BSIT_Linear int32
+---@field BSIT_Cubic int32
+---@field BSIT_MAX int32

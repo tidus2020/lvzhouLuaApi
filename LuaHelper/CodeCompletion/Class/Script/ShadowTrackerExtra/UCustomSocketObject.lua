@@ -1,0 +1,7 @@
+---@class UCustomSocketObject:UObject
+---@field MountWidget:fun()
+---@field OnLoadFinished:fun(PC:AUAEPlayerController)
+---@field GetActivedSocket:fun():UUAEUserWidget
+---@field ActivateSocket:fun(PC:AUAEPlayerController,DelegateToCall:ULuaDelegateDelegateToCall)
+---@field CustomUserWidget UUAEUserWidget
+---@field PlayerController AUAEPlayerController

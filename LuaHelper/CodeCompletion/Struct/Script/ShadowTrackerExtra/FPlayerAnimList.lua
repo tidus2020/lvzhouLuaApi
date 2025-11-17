@@ -1,0 +1,4 @@
+---@class FPlayerAnimList
+---@field ReloadAnim FPlayerAnimData
+---@field ChangePoseAnim FPlayerAnimData
+---@field PickUpAnim FPlayerAnimData

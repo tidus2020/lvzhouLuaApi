@@ -1,0 +1,21 @@
+---@class UWeaponLogicBaseComponent:UActorComponent
+---@field GetWeaponDetailInfo:fun():FString
+---@field UpdateComponentTick:fun()
+---@field IsWeaponOwnerOBTarget:fun():bool
+---@field RegisterWeaponLogicComponentTick:fun(Weapon:ASTExtraWeapon)
+---@field GetOwnerPawnRole:fun():ENetRole
+---@field IsWeaponLogicComponentTickEnabled:fun():bool
+---@field IsWeaponLogicComponentTickRoleEnabled:fun(Role:ENetRole):bool
+---@field MarkWeaponLogicComponentTickAllRoleEnable:fun(bTickEnable:bool)
+---@field MarkWeaponLogicComponentTickRoleEnable:fun(Role:ENetRole,bTickEnable:bool)
+---@field IsLocalOrSpectorPlayer:fun():bool
+---@field TryGetOwnerShootWeapon:fun():ASTExtraShootWeapon
+---@field TryGetOwnerWeapon:fun():ASTExtraWeapon
+---@field BP_HandleGetOwnerActor:fun(OwnerActor:AActor)
+---@field InitBP:fun(TargetWeapon:ASTExtraWeapon)
+---@field Init:fun(TargetWeapon:ASTExtraWeapon)
+---@field bApplyOwnerNetRelavance bool
+---@field bOverrideOwnerNetRelavance bool
+---@field bTickInSimulator bool
+---@field OwnerWeapon ASTExtraWeapon
+---@field GlobalController ASTExtraPlayerController

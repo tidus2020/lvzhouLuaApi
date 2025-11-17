@@ -1,0 +1,3 @@
+---@class FAIStatRealPlayerInfo
+---@field MarkMsg ULuaArrayHelper
+---@field VoiceMsg ULuaArrayHelper

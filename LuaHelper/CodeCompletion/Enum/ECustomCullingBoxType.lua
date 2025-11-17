@@ -1,0 +1,3 @@
+---@class ECustomCullingBoxType
+---@field ECCB_ActiveZone int32
+---@field ECCB_VisibleZone int32

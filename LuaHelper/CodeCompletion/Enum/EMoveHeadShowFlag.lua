@@ -1,0 +1,7 @@
+---@class EMoveHeadShowFlag
+---@field MVHead_None int32
+---@field MVHead_Base int32
+---@field MVHead_Prerequisite int32
+---@field MVHead_Capsule int32
+---@field MVHead_Collision int32
+---@field MVHead_Any int32

@@ -1,0 +1,2 @@
+---@class FEditorVectorParameterValue
+---@field ParameterValue FLinearColor

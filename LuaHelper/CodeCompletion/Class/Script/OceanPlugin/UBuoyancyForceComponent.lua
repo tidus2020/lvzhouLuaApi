@@ -1,0 +1,66 @@
+---@class UBuoyancyForceComponent:USceneComponent
+---@field GetTestPointDepth:fun(Index:int32):float
+---@field UpdateTheBaseDampingValues:fun()
+---@field EndableUprightConstraint:fun(bEnable:bool)
+---@field CheckPointInWater:fun(Point:FVector,isWorldPosition:bool):bool
+---@field GetTestPointsUnderWater:fun():int32
+---@field IsContactedWater:fun():bool
+---@field IsEntirelyUnderWater:fun():bool
+---@field Set_QueryOnly:fun(InIsQueryOnly:bool)
+---@field GetQueryOnly:fun():bool
+---@field NativeSetEnableCustomWaveForce:fun(bEnable:bool)
+---@field TickBuoyancyForce:fun(DeltaTime:float)
+---@field OceanManager AOceanManager
+---@field MeshDensity float
+---@field FluidDensity float
+---@field VelocityDamper FVector
+---@field ClampMaxVelocity bool
+---@field MaxUnderwaterVelocity float
+---@field TestPointRadius float
+---@field bDrawTestPointsInEditor bool
+---@field DrawTestPointsInEditorDuration float
+---@field TestPoints ULuaArrayHelper
+---@field TestPointsCache ULuaArrayHelper
+---@field ApplyForceToBones bool
+---@field EnableBuoyancyForceCalcEvenIfNoGravity bool
+---@field EnableCheckBoundsSkip bool
+---@field SnapToSurfaceIfNoPhysics bool
+---@field TwoGerstnerIterations bool
+---@field PointDensityOverride ULuaArrayHelper
+---@field PointRadiusOverride ULuaArrayHelper
+---@field PointVelocityDamperOverride ULuaArrayHelper
+---@field BoneOverride ULuaArrayHelper
+---@field DrawDebugPoints bool
+---@field DrawDebugSeaLevel bool
+---@field TotalTestPointForce FVector
+---@field EnableStayUprightConstraint bool
+---@field StayUprightStiffness float
+---@field StayUprightDamping float
+---@field StayUprightDesiredRotation FRotator
+---@field EnableWaveForces bool
+---@field WaveForceMultiplier float
+---@field LockPhysSceneOneTime bool
+---@field bCheckInWaterUnwater bool
+---@field bCheckUnwaterUseOverlapInfo bool
+---@field NoWaterVolumeName FName
+---@field bIsQueryOnly bool
+---@field UpdatedComponent USceneComponent
+---@field TickGroup ETickingGroup
+---@field EnableCustomWaveForce bool
+---@field CustomWaveForceTestPointOffset FVector
+---@field CandidateWaterBoxes ULuaArrayHelper
+---@field UprightConstraintComp UPhysicsConstraintComponent
+---@field IgnoreBuoyancyCalc bool
+---@field IgnoreBuoyancyTickOnVehicleSleep bool
+---@field IgnoreBuoyancyCalcTestPointDiff float
+---@field CacheTestPointsDepth bool
+---@field TestPointsDepth ULuaArrayHelper
+---@field bShouldDoVehicleLandingDetect bool
+---@field bFluidDampingShouldConsiderWaterPoint bool
+---@field FluidLinearDamping float
+---@field FluidAngularDamping float
+---@field LandedLinearDamping float
+---@field LandedAngularDamping float
+---@field DoVehicleLandingDetect_Interval float
+---@field DoVehicleLandingDetect_LeaveWaterFrameThreshold int32
+---@field DoVehicleLandingDetect_TraceDistance float

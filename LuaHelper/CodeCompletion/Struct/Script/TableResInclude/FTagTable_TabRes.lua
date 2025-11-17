@@ -1,0 +1,3 @@
+---@class FTagTable_TabRes
+---@field TagID int32
+---@field TagString FString

@@ -1,0 +1,18 @@
+---@class FPawnStateAlphaKey
+---@field AlphaConfigPriority int32
+---@field bAsDefaultParam bool
+---@field bContainsPawnState bool
+---@field bMatchMultiPawnState bool
+---@field bRepresentationOrOperation bool
+---@field MultiPawnStateMask uint64
+---@field bContainsFromState bool
+---@field FromState EPawnState
+---@field ToState EPawnState
+---@field bContainsMovementMode bool
+---@field bContainsFromMovementMode bool
+---@field FromMovementMode EMovementMode
+---@field FromCustomMovementMode ECustomMovmentMode
+---@field ToMovementMode EMovementMode
+---@field ToCustomMovementMode ECustomMovmentMode
+---@field SpecialEmoteIDList ULuaArrayHelper
+---@field bLerpValid bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDestroyed
+---@field Add:fun(Callback:fun(DestroyedActor:AActor),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(DestroyedActor:AActor),DelegateWrapper:UObject)

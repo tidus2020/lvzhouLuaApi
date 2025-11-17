@@ -1,0 +1,6 @@
+---@class UUAESkillAction_Jump:UUAESkillAction
+---@field bUseBlackBoardData bool
+---@field AddedVelocitykey FUAEBlackboardKeySelector
+---@field AddedVelocity FVector
+---@field bFollowingActorRotation bool
+---@field bFollowingViewRotation bool

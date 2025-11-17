@@ -1,0 +1,12 @@
+---@class ADefaultPawn:APawn
+---@field LookUpAtRate:fun(Rate:float)
+---@field TurnAtRate:fun(Rate:float)
+---@field MoveUp_World:fun(Val:float)
+---@field MoveRight:fun(Val:float)
+---@field MoveForward:fun(Val:float)
+---@field BaseTurnRate float
+---@field BaseLookUpRate float
+---@field MovementComponent UPawnMovementComponent
+---@field CollisionComponent USphereComponent
+---@field MeshComponent UStaticMeshComponent
+---@field bAddDefaultMovementBindings uint8

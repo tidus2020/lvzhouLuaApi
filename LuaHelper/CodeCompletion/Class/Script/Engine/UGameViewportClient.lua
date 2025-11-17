@@ -1,0 +1,8 @@
+---@class UGameViewportClient:UScriptViewportClient
+---@field SetConsoleTarget:fun(PlayerIndex:int32)
+---@field ShowTitleSafeArea:fun()
+---@field SSSwapControllers:fun()
+---@field ViewportConsole UConsole
+---@field DebugProperties ULuaArrayHelper
+---@field World UWorld
+---@field GameInstance UGameInstance

@@ -1,0 +1,3 @@
+---@class FAsianGamePlayerLastLegal
+---@field LastLegalTrack UAsianGameTrackComponent
+---@field DistanceAtTrack float

@@ -1,0 +1,7 @@
+---@class UPaperExtractSpritesSettings:UObject
+---@field SpriteExtractMode ESpriteExtractMode
+---@field OutlineColor FLinearColor
+---@field ViewportTextureTint FLinearColor
+---@field BackgroundColor FLinearColor
+---@field NamingTemplate FString
+---@field NamingStartIndex int32

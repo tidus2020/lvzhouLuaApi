@@ -1,0 +1,7 @@
+---@class FReportKillerInfo
+---@field PlayerName FString
+---@field PlayerUID FString
+---@field bImprisonmentState bool
+---@field bInThresholdReport bool
+---@field bIsBeReport bool
+---@field UAEPC AUAEPlayerController

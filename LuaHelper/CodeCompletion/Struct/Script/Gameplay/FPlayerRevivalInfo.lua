@@ -1,0 +1,4 @@
+---@class FPlayerRevivalInfo
+---@field RevivedPlayerUID int64
+---@field PickerUID int64
+---@field TimeAfterIDCardPicked int32

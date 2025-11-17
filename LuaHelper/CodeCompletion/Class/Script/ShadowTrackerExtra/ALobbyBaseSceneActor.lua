@@ -1,0 +1,4 @@
+---@class ALobbyBaseSceneActor:AActor
+---@field TriggerActionByTag:fun(Tag:FName,InParam:ULuaArrayHelper):FActionReturnValue
+---@field DefaultRoot USceneComponent
+---@field CurECSCom ULobbyECSComponent

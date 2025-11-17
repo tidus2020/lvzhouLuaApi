@@ -1,0 +1,23 @@
+---@class TextureMipGenSettings
+---@field TMGS_FromTextureGroup int32
+---@field TMGS_SimpleAverage int32
+---@field TMGS_Sharpen0 int32
+---@field TMGS_Sharpen1 int32
+---@field TMGS_Sharpen2 int32
+---@field TMGS_Sharpen3 int32
+---@field TMGS_Sharpen4 int32
+---@field TMGS_Sharpen5 int32
+---@field TMGS_Sharpen6 int32
+---@field TMGS_Sharpen7 int32
+---@field TMGS_Sharpen8 int32
+---@field TMGS_Sharpen9 int32
+---@field TMGS_Sharpen10 int32
+---@field TMGS_NoMipmaps int32
+---@field TMGS_LeaveExistingMips int32
+---@field TMGS_Blur1 int32
+---@field TMGS_Blur2 int32
+---@field TMGS_Blur3 int32
+---@field TMGS_Blur4 int32
+---@field TMGS_Blur5 int32
+---@field TMGS_Sharpen5_New int32
+---@field TMGS_MAX int32

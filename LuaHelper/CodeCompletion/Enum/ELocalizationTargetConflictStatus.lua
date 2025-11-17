@@ -1,0 +1,4 @@
+---@class ELocalizationTargetConflictStatus
+---@field Unknown int32
+---@field ConflictsPresent int32
+---@field Clear int32

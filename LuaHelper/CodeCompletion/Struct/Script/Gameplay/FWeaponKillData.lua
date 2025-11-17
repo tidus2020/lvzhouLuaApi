@@ -1,0 +1,4 @@
+---@class FWeaponKillData
+---@field TotalKillsNum int32
+---@field KillEnemyNum int32
+---@field NeedReportBattleResult bool

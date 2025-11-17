@@ -1,0 +1,8 @@
+---@class UCircleRandomFlightPathGenerator:UFlightPathGenerator
+---@field MakeFlightPath:fun():EExecuteAirDropOrderResult
+---@field RandomDroppingRange float
+---@field StuffBoxToWorldBoundaryMinDis float
+---@field LandscapeExtent float
+---@field LandMidPoint FVector2D
+---@field CircleCenter FVector
+---@field CircleRadius FVector

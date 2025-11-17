@@ -1,0 +1,3 @@
+---@class FForbitPickFlowNode
+---@field playerName FString
+---@field forbitNumList ULuaArrayHelper

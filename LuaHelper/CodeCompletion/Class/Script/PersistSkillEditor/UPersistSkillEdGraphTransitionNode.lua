@@ -1,0 +1,7 @@
+---@class UPersistSkillEdGraphTransitionNode:UEdGraphNode
+---@field TransitionData FPESkillTransition
+---@field bStateTransition bool
+---@field EventData ULuaArrayHelper
+---@field Conditions ULuaArrayHelper
+---@field Priority int32
+---@field Graph UEdGraph

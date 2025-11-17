@@ -1,0 +1,4 @@
+---@class FPersonPerspectiveInfoData
+---@field bFpp bool
+---@field LockTPPReason ELockTPPReason
+---@field bValid bool

@@ -1,0 +1,3 @@
+---@class FPESkillPickerInfo
+---@field ConsumeAttrItems ULuaArrayHelper
+---@field ConsumeItems ULuaArrayHelper

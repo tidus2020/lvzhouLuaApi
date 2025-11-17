@@ -1,0 +1,3 @@
+---@class FCompareNotConditionParam
+---@field ParamIndex int32
+---@field NodeClass UClass

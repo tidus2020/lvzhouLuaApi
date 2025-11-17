@@ -1,0 +1,4 @@
+---@class FEasterEggAvatarParticleSet
+---@field Particle UParticleSystem
+---@field SocketName FName
+---@field Transform FTransform

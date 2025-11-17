@@ -1,0 +1,24 @@
+---@class UPhysicsHandleComponent:UActorComponent
+---@field SetInterpolationSpeed:fun(NewInterpolationSpeed:float)
+---@field SetAngularStiffness:fun(NewAngularStiffness:float)
+---@field SetAngularDamping:fun(NewAngularDamping:float)
+---@field SetLinearStiffness:fun(NewLinearStiffness:float)
+---@field SetLinearDamping:fun(NewLinearDamping:float)
+---@field GetTargetLocationAndRotation:fun(TargetLocation:FVector,TargetRotation:FRotator):FVector:FRotator
+---@field SetTargetLocationAndRotation:fun(NewLocation:FVector,NewRotation:FRotator)
+---@field SetTargetRotation:fun(NewRotation:FRotator)
+---@field SetTargetLocation:fun(NewLocation:FVector)
+---@field GetGrabbedComponent:fun():UPrimitiveComponent
+---@field ReleaseComponent:fun()
+---@field GrabComponentAtLocationWithRotation:fun(Component:UPrimitiveComponent,InBoneName:FName,Location:FVector,Rotation:FRotator)
+---@field GrabComponentAtLocation:fun(Component:UPrimitiveComponent,InBoneName:FName,GrabLocation:FVector)
+---@field GrabComponent:fun(Component:UPrimitiveComponent,InBoneName:FName,GrabLocation:FVector,bConstrainRotation:bool)
+---@field GrabbedComponent UPrimitiveComponent
+---@field bSoftAngularConstraint uint8
+---@field bSoftLinearConstraint uint8
+---@field bInterpolateTarget uint8
+---@field LinearDamping float
+---@field LinearStiffness float
+---@field AngularDamping float
+---@field AngularStiffness float
+---@field InterpolationSpeed float

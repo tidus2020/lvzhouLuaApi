@@ -1,0 +1,5 @@
+---@class USTExtraScopeSpringComponent:USpringArmComponent
+---@field HandleControlRotatorChange:fun(OldRotator:FRotator,NewRotator:FRotator)
+---@field CacheRootComp USceneComponent
+---@field CameraRotatorOffset FRotator
+---@field bActiveCameraRotatorOffset bool

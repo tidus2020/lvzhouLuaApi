@@ -1,0 +1,5 @@
+---@class UGameplayTask_DisablePawnState:UUAEGameplayTask
+---@field GameplayTask_DisablePawnState fun(TaskOwner:UObject,Character:ASTExtraBaseCharacter,DisablePawnStateDataArray:ULuaArrayHelper,_ReverseAlteredStatesOnDestroy:bool):UGameplayTask_DisablePawnState
+---@field bReverseAlteredStatesOnDestroy bool
+---@field DisablePawnState_DataArray ULuaArrayHelper
+---@field OwnerCharacter ASTExtraBaseCharacter

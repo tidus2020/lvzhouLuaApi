@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSledStageChanged
+---@field Add:fun(Callback:fun(SledCurStage:SledFlyingStage),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SledCurStage:SledFlyingStage),DelegateWrapper:UObject)

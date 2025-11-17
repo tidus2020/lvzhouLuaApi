@@ -1,0 +1,9 @@
+---@class EMoveInputRateLimitPriority
+---@field Priority1 int32
+---@field Priority2 int32
+---@field Priority3 int32
+---@field Priority4 int32
+---@field Priority5 int32
+---@field Priority6 int32
+---@field Priority7 int32
+---@field Priority8 int32

@@ -1,0 +1,9 @@
+---@class EBackpackItemType
+---@field UnknownBackpackItemType int32
+---@field BackpackItemType_Weapon int32
+---@field BackpackItemType_WeaponAttachment int32
+---@field BackpackItemType_Ammo int32
+---@field BackpackItemType_Clothing int32
+---@field BackpackItemType_Armor int32
+---@field BackpackItemType_Consumable int32
+---@field BackpackItemType_Emote int32

@@ -1,0 +1,4 @@
+---@class UPropertyConfigFileDisplayRow:UObject
+---@field ConfigFileName FString
+---@field ExternalProperty UProperty
+---@field bIsFileWritable bool

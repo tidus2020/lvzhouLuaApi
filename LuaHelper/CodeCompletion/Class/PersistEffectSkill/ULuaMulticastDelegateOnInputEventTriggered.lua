@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnInputEventTriggered
+---@field Add:fun(Callback:fun(EventType:EPersistEffectClientEvent,TimeStamp:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventType:EPersistEffectClientEvent,TimeStamp:float),DelegateWrapper:UObject)

@@ -1,0 +1,6 @@
+---@class USpacer:UWidget
+---@field SetPcParamController fun(InValue:int32)
+---@field SetSize:fun(InSize:FVector2D)
+---@field Size FVector2D
+---@field UsePcParams bool
+---@field SizePc FVector2D

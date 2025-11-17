@@ -1,0 +1,4 @@
+---@class EJoystickOperatingMode
+---@field JSNormal int32
+---@field JSEightDirection int32
+---@field JSEasyGoStraight int32

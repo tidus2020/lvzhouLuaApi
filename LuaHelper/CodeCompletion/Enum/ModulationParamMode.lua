@@ -1,0 +1,5 @@
+---@class ModulationParamMode
+---@field MPM_Normal int32
+---@field MPM_Abs int32
+---@field MPM_Direct int32
+---@field MPM_MAX int32

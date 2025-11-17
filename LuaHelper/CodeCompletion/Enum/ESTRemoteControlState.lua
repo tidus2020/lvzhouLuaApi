@@ -1,0 +1,12 @@
+---@class ESTRemoteControlState
+---@field RC_Init int32
+---@field RC_Using int32
+---@field RC_StandBy int32
+---@field RC_PowerOff int32
+---@field RC_Recalling int32
+---@field RC_Disappearing int32
+---@field RC_Dying int32
+---@field RC_SelfDestruct int32
+---@field RC_InWater int32
+---@field RC_Shutdown int32
+---@field RC_Max int32

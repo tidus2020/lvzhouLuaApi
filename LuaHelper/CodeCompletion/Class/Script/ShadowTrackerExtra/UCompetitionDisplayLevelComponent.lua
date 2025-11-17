@@ -1,0 +1,3 @@
+---@class UCompetitionDisplayLevelComponent:UActorComponent
+---@field SyncDisplayLevels:fun(InCompetitionDisplayLevels:ULuaArrayHelper)
+---@field CompetitionDisplayLevelRepDataList ULuaArrayHelper

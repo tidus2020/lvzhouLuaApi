@@ -1,0 +1,2 @@
+---@class FOverrideBoneTranslationRetargetingModeConfig
+---@field RetargetingModeConfig ULuaMapHelper

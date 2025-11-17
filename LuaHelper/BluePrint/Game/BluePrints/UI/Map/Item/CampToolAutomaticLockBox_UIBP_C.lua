@@ -1,0 +1,20 @@
+---@class CampToolAutomaticLockBox_UIBP_C:UUAEUserWidget
+---@field GetLuaModule:fun():FString
+---@field OnTouchEnded:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field OnTouchStarted:fun(MyGeometry:FGeometry,InTouchEvent:FPointerEvent):FEventReply
+---@field CanvasPanel_AdjustmentBar UCanvasPanel
+---@field CanvasPanel_AdjustmentPanel UCanvasPanel
+---@field Image_Color1 UImage
+---@field Image_Color2 UImage
+---@field Image_Color3 UImage
+---@field Image_Color4 UImage
+---@field Image_Range0 UImage
+---@field Image_Range1 UImage
+---@field Image_Range2 UImage
+---@field Image_Range3 UImage
+---@field Image_Range4 UImage
+---@field NewButton_FunctionEnabled1 UNewButton
+---@field NewButton_FunctionEnabled2 UNewButton
+---@field Slider_AdjustmentRange USlider
+---@field WidgetSwitcher_FunctionEnabled UWidgetSwitcher
+---@field TouchBegin bool

@@ -1,0 +1,7 @@
+---@class ERescueHelicopterState
+---@field State_Spawned int32
+---@field State_FlyToTarget int32
+---@field State_DropLadder int32
+---@field State_Waiting int32
+---@field State_PullLadder int32
+---@field State_Leave int32

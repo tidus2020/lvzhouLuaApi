@@ -1,0 +1,9 @@
+---@class FBlastingModeAIStatGameState
+---@field ExecuteTime int32
+---@field TeamPoints ULuaArrayHelper
+---@field bBombed bool
+---@field bExploded bool
+---@field bDefused bool
+---@field Bombpos FVector
+---@field CurrentRound int32
+---@field CurrentStage int32

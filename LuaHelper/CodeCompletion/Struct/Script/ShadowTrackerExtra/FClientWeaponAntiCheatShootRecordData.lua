@@ -1,0 +1,10 @@
+---@class FClientWeaponAntiCheatShootRecordData
+---@field FrameNumber int32
+---@field ShootID int32
+---@field VectorRecortData ULuaMapHelper
+---@field RotatorRecortData ULuaMapHelper
+---@field FloatRecortData ULuaMapHelper
+---@field IntRecortData ULuaMapHelper
+---@field BoolRecortData ULuaMapHelper
+---@field VerifyResultMsg FString
+---@field ShootWeapon ASTExtraShootWeapon

@@ -1,0 +1,2 @@
+---@class FInterpLookupTrack
+---@field Points ULuaArrayHelper

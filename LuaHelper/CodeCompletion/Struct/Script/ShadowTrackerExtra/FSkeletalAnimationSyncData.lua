@@ -1,0 +1,3 @@
+---@class FSkeletalAnimationSyncData
+---@field SocketBase USceneComponent
+---@field Status bool

@@ -1,0 +1,3 @@
+---@class FVibrateTriggerMainItem
+---@field MainItemType EVibrateTriggerMainItemType
+---@field Data FString

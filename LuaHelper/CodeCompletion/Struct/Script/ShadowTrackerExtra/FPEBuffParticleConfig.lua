@@ -1,0 +1,7 @@
+---@class FPEBuffParticleConfig
+---@field AttachParticle UParticleSystem
+---@field HardReferenceParticle UParticleSystem
+---@field bIsHardReference bool
+---@field AttachParticlePos FMeshSocketSelector
+---@field OverwriteTime float
+---@field bAllowMultiple bool

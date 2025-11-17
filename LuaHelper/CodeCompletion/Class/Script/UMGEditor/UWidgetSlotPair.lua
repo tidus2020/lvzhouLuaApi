@@ -1,0 +1,4 @@
+---@class UWidgetSlotPair:UObject
+---@field WidgetName FName
+---@field SlotPropertyNames ULuaArrayHelper
+---@field SlotPropertyValues ULuaArrayHelper

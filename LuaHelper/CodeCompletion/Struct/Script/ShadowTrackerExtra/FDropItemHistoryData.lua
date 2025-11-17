@@ -1,0 +1,3 @@
+---@class FDropItemHistoryData
+---@field DropItemCategory EDropItemCategory
+---@field Count int32

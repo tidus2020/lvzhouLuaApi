@@ -1,0 +1,2 @@
+---@class UMeshSimplificationSettings:UDeveloperSettings
+---@field MeshReductionModuleName FName

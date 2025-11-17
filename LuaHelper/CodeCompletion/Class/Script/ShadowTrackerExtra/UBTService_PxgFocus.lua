@@ -1,0 +1,4 @@
+---@class UBTService_PxgFocus:UBTService_DefaultFocus
+---@field SmoothRotationTime float
+---@field AIFocusPriority EAINewFocusPriority
+---@field ResetFocus bool

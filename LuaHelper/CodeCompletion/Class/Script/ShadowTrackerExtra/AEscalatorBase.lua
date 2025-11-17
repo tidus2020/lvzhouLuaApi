@@ -1,0 +1,19 @@
+---@class AEscalatorBase:AActivityBaseActor
+---@field OnComponentEndOverlap:fun(OverlappedComponent:UPrimitiveComponent,OtherActor:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32)
+---@field OnComponentBeginOverlap:fun(OverlappedComp:UPrimitiveComponent,Other:AActor,OtherComp:UPrimitiveComponent,OtherBodyIndex:int32,bFromSweep:bool,OverlapInfo:FHitResult)
+---@field OnRep_SimulatedCVMapping:fun()
+---@field HandleOutOneCharacter:fun(Player:ASTExtraBaseCharacter)
+---@field HandleInOneCharacter:fun(Player:ASTExtraBaseCharacter)
+---@field SetEnableApply:fun(bEnable:bool,bForce:bool)
+---@field TakeOverlapActor:fun()
+---@field GetOverlapComponent:fun():UPrimitiveComponent
+---@field OnRep_Enable:fun()
+---@field bEnabled bool
+---@field bHandleSimulated bool
+---@field OverlapComponentSelector FActorComponentSelector
+---@field OverlapComponentCache UPrimitiveComponent
+---@field CVMapping ULuaMapHelper
+---@field SimulatedCharacters ULuaArrayHelper
+---@field SimulatedCacheCharacters ULuaArrayHelper
+---@field AdditiveVelocity FVector
+---@field EscalatorApplySpeedType EEscalatorApplySpeedType

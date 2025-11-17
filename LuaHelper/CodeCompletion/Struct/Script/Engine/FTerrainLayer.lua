@@ -1,0 +1,9 @@
+---@class FTerrainLayer
+---@field LayerName FString
+---@field bUseTextureArray bool
+---@field DiffuseTextureIndex int32
+---@field NormalTextureIndex int32
+---@field Weight FExpressionInput
+---@field UV FExpressionInput
+---@field DiffuseTexture FExpressionInput
+---@field NormalTexture FExpressionInput

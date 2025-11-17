@@ -1,0 +1,13 @@
+---@class FTDMPlayerBattleData
+---@field PlayerKey uint32
+---@field UID uint64
+---@field Score int32
+---@field Rank int32
+---@field Kill int32
+---@field Assist int32
+---@field ReasonID int32
+---@field HeadShotID int32
+---@field InfectType int8
+---@field InGameLevel int8
+---@field CurLiveState int8
+---@field IsRealTimeLevelUp bool

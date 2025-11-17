@@ -1,0 +1,3 @@
+---@class FUGCAISpawnItemWithID
+---@field ItemSpecificID int32
+---@field Count int32

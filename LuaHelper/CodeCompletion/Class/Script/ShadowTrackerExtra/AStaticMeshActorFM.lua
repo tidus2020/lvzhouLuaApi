@@ -1,0 +1,2 @@
+---@class AStaticMeshActorFM:AActor
+---@field InstancedMeshComponent UHierarchicalInstancedStaticMeshComponent

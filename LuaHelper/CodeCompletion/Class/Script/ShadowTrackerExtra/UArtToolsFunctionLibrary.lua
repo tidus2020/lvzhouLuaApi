@@ -1,0 +1,4 @@
+---@class UArtToolsFunctionLibrary:UBlueprintFunctionLibrary
+---@field UpdateDrawCameraFrustumEndDistance fun(FrustumComponent:UDrawFrustumComponent,EndDistance:float)
+---@field Matrix_TransformPosition fun(M:FMatrix,V:FVector):FVector4
+---@field GetViewProjectionMatrix fun(DesiredView:FMinimalViewInfo,ViewMatrix:FMatrix,ProjectionMatrix:FMatrix,ViewProjectionMatrix:FMatrix):FMatrix:FMatrix:FMatrix

@@ -1,0 +1,42 @@
+---@class UPVECommonGameModeActorMgr:UGameModeActorMgr
+---@field OnAddScore:fun(InstanceID:uint64,TeamID:int32,Score:int32):bool
+---@field OnInstanceSettlement:fun(InstanceID:uint64,IsFinish:bool):bool
+---@field OnInstanceRemoved:fun(InstanceID:uint64)
+---@field OnInstanceDataReceived:fun(InstanceID:uint64,ConfigData:UInstanceBaseConfig)
+---@field OnInstanceAdded:fun(InstanceID:uint64)
+---@field PlayerLogout:fun(Controller:APlayerController)
+---@field PostLogin:fun(Controller:APlayerController)
+---@field PVEPreLoadNextScene:fun(InstanceID:uint64):bool
+---@field LuaNeedGotoNextScene:fun(IsNeed:bool):bool
+---@field LuaGetNextSceneIndex:fun(Index:int32):int32
+---@field PVENeedGotoNextScene:fun(InstanceID:uint64):bool
+---@field PVEGetNextSceneIndex:fun(InstanceID:uint64):int32
+---@field PVEGoToNextSceneForPlayer:fun(PC:ASTExtraPlayerController):bool
+---@field PVEGoToNextSceneForAllPlayer:fun(InstanceID:uint64):bool
+---@field PVEGameModeActorClass ULuaArrayHelper
+---@field bIsPositionFixed bool
+---@field FixedLocations ULuaArrayHelper
+---@field GameTotalScore int32
+---@field DungeonSwitchType EDungeonSwitch
+---@field LevelSwitchRulesClass UClass
+---@field SpawnDungeonNum int32
+---@field FinalDungeonIndex int32
+---@field DungeonOrder ULuaArrayHelper
+---@field ConditionClassList ULuaArrayHelper
+---@field UsePVEGameTotalTime bool
+---@field PVEGameTotalTime float
+---@field GameTimeOutClass UClass
+---@field SettlementType ESettlementType
+---@field SettlementClass UClass
+---@field PVEGameModeActorInfoList ULuaArrayHelper
+---@field ConditionList ULuaArrayHelper
+---@field GameTimeOutPtr UPVETimeOut
+---@field LevelSwitchRulesPtr UPVEBaseLevelSwitchRules
+---@field GameSettlementPtr UPVESettlement
+---@field OnPVEGameTimeOut ULuaMulticastDelegateOnPVEGameTimeOut
+---@field OnPVEGameSettlement ULuaMulticastDelegateOnPVEGameSettlement
+---@field OnLevelTransportAllPlayer ULuaMulticastDelegateOnLevelTransportAllPlayer
+---@field OnLevelTransportPlayer ULuaMulticastDelegateOnLevelTransportPlayer
+---@field NumPlayersPerInstanceForPIE int32
+---@field PlayerCounterForPIE int32
+---@field InstanceCounterForPIE int32

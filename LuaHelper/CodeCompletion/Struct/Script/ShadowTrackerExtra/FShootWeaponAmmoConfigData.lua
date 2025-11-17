@@ -1,0 +1,11 @@
+---@class FShootWeaponAmmoConfigData
+---@field ModifyItemList ULuaArrayHelper
+---@field HitPartCoff FWeaponHitPartCoff
+---@field MonsterHitPartCoff FWeaponHitPartCoff
+---@field BreakThroughDampRateConfig ULuaMapHelper
+---@field BaseDamageApplyRate float
+---@field BaseDamageApply float
+---@field HitBuffList ULuaArrayHelper
+---@field MomentumApplyRate float
+---@field MomentumApply float
+---@field DefaultPriority int32

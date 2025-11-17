@@ -1,0 +1,186 @@
+---@class ASTExtraMyriapodVehicle:ASTExtraVehicleBase
+---@field OnEngineStart:fun()
+---@field OnEngineStop:fun()
+---@field TlogEndSwim:fun()
+---@field TlogStartSwim:fun()
+---@field CheckFollowPawnValid:fun(FindPawn:APawn):bool
+---@field CheckOnMoveablePlatform:fun():bool
+---@field CheckBaseIsClear:fun()
+---@field ApplySubAnimation:fun():bool
+---@field ReqServerDetachEveryoneFromSeat:fun()
+---@field GetMyriapodEnvReponseComponent:fun():UMyriapodEnvReponseComponent
+---@field ExitBehaviorTreeState:fun(ExitReason:EExitBehaviorReason)
+---@field EnterBehaviorTreeState:fun(player:ASTExtraCharacter)
+---@field OnRep_HorseStateChanged:fun()
+---@field OnChangedState:fun(type:EHorseBehaviorType)
+---@field changedState:fun(type:EHorseBehaviorType)
+---@field SetCanCallByPlayer:fun(bCanCall:bool)
+---@field CanCallByPlayer:fun():bool
+---@field SetExitFollowState:fun()
+---@field SetEnterFollowState:fun()
+---@field SetExitDriverShoot:fun()
+---@field SetEnterDriverShoot:fun()
+---@field GetFollowState:fun():bool
+---@field IsDriverShootingState:fun():bool
+---@field OnRep_FollowPawn:fun()
+---@field SendServerMoveToClient:fun(ServerLocation:FVector_NetQuantize100,ServerRotator:FVector_NetQuantizeNormal,ServerLinearVelocity:FVector_NetQuantize100,ServerAngularVelocity:float)
+---@field ServerBrakeEnd:fun()
+---@field BrakeEnd:fun()
+---@field ServerGetUp:fun()
+---@field GetUp:fun()
+---@field OnRep_MyriapodDead:fun()
+---@field DisablePawnCollision:fun()
+---@field HandleOnVehicleHealthStateChanged:fun(InVehicleHealthState:ESTExtraVehicleHealthState)
+---@field OnExitingVehicleOnServer:fun()
+---@field OnEnteringVehicleOnServer:fun(IsSucc:bool)
+---@field OnServerExitVehicle:fun(InCharacter:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field OnServerEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,bSuccess:bool)
+---@field SetPlayerEnterVelocity:fun()
+---@field ClientEnterVehicle:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,IsSucc:bool)
+---@field PostOnPlayerActiveRegionsChangedBP:fun(bEnter:bool)
+---@field SendClient_ApplyImpluse:fun(Dir:EHitDir)
+---@field GetRotationInputDir:fun():FVector
+---@field ServerSetHandBrake:fun(rate:float)
+---@field SetBoosting:fun(bEnalbed:bool)
+---@field SetHandBrake:fun(rate:float)
+---@field MoveUp:fun(rate:float)
+---@field StopMyriapodCallingByPlayer:fun()
+---@field MyriapodCallingByPlayer:fun(player:ASTExtraCharacter)
+---@field ModifyMyriapodMaxSpeedScale:fun(InScale:float)
+---@field BroadcastClient_TakeDamage:fun(Damage:float,DamageEvent:FDamageEvent,DamageInstigatorPawn:APawn,IsHeadShotDamage:bool)
+---@field GetBodyShapeComponent:fun():UBoxComponent
+---@field CacheInitialMeshOffset:fun(MeshRelativeLocation:FVector,MeshRelativeRotation:FRotator)
+---@field SetReplicateMovement:fun(bInReplicateMovement:bool)
+---@field OnRep_ReplicatedBasedMovement:fun()
+---@field GetBaseTranslationOffset:fun():FVector
+---@field IsJumpProvidingForce:fun():bool
+---@field K2_UpdateCustomMovement:fun(DeltaTime:float)
+---@field K2_OnMovementModeChanged:fun(PrevMovementMode:EMovementMode,NewMovementMode:EMovementMode,PrevCustomMode:uint8,NewCustomMode:uint8)
+---@field OnTakingDamage:fun(HitActor:AActor,HitInstigator:AActor,HitInfo:FHitResult,ImpulseDir:FVector,Damage:float,DamageEvent:FDamageEvent)
+---@field OnWalkingOffLedge:fun(PreviousFloorImpactNormal:FVector,PreviousFloorContactNormal:FVector,PreviousLocation:FVector,TimeDelta:float)
+---@field OnLanded:fun(Hit:FHitResult)
+---@field OnJumped:fun()
+---@field OnLaunched:fun(LaunchVelocity:FVector,bXYOverride:bool,bZOverride:bool)
+---@field RPC_Client_ApplyVelocityOnServerHit:fun(Velocity:FVector)
+---@field LaunchCharacter:fun(LaunchVelocity:FVector,bXYOverride:bool,bZOverride:bool)
+---@field CanJumpInternal:fun():bool
+---@field CanJump:fun():bool
+---@field StopJumping:fun()
+---@field Jump:fun()
+---@field IsPlayingRootMotion:fun():bool
+---@field BaseTranslationOffset FVector
+---@field BaseRotationOffset FQuat
+---@field bInBaseReplication bool
+---@field MyriapodVehicleMovement USTExtraMyriapodVehMovementCom
+---@field CapsuleComponent UCapsuleComponent
+---@field BasedMovement FBasedMovementInfo
+---@field ReplicatedBasedMovement FBasedMovementInfo
+---@field BodyBoxComponent UBoxComponent
+---@field HeadCapsuleComponent UCapsuleComponent
+---@field NetworkPredictionInterface TScriptInterface
+---@field ClientRootMotionParams FRootMotionMovementParams
+---@field VecBodyCollsionName ULuaArrayHelper
+---@field VecBodyCollsion ULuaArrayHelper
+---@field OnReachedJumpApex ULuaMulticastDelegateOnReachedJumpApex
+---@field MovementModeChangedDelegate ULuaMulticastDelegateMovementModeChangedDelegate
+---@field OnCharacterMovementUpdated ULuaMulticastDelegateOnCharacterMovementUpdated
+---@field ReplicatedMovementMode uint8
+---@field bClientCheckEncroachmentOnNetUpdate uint8
+---@field IgnoreCheckCanSetBase bool
+---@field RepMaxSpeedScale float
+---@field CallingPlayerLocOffset FVector
+---@field CallingPlayerLocBlackboardKeyName FName
+---@field IsCallingByPlayerBlackboardKeyName FName
+---@field PlayerEnterVelocityRate float
+---@field PlayerEnterVelocityDelay float
+---@field MinAddEnterVelocity float
+---@field PlayerEnterVelocity FVector
+---@field UseServerCtr bool
+---@field HorseLaunchSpeedCooldownTime float
+---@field Myriapodaicontroller AAIController
+---@field FallDownUpTime float
+---@field bTakingDamageWhenLanding uint8
+---@field bClientUpdating uint8
+---@field bClientWasFalling uint8
+---@field bPressedJump uint8
+---@field bSimGravityDisabled uint8
+---@field bWasJumping uint8
+---@field DamageFactorWhenLanding float
+---@field SpeedLostFactorWhenLanding float
+---@field DamageVelocityZWhenLanding float
+---@field JumpKeyHoldTime float
+---@field JumpForceTimeRemaining float
+---@field ProxyJumpForceStartedTime float
+---@field JumpMaxHoldTime float
+---@field JumpMaxCount int32
+---@field JumpCurrentCount int32
+---@field HearRadius float
+---@field MaxFallSpeedZ float
+---@field bThrowPlayerOutWhenInWater uint8
+---@field bResponsesPlayerCallingWhenInWater uint8
+---@field EnterWater ULuaMulticastDelegateEnterWater
+---@field InWaterDepth float
+---@field MyriapodApplyImpluseDelegate ULuaMulticastDelegateMyriapodApplyImpluseDelegate
+---@field MyriapodDiedDelegate ULuaMulticastDelegateMyriapodDiedDelegate
+---@field MyriapodFallDownDelegate ULuaMulticastDelegateMyriapodFallDownDelegate
+---@field MyriapodSwitchToAIController ULuaMulticastDelegateMyriapodSwitchToAIController
+---@field MyriapodBackFromAIController ULuaMulticastDelegateMyriapodBackFromAIController
+---@field fSerioueInjuredHPPercent float
+---@field bSerioueInjury bool
+---@field bDead bool
+---@field bMyriapodFallDown bool
+---@field fBrakeAnimHighSpeed float
+---@field fBrakeAnimMidSpeed float
+---@field fHighSpeedBrakeAnimTime float
+---@field fMidSpeedBrakeAnimTime float
+---@field fCanStopHighSpeedBrakeAnimTime float
+---@field fCanStopMidSpeedBrakeAnimTime float
+---@field MaxMoveSpeed float
+---@field SpeedCheckDeltaTime float
+---@field MaxSpeedOverflowTimes int32
+---@field MinAllowJumpSeconds float
+---@field bUseJumpVelocityUpdateJumpTime bool
+---@field SpeedCheckThreshold float
+---@field FallingMaxTime float
+---@field bDSCorrectSimulate bool
+---@field fDSCorrectTimer float
+---@field AllowMaxDiatanceSqAtServer float
+---@field bUseMovementFloorDir bool
+---@field LegBoneNames ULuaArrayHelper
+---@field NotifyAkEventMap ULuaMapHelper
+---@field Sfx_EnterWater UAkAudioEvent
+---@field Sfx_CallByCharacter UAkAudioEvent
+---@field Sfx_Whistle UAkAudioEvent
+---@field MaterialSwitchGroup FString
+---@field NotifyMaterialMap ULuaMapHelper
+---@field NotifySurfaceMap ULuaMapHelper
+---@field bUpdateCollsionByState bool
+---@field ProneCapsuleHalfHeight float
+---@field ProneBodyBoxHeight float
+---@field bDriverShoot bool
+---@field bFollowPawn bool
+---@field bBehaviorTreeState bool
+---@field CacheDustFx UParticleSystem
+---@field CacheMaterial UPhysicalMaterial
+---@field fGetDustFxInterval float
+---@field FootEffectArray ULuaArrayHelper
+---@field SwimPs UParticleSystem
+---@field MyriapodFootName ULuaArrayHelper
+---@field WaterEffectBoneName FName
+---@field SwimEffectBoneName FName
+---@field fLastLandTime float
+---@field fJumpCD float
+---@field bOpenMovementTickBigWorld float
+---@field BigWorldVirtualControlNotAcceptRepMovement bool
+---@field bCanCallByPlayer bool
+---@field fMaxCallDisSquared2D float
+---@field fMoveSucceedMaxDisSquared2DToTarget float
+---@field CurStateType EHorseBehaviorType
+---@field fExitBehaviorTreeSpeedRemain float
+---@field EnvReponseComponent UMyriapodEnvReponseComponent
+---@field fDriverLostControllerTimeOut float
+---@field fDustFxUpdateMinSpeed float
+---@field bEnableMoveBaseModify bool
+---@field BasicMoveAntiCheat UBasicMoveAntiCheat
+---@field EngineEffectName FName
+---@field bServerTrailerLocChanged bool

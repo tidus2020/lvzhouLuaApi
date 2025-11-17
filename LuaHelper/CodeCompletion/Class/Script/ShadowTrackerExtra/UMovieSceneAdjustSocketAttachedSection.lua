@@ -1,0 +1,2 @@
+---@class UMovieSceneAdjustSocketAttachedSection:UMovieScene3DAttachSection
+---@field CustomParamMatchName FName

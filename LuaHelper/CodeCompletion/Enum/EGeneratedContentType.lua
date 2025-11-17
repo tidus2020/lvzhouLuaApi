@@ -1,0 +1,5 @@
+---@class EGeneratedContentType
+---@field ProcGen_None int32
+---@field ProcGen_GeneratedByDeci int32
+---@field ProcGen_GeneratedHLOD int32
+---@field Count int32

@@ -1,0 +1,14 @@
+---@class FAIScriptConfig_TabRes
+---@field ID int32
+---@field ScriptName FString
+---@field TileTypes_a ULuaArrayHelper
+---@field PlayLocAreas FString
+---@field PlayNonLocAreas FString
+---@field IsPlayerCrossingBridge int32
+---@field NoOthersAreas FString
+---@field NoPlayerDistCheck int32
+---@field AINumLimit_a ULuaArrayHelper
+---@field IsPlayerOutOfCircle int32
+---@field HasPlayerKilledAI int32
+---@field IsPlayerInVehicle int32
+---@field NoVehicleDistCheck int32

@@ -1,0 +1,3 @@
+---@class UBTDecorator_DoesHitPlayerJustNow:UBTDecorator
+---@field TargetBlackboardKey FBlackboardKeySelector
+---@field InValidTimeInterval float

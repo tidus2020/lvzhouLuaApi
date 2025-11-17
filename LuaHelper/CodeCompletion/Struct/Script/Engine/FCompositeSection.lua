@@ -1,0 +1,5 @@
+---@class FCompositeSection
+---@field SectionName FName
+---@field StartTime_DEPRECATED float
+---@field NextSectionName FName
+---@field MetaData ULuaArrayHelper

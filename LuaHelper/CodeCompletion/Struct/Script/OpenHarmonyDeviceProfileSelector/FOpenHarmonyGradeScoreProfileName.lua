@@ -1,0 +1,3 @@
+---@class FOpenHarmonyGradeScoreProfileName
+---@field ProfileName FString
+---@field Score int32

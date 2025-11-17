@@ -1,0 +1,12 @@
+---@class ULobbyModelCarplateShowEntity:ULobbyModelCommonItemShowEntity
+---@field ClearEntity:fun()
+---@field SetBackCarPlateOffset:fun(SocketTrans:FTransform)
+---@field SetFrontCarPlateOffset:fun(SocketTrans:FTransform)
+---@field CreateAndApplyOnePlateMeshComp:fun(battleItemHandleBase:UBackpackLobbyItemHandle,MeshObj:UObject,fatherComp:USceneComponent,SocketName:FName,SocketTrans:FTransform):UMeshComponent
+---@field GetBackCarplateMeshObjByHandle:fun(battleItemHandleBase:UBackpackLobbyItemCarplateHandle):UObject
+---@field GetFrontCarplateMeshObjByHandle:fun(battleItemHandleBase:UBackpackLobbyItemCarplateHandle):UObject
+---@field ApplyMeshComp:fun(battleItemHandleBase:UBattleItemHandleBase,fatherComp:USceneComponent,fatherEntity:ULobbyModelShowEntity,SocketName:FName)
+---@field FrontMeshComponent UMeshComponent
+---@field BackMeshComponent UMeshComponent
+---@field NamTBColor FSlateColor
+---@field NamTBFontInfo FSlateFontInfo

@@ -1,0 +1,6 @@
+---@class FVarNodeData
+---@field Name FString
+---@field Type FString
+---@field Value FString
+---@field NameWeakIndex int32
+---@field ValueWeakIndex int32

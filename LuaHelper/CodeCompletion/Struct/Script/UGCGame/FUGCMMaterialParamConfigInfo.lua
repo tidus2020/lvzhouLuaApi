@@ -1,0 +1,6 @@
+---@class FUGCMMaterialParamConfigInfo
+---@field bHasTexScale bool
+---@field bHasRoughtness bool
+---@field bHasMetallic bool
+---@field bHasEmissive bool
+---@field bHasOpacity bool

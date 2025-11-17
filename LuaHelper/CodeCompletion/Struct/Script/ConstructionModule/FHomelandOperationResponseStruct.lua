@@ -1,0 +1,7 @@
+---@class FHomelandOperationResponseStruct
+---@field HomeID uint64
+---@field OperatorUID uint64
+---@field result uint8
+---@field bBlueprintConstruct bool
+---@field nSequenceId int32
+---@field OperationList ULuaArrayHelper

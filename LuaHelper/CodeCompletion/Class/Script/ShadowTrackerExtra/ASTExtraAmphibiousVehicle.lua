@@ -1,0 +1,19 @@
+---@class ASTExtraAmphibiousVehicle:ASTExtraWheeledVehicle
+---@field SendServerIntoWater:fun(InWaterLocation:FVector)
+---@field OnUpdateEffects:fun()
+---@field GetRotationInputDir:fun():FVector
+---@field BoostModifier float
+---@field FloatingVehicleMovement USTExtraFloatingVehicleMovementComponent
+---@field Sfx_WaterLoop UAkAudioEvent
+---@field Sfx_WaterEngineLoop UAkAudioEvent
+---@field InWaterSfxLoop FSTExtraVehicleSfxLoop
+---@field WaterEngineSfxLoop FSTExtraVehicleSfxLoop
+---@field InOutSoundCD float
+---@field RepUseSyncatClient bool
+---@field WaterEffectSpeedThreshold float
+---@field VehicleWaterEffect FName
+---@field bEnableMovingEffect bool
+---@field MovingEffectName FName
+---@field DisableBuoyancyDistance int32
+---@field DisableBuoyancyTickInLowPlatform bool
+---@field DisableBuoyancyPlatformLevel uint8

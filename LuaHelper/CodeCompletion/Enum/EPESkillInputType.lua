@@ -1,0 +1,3 @@
+---@class EPESkillInputType
+---@field E_PESKILL_INPUTTYPE_Trigger int32
+---@field E_PESKILL_INPUTTYPE_PressAndRelease int32

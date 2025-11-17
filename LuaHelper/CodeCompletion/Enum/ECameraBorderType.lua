@@ -1,0 +1,5 @@
+---@class ECameraBorderType
+---@field HighestPos int32
+---@field TopReboundEdge int32
+---@field BottomReboundEdge int32
+---@field LowestPos int32

@@ -1,0 +1,6 @@
+---@class UEntityAntiCheatComponent:UActorComponent
+---@field bVerifyClientHitAndBullet bool
+---@field bVerifyClientMuzzle bool
+---@field VictimShootVerify FShootVerifyConfig
+---@field VictimCollision UPhysicsAsset
+---@field AcGeomData FAcBoneGeomsData

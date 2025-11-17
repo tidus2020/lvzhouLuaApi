@@ -1,0 +1,6 @@
+---@class EMobNetRelevantType
+---@field EMobNetRelevantType_All int32
+---@field EMobNetRelevantType_OwnerOnly int32
+---@field EMobNetRelevantType_Friend int32
+---@field EMobNetRelevantType_None int32
+---@field ENetRelevantType_Max int32

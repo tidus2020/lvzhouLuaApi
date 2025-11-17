@@ -1,0 +1,33 @@
+---@class UAvatarActionEffectsBase:UObject
+---@field SetWhenLeaveCurrentStateCanBeInterrupted:fun(InWhenLeaveCurrentStateCanBeInterrupted:int32)
+---@field GetWhenLeaveCurrentStateCanBeInterrupted:fun():int32
+---@field StopSound:fun()
+---@field PlaySound:fun()
+---@field StopEffect:fun()
+---@field PlayEffect:fun(InSocket:FName)
+---@field SetIsActive:fun(InIsActive:bool)
+---@field IsActive:fun():bool
+---@field ForceCancelAction:fun()
+---@field CanDirectCancelAction:fun():bool
+---@field CanDoAction:fun():bool
+---@field DirectCancelAction:fun(bSound:bool,bParticle:bool)
+---@field CancelAction:fun(bSound:bool,bParticle:bool)
+---@field ReDoAction:fun(bSound:bool,bParticle:bool,bEffecting:bool)
+---@field DoAction:fun(bSound:bool,bParticle:bool,InSocket:FName)
+---@field SetCurrentState:fun(InCurrentType:int32)
+---@field GetCurrentState:fun():int32
+---@field Init:fun(InAvatarActionEffectsManager:UAvatarActionEffectsManager,InSlotID:int32,InWhenLeaveCurrentStateCanBeInterrupted:int32,InDelaySeconds:float)
+---@field GetAvatarActionEffectsManager:fun():UAvatarActionEffectsManager
+---@field CurrentState int32
+---@field CurrentSlotID int32
+---@field AvatarActionEffectsManager UAvatarActionEffectsManager
+---@field bIsActive bool
+---@field bWhenLeaveCurrentStateCanBeInterrupted bool
+---@field CurrentParticleSystemComponent UParticleSystemComponent
+---@field CurrentAkComponent UAkComponent
+---@field TimerHandle FTimerHandle
+---@field DelaySeconds float
+---@field AKAudioID int32
+---@field ForceCancelActionDelayTime float
+---@field ForceCancelActionTimerHandle FTimerHandle
+---@field CurrentSocket FName

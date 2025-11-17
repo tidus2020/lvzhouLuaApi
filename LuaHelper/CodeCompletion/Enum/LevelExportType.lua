@@ -1,0 +1,9 @@
+---@class LevelExportType
+---@field ExportType_None int32
+---@field ExportType_Landscape int32
+---@field ExportType_Obstacle int32
+---@field ExportType_Grass int32
+---@field ExportType_Brush int32
+---@field ExportType_Tree int32
+---@field ExportType_Road int32
+---@field ExportType_All int32

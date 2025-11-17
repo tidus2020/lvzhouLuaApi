@@ -1,0 +1,23 @@
+---@class AStateChangeWrapperActor:APickUpWrapperActor
+---@field GetServerTime:fun():float
+---@field AdditionalDataListChange:fun()
+---@field OnMeshRequestBack:fun(MeshPath:FSoftObjectPath)
+---@field OnRep_CurrentStateChange:fun()
+---@field OnHandleStateChange:fun()
+---@field SetWrapperDefineID:fun(StateID:int32)
+---@field SetWrapperMesh:fun(StateID:int32)
+---@field SetWrapperTimer:fun()
+---@field UpdataAdditionData:fun()
+---@field InitAdditionalData:fun(AdditionalData:ULuaArrayHelper):bool
+---@field GetMeshComponent:fun():UStaticMeshComponent
+---@field StateInfo ULuaMapHelper
+---@field AdditionalData_StateInfo FName
+---@field AdditionalData_TimeInfo FName
+---@field AdditionalData_AvatarInfo FName
+---@field EnterStateID int32
+---@field CanInitBesideHandle bool
+---@field CurrentState int32
+---@field CurrentStateEndTime float
+---@field CurrentStateLastTime float
+---@field HasInitAdditionData bool
+---@field StateTimeHandle FTimerHandle

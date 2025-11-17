@@ -1,0 +1,2 @@
+---@class UK2Node_Literal:UK2Node
+---@field ObjectRef UObject

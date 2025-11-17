@@ -1,0 +1,3 @@
+---@class UNGCondition_IsFakePossessTargetActor:USTNewbieGuideConditionBase
+---@field OnMeetTheCondition:fun(Actor:AActor)
+---@field ActorClassName FName

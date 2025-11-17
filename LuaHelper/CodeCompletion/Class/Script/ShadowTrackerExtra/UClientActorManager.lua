@@ -1,0 +1,14 @@
+---@class UClientActorManager:UActorComponent
+---@field PrintActorHandle fun(ActorHandle:FCAM_ActorHandle):FString
+---@field GetActorByHandle fun(Controller:APlayerController,ActorHandle:FCAM_ActorHandle,OutActor:AActor):bool,AActor
+---@field UnRegisterClientSimulateRelevantActor:fun(Actor:AActor):bool
+---@field RegisterClientSimulateRelevantActor:fun(Actor:AActor):bool
+---@field OnSwitchedInDS:fun()
+---@field RemoveHandleStateChangeDelegate:fun(ActorHandle:FCAM_ActorHandle,StateChangeDelegate:ULuaDelegateStateChangeDelegate)
+---@field AddHandleStateChangeDelegate:fun(ActorHandle:FCAM_ActorHandle,StateChangeDelegate:ULuaDelegateStateChangeDelegate)
+---@field DestroyClientActor:fun(ActorHandle:FCAM_ActorHandle)
+---@field SpawnClientActor:fun(SpawnActorInfo:FCAM_SpawnActorInfo):FCAM_ActorHandle
+---@field ServerSpawnActorInfoList FCAM_SpawnActorInfoList
+---@field ClientSpawnActorInfoList FCAM_SpawnActorInfoList
+---@field ActorItemList FCAM_ActorItemList
+---@field StateChangeDelegateMap ULuaMapHelper

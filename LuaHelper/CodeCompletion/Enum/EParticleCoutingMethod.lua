@@ -1,0 +1,4 @@
+---@class EParticleCoutingMethod
+---@field ST_ParticleCoutingMethod_ActiveParticles int32
+---@field ST_ParticleCoutingMethod_SpawnedParticles int32
+---@field ST_ParticleCoutingMethod_MAX int32

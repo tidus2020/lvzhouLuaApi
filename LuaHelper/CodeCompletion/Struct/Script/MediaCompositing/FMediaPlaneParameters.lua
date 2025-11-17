@@ -1,0 +1,8 @@
+---@class FMediaPlaneParameters
+---@field Material UMaterialInterface
+---@field TextureParameterName FName
+---@field bFillScreen bool
+---@field FillScreenAmount FVector2D
+---@field FixedSize FVector2D
+---@field RenderTexture UTexture
+---@field DynamicMaterial UMaterialInstanceDynamic

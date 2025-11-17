@@ -1,0 +1,2 @@
+---@class FDataTableColumnRelationQuery
+---@field ColumnIdMap ULuaMapHelper

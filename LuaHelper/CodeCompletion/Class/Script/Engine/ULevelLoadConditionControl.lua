@@ -1,0 +1,2 @@
+---@class ULevelLoadConditionControl:UObject
+---@field PackageFName2Info ULuaMapHelper

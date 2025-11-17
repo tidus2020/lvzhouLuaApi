@@ -1,0 +1,2 @@
+---@class UPEBuffSound:UPEBuffEffectBase
+---@field BuffSoundConfig FPEBuffSoundConfig

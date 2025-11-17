@@ -1,0 +1,2 @@
+---@class UMessageTagsListReader:UObject
+---@field MessageTagList ULuaArrayHelper

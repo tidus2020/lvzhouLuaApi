@@ -1,0 +1,6 @@
+---@class EAvatarDisplayAnimType
+---@field None int32
+---@field Base int32
+---@field Add int32
+---@field Add_Adapt int32
+---@field Max int32

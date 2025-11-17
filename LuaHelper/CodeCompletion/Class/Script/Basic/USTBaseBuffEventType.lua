@@ -1,0 +1,5 @@
+---@class USTBaseBuffEventType:UObject
+---@field DoAction:fun(Context:FSTBaseBuffEventContext,SkillAction:UUTSkillAction):bool
+---@field Equals:fun(Context:FSTBaseBuffEventContext):bool
+---@field GetBuffInstance:fun(OutOwnerBuffInstance:FBuffInstancedItem):bool,FBuffInstancedItem
+---@field STBuffSystemComponent USTBaseBuffSystemComponent

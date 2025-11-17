@@ -1,0 +1,12 @@
+---@class ALaserSeekAndLockRPGBullet:ASeekAndLockRPGBullet
+---@field AutoExplodeSphereRadius float
+---@field LaserLockNearTargetDistance float
+---@field AutoExplodeVisibleAreaDegree float
+---@field PassTraceTargetMinDegree float
+---@field bAutoExplodeWhenReachTraceTarget bool
+---@field bDrawAutoExplodeSphere bool
+---@field DrawAutoExplodeSphereLifeTime float
+---@field DrawAutoExplodeSphereThickness float
+---@field CurLaserTracePosition FVector
+---@field ServerBulletSpeed FVector
+---@field LaserTraceComp ULaserSeekAndLockWeaponComponent

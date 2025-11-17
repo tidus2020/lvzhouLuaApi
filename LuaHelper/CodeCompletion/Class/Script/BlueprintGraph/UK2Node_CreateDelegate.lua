@@ -1,0 +1,3 @@
+---@class UK2Node_CreateDelegate:UK2Node
+---@field SelectedFunctionName FName
+---@field SelectedFunctionGuid FGuid

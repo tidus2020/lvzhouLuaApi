@@ -1,0 +1,4 @@
+---@class FLiftRepMovement
+---@field LocationOffset FVector_NetQuantize100
+---@field RelativeScale3D FVector_NetQuantize100
+---@field RotationOffset FRotator

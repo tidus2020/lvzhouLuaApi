@@ -1,0 +1,111 @@
+---@class ALandscapeProxy:AActor
+---@field ChangeShowWeightmap:fun()
+---@field FixPCOnlyWeightmap:fun()
+---@field FixPCOnlyWeightmapData:fun()
+---@field DebugViewLandscapeCollision:fun()
+---@field EditorApplySpline:fun(InSplineComponent:USplineComponent,StartWidth:float,EndWidth:float,StartSideFalloff:float,EndSideFalloff:float,StartRoll:float,EndRoll:float,NumSubdivisions:int32,bRaiseHeights:bool,bLowerHeights:bool,PaintLayer:ULandscapeLayerInfoObject)
+---@field ChangeLODDistributionSettingConsoleVariable:fun()
+---@field ChangeLOD0DistributionSettingConsoleVariable:fun()
+---@field ChangeLODDistanceFactor:fun(InLODDistanceFactor:float)
+---@field ChangebUseScreenSizeLOD:fun(InbUseScreenSizeLOD:bool)
+---@field BakeLandscape:fun()
+---@field SplineComponent ULandscapeSplinesComponent
+---@field LandscapeGuid FGuid
+---@field BoundingGuid FGuid
+---@field LandscapeSectionOffset FIntPoint
+---@field MaxLODLevel int32
+---@field MaxLODLevel_PC int32
+---@field LODDistanceFactor_PC float
+---@field LODStartDistance_PC float
+---@field LODFalloff_PC ELandscapeLODFalloff
+---@field LODDistanceFactor float
+---@field LODFalloff ELandscapeLODFalloff
+---@field bUseScreenSizeLOD bool
+---@field LOD0DistributionSetting float
+---@field LODDistributionSetting float
+---@field NearMaxLOD_Baked uint8
+---@field NearFactor_Baked float
+---@field NearExtent_Baked float
+---@field FarFactor_Baked float
+---@field LandscapeRoughness float
+---@field EnableImproveLOD bool
+---@field ImproveLODValues ULuaArrayHelper
+---@field NearMaxLOD uint8
+---@field NearFactor float
+---@field NearExtent float
+---@field FarFactor float
+---@field ExportLOD int32
+---@field TargetDisplayOrderList ULuaArrayHelper
+---@field TargetDisplayOrder ELandscapeLayerDisplayMode
+---@field StaticLightingLOD int32
+---@field DefaultPhysMaterial UPhysicalMaterial
+---@field StreamingDistanceMultiplier float
+---@field bCacheHeightData uint8
+---@field LandscapeMaterial UMaterialInterface
+---@field LandscapeHoleMaterial UMaterialInterface
+---@field bUsePCMaterialToGenerateCollision bool
+---@field LandscapeMaterial_ForPC UMaterialInterface
+---@field LandscapeHoleMaterial_ForPC UMaterialInterface
+---@field bOverrideGrassTypes_ForPC uint8
+---@field GrassTypes_ForPC ULuaArrayHelper
+---@field OtherMaterials ULuaMapHelper
+---@field bOverrideGrassTypes uint8
+---@field GrassTypes ULuaArrayHelper
+---@field MinGrassWeightThreshold float
+---@field NegativeZBoundsExtension float
+---@field PositiveZBoundsExtension float
+---@field GrassColor_WorldMaskNoiseTexture UTexture2D
+---@field GrassColor_UVScale_WorldMaskNoise FVector2D
+---@field GrassColor_Center_WorldMaskNoise FVector2D
+---@field LandscapeFlattenMaterial UMaterialInterface
+---@field MaterialBakingType ELandscapeMaterialBakingType
+---@field MaterialFlattenSize int32
+---@field FlattenBorderSize int32
+---@field LandscapeComponents ULuaArrayHelper
+---@field LandscapeAOTextureDataAsset ULandscapeAOTextureDataAsset
+---@field CollisionComponents ULuaArrayHelper
+---@field FoliageComponents ULuaArrayHelper
+---@field StillUsed ULuaSetHelper
+---@field bHasLandscapeGrass bool
+---@field StaticLightingResolution float
+---@field bCastStaticShadow uint8
+---@field bCastShadowAsTwoSided uint8
+---@field bCastFarShadow uint8
+---@field LightingChannels FLightingChannels
+---@field bUseMaterialPositionOffsetInStaticLighting uint8
+---@field bRenderCustomDepth uint8
+---@field CustomDepthStencilValue int32
+---@field bIsMovingToLevel uint8
+---@field LightmassSettings FLightmassPrimitiveSettings
+---@field CollisionMipLevel int32
+---@field SimpleCollisionMipLevel int32
+---@field CollisionThickness float
+---@field BodyInstance FBodyInstance
+---@field bGenerateOverlapEvents uint8
+---@field bBakeMaterialPositionOffsetIntoCollision uint8
+---@field bUseHoleConsistent uint8
+---@field EditorCachedLayerInfos_DEPRECATED ULuaArrayHelper
+---@field ReimportHeightmapFilePath FString
+---@field EditorLayerSettings ULuaArrayHelper
+---@field ExtraHeightmapNumber int32
+---@field NoWeightBlendMaskNumber int32
+---@field HeightmapNameSet ULuaSetHelper
+---@field MaskNameSet ULuaSetHelper
+---@field VisibleHeightmapNameSet ULuaSetHelper
+---@field NoWeightBlendMaskNameSet ULuaSetHelper
+---@field LockedHeightmapNameSet ULuaSetHelper
+---@field ColorMaskList ULuaArrayHelper
+---@field VisibilityLayerNameSet ULuaSetHelper
+---@field ComponentSizeQuads int32
+---@field SubsectionSizeQuads int32
+---@field NumSubsections int32
+---@field bUsedForNavigation uint8
+---@field bMobileMultiLayers uint8
+---@field NavigationGeometryGatheringMode ENavDataGatheringMode
+---@field MaxPaintedLayersPerComponent int32
+---@field bUseLandscapeForCullingInvisibleHLODVertices bool
+---@field LayerTextureParameterMapping ULuaMapHelper
+---@field DeformComponentMap ULuaMapHelper
+---@field DeformWeightTileMap ULuaArrayHelper
+---@field DeformWeightData ULuaArrayHelper
+---@field DeformWeightMsg FString

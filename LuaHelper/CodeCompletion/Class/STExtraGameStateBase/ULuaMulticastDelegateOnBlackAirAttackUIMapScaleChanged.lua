@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBlackAirAttackUIMapScaleChanged
+---@field Add:fun(Callback:fun(MapScale:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(MapScale:float),DelegateWrapper:UObject)

@@ -1,0 +1,12 @@
+---@class UUTSkillCD_EnergyOfSkill:UUTSkillCDBase
+---@field GetCurrentPercent:fun():float
+---@field SetCurEnergy:fun(InNewCD:float)
+---@field RefreshEnergy:fun():float
+---@field GetDeltaEnergy:fun():float
+---@field GetCurrentEnergyWithNoRefresh:fun():float
+---@field GetCurrentEnergy:fun():float
+---@field InitEnergy float
+---@field MaxEnergy float
+---@field CurEnergy float
+---@field DeltaEnergy float
+---@field UseSkillCDScale bool

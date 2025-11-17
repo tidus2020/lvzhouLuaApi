@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnCustomAirdropLocationModify
+---@field Add:fun(Callback:fun(OriginalAirdropLocation:FVector,ReturnValue:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(OriginalAirdropLocation:FVector,ReturnValue:FVector),DelegateWrapper:UObject)

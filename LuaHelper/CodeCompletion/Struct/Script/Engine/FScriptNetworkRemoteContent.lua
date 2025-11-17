@@ -1,0 +1,3 @@
+---@class FScriptNetworkRemoteContent
+---@field Content ULuaArrayHelper
+---@field ContentNumBits int32

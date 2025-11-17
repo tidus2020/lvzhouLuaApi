@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnESPlayerFinishLoginDelegate
+---@field Add:fun(Callback:fun(PlayerController:APlayerController),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerController:APlayerController),DelegateWrapper:UObject)

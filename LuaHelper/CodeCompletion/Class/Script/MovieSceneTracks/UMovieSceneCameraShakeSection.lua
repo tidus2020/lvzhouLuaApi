@@ -1,0 +1,6 @@
+---@class UMovieSceneCameraShakeSection:UMovieSceneSection
+---@field ShakeData FMovieSceneCameraShakeSectionData
+---@field ShakeClass_DEPRECATED UClass
+---@field PlayScale_DEPRECATED float
+---@field PlaySpace_DEPRECATED ECameraAnimPlaySpace
+---@field UserDefinedPlaySpace_DEPRECATED FRotator

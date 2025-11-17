@@ -1,0 +1,6 @@
+---@class FSpecialMachineConfig
+---@field Material UMaterialInterface
+---@field MeshMatList FWeaponMatParamList
+---@field stMesh UStaticMesh
+---@field skMesh USkeletalMesh
+---@field SpecialMachineCondition FNetRoleAndQualitySelector

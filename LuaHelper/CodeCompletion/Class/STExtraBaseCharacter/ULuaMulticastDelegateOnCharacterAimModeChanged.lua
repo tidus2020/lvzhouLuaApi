@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCharacterAimModeChanged
+---@field Add:fun(Callback:fun(PlayerCameraMode:EPlayerCameraMode),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerCameraMode:EPlayerCameraMode),DelegateWrapper:UObject)

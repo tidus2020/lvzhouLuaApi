@@ -1,0 +1,5 @@
+---@class UCustomScrollBoxSlot:UPanelSlot
+---@field SetHorizontalAlignment:fun(InHorizontalAlignment:EHorizontalAlignment)
+---@field SetPadding:fun(InPadding:FMargin)
+---@field Padding FMargin
+---@field HorizontalAlignment EHorizontalAlignment

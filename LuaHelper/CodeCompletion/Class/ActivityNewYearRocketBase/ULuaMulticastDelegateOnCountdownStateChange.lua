@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCountdownStateChange
+---@field Add:fun(Callback:fun(bStartOrStop:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(bStartOrStop:bool),DelegateWrapper:UObject)

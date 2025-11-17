@@ -1,0 +1,11 @@
+---@class UUAESkillAction_ReplaceCharAnim:UUAESkillAction
+---@field bNeedSyncLoad bool
+---@field AnimDataList ULuaArrayHelper
+---@field JumpAnimDataList ULuaArrayHelper
+---@field DynamicLoadinigAnimEditList ULuaArrayHelper
+---@field AnimAdditiveTPPMap ULuaMapHelper
+---@field AnimAdditiveFPPMap ULuaMapHelper
+---@field bShareWeaponAnimTypeConfig bool
+---@field bRemoveWhenPhaseStop bool
+---@field AnimCacheList ULuaArrayHelper
+---@field CachedAnimAssets ULuaArrayHelper

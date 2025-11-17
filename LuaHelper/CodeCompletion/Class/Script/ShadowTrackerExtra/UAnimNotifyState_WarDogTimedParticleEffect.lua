@@ -1,0 +1,2 @@
+---@class UAnimNotifyState_WarDogTimedParticleEffect:UAnimNotifyState_TimedParticleEffect
+---@field bDisabledWhenInWater bool

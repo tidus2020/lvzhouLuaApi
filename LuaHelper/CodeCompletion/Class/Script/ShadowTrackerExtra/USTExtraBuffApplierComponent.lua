@@ -1,0 +1,17 @@
+---@class USTExtraBuffApplierComponent:UActorComponent
+---@field CheckOverlapTargets:fun(ConditionIndex:int32,OutTargets:ULuaArrayHelper):ULuaArrayHelper
+---@field CheckOverlapOnce:fun()
+---@field SetIgnoreTeammate:fun(bWantsIgnore:bool)
+---@field SetIsEnableChecking:fun(enable:bool)
+---@field OverlapCheckComponnentName FString
+---@field BuffConditionArray ULuaArrayHelper
+---@field CheckPeriod float
+---@field OverlapCheckComponnent UShapeComponent
+---@field IsCheckingBlock bool
+---@field IsIgnoreThrower bool
+---@field IsRemoveBuffWhenOutRange bool
+---@field bNeedRefreshBuffInRange bool
+---@field bDisableClearBuff bool
+---@field ServerIsHeadVisibleOffsetForProne FVector
+---@field IgnoredActorClasses ULuaArrayHelper
+---@field OwnerTeamID int32

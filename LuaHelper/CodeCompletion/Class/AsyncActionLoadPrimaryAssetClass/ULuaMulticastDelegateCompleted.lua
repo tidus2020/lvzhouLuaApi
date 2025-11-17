@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateCompleted
+---@field Add:fun(Callback:fun(Loaded:UClass),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Loaded:UClass),DelegateWrapper:UObject)

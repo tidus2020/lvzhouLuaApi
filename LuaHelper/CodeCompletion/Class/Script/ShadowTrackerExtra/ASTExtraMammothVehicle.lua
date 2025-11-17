@@ -1,0 +1,50 @@
+---@class ASTExtraMammothVehicle:ASTExtraMyriapodVehicle
+---@field Dissolve:fun()
+---@field OnRep_Dissolve:fun()
+---@field UseTimeEnd:fun()
+---@field OnRep_UseTimeEnd:fun()
+---@field HandUseTimeEnd:fun()
+---@field HandDissolveVehicle:fun()
+---@field OnRep_Trample:fun()
+---@field ServerTrample:fun()
+---@field Trample:fun()
+---@field MommothMovement USTExtraMammothVehMovementCom
+---@field TrampleSkillCD float
+---@field TrampleSkillTime float
+---@field bTrampleCanUse bool
+---@field TrampleRadius float
+---@field TrampleTime float
+---@field TrampleCD float
+---@field TrampleTimeer float
+---@field TrampleSlipVehicleTime float
+---@field AngularImpulseInDegreesMin float
+---@field AngularImpulseInDegreesMax float
+---@field OutOfControlOriginAngularZSpeedInDegreeThreshold float
+---@field OutOfControlSpeedThreshold float
+---@field Configs ULuaArrayHelper
+---@field SmallMoveBoxComponent UBoxComponent
+---@field Sfx_Trample UAkAudioEvent
+---@field RecoverHPNoDamage float
+---@field fRecoverHPWhenNoDamageInTime float
+---@field fLastTakeDamageTime float
+---@field RecoverHP float
+---@field ServerMammothRecoverHPInterval float
+---@field HPRecover float
+---@field FuelRecover float
+---@field fDestroyAfterUseTimeEnd float
+---@field fDissolveVehicleAfterUseTimeEnd float
+---@field DestroyMaterialArray ULuaArrayHelper
+---@field IntensityCurve UCurveFloat
+---@field MammothVehicleSpringArm UVehicleSpringArmComponent
+---@field ModifyCameraLengthSpeed float
+---@field EnterVehicleCameraLength float
+---@field WalkCameraLength float
+---@field RunCameraLength float
+---@field CameraSwitchTime float
+---@field WalkSocketOffset FVector
+---@field RunSocketOffset FVector
+---@field InitChangeCameraLengthTime float
+---@field CameraArmCurve UCurveFloat
+---@field bUseTimeEnd bool
+---@field bDissolving bool
+---@field fUseTime float

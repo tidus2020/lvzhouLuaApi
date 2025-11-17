@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDrop
+---@field Add:fun(Callback:fun(Operation:UDragDropOperation),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Operation:UDragDropOperation),DelegateWrapper:UObject)

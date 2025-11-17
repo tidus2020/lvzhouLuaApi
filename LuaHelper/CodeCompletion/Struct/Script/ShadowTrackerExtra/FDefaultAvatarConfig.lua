@@ -1,0 +1,3 @@
+---@class FDefaultAvatarConfig
+---@field ItemID FItemDefineID
+---@field ItemHandle UClass

@@ -1,0 +1,5 @@
+---@class UConditionEffect_BlockTraceByObject:UConditionEffect_BlockCheckBase
+---@field ObjectTypeList ULuaArrayHelper
+---@field IgnoreTemplateList ULuaArrayHelper
+---@field TraceMaxLoopTime int32
+---@field bBlockCompUseBlockShootVerifyCheck bool

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegatePIOverlapSelected
+---@field Add:fun(Callback:fun(InteractBehaviorList:FInteractBehaviorList),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(InteractBehaviorList:FInteractBehaviorList),DelegateWrapper:UObject)

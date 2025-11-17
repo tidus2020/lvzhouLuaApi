@@ -1,0 +1,2 @@
+---@class UAvatarAbilityInterface:UInterface
+---@field SetCurAvatar:fun(Index:int32)

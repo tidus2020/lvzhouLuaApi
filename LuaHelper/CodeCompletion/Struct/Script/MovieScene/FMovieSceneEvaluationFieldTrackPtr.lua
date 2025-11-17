@@ -1,0 +1,3 @@
+---@class FMovieSceneEvaluationFieldTrackPtr
+---@field SequenceID FMovieSceneSequenceID
+---@field TrackIdentifier FMovieSceneTrackIdentifier

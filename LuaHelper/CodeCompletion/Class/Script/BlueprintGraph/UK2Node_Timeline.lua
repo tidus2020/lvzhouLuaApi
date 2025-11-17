@@ -1,0 +1,7 @@
+---@class UK2Node_Timeline:UK2Node
+---@field TimelineName FName
+---@field bAutoPlay uint8
+---@field TimelineGuid FGuid
+---@field bLoop uint8
+---@field bReplicated uint8
+---@field bIgnoreTimeDilation uint8

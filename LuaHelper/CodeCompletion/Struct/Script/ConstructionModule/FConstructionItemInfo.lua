@@ -1,0 +1,5 @@
+---@class FConstructionItemInfo
+---@field ItemID int32
+---@field Count int32
+---@field Luxury int32
+---@field LoadCapacity int32

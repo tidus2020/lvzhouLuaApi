@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCheckOverConstructing
+---@field Add:fun(Callback:fun(PC:ASTExtraPlayerController,BuildActor:AActor,InBuildingID:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PC:ASTExtraPlayerController,BuildActor:AActor,InBuildingID:int32),DelegateWrapper:UObject)

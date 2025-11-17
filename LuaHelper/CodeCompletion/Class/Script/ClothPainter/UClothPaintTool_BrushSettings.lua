@@ -1,0 +1,2 @@
+---@class UClothPaintTool_BrushSettings:UObject
+---@field PaintValue float

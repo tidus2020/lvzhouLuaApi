@@ -1,0 +1,3 @@
+---@class FGT_TeleportLevelChange
+---@field UnLoadLevelList ULuaArrayHelper
+---@field LoadLevelList ULuaArrayHelper

@@ -1,0 +1,2 @@
+---@class UPeakTeamBoardComponent:UShowcaseBoardModeComponent
+---@field LeastNumOfKill int32

@@ -1,0 +1,3 @@
+---@class ULevelScriptDuplicateToolSetting:UObject
+---@field SourceWorld UWorld
+---@field TargetWorld UWorld

@@ -1,0 +1,9 @@
+---@class UKismetStringTableLibrary:UBlueprintFunctionLibrary
+---@field GetMetaDataIdsFromStringTableEntry fun(TableId:FName,Key:FString):ULuaArrayHelper
+---@field GetKeysFromStringTable fun(TableId:FName):ULuaArrayHelper
+---@field GetRegisteredStringTables fun():ULuaArrayHelper
+---@field GetTableEntryMetaData fun(TableId:FName,Key:FString,MetaDataId:FName):FString
+---@field GetTableEntrySourceString fun(TableId:FName,Key:FString):FString
+---@field GetTableNamespace fun(TableId:FName):FString
+---@field IsRegisteredTableEntry fun(TableId:FName,Key:FString):bool
+---@field IsRegisteredTableId fun(TableId:FName):bool

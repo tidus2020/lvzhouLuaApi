@@ -1,0 +1,9 @@
+---@class FShowcasePawnInfo
+---@field bVisible bool
+---@field bLoadCharacterFinish bool
+---@field bLoadWeaponFinish bool
+---@field ShowcaseCharacterPawn AAvatarShowcaseCharacter
+---@field ShowcaseCharacterCom UCharacterAvatarComponent
+---@field ShowcaseWeaponActor ASTExtraShootWeapon
+---@field ShowcaseWeaponCom UWeaponAvatarComponent
+---@field ShowingWeaponAvatarID int32

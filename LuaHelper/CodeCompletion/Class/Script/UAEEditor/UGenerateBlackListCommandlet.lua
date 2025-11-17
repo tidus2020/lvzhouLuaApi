@@ -1,0 +1,1 @@
+---@class UGenerateBlackListCommandlet:UCommandlet

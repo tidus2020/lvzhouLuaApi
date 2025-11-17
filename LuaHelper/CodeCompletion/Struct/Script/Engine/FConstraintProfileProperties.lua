@@ -1,0 +1,15 @@
+---@class FConstraintProfileProperties
+---@field ProjectionLinearTolerance float
+---@field ProjectionAngularTolerance float
+---@field LinearBreakThreshold float
+---@field AngularBreakThreshold float
+---@field LinearLimit FLinearConstraint
+---@field ConeLimit FConeConstraint
+---@field TwistLimit FTwistConstraint
+---@field LinearDrive FLinearDriveConstraint
+---@field AngularDrive FAngularDriveConstraint
+---@field bDisableCollision uint8
+---@field bParentDominates uint8
+---@field bEnableProjection uint8
+---@field bAngularBreakable uint8
+---@field bLinearBreakable uint8

@@ -1,0 +1,3 @@
+---@class UFoliageType_Actor:UFoliageType
+---@field ActorClass UClass
+---@field bShouldAttachToBaseComponent bool

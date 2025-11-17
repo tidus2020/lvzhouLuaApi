@@ -1,0 +1,5 @@
+---@class ERawCurveTrackTypes
+---@field RCT_Float int32
+---@field RCT_Vector int32
+---@field RCT_Transform int32
+---@field RCT_MAX int32

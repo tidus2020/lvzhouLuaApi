@@ -1,0 +1,2 @@
+---@class BP_Dacia_BattleItemHandle_3_C:UBackpackVehicleHandle
+---@field PS_EngineStartEffect FParticleSoftWrapper

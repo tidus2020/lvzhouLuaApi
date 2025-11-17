@@ -1,0 +1,1 @@
+---@class FUGCMPackedInt32SerializerConfig

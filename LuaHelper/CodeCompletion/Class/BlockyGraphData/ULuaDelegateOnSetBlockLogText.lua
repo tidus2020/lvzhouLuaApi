@@ -1,0 +1,3 @@
+---@class ULuaDelegateOnSetBlockLogText
+---@field Add:fun(Callback:fun(Mode:EBlockyLogMsgMode,BlockSource:UBlockBase,slotId:FString,Info:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Mode:EBlockyLogMsgMode,BlockSource:UBlockBase,slotId:FString,Info:FString),DelegateWrapper:UObject)

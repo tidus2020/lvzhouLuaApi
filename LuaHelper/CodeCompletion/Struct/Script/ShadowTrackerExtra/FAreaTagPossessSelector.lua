@@ -1,0 +1,2 @@
+---@class FAreaTagPossessSelector
+---@field SpotPossessor FSpotPossessor

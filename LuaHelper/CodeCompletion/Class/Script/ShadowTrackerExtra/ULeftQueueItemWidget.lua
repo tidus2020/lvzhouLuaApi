@@ -1,0 +1,14 @@
+---@class ULeftQueueItemWidget:UUAEUserWidget
+---@field ExecuteObserverModeStatusInBlueprint:fun()
+---@field ExecuteStatusInBlueprintC:fun()
+---@field ExecuteStatusInBlueprint:fun()
+---@field SetQueueItemData:fun(RecordData:FClientFatalDamageRecordData)
+---@field HandleFinishedSwitchingAnim:fun()
+---@field HandleFinishedInitMinTimeAnim:fun()
+---@field HandleFinishedInitAnim:fun()
+---@field LeftQueueNotifyRefreshInfosHandler ULuaMulticastDelegateLeftQueueNotifyRefreshInfosHandler
+---@field CurStatus ELeftQueueItemStatus
+---@field NormalAnimationC UWidgetAnimation
+---@field SwitchingAnimationC UWidgetAnimation
+---@field bCompletePlayedMinAnimTime bool
+---@field bGlobalObserverMode bool

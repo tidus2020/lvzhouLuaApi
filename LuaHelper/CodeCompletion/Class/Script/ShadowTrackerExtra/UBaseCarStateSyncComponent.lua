@@ -1,0 +1,9 @@
+---@class UBaseCarStateSyncComponent:UActorComponent
+---@field RefreshOnrepTeamVehicleLocation:fun()
+---@field OnRep_LastTeamVehicleLocation:fun()
+---@field OnRep_TeamVehicleInfo:fun()
+---@field TeamVehicleInfo FTeamVehicleInfo
+---@field TeamVehicleMainUIName FName
+---@field CurTeamVehicleMarkerID int32
+---@field LastTeamVehicleLocation FVector
+---@field TeamVehicleIconID int32

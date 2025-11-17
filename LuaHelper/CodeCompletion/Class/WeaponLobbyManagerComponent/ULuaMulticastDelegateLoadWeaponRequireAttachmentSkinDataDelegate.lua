@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateLoadWeaponRequireAttachmentSkinDataDelegate
+---@field Add:fun(Callback:fun(SuitIndex:int32,SlotID:int32,WeaponDefineID:FItemDefineID,WeaponTargetAvatarArray:ULuaArrayHelper,InWeaponSkinBPID:int32,InAsyncReqID:int32,InWeaponAbilityBase:ULuaArrayHelper),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(SuitIndex:int32,SlotID:int32,WeaponDefineID:FItemDefineID,WeaponTargetAvatarArray:ULuaArrayHelper,InWeaponSkinBPID:int32,InAsyncReqID:int32,InWeaponAbilityBase:ULuaArrayHelper),DelegateWrapper:UObject)

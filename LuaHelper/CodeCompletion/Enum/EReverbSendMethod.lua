@@ -1,0 +1,4 @@
+---@class EReverbSendMethod
+---@field Linear int32
+---@field CustomCurve int32
+---@field Manual int32

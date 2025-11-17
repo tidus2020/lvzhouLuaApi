@@ -1,0 +1,4 @@
+---@class FAnimNode_Constraint
+---@field BoneToModify FBoneReference
+---@field ConstraintSetup ULuaArrayHelper
+---@field ConstraintWeights ULuaArrayHelper

@@ -1,0 +1,7 @@
+---@class UMaterialExpressionClamp:UMaterialExpression
+---@field Input FExpressionInput
+---@field Min FExpressionInput
+---@field Max FExpressionInput
+---@field ClampMode EClampMode
+---@field MinDefault float
+---@field MaxDefault float

@@ -1,0 +1,6 @@
+---@class EUIActionType
+---@field SelectAll int32
+---@field Delete int32
+---@field Copy int32
+---@field Cut int32
+---@field Duplicate int32

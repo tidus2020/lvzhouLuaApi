@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnBreathChange
+---@field Add:fun(Callback:fun(currentBR:float,ratioBR:float,OwnerCharacter:ACharacter,HealthStatus:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(currentBR:float,ratioBR:float,OwnerCharacter:ACharacter,HealthStatus:int32),DelegateWrapper:UObject)

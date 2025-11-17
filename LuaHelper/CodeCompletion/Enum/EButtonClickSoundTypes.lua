@@ -1,0 +1,16 @@
+---@class EButtonClickSoundTypes
+---@field None int32
+---@field Play_UI_Bnt_Confirm int32
+---@field Play_UI_Bnt_Click int32
+---@field Play_UI_Bnt_Tab int32
+---@field Play_UI_Bnt_Select int32
+---@field Play_UI_Bnt_Close int32
+---@field Play_UI_Bnt_MainMenu int32
+---@field Play_UI_Bnt_MenuOpen int32
+---@field Play_UI_Bnt_MenuClose int32
+---@field Play_UI_Bnt_StartGame int32
+---@field Play_UI_Bnt_Turn int32
+---@field Play_UI_Bnt_Set int32
+---@field Play_UI_Bnt_Hover int32
+---@field Play_UI_Bnt_Preview int32
+---@field Play_UI_Bnt_Negative int32

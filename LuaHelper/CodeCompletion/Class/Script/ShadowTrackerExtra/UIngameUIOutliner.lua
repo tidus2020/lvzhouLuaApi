@@ -1,0 +1,2 @@
+---@class UIngameUIOutliner:UWidget
+---@field SearchUWidgets:fun(filterText:FText,RootUWidget:UWidget)

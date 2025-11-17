@@ -1,0 +1,6 @@
+---@class UTexAligner:UObject
+---@field DefTexAlign ETexAlign
+---@field TAxis uint8
+---@field UTile float
+---@field VTile float
+---@field Desc FString

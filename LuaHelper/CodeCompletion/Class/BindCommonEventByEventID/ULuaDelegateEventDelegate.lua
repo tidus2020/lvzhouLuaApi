@@ -1,0 +1,3 @@
+---@class ULuaDelegateEventDelegate
+---@field Add:fun(Callback:fun(EventID:int32,ParamsInt:ULuaArrayHelper,ParamString:FString),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(EventID:int32,ParamsInt:ULuaArrayHelper,ParamString:FString),DelegateWrapper:UObject)

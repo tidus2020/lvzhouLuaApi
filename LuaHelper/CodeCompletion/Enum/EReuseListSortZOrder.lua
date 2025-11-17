@@ -1,0 +1,4 @@
+---@class EReuseListSortZOrder
+---@field None int32
+---@field Ascend int32
+---@field Descend int32

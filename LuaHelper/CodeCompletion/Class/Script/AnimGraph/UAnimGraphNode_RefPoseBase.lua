@@ -1,0 +1,2 @@
+---@class UAnimGraphNode_RefPoseBase:UAnimGraphNode_Base
+---@field Node FAnimNode_RefPose

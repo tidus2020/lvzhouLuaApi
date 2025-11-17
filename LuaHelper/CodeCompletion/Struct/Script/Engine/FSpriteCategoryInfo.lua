@@ -1,0 +1,4 @@
+---@class FSpriteCategoryInfo
+---@field Category FName
+---@field DisplayName FText
+---@field Description FText

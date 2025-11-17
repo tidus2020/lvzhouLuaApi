@@ -1,0 +1,5 @@
+---@class EVerticalTextAligment
+---@field EVRTA_TextTop int32
+---@field EVRTA_TextCenter int32
+---@field EVRTA_TextBottom int32
+---@field EVRTA_QuadTop int32

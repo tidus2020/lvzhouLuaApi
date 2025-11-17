@@ -1,0 +1,6 @@
+---@class FGameSetting_Sensibility
+---@field CameraLensSensibility int32
+---@field Sens_FreeCamera FGameSetting_Sensibility_FreeCam
+---@field Sens_Camera FGameSetting_Sensibility_Cam
+---@field Sens_Fire FGameSetting_Sensibility_Fire
+---@field Sens_Gyroscope FGameSetting_Sensibility_Gyroscope

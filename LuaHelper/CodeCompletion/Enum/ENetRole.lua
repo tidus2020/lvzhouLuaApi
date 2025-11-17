@@ -1,0 +1,6 @@
+---@class ENetRole
+---@field ROLE_None int32
+---@field ROLE_SimulatedProxy int32
+---@field ROLE_AutonomousProxy int32
+---@field ROLE_Authority int32
+---@field ROLE_MAX int32

@@ -1,0 +1,3 @@
+---@class EAIWeaponShootType
+---@field SingleShot int32
+---@field Auto int32

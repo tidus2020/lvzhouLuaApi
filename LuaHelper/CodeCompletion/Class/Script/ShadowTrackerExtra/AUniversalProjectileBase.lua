@@ -1,0 +1,58 @@
+---@class AUniversalProjectileBase:AUniversalProjectileCore
+---@field SetExplodeMarker:fun(ExplodeLoaction:FVector)
+---@field ApplyThrowDelayTime:fun(DelayTime:float,Causer:AActor,EventInstigator:AController,Params:FProjectileParams)
+---@field StartDelayExplosionWithDelayTime:fun(DelayTime:float)
+---@field BeginExplodeTimer:fun()
+---@field ReceiveExplosion:fun(ImpactResult:FHitResult)
+---@field ReceiveEndExplodeTimer:fun() @ 爆炸停止计时的额外接口（如果有延时爆炸）;生效范围：S
+---@field ReceiveBeginExplodeTimer:fun() @ 爆炸开始计时的额外接口（如果有延时爆炸）;生效范围：S
+---@field ReceivePlayExplosionEffect:fun(ExplosionTarget:FHitResult) @ 自定义爆炸范围内筛选过后碰撞接口;生效范围：S;@param FHitResult 遍历时的碰撞结果
+---@field ReceivePlayExplosionEffectToAllTarget:fun(FoundTargets:ULuaArrayHelper) @ 自定义爆炸范围内筛选过后所有碰撞结果接口;生效范围：S;@param TArray<FHitResult> 筛选后的所有碰撞结果
+---@field PlayExplosionEffect:fun(FoundTargets:ULuaArrayHelper):ULuaArrayHelper
+---@field ReceiveCustomFilter:fun(InActor:AActor):bool @ 自定义的过滤器接口;生效范围：SC;@param AActor 做过滤判断的Actor
+---@field RPC_Multicast_PlayHitEffect:fun(ImpactResult:FHitResult)
+---@field SetRotationForward:fun()
+---@field SetTrackTarget:fun(Pawn:APawn)
+---@field OnRep_TrackTarget:fun()
+---@field OnImpactSpawnActor:fun(ImpactResult:FHitResult)
+---@field OnImpactAddBuff:fun(ImpactResult:FHitResult)
+---@field Explosion:fun(ImpactResult:FHitResult)
+---@field RPC_Multicast_Explode:fun(ImpactResult:FHitResult)
+---@field ApplyDamage:fun(ImpactResult:FHitResult)
+---@field OnBulletExplosionDelegate__DelegateSignature:fun(Actors:ULuaArrayHelper)
+---@field bDisableClientSimulate bool
+---@field bNeedKeepForwardWithVelocity bool
+---@field PunctureTimes int32
+---@field HitParticle UParticleSystem
+---@field HitSound UAkAudioEvent
+---@field bAdjustHitParticleScale bool
+---@field HitParticleScale FVector
+---@field bAttachToHitActor bool
+---@field HitAddBuffClassList ULuaArrayHelper
+---@field HitSpawnActor UClass
+---@field ImpactIgnoreCamps ULuaArrayHelper
+---@field EditorParamsOverride FEditorParamsOverride
+---@field DamageValueWrapper FGameMagnitudeWrapper
+---@field DamageTypeData FRestrictedDamageTypeData
+---@field bEnableTargetTrack bool
+---@field TrackSpeed float
+---@field ExplosionTrigger EExplosionTrigger
+---@field ExplosionDelayTime float
+---@field ExplosionDamageValueWrapper FGameMagnitudeWrapper
+---@field ExplosionAddBuffClassList ULuaArrayHelper
+---@field ExplosionRadius float
+---@field Filters ULuaArrayHelper
+---@field ExplosionParticle UParticleSystem
+---@field bAdjustExplosionParticleScale bool
+---@field ExplosionParticleScale FVector
+---@field ExplosionSound UAkAudioEvent
+---@field bDestroyedAfterExplosion bool
+---@field EnableVoiceMarkerInMap bool
+---@field VoiceCheckShowTime float
+---@field VoiceCheckDis float
+---@field BounceSound UAkAudioEvent
+---@field bHasExploded bool
+---@field TrackTarget APawn
+---@field CurPunctureTimes int32
+---@field OnBulletExplosionDelegate ULuaMulticastDelegateOnBulletExplosionDelegate
+---@field bIsExplodeTimerStarted bool

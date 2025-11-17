@@ -1,0 +1,4 @@
+---@class FSwayMovePoseParams
+---@field Left FSwayBlendSample
+---@field Right FSwayBlendSample
+---@field MoveLeanInterpSpeed float

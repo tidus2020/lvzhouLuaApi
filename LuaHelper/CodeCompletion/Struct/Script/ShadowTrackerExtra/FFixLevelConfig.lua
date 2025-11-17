@@ -1,0 +1,8 @@
+---@class FFixLevelConfig
+---@field CenterPos FVector
+---@field InRadius float
+---@field OutRadius float
+---@field LevelNames ULuaArrayHelper
+---@field bCheckZDiff bool
+---@field ZDiff int32
+---@field bCheckExtraCond bool

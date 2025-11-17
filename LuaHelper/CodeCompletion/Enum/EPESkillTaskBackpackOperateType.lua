@@ -1,0 +1,5 @@
+---@class EPESkillTaskBackpackOperateType
+---@field EPESkillTaskBackpackOperateType_AddItem int32
+---@field EPESkillTaskBackpackOperateType_RemoveItem int32
+---@field EPESkillTaskBackpackOperateType_UseItem int32
+---@field EPESkillTaskBackpackOperateType_DropItem int32

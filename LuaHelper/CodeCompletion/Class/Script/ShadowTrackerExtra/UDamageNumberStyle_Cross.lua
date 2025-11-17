@@ -1,0 +1,2 @@
+---@class UDamageNumberStyle_Cross:UDamageNumberStyle
+---@field HitPerform FHitPerformData

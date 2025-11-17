@@ -1,0 +1,26 @@
+---@class UDuoActionPerformanceAvatarSubSystem:UAvatarSubSystem
+---@field PrintNodeMapInfo:fun()
+---@field GetValidTailNode:fun(InterruptPlayer:ASTExtraPlayerCharacter):FDuoActionPerformanceLinkListNode
+---@field GetTailNode:fun():FDuoActionPerformanceLinkListNode
+---@field ClearNodeMap:fun()
+---@field RemoveNodeMap:fun(InID:int32)
+---@field AddNodeMap:fun(InDuoActionPerformanceLinkListNode:FDuoActionPerformanceLinkListNode)
+---@field OnPlayerEnterFlyingFunc:fun()
+---@field PrintInfo:fun():FString
+---@field HandleEnterState:fun(InEnteredState:EPawnState)
+---@field TickSubSystem:fun(DeltaTime:float)
+---@field ReleaseSubSystem:fun()
+---@field InitSubSystem:fun(InOwnerAvatarComp:UAvatarComponent)
+---@field SpawnActorPawnRotator FRotator
+---@field CacheDuoActionPerformanceActor ADuoActionPerformance
+---@field InvitePlayerTime float
+---@field SuccessfulPerformanceTime float
+---@field ActivateDuoActionPerformanceTime float
+---@field WhoInviteMe ASTExtraPlayerCharacter
+---@field InviteWho ASTExtraPlayerCharacter
+---@field WhoDuoActionPerformanceActorInviteMe ADuoActionPerformance
+---@field WhoOverlapMe ASTExtraPlayerCharacter
+---@field WhoDuoActionPerformanceActorOverlapMe ADuoActionPerformance
+---@field PlayingDuoActionPerformanceActor ADuoActionPerformance
+---@field bForceSwitchWeapon bool
+---@field NodeMap ULuaMapHelper

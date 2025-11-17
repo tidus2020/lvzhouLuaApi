@@ -1,0 +1,8 @@
+---@class USTExtraBuffAction_Seeker_Detect:USTExtraBuffAction
+---@field TickInterval float
+---@field DetectionRadius float
+---@field ObjectTypes ULuaArrayHelper
+---@field ActorClassFilter UClass
+---@field HiderDetectedTipsID int32
+---@field DetectedParticle UParticleSystem
+---@field AttachedSocketName FName

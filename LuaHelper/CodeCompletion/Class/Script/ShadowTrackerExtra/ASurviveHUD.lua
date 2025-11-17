@@ -1,0 +1,44 @@
+---@class ASurviveHUD:AHUD
+---@field DrawWeaponAvatarOnHUD:fun()
+---@field DrawDepthOfViewInfoOnHUD:fun()
+---@field UpdateDamageNumberPar:fun()
+---@field OnAsyncLoadingFinished:fun()
+---@field CheckSupportDamageNumberEx:fun():bool
+---@field AddDamageNumberEX:fun(Damage:float,Target:AActor,Causer:AActor,DamageFlags:uint8,DamageType:uint8,DamageTypeTags:ULuaArrayHelper)
+---@field AddDamageNumber:fun(Damage:float,Target:AActor,Causer:AActor,DamageFlags:uint8,DamageType:uint8)
+---@field GetUIScale:fun():float
+---@field GetPlayerNameColorByTeamID:fun(TeamID:int32):FLinearColor
+---@field GetColorByTeamID:fun(TeamID:int32):FLinearColor
+---@field AddHitDamageText:fun(DamageStr:FString,HitTarget:AActor,IsHeadShot:bool,bIsDeadlyShot:bool,MyTeamID:int32,EnemyTeamID:int32,PlayerNumPerTeam:int32)
+---@field AddHitDamageNumber:fun(Damage:float,HitTarget:AActor,DamageTags:ULuaArrayHelper,IsHeadShot:bool,bIsDeadlyShot:bool,MyTeamID:int32,EnemyTeamID:int32,PlayerNumPerTeam:int32,bDisplayAtTargetLocation:bool)
+---@field K2_AddHitDamageNumber:fun(Damage:float,HitTarget:AActor,ConfigIndex:int32,bIsHeadShot:bool,bLocalDamage:bool)
+---@field AddHitDamageUI:fun(Damage:float,IsHeadShot:bool,bIsDeadlyShot:bool)
+---@field SubStyleCrosshairHide:fun()
+---@field AddStyleCrosshairHide:fun()
+---@field SetDrawCrosshair:fun(InDrawCrossHair:bool)
+---@field EnableCrosshair:fun(bEnable:bool)
+---@field bIsWorldMapVisible uint8
+---@field MarkerPosition FVector
+---@field bShowCrosshair bool
+---@field HideCrosshairByStyleNum int32
+---@field bDrawCrosshair bool
+---@field bOverrideCrosshair bool
+---@field OverrideCrossHairComp UCrossHairComponent
+---@field HitPerform FHitPerformData
+---@field HUDMainTexture UTexture2D
+---@field CrossHairDisableTexture UTexture2D
+---@field CrossHairDisablePaintingTexture UTexture2D
+---@field HUDMainTextureViewSize float
+---@field CrossHairDisableTextureViewSize float
+---@field CrossHairDisablePaintingTextureViewSize float
+---@field HUDWidgetClassList ULuaArrayHelper
+---@field HudWidgets ULuaArrayHelper
+---@field HUDWorldMapTexture UTexture2D
+---@field HousesForRCRVisual ULuaArrayHelper
+---@field PlayerInfoExtendedString ULuaMapHelper
+---@field WorldMap FCanvasIcon
+---@field IsDrawSpread bool
+---@field DateDrawOffsetX float
+---@field HitUIIconData FWeaponHitUIIconData
+---@field ShouldShowDepthOfViewInfoOnHUD bool
+---@field ShouldShowWeaponAvatarOnHUD bool

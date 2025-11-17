@@ -1,0 +1,13 @@
+---@class FUGCCommonItem_TabRes
+---@field ItemID int32
+---@field ItemName FString
+---@field Type int32
+---@field SubType int32
+---@field ItemQuality int32
+---@field MaxCount int32
+---@field Weight int32
+---@field WeightforOrder int32
+---@field AssetPath FString
+---@field ItemBigIcon FString
+---@field ItemSmallIcon FString
+---@field ItemDesc FString

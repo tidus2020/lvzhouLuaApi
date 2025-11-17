@@ -1,0 +1,118 @@
+---@class USTExtraBallMovementComponent:UPawnMovementComponent
+---@field OnRep_PassengerAccelerateAngularVelocity:fun()
+---@field PureUpdateRotationAndAnim:fun(DeltaTime:float)
+---@field HandleOnSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field HandleOnSeatDetached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field HandleOnSeatAttached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field SetRealForwardDir:fun(NewRealForwardDir:FVector)
+---@field IsLogBallVehicle:fun():bool
+---@field IsShouldDsControl:fun():bool
+---@field HasPower:fun(NeedCheckDriver:bool,bIgnoreInWater:bool):bool
+---@field ServerUpdateInput:fun(InForwardInput:float,InRightInput:float,InCameraRationYaw:float,InHandBrakeRate:float)
+---@field UseCustomPowerMode bool
+---@field MaxForwardTorque float
+---@field MaxBackTorque float
+---@field MaxSideTorque float
+---@field SlipStiffness float
+---@field MaxAcc float
+---@field MaxAccCurve UCurveFloat
+---@field MaxAngularVel float
+---@field ReverseTorqueFactor float
+---@field ExtraGravity float
+---@field MaxForwardAngularVel float
+---@field MaxSideAngularVel float
+---@field MaxForwardAngularAcceleration float
+---@field MaxSideAngularAcceleration float
+---@field StopMovementAngularVel float
+---@field StopMovementLinearVel float
+---@field MaxStaticAngle float
+---@field ExtraGravityInPhysicsMode float
+---@field ApplyExtraGravityHeightInPhysicsMode float
+---@field SteeringSpeed float
+---@field SteeringDistThreshold float
+---@field SteeringWheelRate float
+---@field AngularDamping float
+---@field BrakeAngularDamping float
+---@field StopAngularVel float
+---@field PowerDamping float
+---@field FreeDamping float
+---@field BrakeDamping float
+---@field StopLinearVel float
+---@field StopLinearVelCurve UCurveFloat
+---@field LowSpeedThresholdTime float
+---@field StickyFrictionDamping float
+---@field SeatPoseUseBodyRotation bool
+---@field MaxForwardSeatAngle float
+---@field MaxForwardSeatAngleVel float
+---@field MaxSlideSeatAngle float
+---@field MaxSlideSeatAngleVel float
+---@field SeatAngleSpeed float
+---@field SeatAngleThreshold float
+---@field WheelRotationScale float
+---@field FindFloorDist float
+---@field FindFloorRadius float
+---@field BounceThreshold float
+---@field ClearBounceThreshold float
+---@field FloorHeight float
+---@field ServerAuthHeight float
+---@field ServerAuthLastTime float
+---@field FloorNormalZ float
+---@field TargetFloorHeight float
+---@field TargetFloorHeightRange float
+---@field AdjustUpSpeed float
+---@field AdjustDownSpeed float
+---@field MaxStaticCosTheta float
+---@field FindFloorIntervalInSleeping int32
+---@field MaxCosTheta float
+---@field MaxDownSpeed float
+---@field MaxDownVelDirZ float
+---@field MaxRaiseHeight float
+---@field ObstacleNormalZ float
+---@field ObstacleMinSpeed float
+---@field ObstacleMinHeight float
+---@field ObstacleMaxHeight float
+---@field CheckObstacleTwice bool
+---@field ReduceBounceZ bool
+---@field ReduceZFactor float
+---@field AddBounceXY bool
+---@field AddXYFactor float
+---@field ModifyContactSpeedSquare float
+---@field BallRadius float
+---@field EnterSleepTime float
+---@field PassengerAddTorqueSize float
+---@field DebugDraw bool
+---@field ForwardInputRate float
+---@field RightInputRate float
+---@field CameraRationYaw float
+---@field HandBrakeRate float
+---@field STForwardInputRate float
+---@field STRightInputRate float
+---@field STCameraRationYaw float
+---@field STHandBrakeRate float
+---@field PassengerAccelerateAngularVelocity FVector
+---@field bUseCacheStateToSleep bool
+---@field fSleepLinVelSizeSqu float
+---@field CurrentRotationYaw float
+---@field CurrentRotationYawDirty bool
+---@field CacheBodyCOM FVector
+---@field CacheAngularVelSize float
+---@field FloorHit FHitResult
+---@field FoundFloor bool
+---@field CurrentHeight float
+---@field IsEngineOn bool
+---@field LowSpeedTimer float
+---@field StickyFrictionOn bool
+---@field OwnerVehicle ASTExtraBallVehicle
+---@field VehicleSpringArm UVehicleSpringArmComponent
+---@field LastVel FVector
+---@field ServerAuthTimer float
+---@field SleepTimer float
+---@field IsBodySleeping bool
+---@field IsVehicleStatic bool
+---@field bEnableResolveStuckUseVelocity bool
+---@field fMinMoveDisSquBetweenFrames float
+---@field fApplyVelocitySize float
+---@field ContinuousStuckInterval float
+---@field ContinuousStuckTimeBeforeResoving float
+---@field MovablePlatformAdapterTemplate UClass
+---@field MovablePlatformAdapter UMovablePlatformVehBaseAdapter

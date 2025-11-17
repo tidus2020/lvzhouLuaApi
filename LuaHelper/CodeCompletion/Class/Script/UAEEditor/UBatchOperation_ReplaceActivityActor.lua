@@ -1,0 +1,1 @@
+---@class UBatchOperation_ReplaceActivityActor:UBatchOperationCommandlet

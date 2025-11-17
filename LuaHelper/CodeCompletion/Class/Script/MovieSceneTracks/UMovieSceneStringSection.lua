@@ -1,0 +1,2 @@
+---@class UMovieSceneStringSection:UMovieSceneSection
+---@field StringCurve FStringCurve

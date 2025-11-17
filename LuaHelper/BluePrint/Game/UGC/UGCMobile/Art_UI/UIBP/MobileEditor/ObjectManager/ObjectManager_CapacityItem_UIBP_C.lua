@@ -1,0 +1,12 @@
+---@class ObjectManager_CapacityItem_UIBP_C:UUAEUserWidget
+---@field CanvasPanel_Current UCanvasPanel
+---@field CanvasPanel_Select UCanvasPanel
+---@field CheckBox_CapacitySelect UCheckBox
+---@field ComboBox_BP ComboBox_BP_C
+---@field ComboBox_Group_BP ComboBox_Group_BP_C
+---@field Image_ShapIcon UImage
+---@field NewButton_Select UNewButton
+---@field Text_CapacityCurrentNum UTextBlock
+---@field TextBlock_CapacityName UTextBlock
+---@field TextBlock_ShapeName UTextBlock
+---@field WidgetSwitcher_Style UWidgetSwitcher

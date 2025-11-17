@@ -1,0 +1,9 @@
+---@class FSuit_WearInfo
+---@field EquipedSkinList ULuaArrayHelper
+---@field EquipedPendantList ULuaArrayHelper
+---@field WeaponPendantList ULuaArrayHelper
+---@field WeaponAttachmentAvatarList ULuaArrayHelper
+---@field WeaponSkinAvatarList ULuaArrayHelper
+---@field WeaponSkinAbilityList ULuaArrayHelper
+---@field WeaponSkinAvatarListCount int32
+---@field VehicleSkinAvatarListCount int32

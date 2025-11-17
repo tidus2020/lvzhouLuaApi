@@ -1,0 +1,2 @@
+---@class FCustomBlackboardProperty_Float
+---@field Value float

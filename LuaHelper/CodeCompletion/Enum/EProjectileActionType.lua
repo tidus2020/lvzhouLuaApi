@@ -1,0 +1,4 @@
+---@class EProjectileActionType
+---@field Penetrate int32
+---@field BounceTarget int32
+---@field Homing int32

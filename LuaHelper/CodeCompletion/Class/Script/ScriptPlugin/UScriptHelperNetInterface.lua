@@ -1,0 +1,4 @@
+---@class UScriptHelperNetInterface:UObject
+---@field Disconnect fun(NetInterface:TScriptInterface):TScriptInterface
+---@field Connect fun(NetInterface:TScriptInterface,Timeout:int32):TScriptInterface
+---@field SendPacket fun():int32

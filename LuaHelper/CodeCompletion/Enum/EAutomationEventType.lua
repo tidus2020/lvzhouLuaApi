@@ -1,0 +1,4 @@
+---@class EAutomationEventType
+---@field Info int32
+---@field Warning int32
+---@field Error int32

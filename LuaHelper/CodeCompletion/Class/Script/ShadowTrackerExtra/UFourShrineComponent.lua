@@ -1,0 +1,3 @@
+---@class UFourShrineComponent:UActorComponent
+---@field GetJumpTarget:fun(CyclonePos:FVector,TargetPos:FVector,Radius:float,ManualOffset:FVector):FVector
+---@field BeastType EBeastType

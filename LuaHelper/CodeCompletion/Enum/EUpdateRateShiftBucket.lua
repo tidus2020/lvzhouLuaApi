@@ -1,0 +1,8 @@
+---@class EUpdateRateShiftBucket
+---@field ShiftBucket0 int32
+---@field ShiftBucket1 int32
+---@field ShiftBucket2 int32
+---@field ShiftBucket3 int32
+---@field ShiftBucket4 int32
+---@field ShiftBucket5 int32
+---@field ShiftBucketMax int32

@@ -1,0 +1,8 @@
+---@class FForceAdjustInf
+---@field NewLocation FVector
+---@field NewVelocity FVector
+---@field NewBase UPrimitiveComponent
+---@field NewBaseBoneName FName
+---@field bHasBase bool
+---@field bBaseRelativePosition bool
+---@field ServerMovementMode uint8

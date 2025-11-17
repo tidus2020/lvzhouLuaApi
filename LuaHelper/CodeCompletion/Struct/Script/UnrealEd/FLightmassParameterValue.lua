@@ -1,0 +1,2 @@
+---@class FLightmassParameterValue
+---@field bOverride uint8

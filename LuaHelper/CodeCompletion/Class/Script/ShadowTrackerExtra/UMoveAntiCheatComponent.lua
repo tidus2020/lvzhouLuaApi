@@ -1,0 +1,52 @@
+---@class UMoveAntiCheatComponent:UActorComponent
+---@field IsLaunchRecently:fun(MaxInterval:float):bool
+---@field OnResetTimeStampCustomMove:fun(OldTimeStamp:float)
+---@field OnResumeMoveAntiCheat:fun(InFlag:EMoveAntiCheatPauseFlag)
+---@field OnPauseMoveAntiCheat:fun(InFlag:EMoveAntiCheatPauseFlag)
+---@field RefreshRealMaxJumpHeight:fun()
+---@field K2_MoveSweepTest:fun(Start:FVector,End:FVector,TraceChannel:ECollisionChannel,OutHit:FHitResult,bSweep:bool,SphereRadius:float,PadLength:float):bool,FHitResult
+---@field OnSkillFinishedDel:fun(InStopReason:UTSkillStopReason,SkillID:int32,HasThrownGrenade:bool)
+---@field OnSkillStartDel:fun(InSkillUID:int32)
+---@field SendForceAdjust:fun(InForceAdjust:FForceAdjustInf)
+---@field SendClientVerifyInfo:fun(InClientVerifyInfo:FClientVerifyInfos)
+---@field SendShovelDataToServer:fun(InShovelData:FShovelInfo)
+---@field Ping2Server:fun(ClientInfo:FMc3ClientInfo)
+---@field Ping2Client:fun(ServerTime:FMc3IndexInfo)
+---@field DebugDrawLine:fun(Start:FVector,End:FVector)
+---@field OnPreReconnectOnServer:fun()
+---@field bUseMoveAntiCheatCheck uint8
+---@field MinMoveAntiCheatCheckIntervel float
+---@field MaxCheatTimes int32
+---@field TolerateDistanceFractor float
+---@field MaxPacketLossRate float
+---@field MinDistanceSqAtStaticColliderCheck float
+---@field MaxTotalMoveCheatTimes int32
+---@field MaxTotalPassWallTimes int32
+---@field MinMoveAntiCheatCheckIntervel2 float
+---@field bIsForceAdjustZWhenExceed bool
+---@field MaxMoveAntiCheatCheatSpeedTimes int32
+---@field MoveCheatAntiStrategy3 FMoveCheatAntiStrategy
+---@field MoveCheatAntiStrategy4 FMoveCheatAntiStrategy2
+---@field MoveCheatAntiStrategy6 FMoveCheatAntiStrategy6
+---@field MoveCheatAntiStrategy7 FMoveCheatAntiStrategy7
+---@field ClientTimeAccChecker FClientTimeAccChecker
+---@field MoveCheatAntiPlayerStuck FMoveCheatCheckPlayerStuck
+---@field MoveCheatAntiPlayerStuck2 FMoveCheatCheckPlayerStuck2
+---@field CheckMoveInputState FCheckMoveInputStateUseSixteenDir
+---@field CheckSpeedUpFromMoveComp FCheckMoveSpeedUpFromMovementComp
+---@field CharacterJumpLimitor FJumpLimitor
+---@field CharaFallMonitor FFallingMonitor
+---@field CharaFlyMonitor FFlyingMonitor
+---@field CharaCustomMoveMonitor FCustomMoveMonitor
+---@field TimeMonitor FTimeMonitor
+---@field RelSpeedInspector FRelSpeedInspector
+---@field SrvMoveLimitor FServerMoveLimitor
+---@field HighDelayDrop FHighDelayDrop
+---@field ShovelAntiCheat FShovelAntiCheat
+---@field CharacterOwner ACharacter
+---@field MaxJumpHeight float
+---@field MaxHeightMap ULuaMapHelper
+---@field CharaVaultMonitor FVaultMonitor
+---@field MoveDeltaMonitor FMoveDeltaMonitor
+---@field ServerTrustClientMonitor FServerTrustClientMonitor
+---@field TimeStampMonitor FTimeStampMonitor

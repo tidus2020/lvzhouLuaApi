@@ -1,0 +1,3 @@
+---@class UTaskAction_GetPlayerStateCache:UTaskAction_Base
+---@field PlayerKeyParama UTaskParamBase
+---@field BBKeySelector FTaskBlackboardKeySelector

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnScopeFadeStateChange
+---@field Add:fun(Callback:fun(IsFadeOut:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(IsFadeOut:bool),DelegateWrapper:UObject)

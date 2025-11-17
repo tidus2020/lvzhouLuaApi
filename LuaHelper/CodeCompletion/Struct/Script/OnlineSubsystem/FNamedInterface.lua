@@ -1,0 +1,3 @@
+---@class FNamedInterface
+---@field InterfaceName FName
+---@field InterfaceObject UObject

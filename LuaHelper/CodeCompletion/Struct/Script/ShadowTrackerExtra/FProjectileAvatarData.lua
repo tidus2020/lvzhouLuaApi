@@ -1,0 +1,4 @@
+---@class FProjectileAvatarData
+---@field AvatarID int32
+---@field AbilityIDs ULuaArrayHelper
+---@field LoadedAssets ULuaArrayHelper

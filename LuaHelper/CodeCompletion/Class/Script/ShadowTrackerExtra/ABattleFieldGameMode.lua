@@ -1,0 +1,23 @@
+---@class ABattleFieldGameMode:ABattleRoyaleGameModeTeam
+---@field CanAddAdditionalEffect:fun(InTargetCharacter:ASTExtraBaseCharacter):bool
+---@field HandleWeaponAdditionalData:fun(WeaponAvatarComponent:UWeaponAvatarComponent,InWeaponHandle:UBattleItemHandleBase)
+---@field HandleWeaponOrAttachmentOriginSkin:fun(WeaponAvatarComponent:UWeaponAvatarComponent,OrigniSkin:UBattleItemHandleBase,AvatarSkin:UBattleItemHandleBase)
+---@field SetPlayerLocationNearToBoxActor:fun(BoxActor:AActor,BoxSize:FVector,NewPlayer:AController)
+---@field SetPlayerLocationNearToTeammate:fun(TeammateCharacter:ASTExtraBaseCharacter,NewPlayer:AController)
+---@field FindPlayerStartInArray:fun(InPlayerStartArray:ULuaArrayHelper,InOrder:bool):ASTExtraPlayerStart
+---@field CheckNoHumanExist:fun():bool
+---@field ReceiveLogout:fun(Exiting:AController)
+---@field ReceivePostLogin:fun(NewPlayer:APlayerController)
+---@field CheckSideLength float
+---@field CheckLength float
+---@field MaxCheckTimes int32
+---@field RevivalMarkMaxCheckTimes int32
+---@field RevivalMarkCheckWidth float
+---@field RevivalMarkCheckLength float
+---@field RevivalMarkDeployHeight float
+---@field ComboInterval float
+---@field AssistInterval float
+---@field OnHardPointStageChangeDelegate ULuaMulticastDelegateOnHardPointStageChangeDelegate
+---@field OnAreaBattleEndDelegate ULuaMulticastDelegateOnAreaBattleEndDelegate
+---@field DataTransmissionHelperClass UClass
+---@field AllBuildingActorList ULuaArrayHelper

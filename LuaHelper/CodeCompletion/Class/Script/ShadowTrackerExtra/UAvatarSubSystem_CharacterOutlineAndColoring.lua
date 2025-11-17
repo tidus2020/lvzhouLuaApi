@@ -1,0 +1,6 @@
+---@class UAvatarSubSystem_CharacterOutlineAndColoring:UAvatarSubSystem
+---@field OnCharacterAvatarLoadFinishedEvent:fun(AsyncLoadID:int32,LoadEventFrom:UAvatarComponent)
+---@field SetMaterialValue:fun(bSetTarget:bool)
+---@field CollectAllMatData:fun()
+---@field CharacterOutlineAndColoringParam FCharacterOutlineAndColoringParam
+---@field DynamicMatInstanceArray ULuaArrayHelper

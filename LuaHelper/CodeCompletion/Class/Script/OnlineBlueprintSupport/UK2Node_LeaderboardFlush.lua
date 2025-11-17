@@ -1,0 +1,1 @@
+---@class UK2Node_LeaderboardFlush:UK2Node_BaseAsyncTask

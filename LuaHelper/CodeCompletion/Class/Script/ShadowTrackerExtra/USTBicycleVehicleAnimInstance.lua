@@ -1,0 +1,12 @@
+---@class USTBicycleVehicleAnimInstance:USTVehicleAnimInstance
+---@field BicycleVehicle ASTExtraBicycleVehicle
+---@field bTickPedals bool
+---@field ThrottleBasedSprintMap FVector2D
+---@field PedalLocationOffset_Sprint FVector
+---@field PedalRotAlphaScale float
+---@field CurrentPedalLocationOffset FVector
+---@field PedalRotAlpha float
+---@field ScaledPedalRotAlpha float
+---@field CrankShaftRot FRotator
+---@field SprintAlpha float
+---@field SprintInterpSpeed float

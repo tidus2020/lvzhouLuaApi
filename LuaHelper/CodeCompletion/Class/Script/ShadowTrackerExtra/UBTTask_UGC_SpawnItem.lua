@@ -1,0 +1,3 @@
+---@class UBTTask_UGC_SpawnItem:UBTTaskNode
+---@field SpawnItemList ULuaArrayHelper
+---@field SpawnItemByIDList ULuaArrayHelper

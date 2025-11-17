@@ -1,0 +1,14 @@
+---@class FCJFootPlacementPlantSettings
+---@field UnalignmentZoffsetStart float
+---@field UnalignmentZoffsetEnd float
+---@field SpeedThreshold float
+---@field DistanceToGround float
+---@field UnplantRadius float
+---@field UnplantAngle float
+---@field ReplantRadiusRatio float
+---@field ReplantAngleRatio float
+---@field MaxExtensionRatio float
+---@field MinExtensionRatio float
+---@field AnkleTwistReduction float
+---@field bAdjustHeelBeforePlanting bool
+---@field bAllowAnimFootGroundPenetration bool

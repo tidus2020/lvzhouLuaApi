@@ -1,0 +1,10 @@
+---@class USmokeGrenadeAssistComponent:UActorComponent
+---@field ConeAngle float
+---@field ConeLength float
+---@field CylinderRadius float
+---@field CylinderDistance float
+---@field SmokeGrenadeAssistDelegate ULuaMulticastDelegateSmokeGrenadeAssistDelegate
+---@field bShouldAddAssistCount bool
+---@field bShowDebugDraw bool
+---@field bSphereCylinderIntersection bool
+---@field bSphereConeIntersection bool

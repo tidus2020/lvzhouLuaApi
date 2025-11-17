@@ -1,0 +1,3 @@
+---@class FObjectPosHideList
+---@field RequestHideInstanceList ULuaArrayHelper
+---@field NeedHideInstanceList ULuaArrayHelper

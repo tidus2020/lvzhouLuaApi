@@ -1,0 +1,2 @@
+---@class FEventFuncListenerTrigger
+---@field ListenerTriggers ULuaArrayHelper

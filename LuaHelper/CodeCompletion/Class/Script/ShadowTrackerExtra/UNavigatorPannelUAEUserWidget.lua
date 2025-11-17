@@ -1,0 +1,34 @@
+---@class UNavigatorPannelUAEUserWidget:UUAEUserWidget
+---@field SetCompassMat:fun(InCompassMat:UMaterialInstanceDynamic)
+---@field GetPlayerLookRotation:fun():FRotator
+---@field LandscapeRotation float
+---@field offset float
+---@field width float
+---@field ChangeAlphaWidth float
+---@field DisplayRotToTextArray ULuaArrayHelper
+---@field NormalDirectionTextColor FSlateColor
+---@field SpecifiedDirectionTextColor FSlateColor
+---@field CompassMat UMaterialInstanceDynamic
+---@field HalfPix float
+---@field EdgeSnappingAngle float
+---@field CompassLenToAngleRatio float
+---@field MapMarkPositionYInCompass float
+---@field SafeZoneGuidePositionYInCompass float
+---@field materialXParameterName FName
+---@field CPPNavigatorTickRate float
+---@field DisplayCharRotation int32
+---@field MapMarkArray ULuaArrayHelper
+---@field TeamPlayerMarkerArray_Cpp ULuaArrayHelper
+---@field TeamPlayerMarkDistArray_Cpp ULuaArrayHelper
+---@field TeamPlayerMarkDistArray_Cpp_Op ULuaArrayHelper
+---@field TeamPlayer2DMarkDistArray_Cpp ULuaArrayHelper
+---@field PlayerMarker_Group UInvalidationBox
+---@field DirectionMarker_Dist UTextBlock
+---@field CanvasPanel_SafeArea UCanvasPanel
+---@field TextBlock_BigTips UTextBlock
+---@field LocalPlayerIndex_Cpp int32
+---@field bNeedChangeAlpha bool
+---@field bUseCppImplement bool
+---@field ExtraSetting FVector4
+---@field bEnableMapPinEdgeSnapping bool
+---@field TeammateIconEdgeSnappingAngle float

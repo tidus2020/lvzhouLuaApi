@@ -1,0 +1,3 @@
+---@class EReflectionSourceType
+---@field CapturedScene int32
+---@field SpecifiedCubemap int32

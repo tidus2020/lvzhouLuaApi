@@ -1,0 +1,17 @@
+---@class EWeaponAbilityRepType
+---@field NoneType int32
+---@field WeaponHitEffectType int32
+---@field WeaponKillCounter int32
+---@field WeaponKillLevel int32
+---@field WeaponAnim int32
+---@field WeaponInspect int32
+---@field WeaponAbilityRepType_Keep6 int32
+---@field WeaponAbilityRepType_Keep7 int32
+---@field WeaponAbilityRepType_Keep8 int32
+---@field WeaponAbilityRepType_Keep9 int32
+---@field WeaponAbilityRepType_Keep10 int32
+---@field WeaponAbilityRepType_Keep11 int32
+---@field WeaponAbilityRepType_Keep12 int32
+---@field WeaponAbilityRepType_Keep13 int32
+---@field WeaponAbilityRepType_Keep14 int32
+---@field WeaponAbilityRepType_Keep15 int32

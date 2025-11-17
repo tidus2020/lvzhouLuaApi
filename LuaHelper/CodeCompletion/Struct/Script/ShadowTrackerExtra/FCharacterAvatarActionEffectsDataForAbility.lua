@@ -1,0 +1,3 @@
+---@class FCharacterAvatarActionEffectsDataForAbility
+---@field OtherClothID int32
+---@field CharacterAvatarActionEffectsDataMap ULuaMapHelper

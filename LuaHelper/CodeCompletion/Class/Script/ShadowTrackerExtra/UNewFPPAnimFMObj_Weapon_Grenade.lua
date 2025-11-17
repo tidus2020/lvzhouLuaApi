@@ -1,0 +1,4 @@
+---@class UNewFPPAnimFMObj_Weapon_Grenade:UAnimFunctionModule_ObjInstance
+---@field OwnerCharacter ASTExtraBaseCharacter
+---@field ThrowState EThrowState
+---@field ThrowModeHigh float

@@ -1,0 +1,3 @@
+---@class FRTEViewTargetSensitivityInfo
+---@field ViewTargetMoveRateFree FVector
+---@field ViewTargetMoveRateNormal FVector

@@ -1,0 +1,9 @@
+---@class ULevelsCheck:UObject
+---@field LevelObject UObject
+---@field LevelType FString
+---@field LandedStreamingDis FCheckProblemFloat
+---@field LandedStreamingDisLow FCheckProblemFloat
+---@field LodNum int32
+---@field LOD1Distance float
+---@field LOD2Distance float
+---@field LevelBounds FCheckProblemVector

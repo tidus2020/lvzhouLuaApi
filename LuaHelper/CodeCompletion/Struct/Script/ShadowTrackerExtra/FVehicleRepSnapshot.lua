@@ -1,0 +1,7 @@
+---@class FVehicleRepSnapshot
+---@field Timestamp float
+---@field Location FVector_NetQuantize
+---@field Rotation FRotator
+---@field LinearVelocity FVector_NetQuantize
+---@field AngularVelocity FVector_NetQuantize
+---@field IsTeleport bool

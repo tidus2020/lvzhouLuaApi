@@ -1,0 +1,2 @@
+---@class UBTDecorator_CheckShootingPose:UBTDecorator
+---@field checkPose EAICheckShootingPoseType

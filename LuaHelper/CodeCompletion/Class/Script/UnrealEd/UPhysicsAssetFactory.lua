@@ -1,0 +1,2 @@
+---@class UPhysicsAssetFactory:UFactory
+---@field TargetSkeletalMesh USkeletalMesh

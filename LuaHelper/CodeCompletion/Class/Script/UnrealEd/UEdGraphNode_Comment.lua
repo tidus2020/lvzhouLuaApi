@@ -1,0 +1,7 @@
+---@class UEdGraphNode_Comment:UEdGraphNode
+---@field CommentColor FLinearColor
+---@field FontSize int32
+---@field bCommentBubbleVisible_InDetailsPanel uint8
+---@field bColorCommentBubble uint8
+---@field MoveMode ECommentBoxMode
+---@field CommentDepth int32

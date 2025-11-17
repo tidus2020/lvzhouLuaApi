@@ -1,0 +1,3 @@
+---@class AFlyMobAIController:AMobAIController
+---@field ResetSpawnPoint:fun(Location:FVector)
+---@field FlyPathFollowingComp UFlyPathFollowingComponent

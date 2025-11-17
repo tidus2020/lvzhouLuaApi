@@ -1,0 +1,3 @@
+---@class ULuaDelegateInterpFunc
+---@field Add:fun(Callback:fun(Output:FVector),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(Output:FVector),DelegateWrapper:UObject)

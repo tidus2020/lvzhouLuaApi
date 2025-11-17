@@ -1,0 +1,3 @@
+---@class FReplayCollectDSSwitcher_TabRes
+---@field ID int32
+---@field Enable int32

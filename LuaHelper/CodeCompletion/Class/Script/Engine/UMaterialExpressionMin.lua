@@ -1,0 +1,5 @@
+---@class UMaterialExpressionMin:UMaterialExpression
+---@field A FExpressionInput
+---@field B FExpressionInput
+---@field ConstA float
+---@field ConstB float

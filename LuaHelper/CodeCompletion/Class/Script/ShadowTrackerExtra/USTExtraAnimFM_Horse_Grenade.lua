@@ -1,0 +1,24 @@
+---@class USTExtraAnimFM_Horse_Grenade:UAnimFunctionModule_ObjInstance
+---@field BindGrenadeThrowDelegate:fun(OwnerCharacter:ASTExtraBaseCharacter,OwnWeapon:ASTExtraWeapon,bIsBind:bool)
+---@field SetNeedRefreshGrenadeAnim:fun(bIsNeed:bool)
+---@field bIsHoldGrenade bool
+---@field bIsGrenadeTypeHigh bool
+---@field bDisableChangeAnimBase bool
+---@field HorseGrenadeAnim_AimHigh UBlendSpaceBase
+---@field HorseGrenadeAnim_AimLimitHigh UBlendSpaceBase
+---@field HorseGrenadeAnim_AimLow UBlendSpaceBase
+---@field HorseGrenadeAnim_AimLimitLow UBlendSpaceBase
+---@field HorseGrenadeIdleAnim_Aim UBlendSpaceBase
+---@field HorseGrenadeIdleAnim_AimLimit UBlendSpaceBase
+---@field HorseGrenadeAimAnimUsing UBlendSpaceBase
+---@field HorseGrenadeAimAnimUsing_Dest UBlendSpaceBase
+---@field HorseGrenadeIdleAnimUsing UBlendSpaceBase
+---@field HorseGrenadeIdleAnimUsing_Dest UBlendSpaceBase
+---@field b_GrenadeAimChanged bool
+---@field HorseGrenadeAnim_StartHigh UBlendSpaceBase
+---@field HorseGrenadeAnim_StartLow UBlendSpaceBase
+---@field HorseGrenadeAnim_EndHigh UBlendSpaceBase
+---@field HorseGrenadeAnim_EndLow UBlendSpaceBase
+---@field HorseGrenadeAnim_StartUsing UBlendSpaceBase
+---@field HorseGrenadeAnim_EndUsing UBlendSpaceBase
+---@field SwitchGrenadeAimTransTime float

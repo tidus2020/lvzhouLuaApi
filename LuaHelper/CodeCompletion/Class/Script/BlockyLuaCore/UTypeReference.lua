@@ -1,0 +1,8 @@
+---@class UTypeReference:UBlueprintFunctionLibrary
+---@field GetTypeName fun(MySelf:FBlockyLuaHandle):FString
+---@field SetTypeName fun(MySelf:FBlockyLuaHandle,name:FString)
+---@field FindClass fun(name:FString):FBlockyLuaHandle
+---@field CreateTypeReference3 fun(klass:FBlockyLuaHandle,numOfPointer:int32,isRefer:bool):FBlockyLuaHandle
+---@field CreateTypeReference fun():FBlockyLuaHandle
+---@field ReleaseTypeReference fun(MySelf:FBlockyLuaHandle)
+---@field AsStub:fun(ptr:FBlockyLuaHandle):FBlockyLuaStub

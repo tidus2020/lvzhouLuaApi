@@ -1,0 +1,93 @@
+---@class UUGCMobile_RTEActorCache:UUGCMobile_RTEObject
+---@field DuplicateActors:fun(InTemplateActors:ULuaArrayHelper,OutActors:ULuaArrayHelper):bool,ULuaArrayHelper
+---@field DuplicateActor:fun(InTemplateActor:AActor):AActor
+---@field GetCombinationChildrenMaxCount:fun():int32
+---@field IsItemEnabledScale:fun(ItemId:int32):bool
+---@field IsItemEnabledRot:fun(ItemId:int32):bool
+---@field IsItemEnabledLoc:fun(ItemId:int32):bool
+---@field CheckIsActorCanAddToRTE:fun(InActor:AActor):bool
+---@field GetPersistentActors:fun():ULuaArrayHelper
+---@field LuaOnActorStateChanged:fun(InStateType:ERTEActorStateType,IsAdd:bool)
+---@field ActorCanMove:fun(InActor:AActor):bool
+---@field ActorHasNotDoFlag:fun(InActor:AActor,InNotDoMask:int32):bool
+---@field GetActorReferenceList:fun(InKey:AActor,OutRefList:ULuaArrayHelper):ULuaArrayHelper
+---@field RemoveActorReference:fun(InKey:AActor,InValue:AActor)
+---@field AddActorReference:fun(InKey:AActor,InValue:AActor)
+---@field GetActorNotDoFlag:fun(InActor:AActor):int32
+---@field GetAllActorCache:fun(InNotDoMask:int32,InIncludeEnable:bool):ULuaArrayHelper
+---@field GetAllActorList:fun(OutActorList:ULuaArrayHelper,InNotDoMask:int32,InIncludeEnable:bool)
+---@field GetMinCombineChildActorCount:fun():int32
+---@field GetClassItemMap:fun(OutMap:ULuaMapHelper):ULuaMapHelper
+---@field GetCurItemVolume:fun(InCludeDisable:bool):int32
+---@field GetCurItemActorCount:fun(InCludeDisable:bool):int32
+---@field GetCurActorCount:fun():int32
+---@field SetMaxActorExpand:fun(Count:int32)
+---@field GetMaxActorExpand:fun():int32
+---@field GetMaxActorCount:fun():int32
+---@field GetActorCapacity:fun():int32
+---@field GetCanSpawnActor:fun():int32
+---@field GetSpawnTransform:fun(OutLocation:FVector,OutRotation:FRotator,OutScale:FVector):bool,FVector,FRotator,FVector
+---@field GetAttachedCombination:fun(InActor:AActor):AUGCMobileCombinationActor
+---@field GetRootCombinationOrSelf:fun(InActor:AActor,OutRootActor:AActor):AActor
+---@field GetLinkAllActors:fun(InTargetActor:AActor,OutActorList:ULuaArrayHelper,InCludeLinkActor:bool):ULuaArrayHelper
+---@field GetBindRelationAllActors:fun(InTargetActor:AActor,OutActorList:ULuaArrayHelper,InCludeLinkActor:bool):ULuaArrayHelper
+---@field GetActorBindRelation:fun(InTargetActor:AActor):ERTEActorBindRelationType
+---@field BreakUpLink:fun(SourceActor:AActor):bool
+---@field BindActorLink:fun(SourceActorList:ULuaArrayHelper,BindTarget:AActor):ERTEBindActorResultType
+---@field MoveOutActorFromCombination:fun(InActor:AActor,MoveOutChild:bool):bool
+---@field AddActorsToCombination:fun(InCombinationActor:AUGCMobileCombinationActor,InActorList:ULuaArrayHelper,bCreateActorImage:bool):ERTEBindActorResultType
+---@field BreakUpCombination:fun(InCombinationActor:AUGCMobileCombinationActor):bool
+---@field BindActorCombination:fun(InCombineName:FName,InActorList:ULuaArrayHelper):ERTEBindActorResultType
+---@field CollectLevelActor:fun()
+---@field UpdateActorStateEffect:fun(InActor:AActor)
+---@field ActorHasState:fun(InActor:AActor,InStateType:ERTEActorStateType):bool
+---@field RemoveActorState:fun(InActor:AActor,InStateType:ERTEActorStateType,InUpdateEffect:bool)
+---@field AddActorState:fun(InActor:AActor,InStateType:ERTEActorStateType,InUpdateEffect:bool)
+---@field SetActorState:fun(InActor:AActor,InStateType:ERTEActorStateType,InUpdateEffect:bool)
+---@field IsValidInstance:fun(InInstanceID:int32):bool
+---@field GetActorItemID:fun(InActor:AActor):int32
+---@field IsSelfCreatedActor:fun(InActor:AActor,InCheckEnable:bool):bool
+---@field GetActorInstanceID:fun(InActor:AActor):int32
+---@field GetActorInfo:fun(InActor:AActor,OutActorInfo:FRTECreatedActorInfo):bool,FRTECreatedActorInfo
+---@field FindActorWithInstanceID:fun(InInstanceID:int32):AActor
+---@field GetActorEnable:fun(InActor:AActor):bool
+---@field UpdateActorEnable:fun(InActor:AActor,InEnable:bool):bool
+---@field AddActorsToScene:fun(InActorList:ULuaArrayHelper):bool
+---@field AddActorToRTEActors:fun(InActor:AActor)
+---@field AddActorToRTEActorMap:fun(InActor:AActor,InItemID:int32,InNeedCreateImage:bool):int32
+---@field RemoveTargetActor:fun(InActor:AActor,forceDel:bool,onlyRemoveCache:bool):bool
+---@field CopyTargetActorList:fun(InTemplateActors:ULuaArrayHelper,OutActors:ULuaArrayHelper,InNeedCreateImage:bool):bool,ULuaArrayHelper
+---@field CopyTargetActor:fun(InTemplateActor:AActor,InNeedCreateImage:bool):AActor
+---@field SpawnTargetActorFail:fun(InItemID:int32)
+---@field SpawnTargetActor:fun(InItemID:int32,ActorClass:UClass,InNeedCreateImage:bool):AActor
+---@field OnLoadActorWithID:fun(InItemID:int32,ActorPath:FSoftObjectPath,InNeedCreateImage:bool)
+---@field LoadActorWithID:fun(InItemID:int32,IsLoadSync:bool,InNeedCreateImage:bool):AActor
+---@field CreateActorAsync:fun(InItemID:int32,InCreateCallback:ULuaDelegateInCreateCallback,InNeedCreateImage:bool)
+---@field CreateActorSync:fun(InItemID:int32,InNeedCreateImage:bool):AActor
+---@field RelifeActor:fun(InInstanceID:int32,InItemID:int32,InActor:AActor,InActorEnable:bool):bool
+---@field GetActorCanCopy:fun(InActor:AActor):bool
+---@field GetActorCanMultiChoices:fun(InActor:AActor):bool
+---@field GetActorCanCombine:fun(InActor:AActor):bool
+---@field GetActorCanLink:fun(InActor:AActor):bool
+---@field GetItemCanCopy:fun(InItemID:int32):bool
+---@field GetItemCanMultipleChoices:fun(InItemID:int32):bool
+---@field GetItemCanCombine:fun(InItemID:int32):bool
+---@field GetItemCanMove:fun(InItemID:int32):bool
+---@field GetItemCanLink:fun(InItemID:int32):bool
+---@field GetActorVolume:fun(InActor:AActor):int32
+---@field GetItemVolume:fun(InItemID:int32):int32
+---@field bDelayCollectLevelActor bool
+---@field MaxActorCount int32
+---@field ItemTable UUAEDataTable
+---@field ItemOperateModeTable UUAEDataTable
+---@field EditorCombineActorItemID int32
+---@field EditorCombineActorClass UClass
+---@field LevelActorTagName FName
+---@field bParentActorCanUnBind bool
+---@field ActorReferenceMap ULuaMapHelper
+---@field PersistentActors ULuaArrayHelper
+---@field bBreakOldCombineIfNew bool
+---@field OldCombinationActorList ULuaArrayHelper
+---@field MinCombineChildActorCount int32
+---@field MaxCombineCount int32
+---@field CachedFuncActor UUGCM_RTEFunc_Actor

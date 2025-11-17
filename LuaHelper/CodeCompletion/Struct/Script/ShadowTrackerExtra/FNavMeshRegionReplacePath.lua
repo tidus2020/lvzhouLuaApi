@@ -1,0 +1,4 @@
+---@class FNavMeshRegionReplacePath
+---@field AgentName FName
+---@field NavMeshDataPath FString
+---@field NavLinkDataPath FString

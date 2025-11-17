@@ -1,0 +1,9 @@
+---@class FGameSetting
+---@field RoleID uint64
+---@field BasicSetting FGameSetting_BasicSetting
+---@field ArtQuality FGameSetting_ArtQuality
+---@field Operate FGameSetting_Operate
+---@field Vehicle FGameSetting_Vehicle
+---@field Sensibility FGameSetting_Sensibility
+---@field PickUp FGameSetting_PickUp
+---@field Effect FGameSetting_Effect

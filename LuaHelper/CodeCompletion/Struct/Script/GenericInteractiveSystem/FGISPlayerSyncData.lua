@@ -1,0 +1,4 @@
+---@class FGISPlayerSyncData
+---@field TriggeredTime ULuaArrayHelper
+---@field GISActorInstanceID int32
+---@field TypeID ULuaArrayHelper

@@ -1,0 +1,5 @@
+---@class UAvatarDirectorManager:UActorComponent
+---@field UnRegisterSceneDisplayDirector:fun(SceneDisplayDirector:AAvatarDisplayDirectorBase)
+---@field RegisterSceneDisplayDirector:fun(SceneDisplayDirector:AAvatarDisplayDirectorBase)
+---@field GetInstance fun(InWorldContextObject:UObject):UAvatarDirectorManager
+---@field AvatarDisplayDirectorList ULuaArrayHelper

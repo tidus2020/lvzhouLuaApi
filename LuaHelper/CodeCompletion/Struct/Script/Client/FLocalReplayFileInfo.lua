@@ -1,0 +1,15 @@
+---@class FLocalReplayFileInfo
+---@field ReplayName FString
+---@field ReplayVersion FString
+---@field DateTime int64
+---@field TotalTime float
+---@field RoomName FString
+---@field GameModeId int32
+---@field SubModeId int32
+---@field MapId int32
+---@field PlayerNum int32
+---@field FullPath FString
+---@field AllowPlay bool
+---@field Size float
+---@field ReplayFileName FString
+---@field CustomGameModeId int32

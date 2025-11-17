@@ -1,0 +1,2 @@
+---@class FUGCMUArrayParticleComponents
+---@field Data ULuaArrayHelper

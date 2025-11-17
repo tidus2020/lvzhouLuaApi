@@ -1,0 +1,3 @@
+---@class FItemHandleAttrModifyConfigNoCondition
+---@field AttrModifyItemSimple FAttrModifyItemSimple
+---@field AttrModifyItemUniqueID FString

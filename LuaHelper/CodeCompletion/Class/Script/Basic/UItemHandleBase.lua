@@ -1,0 +1,25 @@
+---@class UItemHandleBase:UObject
+---@field GetContainer:fun():TScriptInterface
+---@field GetDefineIDTypeSpecificID:fun():int32
+---@field GetDefineID:fun():FItemDefineID
+---@field GetWeakAssociationList:fun():ULuaArrayHelper
+---@field GetWeakAssociation:fun(AssIdx:int32):FItemAssociation
+---@field RemoveWeakAssociation:fun(ItemAss:FItemAssociation)
+---@field AddWeakAssociation:fun(Association:FItemAssociation)
+---@field GetAssociationMap:fun():ULuaMapHelper
+---@field RemoveAssociation:fun(Name:FName)
+---@field SetAssociation:fun(Name:FName,Association:FItemAssociation)
+---@field GetAssociationByTargetDefineID:fun(TargetDefineID:FItemDefineID):FItemAssociation
+---@field GetAssociationListByTargetType:fun(Type:int32):ULuaArrayHelper
+---@field GetAssociation:fun(Name:FName):FItemAssociation
+---@field AddAssociation:fun(Name:FName,Association:FItemAssociation)
+---@field Init:fun(InDefineID:FItemDefineID)
+---@field Count int32
+---@field MaxCount int32
+---@field bUnique bool
+---@field bStackable bool
+---@field OnWeakAssociationItemHandleChanged ULuaMulticastDelegateOnWeakAssociationItemHandleChanged
+---@field AssociationMap ULuaMapHelper
+---@field WeakAssociate ULuaArrayHelper
+---@field DefineID FItemDefineID
+---@field OwningContainer TScriptInterface

@@ -1,0 +1,3 @@
+---@class EShadowMapFlags
+---@field SMF_None int32
+---@field SMF_Streamed int32

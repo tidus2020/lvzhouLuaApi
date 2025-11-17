@@ -1,0 +1,5 @@
+---@class EMediaAudioCaptureDeviceFilter
+---@field Card int32
+---@field Microphone int32
+---@field Software int32
+---@field Unknown int32

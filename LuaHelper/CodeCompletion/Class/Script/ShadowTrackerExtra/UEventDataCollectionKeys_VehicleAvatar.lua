@@ -1,0 +1,4 @@
+---@class UEventDataCollectionKeys_VehicleAvatar:UEventDataCollectionKeys
+---@field GetVehicleObjectName fun(ReturnValue:FString)
+---@field GetNewAvatar fun(ReturnValue:FString)
+---@field GetOldAvatar fun(ReturnValue:FString)

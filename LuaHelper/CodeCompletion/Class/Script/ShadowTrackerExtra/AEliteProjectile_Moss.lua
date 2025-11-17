@@ -1,0 +1,31 @@
+---@class AEliteProjectile_Moss:AEliteProjectile
+---@field OnHitAirWall:fun()
+---@field ReceiveTriggerExplodedEffectFeedback:fun(EMPActor:AActor,Origin:FVector,InstigatedByController:AController)
+---@field ReceiveStickActorMeshChanged:fun(StickyActor:AActor)
+---@field OnInWater:fun()
+---@field DoScanEnemy:fun()
+---@field GetViewRotation:fun():FRotator
+---@field SetViewRotation:fun(InRot:FRotator)
+---@field OnRep_ViewData:fun()
+---@field IsHitInvalidActor:fun(Hit:FHitResult):bool
+---@field OnEnemyScaned:fun(EnemyList:ULuaArrayHelper)
+---@field OnOwnerPCTouchMove:fun(Pitch:float,Yaw:float,Loc:FVector2D)
+---@field ReceiveBeObserved:fun(bEnable:bool)
+---@field OnObserved:fun(bEnable:bool)
+---@field DoExplodeWithLastHitImpact:fun()
+---@field DoExplode:fun(Impact:FHitResult)
+---@field ScanEnemyDistance float
+---@field MaxScanedNum int32
+---@field ActorFilters ULuaArrayHelper
+---@field IgnoredActors ULuaArrayHelper
+---@field bEnableAutoScanEnemy bool
+---@field ScanEnemyInterval float
+---@field AutoExplodeDistance float
+---@field bCheckInWaterAfterActived bool
+---@field bCheckHitAirWall bool
+---@field CheckHitAirWallCollisionChanel ECollisionChannel
+---@field bCheckSelfMoveWhenHit bool
+---@field ExplodeOnInWater FConditionAndRestriction
+---@field ExplodeTraceAirWall FConditionAndRestriction
+---@field ViewData uint32
+---@field bActived bool

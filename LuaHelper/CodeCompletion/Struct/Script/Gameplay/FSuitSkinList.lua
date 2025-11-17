@@ -1,0 +1,6 @@
+---@class FSuitSkinList
+---@field SuitSkinList ULuaArrayHelper
+---@field currUseIndex int32
+---@field CDTime float
+---@field SuitSkinOpen bool
+---@field willUseIndexBeforeSkill int32

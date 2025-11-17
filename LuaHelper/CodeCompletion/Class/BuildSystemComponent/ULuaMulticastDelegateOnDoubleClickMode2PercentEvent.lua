@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnDoubleClickMode2PercentEvent
+---@field Add:fun(Callback:fun(percent:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(percent:float),DelegateWrapper:UObject)

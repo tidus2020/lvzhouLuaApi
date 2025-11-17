@@ -1,0 +1,3 @@
+---@class UEventDataCollectionValues_SwitchingPersonPerspective_Type:UEventDataCollectionValues
+---@field GetFPP fun(ReturnValue:FString)
+---@field GetTPP fun(ReturnValue:FString)

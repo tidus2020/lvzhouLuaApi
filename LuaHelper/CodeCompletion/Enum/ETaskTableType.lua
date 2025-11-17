@@ -1,0 +1,3 @@
+---@class ETaskTableType
+---@field ETP_PlayerTaskTable int32
+---@field ETP_SeasonChallengeTable int32

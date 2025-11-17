@@ -1,0 +1,53 @@
+---@class UMapWidgetBase:UUAEUserWidget
+---@field SetMapRotateAngle:fun(TargetAngle:float)
+---@field BroadCastOnChangeMap:fun()
+---@field ContainLine:fun(InInstanceID:int32):bool
+---@field RemoveLines:fun(InInstanceID:int32):bool
+---@field AddLines:fun(InLineData:FMapLineData)
+---@field CreatePlayerItemByPawn:fun(ItemClass:UClass,Pawn:APawn,PlayerItemZOrder:int32):UPlayerItemInMap
+---@field OnMapItemNoise:fun(isApply:bool)
+---@field SetReadyToApplyMapItemNoise:fun(isApply:bool)
+---@field OnUpdateUIMarks:fun()
+---@field GetPureLevelToMapScale:fun():float
+---@field Calculate3dTo2dPosition:fun(Pos3D:FVector):FVector2D
+---@field DrawMovePathByTrackPoints:fun(Context:FPaintContext,Tint:FLinearColor)
+---@field GetUIMarkByID:fun(inInstanceID:int32):UMapUIMarkBaseWidget
+---@field GetUIMarkIsExist:fun(inInstanceID:int32):bool
+---@field SetAirAttckVisible:fun(bShow:bool)
+---@field SetAirlineVisible:fun(bShow:bool)
+---@field SetupUIMarkRoot:fun()
+---@field BatchCanvasInvalidateCache:fun()
+---@field m_pMarkRoot UCanvasPanel
+---@field m_pMarkRoot_Batch UCanvasPanel
+---@field InvalidateBox_Batch UInvalidationBox
+---@field AllUIMarks ULuaMapHelper
+---@field UAVInfoWidgetArray ULuaArrayHelper
+---@field UAVRotWidgetArray ULuaArrayHelper
+---@field LandscapeCenterCpp FVector
+---@field LevelToMapScaleCpp float
+---@field RotateAngleCpp float
+---@field MapScaleCpp float
+---@field MapImageSizeCpp FVector2D
+---@field MapWidgetType EMapWidgetType
+---@field isMarkScaleAsDirty bool
+---@field bIsUIShowing bool
+---@field NoiseTickRate float
+---@field TranslationMax float
+---@field ScaleMax float
+---@field ShearMax float
+---@field AngleMax float
+---@field NoiseEnableTranslation bool
+---@field NoiseEnableScale bool
+---@field NoiseEnableShear bool
+---@field NoiseEnableAngle bool
+---@field PlayerItemDict ULuaMapHelper
+---@field bIsApplyMapItemNoise bool
+---@field LineLayer int32
+---@field DrawMapLines bool
+---@field MapLineList ULuaArrayHelper
+---@field bHidePlayerIconWhenDead bool
+---@field bMarkUseRotateAngleC bool
+---@field bDisableClassicAirline bool
+---@field OnMapChange ULuaMulticastDelegateOnMapChange
+---@field StaticRotateAngle float
+---@field OnMapRotateAngleSet ULuaMulticastDelegateOnMapRotateAngleSet

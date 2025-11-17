@@ -1,0 +1,5 @@
+---@class APlaneBase:ACharacter
+---@field GetLuaModule:fun():FString
+---@field LocationTolerance float
+---@field LuaPath FString
+---@field bNeedReplace bool

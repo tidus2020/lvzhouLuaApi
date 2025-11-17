@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnCarryDeadBoxDelegate
+---@field Add:fun(Callback:fun(BeCarriedDeadBox:APlayerTombBox,CarringState:ECarringState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(BeCarriedDeadBox:APlayerTombBox,CarringState:ECarringState),DelegateWrapper:UObject)

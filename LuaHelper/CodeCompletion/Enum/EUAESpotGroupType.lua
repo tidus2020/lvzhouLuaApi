@@ -1,0 +1,27 @@
+---@class EUAESpotGroupType
+---@field EUAESpotGroup_A int32
+---@field EUAESpotGroup_B int32
+---@field EUAESpotGroup_C int32
+---@field EUAESpotGroup_D int32
+---@field EUAESpotGroup_E int32
+---@field EUAESpotGroup_F int32
+---@field EUAESpotGroup_G int32
+---@field EUAESpotGroup_H int32
+---@field EUAESpotGroup_I int32
+---@field EUAESpotGroup_J int32
+---@field EUAESpotGroup_K int32
+---@field EUAESpotGroup_L int32
+---@field EUAESpotGroup_M int32
+---@field EUAESpotGroup_N int32
+---@field EUAESpotGroup_O int32
+---@field EUAESpotGroup_P int32
+---@field EUAESpotGroup_Q int32
+---@field EUAESpotGroup_R int32
+---@field EUAESpotGroup_S int32
+---@field EUAESpotGroup_T int32
+---@field EUAESpotGroup_U int32
+---@field EUAESpotGroup_V int32
+---@field EUAESpotGroup_W int32
+---@field EUAESpotGroup_X int32
+---@field EUAESpotGroup_Y int32
+---@field EUAESpotGroup_Z int32

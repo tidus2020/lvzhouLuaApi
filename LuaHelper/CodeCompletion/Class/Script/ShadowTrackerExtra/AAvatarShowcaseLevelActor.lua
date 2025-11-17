@@ -1,0 +1,22 @@
+---@class AAvatarShowcaseLevelActor:AActor
+---@field ResetAsyncPSO fun(ObjectToWorld:UObject)
+---@field ForceCloseAsyncPSO fun(ObjectToWorld:UObject)
+---@field ForceOpenAsyncPSO fun(ObjectToWorld:UObject)
+---@field ResetForcePointLightNum fun(ObjectToWorld:UObject)
+---@field ForceRemovePointLightNum fun(ObjectToWorld:UObject,RemovePointNum:int32)
+---@field ForceAddPointLightNum fun(ObjectToWorld:UObject,AddPointNum:int32)
+---@field ForceOpenPointLightNum fun(ObjectToWorld:UObject,PointNum:int32)
+---@field ForceUpdateWidgetComponent fun(widgetComponent:UWidgetComponent)
+---@field ForceUpdateSkeletalMeshAnimation fun(skeletalMesh:USkeletalMeshComponent)
+---@field SetTextureRenderTargetSize fun(Texture:UTextureRenderTarget2D,SizeX:int32,SizeY:int32)
+---@field IsAllAvatarLoaded:fun():bool
+---@field RefreshAllMeshVisible:fun()
+---@field PostCaptureScene:fun()
+---@field PreCaptureScene:fun()
+---@field OnResourceLoadFinish:fun()
+---@field OnSetAvatarShowcasePawns:fun()
+---@field OnSetSyncActor:fun()
+---@field CopyAvatarShowcasePawns:fun(CopyFromActor:AAvatarShowcaseLevelActor)
+---@field GetAvatarShowcasePawns:fun():ULuaArrayHelper
+---@field AvatarShowcaseSyncActor AAvatarShowcaseSyncActor
+---@field RenderTextureSize FVector2D

@@ -1,0 +1,14 @@
+---@class UBlockyLogItemWidget:UUAEUserWidget
+---@field OnClickBtnToBlock:fun()
+---@field GetTextBlockWarn:fun():UTextBlock
+---@field GetTextBlockInfo:fun():UTextBlock
+---@field GetTextBlockError:fun():UTextBlock
+---@field GetActiveWidgetIndex:fun():int32
+---@field SetActiveWidgetIndex:fun(Index:int32)
+---@field SetShowError:fun(Error:FString)
+---@field SetShowWarn:fun(Warn:FString)
+---@field SetShowInfo:fun(Info:FString)
+---@field GraphWidget UBlockyGraphData
+---@field LogWidget UBlockyLogWidget
+---@field BlockBase UBlockBase
+---@field BlockSlotId FString

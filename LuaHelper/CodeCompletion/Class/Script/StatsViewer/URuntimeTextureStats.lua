@@ -1,0 +1,17 @@
+---@class URuntimeTextureStats:UObject
+---@field Texture UTexture
+---@field Actors ULuaArrayHelper
+---@field ExistenceTime FString
+---@field ModelType FString
+---@field NotUsedInLowQuality bool
+---@field CompressionWithoutAlpha bool
+---@field TextureGroup FString
+---@field SRGB bool
+---@field CompressionSettings FString
+---@field CompressionQuality FString
+---@field ImportedDimension FString
+---@field TexType FString
+---@field MaxDim FCheckProblemVector2D
+---@field FullyLoadedMem float
+---@field CurrentVisibleKB float
+---@field Path FString

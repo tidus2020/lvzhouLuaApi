@@ -1,0 +1,3 @@
+---@class FUGCMobilePropertyChangedEventArgs
+---@field PropertyHandle FUGCMobileBPPropertyHandle
+---@field PropertyChangedType EUGCMobilePropertyChangedType

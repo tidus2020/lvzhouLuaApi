@@ -1,0 +1,7 @@
+---@class UBlockyLoopScrollBox:UBlockyLoopScrollBase
+---@field ScrollToItem:fun(Index:int32)
+---@field StringItemSize FVector2D
+---@field IconItemSize FVector2D
+---@field StringItemPadding FVector2D
+---@field IconItemPadding FVector2D
+---@field bAlignMagnetic bool

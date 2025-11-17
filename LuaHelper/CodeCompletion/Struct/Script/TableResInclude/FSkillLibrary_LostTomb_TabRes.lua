@@ -1,0 +1,5 @@
+---@class FSkillLibrary_LostTomb_TabRes
+---@field ID int32
+---@field LibraryID int32
+---@field SkillID int32
+---@field Rate_f float

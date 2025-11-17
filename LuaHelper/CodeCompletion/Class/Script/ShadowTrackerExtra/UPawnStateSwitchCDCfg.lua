@@ -1,0 +1,4 @@
+---@class UPawnStateSwitchCDCfg:UObject
+---@field PawnStateCDMap ULuaMapHelper
+---@field ConfigStates ULuaSetHelper
+---@field EditorCfg ULuaMapHelper

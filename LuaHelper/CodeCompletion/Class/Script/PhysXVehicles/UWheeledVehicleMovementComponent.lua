@@ -1,0 +1,82 @@
+---@class UWheeledVehicleMovementComponent:UPawnMovementComponent
+---@field SetAvoidanceEnabled:fun(bEnable:bool)
+---@field SetGroupsToIgnoreMask:fun(GroupMask:FNavAvoidanceMask)
+---@field SetGroupsToIgnore:fun(GroupFlags:int32)
+---@field SetGroupsToAvoidMask:fun(GroupMask:FNavAvoidanceMask)
+---@field SetGroupsToAvoid:fun(GroupFlags:int32)
+---@field SetAvoidanceGroupMask:fun(GroupMask:FNavAvoidanceMask)
+---@field SetAvoidanceGroup:fun(GroupFlags:int32)
+---@field SetPhysActive:fun(bActive:bool)
+---@field GetUseAutoGears:fun():bool
+---@field GetTargetGear:fun():int32
+---@field GetCurrentGear:fun():int32
+---@field GetEngineMaxRotationSpeed:fun():float
+---@field SetEngineRotationRawSpeed:fun(RawSpeed:float)
+---@field GetEngineRotationRawSpeed:fun():float
+---@field GetEngineRotationSpeed:fun():float
+---@field GetForwardSpeed_AssumesLocked:fun():float
+---@field GetForwardSpeed:fun():float
+---@field SetUseAutoGears:fun(bUseAuto:bool)
+---@field SetTargetGear:fun(GearNum:int32,bImmediate:bool)
+---@field SetGearDown:fun(bNewGearDown:bool)
+---@field SetGearUp:fun(bNewGearUp:bool)
+---@field SetHandbrakeInput:fun(bNewHandbrake:bool)
+---@field SetSteeringInput:fun(Steering:float)
+---@field SetBrakeInput:fun(Brake:float)
+---@field SetThrottleInput:fun(Throttle:float)
+---@field bDeprecatedSpringOffsetMode uint8
+---@field WheelSetups ULuaArrayHelper
+---@field Mass float
+---@field DragCoefficient float
+---@field ChassisWidth float
+---@field ChassisHeight float
+---@field bReverseAsBrake bool
+---@field DragArea float
+---@field EstimatedMaxEngineSpeed float
+---@field MaxEngineRPM float
+---@field DebugDragMagnitude float
+---@field InertiaTensorScale FVector
+---@field MinNormalizedTireLoad float
+---@field MinNormalizedTireLoadFiltered float
+---@field MaxNormalizedTireLoad float
+---@field MaxNormalizedTireLoadFiltered float
+---@field ThresholdLongitudinalSpeed float
+---@field LowForwardSpeedSubStepCount int32
+---@field HighForwardSpeedSubStepCount int32
+---@field Wheels ULuaArrayHelper
+---@field bUseRVOAvoidance uint8
+---@field RVOAvoidanceRadius float
+---@field RVOAvoidanceHeight float
+---@field AvoidanceConsiderationRadius float
+---@field RVOSteeringStep float
+---@field RVOThrottleStep float
+---@field AvoidanceUID int32
+---@field AvoidanceGroup FNavAvoidanceMask
+---@field GroupsToAvoid FNavAvoidanceMask
+---@field GroupsToIgnore FNavAvoidanceMask
+---@field AvoidanceWeight float
+---@field PendingLaunchVelocity FVector
+---@field ReplicatedState FReplicatedVehicleState
+---@field RawSteeringInput float
+---@field RawThrottleInput float
+---@field RawBrakeInput float
+---@field bRawHandbrakeInput uint8
+---@field bRawGearUpInput uint8
+---@field bRawGearDownInput uint8
+---@field SteeringInput float
+---@field ThrottleInput float
+---@field BrakeInput float
+---@field HandbrakeInput float
+---@field IdleBrakeInput float
+---@field StopThreshold float
+---@field WrongDirectionThreshold float
+---@field ThrottleInputRate FVehicleInputRate
+---@field BrakeInputRate FVehicleInputRate
+---@field HandbrakeInputRate FVehicleInputRate
+---@field bWasAvoidanceUpdated uint8
+---@field SteeringInputRate FVehicleInputRate
+---@field EnableCleanDynamicInterval bool
+---@field SleepingFramesToCleanDynamicInterval int32
+---@field TickWheelOnceLock bool
+---@field bEnablePhysxTick bool
+---@field BurnTireDiffType EBurnTireDifferentialType

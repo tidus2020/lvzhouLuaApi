@@ -1,0 +1,4 @@
+---@class FCACRule_CheckMoveLineTouchList
+---@field MoveTouchIndex int32
+---@field MoveTouchCount int32
+---@field TouchList ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateHomelandDepotRspDelegate
+---@field Add:fun(Callback:fun(HomeID:int64,ReceiveItemList:ULuaArrayHelper,IsForceReceive:bool),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(HomeID:int64,ReceiveItemList:ULuaArrayHelper,IsForceReceive:bool),DelegateWrapper:UObject)

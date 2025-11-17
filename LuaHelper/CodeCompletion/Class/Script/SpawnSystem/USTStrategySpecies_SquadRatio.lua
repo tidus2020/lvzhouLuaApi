@@ -1,0 +1,5 @@
+---@class USTStrategySpecies_SquadRatio:USTStrategySpecies
+---@field ReadSquadRatios:fun(ReferencedCount:int32,RatioConfig:ULuaArrayHelper)
+---@field ActivateStrategy:fun(Owner:ASTSpawnerBase)
+---@field Supply:fun(ReferencedCount:int32,SpotSpecies:ULuaArrayHelper):ULuaArrayHelper
+---@field RatioIndex int32

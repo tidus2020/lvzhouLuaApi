@@ -1,0 +1,1 @@
+---@class Lobby_Inspect_SceneBG_Config_PC_C:ULobbyInspectBgConfig

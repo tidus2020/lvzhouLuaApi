@@ -1,0 +1,5 @@
+---@class UDamageableInterfaceByBullet:UDamageableInterfaceBase
+---@field JudgeComponentBlockBullet:fun(Comp:UPrimitiveComponent):bool
+---@field GetBulletBlockComponentTag:fun():FName
+---@field GetPickingBoundingBox:fun(Center:FVector,Extent:FVector,Rotation:FRotator,distance:float):bool,FVector,FVector,FRotator,float
+---@field GetCanBePicked:fun():bool

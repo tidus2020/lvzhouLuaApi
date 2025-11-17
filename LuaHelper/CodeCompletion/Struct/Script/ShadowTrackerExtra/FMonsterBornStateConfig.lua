@@ -1,0 +1,4 @@
+---@class FMonsterBornStateConfig
+---@field PawnState EMonsterState
+---@field BornType int32
+---@field FrontBornType int32

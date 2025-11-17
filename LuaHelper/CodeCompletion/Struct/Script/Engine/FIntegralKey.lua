@@ -1,0 +1,3 @@
+---@class FIntegralKey
+---@field Time float
+---@field Value int32

@@ -1,0 +1,5 @@
+---@class UEscapeBountyComponent:UGameModeBaseComponent
+---@field GetBossExProduceIDByBossID:fun(BossID:int32):int32
+---@field GetSpecialBossDropID:fun():int32
+---@field SetEscapeSpecialBossID:fun(InBossID:int32)
+---@field EscapeSpecialBossID int32

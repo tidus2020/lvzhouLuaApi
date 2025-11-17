@@ -1,0 +1,3 @@
+---@class USTExtraBuffAction_FireBuffEventToBuff:USTExtraBuffAction
+---@field BuffName FName
+---@field Parameters ULuaArrayHelper

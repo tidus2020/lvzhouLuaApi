@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnEntireMapAddPlayerIconDelegate
+---@field Add:fun(Callback:fun(PlayerIcon:UUAEUserWidget,PlayerIndex:int32),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(PlayerIcon:UUAEUserWidget,PlayerIndex:int32),DelegateWrapper:UObject)

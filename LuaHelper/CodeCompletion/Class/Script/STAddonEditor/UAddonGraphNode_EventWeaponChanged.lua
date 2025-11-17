@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_EventWeaponChanged:UAddonGraphNode_Event
+---@field WeaponChanged FAddonNode_EventWeaponChanged

@@ -1,0 +1,3 @@
+---@class ASyncPlayerStaticDataActor:AActor
+---@field OnRep_TotalPlayersStaticInfo:fun()
+---@field TotalPlayersStaticInfo ULuaArrayHelper

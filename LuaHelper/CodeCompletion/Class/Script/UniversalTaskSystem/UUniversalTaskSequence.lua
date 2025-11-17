@@ -1,0 +1,3 @@
+---@class UUniversalTaskSequence:UUniversalTaskActionNode
+---@field PinNumber int32
+---@field SubTask UUniversalTask

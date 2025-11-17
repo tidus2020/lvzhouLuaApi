@@ -1,0 +1,1 @@
+---@class AThumbnailScope:AVolume

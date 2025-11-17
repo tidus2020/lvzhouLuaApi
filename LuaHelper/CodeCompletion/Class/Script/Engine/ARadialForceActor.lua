@@ -1,0 +1,7 @@
+---@class ARadialForceActor:ARigidBodyBase
+---@field ToggleForce:fun()
+---@field DisableForce:fun()
+---@field EnableForce:fun()
+---@field FireImpulse:fun()
+---@field ForceComponent URadialForceComponent
+---@field SpriteComponent UBillboardComponent

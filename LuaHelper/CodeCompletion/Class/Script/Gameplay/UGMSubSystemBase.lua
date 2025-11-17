@@ -1,0 +1,4 @@
+---@class UGMSubSystemBase:UObject
+---@field SubSystemId ESubSystemType
+---@field SubSystemClass UClass
+---@field DynamicComponents ULuaArrayHelper

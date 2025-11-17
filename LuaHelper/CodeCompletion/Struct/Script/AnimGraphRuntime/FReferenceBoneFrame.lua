@@ -1,0 +1,3 @@
+---@class FReferenceBoneFrame
+---@field Bone FBoneReference
+---@field Axis FAxis

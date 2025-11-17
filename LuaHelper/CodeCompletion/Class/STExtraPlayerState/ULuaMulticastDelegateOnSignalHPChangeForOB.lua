@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnSignalHPChangeForOB
+---@field Add:fun(Callback:fun(NewSignalHP:float,ThisPtr:ASTExtraPlayerState),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(NewSignalHP:float,ThisPtr:ASTExtraPlayerState),DelegateWrapper:UObject)

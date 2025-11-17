@@ -1,0 +1,11 @@
+---@class FAirVehicleState
+---@field SpeedInKm float
+---@field RelativeAltitudeMeters float
+---@field RelativeAltitudeAlpha float
+---@field AbsoluteAltitudeMeters float
+---@field ClimbRate float
+---@field EngineForceNormalized float
+---@field GroundEffectAlpha float
+---@field GroundEffectLocation FVector
+---@field GroundEffectNormal FVector
+---@field bRelativeAltitudeToWater bool

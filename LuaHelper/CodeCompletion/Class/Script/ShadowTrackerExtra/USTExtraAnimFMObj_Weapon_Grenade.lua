@@ -1,0 +1,3 @@
+---@class USTExtraAnimFMObj_Weapon_Grenade:UAnimFunctionModule_ObjInstance
+---@field b_IsHoldGrenade bool
+---@field b_IsGrenadeTypeHigh bool

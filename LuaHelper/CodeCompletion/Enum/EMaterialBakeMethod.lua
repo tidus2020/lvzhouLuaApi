@@ -1,0 +1,4 @@
+---@class EMaterialBakeMethod
+---@field IndividualMaterial int32
+---@field AtlasMaterial int32
+---@field BinnedMaterial int32

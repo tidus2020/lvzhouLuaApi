@@ -1,0 +1,16 @@
+---@class UUAEChaVehHorseAnimListCompExtra:UUAEChaVehHorseAnimListComponent
+---@field OnWeaponDynamicAnimListRegistered:fun(GroupName:FName)
+---@field OnWeaponChange:fun(bIsEquip:bool,WeaponOwner:AActor,Weapon:ASTExtraWeapon)
+---@field OnHorseSeatDetached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field OnHorseSeatAttached:fun(Character:ASTExtraPlayerCharacter,SeatType:ESTExtraVehicleSeatType,SeatIdx:int32)
+---@field OnHorseSeatChanged:fun(Character:ASTExtraPlayerCharacter,LastSeatType:ESTExtraVehicleSeatType,LastSeatIdx:int32,NewSeatType:ESTExtraVehicleSeatType,NewSeatIdx:int32)
+---@field RemoveChildComponent:fun(ChildComponent:UUAEAnimListComponentBase)
+---@field AddChildComponent:fun(ChildComponent:UUAEAnimListComponentBase,Layer:int32)
+---@field OnWeaponUnEquip:fun(Weapon:ASTExtraWeapon,WeaponOwner:AActor)
+---@field bIsAutoLeanOutVehicle bool
+---@field bIsAsycLoad bool
+---@field DynamicLoadAnimGroupName FName
+---@field bEnableRemoveAllChildCompsWhenUnEquip bool
+---@field PendingAsyncLoadAnimListWeapon ASTExtraWeapon
+---@field OnHorseSeatChangedDelegate ULuaMulticastDelegateOnHorseSeatChangedDelegate
+---@field bClearChildAnim bool

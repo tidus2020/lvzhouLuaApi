@@ -1,0 +1,4 @@
+---@class EBulletTrackCriticalVerify
+---@field EBulletTrackCriticalVerify_None int32
+---@field EBulletTrackCriticalVerify_Failed int32
+---@field EBulletTrackCriticalVerify_Punished int32

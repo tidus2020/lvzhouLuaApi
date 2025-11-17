@@ -1,0 +1,5 @@
+---@class FLightspeedPolyLODSettings
+---@field MeshReductionModuleName FString
+---@field LightspeedPolyMeshBuildSettings FLightspeedPolyMeshBuildSettings
+---@field LightspeedPolyMeshReductionSettings FLightspeedPolyMeshReductionSettings
+---@field LightspeedPolyRemeshingSettings FLightspeedPolyRemeshingSettings

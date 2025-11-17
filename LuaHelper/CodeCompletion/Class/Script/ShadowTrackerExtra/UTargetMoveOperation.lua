@@ -1,0 +1,8 @@
+---@class UTargetMoveOperation:UTargetKeyOperation
+---@field IsReachable:fun():bool
+---@field IsValidate:fun():bool
+---@field MoveCloseToTargetWithSprint:fun(deltaTime:float):EOperationRunResult
+---@field MoveCloseToTarget:fun(DletaTime:float):EOperationRunResult
+---@field Finish:fun():EOperationRunResult
+---@field Update:fun(DeltaTime:float):EOperationRunResult
+---@field Start:fun():EOperationRunResult

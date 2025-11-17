@@ -1,0 +1,3 @@
+---@class FAIStatCameraState
+---@field Position FVector
+---@field Rotation FRotator

@@ -1,0 +1,4 @@
+---@class FWeatherChangeSequenceItem
+---@field WeatherStatus EWeatherStatusType
+---@field StartTime float
+---@field TotalDurationTime float

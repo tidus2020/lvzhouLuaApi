@@ -1,0 +1,4 @@
+---@class FSimpleCollisionCapsule
+---@field Start FVector
+---@field End FVector
+---@field Radius float

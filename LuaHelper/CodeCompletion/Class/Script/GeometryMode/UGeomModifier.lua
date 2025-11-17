@@ -1,0 +1,7 @@
+---@class UGeomModifier:UObject
+---@field Description FText
+---@field Tooltip FText
+---@field bPushButton uint8
+---@field bInitialized uint8
+---@field bPendingPivotOffsetUpdate uint8
+---@field CachedPolys UPolys

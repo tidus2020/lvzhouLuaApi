@@ -1,0 +1,2 @@
+---@class UBTTask_UGC_TakeMedicine:UBTTaskNode
+---@field MedicineType EUGCAITakeMedicineType

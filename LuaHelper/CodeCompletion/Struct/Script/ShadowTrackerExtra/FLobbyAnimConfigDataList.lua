@@ -1,0 +1,2 @@
+---@class FLobbyAnimConfigDataList
+---@field LobbyAnimConfigArray ULuaArrayHelper

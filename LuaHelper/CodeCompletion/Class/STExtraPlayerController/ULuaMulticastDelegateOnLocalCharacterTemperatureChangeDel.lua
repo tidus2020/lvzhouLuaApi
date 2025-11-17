@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnLocalCharacterTemperatureChangeDel
+---@field Add:fun(Callback:fun(currentTP:float,ratioHP:float),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(currentTP:float,ratioHP:float),DelegateWrapper:UObject)

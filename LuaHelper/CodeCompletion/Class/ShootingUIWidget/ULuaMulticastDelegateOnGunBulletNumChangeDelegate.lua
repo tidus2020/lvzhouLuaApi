@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnGunBulletNumChangeDelegate
+---@field Add:fun(Callback:fun(GunBulletNum:FText),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(GunBulletNum:FText),DelegateWrapper:UObject)

@@ -1,0 +1,4 @@
+---@class UEditorOnlySceneSpot:USceneComponent
+---@field Mesh UStaticMesh
+---@field VisualizerMesh UStaticMeshComponent
+---@field VisualizerMeshMat UMaterialInterface

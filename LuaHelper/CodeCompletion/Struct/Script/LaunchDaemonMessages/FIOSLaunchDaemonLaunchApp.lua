@@ -1,0 +1,3 @@
+---@class FIOSLaunchDaemonLaunchApp
+---@field AppID FString
+---@field Parameters FString

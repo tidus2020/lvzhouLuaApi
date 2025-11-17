@@ -1,0 +1,70 @@
+---@class UObjectPosUIMgr:UActorComponent
+---@field IsInstanceValidStatic fun(WorldContent:UObject,InInstanceID:int32):bool
+---@field SetObjectWidgetVisableStatic fun(WorldContent:UObject,InInstanceID:int32,InVisable:bool)
+---@field SetObjectTargetActorStatic fun(WorldContent:UObject,InInstanceID:int32,InTarget:AActor)
+---@field SetObjectPosStatic fun(WorldContent:UObject,InInstanceID:int32,InPos:FVector)
+---@field SetExParamStatic fun(WorldContent:UObject,InInstanceID:int32,InParam:int32)
+---@field RemoveTemplatePosUIStatic fun(WorldContent:UObject,InInstanceID:int32)
+---@field AddTemplatePosUIStatic fun(WorldContent:UObject,InTemplateID:int32,InActor:AActor,InPos:FVector,InTeamID:int32,InParam:int32):int32
+---@field AddPathForActorParamStatic fun(WorldContent:UObject,InUIPath:FString,InActor:AActor,InParamStr:FString):int32
+---@field AddPathForActorStatic fun(WorldContent:UObject,InUIPath:FString,InActor:AActor):int32
+---@field AddPathForPointStatic fun(WorldContent:UObject,InUIPath:FString,InPos:FVector):int32
+---@field GetCacheObject fun(WorldContent:UObject):AObjectUIPosCacheDataActor
+---@field GetObjectPosUIMgr fun(WorldContent:UObject):UObjectPosUIMgr
+---@field ModifyWidgetParamInfo:fun(WidgetParamInfo:FWidgetParamInfo):FWidgetParamInfo
+---@field AddDecodedUIInfoMap:fun(InHashCode:int32,PosUIInfo:FObjectPosUIInfo)
+---@field DecodeSimpleObjectPosUIInfo:fun(InStr:FString,OutUIInfo:FSimpleObjectPosUIInfo):bool,FSimpleObjectPosUIInfo
+---@field AddPosUIWithUIInfoForActor_Event:fun(InActor:AActor,InUIInfo:FSimpleObjectPosUIInfo):int32
+---@field GetStrFromParam:fun(InPathStr:FString,InParam:FString,InNeedCombineUGCStr:bool):FString
+---@field GetUIInfoFromStr:fun(InStr:FString):FObjectPosUIInfo
+---@field RefreshRootWidgetVisable:fun()
+---@field SetHideFlagList:fun(InHideFlagList:ULuaArrayHelper)
+---@field ClearAllHideFlag:fun()
+---@field SetHideFlag:fun(IsAdd:bool,HideFlag:FName)
+---@field SetRootWidgetVisable:fun(InVisable:bool)
+---@field OnLoadDefaultWidgetClassCompleted:fun()
+---@field SetObjectPos:fun(InInstanceID:int32,InPos:FVector)
+---@field SetExParam:fun(InInstanceID:int32,InParam:int32)
+---@field SetObjectWidgetVisable:fun(InInstanceID:int32,InVisable:bool)
+---@field GetObjectWidget:fun(InInstanceID:int32):UObjectPositionWidget
+---@field IsInstanceValid:fun(InInstanceID:int32):bool
+---@field LoadTemplatePosUI:fun(UIInfo:FObjectPosUIInfo,UIData:FObjectPosUIData)
+---@field GetWidgetInstance:fun(InInstanceID:int32):UObjectPositionWidget
+---@field RemoveTemplatePosUI:fun(InInstanceID:int32)
+---@field AddTemplatePosUI:fun(InTemplateID:int32,InActor:AActor,InPos:FVector,InTeamID:int32,InParam:int32):int32
+---@field AddPosUIWithUIInfoInClientForLocation:fun(InPos:FVector,InUIInfo:FObjectPosUIInfo):int32
+---@field AddPosUIWithUIInfoInClientForActor:fun(InActor:AActor,InUIInfo:FObjectPosUIInfo):int32
+---@field AddPosUIWithUIInfoForActor:fun(InActor:AActor,InPosUIInfo:FSimpleObjectPosUIInfo):int32
+---@field AddPosUIWithPathForActorParam:fun(InUIPath:FString,InActor:AActor,InParamStr:FString,InNeedCombineUGCStr:bool,InTeamID:int32):int32
+---@field AddPosUIWithPathForActor:fun(InUIPath:FString,InActor:AActor):int32
+---@field AddPosUIWithPathForPoint:fun(InUIPath:FString,InPos:FVector):int32
+---@field DelayDrawTemplateLimit:fun()
+---@field LineTickness float
+---@field DrawTemplateLimit int32
+---@field DrawTemplateLimitColor FLinearColor
+---@field RootUserWidgetZorder int32
+---@field RootUserWidget UUserWidget
+---@field RootPanel UCanvasPanel
+---@field EnableModifyTemplateList bool
+---@field ProcessWaittingCount int32
+---@field DelayCount int32
+---@field DelayTime float
+---@field TemplateListForPath ULuaArrayHelper
+---@field TemplateActiveMap ULuaMapHelper
+---@field PCActiveTemplates ULuaArrayHelper
+---@field bUsePClimit bool
+---@field PCLimit FVector4
+---@field TemplateActiveStatic ULuaArrayHelper
+---@field OverrideTemplateList ULuaMapHelper
+---@field TemplateList ULuaArrayHelper
+---@field WidgetItemList ULuaArrayHelper
+---@field WaittingDataMap ULuaMapHelper
+---@field ProcessDataList ULuaArrayHelper
+---@field DelayProcessDataList ULuaArrayHelper
+---@field CurrentDataMap ULuaMapHelper
+---@field WidgetPool ULuaMapHelper
+---@field AlreadyDecodedUIInfoMap ULuaMapHelper
+---@field bSwitchShowPrioritizedWidgets bool
+---@field bReplayGetCorrectTeamID bool
+---@field PrioritizedWidgetsMaxNum int32
+---@field bSwitchTemplateShowMaxNum bool

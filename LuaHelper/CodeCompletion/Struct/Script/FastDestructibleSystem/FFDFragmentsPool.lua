@@ -1,0 +1,4 @@
+---@class FFDFragmentsPool
+---@field ParentComponent USceneComponent
+---@field TemplateComponents ULuaArrayHelper
+---@field FragmentGroups ULuaArrayHelper

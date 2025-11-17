@@ -1,0 +1,45 @@
+---@class URenderExporterSettings:UConfigSectionBase
+---@field SetUpdateFolderPath:fun(InUpdateFolderPath:FString)
+---@field SetSaveFolderPath:fun(InSaveFolderPath:FString)
+---@field SetFolderPath:fun(InFolderPath:FString)
+---@field GetUpdateFolderPath:fun():FString
+---@field GetSaveFolderPath:fun():FString
+---@field GetFolderPath:fun():FString
+---@field FolderPath FString
+---@field SaveFolderPath FString
+---@field UpdateFolderPath FString
+---@field bDefaultOpen bool
+---@field ServerType EServer
+---@field ServerIP FString
+---@field ProxyUserName FString
+---@field ProxyUserToken FString
+---@field SimpleSettings ULuaArrayHelper
+---@field LOD1TaskSimpleSettings ULuaArrayHelper
+---@field LOD2TaskSimpleSettings ULuaArrayHelper
+---@field LOD1TaskDeciParams ULuaArrayHelper
+---@field LOD2TaskDeciParams ULuaArrayHelper
+---@field TrainBaseDiffLearningRateMinArray ULuaArrayHelper
+---@field TrainBaseDiffLearningRateMaxArray ULuaArrayHelper
+---@field TrainBaseDiffTrainRes int32
+---@field TrainLod1 ULuaArrayHelper
+---@field RenderMaterialRedirections ULuaMapHelper
+---@field bScanNeedFetchMeshWhenPluginLoaded bool
+---@field MaterialRegex ULuaMapHelper
+---@field MaterialPrefixSuffix ULuaMapHelper
+---@field BaseColorPrefixSuffix ULuaMapHelper
+---@field NormalPrefixSuffix ULuaMapHelper
+---@field NewMeshNameSuffix FString
+---@field bBakingMaterials bool
+---@field bUseSlotName bool
+---@field bWithLODGroup bool
+---@field TextureParameters ULuaMapHelper
+---@field TextureSize FIntPoint
+---@field bExportTextureAsPNG bool
+---@field bConvertSlotNameToMaterialName bool
+---@field bNeedCleanUpMaterial bool
+---@field bKeepExportedAndDownloadedSourceModels bool
+---@field MaterialSearchLocation EMaterialSearchLocation
+---@field bAutoSaveAfterImported bool
+---@field bTryToFindExternalTasksIfNoLocalHistory bool
+---@field ConfigSettingMode EConfigSettingMode
+---@field ConfigDefaultValueRestrictionMode EConfigDefaultValueRestrictionMode

@@ -1,0 +1,3 @@
+---@class FEditorCommandCategory
+---@field Parent FName
+---@field Name FName

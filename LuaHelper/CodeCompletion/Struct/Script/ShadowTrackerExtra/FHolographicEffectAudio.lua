@@ -1,0 +1,3 @@
+---@class FHolographicEffectAudio
+---@field Sfx_Play UAkAudioEvent
+---@field Sfx_Stop UAkAudioEvent

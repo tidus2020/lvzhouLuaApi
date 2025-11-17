@@ -1,0 +1,7 @@
+---@class FItemEntityGenerator_TombBox
+---@field TombBoxTemplate UClass
+---@field bApplyPickUpTrace bool
+---@field TombBoxItemLifeSpan float
+---@field BoxType EPickUpBoxType
+---@field PickUpItemFlowSourceType EPickUpItemFlowSourceType
+---@field bIsOnlyKillerPick bool

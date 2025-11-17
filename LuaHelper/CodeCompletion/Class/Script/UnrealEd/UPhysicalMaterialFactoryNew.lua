@@ -1,0 +1,2 @@
+---@class UPhysicalMaterialFactoryNew:UFactory
+---@field PhysicalMaterialClass UClass

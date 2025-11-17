@@ -1,0 +1,2 @@
+---@class FTeammatHurtFlow
+---@field TeammatHurtList ULuaArrayHelper

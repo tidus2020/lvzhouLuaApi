@@ -1,0 +1,5 @@
+---@class EBeaconConnectionState
+---@field Invalid int32
+---@field Closed int32
+---@field Pending int32
+---@field Open int32

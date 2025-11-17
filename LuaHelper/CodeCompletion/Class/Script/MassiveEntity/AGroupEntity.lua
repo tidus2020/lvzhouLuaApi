@@ -1,0 +1,18 @@
+---@class AGroupEntity:AMovableEntity
+---@field HandleSpecialBoundSize:fun(InActor:AActor,InBoundSize:FVector):FVector
+---@field SetTargetCharacter:fun(NewTargetCharacter:AActor)
+---@field bTraceFormationSlot bool
+---@field GroupType eGroupType
+---@field FormationClass UClass
+---@field SubGroupClass UClass
+---@field FormationSpace FVector2D
+---@field MaxMemberNum int32
+---@field MemberPawnClass UClass
+---@field bUseDefaultSpeed bool
+---@field MaxSimulatePredictionTime float
+---@field NotifyMemberEntityChange ULuaMulticastDelegateNotifyMemberEntityChange
+---@field ReplicateGroupInfo FReplicateGroupInfo
+---@field Formation UFormation
+---@field MemberEntities ULuaArrayHelper
+---@field AttackState eAttackState
+---@field TargetCharacter AActor

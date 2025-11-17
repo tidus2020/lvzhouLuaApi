@@ -1,0 +1,4 @@
+---@class UAnimNotifyState_MeleeAttackCameraShake:UAnimNotifyState
+---@field CameraShakeTemplate UClass
+---@field CameraShakeScale float
+---@field bStopImmediately bool

@@ -1,0 +1,11 @@
+---@class EReportEquipmentSlotType
+---@field NAME_None int32
+---@field SWPS_MainShootWeapon1 int32
+---@field SWPS_MainShootWeapon2 int32
+---@field SWPS_SubShootWeapon int32
+---@field SWPS_HandProp int32
+---@field SWPS_MeleeWeapon int32
+---@field EAvatarSlotType_HelmetEquipemtSlot int32
+---@field EAvatarSlotType_ArmorEquipemtSlot int32
+---@field EAvatarSlotType_BackpackEquipemtSlot int32
+---@field EAvatarSlotType_ActivitySlot int32

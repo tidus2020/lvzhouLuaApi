@@ -1,0 +1,3 @@
+---@class FEventPayload
+---@field EventName FName
+---@field Parameters FMovieSceneEventParameters

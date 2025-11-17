@@ -1,0 +1,3 @@
+---@class UConditionEffect_PreLeaveFireWeaponCheck:UConditionEffect
+---@field SupportSimDelayStopFirePendingStateList ULuaArrayHelper
+---@field Key_bSimClientCheckAndStopFire FUAEBlackboardKeySelector

@@ -1,0 +1,2 @@
+---@class AUAETriggerArea_Sphere:AUAETriggerArea
+---@field SphereCollisionComponent USphereComponent

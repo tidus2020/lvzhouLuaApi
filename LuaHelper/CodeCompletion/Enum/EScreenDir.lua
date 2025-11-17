@@ -1,0 +1,4 @@
+---@class EScreenDir
+---@field kScreenDirSensor int32
+---@field kScreenDirPortrait int32
+---@field kScreenDirLandscape int32

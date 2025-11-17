@@ -1,0 +1,6 @@
+---@class FCustomMovementRegisterInfo
+---@field Tag FGameplayTag
+---@field CustomMovementCls UClass
+---@field CustomMovementMode ECustomMovmentMode
+---@field SkillID int32
+---@field bIsTag bool

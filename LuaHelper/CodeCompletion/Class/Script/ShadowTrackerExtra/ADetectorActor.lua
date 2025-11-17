@@ -1,0 +1,16 @@
+---@class ADetectorActor:AActor
+---@field DoDetectedEffect:fun(TargetActor:AActor)
+---@field DetectingEffect:fun(ResultsNum:int32)
+---@field OnRep_DetectResult:fun()
+---@field IsLifeConditionOK:fun():bool
+---@field DetectResult FSyncDetectActorsDataStruct
+---@field bDoDetectWhenBegin bool
+---@field IntervalTime float
+---@field MaxDetectionNum int32
+---@field PawnClass UClass
+---@field MaxDistance float
+---@field bExcludeSelf bool
+---@field bExcludeSameCamp bool
+---@field bExcludeDead bool
+---@field bExcludePawnState bool
+---@field ExcludePawnStates ULuaArrayHelper

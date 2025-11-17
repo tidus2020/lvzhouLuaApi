@@ -1,0 +1,2 @@
+---@class UAddonGraphNode_Designer:UAddonGraphNode_Action
+---@field Designer FAddonNode_ActionDesigner

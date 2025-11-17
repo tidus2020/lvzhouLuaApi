@@ -1,0 +1,389 @@
+---@class UVehicleUserComponent:UActorComponent
+---@field UpdateScopeInteraction:fun()
+---@field SetCharacterVehicleCameraType:fun(TargetCharacter:ASTExtraBaseCharacter,CameraType:ECameraDataType,bEnable:bool)
+---@field RecordEnterVehicleInfo:fun(LastVehicle:ASTExtraVehicleBase)
+---@field OnVehicleCanCarryPawnToChanged:fun(LastVehicleCanCarryPawnTo:ASTExtraVehicleBase)
+---@field FindCarryPawnCanPutInVehicle:fun():ASTExtraVehicleBase
+---@field OnStartFire:fun()
+---@field TickAutoLeanIn:fun(DeltaTime:float)
+---@field OnAvailableTrailerChanged:fun()
+---@field CheckNewTrailer:fun(TargetTrailer:ASTExtraTrailerVehicle):bool
+---@field RspBreakHook:fun()
+---@field ReqBreakHook:fun()
+---@field RspConnectTrailer:fun(TargetTrailer:ASTExtraTrailerVehicle,bConnectSucceed:bool,FailReason:EVehicleConnectFailReason)
+---@field ReqConnectTrailer:fun(TargetTrailer:ASTExtraTrailerVehicle)
+---@field PreLoadVehicleAvatarAssetFinish:fun(ItemHandles:ULuaArrayHelper,AsyncLoadID:int32)
+---@field PreLoadVehicleAvatarAsset:fun(AvatarID:FItemDefineID)
+---@field RPC_Server_DoorMachineCancelFollow:fun()
+---@field SetCacheBindingHandle:fun(InCacheBindingHandle:UBattleItemHandleBase)
+---@field RegisterItemHandleAfterChangeVehicle:fun(NewVehicle:ASTExtraVehicleBase)
+---@field CheckTurnOverLeanOut:fun():bool
+---@field CanWindowLeanOut:fun():bool
+---@field CanOperateWindow:fun():bool
+---@field ReqLowerWindow:fun(TargetVehicle:ASTExtraVehicleBase,TargetSeatIndex:int32)
+---@field RspRaiseWindow:fun(TargetVehicle:ASTExtraVehicleBase,TargetSeatIndex:int32,IsSuccess:bool)
+---@field ReqRaiseWindow:fun(TargetVehicle:ASTExtraVehicleBase,TargetSeatIndex:int32)
+---@field TryLowerWindow:fun()
+---@field TryRaiseWindow:fun()
+---@field HidePositionUI:fun(HideTime:float)
+---@field ResetPlayerStateVehicleData:fun(TPlayerState:ASTExtraPlayerState)
+---@field SetPlayerStateVehicleData:fun(TPlayerState:ASTExtraPlayerState,InVehicle:ASTExtraVehicleBase)
+---@field RspCheckVehicleSpawnNotInWall:fun(InVehicle:ASTExtraVehicleBase)
+---@field CheckVehicleSpawnNotInWall:fun(InVehicle:ASTExtraVehicleBase)
+---@field CanReceiveInputByExcavatorCopilotSeat:fun():bool
+---@field ReqReleasedByExcavator:fun()
+---@field ReqExcavatorToThrowState:fun()
+---@field ReqExcavatorToThrowReadyState:fun()
+---@field ReqExcavatorResetPose:fun()
+---@field ReqExcavatorRelease:fun()
+---@field ReqExcavatorPour:fun()
+---@field ReqExcavatorDig:fun()
+---@field ReqExcavatorCatch:fun(TargetActor:AActor)
+---@field ReqExcavatorCancelThrow:fun()
+---@field UploadExcavatorThrowPitchToServer:fun(ThrowPitch:float)
+---@field UploadExcavatorArmExtendInputToServer:fun(ForeArm_ExtendRate:float)
+---@field UploadExcavatorArmRotationInputToServer:fun(CompressedArmInput:int32)
+---@field UploadExcavatorArmInputToServer:fun(UpperArm_PitchRate:float,UpperArm_YawRate:float,ForeArm_PitchRate:float,ForeArm_ExtendRate:float,Bucket_PitchRate:float)
+---@field SendTrackVehiclePassengerInputToServer:fun(CurInput:float)
+---@field GetVehicleControlPanel:fun():UVehicleControlPanelUI
+---@field NotifyVehiclePutAvatarFinish:fun(AvatarVehicle:ASTExtraVehicleBase)
+---@field GetWarDogsSkillHandle:fun(WardogHandle:UItemHandleBase):UVehicleWarDogsSkillHandle
+---@field HasFreeSeatForWarDog:fun(WarDogHandle:UItemHandleBase):bool
+---@field OnWarDogSeatAvailable:fun(Handle:UVehicleWarDogsSkillHandle,AvailableSeatIndex:int32)
+---@field OnWarDogShow:fun(Handle:UVehicleWarDogsSkillHandle,WarDogNewSeatIndex:int32)
+---@field OnWarDogHide:fun(Handle:UVehicleWarDogsSkillHandle,WarDogPreviousSeatIndex:int32)
+---@field OnWarDogLeanOut:fun(Handle:UVehicleWarDogsSkillHandle,WarDogSeatIndex:int32,IsLeanOut:bool)
+---@field OnWarDogLeave:fun(Handle:UVehicleWarDogsSkillHandle,WarDogPreviousSeatIndex:int32)
+---@field OnWarDogEnter:fun(Handle:UVehicleWarDogsSkillHandle)
+---@field ReqUseVehicleSkillHandle:fun(SkillHandleInstanceID:int32)
+---@field ReqUseVehicleSkill:fun(VehicleSkillType:EVehicleSkillType)
+---@field ReqConnectTrain:fun(ReqMasterTrain:ASTExtraSplicedTrain)
+---@field ReqBreakConnectTrain:fun()
+---@field IsMyFriend:fun(strAssignUid:FString):bool
+---@field OnClientSwitchToNewServerDelegate:fun()
+---@field ControllerLostTimeOutOnHorse:fun()
+---@field OnPlayerControllerRecoveredDelegateNotBigWorld:fun()
+---@field OnPlayerControllerLostDelegateNotBigWorld:fun()
+---@field OnPlayerControllerLostDelegate:fun()
+---@field OnPlayerControllerReceivedExitMsg:fun()
+---@field OnSwitchedInDS:fun()
+---@field OnSwitchingOutDSNativeEvent:fun()
+---@field OnSwitchingOutDS:fun()
+---@field TickCreatedVehicleInBigWorld:fun(DeltaTime:float)
+---@field DestroyCreatedVehicleInBigWorld:fun(Reason:FString)
+---@field CreateVehicleWithSkinAvatarID:fun(Loc:FVector,Rot:FRotator,AvatarItemTypeSpecificID:int32,AvatarItemType:int32):bool
+---@field RspLockVehicle:fun(lockVehicleState:ELockedVehicleState)
+---@field ReqLockVehicle:fun(lockVehicleState:ELockedVehicleState)
+---@field RspCreateVehicleWithSkinAvatarID:fun(AvatarItemTypeSpecificID:int32)
+---@field ReqCreateVehicleWithSkinAvatarID:fun(AvatarItemTypeSpecificID:int32)
+---@field SendMyriapodClientMoveToServerUID:fun(vehicleuid:int32,TimeStamp:float,InAccel:FVector_NetQuantize10,ClientLoc:FVector_NetQuantize100,CompressedMoveFlags:uint8,ClientRoll:uint8,View:uint32,ClientMovementBase:UPrimitiveComponent,ClientBaseBoneName:FName,ClientMovementMode:uint8,InVelocity:FVector_NetQuantize10)
+---@field SendClientMoveToServerUID:fun(vehicleuid:int32,ClientSyncData:FVehicleClientSyncData)
+---@field CharacterCanPickUpVehicle:fun(InVehicle:ASTExtraVehicleBase,InCharacter:ASTExtraBaseCharacter):bool
+---@field ReqPickUpVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field BroadcastOnVehicleEnjoyVoiceButtonTriggeredDelegate:fun()
+---@field RspSendEnjoyVoiceMsg:fun(SkinID_PakageID:FString,VoiceType:ESTExtraVehicleEnjoyVoiceType,VoiceIndex:int32,CurVehicle:ASTExtraVehicleBase)
+---@field RspPlayVehicleEnjoyVoice:fun(SkinID_PakageID:FString,VoiceType:ESTExtraVehicleEnjoyVoiceType,VoiceIndex:int32,CurVehicle:ASTExtraVehicleBase)
+---@field ReqPlayVehicleEnjoyVoice:fun(VoiceType:ESTExtraVehicleEnjoyVoiceType,CurVehicle:ASTExtraVehicleBase,PassengerShouldInVehicle:bool,DistanceToPlay:float)
+---@field ProcessExitVehicleFailTLog:fun(CurExitVehicle:ASTExtraVehicleBase,bMustExit:bool,bSuccess:bool,Reason:FString)
+---@field GetPlayerController:fun():ASTExtraPlayerController
+---@field NowVehicleIsTargetType:fun(arrType:ESTExtraVehicleType):bool
+---@field IsNowTargetVehicleType:fun(arrType:ULuaArrayHelper):bool
+---@field TryEnterVehicleWithSeatIndex_IgnoreDistanceAndBlock:fun(InVehicle:ASTExtraVehicleBase,InSeatIndex:int32,SkipCheckBeforeReqEnterVehicle:bool):bool
+---@field TryEnterVehicleWithAnySeat_IgnoreDistanceAndBlock:fun(InVehicle:ASTExtraVehicleBase,SkipCheckBeforeReqEnterVehicle:bool):bool
+---@field TryEnterVehicle_IgnoreDistanceAndBlock:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType,SkipCheckBeforeReqEnterVehicle:bool)
+---@field ServerBoost:fun()
+---@field BoostByPassenger:fun()
+---@field IsHighSpeedMode:fun():bool
+---@field ToggleHighSpeedMode:fun()
+---@field ProcessDragonBoatDrumSeat:fun(enterDrumSeat:bool)
+---@field ServerStopFireVehicleWeapon:fun()
+---@field StopFireVehicleWeapon:fun()
+---@field FireVehicleWeapon:fun()
+---@field ServerUseVehicleWeaponOrNot:fun(SeatId:int32,bUse:bool)
+---@field ShowVehicleWeaponUI:fun():bool
+---@field HandleLocalBackpackCurrentWeaponFinished:fun()
+---@field HandleLocalEquipWeaponFromBackpackFinished:fun()
+---@field HandleVehicleWeaponToLastWeapon:fun(TargetChangeSlot:ESurviveWeaponPropSlot)
+---@field GetCharacterVehicleWeapon:fun():ASTExtraShootWeapon
+---@field UseVehicleWeaponOrNot:fun()
+---@field VehicleWeaponStopFireOnServerForAutoTest:fun()
+---@field VehicleWeaponStartFireOnServerForAutoTest:fun()
+---@field VehicleWeaponStopFireOnClientForAutoTest:fun()
+---@field VehicleWeaponStartFireOnClientForAutoTest:fun()
+---@field SetEnteredByJoystickClick:fun(bNewValue:bool)
+---@field Client_UnbindTouchEvents:fun()
+---@field Client_ShouldBindTouchEvents:fun()
+---@field TankVehicleUseWeaponOrNotDelegateBroadCast:fun()
+---@field Server_JoystickCenterClickHandler:fun()
+---@field TestForceTurnVehicle:fun(Rotation:FRotator,bIsAdd:bool)
+---@field IsDriverUseVehicleWeaponShoot:fun():bool
+---@field IsDriverShoot:fun():bool
+---@field RspAutonomousDriving:fun(bEnable:bool,bSucceed:bool)
+---@field ReqAutonomousDriving:fun(bEnable:bool)
+---@field CanAutoDriving:fun():bool
+---@field IsAutoDriving:fun():bool
+---@field TryAutonomousDriving:fun(bEnable:bool)
+---@field PostStopRemoteControlVehicle:fun()
+---@field RspStopRemoteControlVehicle:fun(bSuccess:bool,bKeepState:bool)
+---@field ReqStopRemoteControlVehicle:fun()
+---@field TryStopRemoteControlVehicle:fun()
+---@field NotifyResumeRemoteControlVehicle:fun()
+---@field RspResumeRemoteControlVehicle:fun()
+---@field ReqResumeRemoteControlVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field RspPauseRemoteControlVehicle:fun()
+---@field RspEnterControlledVehicle:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType,bCanEnter:bool,InSeatIndex:int32)
+---@field ReqEnterControlledVehicle:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType,bIsFriendWithVehicleOwnerClient:bool,InSeatIndex:int32)
+---@field RspRemoteControlVehicle:fun(InVehicle:ASTExtraVehicleBase,bSuccess:bool,SeatType:ESTExtraVehicleSeatType)
+---@field ReqRemoteControlVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field TryRemoteControlVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field OnShutDownUnmannedVehicleCompleted:fun(cdTime:float)
+---@field RspShutDownUnmannedVehicle:fun(bSucceed:bool,CDFinishServerTime:float)
+---@field ReqShutDownUnmannedVehicle:fun()
+---@field TryShutDownUnmannedVehicle:fun()
+---@field SendToServerUnmannedVehicleUse:fun()
+---@field SendToServerUnmannedVehiclePause:fun()
+---@field SendToServerUnmannedVehicleRecall:fun()
+---@field SendToServerUnmannedVehiclePauseAndRecall:fun()
+---@field OnPauseUnmannedVehicleCompleted:fun()
+---@field RspPauseUnmannedVehicle:fun(InVehicle:ASTExtraVehicleBase,bSucceed:bool)
+---@field ReqPauseUnmannedVehicle:fun()
+---@field TryPauseUnmannedVehicle:fun()
+---@field OnLaunchUnmannedVehicleCompleted:fun()
+---@field RspLaunchUnmannedVehicle:fun(InVehicle:ASTExtraVehicleBase,bSucceed:bool)
+---@field ReqLaunchUnmannedVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field TryLaunchCurrentUnmannedVehicle:fun()
+---@field TryLaunchUnmannedVehicle:fun(InVehicle:ASTExtraVehicleBase)
+---@field IsControllingUnmannedVehicle:fun():bool
+---@field UpdateValidVehicleAudio:fun()
+---@field OnInputAxisMoveRight:fun(rate:float)
+---@field OnInputAxisMoveForward:fun(rate:float)
+---@field InputJumpUp:fun()
+---@field NotifyLeaveVehicleFailed:fun()
+---@field ReqSyncViewTargetLastDriveInfo:fun(ObserverController:ASTExtraPlayerController,ViewTargetCharacter:ASTExtraBaseCharacter)
+---@field ReqMarkLastestVehicle:fun(STEPC:ASTExtraPlayerController,InVehicle:ASTExtraVehicleBase)
+---@field ReqEraseLastDriveVehicle:fun()
+---@field ExitAndPickUpVehicle:fun(bApplyVehicleVelocity:bool,Reason:FString,bMustExit:bool,bPerformFinish:bool)
+---@field ForceExitVehicle:fun(bApplyVehicleVelocity:bool,Reason:FString,bMustExit:bool,bPerformFinish:bool)
+---@field CanVehicleShoot:fun(PlayerCharacter:ASTExtraPlayerCharacter):bool
+---@field CanUseVehicleHorn:fun():bool
+---@field GetVehicleUserState:fun():ESTExtraVehicleUserState
+---@field GetUnmannedVehicle:fun():ASTExtraVehicleBase
+---@field GetVehicle:fun():ASTExtraVehicleBase
+---@field TryChangeFreeFireSeatAndScopeIn:fun():bool
+---@field TryChangeFreeFireSeatAndLeanOut:fun():bool
+---@field TryLeanOutOrIn:fun(bAutoLeanOut:bool):bool
+---@field CheckCanLeanOutVehicle:fun():bool
+---@field MaintenanceVehicle:fun(addpercenthp:float,fixtire:bool,OtherVehicle:ASTExtraVehicleBase)
+---@field AddVehicleFuel:fun(amount:float)
+---@field SetVehicleHPFuel:fun(hpvalue:float,fuelvalue:float)
+---@field TryUseHorn:fun(bUse:bool)
+---@field DecodeSeatIndexInVehicleSet:fun(InSeatIndex:int32):FVehicleSeatIndexPair
+---@field TryChangeToVehicleSeat:fun(SeatIndex:int32):bool
+---@field TryChangeVehicleSeat:fun()
+---@field RspClientExitVehicleExceptionNativeEvent:fun(ExitExceptionData:FExitVehicleExceptionData)
+---@field RspClientExitVehicleException:fun(ExitExceptionData:FExitVehicleExceptionData)
+---@field ReqClientExitVehicleException:fun(ExitExceptionData:FExitVehicleExceptionData)
+---@field GetCurVehicleExceptionData:fun():FExitVehicleExceptionData
+---@field ProcessClientExitVehicleException:fun()
+---@field TryExitVehicle:fun(UseUpDownPerform:bool)
+---@field TrySetHorseWalkType:fun(walkType:EWalkType)
+---@field TryBreakAwayFollowAPawn:fun()
+---@field TryFollowAPawn:fun()
+---@field TrySwitchDriverAndDriverShootSeat:fun()
+---@field TryEnterVehicle:fun(InVehicle:ASTExtraVehicleBase,SeatType:ESTExtraVehicleSeatType,SkipCheckBeforeReqEnterVehicle:bool,InSeatIndex:int32)
+---@field IsInCruiseMode:fun():bool
+---@field SetBoosting:fun(bEnabled:bool)
+---@field SetBrake:fun(rate:float)
+---@field TurnVehicle:fun(rate:float)
+---@field SetAirControlB:fun(rate:float)
+---@field SetAirControlF:fun(rate:float)
+---@field MoveVehicleUp:fun(rate:float)
+---@field MoveVehicleRight:fun(rate:float)
+---@field MoveVehicleForward:fun(rate:float)
+---@field CanControlVehicle:fun():bool
+---@field OnTouchMoveEvent:fun(Yaw:float,Pitch:float):bool
+---@field OnTouchMoveTickCheckEvent:fun()
+---@field ReqChangeFreeFireSeatAndScopeIn:fun(LeftSide:bool)
+---@field ReqChangeFreeFireSeatAndLeanOut:fun(LeftSide:bool)
+---@field ReqLeanOut:fun(IsLeanOut:bool)
+---@field CheckClientReconnected:fun(InVehicle:ASTExtraVehicleBase)
+---@field GetCallState:fun():bool
+---@field OnCanCallVehicle:fun()
+---@field OnRep_CanCallVehicle:fun()
+---@field GetTimeLeftInCallCD:fun():float
+---@field RspCallMyriapodVehicle:fun(CallMyriapodVehicle:ASTExtraHorseVehicle)
+---@field ReqCallMyriapodVehicle:fun()
+---@field ReqSetHorseWalkType:fun(walkType:EWalkType)
+---@field ReqBreakAwayFollowAPawn:fun(reason:EExitFollowReason)
+---@field ReqFollowAPawn:fun(FollowPawn:APawn)
+---@field ReqSwitchDriverAndDriverShootSeat:fun()
+---@field GetCurSeatIndex:fun():int32
+---@field ReqCarryDyingCharacterToVehicle:fun(InVehicle:ASTExtraVehicleBase,DyingCharacter:ASTExtraBaseCharacter)
+---@field DoChangeVehicleSeatForce:fun(InSeatIndex:int32,bIsFriendWithVehicleOwnerClient:bool)
+---@field DoChangeVehicleSeatNew:fun(InVehiclePair:FVehicleSeatIndexPair,bIsFriendWithVehicleOwnerClient:bool)
+---@field DoChangeVehicleSeat:fun(InSeatIndex:int32,bIsFriendWithVehicleOwnerClient:bool)
+---@field GetCurrentClosestVehicle:fun():ASTExtraVehicleBase
+---@field ClientDeleteSingleItem:fun(DefineID:FItemDefineID)
+---@field ClientUpdateSingleItem:fun(DefineID:FItemDefineID)
+---@field AddChangeAvatarVehicle:fun(ChangeAvatarVehicle:ASTExtraVehicleBase)
+---@field SetLastFinishCD:fun(bNewValue:float)
+---@field SetLastUsedItemDefineID:fun(bNewValue:FItemDefineID)
+---@field SetGameModeHasMobs:fun(bNewValue:bool)
+---@field bGameModeHasMobs bool
+---@field LastUsedItemDefineID FItemDefineID
+---@field LastFinishCD float
+---@field bIsRemoteControlling bool
+---@field Vehicle ASTExtraVehicleBase
+---@field UnmannedVehicle ASTExtraVehicleBase
+---@field Character ASTExtraPlayerCharacter
+---@field VehicleUserState ESTExtraVehicleUserState
+---@field VehicleUserReconnRepData FVehicleUserReconnRepData
+---@field LastVehicleUserReconnRepData FVehicleUserReconnRepData
+---@field LastDriveVehicle ASTExtraVehicleBase
+---@field ChangeAvatarVehicles ULuaArrayHelper
+---@field UpdateVehicleSpeedGUIInterval float
+---@field bAllowTickUpdateClosestVehicle bool
+---@field bUpdateClosestVehicle_NeedValidState bool
+---@field UpdateClosestVehicleInterval float
+---@field OverlappingVehicles ULuaArrayHelper
+---@field CanConnectVehicles ULuaArrayHelper
+---@field CurrentClosestCanConnectVehicle ASTExtraVehicleBase
+---@field CullWaterRangeVehicles ULuaArrayHelper
+---@field CurrentClosestVehicle ASTExtraVehicleBase
+---@field bIsCurrentClosestVehicleDriversSeatAvailable bool
+---@field bIsCurrentClosestVehiclePsgersSeatAvailable bool
+---@field bCurrentClosestVehicleCanBeConnected bool
+---@field lastClosestVehicleCanBeConnected bool
+---@field EnableVehicleShoot bool
+---@field MaxAllowedExitSpeedDiff float
+---@field bRotateToViewOnExitVehicle bool
+---@field VehiclePitchLimit FName
+---@field VehiclePitchMin float
+---@field VehiclePitchMax float
+---@field NoFuelTipsDisplayCooldown float
+---@field UnderWaterTipsDisplayCooldown float
+---@field bExitVehicleCheckEnabled bool
+---@field ExitVehicleCheckInterval float
+---@field StuckTipTriggered bool
+---@field bEnterVehicleCheckNearDeath bool
+---@field fCallCD float
+---@field fTimeLeftInCallCD float
+---@field NewbieGuideItem UClass
+---@field bCanCallVehicle bool
+---@field bWaitToHandleClientReconnecting bool
+---@field bCanHandleClientReconnectingUntilGameUIRootValid bool
+---@field CurrentMoveForwardRate float
+---@field CurrentMoveRightRate float
+---@field CurrentMoveUpRate float
+---@field LastAxisMoveForwardRate float
+---@field LastAxisMoveRightRate float
+---@field LastAxisMoveUpRate float
+---@field bCruiseControlEnabled bool
+---@field ValidVehicleAudioDistanceSquared float
+---@field VehiclesInValidAudioRange ULuaArrayHelper
+---@field VehiclesInValidAudioRangeIDSet ULuaSetHelper
+---@field ValidVehicleAudioCount int32
+---@field FarthestValidVehicleAudioDistanceSquared float
+---@field bPlayMusicEnabled bool
+---@field BaseVehicleLockTime float
+---@field BaseVehicleServerAuTime float
+---@field MaxVehicleLockTime float
+---@field MaxVehicleServerAuTime float
+---@field UAVFreeCamera bool
+---@field UAVSpeedPercent float
+---@field bTestModeOn bool
+---@field CullWaterVehicle ASTExtraVehicleBase
+---@field LastCullWaterVehicle ASTExtraVehicleBase
+---@field InputExtraRot FRotator
+---@field CharRotVsVehiRot FRotator
+---@field ResetInputExtraRotTime float
+---@field bResetInputExtraRotPitch bool
+---@field isHelicopterFreeCamera bool
+---@field isHelicopterSingleOperate bool
+---@field bEnterVehicleIsFPP bool
+---@field lastTimeSecond_ReqExitVehicle float
+---@field lastTimeSecond_RspExitVehicle float
+---@field lastTimeSecond_ReqEnterVehicle float
+---@field lastTimeSecond_RspEnterVehicle float
+---@field DelayLeanOutTimeAfterChangeSeat float
+---@field DelayScopeInTimeAfterChangeSeat float
+---@field ControllerYawClampMin float
+---@field ControllerYawClampMax float
+---@field CurrentSeatType ESTExtraVehicleSeatType
+---@field CurrentSeatSpatialType EVHSeatSpecialType
+---@field OnClientEnterVehicleDelegate ULuaMulticastDelegateOnClientEnterVehicleDelegate
+---@field OnClientExitVehicleDelegate ULuaMulticastDelegateOnClientExitVehicleDelegate
+---@field OnClientChangeSeatDelegate ULuaMulticastDelegateOnClientChangeSeatDelegate
+---@field TankVehicleUseWeaponOrNotDelegate ULuaMulticastDelegateTankVehicleUseWeaponOrNotDelegate
+---@field IsEnteredByJoystickClick bool
+---@field ValidClickInterval float
+---@field ValidClickDistance float
+---@field ValidClickCenter FVector2D
+---@field BornLandSpawnedVehicle ASTExtraVehicleBase
+---@field SeatType ESTExtraVehicleSeatType
+---@field ExitVehicleFailWarnTime int32
+---@field CurExitVehicleFailTime int32
+---@field LastExitVehicleFailTrans FTransform
+---@field ClearVehicleFailTimeSqDistance float
+---@field CharacterToVehicleState ELockedVehicleState
+---@field OnVehicleEnjoyVoiceButtonTriggeredDelegate ULuaMulticastDelegateOnVehicleEnjoyVoiceButtonTriggeredDelegate
+---@field EnterVehicleFailMsgID_CantMoveStraightToVehicle int32
+---@field EnterVehicleFailMsgID_CheckCurrentStateFail int32
+---@field EnterVehicleFailMsgID_NotSameTeam int32
+---@field EnterVehicleFailMsgID_DoNotHaveAuthority int32
+---@field EnterVehicleFailMsgID_CheckVehiclePositionState int32
+---@field EnterVehicleFailMsgID_HasNotEnoughSpace int32
+---@field EnterVehicleFailMsgID_HasNotAvailableSeat int32
+---@field bIsCurrentShowPickUPBtn bool
+---@field SpawnVehicleOffset FVector
+---@field SpawnVehicleRotation FRotator
+---@field SpaceCheckBounds FVector
+---@field SpaceCheckOffset FVector
+---@field CreateVehicleInBigWorldNotEnoughSpaceTips int32
+---@field CantCreateVehicleInBigWorldRegionTips int32
+---@field CantSpawnBoatInBigWorldRegionTips int32
+---@field CreatedVehicleInBigWorld ASTExtraVehicleBase
+---@field CurVehicleInBigWorldAvartarID int32
+---@field ValidVehicleAvatarTypeList ULuaArrayHelper
+---@field ValidBoatTypeList ULuaArrayHelper
+---@field CheckBoatValidLineDistance float
+---@field TestWaterChannel ECollisionChannel
+---@field WaterSurfaceType EPhysicalSurface
+---@field DistanceToDestroyCreatedVehicleInBigWorld float
+---@field TimeToDestroyCreatedVehicleInBigWorld float
+---@field ElapseTimeToDestroyCreatedVehicleInBigWorld float
+---@field ReqCreateVehicleInBigWorldCoolTime float
+---@field ReqCreateVehicleInBigWorldCDTips float
+---@field CreateVehicleInBigWorldMaxWarn float
+---@field LastCreateVehicleInBigWorldTime float
+---@field LastCreateVehicleAvatarID int32
+---@field DestroyVehicleInBigWorldTips int32
+---@field VehicleInBigWorldOffLineDestoryTime float
+---@field CurPlayerOffLineTime float
+---@field AliBicycleDataClassPath FSoftClassPath
+---@field OnWarDogEnterVehicleDelegate ULuaMulticastDelegateOnWarDogEnterVehicleDelegate
+---@field OnWarDogLeaveVehicleDelegate ULuaMulticastDelegateOnWarDogLeaveVehicleDelegate
+---@field OnWarDogLeanOutInVehicleDelegate ULuaMulticastDelegateOnWarDogLeanOutInVehicleDelegate
+---@field OnWarDogHideInVehicleDelegate ULuaMulticastDelegateOnWarDogHideInVehicleDelegate
+---@field OnWarDogShowInVehicleDelegate ULuaMulticastDelegateOnWarDogShowInVehicleDelegate
+---@field OnWarDogSeatAvailableDelegate ULuaMulticastDelegateOnWarDogSeatAvailableDelegate
+---@field CurVehicleControlPanelUI UVehicleControlPanelUI
+---@field CanSendCheckVehicleSpawnNotInWallTime int32
+---@field bIsInDriverScopeUsePawnController bool
+---@field CacheBindingHandle UBattleItemHandleBase
+---@field DoorMachine ASTExtraDoorMachine
+---@field AvailableTrailer ASTExtraTrailerVehicle
+---@field NeedAutoLeanIn bool
+---@field AutoLeanInTime float
+---@field AutoLeanInTickTimer float
+---@field AutoLeanInDelayTime float
+---@field AutoLeanInDelayTickTimer float
+---@field CheckCanCarryPawnToVehicleInterval float
+---@field CheckCanCarryPawnToVehicleTimer float
+---@field CheckCanCarryDistance float
+---@field VehicleCanCarryPawnTo ASTExtraVehicleBase
+---@field VehicleCanCarryPawnCheckDistance float
+---@field VehicleCanCarryValidSkillPhase int32
+---@field VehicleCanCarryPawnCheckOffset FVector
+---@field LastEnterVehicleInfo FLastEnterVehicleInfo
+---@field CurrentVehicleInteractors ULuaArrayHelper

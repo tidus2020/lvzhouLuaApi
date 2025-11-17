@@ -1,0 +1,4 @@
+---@class FMeshResSet
+---@field stMesh UStaticMesh
+---@field skMesh USkeletalMesh
+---@field matIns UMaterialInstance

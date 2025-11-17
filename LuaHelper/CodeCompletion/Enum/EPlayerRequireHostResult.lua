@@ -1,0 +1,12 @@
+---@class EPlayerRequireHostResult
+---@field EPlayerRequireHostResult_None int32
+---@field EPlayerRequireHostResult_Success int32
+---@field EPlayerRequireHostResult_NoChance int32
+---@field EPlayerRequireHostResult_CD int32
+---@field EPlayerRequireHostResult_bInInvitingList int32
+---@field EPlayerRequireHostResult_SelfDie int32
+---@field EPlayerRequireHostResult_Die int32
+---@field EPlayerRequireHostResult_TooFar int32
+---@field EPlayerRequireHostResult_InHosting int32
+---@field EPlayerRequireHostResult_Block int32
+---@field EPlayerRequireHostResult_HighSegmentLevel int32

@@ -1,0 +1,13 @@
+---@class UContentBrowserSettings:UObject
+---@field NumObjectsToLoadBeforeWarning int32
+---@field bOpenSourcesPanelByDefault bool
+---@field RealTimeThumbnails bool
+---@field DisplayFolders bool
+---@field DisplayEmptyFolders bool
+---@field bDisableMultipleProcessFilter bool
+---@field DisplayEngineFolder bool
+---@field DisplayDevelopersFolder bool
+---@field DisplayL10NFolder bool
+---@field DisplayPluginFolders bool
+---@field DisplayCollections bool
+---@field DisplayCppFolders bool

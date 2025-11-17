@@ -1,0 +1,9 @@
+---@class FDistributionLookupTable
+---@field Op uint8
+---@field EntryCount uint8
+---@field EntryStride uint8
+---@field SubEntryStride uint8
+---@field TimeScale float
+---@field TimeBias float
+---@field Values ULuaArrayHelper
+---@field LockFlag uint8

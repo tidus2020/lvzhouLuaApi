@@ -1,0 +1,5 @@
+---@class AHunterTaskMgr:AUniversalTaskMgr
+---@field RegisterAttachListeners:fun(Listener:UUniversalTaskController)
+---@field GetTaskType:fun(TaskID:int32):int32
+---@field TeamDataMgrClass UClass
+---@field AttachedListeners ULuaArrayHelper

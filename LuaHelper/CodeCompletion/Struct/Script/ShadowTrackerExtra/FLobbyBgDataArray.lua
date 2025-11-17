@@ -1,0 +1,3 @@
+---@class FLobbyBgDataArray
+---@field SlotName FName
+---@field matSoftPtr UMaterialInstance

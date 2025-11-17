@@ -1,0 +1,2 @@
+---@class FAiModelBattleResult
+---@field ContactDatas ULuaArrayHelper

@@ -1,0 +1,3 @@
+---@class FSeatOccupyingSkillMeta
+---@field SkillOwner ASTExtraPlayerCharacter
+---@field Skill UObject

@@ -1,0 +1,9 @@
+---@class ENavPathEvent
+---@field Cleared int32
+---@field NewPath int32
+---@field UpdatedDueToGoalMoved int32
+---@field UpdatedDueToNavigationChanged int32
+---@field Invalidated int32
+---@field RePathFailed int32
+---@field MetaPathUpdate int32
+---@field Custom int32

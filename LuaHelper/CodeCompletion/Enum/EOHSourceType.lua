@@ -1,0 +1,20 @@
+---@class EOHSourceType
+---@field OHSRC_PreviousRegexMatch int32
+---@field OHSRC_GpuFamily int32
+---@field OHSRC_GlVersion int32
+---@field OHSRC_OpenHarmonyVersion int32
+---@field OHSRC_DeviceMake int32
+---@field OHSRC_DeviceModel int32
+---@field OHSRC_VulkanVersion int32
+---@field OHSRC_VulkanAvailable int32
+---@field OHSRC_CommandLine int32
+---@field OHSRC_MemorySizeInGB int32
+---@field OHSRC_CPUCoreNum int32
+---@field OHSRC_CPUMaxFreq int32
+---@field OHSRC_GLExtensions int32
+---@field OHSRC_BrandROMVersion int32
+---@field OHSRC_VulkanVendorID int32
+---@field OHSRC_VulkanDriverVersion int32
+---@field OHSRC_VulkanApiVersion int32
+---@field OHSRC_MainBroadInfo int32
+---@field OHSRC_MAX int32

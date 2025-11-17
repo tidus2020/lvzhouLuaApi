@@ -1,0 +1,4 @@
+---@class USkillFlowGraphNode_Transition:USkillFlowGraphNode
+---@field IndicateTip FString
+---@field BoundGraph UEdGraph
+---@field CrossfadeDuration float

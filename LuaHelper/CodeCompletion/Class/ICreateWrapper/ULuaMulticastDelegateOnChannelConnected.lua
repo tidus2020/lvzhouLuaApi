@@ -1,0 +1,3 @@
+---@class ULuaMulticastDelegateOnChannelConnected
+---@field Add:fun(Callback:fun(ErrorCode:EICreateErrorCode),DelegateWrapper:UObject)
+---@field Remove:fun(Callback:fun(ErrorCode:EICreateErrorCode),DelegateWrapper:UObject)

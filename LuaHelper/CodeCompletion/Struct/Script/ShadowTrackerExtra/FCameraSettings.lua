@@ -1,0 +1,4 @@
+---@class FCameraSettings
+---@field TargetArmLength float
+---@field LagSpeed float
+---@field SocketOffset FVector

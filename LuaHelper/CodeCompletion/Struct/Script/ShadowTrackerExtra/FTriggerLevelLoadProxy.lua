@@ -1,0 +1,3 @@
+---@class FTriggerLevelLoadProxy
+---@field DeviceLevels ULuaArrayHelper
+---@field DeviceMemoryLevels ULuaArrayHelper

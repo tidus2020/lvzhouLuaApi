@@ -1,0 +1,6 @@
+---@class FBulletDebugInfo
+---@field ShootPos FVector
+---@field ShootSpeed float
+---@field ShootTimeStamp float
+---@field ImpactPos FVector
+---@field ImpactTimeStamp float

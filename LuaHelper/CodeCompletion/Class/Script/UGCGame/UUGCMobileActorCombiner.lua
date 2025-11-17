@@ -1,0 +1,2 @@
+---@class UUGCMobileActorCombiner:UObject
+---@field MergeResultMap ULuaMapHelper
